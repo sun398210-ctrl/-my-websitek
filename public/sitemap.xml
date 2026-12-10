@@ -1,87 +1,183 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://pdfmaster.app/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/tools</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/tools</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/tools/pdf-to-word</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/tools/pdf-to-word</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/tools/word-to-pdf</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/tools/word-to-pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/tools/pdf-to-jpg</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/tools/pdf-to-jpg</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/tools/jpg-to-pdf</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/tools/jpg-to-pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/tools/merge-pdf</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/tools/merge-pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/tools/split-pdf</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/tools/split-pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/tools/compress-pdf</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/tools/compress-pdf</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/tools/pdf-to-text</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/tools/pdf-to-text</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/pricing</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/blog</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/blog/how-to-merge-pdf-online-free</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/about</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/blog/how-to-convert-pdf-to-word</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/blog/how-to-compress-pdf-file</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/blog/how-to-split-pdf-pages</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/blog/how-to-convert-image-to-pdf</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/blog/how-to-convert-pdf-to-jpg</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/blog/how-to-remove-pdf-password</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/blog/how-to-edit-pdf-online</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/blog/how-to-make-pdf-from-mobile</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/blog/best-free-pdf-tools-in-2026</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/blog/pdf-kaise-banaye-in-urdu</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/faq</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/pricing</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/about</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/privacy</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/contact</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/privacy</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://pdfmaster.app/contact</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://pdf-converter7.vercel.app/terms</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/disclaimer</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pdf-converter7.vercel.app/sitemap</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 </urlset>

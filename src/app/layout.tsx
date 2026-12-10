@@ -5,6 +5,7 @@ import { AppProvider } from "@/contexts/AppContext";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { AuthModal } from "@/components/AuthModal";
+import Script from "next/script"
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -23,10 +24,10 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://pdfmaster.app"),
+  metadataBase: new URL("https://pdf-converter7.vercel.app"),
   verification: {
-  google: "kp-xeptPVxAT95xZQs663qVpLPwYc7zJgW5PRf90rFk",
-},
+    google: "WOcxsu7QXrGvLFyN5MxqsfEH5uPDQIDUh7QAmzM9KeQ",
+  },
   title: {
     default: "PDFMaster — Convert PDF in Seconds | Free Online PDF Tools",
     template: "%s | PDFMaster",
@@ -69,6 +70,11 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-white text-slate-900">
+       <Script
+  async
+  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5592778246694287"
+  crossOrigin="anonymous"
+/> 
         <AppProvider>
           <Navbar />
           <main className="flex-1">{children}</main>

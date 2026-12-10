@@ -13,6 +13,7 @@ import {
   X,
 } from "lucide-react";
 import { TOOLS } from "@/lib/tools";
+import { BLOG_POSTS } from "@/lib/blog";
 import { ToolIcon } from "./ToolIcon";
 import { useAppContext } from "@/contexts/AppContext";
 
@@ -28,22 +29,19 @@ export function Navbar() {
     hydrated,
   } = useAppContext();
 
-  const [toolsOpen, setToolsOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState<"tools" | "blog" | "more" | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const dropdownRef = useRef<HTMLDivElement>(null);
+  const navRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const handleOutside = (e: MouseEvent) => {
-      if (
-        dropdownRef.current &&
-        !dropdownRef.current.contains(e.target as Node)
-      ) {
-        setToolsOpen(false);
+      if (navRef.current && !navRef.current.contains(e.target as Node)) {
+        setOpenMenu(null);
       }
     };
     const handleEscape = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
-        setToolsOpen(false);
+        setOpenMenu(null);
         setMobileOpen(false);
       }
     };
@@ -56,7 +54,7 @@ export function Navbar() {
   }, []);
 
   const closeMenus = () => {
-    setToolsOpen(false);
+    setOpenMenu(null);
     setMobileOpen(false);
   };
 
@@ -67,7 +65,7 @@ export function Navbar() {
         <Link
           href="/"
           onClick={closeMenus}
-          className="flex items-center gap-2.5 group focus:outline-none"
+          className="flex items-center gap-2.5 group focus:outline-none shrink-0"
         >
           <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-blue-600 text-white shadow-sm group-hover:bg-blue-700 transition-colors">
             <svg
@@ -102,13 +100,16 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-1">
-          <div className="relative" ref={dropdownRef}>
+        <nav ref={navRef} className="hidden lg:flex items-center gap-0.5">
+          {/* Tools Dropdown */}
+          <div className="relative">
             <button
               type="button"
-              onClick={() => setToolsOpen((prev) => !prev)}
-              aria-expanded={toolsOpen}
-              className={`inline-flex items-center gap-1 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors cursor-pointer ${
+              onClick={() =>
+                setOpenMenu((prev) => (prev === "tools" ? null : "tools"))
+              }
+              aria-expanded={openMenu === "tools"}
+              className={`inline-flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium transition-colors cursor-pointer ${
                 pathname.startsWith("/tools")
                   ? "bg-blue-50 text-blue-700"
                   : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
@@ -117,12 +118,12 @@ export function Navbar() {
               Tools
               <ChevronDown
                 className={`w-4 h-4 transition-transform duration-150 ${
-                  toolsOpen ? "rotate-180" : ""
+                  openMenu === "tools" ? "rotate-180" : ""
                 }`}
               />
             </button>
 
-            {toolsOpen && (
+            {openMenu === "tools" && (
               <div className="absolute left-0 mt-2 w-[540px] rounded-2xl border border-slate-200 bg-white p-4 shadow-xl">
                 <div className="mb-2.5 flex items-center justify-between px-1">
                   <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">
@@ -164,10 +165,79 @@ export function Navbar() {
             )}
           </div>
 
+          {/* Blog Dropdown */}
+          <div className="relative">
+            <button
+              type="button"
+              onClick={() =>
+                setOpenMenu((prev) => (prev === "blog" ? null : "blog"))
+              }
+              aria-expanded={openMenu === "blog"}
+              className={`inline-flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium transition-colors cursor-pointer ${
+                pathname.startsWith("/blog")
+                  ? "bg-pink-50 text-purple-700"
+                  : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+              }`}
+            >
+              Blog
+              <ChevronDown
+                className={`w-4 h-4 transition-transform duration-150 ${
+                  openMenu === "blog" ? "rotate-180" : ""
+                }`}
+              />
+            </button>
+
+            {openMenu === "blog" && (
+              <div className="absolute left-0 mt-2 w-[520px] rounded-2xl border border-pink-200 bg-white p-4 shadow-xl">
+                <div className="mb-2.5 flex items-center justify-between px-1">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-purple-600">
+                    11 Free PDF Guides &amp; Tutorials
+                  </span>
+                  <Link
+                    href="/blog"
+                    onClick={closeMenus}
+                    className="text-xs font-semibold text-pink-600 hover:underline"
+                  >
+                    View All Guides →
+                  </Link>
+                </div>
+                <div className="grid grid-cols-2 gap-1.5 max-h-[340px] overflow-y-auto pr-1">
+                  {BLOG_POSTS.map((post) => (
+                    <Link
+                      key={post.slug}
+                      href={`/blog/${post.slug}`}
+                      onClick={closeMenus}
+                      className="rounded-xl p-2.5 hover:bg-gradient-to-r hover:from-pink-50 hover:to-purple-50 transition-colors group"
+                    >
+                      <div className="text-xs font-semibold text-slate-900 group-hover:text-purple-700 line-clamp-1">
+                        {post.shortTitle}
+                      </div>
+                      <div className="text-[10px] text-slate-500 mt-0.5">
+                        {post.category}
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+
+          <Link
+            href="/faq"
+            onClick={closeMenus}
+            className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+              pathname === "/faq"
+                ? "bg-pink-50 text-purple-700"
+                : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+            }`}
+          >
+            FAQ
+          </Link>
+
           <Link
             href="/pricing"
             onClick={closeMenus}
-            className={`rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
+            className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
               pathname === "/pricing"
                 ? "bg-blue-50 text-blue-700"
                 : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
@@ -179,7 +249,7 @@ export function Navbar() {
           <Link
             href="/about"
             onClick={closeMenus}
-            className={`rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
+            className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
               pathname === "/about"
                 ? "bg-blue-50 text-blue-700"
                 : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
@@ -187,10 +257,67 @@ export function Navbar() {
           >
             About
           </Link>
+
+          <Link
+            href="/contact"
+            onClick={closeMenus}
+            className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+              pathname === "/contact"
+                ? "bg-blue-50 text-blue-700"
+                : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+            }`}
+          >
+            Contact
+          </Link>
+
+          {/* More / Legal Dropdown */}
+          <div className="relative">
+            <button
+              type="button"
+              onClick={() =>
+                setOpenMenu((prev) => (prev === "more" ? null : "more"))
+              }
+              aria-expanded={openMenu === "more"}
+              className={`inline-flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium transition-colors cursor-pointer ${
+                ["/privacy", "/terms", "/disclaimer", "/sitemap"].includes(pathname)
+                  ? "bg-pink-50 text-purple-700"
+                  : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+              }`}
+            >
+              Pages
+              <ChevronDown
+                className={`w-4 h-4 transition-transform duration-150 ${
+                  openMenu === "more" ? "rotate-180" : ""
+                }`}
+              />
+            </button>
+
+            {openMenu === "more" && (
+              <div className="absolute right-0 mt-2 w-56 rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
+                {[
+                  { href: "/privacy", label: "Privacy Policy" },
+                  { href: "/terms", label: "Terms & Conditions" },
+                  { href: "/disclaimer", label: "Disclaimer" },
+                  { href: "/sitemap", label: "HTML Sitemap" },
+                  { href: "/tools", label: "All PDF Tools" },
+                  { href: "/blog", label: "All Blog Posts" },
+                ].map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={closeMenus}
+                    className="block rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-pink-50 hover:text-purple-700 transition-colors"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+            )}
+          </div>
         </nav>
 
         {/* Right Actions */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden lg:flex items-center gap-2.5">
           {hydrated && (
             <Link
               href="/pricing"
@@ -246,7 +373,7 @@ export function Navbar() {
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-label="Toggle navigation menu"
-          className="md:hidden rounded-lg p-2 text-slate-700 hover:bg-slate-100"
+          className="lg:hidden rounded-lg p-2 text-slate-700 hover:bg-slate-100"
         >
           {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
@@ -254,7 +381,7 @@ export function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-4">
+        <div className="lg:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-4 max-h-[82vh] overflow-y-auto">
           <div className="grid grid-cols-2 gap-2">
             {TOOLS.map((tool) => (
               <Link
@@ -273,28 +400,29 @@ export function Navbar() {
             ))}
           </div>
 
-          <div className="flex flex-col gap-2 border-t border-slate-100 pt-3">
-            <Link
-              href="/tools"
-              onClick={closeMenus}
-              className="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
-            >
-              All Tools
-            </Link>
-            <Link
-              href="/pricing"
-              onClick={closeMenus}
-              className="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
-            >
-              Pricing (Free & Pro $5/mo)
-            </Link>
-            <Link
-              href="/about"
-              onClick={closeMenus}
-              className="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
-            >
-              About & Privacy
-            </Link>
+          <div className="grid grid-cols-2 gap-1.5 border-t border-slate-100 pt-3">
+            {[
+              { href: "/", label: "Home" },
+              { href: "/tools", label: "All PDF Tools" },
+              { href: "/blog", label: "Blog (11 Guides)" },
+              { href: "/faq", label: "FAQ" },
+              { href: "/pricing", label: "Pricing" },
+              { href: "/about", label: "About Us" },
+              { href: "/contact", label: "Contact Us" },
+              { href: "/privacy", label: "Privacy Policy" },
+              { href: "/terms", label: "Terms & Conditions" },
+              { href: "/disclaimer", label: "Disclaimer" },
+              { href: "/sitemap", label: "HTML Sitemap" },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={closeMenus}
+                className="rounded-lg px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-pink-50 hover:text-purple-700"
+              >
+                {item.label}
+              </Link>
+            ))}
           </div>
 
           <div className="flex items-center justify-between border-t border-slate-100 pt-3">
