@@ -28,6 +28,9 @@ export const metadata: Metadata = {
   verification: {
     google: "WOcxsu7QXrGvLFyN5MxqsfEH5uPDQIDUh7QAmzM9KeQ",
   },
+  other: {
+  "google-adsense-account": "ca-pub-5592778246694287",
+},
   title: {
     default: "PDFMaster — Convert PDF in Seconds | Free Online PDF Tools",
     template: "%s | PDFMaster",
