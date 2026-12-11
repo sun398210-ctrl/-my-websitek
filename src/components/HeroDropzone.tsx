@@ -37,9 +37,14 @@ function detectToolsForFiles(files: File[]): ToolDefinition[] {
       return TOOLS.filter((t) => t.slug === "merge-pdf");
     }
     return TOOLS.filter((t) =>
-      ["pdf-to-word", "pdf-to-jpg", "compress-pdf", "split-pdf", "pdf-to-text"].includes(
-        t.slug
-      )
+      [
+        "pdf-to-word",
+        "pdf-to-excel",
+        "pdf-to-jpg",
+        "compress-pdf",
+        "split-pdf",
+        "pdf-to-text",
+      ].includes(t.slug)
     );
   }
   if (allImages) {
@@ -165,7 +170,7 @@ export function HeroDropzone() {
     if (files.length > 0) {
       setStagedFiles(files);
     }
-    router.push(`/tools/${activeSlug}`);
+    router.push(`/${activeSlug}`);
   };
 
   const resetAll = () => {
@@ -240,7 +245,7 @@ export function HeroDropzone() {
               </button>
 
               <Link
-                href="/tools/merge-pdf"
+                href="/merge-pdf"
                 className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-5 py-3.5 text-sm font-semibold text-slate-700 hover:border-blue-300 hover:bg-blue-50/50 hover:text-blue-700 transition-colors"
               >
                 Merge 2+ PDFs

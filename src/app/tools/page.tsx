@@ -1,36 +1,66 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Home } from "lucide-react";
 import { TOOLS } from "@/lib/tools";
 import { ToolIcon } from "@/components/ToolIcon";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "All PDF Tools — Free Browser PDF Converters",
+export const metadata: Metadata = buildPageMetadata({
+  title: "All Free Online PDF Converter Tools",
   description:
-    "Explore all 8 browser-based PDF tools on PDFMaster: PDF to Word, Word to PDF, PDF to JPG, JPG to PDF, Merge PDF, Split PDF, Compress PDF, and PDF to Text.",
-};
+    "Explore all 9 browser-based PDF tools on PDFMaster: PDF to Word, Word to PDF, JPG to PDF, PDF to JPG, Compress PDF, Merge PDF, Split PDF, PDF to Excel, and PDF to Text.",
+  path: "/tools",
+  keywords: [
+    "all PDF tools",
+    "free online PDF converter",
+    "PDF to Word",
+    "PDF to Excel",
+    "Compress PDF",
+    "Merge PDF",
+  ],
+});
 
 export default function ToolsDirectoryPage() {
+  const breadcrumbJsonLd = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "All PDF Tools", path: "/tools" },
+  ]);
+
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-      <div className="max-w-2xl">
-        <span className="inline-block rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700 border border-blue-100">
-          8 Browser PDF Tools
-        </span>
-        <h1 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
-          Every PDF Tool You Need
-        </h1>
-        <p className="mt-3 text-base text-slate-600">
-          Fast, private, and 100% client-side. No signup needed for free daily
-          conversions.
-        </p>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div className="max-w-2xl">
+          <span className="inline-block rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700 border border-blue-100">
+            {TOOLS.length} Free Browser PDF Tools
+          </span>
+          <h1 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
+            All Free Online PDF Converter Tools
+          </h1>
+          <p className="mt-3 text-base text-slate-600">
+            Fast, private, and 100% client-side. Convert PDF to Word, Excel, JPG,
+            or merge, split, and compress files with zero uploads or watermarks.
+          </p>
+        </div>
+
+        <Link
+          href="/"
+          className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-700 hover:border-blue-300 hover:text-blue-600 transition-colors"
+        >
+          <Home className="w-3.5 h-3.5" />
+          Back to Homepage
+        </Link>
       </div>
 
-      <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {TOOLS.map((tool) => (
           <Link
             key={tool.slug}
-            href={`/tools/${tool.slug}`}
+            href={`/${tool.slug}`}
             className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-xs hover:border-blue-400 hover:shadow-lg transition-all"
           >
             <div>

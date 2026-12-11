@@ -7,6 +7,7 @@ import {
   Image as ImageIcon,
   Minimize2,
   Scissors,
+  Table2,
 } from "lucide-react";
 import type { ToolSlug } from "@/lib/tools";
 
@@ -31,6 +32,8 @@ export function ToolIcon({ slug, className = "w-6 h-6" }: ToolIconProps) {
       return <Scissors className={className} strokeWidth={1.9} />;
     case "compress-pdf":
       return <Minimize2 className={className} strokeWidth={1.9} />;
+    case "pdf-to-excel":
+      return <Table2 className={className} strokeWidth={1.9} />;
     case "pdf-to-text":
       return <AlignLeft className={className} strokeWidth={1.9} />;
   }

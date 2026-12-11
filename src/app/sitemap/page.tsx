@@ -2,28 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen, FileText, Globe, Layers, ShieldCheck } from "lucide-react";
 import { BLOG_POSTS } from "@/lib/blog";
+import { buildPageMetadata } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools";
 
-export const metadata: Metadata = {
-  title: "HTML Sitemap — All Pages, PDF Tools & Blog Guides | PDFMaster",
+export const metadata: Metadata = buildPageMetadata({
+  title: "HTML Sitemap — All Pages, PDF Tools & Blog Guides",
   description:
-    "Explore the complete PDFMaster sitemap with direct links to all 8 free PDF converters, 11 step-by-step blog tutorials, FAQ, legal, and support pages.",
+    "Explore the complete PDFMaster sitemap with direct links to all free PDF converters, step-by-step blog tutorials, FAQ, legal, and support pages.",
+  path: "/sitemap",
   keywords: [
     "PDFMaster sitemap",
     "all PDFMaster pages",
     "PDF tools directory",
     "PDF guides list",
   ],
-  alternates: {
-    canonical: "/sitemap",
-  },
-  openGraph: {
-    title: "Sitemap | PDFMaster",
-    description:
-      "Complete directory of every tool, blog article, and info page on PDFMaster.",
-    type: "website",
-  },
-};
+});
 
 export default function HtmlSitemapPage() {
   const corePages = [
@@ -63,7 +56,8 @@ export default function HtmlSitemapPage() {
           </h1>
           <p className="mt-3 text-base text-slate-600 leading-relaxed">
             Quickly jump to every page on PDFMaster—including our core workspace,
-            all 8 PDF tools, legal &amp; support pages, and all 11 step-by-step blog guides.
+            all {TOOLS.length} PDF tools, legal &amp; support pages, and all{" "}
+            {BLOG_POSTS.length} step-by-step blog guides.
           </p>
         </div>
 
@@ -147,7 +141,7 @@ export default function HtmlSitemapPage() {
             {TOOLS.map((tool) => (
               <Link
                 key={tool.slug}
-                href={`/tools/${tool.slug}`}
+                href={`/${tool.slug}`}
                 className="rounded-2xl border border-purple-100 bg-gradient-to-br from-pink-50/40 to-purple-50/40 p-4 hover:border-pink-400 hover:shadow-sm transition-all"
               >
                 <div className="text-sm font-bold text-slate-900">{tool.name}</div>

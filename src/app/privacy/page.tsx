@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ShieldCheck } from "lucide-react";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Privacy Policy — Zero Server Uploads",
   description:
     "PDFMaster Privacy Policy: All PDF conversions run 100% locally in your browser without uploading or storing your documents.",
-};
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   return (

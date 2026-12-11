@@ -1,27 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, HelpCircle, Lock, Sparkles, Zap } from "lucide-react";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Frequently Asked Questions (FAQ) — PDFMaster Help Center",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Frequently Asked Questions (FAQ) — Help Center",
   description:
-    "Find answers to common questions about PDFMaster: browser-only privacy, free daily limits, mobile support, PDF to Word, Merge, Split, and Compress PDF.",
+    "Find answers to common questions about PDFMaster: browser-only privacy, free daily limits, mobile support, PDF to Word, PDF to Excel, Merge, Split, and Compress PDF.",
+  path: "/faq",
   keywords: [
     "PDFMaster FAQ",
-    "free pdf converter questions",
+    "free PDF converter questions",
     "is PDFMaster safe",
-    "browser pdf tools help",
+    "browser PDF tools help",
   ],
-  alternates: {
-    canonical: "/faq",
-  },
-  openGraph: {
-    title: "PDFMaster FAQ — Everything You Need to Know",
-    description:
-      "Clear answers on privacy, file security, formats, mobile use, and free vs Pro limits on PDFMaster.",
-    type: "website",
-  },
-};
+});
 
 const FAQ_GROUPS = [
   {

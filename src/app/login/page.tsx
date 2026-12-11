@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import { LoginView } from "@/components/LoginView";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Login — PDFMaster Account",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Login — Account Access",
   description:
-    "Sign in to your PDFMaster Pro account or continue using all 8 PDF converters free without signing up.",
-};
+    "Sign in to your PDFMaster Pro account or continue using all PDF converters free without signing up.",
+  path: "/login",
+  noIndex: true,
+});
 
 export default function LoginPage() {
   return (

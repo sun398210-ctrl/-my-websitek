@@ -34,13 +34,13 @@ export function SampleFilesSection() {
             fetchSampleAsFile(s2),
           ]);
           setStagedFiles([f1, f2]);
-          router.push(`/tools/${slug}`);
+          router.push(`/${slug}`);
           return;
         }
       }
       const file = await fetchSampleAsFile(sample);
       setStagedFiles([file]);
-      router.push(`/tools/${slug}`);
+      router.push(`/${slug}`);
     } finally {
       setLoadingKey(null);
     }

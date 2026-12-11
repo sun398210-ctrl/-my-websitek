@@ -12,6 +12,13 @@ import {
   Sparkles,
 } from "lucide-react";
 import { BLOG_POSTS, getBlogPostBySlug } from "@/lib/blog";
+import {
+  buildBreadcrumbSchema,
+  buildPageMetadata,
+  OG_IMAGE_PATH,
+  SITE_URL,
+} from "@/lib/seo";
+import { TOOLS } from "@/lib/tools";
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;
@@ -31,21 +38,15 @@ export async function generateMetadata({
       title: "Article Not Found",
     };
   }
-  return {
+  return buildPageMetadata({
     title: post.seoTitle,
     description: post.seoDescription,
+    path: `/blog/${post.slug}`,
     keywords: post.keywords,
-    alternates: {
-      canonical: `/blog/${post.slug}`,
-    },
-    openGraph: {
-      title: post.seoTitle,
-      description: post.seoDescription,
-      type: "article",
-      publishedTime: post.publishedAt,
-      modifiedTime: post.updatedAt,
-    },
-  };
+    type: "article",
+    publishedTime: post.publishedAt,
+    modifiedTime: post.updatedAt,
+  });
 }
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
@@ -63,23 +64,37 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     "@type": "Article",
     headline: post.title,
     description: post.seoDescription,
+    image: `${SITE_URL}${OG_IMAGE_PATH}`,
+    mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt,
     author: {
       "@type": "Organization",
       name: "PDFMaster",
+      url: SITE_URL,
     },
     publisher: {
       "@type": "Organization",
       name: "PDFMaster",
+      url: SITE_URL,
     },
   };
+
+  const breadcrumbJsonLd = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Blog", path: "/blog" },
+    { name: post.shortTitle, path: `/blog/${post.slug}` },
+  ]);
 
   return (
     <div className="bg-gradient-to-b from-pink-50/70 via-purple-50/35 to-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
       <article className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
@@ -128,7 +143,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <Link
-              href={`/tools/${post.relatedToolSlug}`}
+              href={`/${post.relatedToolSlug}`}
               className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-pink-600 to-purple-600 px-6 py-2.5 text-xs sm:text-sm font-bold text-white shadow-sm hover:opacity-95 transition-opacity"
             >
               <Sparkles className="w-4 h-4" />
@@ -138,7 +153,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               href="/tools"
               className="inline-flex items-center gap-1.5 rounded-full border border-purple-200 bg-purple-50/50 px-5 py-2.5 text-xs sm:text-sm font-semibold text-purple-700 hover:bg-purple-100/70 transition-colors"
             >
-              All 8 PDF Tools
+              All {TOOLS.length} PDF Tools
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -198,7 +213,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             ))}
             <div className="pt-2 flex flex-wrap gap-3">
               <Link
-                href={`/tools/${post.relatedToolSlug}`}
+                href={`/${post.relatedToolSlug}`}
                 className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-pink-600 to-purple-600 px-5 py-2.5 text-xs font-bold text-white shadow-sm hover:opacity-95 transition-opacity"
               >
                 Try {post.relatedToolName} Free
@@ -210,9 +225,33 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               >
                 Read FAQ
               </Link>
+              <Link
+                href="/"
+                className="inline-flex items-center gap-1.5 rounded-full border border-purple-200 bg-white px-5 py-2.5 text-xs font-semibold text-purple-700 hover:bg-purple-50 transition-colors"
+              >
+                PDF Converter Home
+              </Link>
             </div>
           </section>
         </div>
+
+        {/* Quick Internal Links to All PDF Tools */}
+        <section className="mt-10 rounded-3xl border border-slate-200 bg-white p-6 shadow-2xs">
+          <h2 className="text-base font-bold text-slate-900 mb-3">
+            Try Our Free Online PDF Tools
+          </h2>
+          <div className="flex flex-wrap gap-2">
+            {TOOLS.map((tool) => (
+              <Link
+                key={tool.slug}
+                href={`/${tool.slug}`}
+                className="rounded-full border border-slate-200 bg-slate-50 px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700 transition-colors"
+              >
+                {tool.name}
+              </Link>
+            ))}
+          </div>
+        </section>
 
         {/* Related Blog Posts */}
         <section className="mt-12">

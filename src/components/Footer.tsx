@@ -45,7 +45,7 @@ export function Footer() {
               {TOOLS.map((tool) => (
                 <li key={tool.slug}>
                   <Link
-                    href={`/tools/${tool.slug}`}
+                    href={`/${tool.slug}`}
                     className="text-slate-600 hover:text-blue-600 transition-colors"
                   >
                     {tool.name}

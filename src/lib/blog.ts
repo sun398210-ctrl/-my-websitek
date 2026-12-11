@@ -25,16 +25,16 @@ export interface BlogPost {
   conclusion: string[];
 }
 
-export const BLOG_POSTS: BlogPost[] = [
+const RAW_BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-merge-pdf-online-free",
-    title: "How to Merge PDF Online Free — Step-by-Step Guide",
-    shortTitle: "How to Merge PDF Online Free",
+    title: "How to Merge PDF Files Online Free Without Watermarks",
+    shortTitle: "How to Merge PDF Files Online Free",
     category: "PDF Guides",
     readTime: "4 min read",
     publishedAt: "2026-12-08",
-    updatedAt: "2026-12-10",
-    seoTitle: "How to Merge PDF Online Free Without Watermarks | PDFMaster",
+    updatedAt: "2026-12-11",
+    seoTitle: "How to Merge PDF Files Online Free Without Watermarks",
     seoDescription:
       "Learn how to merge multiple PDF files online for free in seconds. Combine documents safely inside your browser with no signup and zero watermarks.",
     keywords: [
@@ -106,13 +106,13 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "how-to-convert-pdf-to-word",
-    title: "How to Convert PDF to Word Easily in Seconds",
-    shortTitle: "How to Convert PDF to Word",
+    title: "How to Convert PDF to Word Free — Complete Step-by-Step Guide",
+    shortTitle: "How to Convert PDF to Word Free",
     category: "Conversion Tips",
     readTime: "4 min read",
     publishedAt: "2026-12-08",
-    updatedAt: "2026-12-10",
-    seoTitle: "How to Convert PDF to Word (.docx) Free Online | PDFMaster",
+    updatedAt: "2026-12-11",
+    seoTitle: "How to Convert PDF to Word Free (.docx) Online",
     seoDescription:
       "Discover how to convert PDF to editable Microsoft Word (.docx) files free online without losing text structure or compromising privacy.",
     keywords: [
@@ -189,13 +189,13 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "how-to-compress-pdf-file",
-    title: "How to Compress PDF File Without Losing Quality",
-    shortTitle: "How to Compress PDF File",
+    title: "How to Compress PDF Without Losing Quality — Free Browser Guide",
+    shortTitle: "How to Compress PDF Without Losing Quality",
     category: "Optimization",
     readTime: "4 min read",
     publishedAt: "2026-12-08",
-    updatedAt: "2026-12-10",
-    seoTitle: "How to Compress PDF File Size Online Free | PDFMaster",
+    updatedAt: "2026-12-11",
+    seoTitle: "How to Compress PDF Without Losing Quality Online Free",
     seoDescription:
       "Learn how to reduce PDF file size without making text blurry. Shrink large PDFs for email, job portals, and fast sharing in your browser.",
     keywords: [
@@ -279,7 +279,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "4 min read",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-10",
-    seoTitle: "How to Split PDF Pages Online Free — Visual Page Picker | PDFMaster",
+    seoTitle: "How to Split PDF Pages Online Free — Visual Page Picker",
     seoDescription:
       "Learn how to split PDF pages, extract specific page ranges, or save every page as a separate PDF file for free in your browser.",
     keywords: [
@@ -356,13 +356,13 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "how-to-convert-image-to-pdf",
-    title: "How to Convert Image to PDF (JPG, PNG, WebP) Free",
-    shortTitle: "How to Convert Image to PDF",
+    title: "How to Convert JPG to PDF Free Online (JPG, PNG, WebP)",
+    shortTitle: "How to Convert JPG to PDF",
     category: "Conversion Tips",
     readTime: "4 min read",
     publishedAt: "2026-12-08",
-    updatedAt: "2026-12-10",
-    seoTitle: "How to Convert Image to PDF (JPG, PNG, WebP) Online Free | PDFMaster",
+    updatedAt: "2026-12-11",
+    seoTitle: "How to Convert JPG to PDF Online Free — Fast & Private",
     seoDescription:
       "Learn how to convert JPG, PNG, and WebP photos into a clean, print-ready PDF document free inside your browser.",
     keywords: [
@@ -439,13 +439,13 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "how-to-convert-pdf-to-jpg",
-    title: "How to Convert PDF to JPG Images in High Quality",
-    shortTitle: "How to Convert PDF to JPG",
+    title: "How to Convert PDF to JPG in High Quality Free",
+    shortTitle: "How to Convert PDF to JPG in High Quality",
     category: "Conversion Tips",
     readTime: "4 min read",
     publishedAt: "2026-12-08",
-    updatedAt: "2026-12-10",
-    seoTitle: "How to Convert PDF to JPG High Quality Online Free | PDFMaster",
+    updatedAt: "2026-12-11",
+    seoTitle: "How to Convert PDF to JPG in High Quality Online Free",
     seoDescription:
       "Convert PDF pages into crisp, high-resolution JPG images inside your browser. Download single pages or all pages in a ZIP file.",
     keywords: [
@@ -523,7 +523,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "4 min read",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-10",
-    seoTitle: "How to Remove PDF Password Safely When You Know the Code | PDFMaster",
+    seoTitle: "How to Remove PDF Password Safely When You Know the Code",
     seoDescription:
       "Tired of typing a password every time you open your bank statement or payslip? Learn safe, legal ways to remove a known PDF password.",
     keywords: [
@@ -596,7 +596,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "4 min read",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-10",
-    seoTitle: "How to Edit PDF Online Free — Simple Workflows | PDFMaster",
+    seoTitle: "How to Edit PDF Online Free — Simple Workflows",
     seoDescription:
       "Learn practical ways to edit PDF text, rearrange pages, extract sections, and update PDF files online for free without costly software.",
     keywords: [
@@ -679,7 +679,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "4 min read",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-10",
-    seoTitle: "How to Make PDF from Mobile Phone (Android & iPhone) Free | PDFMaster",
+    seoTitle: "How to Make PDF from Mobile Phone (Android & iPhone) Free",
     seoDescription:
       "Learn how to make a PDF from your Android or iPhone in seconds. Turn photos, notes, and Word files into clean PDFs without extra apps.",
     keywords: [
@@ -757,7 +757,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "4 min read",
     publishedAt: "2026-12-09",
     updatedAt: "2026-12-10",
-    seoTitle: "Best Free PDF Tools in 2026 — Fast, Private & No Watermarks | PDFMaster",
+    seoTitle: "Best Free PDF Tools in 2026 — Fast, Private & No Watermarks",
     seoDescription:
       "Compare what makes the best free PDF tools in 2026: browser-side privacy, zero watermarks, mobile speed, and essential all-in-one converters.",
     keywords: [
@@ -840,7 +840,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "4 min read",
     publishedAt: "2026-12-09",
     updatedAt: "2026-12-10",
-    seoTitle: "PDF Kaise Banaye in Urdu — Mobile aur PC Asaan Guide | PDFMaster",
+    seoTitle: "PDF Kaise Banaye in Urdu — Mobile aur PC Asaan Guide",
     seoDescription:
       "Mobile ya computer se free PDF file kaise banaye? Urdu aur simple English mein step-by-step guide: photo se PDF, Word se PDF, aur PDF merge karne ka asaan tarika.",
     keywords: [
@@ -913,6 +913,23 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
 ];
+
+const FEATURED_BLOG_ORDER = [
+  "how-to-convert-pdf-to-word",
+  "how-to-compress-pdf-file",
+  "how-to-convert-image-to-pdf",
+  "how-to-merge-pdf-online-free",
+  "how-to-convert-pdf-to-jpg",
+];
+
+export const BLOG_POSTS: BlogPost[] = [...RAW_BLOG_POSTS].sort((a, b) => {
+  const ai = FEATURED_BLOG_ORDER.indexOf(a.slug);
+  const bi = FEATURED_BLOG_ORDER.indexOf(b.slug);
+  if (ai !== -1 && bi !== -1) return ai - bi;
+  if (ai !== -1) return -1;
+  if (bi !== -1) return 1;
+  return 0;
+});
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((p) => p.slug === slug);

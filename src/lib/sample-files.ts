@@ -23,6 +23,7 @@ export const SAMPLE_FILES: SampleFileItem[] = [
       "Multi-page business report with headings, KPI metrics, bullet points, and vector callouts.",
     recommendedTools: [
       { slug: "pdf-to-word", label: "PDF to Word" },
+      { slug: "pdf-to-excel", label: "PDF to Excel" },
       { slug: "pdf-to-jpg", label: "PDF to JPG" },
       { slug: "split-pdf", label: "Split PDF" },
       { slug: "compress-pdf", label: "Compress PDF" },

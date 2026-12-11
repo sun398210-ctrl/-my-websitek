@@ -1,32 +1,37 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Clock, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, Clock, Home, Sparkles } from "lucide-react";
 import { BLOG_POSTS } from "@/lib/blog";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "PDFMaster Blog — 11 Free PDF Guides, Tips & Urdu Tutorials",
+export const metadata: Metadata = buildPageMetadata({
+  title: "PDF Converter Blog — Free PDF Guides & Tutorials",
   description:
-    "Read easy step-by-step PDF tutorials on merging, compressing, splitting, converting PDF to Word, image to PDF, mobile PDF creation, and Urdu guides.",
+    "Step-by-step SEO guides on how to convert PDF to Word free, compress PDF without losing quality, convert JPG to PDF, merge PDF files online, and export PDF to JPG.",
+  path: "/blog",
   keywords: [
     "PDFMaster blog",
-    "PDF tutorials",
-    "how to convert PDF",
-    "PDF kaise banaye in Urdu",
+    "how to convert PDF to Word free",
+    "how to compress PDF without losing quality",
+    "how to convert JPG to PDF",
+    "how to merge PDF files online free",
+    "how to convert PDF to JPG in high quality",
   ],
-  alternates: {
-    canonical: "/blog",
-  },
-  openGraph: {
-    title: "PDFMaster Blog — Free PDF Guides & Tutorials",
-    description:
-      "11 practical, simple-English PDF guides covering conversion, compression, mobile PDFs, and 2026 tools.",
-    type: "website",
-  },
-};
+});
 
 export default function BlogIndexPage() {
+  const breadcrumbJsonLd = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Blog", path: "/blog" },
+  ]);
+
   return (
     <div className="bg-gradient-to-b from-pink-50/70 via-purple-50/40 to-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
         <div className="text-center max-w-2xl mx-auto">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-pink-200 bg-white/90 px-3.5 py-1 text-xs font-semibold text-purple-700 shadow-2xs">
@@ -40,9 +45,26 @@ export default function BlogIndexPage() {
             </span>
           </h1>
           <p className="mt-3 text-base text-slate-600 leading-relaxed">
-            Clear, simple-English step-by-step tutorials to help you convert, merge,
-            split, compress, and manage PDF documents on desktop and mobile.
+            Clear step-by-step tutorials to help you convert PDF to Word,
+            compress PDFs without losing quality, convert JPG to PDF, merge PDFs,
+            and export high-quality JPGs on desktop and mobile.
           </p>
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/"
+              className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-700 hover:border-blue-300 hover:text-blue-600 transition-colors"
+            >
+              <Home className="w-3.5 h-3.5" />
+              PDF Converter Home
+            </Link>
+            <Link
+              href="/tools"
+              className="inline-flex items-center gap-1.5 rounded-full bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-700 transition-colors"
+            >
+              All 9 PDF Tools
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
         </div>
 
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -55,7 +77,7 @@ export default function BlogIndexPage() {
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <span className="rounded-full bg-gradient-to-r from-pink-50 to-purple-50 border border-pink-200 px-3 py-1 text-[11px] font-bold text-purple-700">
-                    {post.category}
+                    {idx < 5 ? `Featured · ${post.category}` : post.category}
                   </span>
                   <span className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-400">
                     <Clock className="w-3 h-3" />
@@ -90,7 +112,7 @@ export default function BlogIndexPage() {
               Ready to Convert Your PDFs Free?
             </h2>
             <p className="mt-1.5 text-sm sm:text-base text-pink-100">
-              All 8 PDFMaster converters run locally inside your browser—no uploads,
+              All PDFMaster converters run locally inside your browser—no uploads,
               no watermarks, and mobile-ready.
             </p>
           </div>

@@ -5,6 +5,7 @@ import { mergePdfFiles } from "./merge-pdf";
 import { convertPdfToJpg, type PdfToJpgOptions } from "./pdf-to-jpg";
 import { convertPdfToText, type PdfToTextOptions } from "./pdf-to-text";
 import { convertPdfToWord } from "./pdf-to-word";
+import { convertPdfToExcel } from "./pdf-to-excel";
 import { splitPdfFile, type SplitPdfOptions } from "./split-pdf";
 import type { ConversionResult, ProgressCallback } from "./types";
 import { convertWordToPdf } from "./word-to-pdf";
@@ -48,6 +49,8 @@ export async function runToolConversion(
       );
     case "pdf-to-text":
       return convertPdfToText(files[0], options.pdfToText, onProgress);
+    case "pdf-to-excel":
+      return convertPdfToExcel(files[0], onProgress);
   }
 }
 

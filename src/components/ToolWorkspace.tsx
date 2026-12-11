@@ -316,7 +316,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
           <span>100% Browser Private</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
-          {tool.name}
+          {tool.h1}
         </h1>
         <p className="mt-2.5 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto">
           {tool.tagline}
@@ -784,6 +784,13 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                     lists, and spacing are preserved automatically.
                   </p>
                 )}
+
+                {tool.slug === "pdf-to-excel" && (
+                  <p className="text-xs text-slate-600">
+                    Ready to extract tabular rows and numeric columns locally into a
+                    native Excel (.xlsx) workbook plus a bonus CSV export.
+                  </p>
+                )}
               </div>
             )}
 
@@ -856,7 +863,11 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 </div>
 
                 {/* Stats */}
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div
+                  className={`grid grid-cols-1 gap-3 ${
+                    result.stats.length >= 4 ? "sm:grid-cols-4" : "sm:grid-cols-3"
+                  }`}
+                >
                   {result.stats.map((st) => (
                     <div
                       key={st.label}
@@ -918,8 +929,8 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                   </button>
                 </div>
 
-                {/* Per-page output items (PDF to JPG / Split PDF) */}
-                {result.items && result.items.length > 1 && (
+                {/* Per-page output items (PDF to JPG / Split PDF / PDF to Excel CSV) */}
+                {result.items && result.items.length >= 1 && (
                   <div className="pt-3 border-t border-emerald-200/70">
                     <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">
                       Individual Generated Files ({result.items.length})

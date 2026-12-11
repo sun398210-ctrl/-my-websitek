@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Cpu, Lock, ShieldCheck, Zap } from "lucide-react";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About & Privacy — How PDFMaster Protects Your Files",
+export const metadata: Metadata = buildPageMetadata({
+  title: "About & Privacy — Browser-Based PDF Converter",
   description:
-    "Learn how PDFMaster converts PDF, Word, JPG, and Text files 100% locally in your browser with zero server uploads.",
-};
+    "Learn how PDFMaster converts PDF, Word, Excel, JPG, and Text files 100% locally in your browser with zero server uploads.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

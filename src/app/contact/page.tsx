@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { Mail, MessageSquare, ShieldCheck } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact PDFMaster — Support & Feedback",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Contact Support & Feedback",
   description:
     "Have a question about PDFMaster tools, Pro unlimited plans, or browser-only PDF privacy? Send our team a message.",
-};
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (

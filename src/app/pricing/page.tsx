@@ -2,12 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ShieldCheck } from "lucide-react";
 import { PricingCards } from "@/components/PricingCards";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Pricing — Free & Pro Plans ($5/month Unlimited)",
   description:
-    "Compare PDFMaster Free (2 files/day, no signup required) and Pro ($5/month unlimited conversions across all 8 browser PDF tools).",
-};
+    "Compare PDFMaster Free (2 files/day, no signup required) and Pro ($5/month unlimited conversions across all browser PDF tools).",
+  path: "/pricing",
+});
 
 export default function PricingPage() {
   return (

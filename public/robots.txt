@@ -1,3 +1,0 @@
-User-Agent: *
-Allow: /
-Sitemap: https://pdf-converter7.vercel.app/sitemap.xml

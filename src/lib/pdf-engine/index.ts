@@ -7,3 +7,4 @@ export * from "./jpg-to-pdf";
 export * from "./merge-pdf";
 export * from "./split-pdf";
 export * from "./compress-pdf";
+export * from "./pdf-to-excel";

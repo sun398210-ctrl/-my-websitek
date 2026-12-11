@@ -1,26 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FileCheck2, Scale, ShieldCheck } from "lucide-react";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Terms and Conditions — PDFMaster Usage Rules",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Terms and Conditions — Usage Rules",
   description:
     "Read PDFMaster Terms and Conditions covering free browser-based PDF tools, Pro plans, intellectual property, acceptable use, and service limitations.",
+  path: "/terms",
   keywords: [
     "PDFMaster terms and conditions",
     "PDFMaster terms of service",
     "PDF converter usage rules",
   ],
-  alternates: {
-    canonical: "/terms",
-  },
-  openGraph: {
-    title: "Terms and Conditions | PDFMaster",
-    description:
-      "Clear and transparent Terms and Conditions for using PDFMaster browser-based PDF tools.",
-    type: "website",
-  },
-};
+});
 
 export default function TermsPage() {
   return (

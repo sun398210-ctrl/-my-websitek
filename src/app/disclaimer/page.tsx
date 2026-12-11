@@ -1,26 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AlertTriangle, BookOpen, ShieldCheck } from "lucide-react";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Disclaimer — Accuracy, Privacy & External Links | PDFMaster",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Disclaimer — Accuracy, Privacy & External Links",
   description:
     "Read the official PDFMaster Disclaimer regarding local browser PDF conversions, educational blog guides, advertisements, and no-warranty terms.",
+  path: "/disclaimer",
   keywords: [
     "PDFMaster disclaimer",
-    "online pdf tool disclaimer",
-    "browser pdf converter notice",
+    "online PDF tool disclaimer",
+    "browser PDF converter notice",
   ],
-  alternates: {
-    canonical: "/disclaimer",
-  },
-  openGraph: {
-    title: "Disclaimer | PDFMaster",
-    description:
-      "Important legal disclaimer covering PDFMaster tools, tutorials, and external links.",
-    type: "website",
-  },
-};
+});
 
 export default function DisclaimerPage() {
   return (
