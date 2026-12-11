@@ -105,6 +105,18 @@ export function Navbar() {
 
         {/* Desktop Nav */}
         <nav ref={navRef} className="hidden lg:flex items-center gap-0.5">
+          <Link
+            href="/"
+            onClick={closeMenus}
+            className={`rounded-lg px-2.5 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
+              pathname === "/"
+                ? "bg-blue-50 text-blue-700"
+                : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+            }`}
+          >
+            Home
+          </Link>
+
           {/* Tools Dropdown */}
           <div className="relative">
             <button
@@ -227,51 +239,39 @@ export function Navbar() {
           </div>
 
           <Link
-            href="/faq"
-            onClick={closeMenus}
-            className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-              pathname === "/faq"
-                ? "bg-pink-50 text-purple-700"
-                : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-            }`}
-          >
-            FAQ
-          </Link>
-
-          <Link
-            href="/pricing"
-            onClick={closeMenus}
-            className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-              pathname === "/pricing"
-                ? "bg-blue-50 text-blue-700"
-                : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-            }`}
-          >
-            Pricing
-          </Link>
-
-          <Link
             href="/about"
             onClick={closeMenus}
-            className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+            className={`rounded-lg px-2.5 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
               pathname === "/about"
                 ? "bg-blue-50 text-blue-700"
                 : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
             }`}
           >
-            About
+            About Us
           </Link>
 
           <Link
             href="/contact"
             onClick={closeMenus}
-            className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+            className={`rounded-lg px-2.5 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
               pathname === "/contact"
                 ? "bg-blue-50 text-blue-700"
                 : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
             }`}
           >
-            Contact
+            Contact Us
+          </Link>
+
+          <Link
+            href="/privacy-policy"
+            onClick={closeMenus}
+            className={`rounded-lg px-2.5 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
+              pathname === "/privacy-policy" || pathname === "/privacy"
+                ? "bg-blue-50 text-blue-700"
+                : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+            }`}
+          >
+            Privacy Policy
           </Link>
 
           {/* More / Legal Dropdown */}
@@ -282,9 +282,11 @@ export function Navbar() {
                 setOpenMenu((prev) => (prev === "more" ? null : "more"))
               }
               aria-expanded={openMenu === "more"}
-              className={`inline-flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium transition-colors cursor-pointer ${
-                ["/privacy", "/terms", "/disclaimer", "/sitemap"].includes(pathname)
-                  ? "bg-pink-50 text-purple-700"
+              className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-2 text-sm font-medium whitespace-nowrap transition-colors cursor-pointer ${
+                ["/terms", "/disclaimer", "/sitemap", "/faq", "/pricing"].includes(
+                  pathname
+                )
+                  ? "bg-blue-50 text-blue-700"
                   : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
               }`}
             >
@@ -299,8 +301,10 @@ export function Navbar() {
             {openMenu === "more" && (
               <div className="absolute right-0 mt-2 w-56 rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
                 {[
-                  { href: "/privacy", label: "Privacy Policy" },
                   { href: "/terms", label: "Terms & Conditions" },
+                  { href: "/privacy-policy", label: "Privacy Policy" },
+                  { href: "/faq", label: "FAQ" },
+                  { href: "/pricing", label: "Pricing" },
                   { href: "/disclaimer", label: "Disclaimer" },
                   { href: "/sitemap", label: "HTML Sitemap" },
                   { href: "/tools", label: "All PDF Tools" },
@@ -310,7 +314,7 @@ export function Navbar() {
                     key={item.href}
                     href={item.href}
                     onClick={closeMenus}
-                    className="block rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-pink-50 hover:text-purple-700 transition-colors"
+                    className="block rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -413,7 +417,7 @@ export function Navbar() {
               { href: "/pricing", label: "Pricing" },
               { href: "/about", label: "About Us" },
               { href: "/contact", label: "Contact Us" },
-              { href: "/privacy", label: "Privacy Policy" },
+              { href: "/privacy-policy", label: "Privacy Policy" },
               { href: "/terms", label: "Terms & Conditions" },
               { href: "/disclaimer", label: "Disclaimer" },
               { href: "/sitemap", label: "HTML Sitemap" },

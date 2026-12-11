@@ -23,6 +23,14 @@ export function ContactForm() {
         <p className="text-sm text-slate-600 max-w-md mx-auto">
           Thank you, {name}. Our support team typically replies to{" "}
           <span className="font-semibold">{email}</span> within one business day.
+          You can also reach us directly at{" "}
+          <a
+            href="mailto:support@pdf-converter7.vercel.app"
+            className="font-semibold text-blue-600 hover:underline"
+          >
+            support@pdf-converter7.vercel.app
+          </a>
+          .
         </p>
         <button
           type="button"
@@ -47,43 +55,58 @@ export function ContactForm() {
     >
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label className="block text-sm font-medium text-slate-700 mb-1.5">
-            Your Name
+          <label
+            htmlFor="contact-name"
+            className="block text-sm font-medium text-slate-700 mb-1.5"
+          >
+            Name
           </label>
           <input
+            id="contact-name"
+            name="name"
             type="text"
             required
             value={name}
             onChange={(e) => setName(e.target.value)}
-            placeholder="Jordan Lee"
+            placeholder="Your full name"
             className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20"
           />
         </div>
         <div>
-          <label className="block text-sm font-medium text-slate-700 mb-1.5">
-            Email Address
+          <label
+            htmlFor="contact-email"
+            className="block text-sm font-medium text-slate-700 mb-1.5"
+          >
+            Email
           </label>
           <input
+            id="contact-email"
+            name="email"
             type="email"
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="jordan@example.com"
+            placeholder="you@example.com"
             className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20"
           />
         </div>
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-slate-700 mb-1.5">
+        <label
+          htmlFor="contact-message"
+          className="block text-sm font-medium text-slate-700 mb-1.5"
+        >
           Message
         </label>
         <textarea
+          id="contact-message"
+          name="message"
           required
           rows={5}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
-          placeholder="Tell us how we can help with your PDF conversion workflow..."
+          placeholder="Tell us how we can help..."
           className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20"
         />
       </div>

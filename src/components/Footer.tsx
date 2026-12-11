@@ -77,7 +77,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/privacy" className="text-slate-600 hover:text-blue-600 transition-colors">
+                <Link href="/privacy-policy" className="text-slate-600 hover:text-blue-600 transition-colors">
                   Privacy Policy
                 </Link>
               </li>
@@ -160,25 +160,25 @@ export function Footer() {
           <p>© 2026 PDFMaster. Built for fast, private PDF workflows.</p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link href="/about" className="hover:text-blue-600 transition-colors">
-              About
+              About Us
             </Link>
-            <Link href="/privacy" className="hover:text-blue-600 transition-colors">
-              Privacy
+            <Link href="/privacy-policy" className="hover:text-blue-600 transition-colors">
+              Privacy Policy
             </Link>
-            <Link href="/terms" className="hover:text-pink-600 transition-colors">
-              Terms
-            </Link>
-            <Link href="/disclaimer" className="hover:text-pink-600 transition-colors">
-              Disclaimer
-            </Link>
-            <Link href="/faq" className="hover:text-pink-600 transition-colors">
-              FAQ
-            </Link>
-            <Link href="/sitemap" className="hover:text-pink-600 transition-colors">
-              Sitemap
+            <Link href="/terms" className="hover:text-blue-600 transition-colors">
+              Terms &amp; Conditions
             </Link>
             <Link href="/contact" className="hover:text-blue-600 transition-colors">
-              Contact
+              Contact Us
+            </Link>
+            <Link href="/disclaimer" className="hover:text-blue-600 transition-colors">
+              Disclaimer
+            </Link>
+            <Link href="/faq" className="hover:text-blue-600 transition-colors">
+              FAQ
+            </Link>
+            <Link href="/sitemap" className="hover:text-blue-600 transition-colors">
+              Sitemap
             </Link>
           </div>
         </div>

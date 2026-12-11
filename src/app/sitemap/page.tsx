@@ -31,7 +31,7 @@ export default function HtmlSitemapPage() {
   const legalPages = [
     { href: "/about", label: "About Us", desc: "How PDFMaster processes files locally for privacy." },
     { href: "/contact", label: "Contact Us", desc: "Reach our support team with questions or feedback." },
-    { href: "/privacy", label: "Privacy Policy", desc: "Zero server uploads and browser localStorage details." },
+    { href: "/privacy-policy", label: "Privacy Policy", desc: "Zero server uploads, cookies, and browser localStorage details." },
     { href: "/terms", label: "Terms and Conditions", desc: "Website rules, acceptable use, and service terms." },
     { href: "/disclaimer", label: "Disclaimer", desc: "Educational guides, conversion backup, and ad notice." },
     { href: "/sitemap.xml", label: "XML Sitemap (Search Engines)", desc: "Machine-readable sitemap.xml for Google indexing." },

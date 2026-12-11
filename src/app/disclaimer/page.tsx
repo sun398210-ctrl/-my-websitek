@@ -91,7 +91,7 @@ export default function DisclaimerPage() {
           </div>
           <div className="flex flex-wrap gap-2.5 shrink-0">
             <Link
-              href="/privacy"
+              href="/privacy-policy"
               className="rounded-full bg-gradient-to-r from-pink-600 to-purple-600 px-5 py-2.5 text-xs font-bold text-white shadow-sm hover:opacity-95 transition-opacity"
             >
               Privacy Policy
