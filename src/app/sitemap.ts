@@ -84,12 +84,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.95,
   }));
 
-  const blogRoutes: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => ({
-    url: `${SITE_URL}/blog/${post.slug}`,
-    lastModified: post.updatedAt || lastMod,
-    changeFrequency: "monthly",
-    priority: 0.8,
-  }));
+  const blogRoutes: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => {
+    const isPillar = post.slug === "how-to-convert-pdf-to-word";
+    return {
+      url: `${SITE_URL}/blog/${post.slug}`,
+      lastModified: post.updatedAt || lastMod,
+      changeFrequency: isPillar ? "weekly" : "monthly",
+      priority: isPillar ? 0.9 : 0.8,
+    };
+  });
 
   return [...staticRoutes, ...toolRoutes, ...blogRoutes];
 }
