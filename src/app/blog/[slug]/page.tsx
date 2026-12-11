@@ -25,7 +25,9 @@ interface BlogPostPageProps {
 }
 
 export function generateStaticParams() {
-  return BLOG_POSTS.map((post) => ({ slug: post.slug }));
+  return BLOG_POSTS.filter(
+    (post) => post.slug !== "how-to-convert-pdf-to-word"
+  ).map((post) => ({ slug: post.slug }));
 }
 
 export async function generateMetadata({
