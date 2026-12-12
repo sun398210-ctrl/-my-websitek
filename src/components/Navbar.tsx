@@ -283,7 +283,7 @@ export function Navbar() {
               }
               aria-expanded={openMenu === "more"}
               className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-2 text-sm font-medium whitespace-nowrap transition-colors cursor-pointer ${
-                ["/terms", "/disclaimer", "/sitemap", "/faq", "/pricing"].includes(
+                ["/terms-and-conditions", "/terms", "/disclaimer", "/sitemap", "/faq", "/pricing"].includes(
                   pathname
                 )
                   ? "bg-blue-50 text-blue-700"
@@ -301,7 +301,7 @@ export function Navbar() {
             {openMenu === "more" && (
               <div className="absolute right-0 mt-2 w-56 rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
                 {[
-                  { href: "/terms", label: "Terms & Conditions" },
+                  { href: "/terms-and-conditions", label: "Terms & Conditions" },
                   { href: "/privacy-policy", label: "Privacy Policy" },
                   { href: "/faq", label: "FAQ" },
                   { href: "/pricing", label: "Pricing" },
@@ -418,7 +418,7 @@ export function Navbar() {
               { href: "/about", label: "About Us" },
               { href: "/contact", label: "Contact Us" },
               { href: "/privacy-policy", label: "Privacy Policy" },
-              { href: "/terms", label: "Terms & Conditions" },
+              { href: "/terms-and-conditions", label: "Terms & Conditions" },
               { href: "/disclaimer", label: "Disclaimer" },
               { href: "/sitemap", label: "HTML Sitemap" },
             ].map((item) => (

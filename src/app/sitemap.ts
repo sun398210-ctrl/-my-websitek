@@ -58,10 +58,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${SITE_URL}/terms`,
+      url: `${SITE_URL}/terms-and-conditions`,
       lastModified: lastMod,
       changeFrequency: "monthly",
-      priority: 0.6,
+      priority: 0.7,
     },
     {
       url: `${SITE_URL}/disclaimer`,

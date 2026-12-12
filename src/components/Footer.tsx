@@ -82,8 +82,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/terms" className="text-slate-600 hover:text-pink-600 transition-colors">
-                  Terms and Conditions
+                <Link href="/terms-and-conditions" className="text-slate-600 hover:text-blue-600 transition-colors">
+                  Terms &amp; Conditions
                 </Link>
               </li>
               <li>
@@ -165,7 +165,7 @@ export function Footer() {
             <Link href="/privacy-policy" className="hover:text-blue-600 transition-colors">
               Privacy Policy
             </Link>
-            <Link href="/terms" className="hover:text-blue-600 transition-colors">
+            <Link href="/terms-and-conditions" className="hover:text-blue-600 transition-colors">
               Terms &amp; Conditions
             </Link>
             <Link href="/contact" className="hover:text-blue-600 transition-colors">

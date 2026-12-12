@@ -414,13 +414,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Featured SEO Blog Guides */}
+      {/* Latest Blog Section */}
       <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
           <div>
             <h2 className="text-2xl font-bold tracking-tight text-slate-900 flex items-center gap-2">
               <BookOpen className="w-6 h-6 text-blue-600" />
-              Popular PDF Converter Guides
+              Latest Blog
             </h2>
             <p className="text-sm text-slate-600 mt-1">
               Step-by-step tutorials to convert, compress, and merge PDFs cleanly.
@@ -436,29 +436,35 @@ export default function HomePage() {
         </div>
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          {BLOG_POSTS.slice(0, 5).map((post) => (
-            <Link
-              key={post.slug}
-              href={`/blog/${post.slug}`}
-              className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-2xs hover:border-blue-300 hover:shadow-sm transition-all"
-            >
-              <div>
-                <span className="text-[10px] font-bold uppercase tracking-wider text-blue-600">
-                  {post.category}
+          {BLOG_POSTS.slice(0, 5).map((post) => {
+            const displayTitle =
+              post.slug === "how-to-convert-pdf-to-word"
+                ? "How to Convert PDF to Word"
+                : post.shortTitle;
+            return (
+              <Link
+                key={post.slug}
+                href={`/blog/${post.slug}`}
+                className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-2xs hover:border-blue-300 hover:shadow-sm transition-all"
+              >
+                <div>
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-blue-600">
+                    {post.category}
+                  </span>
+                  <h3 className="mt-2 text-sm font-bold text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
+                    {displayTitle}
+                  </h3>
+                  <p className="mt-1.5 text-xs text-slate-600 line-clamp-2">
+                    {post.excerpt}
+                  </p>
+                </div>
+                <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-blue-600">
+                  Read guide
+                  <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
                 </span>
-                <h3 className="mt-2 text-sm font-bold text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
-                  {post.shortTitle}
-                </h3>
-                <p className="mt-1.5 text-xs text-slate-600 line-clamp-2">
-                  {post.excerpt}
-                </p>
-              </div>
-              <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-blue-600">
-                Read guide
-                <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
-              </span>
-            </Link>
-          ))}
+              </Link>
+            );
+          })}
         </div>
       </section>
 

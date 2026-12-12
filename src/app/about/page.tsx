@@ -38,9 +38,28 @@ export default function AboutPage() {
           <Link href="/" className="font-semibold text-blue-600 hover:underline">
             pdf-converter7.vercel.app
           </Link>{" "}
-          is a free online tool to convert, merge, compress, and edit PDF files
-          without signup. Every tool works instantly in your browser with zero
-          watermarks and complete file privacy.
+          provides free PDF tools—including{" "}
+          <Link href="/pdf-to-word" className="font-semibold text-blue-600 hover:underline">
+            PDF to Word
+          </Link>
+          ,{" "}
+          <Link href="/merge-pdf" className="font-semibold text-blue-600 hover:underline">
+            Merge PDF
+          </Link>
+          ,{" "}
+          <Link href="/split-pdf" className="font-semibold text-blue-600 hover:underline">
+            Split PDF
+          </Link>
+          ,{" "}
+          <Link href="/compress-pdf" className="font-semibold text-blue-600 hover:underline">
+            Compress PDF
+          </Link>
+          , and{" "}
+          <Link href="/jpg-to-pdf" className="font-semibold text-blue-600 hover:underline">
+            JPG to PDF
+          </Link>
+          —all 100% browser-based with no file upload, no signup, and privacy-first
+          processing for students and professionals.
         </p>
 
         {/* Mission Card */}
@@ -133,10 +152,10 @@ export default function AboutPage() {
               </Link>
               ,{" "}
               <Link
-                href="/terms"
+                href="/terms-and-conditions"
                 className="font-semibold text-blue-600 hover:underline"
               >
-                Terms and Conditions
+                Terms &amp; Conditions
               </Link>
               , or{" "}
               <Link

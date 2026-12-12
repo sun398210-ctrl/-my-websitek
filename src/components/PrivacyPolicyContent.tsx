@@ -46,15 +46,15 @@ export function PrivacyPolicyContent() {
 
           <section className="space-y-2">
             <h2 className="text-lg font-bold text-slate-900">
-              2. Google AdSense, Google Analytics &amp; Cookies
+              2. Google Analytics &amp; Advertising Cookies
             </h2>
             <p>
-              To keep our online PDF converter tools completely free, we use{" "}
-              <strong>Google AdSense</strong> to display advertisements and{" "}
+              We do not track personal document activity. We use only basic{" "}
               <strong>Google Analytics</strong> (alongside Vercel Web Analytics)
-              to understand aggregate website traffic. These services may use
-              cookies, web beacons, or similar technologies to serve relevant ads
-              and measure performance.
+              for aggregate website traffic measurement, and{" "}
+              <strong>Google AdSense</strong> to keep our free PDF tools
+              supported. These services may use cookies or similar technologies
+              to understand basic traffic and serve relevant ads.
             </p>
             <ul className="list-disc pl-5 space-y-1.5 text-sm">
               <li>

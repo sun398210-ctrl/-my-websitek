@@ -824,6 +824,12 @@ export default function HowToConvertPdfToWordPostPage() {
                   Try Free Tool Now
                   <ArrowRight className="w-4 h-4" />
                 </Link>
+                <Link
+                  href="/"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/20 transition-colors"
+                >
+                  Home Page
+                </Link>
               </div>
             </div>
           </section>
