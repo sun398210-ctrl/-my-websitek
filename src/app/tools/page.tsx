@@ -78,8 +78,6 @@ export default async function ToolsDirectoryPage({ searchParams }: ToolsPageProp
       <ToolsCatalogSection
         initialQuery={initialQuery}
         initialCategory={initialCategory}
-        heading="Browse & Filter Tools"
-        subtitle="Filter across 6 categories or type any format, task, or workflow keyword."
       />
     </div>
   );

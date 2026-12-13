@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
 import { AppProvider } from "@/contexts/AppContext";
+import { I18nProvider } from "@/i18n/I18nProvider";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { AuthModal } from "@/components/AuthModal";
@@ -172,14 +173,16 @@ export default async function RootLayout({
           </Script>
         )}
 
-        <AppProvider>
-          <Navbar />
-          <main id="main-content" className="flex-1">
-            {children}
-          </main>
-          <Footer />
-          <AuthModal />
-        </AppProvider>
+        <I18nProvider>
+          <AppProvider>
+            <Navbar />
+            <main id="main-content" className="flex-1">
+              {children}
+            </main>
+            <Footer />
+            <AuthModal />
+          </AppProvider>
+        </I18nProvider>
         <Analytics />
       </body>
     </html>

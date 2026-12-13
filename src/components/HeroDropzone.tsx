@@ -10,10 +10,12 @@ import {
   Sparkles,
   Upload,
 } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { useApp } from "@/contexts/AppContext";
+import { useTranslatedToolLabel } from "@/i18n/useToolTranslation";
 import { formatBytes } from "@/lib/pdf-engine";
 import { fetchSampleAsFile, SAMPLE_FILES } from "@/lib/sample-files";
-import { getToolBySlug, type ToolSlug } from "@/lib/tools";
+import { getToolBySlug, type ToolDefinition, type ToolSlug } from "@/lib/tools";
 import { ToolIcon } from "./ToolIcon";
 
 function detectToolsForFiles(files: File[]): ToolSlug[] {
@@ -54,8 +56,43 @@ function detectToolsForFiles(files: File[]): ToolSlug[] {
   return ["pdf-to-word", "merge-pdf", "image-to-pdf"];
 }
 
+function DropzoneRecommendedButton({
+  tool,
+  onLaunch,
+}: {
+  tool: ToolDefinition;
+  onLaunch: (slug: ToolSlug) => void;
+}) {
+  const { name } = useTranslatedToolLabel(tool);
+  return (
+    <button
+      type="button"
+      onClick={() => onLaunch(tool.slug)}
+      className="flex items-center justify-between rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/70 p-3.5 text-left hover:border-blue-500 hover:bg-blue-50/60 dark:hover:bg-blue-950/50 transition-all cursor-pointer"
+    >
+      <div className="flex items-center gap-3 min-w-0">
+        <span
+          className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${tool.iconBg} ${tool.iconColor}`}
+        >
+          <ToolIcon slug={tool.slug} className="w-4 h-4" />
+        </span>
+        <div className="min-w-0">
+          <div className="text-sm font-bold text-slate-900 dark:text-white truncate">
+            {name}
+          </div>
+          <div className="text-[11px] text-slate-500 dark:text-slate-400 truncate">
+            {tool.fromLabel} → {tool.toLabel}
+          </div>
+        </div>
+      </div>
+      <ArrowRight className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0" />
+    </button>
+  );
+}
+
 export function HeroDropzone() {
   const router = useRouter();
+  const tDrop = useTranslations("dropzone");
   const inputRef = useRef<HTMLInputElement>(null);
   const { stageFilesForTool } = useApp();
 
@@ -71,7 +108,7 @@ export function HeroDropzone() {
 
     const invalid = files.find((f) => f.size === 0);
     if (invalid) {
-      setError(`"${invalid.name}" is empty (0 bytes). Please choose a valid document.`);
+      setError(`${invalid.name}: ${tDrop("emptyError")}`);
       return;
     }
     setDroppedFiles(files);
@@ -93,13 +130,14 @@ export function HeroDropzone() {
       stageFilesForTool([file], targetSlug);
       router.push(`/${targetSlug}`);
     } catch {
-      setError("Could not load sample file right now.");
+      setError(tDrop("sampleError"));
     } finally {
       setLoadingSample(null);
     }
   };
 
   const suggestions = detectToolsForFiles(droppedFiles);
+  const totalSize = formatBytes(droppedFiles.reduce((acc, f) => acc + f.size, 0));
 
   return (
     <div className="mx-auto max-w-3xl">
@@ -127,7 +165,7 @@ export function HeroDropzone() {
           accept=".pdf,.docx,.txt,.xlsx,.csv,.pptx,.jpg,.jpeg,.png,.webp,.gif,.bmp,.svg"
           onChange={(e) => handleFiles(e.target.files)}
           className="hidden"
-          aria-label="Upload files for PDF processing"
+          aria-label={tDrop("selectFiles")}
         />
 
         {droppedFiles.length === 0 ? (
@@ -138,15 +176,16 @@ export function HeroDropzone() {
 
             <div>
               <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
-                Drop any PDF, Office file, or Image here
+                {tDrop("title")}
               </h2>
               <p className="mt-1.5 text-sm text-slate-500 dark:text-slate-400">
-                Supports <strong className="text-slate-700 dark:text-slate-200">.pdf</strong>,{" "}
+                {tDrop("subtitlePrefix")}{" "}
+                <strong className="text-slate-700 dark:text-slate-200">.pdf</strong>,{" "}
                 <strong className="text-slate-700 dark:text-slate-200">.docx</strong>,{" "}
                 <strong className="text-slate-700 dark:text-slate-200">.xlsx</strong>,{" "}
                 <strong className="text-slate-700 dark:text-slate-200">.pptx</strong>,{" "}
                 <strong className="text-slate-700 dark:text-slate-200">.jpg</strong>,{" "}
-                <strong className="text-slate-700 dark:text-slate-200">.png</strong>, and{" "}
+                <strong className="text-slate-700 dark:text-slate-200">.png</strong>,{" "}
                 <strong className="text-slate-700 dark:text-slate-200">.webp</strong>
               </p>
             </div>
@@ -158,7 +197,7 @@ export function HeroDropzone() {
                 className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-7 py-3.5 text-sm font-bold text-white shadow-md hover:bg-blue-700 active:scale-[0.99] transition-all cursor-pointer"
               >
                 <Upload className="w-4 h-4" />
-                Select Files From Device
+                {tDrop("selectFiles")}
               </button>
               <button
                 type="button"
@@ -171,13 +210,13 @@ export function HeroDropzone() {
                 ) : (
                   <Sparkles className="w-4 h-4 text-blue-600 dark:text-blue-400" />
                 )}
-                Try Sample Business PDF
+                {tDrop("trySample")}
               </button>
             </div>
 
             <div className="flex items-center justify-center gap-2 text-xs text-slate-500 dark:text-slate-400">
-              <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-              Core workflows process locally inside your browser—zero automatic cloud storage
+              <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
+              {tDrop("privacyNotice")}
             </div>
           </div>
         ) : (
@@ -186,8 +225,7 @@ export function HeroDropzone() {
               <div className="flex items-center gap-2.5">
                 <FileCheck2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
                 <span className="text-sm font-bold text-slate-900 dark:text-white">
-                  {droppedFiles.length} file{droppedFiles.length > 1 ? "s" : ""} staged (
-                  {formatBytes(droppedFiles.reduce((acc, f) => acc + f.size, 0))})
+                  {tDrop("filesStaged", { count: droppedFiles.length, size: totalSize })}
                 </span>
               </div>
               <button
@@ -195,42 +233,24 @@ export function HeroDropzone() {
                 onClick={() => setDroppedFiles([])}
                 className="text-xs font-semibold text-slate-500 hover:text-slate-900 dark:hover:text-white underline cursor-pointer"
               >
-                Choose different files
+                {tDrop("chooseDifferent")}
               </button>
             </div>
 
             <div>
               <p className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">
-                Recommended PDF-Converter7 Tools for Your File{droppedFiles.length > 1 ? "s" : ""}:
+                {tDrop("recommendedForFile")}
               </p>
               <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                 {suggestions.map((slug) => {
                   const tool = getToolBySlug(slug);
                   if (!tool) return null;
                   return (
-                    <button
+                    <DropzoneRecommendedButton
                       key={slug}
-                      type="button"
-                      onClick={() => launchTool(slug)}
-                      className="flex items-center justify-between rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/70 p-3.5 text-left hover:border-blue-500 hover:bg-blue-50/60 dark:hover:bg-blue-950/50 transition-all cursor-pointer"
-                    >
-                      <div className="flex items-center gap-3 min-w-0">
-                        <span
-                          className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${tool.iconBg} ${tool.iconColor}`}
-                        >
-                          <ToolIcon slug={tool.slug} className="w-4 h-4" />
-                        </span>
-                        <div className="min-w-0">
-                          <div className="text-sm font-bold text-slate-900 dark:text-white truncate">
-                            {tool.name}
-                          </div>
-                          <div className="text-[11px] text-slate-500 dark:text-slate-400 truncate">
-                            {tool.fromLabel} → {tool.toLabel}
-                          </div>
-                        </div>
-                      </div>
-                      <ArrowRight className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0" />
-                    </button>
+                      tool={tool}
+                      onLaunch={launchTool}
+                    />
                   );
                 })}
               </div>

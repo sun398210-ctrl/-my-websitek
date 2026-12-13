@@ -21,7 +21,9 @@ import {
   Trash2,
   UploadCloud,
 } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { useAppContext } from "@/contexts/AppContext";
+import { useTranslatedTool } from "@/i18n/useToolTranslation";
 import { trackAnalyticsEvent } from "@/lib/analytics-client";
 import {
   formatBytes,
@@ -110,6 +112,8 @@ const TRANSLATE_LANGUAGES = [
 ];
 
 export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
+  const tWork = useTranslations("workspace");
+  const translatedTool = useTranslatedTool(tool);
   const inputRef = useRef<HTMLInputElement>(null);
   const {
     stagedFiles,
@@ -549,15 +553,15 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
           <span>•</span>
           <span>
             {tool.processingMode === "hybrid-ai"
-              ? "Local + Optional AI"
-              : "100% Browser Private"}
+              ? tWork("hybridAiBadge")
+              : tWork("browserPrivateBadge")}
           </span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-          {tool.h1}
+          {translatedTool.h1}
         </h1>
         <p className="mt-2.5 text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
-          {tool.tagline}
+          {translatedTool.tagline}
         </p>
       </div>
 
@@ -570,15 +574,15 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
               {plan === "pro" ? (
                 <span className="inline-flex items-center gap-1.5 font-semibold text-blue-700 dark:text-blue-300">
                   <Crown className="w-4 h-4" />
-                  Pro Plan Active — Unlimited tasks (up to 150 MB/file)
+                  {tWork("proActiveBar")}
                 </span>
               ) : (
                 <>
-                  Free Plan (No signup needed):{" "}
+                  {tWork("freeBarLead")}{" "}
                   <strong className="text-slate-900 dark:text-white">
-                    {remainingFree} of {dailyLimit}
+                    {remainingFree} {tWork("of")} {dailyLimit}
                   </strong>{" "}
-                  free tasks left today (up to 25 MB/file)
+                  {tWork("freeBarTail")}
                 </>
               )}
             </span>
@@ -588,14 +592,14 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                   href="/pricing"
                   className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
                 >
-                  Upgrade to Pro
+                  {tWork("upgradeToPro")}
                 </Link>
                 <button
                   type="button"
                   onClick={() => setAuthModalOpen(true)}
                   className="font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white cursor-pointer"
                 >
-                  Sign In
+                  {tWork("signIn")}
                 </button>
               </div>
             )}
@@ -613,7 +617,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             }
           }}
           className="hidden"
-          aria-label={`Upload files for ${tool.name}`}
+          aria-label={translatedTool.name}
         />
 
         {queue.length === 0 ? (
@@ -643,10 +647,10 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
               <UploadCloud className="w-8 h-8" />
             </div>
             <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-              Drag &amp; drop {tool.multiple ? "your files" : "your file"} here
+              {tool.multiple ? tWork("dropMultiple") : tWork("dropSingle")}
             </h2>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-              Accepted format: {tool.acceptLabel}
+              {tWork("acceptedFormat")} {translatedTool.acceptLabel}
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -656,7 +660,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-7 py-3.5 text-sm sm:text-base font-semibold text-white shadow-md shadow-blue-600/20 hover:bg-blue-700 transition-all cursor-pointer"
               >
                 <UploadCloud className="w-5 h-5" />
-                Select {tool.multiple ? "Files" : "File"}
+                {tool.multiple ? tWork("selectFiles") : tWork("selectFile")}
               </button>
 
               {hasSample && (
@@ -672,8 +676,8 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                     <Sparkles className="w-4 h-4" />
                   )}
                   {tool.slug === "merge-pdf" || tool.slug === "batch-compress-pdf"
-                    ? "Load 2 Sample PDFs"
-                    : "Load Sample File"}
+                    ? tWork("loadSampleTwo")
+                    : tWork("loadSampleOne")}
                 </button>
               )}
             </div>
@@ -690,7 +694,10 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             <div>
               <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <h2 className="text-sm font-bold text-slate-900 dark:text-white">
-                  Selected File{queue.length === 1 ? "" : "s"} ({queue.length})
+                  {queue.length === 1
+                    ? tWork("selectedFileHeading")
+                    : tWork("selectedFilesHeading")}{" "}
+                  ({queue.length})
                 </h2>
                 <div className="flex items-center gap-3">
                   {tool.multiple && (
@@ -700,7 +707,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                       className="inline-flex items-center gap-1 rounded-lg bg-blue-50 dark:bg-blue-950 px-3 py-1.5 text-xs font-semibold text-blue-700 dark:text-blue-300 hover:bg-blue-100 transition-colors cursor-pointer"
                     >
                       <Plus className="w-3.5 h-3.5" />
-                      Add More Files
+                      {tWork("addMoreFiles")}
                     </button>
                   )}
                   <button
@@ -708,7 +715,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                     onClick={handleReset}
                     className="text-xs font-semibold text-slate-500 hover:text-red-600 cursor-pointer"
                   >
-                    Clear All
+                    {tWork("clearAll")}
                   </button>
                 </div>
               </div>
@@ -826,7 +833,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 {(tool.slug === "pdf-to-jpg" || tool.slug === "pdf-to-png") && (
                   <div className="space-y-3">
                     <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                      Resolution &amp; Quality
+                      {tWork("dpiResolutionLabel")}
                     </label>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
                       {[
@@ -918,7 +925,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
-                        Page Size
+                        {tWork("pageSizeLabel")}
                       </label>
                       <div className="grid grid-cols-3 gap-2">
                         {(["a4", "letter", "fit"] as const).map((sz) => (
@@ -939,7 +946,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                     </div>
                     <div>
                       <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
-                        Margin
+                        {tWork("marginsLabel")}
                       </label>
                       <div className="grid grid-cols-3 gap-2">
                         {(["none", "small", "medium"] as const).map((m) => (
@@ -1044,28 +1051,33 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 )}
 
                 {(tool.slug === "compress-pdf" || tool.slug === "batch-compress-pdf") && (
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-                    {[
-                      { id: "recommended" as const, title: "Recommended", desc: "Balanced quality & size" },
-                      { id: "extreme" as const, title: "Maximum", desc: "Smallest output size" },
-                      { id: "lossless" as const, title: "Lossless", desc: "Zero image re-encoding" },
-                    ].map((lvl) => (
-                      <button
-                        key={lvl.id}
-                        type="button"
-                        onClick={() => setCompressLevel(lvl.id)}
-                        className={`rounded-xl border p-3 text-left cursor-pointer ${
-                          compressLevel === lvl.id
-                            ? "border-blue-600 bg-blue-50 dark:bg-blue-950/60 ring-1 ring-blue-600"
-                            : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
-                        }`}
-                      >
-                        <div className="text-sm font-semibold text-slate-900 dark:text-white">
-                          {lvl.title}
-                        </div>
-                        <div className="text-xs text-slate-500 dark:text-slate-400">{lvl.desc}</div>
-                      </button>
-                    ))}
+                  <div className="space-y-2.5">
+                    <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                      {tWork("compressionLevelLabel")}
+                    </label>
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                      {[
+                        { id: "recommended" as const, title: tWork("levelRecommended"), desc: "Balanced quality & size" },
+                        { id: "extreme" as const, title: tWork("levelMaximum"), desc: "Smallest output size" },
+                        { id: "lossless" as const, title: tWork("levelLossless"), desc: "Zero image re-encoding" },
+                      ].map((lvl) => (
+                        <button
+                          key={lvl.id}
+                          type="button"
+                          onClick={() => setCompressLevel(lvl.id)}
+                          className={`rounded-xl border p-3 text-left cursor-pointer ${
+                            compressLevel === lvl.id
+                              ? "border-blue-600 bg-blue-50 dark:bg-blue-950/60 ring-1 ring-blue-600"
+                              : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                          }`}
+                        >
+                          <div className="text-sm font-semibold text-slate-900 dark:text-white">
+                            {lvl.title}
+                          </div>
+                          <div className="text-xs text-slate-500 dark:text-slate-400">{lvl.desc}</div>
+                        </button>
+                      ))}
+                    </div>
                   </div>
                 )}
 
@@ -1082,25 +1094,30 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
 
                 {tool.slug === "split-pdf" && (
                   <div className="space-y-4">
-                    <div className="flex flex-wrap gap-2">
-                      {[
-                        { id: "extract" as const, label: "Select Specific Pages" },
-                        { id: "every-page" as const, label: "Burst Every Page (ZIP)" },
-                        { id: "chunks" as const, label: "Split Every N Pages" },
-                      ].map((m) => (
-                        <button
-                          key={m.id}
-                          type="button"
-                          onClick={() => setSplitMode(m.id)}
-                          className={`rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer ${
-                            splitMode === m.id
-                              ? "border-blue-600 bg-blue-600 text-white"
-                              : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200"
-                          }`}
-                        >
-                          {m.label}
-                        </button>
-                      ))}
+                    <div>
+                      <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
+                        {tWork("splitModeLabel")}
+                      </label>
+                      <div className="flex flex-wrap gap-2">
+                        {[
+                          { id: "extract" as const, label: tWork("splitExtract") },
+                          { id: "every-page" as const, label: tWork("splitBurst") },
+                          { id: "chunks" as const, label: tWork("splitChunks") },
+                        ].map((m) => (
+                          <button
+                            key={m.id}
+                            type="button"
+                            onClick={() => setSplitMode(m.id)}
+                            className={`rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer ${
+                              splitMode === m.id
+                                ? "border-blue-600 bg-blue-600 text-white"
+                                : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200"
+                            }`}
+                          >
+                            {m.label}
+                          </button>
+                        ))}
+                      </div>
                     </div>
 
                     {splitMode === "extract" && (
@@ -1495,7 +1512,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 <div className="flex items-center justify-between text-xs sm:text-sm font-semibold text-blue-900 dark:text-blue-200">
                   <span className="inline-flex items-center gap-2">
                     <Loader2 className="w-4 h-4 animate-spin text-blue-600" />
-                    {statusText || "Processing..."}
+                    {statusText || tWork("processing")}
                   </span>
                   <span>{progress}%</span>
                 </div>
@@ -1525,7 +1542,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                       }}
                       className="rounded-full bg-blue-600 px-4 py-1.5 text-xs font-semibold text-white hover:bg-blue-700 cursor-pointer"
                     >
-                      Enable Pro Demo ($5/mo Unlimited)
+                      {tWork("enableProDemo")}
                     </button>
                     <button
                       type="button"
@@ -1535,7 +1552,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                       }}
                       className="rounded-full border border-slate-300 bg-white px-4 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
                     >
-                      Reset Free Daily Counter
+                      {tWork("resetQuota")}
                     </button>
                   </div>
                 )}
@@ -1549,7 +1566,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                   <CheckCircle2 className="w-6 h-6 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
                     <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                      Ready to Download!
+                      {tWork("readyToDownload")}
                     </h3>
                     <p className="text-sm text-slate-600 dark:text-slate-300 mt-0.5">
                       {result.summary}
@@ -1584,7 +1601,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                     className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-7 py-3.5 text-sm sm:text-base font-semibold text-white shadow-md shadow-blue-600/20 hover:bg-blue-700 transition-colors cursor-pointer"
                   >
                     <Download className="w-5 h-5" />
-                    Download {result.primaryFilename}
+                    {tWork("downloadBtn", { filename: result.primaryFilename })}
                   </button>
 
                   {result.textPreview && (
@@ -1596,12 +1613,12 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                       {copiedText ? (
                         <>
                           <Check className="w-4 h-4 text-emerald-600" />
-                          Copied!
+                          {tWork("copied")}
                         </>
                       ) : (
                         <>
                           <Copy className="w-4 h-4" />
-                          Copy Text
+                          {tWork("copyText")}
                         </>
                       )}
                     </button>
@@ -1613,14 +1630,14 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                     className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 cursor-pointer"
                   >
                     <RotateCcw className="w-4 h-4" />
-                    Process Another
+                    {tWork("processAnother")}
                   </button>
                 </div>
 
                 {result.items && result.items.length >= 1 && (
                   <div className="pt-3 border-t border-emerald-200/70 dark:border-emerald-900">
                     <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">
-                      Generated Outputs ({result.items.length})
+                      {tWork("generatedOutputs", { count: result.items.length })}
                     </h4>
                     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
                       {result.items.map((item) => (
@@ -1650,7 +1667,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                             className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-blue-50 dark:bg-blue-950 py-1.5 text-xs font-semibold text-blue-700 dark:text-blue-300 hover:bg-blue-600 hover:text-white transition-colors cursor-pointer"
                           >
                             <Download className="w-3.5 h-3.5" />
-                            Download
+                            {tWork("downloadSingle")}
                           </button>
                         </div>
                       ))}
@@ -1661,7 +1678,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 {result.textPreview && (
                   <div className="pt-3 border-t border-emerald-200/70 dark:border-emerald-900">
                     <span className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
-                      Output Preview
+                      {tWork("outputPreview")}
                     </span>
                     <pre className="max-h-72 overflow-y-auto whitespace-pre-wrap rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-4 font-mono text-xs leading-relaxed text-slate-800 dark:text-slate-100">
                       {result.textPreview}
@@ -1683,7 +1700,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                     ) : (
                       <Sparkles className="w-5 h-5" />
                     )}
-                    {tool.name} Now
+                    {tWork("runAction", { name: translatedTool.name })}
                   </button>
                 </div>
               )
@@ -1699,13 +1716,13 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             ) : (
               <Lock className="w-4 h-4 text-emerald-600 shrink-0" />
             )}
-            {tool.privacyNote}
+            {translatedTool.privacyNote}
           </span>
           <Link
             href="/privacy-policy"
             className="font-semibold text-blue-600 dark:text-blue-400 hover:underline shrink-0"
           >
-            Privacy Details →
+            {tWork("privacyDetails")} →
           </Link>
         </div>
       </div>

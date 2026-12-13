@@ -3,12 +3,16 @@
 import React, { useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowRight, FileText, Loader2, Sparkles } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { useApp } from "@/contexts/AppContext";
+import { isTopTranslatedTool } from "@/i18n/useToolTranslation";
 import { fetchSampleAsFile, SAMPLE_FILES } from "@/lib/sample-files";
 import type { ToolSlug } from "@/lib/tools";
 
 export function SampleFilesSection() {
   const router = useRouter();
+  const tDrop = useTranslations("dropzone");
+  const tTools = useTranslations("tools");
   const { stageFilesForTool } = useApp();
   const [loadingKey, setLoadingKey] = useState<string | null>(null);
   const [error, setError] = useState("");
@@ -25,7 +29,7 @@ export function SampleFilesSection() {
       stageFilesForTool([file], toolSlug as ToolSlug);
       router.push(`/${toolSlug}`);
     } catch {
-      setError("Failed to stage sample file. Please retry.");
+      setError(tDrop("sampleError"));
     } finally {
       setLoadingKey(null);
     }
@@ -38,11 +42,11 @@ export function SampleFilesSection() {
           <div className="flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-blue-600 dark:text-blue-400" />
             <h2 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">
-              Test Real Conversions Immediately With Built-In Sample Documents
+              {tDrop("samplesTitle")}
             </h2>
           </div>
           <span className="text-xs text-slate-500 dark:text-slate-400">
-            No file handy? Pick any sample below to load it into a live tool.
+            {tDrop("samplesSubtitle")}
           </span>
         </div>
 
@@ -73,6 +77,9 @@ export function SampleFilesSection() {
                 {sample.recommendedTools.slice(0, 3).map((rec) => {
                   const key = `${sample.id}:${rec.slug}`;
                   const busy = loadingKey === key;
+                  const label = isTopTranslatedTool(rec.slug)
+                    ? tTools(`${rec.slug}.shortName`)
+                    : rec.label;
                   return (
                     <button
                       key={rec.slug}
@@ -85,7 +92,7 @@ export function SampleFilesSection() {
                         <Loader2 className="w-3 h-3 animate-spin" />
                       ) : (
                         <>
-                          {rec.label}
+                          {label}
                           <ArrowRight className="w-3 h-3" />
                         </>
                       )}

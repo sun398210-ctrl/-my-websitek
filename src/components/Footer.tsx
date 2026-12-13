@@ -1,11 +1,36 @@
+"use client";
+
 import React from "react";
 import Link from "next/link";
 import { FileText, Lock, ShieldCheck } from "lucide-react";
+import { useTranslations } from "next-intl";
+import { useTranslatedToolLabel } from "@/i18n/useToolTranslation";
 import { CORE_SEO_ARTICLES } from "@/lib/blog";
 import { SUPPORT_EMAIL } from "@/lib/seo";
-import { POPULAR_TOOL_SLUGS, TOOL_CATEGORIES, TOOLS } from "@/lib/tools";
+import {
+  POPULAR_TOOL_SLUGS,
+  TOOL_CATEGORIES,
+  TOOLS,
+  type ToolDefinition,
+} from "@/lib/tools";
+
+function FooterToolLink({ tool }: { tool: ToolDefinition }) {
+  const { name } = useTranslatedToolLabel(tool);
+  return (
+    <Link
+      href={`/${tool.slug}`}
+      className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+    >
+      {name}
+    </Link>
+  );
+}
 
 export function Footer() {
+  const tFooter = useTranslations("footer");
+  const tCat = useTranslations("categories");
+  const tNav = useTranslations("nav");
+
   const popularTools = TOOLS.filter((t) =>
     POPULAR_TOOL_SLUGS.slice(0, 9).includes(t.slug)
   );
@@ -26,22 +51,20 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-400 max-w-sm">
-              Privacy-first PDF conversion, editing, signing, OCR, and document
-              analysis running in your browser. Core tools execute locally in device
-              memory without uploading sensitive files to external storage.
+              {tFooter("tagline")}
             </p>
             <div className="flex flex-wrap gap-2 text-xs">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 px-3 py-1 font-semibold text-emerald-700 dark:text-emerald-300">
                 <Lock className="w-3.5 h-3.5" />
-                Client-Side RAM Processing
+                {tFooter("ramBadge")}
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 px-3 py-1 font-semibold text-blue-700 dark:text-blue-300">
                 <ShieldCheck className="w-3.5 h-3.5" />
-                HTTPS &amp; Security Headers
+                {tFooter("httpsBadge")}
               </span>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-500">
-              Support:{" "}
+              {tFooter("supportLabel")}{" "}
               <a
                 href={`mailto:${SUPPORT_EMAIL}`}
                 className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
@@ -54,17 +77,12 @@ export function Footer() {
           {/* Popular Tools */}
           <div>
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-4">
-              Popular PDF Tools
+              {tFooter("popularTitle")}
             </h3>
             <ul className="space-y-2.5 text-sm">
               {popularTools.map((tool) => (
                 <li key={tool.slug}>
-                  <Link
-                    href={`/${tool.slug}`}
-                    className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-                  >
-                    {tool.name}
-                  </Link>
+                  <FooterToolLink tool={tool} />
                 </li>
               ))}
             </ul>
@@ -73,7 +91,7 @@ export function Footer() {
           {/* Tool Categories */}
           <div>
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-4">
-              Tool Categories
+              {tFooter("categoriesTitle")}
             </h3>
             <ul className="space-y-2.5 text-sm">
               <li>
@@ -81,7 +99,7 @@ export function Footer() {
                   href="/tools"
                   className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
                 >
-                  All {TOOLS.length} PDF Tools
+                  {tFooter("allToolsLink", { count: TOOLS.length })}
                 </Link>
               </li>
               {TOOL_CATEGORIES.map((cat) => (
@@ -90,7 +108,7 @@ export function Footer() {
                     href={`/tools?category=${cat.id}`}
                     className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
                   >
-                    {cat.label}
+                    {tCat(cat.id)}
                   </Link>
                 </li>
               ))}
@@ -116,7 +134,7 @@ export function Footer() {
           {/* Educational Guides */}
           <div>
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-4">
-              Educational Guides
+              {tFooter("guidesTitle")}
             </h3>
             <ul className="space-y-2.5 text-sm">
               <li>
@@ -124,7 +142,7 @@ export function Footer() {
                   href="/blog"
                   className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
                 >
-                  Blog Hub (20+ Guides)
+                  {tFooter("blogHubLink")}
                 </Link>
               </li>
               {topGuides.map((post) => (
@@ -143,37 +161,37 @@ export function Footer() {
           {/* Company & Legal */}
           <div>
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-4">
-              Company &amp; Legal
+              {tFooter("companyTitle")}
             </h3>
             <ul className="space-y-2.5 text-sm">
               <li>
                 <Link href="/about" className="hover:text-blue-600 dark:hover:text-blue-400">
-                  About Us
+                  {tNav("about")}
                 </Link>
               </li>
               <li>
                 <Link href="/pricing" className="hover:text-blue-600 dark:hover:text-blue-400">
-                  Plans &amp; Pricing
+                  {tNav("pricing")}
                 </Link>
               </li>
               <li>
                 <Link href="/account" className="hover:text-blue-600 dark:hover:text-blue-400">
-                  User Dashboard
+                  {tNav("userDashboard")}
                 </Link>
               </li>
               <li>
                 <Link href="/contact" className="hover:text-blue-600 dark:hover:text-blue-400">
-                  Contact Us
+                  {tNav("contact")}
                 </Link>
               </li>
               <li>
                 <Link href="/faq" className="hover:text-blue-600 dark:hover:text-blue-400">
-                  FAQ
+                  {tNav("faq")}
                 </Link>
               </li>
               <li>
                 <Link href="/privacy-policy" className="hover:text-blue-600 dark:hover:text-blue-400">
-                  Privacy Policy
+                  {tNav("privacyPolicy")}
                 </Link>
               </li>
               <li>
@@ -181,27 +199,27 @@ export function Footer() {
                   href="/terms-and-conditions"
                   className="hover:text-blue-600 dark:hover:text-blue-400"
                 >
-                  Terms of Service
+                  {tNav("termsOfService")}
                 </Link>
               </li>
               <li>
                 <Link href="/cookie-policy" className="hover:text-blue-600 dark:hover:text-blue-400">
-                  Cookie Policy
+                  {tNav("cookiePolicy")}
                 </Link>
               </li>
               <li>
                 <Link href="/data-deletion" className="hover:text-blue-600 dark:hover:text-blue-400">
-                  Data Deletion
+                  {tNav("dataDeletion")}
                 </Link>
               </li>
               <li>
                 <Link href="/disclaimer" className="hover:text-blue-600 dark:hover:text-blue-400">
-                  Disclaimer
+                  {tNav("disclaimer")}
                 </Link>
               </li>
               <li>
                 <Link href="/sitemap" className="hover:text-blue-600 dark:hover:text-blue-400">
-                  HTML Sitemap
+                  {tNav("htmlSitemap")}
                 </Link>
               </li>
             </ul>
@@ -210,27 +228,26 @@ export function Footer() {
 
         <div className="mt-12 border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>
-            © {new Date().getFullYear()} PDF-Converter7. All rights reserved. Built with
-            privacy-first document engineering.
+            © {new Date().getFullYear()} PDF-Converter7. {tFooter("copyright")}
           </p>
           <div className="flex flex-wrap items-center gap-5">
             <Link href="/privacy-policy" className="hover:text-slate-900 dark:hover:text-white">
-              Privacy
+              {tNav("privacyPolicy")}
             </Link>
             <Link
               href="/terms-and-conditions"
               className="hover:text-slate-900 dark:hover:text-white"
             >
-              Terms
+              {tNav("termsOfService")}
             </Link>
             <Link href="/cookie-policy" className="hover:text-slate-900 dark:hover:text-white">
-              Cookies
+              {tNav("cookiePolicy")}
             </Link>
             <Link href="/data-deletion" className="hover:text-slate-900 dark:hover:text-white">
-              Data Deletion
+              {tNav("dataDeletion")}
             </Link>
             <Link href="/admin" className="hover:text-slate-900 dark:hover:text-white">
-              Admin
+              {tNav("admin")}
             </Link>
           </div>
         </div>
