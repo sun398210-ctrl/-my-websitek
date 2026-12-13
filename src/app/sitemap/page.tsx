@@ -1,193 +1,184 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen, FileText, Globe, Layers, ShieldCheck } from "lucide-react";
-import { BLOG_POSTS } from "@/lib/blog";
-import { buildPageMetadata } from "@/lib/seo";
-import { TOOLS } from "@/lib/tools";
+import { BookOpen, ChevronRight, FileText, Globe, Home } from "lucide-react";
+import { readStore } from "@/lib/db/store";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
+import { getToolsByCategory, TOOL_CATEGORIES, TOOLS } from "@/lib/tools";
+
+export const revalidate = 60;
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "HTML Sitemap — All Pages, PDF Tools & Blog Guides",
+  title: "HTML Sitemap — All Tools, Guides & Support Pages",
   description:
-    "Explore the complete PDFMaster sitemap with direct links to all free PDF converters, step-by-step blog tutorials, FAQ, legal, and support pages.",
+    "Explore the complete PDF-Converter7 HTML sitemap: 44 working browser PDF tools across 6 categories, educational blog tutorials, privacy/legal disclosures, and account tools.",
   path: "/sitemap",
-  keywords: [
-    "PDFMaster sitemap",
-    "all PDFMaster pages",
-    "PDF tools directory",
-    "PDF guides list",
-  ],
+  keywords: ["PDF-Converter7 sitemap", "all PDF tools list", "PDF blog sitemap"],
 });
 
-export default function HtmlSitemapPage() {
+export default async function HtmlSitemapPage() {
+  const store = await readStore();
+  const nowIso = new Date().toISOString().slice(0, 10);
+  const visiblePosts = store.posts.filter(
+    (p) =>
+      p.status === "published" ||
+      (p.status === "scheduled" && p.scheduledFor && p.scheduledFor <= nowIso)
+  );
+
+  const breadcrumb = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "HTML Sitemap", path: "/sitemap" },
+  ]);
+
   const corePages = [
-    { href: "/", label: "Home — PDFMaster Free PDF Converter", desc: "Drag-and-drop workspace and quick PDF tools." },
-    { href: "/tools", label: "All PDF Tools List", desc: "Browse all 8 browser-based PDF converters." },
-    { href: "/blog", label: "PDFMaster Blog — All Guides", desc: "11 step-by-step tutorials for everyday PDF tasks." },
-    { href: "/faq", label: "Frequently Asked Questions (FAQ)", desc: "Answers on privacy, quality, mobile, and pricing." },
-    { href: "/pricing", label: "Pricing — Free & Pro Plans", desc: "Compare Free (2 files/day) and Pro ($5/month)." },
-    { href: "/login", label: "Login — Account Access", desc: "Optional sign-in for Pro Demo and session status." },
+    { href: "/", label: "Home — PDF-Converter7 Workspace" },
+    { href: "/tools", label: `All ${TOOLS.length} PDF Tools Directory` },
+    { href: "/blog", label: `Educational Blog (${visiblePosts.length} Articles)` },
+    { href: "/pricing", label: "Plans & Pricing" },
+    { href: "/account", label: "User Account Dashboard" },
+    { href: "/about", label: "About Us" },
+    { href: "/contact", label: "Contact Support" },
+    { href: "/faq", label: "Frequently Asked Questions" },
+    { href: "/privacy-policy", label: "Privacy Policy" },
+    { href: "/terms-and-conditions", label: "Terms of Service" },
+    { href: "/cookie-policy", label: "Cookie Policy" },
+    { href: "/data-deletion", label: "Data Deletion & Retention" },
+    { href: "/disclaimer", label: "Disclaimer" },
+    { href: "/sitemap.xml", label: "XML Sitemap Feed" },
   ];
-
-  const legalPages = [
-    { href: "/about", label: "About Us", desc: "How PDFMaster processes files locally for privacy." },
-    { href: "/contact", label: "Contact Us", desc: "Reach our support team with questions or feedback." },
-    { href: "/privacy-policy", label: "Privacy Policy", desc: "Zero server uploads, cookies, and browser localStorage details." },
-    { href: "/terms-and-conditions", label: "Terms & Conditions", desc: "Website rules, acceptable use, and service terms." },
-    { href: "/disclaimer", label: "Disclaimer", desc: "Educational guides, conversion backup, and ad notice." },
-    { href: "/sitemap.xml", label: "XML Sitemap (Search Engines)", desc: "Machine-readable sitemap.xml for Google indexing." },
-  ];
-
-  const totalPages =
-    corePages.length + legalPages.length + TOOLS.length + BLOG_POSTS.length;
 
   return (
-    <div className="bg-gradient-to-b from-purple-50/60 via-pink-50/40 to-white">
-      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
-        <div className="max-w-2xl">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-pink-200 bg-white/90 px-3.5 py-1 text-xs font-semibold text-purple-700 shadow-2xs">
-            <Globe className="w-3.5 h-3.5 text-pink-600" />
-            HTML Sitemap · {totalPages} Indexed Pages
-          </span>
-          <h1 className="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
-            PDFMaster{" "}
-            <span className="bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
-              Sitemap
+    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 py-12 px-4 sm:px-6 lg:px-8">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+      />
+
+      <div className="mx-auto max-w-6xl space-y-8">
+        <div>
+          <nav
+            aria-label="Breadcrumb"
+            className="mb-4 flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400"
+          >
+            <Link href="/" className="inline-flex items-center gap-1 hover:text-blue-600">
+              <Home className="w-3.5 h-3.5" />
+              Home
+            </Link>
+            <ChevronRight className="w-3.5 h-3.5" />
+            <span className="font-semibold text-slate-800 dark:text-slate-200">
+              HTML Sitemap
             </span>
+          </nav>
+
+          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+            PDF-Converter7 Complete Sitemap
           </h1>
-          <p className="mt-3 text-base text-slate-600 leading-relaxed">
-            Quickly jump to every page on PDFMaster—including our core workspace,
-            all {TOOLS.length} PDF tools, legal &amp; support pages, and all{" "}
-            {BLOG_POSTS.length} step-by-step blog guides.
+          <p className="mt-2 text-base text-slate-600 dark:text-slate-400 max-w-2xl">
+            Navigate directly to every working PDF tool, educational guide, legal
+            disclosure, and dashboard page across PDF-Converter7.
           </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-2">
-          {/* Core Pages */}
-          <section className="rounded-3xl border border-pink-100 bg-white p-6 sm:p-7 shadow-xs">
-            <div className="flex items-center gap-2.5 mb-5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-pink-500 to-purple-600 text-white">
-                <Layers className="w-4 h-4" />
-              </div>
-              <h2 className="text-lg font-bold text-slate-900">Main &amp; Navigation Pages</h2>
-            </div>
-            <ul className="space-y-3">
-              {corePages.map((item) => (
-                <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    className="group flex items-start justify-between gap-3 rounded-xl border border-slate-100 bg-pink-50/30 p-3.5 hover:border-pink-300 hover:bg-pink-50/70 transition-all"
-                  >
-                    <div>
-                      <div className="text-sm font-bold text-slate-900 group-hover:text-purple-700">
-                        {item.label}
-                      </div>
-                      <div className="text-xs text-slate-500 mt-0.5">{item.desc}</div>
-                    </div>
-                    <ArrowRight className="w-4 h-4 text-pink-500 shrink-0 mt-0.5 group-hover:translate-x-0.5 transition-transform" />
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-
-          {/* Company & Legal */}
-          <section className="rounded-3xl border border-purple-100 bg-white p-6 sm:p-7 shadow-xs">
-            <div className="flex items-center gap-2.5 mb-5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-purple-600 to-pink-500 text-white">
-                <ShieldCheck className="w-4 h-4" />
-              </div>
-              <h2 className="text-lg font-bold text-slate-900">Company, Support &amp; Legal</h2>
-            </div>
-            <ul className="space-y-3">
-              {legalPages.map((item) => (
-                <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    className="group flex items-start justify-between gap-3 rounded-xl border border-slate-100 bg-purple-50/30 p-3.5 hover:border-purple-300 hover:bg-purple-50/70 transition-all"
-                  >
-                    <div>
-                      <div className="text-sm font-bold text-slate-900 group-hover:text-pink-700">
-                        {item.label}
-                      </div>
-                      <div className="text-xs text-slate-500 mt-0.5">{item.desc}</div>
-                    </div>
-                    <ArrowRight className="w-4 h-4 text-purple-500 shrink-0 mt-0.5 group-hover:translate-x-0.5 transition-transform" />
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        </div>
-
-        {/* All 8 PDF Tools */}
-        <section className="mt-8 rounded-3xl border border-pink-100 bg-white p-6 sm:p-7 shadow-xs">
-          <div className="flex items-center justify-between gap-2 mb-5">
-            <div className="flex items-center gap-2.5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-pink-500 to-purple-600 text-white">
-                <FileText className="w-4 h-4" />
-              </div>
-              <h2 className="text-lg font-bold text-slate-900">
-                All {TOOLS.length} Free PDF Converter Tools
-              </h2>
-            </div>
-            <Link
-              href="/tools"
-              className="text-xs font-semibold text-purple-700 hover:underline"
-            >
-              Open Tools Directory →
-            </Link>
+        {/* Core & Legal Pages */}
+        <section className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xs">
+          <div className="flex items-center gap-2.5 mb-5">
+            <Globe className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+            <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+              Core Platform &amp; Legal Pages
+            </h2>
           </div>
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {TOOLS.map((tool) => (
+          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+            {corePages.map((item) => (
               <Link
-                key={tool.slug}
-                href={`/${tool.slug}`}
-                className="rounded-2xl border border-purple-100 bg-gradient-to-br from-pink-50/40 to-purple-50/40 p-4 hover:border-pink-400 hover:shadow-sm transition-all"
+                key={item.href}
+                href={item.href}
+                className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 px-4 py-3 text-sm font-semibold text-slate-800 dark:text-slate-200 hover:border-blue-400 hover:text-blue-600 transition-colors"
               >
-                <div className="text-sm font-bold text-slate-900">{tool.name}</div>
-                <div className="text-[11px] font-semibold text-purple-700 mt-0.5">
-                  {tool.fromLabel} → {tool.toLabel}
-                </div>
-                <p className="text-xs text-slate-600 mt-1.5 line-clamp-2">
-                  {tool.tagline}
-                </p>
+                {item.label}
               </Link>
             ))}
           </div>
         </section>
 
-        {/* All 11 Blog Guides */}
-        <section className="mt-8 rounded-3xl border border-purple-100 bg-white p-6 sm:p-7 shadow-xs">
+        {/* All 44 PDF Tools Grouped by Category */}
+        <section className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xs space-y-6">
+          <div className="flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2.5">
+              <FileText className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                All {TOOLS.length} Free PDF Tools by Category
+              </h2>
+            </div>
+            <Link
+              href="/tools"
+              className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Open Interactive Search →
+            </Link>
+          </div>
+
+          <div className="space-y-6">
+            {TOOL_CATEGORIES.map((cat) => {
+              const items = getToolsByCategory(cat.id);
+              return (
+                <div key={cat.id}>
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">
+                    {cat.label} ({items.length})
+                  </h3>
+                  <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+                    {items.map((tool) => (
+                      <Link
+                        key={tool.slug}
+                        href={`/${tool.slug}`}
+                        className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-3.5 hover:border-blue-400 transition-colors"
+                      >
+                        <div className="text-sm font-bold text-slate-900 dark:text-white">
+                          {tool.name}
+                        </div>
+                        <div className="text-[11px] font-semibold text-blue-600 dark:text-blue-400 mt-0.5">
+                          {tool.fromLabel} → {tool.toLabel}
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* All Blog Guides */}
+        <section className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xs">
           <div className="flex items-center justify-between gap-2 mb-5">
             <div className="flex items-center gap-2.5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-purple-600 to-pink-500 text-white">
-                <BookOpen className="w-4 h-4" />
-              </div>
-              <h2 className="text-lg font-bold text-slate-900">
-                All {BLOG_POSTS.length} PDF Tutorials &amp; Blog Posts
+              <BookOpen className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                Educational PDF Guides ({visiblePosts.length})
               </h2>
             </div>
             <Link
               href="/blog"
-              className="text-xs font-semibold text-pink-600 hover:underline"
+              className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline"
             >
-              View Blog Hub →
+              Open Blog Hub →
             </Link>
           </div>
+
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {BLOG_POSTS.map((post, idx) => (
+            {visiblePosts.map((post, idx) => (
               <Link
                 key={post.slug}
                 href={`/blog/${post.slug}`}
-                className="group rounded-2xl border border-pink-100 bg-pink-50/25 p-4 hover:border-purple-300 hover:bg-purple-50/40 transition-all"
+                className="group rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4 hover:border-blue-400 transition-colors"
               >
-                <span className="text-[10px] font-bold uppercase tracking-wider text-pink-600">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">
                   Guide #{idx + 1} · {post.category}
                 </span>
-                <div className="mt-1 text-sm font-bold text-slate-900 group-hover:text-purple-700">
-                  {post.shortTitle}
+                <div className="mt-1 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600">
+                  {post.shortTitle || post.title}
                 </div>
-                <p className="mt-1 text-xs text-slate-600 line-clamp-2">{post.excerpt}</p>
+                <p className="mt-1 text-xs text-slate-500 dark:text-slate-400 line-clamp-2">
+                  {post.excerpt}
+                </p>
               </Link>
             ))}
           </div>

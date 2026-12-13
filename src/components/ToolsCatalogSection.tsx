@@ -1,0 +1,201 @@
+"use client";
+
+import React, { useMemo, useState } from "react";
+import Link from "next/link";
+import { ArrowRight, Lock, Search, Sparkles, X } from "lucide-react";
+import {
+  searchTools,
+  TOOL_CATEGORIES,
+  TOOLS,
+  type ToolCategoryId,
+} from "@/lib/tools";
+import { ToolIcon } from "./ToolIcon";
+
+interface ToolsCatalogSectionProps {
+  initialQuery?: string;
+  initialCategory?: ToolCategoryId | "all";
+  heading?: string;
+  subtitle?: string;
+  id?: string;
+}
+
+export function ToolsCatalogSection({
+  initialQuery = "",
+  initialCategory = "all",
+  heading = "All 44 Free PDF Tools",
+  subtitle = "Search by format, workflow, or task—or filter across Conversion, Organization, Optimization, Editing, Security, and AI tools.",
+  id = "all-tools",
+}: ToolsCatalogSectionProps) {
+  const [query, setQuery] = useState(initialQuery);
+  const [selectedCategory, setSelectedCategory] = useState<ToolCategoryId | "all">(
+    initialCategory
+  );
+
+  const filteredTools = useMemo(() => {
+    const byQuery = query.trim() ? searchTools(query) : TOOLS;
+    if (selectedCategory === "all") return byQuery;
+    return byQuery.filter((t) => t.category === selectedCategory);
+  }, [query, selectedCategory]);
+
+  return (
+    <section
+      id={id}
+      className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 scroll-mt-20"
+    >
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+            {heading}
+          </h2>
+          <p className="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-2xl">
+            {subtitle}
+          </p>
+        </div>
+
+        {/* Search Box */}
+        <div className="relative w-full lg:w-96">
+          <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Search tools: PDF to Word, OCR, Merge, Compress..."
+            aria-label="Search all PDF tools"
+            className="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 pl-10 pr-9 py-3 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 shadow-xs focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+          />
+          {query && (
+            <button
+              type="button"
+              onClick={() => setQuery("")}
+              aria-label="Clear search"
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 cursor-pointer"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          )}
+        </div>
+      </div>
+
+      {/* Category Filter Tabs */}
+      <div
+        role="tablist"
+        aria-label="Filter PDF tools by category"
+        className="flex flex-wrap gap-2 mb-8"
+      >
+        <button
+          type="button"
+          role="tab"
+          aria-selected={selectedCategory === "all"}
+          onClick={() => setSelectedCategory("all")}
+          className={`rounded-full px-4 py-2 text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+            selectedCategory === "all"
+              ? "bg-slate-900 dark:bg-blue-600 text-white shadow-sm"
+              : "border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+          }`}
+        >
+          All Tools ({TOOLS.length})
+        </button>
+
+        {TOOL_CATEGORIES.map((cat) => {
+          const count = TOOLS.filter((t) => t.category === cat.id).length;
+          const active = selectedCategory === cat.id;
+          return (
+            <button
+              key={cat.id}
+              type="button"
+              role="tab"
+              aria-selected={active}
+              onClick={() => setSelectedCategory(cat.id)}
+              className={`rounded-full px-4 py-2 text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+                active
+                  ? "bg-blue-600 text-white shadow-sm"
+                  : "border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+              }`}
+            >
+              {cat.label} ({count})
+            </button>
+          );
+        })}
+      </div>
+
+      {/* Filtered Grid */}
+      {filteredTools.length === 0 ? (
+        <div className="rounded-3xl border border-dashed border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 p-10 text-center">
+          <p className="text-base font-bold text-slate-800 dark:text-slate-200">
+            No PDF tools matched &ldquo;{query}&rdquo;
+          </p>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+            Try searching terms like Word, Excel, JPG, PNG, Split, Sign, Redact, OCR, or
+            Translate.
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              setQuery("");
+              setSelectedCategory("all");
+            }}
+            className="mt-4 rounded-full bg-blue-600 px-5 py-2 text-xs font-bold text-white hover:bg-blue-700 cursor-pointer"
+          >
+            Reset Filters
+          </button>
+        </div>
+      ) : (
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {filteredTools.map((tool) => (
+            <Link
+              key={tool.slug}
+              href={`/${tool.slug}`}
+              className="group relative flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-2xs hover:border-blue-400 dark:hover:border-blue-500 hover:shadow-lg hover:-translate-y-0.5 transition-all"
+            >
+              <div>
+                <div className="flex items-start justify-between gap-2 mb-3.5">
+                  <div
+                    className={`flex h-11 w-11 items-center justify-center rounded-xl ${tool.iconBg} ${tool.iconColor} group-hover:scale-105 transition-transform`}
+                  >
+                    <ToolIcon slug={tool.slug} className="w-5 h-5" />
+                  </div>
+                  <div className="flex items-center gap-1.5">
+                    {tool.processingMode === "hybrid-ai" ? (
+                      <span
+                        title="Local mode offline + optional AI endpoint"
+                        className="inline-flex items-center gap-1 rounded-full bg-cyan-50 dark:bg-cyan-950/60 px-2 py-0.5 text-[10px] font-bold text-cyan-700 dark:text-cyan-300"
+                      >
+                        <Sparkles className="w-2.5 h-2.5" />
+                        Hybrid AI
+                      </span>
+                    ) : (
+                      <span
+                        title="Runs 100% locally in browser memory"
+                        className="inline-flex items-center gap-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 text-[10px] font-bold text-emerald-700 dark:text-emerald-300"
+                      >
+                        <Lock className="w-2.5 h-2.5" />
+                        Local
+                      </span>
+                    )}
+                  </div>
+                </div>
+
+                <h3 className="text-base font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                  {tool.name}
+                </h3>
+                <p className="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400 line-clamp-2">
+                  {tool.tagline}
+                </p>
+              </div>
+
+              <div className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold">
+                <span className="text-slate-500 dark:text-slate-400">
+                  {tool.fromLabel} → {tool.toLabel}
+                </span>
+                <span className="inline-flex items-center gap-1 text-blue-600 dark:text-blue-400">
+                  Open
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                </span>
+              </div>
+            </Link>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}

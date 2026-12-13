@@ -95,7 +95,45 @@ function extractInlineRuns(
   return runs;
 }
 
+function decodeHtmlEntities(s: string): string {
+  return s
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&nbsp;/g, " ");
+}
+
 function parseHtmlToBlocks(html: string): DocBlock[] {
+  if (typeof DOMParser === "undefined") {
+    const blocks: DocBlock[] = [];
+    const blockRegex = /<(h1|h2|h3|h4|h5|h6|p|li|blockquote)\b[^>]*>([\s\S]*?)<\/\1>/gi;
+    let match: RegExpExecArray | null;
+    while ((match = blockRegex.exec(html)) !== null) {
+      const tag = match[1].toLowerCase();
+      const text = decodeHtmlEntities(match[2].replace(/<[^>]+>/g, " "))
+        .replace(/\s+/g, " ")
+        .trim();
+      if (!text) continue;
+      const kind: DocBlock["kind"] =
+        tag === "h1"
+          ? "h1"
+          : tag === "h2"
+          ? "h2"
+          : tag.startsWith("h")
+          ? "h3"
+          : tag === "li"
+          ? "li"
+          : "p";
+      blocks.push({
+        kind,
+        runs: [{ text: kind === "li" ? `* ${text}` : text, bold: kind !== "p", italic: false }],
+      });
+    }
+    return blocks;
+  }
+
   const parser = new DOMParser();
   const doc = parser.parseFromString(html, "text/html");
   const blocks: DocBlock[] = [];
@@ -168,6 +206,9 @@ export async function convertWordToPdf(
   file: File,
   onProgress?: ProgressCallback
 ): Promise<ConversionResult> {
+  if (!file || file.size === 0) {
+    throw new Error("The selected Word or text file is empty.");
+  }
   onProgress?.(12, "Reading Word document...");
   const ext = file.name.toLowerCase().split(".").pop() ?? "";
   const arrayBuffer = await file.arrayBuffer();
@@ -194,8 +235,12 @@ export async function convertWordToPdf(
     onProgress?.(32, "Parsing .docx styles and paragraphs...");
     const mammothModule = await import("mammoth");
     const mammoth = mammothModule.default ?? mammothModule;
-    const htmlRes = await mammoth.convertToHtml({ arrayBuffer });
-    const textRes = await mammoth.extractRawText({ arrayBuffer });
+    const mammothInput =
+      typeof window === "undefined"
+        ? { buffer: Buffer.from(arrayBuffer) }
+        : { arrayBuffer };
+    const htmlRes = await mammoth.convertToHtml(mammothInput);
+    const textRes = await mammoth.extractRawText(mammothInput);
     plainPreview = textRes.value;
     blocks = parseHtmlToBlocks(htmlRes.value);
   }
@@ -214,8 +259,8 @@ export async function convertWordToPdf(
 
   const pdfDoc = await PDFDocument.create();
   pdfDoc.setTitle(stripExtension(file.name));
-  pdfDoc.setCreator("PDFMaster");
-  pdfDoc.setProducer("PDFMaster Browser Converter");
+  pdfDoc.setCreator("PDF-Converter7");
+  pdfDoc.setProducer("PDF-Converter7 Browser Converter");
 
   const fontRegular = await pdfDoc.embedFont(StandardFonts.Helvetica);
   const fontBold = await pdfDoc.embedFont(StandardFonts.HelveticaBold);

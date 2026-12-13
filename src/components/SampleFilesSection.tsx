@@ -2,99 +2,75 @@
 
 import React, { useState } from "react";
 import { useRouter } from "next/navigation";
-import {
-  ArrowUpRight,
-  Download,
-  FileCheck2,
-  Loader2,
-  Sparkles,
-} from "lucide-react";
-import { useAppContext } from "@/contexts/AppContext";
-import {
-  fetchSampleAsFile,
-  SAMPLE_FILES,
-  type SampleFileItem,
-} from "@/lib/sample-files";
+import { ArrowRight, FileText, Loader2, Sparkles } from "lucide-react";
+import { useApp } from "@/contexts/AppContext";
+import { fetchSampleAsFile, SAMPLE_FILES } from "@/lib/sample-files";
+import type { ToolSlug } from "@/lib/tools";
 
 export function SampleFilesSection() {
   const router = useRouter();
-  const { setStagedFiles } = useAppContext();
+  const { stageFilesForTool } = useApp();
   const [loadingKey, setLoadingKey] = useState<string | null>(null);
+  const [error, setError] = useState("");
 
-  const openSampleInTool = async (sample: SampleFileItem, slug: string) => {
-    const key = `${sample.id}:${slug}`;
+  const handleLoadSample = async (sampleId: string, toolSlug: string) => {
+    const sample = SAMPLE_FILES.find((s) => s.id === sampleId);
+    if (!sample) return;
+
+    const key = `${sampleId}:${toolSlug}`;
     setLoadingKey(key);
+    setError("");
     try {
-      if (slug === "merge-pdf") {
-        const s1 = SAMPLE_FILES.find((s) => s.id === "quarterly-report");
-        const s2 = SAMPLE_FILES.find((s) => s.id === "appendix-pdf");
-        if (s1 && s2) {
-          const [f1, f2] = await Promise.all([
-            fetchSampleAsFile(s1),
-            fetchSampleAsFile(s2),
-          ]);
-          setStagedFiles([f1, f2]);
-          router.push(`/${slug}`);
-          return;
-        }
-      }
       const file = await fetchSampleAsFile(sample);
-      setStagedFiles([file]);
-      router.push(`/${slug}`);
+      stageFilesForTool([file], toolSlug as ToolSlug);
+      router.push(`/${toolSlug}`);
+    } catch {
+      setError("Failed to stage sample file. Please retry.");
     } finally {
       setLoadingKey(null);
     }
   };
 
   return (
-    <section
-      id="samples"
-      className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8"
-    >
-      <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
-        <div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700 border border-blue-100">
-            <Sparkles className="w-3.5 h-3.5" />
-            Try Immediately — No Files Needed
+    <section className="border-b border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/30 py-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+          <div className="flex items-center gap-2">
+            <Sparkles className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+            <h2 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">
+              Test Real Conversions Immediately With Built-In Sample Documents
+            </h2>
+          </div>
+          <span className="text-xs text-slate-500 dark:text-slate-400">
+            No file handy? Pick any sample below to load it into a live tool.
           </span>
-          <h2 className="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
-            Test with Ready-Made Sample Files
-          </h2>
-          <p className="mt-2 text-sm sm:text-base text-slate-600 max-w-2xl">
-            Don&apos;t have a document handy? Load any sample straight into a
-            converter with one click, or download it to test drag-and-drop.
-          </p>
         </div>
-      </div>
 
-      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {SAMPLE_FILES.map((sample) => (
-          <div
-            key={sample.id}
-            className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:border-blue-300 hover:shadow-md transition-all"
-          >
-            <div>
-              <div className="flex items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 rounded-lg bg-blue-50 px-2.5 py-1 text-[11px] font-semibold text-blue-700">
-                  <FileCheck2 className="w-3.5 h-3.5" />
-                  {sample.typeLabel}
-                </span>
-                <span className="text-xs font-medium text-slate-400">
-                  {sample.sizeLabel}
-                </span>
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          {SAMPLE_FILES.slice(0, 3).map((sample) => (
+            <div
+              key={sample.id}
+              className="flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-2xs"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2 mb-2">
+                  <div className="flex items-center gap-2 min-w-0">
+                    <FileText className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0" />
+                    <span className="text-xs font-bold text-slate-900 dark:text-white truncate">
+                      {sample.name}
+                    </span>
+                  </div>
+                  <span className="shrink-0 rounded-full bg-slate-100 dark:bg-slate-800 px-2 py-0.5 text-[10px] font-semibold text-slate-600 dark:text-slate-300">
+                    {sample.typeLabel}
+                  </span>
+                </div>
+                <p className="text-xs text-slate-500 dark:text-slate-400 line-clamp-2">
+                  {sample.description}
+                </p>
               </div>
 
-              <h3 className="mt-3.5 text-base font-bold text-slate-900">
-                {sample.name}
-              </h3>
-              <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-                {sample.description}
-              </p>
-            </div>
-
-            <div className="mt-5 pt-4 border-t border-slate-100 space-y-3">
-              <div className="flex flex-wrap gap-1.5">
-                {sample.recommendedTools.map((rec) => {
+              <div className="mt-3 flex flex-wrap gap-1.5">
+                {sample.recommendedTools.slice(0, 3).map((rec) => {
                   const key = `${sample.id}:${rec.slug}`;
                   const busy = loadingKey === key;
                   return (
@@ -102,31 +78,30 @@ export function SampleFilesSection() {
                       key={rec.slug}
                       type="button"
                       disabled={loadingKey !== null}
-                      onClick={() => openSampleInTool(sample, rec.slug)}
-                      className="inline-flex items-center gap-1 rounded-lg bg-blue-600/10 px-2.5 py-1.5 text-[11px] font-semibold text-blue-700 hover:bg-blue-600 hover:text-white transition-colors cursor-pointer disabled:opacity-60"
+                      onClick={() => handleLoadSample(sample.id, rec.slug)}
+                      className="inline-flex items-center gap-1 rounded-lg bg-blue-50 dark:bg-blue-950/60 px-2.5 py-1 text-[11px] font-bold text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/70 transition-colors cursor-pointer disabled:opacity-60"
                     >
                       {busy ? (
                         <Loader2 className="w-3 h-3 animate-spin" />
                       ) : (
-                        <ArrowUpRight className="w-3 h-3" />
+                        <>
+                          {rec.label}
+                          <ArrowRight className="w-3 h-3" />
+                        </>
                       )}
-                      {rec.label}
                     </button>
                   );
                 })}
               </div>
-
-              <a
-                href={sample.path}
-                download={sample.filename}
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-blue-600 transition-colors"
-              >
-                <Download className="w-3.5 h-3.5" />
-                Download {sample.filename}
-              </a>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
+
+        {error && (
+          <p className="mt-3 text-xs font-medium text-red-600 dark:text-red-400">
+            {error}
+          </p>
+        )}
       </div>
     </section>
   );

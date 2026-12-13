@@ -1,110 +1,121 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AlertTriangle, BookOpen, ShieldCheck } from "lucide-react";
-import { buildPageMetadata } from "@/lib/seo";
+import { AlertTriangle, ChevronRight, Home } from "lucide-react";
+import {
+  buildBreadcrumbSchema,
+  buildPageMetadata,
+  SITE_URL,
+  SUPPORT_EMAIL,
+} from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Disclaimer — Accuracy, Privacy & External Links",
+  title: "Disclaimer — Tools, Legal Notice & Advertising Disclosure",
   description:
-    "Read the official PDFMaster Disclaimer regarding local browser PDF conversions, educational blog guides, advertisements, and no-warranty terms.",
+    "Read the official PDF-Converter7 Disclaimer covering local browser processing, educational guides, authorized password decryption, AI verification, and AdSense disclosures.",
   path: "/disclaimer",
   keywords: [
-    "PDFMaster disclaimer",
-    "online PDF tool disclaimer",
-    "browser PDF converter notice",
+    "PDF-Converter7 disclaimer",
+    "online PDF converter disclaimer",
+    "document processing disclaimer",
   ],
 });
 
 export default function DisclaimerPage() {
-  return (
-    <div className="bg-gradient-to-b from-purple-50/60 via-pink-50/40 to-white">
-      <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-purple-200 bg-white/90 px-3.5 py-1 text-xs font-semibold text-pink-700 shadow-2xs">
-          <AlertTriangle className="w-3.5 h-3.5 text-purple-600" />
-          Legal Disclaimer
-        </span>
+  const breadcrumbJsonLd = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Disclaimer", path: "/disclaimer" },
+  ]);
 
-        <h1 className="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
-          Website{" "}
-          <span className="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
+  return (
+    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 py-12 px-4 sm:px-6 lg:px-8">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+
+      <div className="mx-auto max-w-4xl rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-7 sm:p-10 shadow-xs space-y-6">
+        <nav
+          aria-label="Breadcrumb"
+          className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400"
+        >
+          <Link href="/" className="inline-flex items-center gap-1 hover:text-blue-600">
+            <Home className="w-3.5 h-3.5" />
+            Home
+          </Link>
+          <ChevronRight className="w-3.5 h-3.5" />
+          <span className="font-semibold text-slate-800 dark:text-slate-200">
             Disclaimer
           </span>
-        </h1>
-        <p className="mt-3 text-xs font-medium text-slate-500">
-          Last updated: December 10, 2026 · PDFMaster (https://pdf-converter7.vercel.app)
-        </p>
-        <p className="mt-4 text-base leading-relaxed text-slate-600">
-          The information and free PDF utilities provided on PDFMaster are offered in good
-          faith for general productivity, educational, and informational purposes only.
+        </nav>
+
+        <div className="flex items-center gap-3">
+          <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-amber-50 dark:bg-amber-950 text-amber-600 dark:text-amber-400">
+            <AlertTriangle className="w-5 h-5" />
+          </div>
+          <div>
+            <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
+              Disclaimer
+            </h1>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              Last updated: December 13, 2026 · PDF-Converter7 ({SITE_URL})
+            </p>
+          </div>
+        </div>
+
+        <p className="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+          The PDF utilities and tutorials provided on <strong>PDF-Converter7</strong> are
+          offered for lawful productivity and educational purposes. By using this site, you
+          acknowledge the disclosures outlined below.
         </p>
 
-        <div className="mt-10 space-y-6">
+        <div className="space-y-4">
           {[
             {
-              title: "1. General Information & Educational Guides",
-              body: "All blog articles, step-by-step tutorials, and troubleshooting tips published on PDFMaster are written to help everyday users manage PDF files easily. While we work hard to keep every guide accurate and up to date for 2026, we make no guarantees regarding completeness or suitability for specialized legal, financial, or archival compliance.",
+              title: "1. Browser Processing & Source File Backups",
+              body: "Because core tools execute locally inside your browser memory, performance and capacity depend on your device RAM, browser engine, and source PDF complexity. Heavily scanned, malformed, or subset-font PDFs may render differently when converted to editable formats. Always retain backups of original documents and visually verify exported files.",
             },
             {
-              title: "2. Conversion Output & Backup Responsibility",
-              body: "Because PDFMaster converts documents locally in your web browser, results depend on your device memory, browser version, and the internal structure of your source file. Complex scanned PDFs, heavily encrypted files, or custom fonts may render differently after conversion. You should always review your downloaded file and keep a backup of original documents.",
+              title: "2. Password Protection & Authorized Unlocking Only",
+              body: "Unlock PDF strictly requires valid password entry and user confirmation of legal ownership or authorization. PDF-Converter7 does not support bypassing DRM or cracking unauthorized third-party passwords.",
             },
             {
-              title: "3. Password & Security Guidance",
-              body: "Any instructions shared on PDFMaster regarding PDF passwords or document unlocking apply strictly to documents that you personally own or have explicit legal authorization to access and modify. PDFMaster does not support or encourage bypassing copyright protection or unauthorized document access.",
+              title: "3. Not Legal, Financial, Tax, or Compliance Advice",
+              body: "Nothing published on PDF-Converter7—including electronic signature tutorials, redaction guides, privacy notes, or blog posts—constitutes formal legal, financial, or regulatory counsel. Consult qualified counsel when specific filing statutes (e.g., notarization or PKCS#7 digital certificates) apply.",
             },
             {
-              title: "4. No Professional or Legal Advice",
-              body: "Nothing on PDFMaster—including our Privacy Policy, Terms, FAQ, or Blog guides—constitutes formal legal, tax, or cybersecurity advice. For official regulatory or business compliance questions, consult a qualified professional.",
+              title: "4. AI Summary & Translation Verification",
+              body: "Automated summaries, extracted tables, OCR transcripts, and translations accelerate review but can contain recognition or phrasing imperfections. Always double-check critical numbers, legal clauses, names, and dates against the source PDF.",
             },
             {
-              title: "5. External Links & AdSense Disclosures",
-              body: "PDFMaster may display advertisements through Google AdSense or link to third-party software and educational resources. External sites operate under their own privacy policies and terms of service. Clicking an advertisement or third-party link means you leave PDFMaster and assume responsibility for reviewing that site's terms.",
+              title: "5. External Links & Advertising",
+              body: "PDF-Converter7 displays Google AdSense advertisements (ca-pub-5592778246694287) and cites external standards documentation (ISO, ECMA, Mozilla, OWASP). External destinations follow their own privacy policies and terms.",
             },
-            {
-              title: "6. Contact Regarding This Disclaimer",
-              body: "If you spot an error in any tutorial or have questions about this Disclaimer, please reach out through our Contact page so our team can review and update it promptly.",
-            },
-          ].map((item) => (
+          ].map((sec) => (
             <section
-              key={item.title}
-              className="rounded-2xl border border-purple-100 bg-white p-6 sm:p-7 shadow-xs hover:border-pink-200 transition-colors"
+              key={sec.title}
+              className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-5"
             >
-              <h2 className="text-lg font-bold text-slate-900">{item.title}</h2>
-              <p className="mt-2 text-sm sm:text-base leading-relaxed text-slate-600">
-                {item.body}
+              <h2 className="text-base font-bold text-slate-900 dark:text-white">
+                {sec.title}
+              </h2>
+              <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                {sec.body}
               </p>
             </section>
           ))}
         </div>
 
-        <div className="mt-10 rounded-3xl border border-pink-200 bg-gradient-to-r from-pink-50 via-purple-50 to-pink-50 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-          <div className="flex items-start gap-3">
-            <ShieldCheck className="w-6 h-6 text-purple-600 shrink-0 mt-0.5" />
-            <div>
-              <h2 className="text-base font-bold text-slate-900">
-                100% Local Browser Processing
-              </h2>
-              <p className="text-sm text-slate-600 mt-0.5">
-                Explore our Privacy Policy or read our step-by-step PDF guides.
-              </p>
-            </div>
-          </div>
-          <div className="flex flex-wrap gap-2.5 shrink-0">
-            <Link
-              href="/privacy-policy"
-              className="rounded-full bg-gradient-to-r from-pink-600 to-purple-600 px-5 py-2.5 text-xs font-bold text-white shadow-sm hover:opacity-95 transition-opacity"
-            >
-              Privacy Policy
-            </Link>
-            <Link
-              href="/blog"
-              className="inline-flex items-center gap-1.5 rounded-full border border-purple-200 bg-white px-5 py-2.5 text-xs font-semibold text-purple-700 hover:bg-purple-50 transition-colors"
-            >
-              <BookOpen className="w-3.5 h-3.5" />
-              Read Blog
-            </Link>
-          </div>
-        </div>
+        <p className="text-xs text-slate-500">
+          Questions? Email{" "}
+          <a href={`mailto:${SUPPORT_EMAIL}`} className="text-blue-600 underline">
+            {SUPPORT_EMAIL}
+          </a>{" "}
+          or visit our{" "}
+          <Link href="/contact" className="text-blue-600 underline">
+            Contact Us
+          </Link>{" "}
+          page.
+        </p>
       </div>
     </div>
   );

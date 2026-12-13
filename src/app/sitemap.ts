@@ -1,98 +1,59 @@
 import type { MetadataRoute } from "next";
-import { BLOG_POSTS } from "@/lib/blog";
+import { readStore } from "@/lib/db/store";
 import { SITE_URL } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools";
 
-export const dynamic = "force-static";
+export const revalidate = 60;
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const lastMod = "2026-12-11";
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const now = new Date();
+  const store = await readStore();
+  const nowIso = now.toISOString().slice(0, 10);
 
-  const staticRoutes: MetadataRoute.Sitemap = [
-    {
-      url: `${SITE_URL}/`,
-      lastModified: lastMod,
-      changeFrequency: "weekly",
-      priority: 1.0,
-    },
-    {
-      url: `${SITE_URL}/tools`,
-      lastModified: lastMod,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${SITE_URL}/blog`,
-      lastModified: lastMod,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${SITE_URL}/faq`,
-      lastModified: lastMod,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/pricing`,
-      lastModified: lastMod,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/about`,
-      lastModified: lastMod,
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${SITE_URL}/contact`,
-      lastModified: lastMod,
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${SITE_URL}/privacy-policy`,
-      lastModified: lastMod,
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${SITE_URL}/terms-and-conditions`,
-      lastModified: lastMod,
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${SITE_URL}/disclaimer`,
-      lastModified: lastMod,
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
-      url: `${SITE_URL}/sitemap`,
-      lastModified: lastMod,
-      changeFrequency: "weekly",
-      priority: 0.6,
-    },
+  const staticRoutes: { path: string; freq: "daily" | "weekly" | "monthly"; priority: number }[] = [
+    { path: "", freq: "daily", priority: 1.0 },
+    { path: "/tools", freq: "weekly", priority: 0.9 },
+    { path: "/blog", freq: "weekly", priority: 0.9 },
+    { path: "/pricing", freq: "monthly", priority: 0.7 },
+    { path: "/faq", freq: "monthly", priority: 0.7 },
+    { path: "/about", freq: "monthly", priority: 0.6 },
+    { path: "/contact", freq: "monthly", priority: 0.6 },
+    { path: "/privacy-policy", freq: "monthly", priority: 0.5 },
+    { path: "/terms-and-conditions", freq: "monthly", priority: 0.5 },
+    { path: "/cookie-policy", freq: "monthly", priority: 0.45 },
+    { path: "/data-deletion", freq: "monthly", priority: 0.45 },
+    { path: "/disclaimer", freq: "monthly", priority: 0.4 },
+    { path: "/sitemap", freq: "monthly", priority: 0.4 },
   ];
 
-  const toolRoutes: MetadataRoute.Sitemap = TOOLS.map((tool) => ({
+  const toolEntries: MetadataRoute.Sitemap = TOOLS.map((tool) => ({
     url: `${SITE_URL}/${tool.slug}`,
-    lastModified: lastMod,
+    lastModified: now,
     changeFrequency: "weekly",
-    priority: 0.95,
+    priority: tool.popular ? 0.92 : 0.85,
   }));
 
-  const blogRoutes: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => {
-    const isPillar = post.slug === "how-to-convert-pdf-to-word";
-    return {
-      url: `${SITE_URL}/blog/${post.slug}`,
-      lastModified: post.updatedAt || lastMod,
-      changeFrequency: isPillar ? "weekly" : "monthly",
-      priority: isPillar ? 0.9 : 0.8,
-    };
-  });
+  const visiblePosts = store.posts.filter(
+    (p) =>
+      p.status === "published" ||
+      (p.status === "scheduled" && p.scheduledFor && p.scheduledFor <= nowIso)
+  );
 
-  return [...staticRoutes, ...toolRoutes, ...blogRoutes];
+  const blogEntries: MetadataRoute.Sitemap = visiblePosts.map((post) => ({
+    url: `${SITE_URL}/blog/${post.slug}`,
+    lastModified: new Date(post.updatedAt || post.publishedAt),
+    changeFrequency: "monthly",
+    priority: post.isCoreSeoArticle ? 0.82 : 0.72,
+  }));
+
+  return [
+    ...staticRoutes.map((r) => ({
+      url: `${SITE_URL}${r.path}`,
+      lastModified: now,
+      changeFrequency: r.freq,
+      priority: r.priority,
+    })),
+    ...toolEntries,
+    ...blogEntries,
+  ];
 }

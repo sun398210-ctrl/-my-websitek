@@ -1,4 +1,5 @@
 import { PDFDocument } from "pdf-lib";
+import { loadPdfLibChecked, readValidPdfBuffer } from "./shared";
 import {
   formatBytes,
   stripExtension,
@@ -7,8 +8,8 @@ import {
 } from "./types";
 
 export async function getPdfPageCount(file: File): Promise<number> {
-  const bytes = await file.arrayBuffer();
-  const doc = await PDFDocument.load(bytes, { ignoreEncryption: true });
+  const bytes = await readValidPdfBuffer(file);
+  const doc = await loadPdfLibChecked(bytes, { allowEncrypted: true });
   return doc.getPageCount();
 }
 
@@ -22,8 +23,8 @@ export async function mergePdfFiles(
 
   onProgress?.(8, "Initializing merged PDF...");
   const mergedPdf = await PDFDocument.create();
-  mergedPdf.setCreator("PDFMaster");
-  mergedPdf.setProducer("PDFMaster Browser Merger");
+  mergedPdf.setCreator("PDF-Converter7");
+  mergedPdf.setProducer("PDF-Converter7 Browser Merger");
 
   let totalPages = 0;
   let totalInputSize = 0;
@@ -34,8 +35,8 @@ export async function mergePdfFiles(
     const pct = 12 + Math.round(((i + 1) / files.length) * 76);
     onProgress?.(pct, `Merging "${file.name}" (${i + 1}/${files.length})...`);
 
-    const bytes = await file.arrayBuffer();
-    const srcPdf = await PDFDocument.load(bytes, { ignoreEncryption: true });
+    const bytes = await readValidPdfBuffer(file);
+    const srcPdf = await loadPdfLibChecked(bytes, { allowEncrypted: true });
     const copiedPages = await mergedPdf.copyPages(
       srcPdf,
       srcPdf.getPageIndices()

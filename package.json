@@ -4,21 +4,29 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node -e \"require('fs').copyFileSync('node_modules/pdfjs-dist/build/pdf.worker.min.mjs','public/pdf.worker.min.mjs')\" && next build",
+    "copy-workers": "node -e \"const fs=require('fs');fs.copyFileSync('node_modules/pdfjs-dist/build/pdf.worker.min.mjs','public/pdf.worker.min.mjs');fs.copyFileSync('node_modules/@neslinesli93/qpdf-wasm/dist/qpdf.wasm','public/qpdf.wasm');\"",
+    "build": "npm run copy-workers && next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest run"
   },
   "dependencies": {
+    "@neslinesli93/qpdf-wasm": "^0.3.1",
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@pdfsmaller/pdf-encrypt-lite": "^1.2.0",
     "@vercel/analytics": "^2.0.1",
     "docx": "^9.5.1",
+    "exceljs": "^4.4.0",
     "jszip": "^3.10.1",
     "lucide-react": "^0.511.0",
     "mammoth": "^1.9.1",
     "next": "16.5.0",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^5.3.31",
+    "pptxgenjs": "^4.0.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "tesseract.js": "^7.0.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
@@ -28,6 +36,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vitest": "^3.2.7"
   }
 }

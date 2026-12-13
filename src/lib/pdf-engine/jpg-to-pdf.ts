@@ -1,4 +1,5 @@
-import { PDFDocument } from "pdf-lib";
+import { PDFDocument, type PDFImage } from "pdf-lib";
+import { canvasToBlob } from "./shared";
 import {
   formatBytes,
   stripExtension,
@@ -9,6 +10,8 @@ import {
 export interface JpgToPdfOptions {
   pageSize?: "fit" | "a4" | "letter";
   margin?: "none" | "small" | "medium";
+  gridLayout?: "1-up" | "2-up" | "4-up";
+  preservePngLossless?: boolean;
 }
 
 const PAGE_DIMENSIONS = {
@@ -22,7 +25,10 @@ const MARGINS = {
   medium: 48,
 };
 
-async function normalizeImageToJpegBytes(file: File): Promise<Uint8Array> {
+async function normalizeImageBytes(
+  file: File,
+  preferPng: boolean
+): Promise<{ bytes: Uint8Array; kind: "png" | "jpg" }> {
   const bitmap = await createImageBitmap(file);
   const canvas = document.createElement("canvas");
   canvas.width = bitmap.width;
@@ -32,21 +38,56 @@ async function normalizeImageToJpegBytes(file: File): Promise<Uint8Array> {
     bitmap.close();
     throw new Error("Could not create canvas context for image processing.");
   }
-  ctx.fillStyle = "#ffffff";
-  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  if (!preferPng) {
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+  }
   ctx.drawImage(bitmap, 0, 0);
   bitmap.close();
 
-  const blob = await new Promise<Blob>((resolve, reject) => {
-    canvas.toBlob(
-      (b) => (b ? resolve(b) : reject(new Error("Image conversion failed."))),
-      "image/jpeg",
-      0.92
-    );
-  });
+  const blob = await canvasToBlob(
+    canvas,
+    preferPng ? "image/png" : "image/jpeg",
+    preferPng ? undefined : 0.92
+  );
   canvas.width = 0;
   canvas.height = 0;
-  return new Uint8Array(await blob.arrayBuffer());
+  return {
+    bytes: new Uint8Array(await blob.arrayBuffer()),
+    kind: preferPng ? "png" : "jpg",
+  };
+}
+
+async function embedAnyImage(
+  pdfDoc: PDFDocument,
+  file: File,
+  preferPng: boolean
+): Promise<PDFImage> {
+  const lower = file.name.toLowerCase();
+  const mime = file.type.toLowerCase();
+  const rawBytes = new Uint8Array(await file.arrayBuffer());
+
+  try {
+    if (mime === "image/png" || lower.endsWith(".png")) {
+      return await pdfDoc.embedPng(rawBytes);
+    }
+    if (
+      mime === "image/jpeg" ||
+      mime === "image/jpg" ||
+      lower.endsWith(".jpg") ||
+      lower.endsWith(".jpeg")
+    ) {
+      return await pdfDoc.embedJpg(rawBytes);
+    }
+  } catch {
+    // Fallback to canvas normalization below
+  }
+
+  const normalized = await normalizeImageBytes(file, preferPng);
+  return normalized.kind === "png"
+    ? pdfDoc.embedPng(normalized.bytes)
+    : pdfDoc.embedJpg(normalized.bytes);
 }
 
 export async function convertJpgToPdf(
@@ -58,72 +99,93 @@ export async function convertJpgToPdf(
     throw new Error("Please add at least one image file.");
   }
 
+  for (const f of files) {
+    if (f.size === 0) {
+      throw new Error(`Image "${f.name}" is empty (0 bytes).`);
+    }
+  }
+
   const pageSize = options.pageSize ?? "a4";
   const marginPt = MARGINS[options.margin ?? "small"];
+  const grid = options.gridLayout ?? "1-up";
+  const preferPng = Boolean(options.preservePngLossless);
 
   onProgress?.(8, "Creating PDF document...");
   const pdfDoc = await PDFDocument.create();
-  pdfDoc.setCreator("PDFMaster");
-  pdfDoc.setProducer("PDFMaster Browser Converter");
+  pdfDoc.setCreator("PDF-Converter7");
+  pdfDoc.setProducer("PDF-Converter7 Browser Converter");
 
+  const embeddedList: PDFImage[] = [];
   for (let i = 0; i < files.length; i++) {
-    const file = files[i];
-    const pct = 12 + Math.round(((i + 1) / files.length) * 76);
-    onProgress?.(pct, `Embedding image ${i + 1} of ${files.length}...`);
+    const pct = 12 + Math.round(((i + 1) / files.length) * 65);
+    onProgress?.(pct, `Preparing image ${i + 1} of ${files.length}...`);
+    embeddedList.push(await embedAnyImage(pdfDoc, files[i], preferPng));
+  }
 
-    const lower = file.name.toLowerCase();
-    const mime = file.type.toLowerCase();
-    const rawBytes = new Uint8Array(await file.arrayBuffer());
+  if (grid === "1-up") {
+    for (const embeddedImage of embeddedList) {
+      const imgW = embeddedImage.width;
+      const imgH = embeddedImage.height;
 
-    let embeddedImage;
-    try {
-      if (mime === "image/png" || lower.endsWith(".png")) {
-        embeddedImage = await pdfDoc.embedPng(rawBytes);
-      } else if (
-        mime === "image/jpeg" ||
-        mime === "image/jpg" ||
-        lower.endsWith(".jpg") ||
-        lower.endsWith(".jpeg")
-      ) {
-        embeddedImage = await pdfDoc.embedJpg(rawBytes);
+      if (pageSize === "fit") {
+        const page = pdfDoc.addPage([imgW + marginPt * 2, imgH + marginPt * 2]);
+        page.drawImage(embeddedImage, {
+          x: marginPt,
+          y: marginPt,
+          width: imgW,
+          height: imgH,
+        });
       } else {
-        const normalized = await normalizeImageToJpegBytes(file);
-        embeddedImage = await pdfDoc.embedJpg(normalized);
+        const baseDim = PAGE_DIMENSIONS[pageSize];
+        const isLandscape = imgW > imgH * 1.15;
+        const targetW = isLandscape ? baseDim.height : baseDim.width;
+        const targetH = isLandscape ? baseDim.width : baseDim.height;
+
+        const page = pdfDoc.addPage([targetW, targetH]);
+        const availW = Math.max(40, targetW - marginPt * 2);
+        const availH = Math.max(40, targetH - marginPt * 2);
+        const ratio = Math.min(availW / imgW, availH / imgH);
+
+        const drawW = imgW * ratio;
+        const drawH = imgH * ratio;
+        page.drawImage(embeddedImage, {
+          x: (targetW - drawW) / 2,
+          y: (targetH - drawH) / 2,
+          width: drawW,
+          height: drawH,
+        });
       }
-    } catch {
-      // Fallback via browser canvas if image has non-standard JPEG/PNG header
-      const normalized = await normalizeImageToJpegBytes(file);
-      embeddedImage = await pdfDoc.embedJpg(normalized);
     }
+  } else {
+    // 2-up (1 col x 2 rows) or 4-up (2 cols x 2 rows) on A4/Letter
+    const baseDim = pageSize === "letter" ? PAGE_DIMENSIONS.letter : PAGE_DIMENSIONS.a4;
+    const cols = grid === "4-up" ? 2 : 1;
+    const rows = 2;
+    const perPage = cols * rows;
+    const gap = Math.max(12, marginPt * 0.6);
 
-    const imgW = embeddedImage.width;
-    const imgH = embeddedImage.height;
+    for (let i = 0; i < embeddedList.length; i += perPage) {
+      const page = pdfDoc.addPage([baseDim.width, baseDim.height]);
+      const cellW = (baseDim.width - marginPt * 2 - gap * (cols - 1)) / cols;
+      const cellH = (baseDim.height - marginPt * 2 - gap * (rows - 1)) / rows;
 
-    if (pageSize === "fit") {
-      const page = pdfDoc.addPage([imgW + marginPt * 2, imgH + marginPt * 2]);
-      page.drawImage(embeddedImage, {
-        x: marginPt,
-        y: marginPt,
-        width: imgW,
-        height: imgH,
-      });
-    } else {
-      const baseDim = PAGE_DIMENSIONS[pageSize];
-      const isLandscape = imgW > imgH * 1.15;
-      const targetW = isLandscape ? baseDim.height : baseDim.width;
-      const targetH = isLandscape ? baseDim.width : baseDim.height;
+      for (let slot = 0; slot < perPage && i + slot < embeddedList.length; slot++) {
+        const img = embeddedList[i + slot];
+        const colIdx = slot % cols;
+        const rowIdx = Math.floor(slot / cols);
+        const cellX = marginPt + colIdx * (cellW + gap);
+        const cellY = baseDim.height - marginPt - (rowIdx + 1) * cellH - rowIdx * gap;
 
-      const page = pdfDoc.addPage([targetW, targetH]);
-      const availW = Math.max(40, targetW - marginPt * 2);
-      const availH = Math.max(40, targetH - marginPt * 2);
-      const ratio = Math.min(availW / imgW, availH / imgH);
-
-      const drawW = imgW * ratio;
-      const drawH = imgH * ratio;
-      const x = (targetW - drawW) / 2;
-      const y = (targetH - drawH) / 2;
-
-      page.drawImage(embeddedImage, { x, y, width: drawW, height: drawH });
+        const ratio = Math.min(cellW / img.width, cellH / img.height);
+        const drawW = img.width * ratio;
+        const drawH = img.height * ratio;
+        page.drawImage(img, {
+          x: cellX + (cellW - drawW) / 2,
+          y: cellY + (cellH - drawH) / 2,
+          width: drawW,
+          height: drawH,
+        });
+      }
     }
   }
 
@@ -139,9 +201,10 @@ export async function convertJpgToPdf(
   return {
     primaryBlob: blob,
     primaryFilename: filename,
-    summary: `Combined ${files.length} image${files.length === 1 ? "" : "s"} into a ${files.length}-page PDF.`,
+    summary: `Combined ${files.length} image${files.length === 1 ? "" : "s"} into a ${pdfDoc.getPageCount()}-page PDF (${grid}).`,
     stats: [
       { label: "Images", value: String(files.length) },
+      { label: "PDF Pages", value: String(pdfDoc.getPageCount()) },
       { label: "Page Size", value: pageSize.toUpperCase() },
       { label: "PDF Size", value: formatBytes(blob.size) },
     ],

@@ -1,5 +1,13 @@
-import { Document, HeadingLevel, Packer, PageBreak, Paragraph, TextRun } from "docx";
+import {
+  Document,
+  HeadingLevel,
+  Packer,
+  PageBreak,
+  Paragraph,
+  TextRun,
+} from "docx";
 import { extractStructuredPdfText } from "./pdf-text-extractor";
+import { readValidPdfBuffer } from "./shared";
 import {
   formatBytes,
   stripExtension,
@@ -11,13 +19,14 @@ export async function convertPdfToWord(
   file: File,
   onProgress?: ProgressCallback
 ): Promise<ConversionResult> {
-  const buffer = await file.arrayBuffer();
+  const buffer = await readValidPdfBuffer(file);
   const extracted = await extractStructuredPdfText(buffer, onProgress);
 
   onProgress?.(82, "Building Word (.docx) document...");
 
   const children: Paragraph[] = [];
   const bodySize = extracted.medianBodyFontSize;
+  let scannedPageCount = 0;
 
   extracted.pages.forEach((page, pageIndex) => {
     if (pageIndex > 0) {
@@ -25,11 +34,12 @@ export async function convertPdfToWord(
     }
 
     if (page.paragraphs.length === 0) {
+      scannedPageCount += 1;
       children.push(
         new Paragraph({
           children: [
             new TextRun({
-              text: `[Page ${page.pageNumber}: No selectable text detected]`,
+              text: `[Page ${page.pageNumber}: No selectable text detected — this appears to be a scanned or image-only page. Run this file through OCR PDF to extract text.]`,
               italics: true,
               color: "64748B",
             }),
@@ -109,15 +119,15 @@ export async function convertPdfToWord(
   if (children.length === 0) {
     children.push(
       new Paragraph({
-        children: [new TextRun("Converted empty PDF document.")],
+        children: [new TextRun("No selectable text detected in this PDF.")],
       })
     );
   }
 
   const doc = new Document({
-    creator: "PDFMaster",
+    creator: "PDF-Converter7",
     title: stripExtension(file.name),
-    description: "Converted from PDF to Word in browser using PDFMaster",
+    description: "Converted from PDF to Word in browser using PDF-Converter7",
     sections: [
       {
         properties: {
@@ -138,14 +148,19 @@ export async function convertPdfToWord(
     .map((p) => p.plainText)
     .filter(Boolean)
     .join("\n\n")
-    .slice(0, 1200);
+    .slice(0, 1400);
 
   onProgress?.(100, "Word document ready");
+
+  const scannedNote =
+    scannedPageCount > 0
+      ? ` Note: ${scannedPageCount} page(s) contained no selectable text (try OCR PDF for scanned documents).`
+      : "";
 
   return {
     primaryBlob: blob,
     primaryFilename: filename,
-    summary: `Converted ${extracted.pageCount} PDF page${extracted.pageCount === 1 ? "" : "s"} into an editable .docx document.`,
+    summary: `Converted ${extracted.pageCount} PDF page${extracted.pageCount === 1 ? "" : "s"} into an editable .docx document.${scannedNote}`,
     stats: [
       { label: "Pages", value: String(extracted.pageCount) },
       { label: "Words", value: extracted.wordCount.toLocaleString() },

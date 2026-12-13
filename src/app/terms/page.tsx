@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
-import { TermsContent } from "@/components/TermsContent";
+import TermsAndConditionsPage from "@/app/terms-and-conditions/page";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Terms and Conditions — Free PDF Converter Usage Rules",
+  title: "Terms & Conditions",
   description:
-    "Read PDFMaster Terms and Conditions: tools are free and provided \"as is\", users are responsible for their own files, and no illegal use is allowed.",
+    "Read PDF-Converter7 Terms and Conditions regarding authorized document processing, acceptable use, and service disclosures.",
   path: "/terms-and-conditions",
-  noIndex: true,
 });
 
-export default function LegacyTermsPage() {
-  return <TermsContent />;
+export default function TermsAliasPage() {
+  return <TermsAndConditionsPage />;
 }

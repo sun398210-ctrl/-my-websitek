@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 
 export const SITE_URL = "https://pdf-converter7.vercel.app";
-export const SITE_NAME = "PDFMaster";
+export const SITE_NAME = "PDF-Converter7";
 export const OG_IMAGE_PATH = "/og-image.png";
+export const SUPPORT_EMAIL = "support@pdf-converter7.vercel.app";
 
 interface PageMetadataOptions {
   title: string;
@@ -14,6 +15,8 @@ interface PageMetadataOptions {
   modifiedTime?: string;
   noIndex?: boolean;
   absoluteTitle?: boolean;
+  imagePath?: string;
+  imageAlt?: string;
 }
 
 export function buildPageMetadata({
@@ -26,9 +29,12 @@ export function buildPageMetadata({
   modifiedTime,
   noIndex = false,
   absoluteTitle = false,
+  imagePath = OG_IMAGE_PATH,
+  imageAlt,
 }: PageMetadataOptions): Metadata {
   const canonicalPath = path.startsWith("/") ? path : `/${path}`;
   const fullOgTitle = absoluteTitle ? title : `${title} | ${SITE_NAME}`;
+  const resolvedAlt = imageAlt || fullOgTitle;
 
   return {
     title: absoluteTitle ? { absolute: title } : title,
@@ -48,10 +54,10 @@ export function buildPageMetadata({
       ...(modifiedTime ? { modifiedTime } : {}),
       images: [
         {
-          url: OG_IMAGE_PATH,
+          url: imagePath,
           width: 1200,
           height: 630,
-          alt: fullOgTitle,
+          alt: resolvedAlt,
         },
       ],
     },
@@ -59,7 +65,7 @@ export function buildPageMetadata({
       card: "summary_large_image",
       title: fullOgTitle,
       description,
-      images: [OG_IMAGE_PATH],
+      images: [imagePath],
     },
     robots: noIndex
       ? {
@@ -80,6 +86,41 @@ export function buildPageMetadata({
   };
 }
 
+export function buildOrganizationSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: SITE_NAME,
+    url: SITE_URL,
+    logo: `${SITE_URL}${OG_IMAGE_PATH}`,
+    email: SUPPORT_EMAIL,
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer support",
+      email: SUPPORT_EMAIL,
+      url: `${SITE_URL}/contact`,
+    },
+  };
+}
+
+export function buildWebSiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: SITE_NAME,
+    url: SITE_URL,
+    inLanguage: "en",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${SITE_URL}/tools?q={search_term_string}`,
+      },
+      "query-input": "required name=search_term_string",
+    },
+  };
+}
+
 export function buildWebApplicationSchema({
   name,
   description,
@@ -93,7 +134,7 @@ export function buildWebApplicationSchema({
 }) {
   return {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
+    "@type": ["WebApplication", "SoftwareApplication"],
     name,
     url: `${SITE_URL}${path === "/" ? "" : path}`,
     applicationCategory: "UtilitiesApplication",
@@ -108,6 +149,92 @@ export function buildWebApplicationSchema({
     },
     ...(featureList ? { featureList } : {}),
     description,
+  };
+}
+
+export function buildBlogPostingSchema({
+  title,
+  description,
+  path,
+  publishedTime,
+  modifiedTime,
+  authorName,
+  authorUrl,
+  keywords,
+  category,
+  wordCount,
+  imagePath = OG_IMAGE_PATH,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  publishedTime: string;
+  modifiedTime: string;
+  authorName: string;
+  authorUrl?: string;
+  keywords?: string[];
+  category?: string;
+  wordCount?: number;
+  imagePath?: string;
+}) {
+  const fullUrl = `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
+  const fullImage = imagePath.startsWith("http")
+    ? imagePath
+    : `${SITE_URL}${imagePath}`;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: title,
+    description,
+    image: fullImage,
+    url: fullUrl,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": fullUrl,
+    },
+    datePublished: publishedTime,
+    dateModified: modifiedTime,
+    ...(category ? { articleSection: category } : {}),
+    ...(keywords && keywords.length > 0 ? { keywords: keywords.join(", ") } : {}),
+    ...(wordCount ? { wordCount } : {}),
+    author: {
+      "@type": "Person",
+      name: authorName,
+      url: authorUrl || `${SITE_URL}/about`,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}${OG_IMAGE_PATH}`,
+      },
+    },
+  };
+}
+
+export function buildHowToSchema({
+  name,
+  description,
+  steps,
+}: {
+  name: string;
+  description: string;
+  steps: { title: string; detail: string }[];
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name,
+    description,
+    step: steps.map((s, idx) => ({
+      "@type": "HowToStep",
+      position: idx + 1,
+      name: s.title,
+      text: s.detail,
+    })),
   };
 }
 

@@ -1,4 +1,5 @@
 import { extractStructuredPdfText } from "./pdf-text-extractor";
+import { readValidPdfBuffer } from "./shared";
 import { stripExtension, type ConversionResult, type ProgressCallback } from "./types";
 
 export interface PdfToTextOptions {
@@ -11,7 +12,7 @@ export async function convertPdfToText(
   onProgress?: ProgressCallback
 ): Promise<ConversionResult> {
   const includeHeaders = options.includePageHeaders ?? true;
-  const buffer = await file.arrayBuffer();
+  const buffer = await readValidPdfBuffer(file);
   const extracted = await extractStructuredPdfText(buffer, onProgress);
 
   onProgress?.(88, "Formatting plain text output...");

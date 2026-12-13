@@ -1,52 +1,67 @@
+import React from "react";
 import Link from "next/link";
-import { ShieldCheck } from "lucide-react";
-import { TOOLS } from "@/lib/tools";
-import { BLOG_POSTS } from "@/lib/blog";
+import { FileText, Lock, ShieldCheck } from "lucide-react";
+import { CORE_SEO_ARTICLES } from "@/lib/blog";
+import { SUPPORT_EMAIL } from "@/lib/seo";
+import { POPULAR_TOOL_SLUGS, TOOL_CATEGORIES, TOOLS } from "@/lib/tools";
 
 export function Footer() {
+  const popularTools = TOOLS.filter((t) =>
+    POPULAR_TOOL_SLUGS.slice(0, 9).includes(t.slug)
+  );
+  const topGuides = CORE_SEO_ARTICLES.slice(0, 7);
+
   return (
-    <footer className="border-t border-slate-200 bg-slate-50/70">
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
-          {/* Brand & Main Pages */}
-          <div className="lg:col-span-1">
-            <Link href="/" className="inline-flex items-center gap-2">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600 text-white font-bold text-xs">
-                PM
-              </div>
-              <span className="text-lg font-bold text-slate-900">
-                PDF<span className="text-blue-600">Master</span>
+    <footer className="border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 text-slate-600 dark:text-slate-400">
+      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-6">
+          {/* Brand Column */}
+          <div className="lg:col-span-2 space-y-4">
+            <Link href="/" className="inline-flex items-center gap-2.5">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white shadow-sm">
+                <FileText className="w-5 h-5" />
+              </span>
+              <span className="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white">
+                PDF-<span className="text-blue-600 dark:text-blue-400">Converter7</span>
               </span>
             </Link>
-            <p className="mt-3 text-sm leading-relaxed text-slate-600">
-              Fast, modern PDF conversion tools running 100% locally inside your
-              browser. Zero server uploads, zero waiting.
+            <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-400 max-w-sm">
+              Privacy-first PDF conversion, editing, signing, OCR, and document
+              analysis running in your browser. Core tools execute locally in device
+              memory without uploading sensitive files to external storage.
             </p>
-            <div className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              100% Client-Side Private
+            <div className="flex flex-wrap gap-2 text-xs">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 px-3 py-1 font-semibold text-emerald-700 dark:text-emerald-300">
+                <Lock className="w-3.5 h-3.5" />
+                Client-Side RAM Processing
+              </span>
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 px-3 py-1 font-semibold text-blue-700 dark:text-blue-300">
+                <ShieldCheck className="w-3.5 h-3.5" />
+                HTTPS &amp; Security Headers
+              </span>
             </div>
+            <p className="text-xs text-slate-500 dark:text-slate-500">
+              Support:{" "}
+              <a
+                href={`mailto:${SUPPORT_EMAIL}`}
+                className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+              >
+                {SUPPORT_EMAIL}
+              </a>
+            </p>
           </div>
 
-          {/* All 8 PDF Tools */}
+          {/* Popular Tools */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              PDF Tools
+            <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-4">
+              Popular PDF Tools
             </h3>
-            <ul className="mt-3 space-y-2 text-sm">
-              <li>
-                <Link
-                  href="/tools"
-                  className="font-semibold text-blue-600 hover:underline"
-                >
-                  All PDF Tools List
-                </Link>
-              </li>
-              {TOOLS.map((tool) => (
+            <ul className="space-y-2.5 text-sm">
+              {popularTools.map((tool) => (
                 <li key={tool.slug}>
                   <Link
                     href={`/${tool.slug}`}
-                    className="text-slate-600 hover:text-blue-600 transition-colors"
+                    className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
                   >
                     {tool.name}
                   </Link>
@@ -55,130 +70,167 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Company, Support & Legal */}
+          {/* Tool Categories */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              Company &amp; Legal
+            <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-4">
+              Tool Categories
             </h3>
-            <ul className="mt-3 space-y-2 text-sm">
+            <ul className="space-y-2.5 text-sm">
               <li>
-                <Link href="/" className="text-slate-600 hover:text-blue-600 transition-colors">
-                  Home — PDFMaster
+                <Link
+                  href="/tools"
+                  className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+                >
+                  All {TOOLS.length} PDF Tools
+                </Link>
+              </li>
+              {TOOL_CATEGORIES.map((cat) => (
+                <li key={cat.id}>
+                  <Link
+                    href={`/tools?category=${cat.id}`}
+                    className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                  >
+                    {cat.label}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link
+                  href="/ocr-pdf"
+                  className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                >
+                  OCR PDF Online
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="text-slate-600 hover:text-blue-600 transition-colors">
+                <Link
+                  href="/sign-pdf"
+                  className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                >
+                  Sign PDF Online
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Educational Guides */}
+          <div>
+            <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-4">
+              Educational Guides
+            </h3>
+            <ul className="space-y-2.5 text-sm">
+              <li>
+                <Link
+                  href="/blog"
+                  className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+                >
+                  Blog Hub (20+ Guides)
+                </Link>
+              </li>
+              {topGuides.map((post) => (
+                <li key={post.slug}>
+                  <Link
+                    href={`/blog/${post.slug}`}
+                    className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                  >
+                    {post.shortTitle}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Company & Legal */}
+          <div>
+            <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-4">
+              Company &amp; Legal
+            </h3>
+            <ul className="space-y-2.5 text-sm">
+              <li>
+                <Link href="/about" className="hover:text-blue-600 dark:hover:text-blue-400">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-slate-600 hover:text-blue-600 transition-colors">
+                <Link href="/pricing" className="hover:text-blue-600 dark:hover:text-blue-400">
+                  Plans &amp; Pricing
+                </Link>
+              </li>
+              <li>
+                <Link href="/account" className="hover:text-blue-600 dark:hover:text-blue-400">
+                  User Dashboard
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact" className="hover:text-blue-600 dark:hover:text-blue-400">
                   Contact Us
                 </Link>
               </li>
               <li>
-                <Link href="/privacy-policy" className="text-slate-600 hover:text-blue-600 transition-colors">
+                <Link href="/faq" className="hover:text-blue-600 dark:hover:text-blue-400">
+                  FAQ
+                </Link>
+              </li>
+              <li>
+                <Link href="/privacy-policy" className="hover:text-blue-600 dark:hover:text-blue-400">
                   Privacy Policy
                 </Link>
               </li>
               <li>
-                <Link href="/terms-and-conditions" className="text-slate-600 hover:text-blue-600 transition-colors">
-                  Terms &amp; Conditions
+                <Link
+                  href="/terms-and-conditions"
+                  className="hover:text-blue-600 dark:hover:text-blue-400"
+                >
+                  Terms of Service
                 </Link>
               </li>
               <li>
-                <Link href="/disclaimer" className="text-slate-600 hover:text-pink-600 transition-colors">
+                <Link href="/cookie-policy" className="hover:text-blue-600 dark:hover:text-blue-400">
+                  Cookie Policy
+                </Link>
+              </li>
+              <li>
+                <Link href="/data-deletion" className="hover:text-blue-600 dark:hover:text-blue-400">
+                  Data Deletion
+                </Link>
+              </li>
+              <li>
+                <Link href="/disclaimer" className="hover:text-blue-600 dark:hover:text-blue-400">
                   Disclaimer
                 </Link>
               </li>
               <li>
-                <Link href="/faq" className="text-slate-600 hover:text-pink-600 transition-colors">
-                  FAQ Page
+                <Link href="/sitemap" className="hover:text-blue-600 dark:hover:text-blue-400">
+                  HTML Sitemap
                 </Link>
               </li>
-              <li>
-                <Link href="/sitemap" className="text-slate-600 hover:text-pink-600 transition-colors">
-                  Sitemap Page
-                </Link>
-              </li>
-              <li>
-                <Link href="/pricing" className="text-slate-600 hover:text-blue-600 transition-colors">
-                  Pricing
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          {/* Blog Guides Col 1 */}
-          <div>
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              PDF Blog Guides
-            </h3>
-            <ul className="mt-3 space-y-2 text-sm">
-              <li>
-                <Link
-                  href="/blog"
-                  className="font-semibold text-purple-700 hover:underline"
-                >
-                  All PDF Guides
-                </Link>
-              </li>
-              {BLOG_POSTS.slice(0, 5).map((post) => (
-                <li key={post.slug}>
-                  <Link
-                    href={`/blog/${post.slug}`}
-                    className="text-slate-600 hover:text-pink-600 transition-colors"
-                  >
-                    {post.shortTitle}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Blog Guides Col 2 */}
-          <div>
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              More Tutorials
-            </h3>
-            <ul className="mt-3 space-y-2 text-sm">
-              {BLOG_POSTS.slice(5).map((post) => (
-                <li key={post.slug}>
-                  <Link
-                    href={`/blog/${post.slug}`}
-                    className="text-slate-600 hover:text-pink-600 transition-colors"
-                  >
-                    {post.shortTitle}
-                  </Link>
-                </li>
-              ))}
             </ul>
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-slate-200 pt-6 text-xs text-slate-500 sm:flex-row">
-          <p>© 2026 PDFMaster. Built for fast, private PDF workflows.</p>
-          <div className="flex flex-wrap items-center justify-center gap-4">
-            <Link href="/about" className="hover:text-blue-600 transition-colors">
-              About Us
+        <div className="mt-12 border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>
+            © {new Date().getFullYear()} PDF-Converter7. All rights reserved. Built with
+            privacy-first document engineering.
+          </p>
+          <div className="flex flex-wrap items-center gap-5">
+            <Link href="/privacy-policy" className="hover:text-slate-900 dark:hover:text-white">
+              Privacy
             </Link>
-            <Link href="/privacy-policy" className="hover:text-blue-600 transition-colors">
-              Privacy Policy
+            <Link
+              href="/terms-and-conditions"
+              className="hover:text-slate-900 dark:hover:text-white"
+            >
+              Terms
             </Link>
-            <Link href="/terms-and-conditions" className="hover:text-blue-600 transition-colors">
-              Terms &amp; Conditions
+            <Link href="/cookie-policy" className="hover:text-slate-900 dark:hover:text-white">
+              Cookies
             </Link>
-            <Link href="/contact" className="hover:text-blue-600 transition-colors">
-              Contact Us
+            <Link href="/data-deletion" className="hover:text-slate-900 dark:hover:text-white">
+              Data Deletion
             </Link>
-            <Link href="/disclaimer" className="hover:text-blue-600 transition-colors">
-              Disclaimer
-            </Link>
-            <Link href="/faq" className="hover:text-blue-600 transition-colors">
-              FAQ
-            </Link>
-            <Link href="/sitemap" className="hover:text-blue-600 transition-colors">
-              Sitemap
+            <Link href="/admin" className="hover:text-slate-900 dark:hover:text-white">
+              Admin
             </Link>
           </div>
         </div>

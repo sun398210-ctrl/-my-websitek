@@ -1,17 +1,104 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "export",
   images: {
     unoptimized: true,
   },
   turbopack: {
+    resolveAlias: {
+      fs: {
+        browser: "./src/lib/empty-module.ts",
+      },
+      path: {
+        browser: "./src/lib/empty-module.ts",
+      },
+      crypto: {
+        browser: "./src/lib/empty-module.ts",
+      },
+    },
     rules: {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],
         as: "*.css",
       },
     },
+  },
+  async redirects() {
+    return [
+      {
+        source: "/pdf-editor-free",
+        destination: "/edit-pdf",
+        permanent: true,
+      },
+      {
+        source: "/password-protect-pdf",
+        destination: "/protect-pdf",
+        permanent: true,
+      },
+      {
+        source: "/remove-password",
+        destination: "/unlock-pdf",
+        permanent: true,
+      },
+      {
+        source: "/optimize-pdf",
+        destination: "/compress-pdf",
+        permanent: true,
+      },
+      {
+        source: "/reduce-pdf-file-size",
+        destination: "/compress-pdf",
+        permanent: true,
+      },
+      {
+        source: "/add-digital-signature",
+        destination: "/sign-pdf",
+        permanent: true,
+      },
+      {
+        source: "/ask-questions-about-pdf",
+        destination: "/chat-with-pdf",
+        permanent: true,
+      },
+    ];
+  },
+  async headers() {
+    return [
+      {
+        source: "/(.*)",
+        headers: [
+          {
+            key: "X-Content-Type-Options",
+            value: "nosniff",
+          },
+          {
+            key: "X-Frame-Options",
+            value: "SAMEORIGIN",
+          },
+          {
+            key: "Referrer-Policy",
+            value: "strict-origin-when-cross-origin",
+          },
+          {
+            key: "Permissions-Policy",
+            value: "camera=(), microphone=(), geolocation=()",
+          },
+          {
+            key: "Strict-Transport-Security",
+            value: "max-age=63072000; includeSubDomains; preload",
+          },
+        ],
+      },
+      {
+        source: "/api/(.*)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "no-store, max-age=0",
+          },
+        ],
+      },
+    ];
   },
 };
 

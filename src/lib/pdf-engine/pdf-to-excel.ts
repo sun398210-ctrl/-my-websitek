@@ -284,12 +284,12 @@ function extractPageRows(pieces: RawCellPiece[]): string[][] {
   });
 }
 
-export async function convertPdfToExcel(
-  file: File,
+export async function extractPdfTablesCore(
+  buffer: ArrayBuffer,
+  filename: string,
   onProgress?: ProgressCallback
-): Promise<ConversionResult> {
+) {
   onProgress?.(10, "Loading PDF document...");
-  const buffer = await file.arrayBuffer();
   const pdf = await loadPdfJsDocument(buffer);
   const pageCount = pdf.numPages;
 
@@ -337,31 +337,52 @@ export async function convertPdfToExcel(
   await pdf.destroy();
 
   onProgress?.(88, "Building Excel (.xlsx) workbook...");
-  const baseName = stripExtension(file.name);
+  const baseName = stripExtension(filename);
   const xlsxBlob = await buildXlsxBlob(sheets);
   const csvContent = "\uFEFF" + allCsvRows.join("\r\n");
   const csvBlob = new Blob([csvContent], { type: "text/csv;charset=utf-8" });
 
-  onProgress?.(100, "Excel spreadsheet ready!");
+  return {
+    baseName,
+    pageCount,
+    sheets,
+    allCsvRows,
+    totalRows,
+    totalCells,
+    xlsxBlob,
+    csvBlob,
+  };
+}
 
-  const previewLines = allCsvRows.slice(0, 35).join("\n");
+export async function convertPdfToExcel(
+  file: File,
+  onProgress?: ProgressCallback
+): Promise<ConversionResult> {
+  if (!file || file.size === 0) {
+    throw new Error("The selected PDF file is empty (0 bytes).");
+  }
+  const buffer = await file.arrayBuffer();
+  const core = await extractPdfTablesCore(buffer, file.name, onProgress);
+
+  onProgress?.(100, "Excel spreadsheet ready!");
+  const previewLines = core.allCsvRows.slice(0, 35).join("\n");
 
   return {
-    primaryBlob: xlsxBlob,
-    primaryFilename: `${baseName}.xlsx`,
-    summary: `Extracted ${totalRows} rows and ${totalCells} cells across ${pageCount} worksheet${pageCount === 1 ? "" : "s"}.`,
+    primaryBlob: core.xlsxBlob,
+    primaryFilename: `${core.baseName}.xlsx`,
+    summary: `Extracted ${core.totalRows} rows and ${core.totalCells} cells across ${core.pageCount} worksheet${core.pageCount === 1 ? "" : "s"}.`,
     textPreview: previewLines || "(No tabular text extracted)",
     stats: [
-      { label: "Worksheets", value: String(pageCount) },
-      { label: "Extracted Rows", value: String(totalRows) },
-      { label: "Cells", value: String(totalCells) },
-      { label: "XLSX Size", value: formatBytes(xlsxBlob.size) },
+      { label: "Worksheets", value: String(core.pageCount) },
+      { label: "Extracted Rows", value: String(core.totalRows) },
+      { label: "Cells", value: String(core.totalCells) },
+      { label: "XLSX Size", value: formatBytes(core.xlsxBlob.size) },
     ],
     items: [
       {
-        name: `${baseName}.csv`,
-        blob: csvBlob,
-        meta: `CSV Spreadsheet · ${formatBytes(csvBlob.size)}`,
+        name: `${core.baseName}.csv`,
+        blob: core.csvBlob,
+        meta: `CSV Spreadsheet · ${formatBytes(core.csvBlob.size)}`,
       },
     ],
   };

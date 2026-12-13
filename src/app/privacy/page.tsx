@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
-import { PrivacyPolicyContent } from "@/components/PrivacyPolicyContent";
+import PrivacyPolicyPage from "@/app/privacy-policy/page";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Privacy Policy — Zero Server Uploads",
+  title: "Privacy Policy — Client-Side Processing",
   description:
-    "PDFMaster Privacy Policy: All PDF conversions run 100% locally in your browser without uploading or storing your documents.",
+    "PDF-Converter7 Privacy Policy: core PDF conversions run locally in browser memory without archiving your documents.",
   path: "/privacy-policy",
-  noIndex: true,
 });
 
-export default function PrivacyPage() {
-  return <PrivacyPolicyContent />;
+export default function PrivacyAliasPage() {
+  return <PrivacyPolicyPage />;
 }

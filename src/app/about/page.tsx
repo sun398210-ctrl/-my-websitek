@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Cpu, GraduationCap, Lock, ShieldCheck, Zap } from "lucide-react";
-import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
+import { ArrowRight, Cpu, FileCheck2, Lock, Sparkles, Zap } from "lucide-react";
+import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/lib/seo";
+import { TOOLS } from "@/lib/tools";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "About Us — Free Online PDF Converter Without Signup",
+  title: "About Us — Privacy-First Online PDF Platform",
   description:
-    "PDFMaster is a free online PDF Converter to convert, merge, compress, and edit PDF files without signup—simple, fast, and free for students, teachers, and professionals.",
+    "PDF-Converter7 provides 44+ fast, privacy-conscious PDF tools running locally inside your browser—convert, merge, split, compress, edit, OCR, sign, and analyze PDFs without forced uploads.",
   path: "/about",
 });
 
@@ -17,157 +18,93 @@ export default function AboutPage() {
   ]);
 
   return (
-    <div className="bg-gradient-to-b from-blue-50/40 via-white to-white">
+    <div className="min-h-screen bg-gradient-to-b from-blue-50/40 via-white to-white dark:from-slate-900 dark:via-slate-950 dark:to-slate-950">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
       <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 border border-blue-200 px-3 py-1 text-xs font-semibold text-blue-700">
-          <ShieldCheck className="w-3.5 h-3.5" />
-          About Us
-        </span>
-
-        <h1 className="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
-          Simple, Fast &amp; Free <span className="text-blue-600">PDF Tools</span>
-        </h1>
-
-        <p className="mt-4 text-base sm:text-lg leading-relaxed text-slate-700">
-          <strong>PDF Converter (PDFMaster)</strong> at{" "}
-          <Link href="/" className="font-semibold text-blue-600 hover:underline">
-            pdf-converter7.vercel.app
-          </Link>{" "}
-          provides free PDF tools—including{" "}
-          <Link href="/pdf-to-word" className="font-semibold text-blue-600 hover:underline">
-            PDF to Word
-          </Link>
-          ,{" "}
-          <Link href="/merge-pdf" className="font-semibold text-blue-600 hover:underline">
-            Merge PDF
-          </Link>
-          ,{" "}
-          <Link href="/split-pdf" className="font-semibold text-blue-600 hover:underline">
-            Split PDF
-          </Link>
-          ,{" "}
-          <Link href="/compress-pdf" className="font-semibold text-blue-600 hover:underline">
-            Compress PDF
-          </Link>
-          , and{" "}
-          <Link href="/jpg-to-pdf" className="font-semibold text-blue-600 hover:underline">
-            JPG to PDF
-          </Link>
-          —all 100% browser-based with no file upload, no signup, and privacy-first
-          processing for students and professionals.
-        </p>
-
-        {/* Mission Card */}
-        <div className="mt-8 rounded-3xl border border-blue-200 bg-blue-50/50 p-6 sm:p-8 flex flex-col sm:flex-row items-start gap-4">
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-xs">
-            <GraduationCap className="w-6 h-6" />
-          </div>
-          <div>
-            <h2 className="text-xl font-bold text-slate-900">Our Mission</h2>
-            <p className="mt-1.5 text-sm sm:text-base leading-relaxed text-slate-700">
-              Our mission is to make PDF tools simple, fast, and free for
-              students, teachers, and professionals. Whether you are submitting a
-              university assignment, preparing classroom worksheets, or organizing
-              client contracts, you should never have to install heavy software or
-              upload sensitive files to unknown servers.
-            </p>
-          </div>
+        <div className="max-w-3xl">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 dark:bg-blue-950 border border-blue-200 dark:border-blue-800 px-3 py-1 text-xs font-semibold text-blue-700 dark:text-blue-300">
+            <Sparkles className="w-3.5 h-3.5" />
+            About PDF-Converter7
+          </span>
+          <h1 className="mt-4 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+            Fast, Private PDF Tools Built for Modern Browsers
+          </h1>
+          <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+            <strong>PDF-Converter7</strong> ({SITE_URL}) is an all-in-one digital document
+            suite featuring {TOOLS.length} specialized tools and practical step-by-step
+            educational tutorials. Our focus is keeping routine PDF workflows rapid, clean,
+            and privacy-respecting without forcing software installs or risky file uploads.
+          </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-3">
+        <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2">
           {[
             {
               icon: Lock,
-              title: "Zero File Uploads",
-              desc: "Files stay inside your device memory from drop to download.",
-            },
-            {
-              icon: Cpu,
-              title: "pdf-lib & PDF.js",
-              desc: "Powered by Mozilla PDF.js rendering and pdf-lib binary assembly.",
+              title: "Client-Side Document Privacy",
+              text: "Core tools—including PDF to Word, Excel, PowerPoint, Merge, Split, Compress, Sign, Protect, Unlock, and Redact—execute in browser RAM via pdf-lib, PDF.js, QPDF WebAssembly, and Tesseract OCR.",
             },
             {
               icon: Zap,
-              title: "No Signup Required",
-              desc: "Convert, merge, split, and compress PDFs instantly in your browser.",
+              title: "Zero Waiting Queues",
+              text: "Skipping mandatory remote upload queues for everyday conversions reduces latency on slow or cellular networks and prevents third-party retention risks.",
             },
-          ].map((card) => {
-            const Icon = card.icon;
+            {
+              icon: FileCheck2,
+              title: "Authentic Multi-Format Output",
+              text: "Outputs are constructed cleanly as real OpenXML .docx, .xlsx, and .pptx documents, lossless PDF page trees, UTF-8 text, or crisp DPI-controlled images—never watermarked.",
+            },
+            {
+              icon: Cpu,
+              title: "Transparent Hybrid AI Architecture",
+              text: "Local BM25 Q&A and extractive summarization run offline; optional Cloud LLM or neural translation requests explicitly notify you and never archive source files.",
+            },
+          ].map((item) => {
+            const Icon = item.icon;
             return (
               <div
-                key={card.title}
-                className="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs"
+                key={item.title}
+                className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs"
               >
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-600 text-white">
-                  <Icon className="w-5 h-5" />
-                </div>
-                <h2 className="mt-4 text-base font-bold text-slate-900">
-                  {card.title}
+                <Icon className="w-6 h-6 text-blue-600 dark:text-blue-400 mb-3" />
+                <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                  {item.title}
                 </h2>
-                <p className="mt-1.5 text-sm text-slate-600">{card.desc}</p>
+                <p className="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  {item.text}
+                </p>
               </div>
             );
           })}
         </div>
 
-        {/* Privacy Overview Section */}
-        <section
-          id="privacy"
-          className="mt-12 rounded-3xl border border-slate-200 bg-white p-7 sm:p-10 shadow-xs space-y-5"
-        >
-          <h2 className="text-2xl font-bold text-slate-900">
-            Privacy-First Architecture
-          </h2>
-          <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-            When you select or drag a PDF, DOCX, or JPG into PDFMaster, the file
-            is read locally via your browser&apos;s{" "}
-            <code className="rounded bg-slate-100 px-1.5 py-0.5 text-xs">
-              File
-            </code>{" "}
-            and{" "}
-            <code className="rounded bg-slate-100 px-1.5 py-0.5 text-xs">
-              ArrayBuffer
-            </code>{" "}
-            APIs. All processing happens strictly inside your browser tab, and
-            no documents are ever stored or shared.
-          </p>
-          <ul className="space-y-2 text-sm text-slate-700 list-disc pl-5">
-            <li>We do not collect, store, transmit, or share your files.</li>
-            <li>
-              Works across desktop, tablet, Android, and iPhone browsers without
-              app downloads.
-            </li>
-            <li>
-              Read our{" "}
-              <Link
-                href="/privacy-policy"
-                className="font-semibold text-blue-600 hover:underline"
-              >
-                Privacy Policy
-              </Link>
-              ,{" "}
-              <Link
-                href="/terms-and-conditions"
-                className="font-semibold text-blue-600 hover:underline"
-              >
-                Terms &amp; Conditions
-              </Link>
-              , or{" "}
-              <Link
-                href="/contact"
-                className="font-semibold text-blue-600 hover:underline"
-              >
-                Contact Us
-              </Link>
-              .
-            </li>
-          </ul>
-        </section>
+        <div className="mt-10 rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-900 text-white p-7 sm:p-9 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+          <div>
+            <h2 className="text-xl font-extrabold">Ready to get started?</h2>
+            <p className="mt-1 text-sm text-slate-300">
+              Browse all {TOOLS.length} browser PDF tools or read our step-by-step guides.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href="/tools"
+              className="inline-flex items-center gap-1.5 rounded-full bg-blue-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-blue-500 transition-colors"
+            >
+              Browse Tools
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              href="/blog"
+              className="inline-flex items-center gap-1.5 rounded-full border border-white/25 px-5 py-2.5 text-sm font-bold text-white hover:bg-white/10 transition-colors"
+            >
+              Read Blog Guides
+            </Link>
+          </div>
+        </div>
       </div>
     </div>
   );
