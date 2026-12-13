@@ -132,17 +132,17 @@ export function Navbar() {
         {tNav("skipToContent")}
       </a>
 
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2.5 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-3 sm:px-6 lg:px-8">
         {/* Brand Logo */}
         <Link
           href="/"
           onClick={closeMenus}
-          className="flex items-center gap-2.5 group shrink-0"
+          className="flex items-center gap-1.5 sm:gap-2.5 group min-w-0 shrink"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white shadow-sm group-hover:scale-105 transition-transform">
-            <FileText className="w-5 h-5" />
+          <span className="flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white shadow-sm group-hover:scale-105 transition-transform">
+            <FileText className="w-4 h-4 sm:w-5 sm:h-5" />
           </span>
-          <span className="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+          <span className="text-base sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white truncate">
             PDF-<span className="text-blue-600 dark:text-blue-400">Converter7</span>
           </span>
         </Link>
