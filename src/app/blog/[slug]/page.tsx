@@ -4,6 +4,10 @@ import { notFound } from "next/navigation";
 import { BlogArticleView } from "@/components/BlogArticleView";
 import { BLOG_POSTS } from "@/lib/blog";
 import { readStore } from "@/lib/db/store";
+import {
+  getBlogLanguageAlternates,
+  getBlogLanguageLinks,
+} from "@/lib/localized-blog";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const revalidate = 60;
@@ -44,6 +48,8 @@ export async function generateMetadata({
     modifiedTime: post.updatedAt,
     imagePath: post.featuredImage || "/og-image.png",
     imageAlt: post.featuredImageAlt || post.title,
+    locale: "en",
+    languageAlternates: getBlogLanguageAlternates(post.slug),
   });
 }
 
@@ -56,5 +62,13 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
   }
 
   const published = store.posts.filter(isPostVisible);
-  return <BlogArticleView post={post} allPublishedPosts={published} />;
+  const languageLinks = getBlogLanguageLinks(post.slug, "en");
+  return (
+    <BlogArticleView
+      post={post}
+      allPublishedPosts={published}
+      locale="en"
+      languageLinks={languageLinks}
+    />
+  );
 }

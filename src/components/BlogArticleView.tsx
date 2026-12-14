@@ -14,8 +14,15 @@ import {
   UserCheck,
 } from "lucide-react";
 import { BlogEngagementTracker } from "@/components/BlogEngagementTracker";
+import { BlogLanguageSwitcher } from "@/components/BlogLanguageSwitcher";
 import { AdSlot } from "@/components/AdSlot";
+import { isRtlLocale, type AppLocale } from "@/i18n/locales";
 import { countPostWords, type BlogPost } from "@/lib/blog";
+import { getBlogUiLabels } from "@/lib/blog-ui-labels";
+import {
+  countLocalizedWords,
+  type BlogLanguageLink,
+} from "@/lib/localized-blog";
 import {
   buildBlogPostingSchema,
   buildBreadcrumbSchema,
@@ -26,11 +33,25 @@ import { POPULAR_TOOL_SLUGS, TOOLS } from "@/lib/tools";
 interface BlogArticleViewProps {
   post: BlogPost;
   allPublishedPosts: BlogPost[];
+  locale?: AppLocale;
+  languageLinks?: BlogLanguageLink[];
+  baseBlogPath?: string;
 }
 
-export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProps) {
-  const canonicalPath = `/blog/${post.slug}`;
-  const wordCount = countPostWords(post);
+export function BlogArticleView({
+  post,
+  allPublishedPosts,
+  locale = "en",
+  languageLinks = [],
+  baseBlogPath = "/blog",
+}: BlogArticleViewProps) {
+  const canonicalPath = `${baseBlogPath}/${post.slug}`;
+  const labels = getBlogUiLabels(locale);
+  const dir = isRtlLocale(locale) ? "rtl" : "ltr";
+  const wordCount =
+    locale === "en"
+      ? countPostWords(post)
+      : countLocalizedWords(post, locale);
 
   const blogPostingSchema = buildBlogPostingSchema({
     title: post.seoTitle || post.title,
@@ -43,11 +64,12 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
     category: post.category,
     wordCount,
     imagePath: post.featuredImage || "/og-image.png",
+    inLanguage: locale,
   });
 
   const breadcrumbSchema = buildBreadcrumbSchema([
-    { name: "Home", path: "/" },
-    { name: "Blog", path: "/blog" },
+    { name: labels.home, path: "/" },
+    { name: labels.blog, path: baseBlogPath },
     { name: post.shortTitle || post.title, path: canonicalPath },
   ]);
 
@@ -61,7 +83,7 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
   const quickTools = TOOLS.filter((t) => POPULAR_TOOL_SLUGS.includes(t.slug));
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-950">
+    <div lang={locale} dir={dir} className="min-h-screen bg-slate-50 dark:bg-slate-950">
       <BlogEngagementTracker blogSlug={post.slug} />
 
       <script
@@ -87,11 +109,11 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
         >
           <Link href="/" className="inline-flex items-center gap-1 hover:text-blue-600">
             <Home className="w-3.5 h-3.5" />
-            Home
+            {labels.home}
           </Link>
           <ChevronRight className="w-3.5 h-3.5" />
-          <Link href="/blog" className="hover:text-blue-600">
-            Blog &amp; Guides
+          <Link href={baseBlogPath} className="hover:text-blue-600">
+            {labels.blog}
           </Link>
           <ChevronRight className="w-3.5 h-3.5" />
           <span className="font-semibold text-slate-800 dark:text-slate-200 line-clamp-1">
@@ -108,13 +130,13 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
             </span>
             <span className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400 font-medium">
               <Clock className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
-              {post.readTime} · {wordCount.toLocaleString()} words
+              {post.readTime} · {wordCount.toLocaleString()} {labels.words}
             </span>
             <span className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400 font-medium">
               <Calendar className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
-              Published {post.publishedAt}
+              {labels.published} {post.publishedAt}
               {post.updatedAt && post.updatedAt !== post.publishedAt
-                ? ` · Updated ${post.updatedAt}`
+                ? ` · ${labels.updated} ${post.updatedAt}`
                 : ""}
             </span>
           </div>
@@ -126,6 +148,13 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
           <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
             {post.excerpt}
           </p>
+
+          <BlogLanguageSwitcher
+            links={languageLinks}
+            label={labels.readInLanguages}
+            showAllLabel={labels.showAllLanguages}
+            hideLabel={labels.hideLanguages}
+          />
 
           {/* Featured Cover Banner with Descriptive Alt */}
           {post.featuredImage && (
@@ -164,7 +193,7 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
               {post.tags.map((tag) => (
                 <Link
                   key={tag}
-                  href={`/blog?tag=${encodeURIComponent(tag)}`}
+                  href={`${baseBlogPath}?tag=${encodeURIComponent(tag)}`}
                   className="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300 hover:bg-blue-100 dark:hover:bg-blue-950 transition-colors"
                 >
                   #{tag}
@@ -180,13 +209,13 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
               className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-5 py-2.5 text-xs sm:text-sm font-bold text-white shadow-sm hover:bg-blue-700 transition-colors"
             >
               <Sparkles className="w-4 h-4" />
-              Open {post.relatedToolName} Tool Free
+              {locale === "en" ? `Open ${post.relatedToolName} Tool Free` : `${labels.openToolPrefix} ${post.relatedToolName}`}
             </Link>
             <Link
               href="/tools"
               className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-5 py-2.5 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
             >
-              Browse All {TOOLS.length} PDF Tools
+              {locale === "en" ? `Browse All ${TOOLS.length} PDF Tools` : `${labels.browseTools} (${TOOLS.length})`}
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -231,6 +260,26 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
                   ))}
                 </ul>
               )}
+
+              {section.subsections && section.subsections.length > 0 && (
+                <div className="mt-3 space-y-3 ps-3 border-s-2 border-blue-200 dark:border-blue-900">
+                  {section.subsections.map((sub) => (
+                    <div key={sub.heading} className="space-y-2">
+                      <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                        {sub.heading}
+                      </h3>
+                      {sub.paragraphs.map((sp, spIdx) => (
+                        <p
+                          key={spIdx}
+                          className="text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-300"
+                        >
+                          {sp}
+                        </p>
+                      ))}
+                    </div>
+                  ))}
+                </div>
+              )}
             </section>
           ))}
 
@@ -238,7 +287,7 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
           {post.faqs && post.faqs.length > 0 && (
             <section className="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-4">
               <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
-                Frequently Asked Questions
+                {labels.faqTitle}
               </h2>
               <div className="space-y-3">
                 {post.faqs.map((faq) => (
@@ -261,7 +310,7 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
           {/* Conclusion + Call to Action */}
           <section className="rounded-2xl border border-blue-200 dark:border-blue-900 bg-gradient-to-r from-blue-50/80 via-indigo-50/60 to-blue-50/80 dark:from-blue-950/50 dark:to-indigo-950/40 p-5 sm:p-6 space-y-3">
             <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
-              Conclusion &amp; Next Steps
+              {labels.conclusionTitle}
             </h2>
             {post.conclusion.map((p, i) => (
               <p
@@ -276,20 +325,20 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
                 href={`/${post.relatedToolSlug}`}
                 className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-5 py-2.5 text-xs font-bold text-white shadow-sm hover:bg-blue-700 transition-colors"
               >
-                Try {post.relatedToolName} Now
+                {locale === "en" ? `Try ${post.relatedToolName} Now` : `${labels.openToolPrefix} ${post.relatedToolName}`}
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
               <Link
                 href="/faq"
                 className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-5 py-2.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50"
               >
-                General FAQ
+                {labels.generalFaq}
               </Link>
               <Link
                 href="/privacy-policy"
                 className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-5 py-2.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50"
               >
-                Security &amp; Privacy Details
+                {labels.privacyDetails}
               </Link>
             </div>
           </section>
@@ -298,7 +347,7 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4 border-t border-slate-100 dark:border-slate-800">
             <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40 p-5">
               <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                About the Author
+                {labels.aboutAuthor}
               </h3>
               <p className="mt-1.5 text-sm font-extrabold text-slate-900 dark:text-white">
                 {post.author.name} — {post.author.role}
@@ -311,7 +360,7 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
             {post.references && post.references.length > 0 && (
               <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40 p-5">
                 <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                  Technical References &amp; Standards
+                  {labels.referencesTitle}
                 </h3>
                 <ul className="mt-2 space-y-2 text-xs">
                   {post.references.map((ref) => (
@@ -339,7 +388,7 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
         {/* Internal Links to Popular PDF Tools */}
         <section className="mt-10 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs">
           <h2 className="text-base font-bold text-slate-900 dark:text-white mb-3">
-            Related PDF-Converter7 Tools
+            {labels.relatedToolsTitle}
           </h2>
           <div className="flex flex-wrap gap-2">
             {quickTools.map((tool) => (
@@ -359,21 +408,21 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
           <section className="mt-12">
             <div className="flex items-center justify-between mb-5">
               <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">
-                More Educational PDF Guides
+                {labels.moreGuidesTitle}
               </h2>
               <Link
-                href="/blog"
+                href={baseBlogPath}
                 className="inline-flex items-center gap-1 text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline"
               >
                 <ArrowLeft className="w-3.5 h-3.5" />
-                All {allPublishedPosts.length} Articles
+                {locale === "en" ? `All ${allPublishedPosts.length} Articles` : `${labels.allArticles} (${allPublishedPosts.length})`}
               </Link>
             </div>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
               {relatedPosts.map((rel) => (
                 <Link
                   key={rel.slug}
-                  href={`/blog/${rel.slug}`}
+                  href={`${baseBlogPath}/${rel.slug}`}
                   className="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-2xs hover:border-blue-400 hover:shadow-md transition-all"
                 >
                   <span className="text-[10px] font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">

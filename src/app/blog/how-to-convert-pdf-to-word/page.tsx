@@ -3,6 +3,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BlogArticleView } from "@/components/BlogArticleView";
 import { readStore } from "@/lib/db/store";
+import {
+  getBlogLanguageAlternates,
+  getBlogLanguageLinks,
+} from "@/lib/localized-blog";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const revalidate = 60;
@@ -32,6 +36,8 @@ export async function generateMetadata(): Promise<Metadata> {
     modifiedTime: post.updatedAt,
     imagePath: post.featuredImage || "/og-image.png",
     imageAlt: post.featuredImageAlt || post.title,
+    locale: "en",
+    languageAlternates: getBlogLanguageAlternates(SLUG),
   });
 }
 
@@ -42,5 +48,13 @@ export default async function HowToConvertPdfToWordPage() {
     notFound();
   }
   const published = store.posts.filter(isVisible);
-  return <BlogArticleView post={post} allPublishedPosts={published} />;
+  const languageLinks = getBlogLanguageLinks(SLUG, "en");
+  return (
+    <BlogArticleView
+      post={post}
+      allPublishedPosts={published}
+      locale="en"
+      languageLinks={languageLinks}
+    />
+  );
 }

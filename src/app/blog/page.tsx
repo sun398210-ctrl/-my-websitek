@@ -2,26 +2,36 @@ import React from "react";
 import Link from "next/link";
 import { BookOpen, ChevronRight, Home } from "lucide-react";
 import { BlogDirectoryClient } from "@/components/BlogDirectoryClient";
+import { BlogLanguageSwitcher } from "@/components/BlogLanguageSwitcher";
 import { countPostWords } from "@/lib/blog";
+import { getBlogUiLabels } from "@/lib/blog-ui-labels";
 import { readStore } from "@/lib/db/store";
+import {
+  getBlogIndexLanguageAlternates,
+  getBlogIndexLanguageLinks,
+} from "@/lib/localized-blog";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
 export const revalidate = 60;
 
-export const metadata = buildPageMetadata({
-  title: "PDF Knowledge Base & Tutorials",
-  description:
-    "Practical guides on converting, merging, compressing, editing, signing, OCR scanning, protecting, and translating PDF documents online safely.",
-  path: "/blog",
-  keywords: [
-    "PDF guides",
-    "PDF tutorials",
-    "how to convert PDF to Word",
-    "how to compress PDF",
-    "how to merge PDF",
-    "PDF security tips",
-  ],
-});
+export function generateMetadata() {
+  return buildPageMetadata({
+    title: "PDF Knowledge Base & Tutorials",
+    description:
+      "Practical guides on converting, merging, compressing, editing, signing, OCR scanning, protecting, and translating PDF documents online safely.",
+    path: "/blog",
+    keywords: [
+      "PDF guides",
+      "PDF tutorials",
+      "how to convert PDF to Word",
+      "how to compress PDF",
+      "how to merge PDF",
+      "PDF security tips",
+    ],
+    locale: "en",
+    languageAlternates: getBlogIndexLanguageAlternates(),
+  });
+}
 
 interface BlogPageProps {
   searchParams: Promise<{ category?: string; tag?: string }>;
@@ -93,6 +103,13 @@ export default async function BlogIndexPage({ searchParams }: BlogPageProps) {
             Detailed walkthroughs, real formatting trade-offs, OCR workflows, and privacy
             checklists written to help you solve everyday PDF tasks cleanly.
           </p>
+
+          <BlogLanguageSwitcher
+            links={getBlogIndexLanguageLinks("en")}
+            label={getBlogUiLabels("en").readInLanguages}
+            showAllLabel={getBlogUiLabels("en").showAllLanguages}
+            hideLabel={getBlogUiLabels("en").hideLanguages}
+          />
         </div>
       </section>
 

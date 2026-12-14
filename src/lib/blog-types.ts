@@ -1,9 +1,16 @@
+import type { AppLocale } from "@/i18n/locales";
 import type { ToolSlug } from "./tools-types";
+
+export interface BlogSubsection {
+  heading: string;
+  paragraphs: string[];
+}
 
 export interface BlogSection {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  subsections?: BlogSubsection[];
 }
 
 export interface BlogFAQ {
@@ -58,4 +65,31 @@ export interface BlogQualityReport {
   passed: boolean;
   wordCount: number;
   issues: string[];
+}
+
+export interface LocalizedBlogEntry {
+  sourceId: string;
+  sourceSlug: string;
+  locale: AppLocale;
+  slug: string;
+  title: string;
+  shortTitle: string;
+  category: string;
+  tags: string[];
+  seoTitle: string;
+  seoDescription: string;
+  keywords: string[];
+  featuredImageAlt: string;
+  excerpt: string;
+  intro: string[];
+  sections: BlogSection[];
+  faqs: BlogFAQ[];
+  conclusion: string[];
+  readTime: string;
+}
+
+export interface LocalizedBlogFile {
+  sourceId: string;
+  sourceSlug: string;
+  translations: Record<string, LocalizedBlogEntry>;
 }

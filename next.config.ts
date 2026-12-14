@@ -4,6 +4,11 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  outputFileTracingIncludes: {
+    "/blog/**": ["./src/data/localized-blogs/**"],
+    "/[locale]/blog/**": ["./src/data/localized-blogs/**"],
+    "/sitemap.xml": ["./src/data/localized-blogs/**"],
+  },
   turbopack: {
     resolveAlias: {
       fs: {

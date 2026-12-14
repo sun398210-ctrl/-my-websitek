@@ -24,10 +24,18 @@ export function BlogDirectoryClient({
   posts,
   initialCategory = "All",
   initialTag = "",
+  baseBlogPath = "/blog",
+  searchPlaceholder = "Search PDF tutorials & guides...",
+  readLabel = "Read",
+  wordsUnit = "w",
 }: {
   posts: BlogPostCardData[];
   initialCategory?: string;
   initialTag?: string;
+  baseBlogPath?: string;
+  searchPlaceholder?: string;
+  readLabel?: string;
+  wordsUnit?: string;
 }) {
   const [query, setQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState(initialCategory);
@@ -94,7 +102,7 @@ export function BlogDirectoryClient({
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search PDF tutorials & guides..."
+            placeholder={searchPlaceholder}
             aria-label="Search blog guides"
             className="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 pl-10 pr-8 py-2.5 text-sm text-slate-900 dark:text-white"
           />
@@ -149,7 +157,7 @@ export function BlogDirectoryClient({
 
                 <h2 className="text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
                   <Link
-                    href={`/blog/${post.slug}`}
+                    href={`${baseBlogPath}/${post.slug}`}
                     className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
                   >
                     {post.title}
@@ -166,13 +174,13 @@ export function BlogDirectoryClient({
                   href={`/${post.relatedToolSlug}`}
                   className="text-slate-500 dark:text-slate-400 hover:text-blue-600"
                 >
-                  Open: {post.relatedToolName}
+                  {post.relatedToolName}
                 </Link>
                 <Link
-                  href={`/blog/${post.slug}`}
+                  href={`${baseBlogPath}/${post.slug}`}
                   className="inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 hover:underline"
                 >
-                  Read ({post.wordCount.toLocaleString()}w)
+                  {readLabel} ({post.wordCount.toLocaleString()}{wordsUnit})
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>

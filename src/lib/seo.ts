@@ -1,9 +1,39 @@
 import type { Metadata } from "next";
+import type { AppLocale } from "@/i18n/locales";
 
 export const SITE_URL = "https://pdf-converter7.vercel.app";
 export const SITE_NAME = "PDF-Converter7";
 export const OG_IMAGE_PATH = "/og-image.png";
 export const SUPPORT_EMAIL = "support@pdf-converter7.vercel.app";
+
+const OG_LOCALE_MAP: Record<AppLocale, string> = {
+  en: "en_US",
+  es: "es_ES",
+  fr: "fr_FR",
+  de: "de_DE",
+  it: "it_IT",
+  pt: "pt_BR",
+  nl: "nl_NL",
+  ru: "ru_RU",
+  ar: "ar_SA",
+  zh: "zh_CN",
+  ja: "ja_JP",
+  ko: "ko_KR",
+  hi: "hi_IN",
+  tr: "tr_TR",
+  pl: "pl_PL",
+  id: "id_ID",
+  th: "th_TH",
+  vi: "vi_VN",
+  sv: "sv_SE",
+  ca: "ca_ES",
+  bg: "bg_BG",
+  el: "el_GR",
+  uk: "uk_UA",
+  ms: "ms_MY",
+  cs: "cs_CZ",
+  ur: "ur_PK",
+};
 
 interface PageMetadataOptions {
   title: string;
@@ -17,6 +47,8 @@ interface PageMetadataOptions {
   absoluteTitle?: boolean;
   imagePath?: string;
   imageAlt?: string;
+  locale?: AppLocale;
+  languageAlternates?: Record<string, string>;
 }
 
 export function formatSeoTitle(rawTitle: string, absoluteTitle = false): {
@@ -48,6 +80,8 @@ export function buildPageMetadata({
   absoluteTitle = false,
   imagePath = OG_IMAGE_PATH,
   imageAlt,
+  locale = "en",
+  languageAlternates,
 }: PageMetadataOptions): Metadata {
   const canonicalPath = path.startsWith("/") ? path : `/${path}`;
   const { titleField, renderedTitle } = formatSeoTitle(title, absoluteTitle);
@@ -59,12 +93,13 @@ export function buildPageMetadata({
     keywords,
     alternates: {
       canonical: canonicalPath,
+      ...(languageAlternates ? { languages: languageAlternates } : {}),
     },
     openGraph: {
       type,
       url: canonicalPath,
       siteName: SITE_NAME,
-      locale: "en_US",
+      locale: OG_LOCALE_MAP[locale] || "en_US",
       title: renderedTitle,
       description,
       ...(publishedTime ? { publishedTime } : {}),
@@ -181,6 +216,7 @@ export function buildBlogPostingSchema({
   category,
   wordCount,
   imagePath = OG_IMAGE_PATH,
+  inLanguage = "en",
 }: {
   title: string;
   description: string;
@@ -193,6 +229,7 @@ export function buildBlogPostingSchema({
   category?: string;
   wordCount?: number;
   imagePath?: string;
+  inLanguage?: string;
 }) {
   const fullUrl = `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
   const fullImage = imagePath.startsWith("http")
@@ -206,6 +243,7 @@ export function buildBlogPostingSchema({
     description,
     image: fullImage,
     url: fullUrl,
+    inLanguage,
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": fullUrl,
