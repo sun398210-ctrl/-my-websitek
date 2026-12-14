@@ -174,6 +174,37 @@ export default function ContactPage() {
             </ul>
           </section>
         </div>
+
+        <section className="mt-6 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xs space-y-3">
+          <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+            Browser Compatibility, Feature Suggestions &amp; Policy Questions
+          </h2>
+          <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            PDF-Converter7 runs smoothly across modern Chromium browsers (Google Chrome, Microsoft
+            Edge, Brave), Mozilla Firefox, and Apple Safari on desktop, iOS, and Android devices
+            without requiring plugins or desktop installers. If an interactive tool fails to load
+            inside a heavily locked corporate browser or strict ad-blocking extension, check whether
+            WebAssembly or local Web Workers are disabled by IT policies and let our team know which
+            tool URL triggered the error.
+          </p>
+          <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            We also welcome requests for new document conversions, localization refinements across our
+            26 supported languages, and clarifications around our{" "}
+            <Link href="/privacy-policy" className="text-blue-600 dark:text-blue-400 underline">
+              Privacy Policy
+            </Link>
+            ,{" "}
+            <Link href="/terms-and-conditions" className="text-blue-600 dark:text-blue-400 underline">
+              Terms of Service
+            </Link>
+            , or{" "}
+            <Link href="/faq" className="text-blue-600 dark:text-blue-400 underline">
+              Frequently Asked Questions
+            </Link>
+            . Please include a brief summary of your goal so our support team can test and respond
+            accurately.
+          </p>
+        </section>
       </div>
     </div>
   );
