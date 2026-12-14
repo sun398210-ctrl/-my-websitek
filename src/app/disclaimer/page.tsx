@@ -9,9 +9,9 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Disclaimer — Tools, Legal Notice & Advertising Disclosure",
+  title: "Disclaimer & Advertising Disclosure",
   description:
-    "Read the official PDF-Converter7 Disclaimer covering local browser processing, educational guides, authorized password decryption, AI verification, and AdSense disclosures.",
+    "Read PDF-Converter7 disclosures covering client-side PDF processing, educational guides, authorized decryption, AI verification, and AdSense ads.",
   path: "/disclaimer",
   keywords: [
     "PDF-Converter7 disclaimer",

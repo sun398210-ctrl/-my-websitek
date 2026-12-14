@@ -26,7 +26,7 @@ export const CORE_ARTICLES_11_TO_15: BlogPost[] = [
     ],
     relatedToolSlug: "pdf-to-png",
     relatedToolName: "PDF to PNG",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/pdf-to-png-guide.png",
     featuredImageAlt: "Lossless PDF to PNG conversion with optional transparent canvas",
     author: EDITORIAL_AUTHORS.engineering,
     excerpt:
@@ -145,7 +145,7 @@ export const CORE_ARTICLES_11_TO_15: BlogPost[] = [
   {
     id: "art-12",
     slug: "pdf-editor-free-guide",
-    title: "PDF Editor Free: How to Edit PDF Files Without Expensive Software",
+    title: "Free PDF Editor: Edit PDFs Without Paid Software",
     shortTitle: "Free PDF Editor Guide",
     category: "Editing Guides",
     tags: ["PDF Editor Free", "No Watermark", "Adobe Alternative", "Edit PDF"],
@@ -155,7 +155,7 @@ export const CORE_ARTICLES_11_TO_15: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-10",
     updatedAt: "2026-12-13",
-    seoTitle: "PDF Editor Free: How to Edit PDF Files Without Expensive Software",
+    seoTitle: "Free PDF Editor: Edit PDFs Without Paid Software",
     seoDescription:
       "Discover how to edit PDFs free without monthly software subscriptions or surprise watermarks—covering forms, text, images, signatures, and page edits.",
     keywords: [
@@ -166,7 +166,7 @@ export const CORE_ARTICLES_11_TO_15: BlogPost[] = [
     ],
     relatedToolSlug: "edit-pdf",
     relatedToolName: "Edit PDF Online",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/pdf-editor-free-guide.png",
     featuredImageAlt: "Editing PDF files free in browser without desktop licenses",
     author: EDITORIAL_AUTHORS.productivity,
     excerpt:
@@ -294,7 +294,7 @@ export const CORE_ARTICLES_11_TO_15: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-10",
     updatedAt: "2026-12-13",
-    seoTitle: "PDF to PPT: Convert PDF Documents into PowerPoint Slides (.pptx) Free",
+    seoTitle: "PDF to PPT: Convert PDFs Into PowerPoint Slides",
     seoDescription:
       "Turn PDF decks and lecture handouts into editable PowerPoint (.pptx) presentations online free. Compare Editable Text vs Exact Visual slide modes.",
     keywords: [
@@ -305,7 +305,7 @@ export const CORE_ARTICLES_11_TO_15: BlogPost[] = [
     ],
     relatedToolSlug: "pdf-to-ppt",
     relatedToolName: "PDF to PPT",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/pdf-to-ppt-powerpoint-guide.png",
     featuredImageAlt: "Converting a PDF document into PowerPoint PPTX slides",
     author: EDITORIAL_AUTHORS.engineering,
     excerpt:
@@ -436,7 +436,7 @@ export const CORE_ARTICLES_11_TO_15: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-09",
     updatedAt: "2026-12-13",
-    seoTitle: "Unlock PDF: How to Unlock PDF Files With Legal Authorization Free",
+    seoTitle: "Unlock PDF: Remove Known PDF Passwords Safely",
     seoDescription:
       "Remove password prompts from PDFs you own or have legal permission to decrypt using QPDF WebAssembly locally inside your browser.",
     keywords: [
@@ -447,7 +447,7 @@ export const CORE_ARTICLES_11_TO_15: BlogPost[] = [
     ],
     relatedToolSlug: "unlock-pdf",
     relatedToolName: "Unlock PDF",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/how-to-remove-pdf-password.png",
     featuredImageAlt: "Authorized browser PDF decryption via QPDF WebAssembly",
     author: EDITORIAL_AUTHORS.security,
     excerpt:
@@ -589,7 +589,7 @@ export const CORE_ARTICLES_11_TO_15: BlogPost[] = [
     ],
     relatedToolSlug: "pdf-to-text",
     relatedToolName: "PDF to Text",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/pdf-to-text-extract-guide.png",
     featuredImageAlt: "Extracting clean reading-order plain text from PDF files",
     author: EDITORIAL_AUTHORS.engineering,
     excerpt:

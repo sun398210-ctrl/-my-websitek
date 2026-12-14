@@ -2,6 +2,7 @@ import { CORE_ARTICLES_1_TO_5 } from "./blog-articles-1";
 import { CORE_ARTICLES_6_TO_10 } from "./blog-articles-2";
 import { CORE_ARTICLES_11_TO_15 } from "./blog-articles-3";
 import { CORE_ARTICLES_16_TO_20 } from "./blog-articles-4";
+import { NEW_CLUSTER_ARTICLES_21_TO_23 } from "./blog-articles-5";
 import { EDITORIAL_AUTHORS, LEGACY_EXTRA_POSTS } from "./blog-legacy";
 import type { BlogPost, BlogQualityReport } from "./blog-types";
 
@@ -17,6 +18,7 @@ export const CORE_SEO_ARTICLES: BlogPost[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   ...CORE_SEO_ARTICLES,
+  ...NEW_CLUSTER_ARTICLES_21_TO_23,
   ...LEGACY_EXTRA_POSTS,
 ];
 

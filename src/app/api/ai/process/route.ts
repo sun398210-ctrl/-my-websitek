@@ -132,11 +132,14 @@ export async function POST(request: Request) {
       "";
 
     if (!geminiKey && !openAiKey) {
+      const errorMsg =
+        body.task === "translate"
+          ? "No Cloud AI API key is configured on this server (GEMINI_API_KEY or OPENAI_API_KEY). Enter your own free Gemini or OpenAI API key below, or use Chrome's built-in on-device Translator when supported."
+          : "No Cloud AI API key is configured on this server (GEMINI_API_KEY or OPENAI_API_KEY). Use Local Mode for offline processing or enter your own API key in the tool panel.";
       return NextResponse.json(
         {
           ok: false,
-          error:
-            "No Cloud AI API key is configured on this server (GEMINI_API_KEY or OPENAI_API_KEY). Use Local Mode for offline processing or enter your own API key in the tool panel.",
+          error: errorMsg,
         },
         { status: 501 }
       );

@@ -14,6 +14,7 @@ import {
   UserCheck,
 } from "lucide-react";
 import { BlogEngagementTracker } from "@/components/BlogEngagementTracker";
+import { AdSlot } from "@/components/AdSlot";
 import { countPostWords, type BlogPost } from "@/lib/blog";
 import {
   buildBlogPostingSchema,
@@ -133,7 +134,8 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
               <img
                 src={post.featuredImage}
                 alt={post.featuredImageAlt || post.title}
-                loading="lazy"
+                loading="eager"
+                fetchPriority="high"
                 className="w-full max-h-72 object-cover"
               />
               <figcaption className="px-4 py-2 text-[11px] text-slate-500 dark:text-slate-400 bg-white/90 dark:bg-slate-900/90 border-t border-slate-100 dark:border-slate-800">
@@ -330,6 +332,9 @@ export function BlogArticleView({ post, allPublishedPosts }: BlogArticleViewProp
             )}
           </div>
         </div>
+
+        {/* Policy-Safe Editorial Ad Container */}
+        <AdSlot slotId={process.env.NEXT_PUBLIC_ADSENSE_SLOT_BLOG} />
 
         {/* Internal Links to Popular PDF Tools */}
         <section className="mt-10 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs">

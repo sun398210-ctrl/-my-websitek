@@ -5,9 +5,9 @@ import { PrivacyPolicyContent } from "@/components/PrivacyPolicyContent";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Privacy Policy — Client-Side Processing & Data Disclosures",
+  title: "Privacy Policy — Local PDF Processing",
   description:
-    "PDF-Converter7 Privacy Policy: core PDF tools run locally inside browser RAM with zero document archiving, plus clear disclosures for optional Cloud AI & accounts.",
+    "PDF-Converter7 Privacy Policy: core PDF tools execute inside browser RAM with zero server storage, plus clear disclosures for AI & user accounts.",
   path: "/privacy-policy",
   keywords: [
     "PDF-Converter7 privacy policy",

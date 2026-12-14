@@ -51,7 +51,7 @@ interface QueuedFileItem {
   pageCount?: number;
 }
 
-const IMAGE_TOOLS = new Set(["jpg-to-pdf", "png-to-pdf", "image-to-pdf", "image-to-text"]);
+const IMAGE_TOOLS = new Set(["jpg-to-pdf", "png-to-pdf", "image-to-pdf", "heic-to-pdf", "image-to-text"]);
 const ORGANIZER_TOOLS = new Set([
   "organize-pdf",
   "rotate-pdf",
@@ -78,7 +78,8 @@ function fileMatchesTool(file: File, tool: ToolDefinition): boolean {
   if (tool.slug === "powerpoint-to-pdf") return /\.(pptx)$/.test(lower);
   if (tool.slug === "jpg-to-pdf") return /\.(jpe?g)$/.test(lower);
   if (tool.slug === "png-to-pdf") return /\.png$/.test(lower);
-  if (tool.slug === "image-to-pdf") return /\.(jpe?g|png|webp|gif|bmp|svg)$/.test(lower);
+  if (tool.slug === "heic-to-pdf") return /\.(heic|heif)$/.test(lower);
+  if (tool.slug === "image-to-pdf") return /\.(jpe?g|png|webp|gif|bmp|svg|heic|heif)$/.test(lower);
   if (tool.slug === "image-to-text") return /\.(jpe?g|png|webp|bmp)$/.test(lower);
   return lower.endsWith(".pdf");
 }
@@ -150,6 +151,12 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   const [pptMode, setPptMode] = useState<"editable" | "visual">("editable");
   const [excelOrientation, setExcelOrientation] = useState<"landscape" | "portrait">("landscape");
   const [compressLevel, setCompressLevel] = useState<CompressionLevel>("recommended");
+  const [targetMaxKb, setTargetMaxKb] = useState<number>(200);
+  const [cropTopPct, setCropTopPct] = useState<number>(6);
+  const [cropRightPct, setCropRightPct] = useState<number>(6);
+  const [cropBottomPct, setCropBottomPct] = useState<number>(6);
+  const [cropLeftPct, setCropLeftPct] = useState<number>(6);
+  const [cropRangeText, setCropRangeText] = useState<string>("");
   const [includePageHeaders, setIncludePageHeaders] = useState<boolean>(true);
 
   // Split PDF state
@@ -201,6 +208,27 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   const [aiEngine, setAiEngine] = useState<"local" | "cloud">("local");
   const [byokApiKey, setByokApiKey] = useState("");
   const [targetLang, setTargetLang] = useState("es");
+  const [serverAiReady, setServerAiReady] = useState<boolean | null>(null);
+  const hasChromeTranslator =
+    hydrated &&
+    typeof (globalThis as unknown as { Translator?: { create?: unknown } }).Translator
+      ?.create === "function";
+
+  useEffect(() => {
+    if (tool.slug !== "pdf-translator") return;
+    let active = true;
+    fetch("/api/health")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data: { cloudAiConfigured?: boolean } | null) => {
+        if (active && data && typeof data.cloudAiConfigured === "boolean") {
+          setServerAiReady(data.cloudAiConfigured);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [tool.slug]);
 
   // Track tool page view once per slug
   useEffect(() => {
@@ -378,9 +406,10 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
       return;
     }
 
-    if (!canConvert) {
+    // Never block 100% browser-only tools when billing is offline
+    if (tool.processingMode === "hybrid-ai" && !canConvert) {
       setError(
-        `You have used your ${dailyLimit} free conversions for today. Upgrade to Pro ($5/month unlimited) or enable Pro Demo below.`
+        `You have reached your ${dailyLimit} daily Cloud AI quota. Switch to Pro Demo or enter your own API key.`
       );
       return;
     }
@@ -420,7 +449,17 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             rangeText: splitMode === "extract" ? splitRangeText : undefined,
             chunkSize: splitChunkSize,
           },
-          compressPdf: { level: compressLevel },
+          compressPdf: {
+            level: compressLevel,
+            targetMaxKb: compressLevel === "target" ? targetMaxKb : undefined,
+          },
+          cropPdf: {
+            topPct: cropTopPct,
+            rightPct: cropRightPct,
+            bottomPct: cropBottomPct,
+            leftPct: cropLeftPct,
+            rangeText: cropRangeText.trim() || undefined,
+          },
           pdfToText: { includePageHeaders },
           organizePages: { specs: orgSpecs },
           rotatePdf: { pageRotations: orgRotations },
@@ -571,7 +610,12 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
         {hydrated && (
           <div className="mb-5 flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 px-4 py-2.5 text-xs">
             <span className="font-medium text-slate-600 dark:text-slate-300">
-              {plan === "pro" ? (
+              {tool.processingMode === "browser-only" ? (
+                <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-700 dark:text-emerald-300">
+                  <Lock className="w-3.5 h-3.5" />
+                  Unlimited Free Local Browser Processing (Up to {plan === "pro" ? 150 : 25} MB/file)
+                </span>
+              ) : plan === "pro" ? (
                 <span className="inline-flex items-center gap-1.5 font-semibold text-blue-700 dark:text-blue-300">
                   <Crown className="w-4 h-4" />
                   {tWork("proActiveBar")}
@@ -750,6 +794,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                             disabled={idx === 0}
                             onClick={() => moveItem(idx, -1)}
                             title="Move up"
+                            aria-label={`Move ${item.file.name} up`}
                             className="rounded-lg p-1.5 text-slate-500 hover:bg-white dark:hover:bg-slate-700 disabled:opacity-30 cursor-pointer"
                           >
                             <ArrowUp className="w-4 h-4" />
@@ -759,6 +804,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                             disabled={idx === queue.length - 1}
                             onClick={() => moveItem(idx, 1)}
                             title="Move down"
+                            aria-label={`Move ${item.file.name} down`}
                             className="rounded-lg p-1.5 text-slate-500 hover:bg-white dark:hover:bg-slate-700 disabled:opacity-30 cursor-pointer"
                           >
                             <ArrowDown className="w-4 h-4" />
@@ -769,6 +815,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                         type="button"
                         onClick={() => removeItem(item.id)}
                         title="Remove file"
+                        aria-label={`Remove ${item.file.name}`}
                         className="rounded-lg p-1.5 text-slate-400 hover:bg-red-50 hover:text-red-600 cursor-pointer"
                       >
                         <Trash2 className="w-4 h-4" />
@@ -1051,15 +1098,16 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 )}
 
                 {(tool.slug === "compress-pdf" || tool.slug === "batch-compress-pdf") && (
-                  <div className="space-y-2.5">
+                  <div className="space-y-3">
                     <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       {tWork("compressionLevelLabel")}
                     </label>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
                       {[
                         { id: "recommended" as const, title: tWork("levelRecommended"), desc: "Balanced quality & size" },
                         { id: "extreme" as const, title: tWork("levelMaximum"), desc: "Smallest output size" },
-                        { id: "lossless" as const, title: tWork("levelLossless"), desc: "Zero image re-encoding" },
+                        { id: "lossless" as const, title: tWork("levelLossless"), desc: "Vector text preserved" },
+                        { id: "target" as const, title: "Target File Size", desc: "Fit under portal KB/MB cap" },
                       ].map((lvl) => (
                         <button
                           key={lvl.id}
@@ -1077,6 +1125,125 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                           <div className="text-xs text-slate-500 dark:text-slate-400">{lvl.desc}</div>
                         </button>
                       ))}
+                    </div>
+
+                    {compressLevel === "target" && (
+                      <div className="rounded-xl border border-blue-200 dark:border-blue-800 bg-blue-50/50 dark:bg-blue-950/30 p-3.5 space-y-2.5 text-xs">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <span className="font-bold text-slate-800 dark:text-slate-200">
+                            Select Portal Size Cap (KB):
+                          </span>
+                          <div className="flex flex-wrap gap-1.5">
+                            {[
+                              { kb: 100, label: "100 KB" },
+                              { kb: 200, label: "200 KB" },
+                              { kb: 500, label: "500 KB" },
+                              { kb: 1024, label: "1 MB" },
+                              { kb: 2048, label: "2 MB" },
+                            ].map((p) => (
+                              <button
+                                key={p.kb}
+                                type="button"
+                                onClick={() => setTargetMaxKb(p.kb)}
+                                className={`rounded-lg border px-2.5 py-1 font-bold cursor-pointer ${
+                                  targetMaxKb === p.kb
+                                    ? "border-blue-600 bg-blue-600 text-white"
+                                    : "border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200"
+                                }`}
+                              >
+                                {p.label}
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <label htmlFor="target-kb-input" className="font-semibold text-slate-700 dark:text-slate-200">
+                            Custom Target (KB):
+                          </label>
+                          <input
+                            id="target-kb-input"
+                            type="number"
+                            min={20}
+                            max={50000}
+                            value={targetMaxKb}
+                            onChange={(e) => setTargetMaxKb(Math.max(20, Number(e.target.value) || 200))}
+                            className="w-28 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-xs"
+                          />
+                        </div>
+                      </div>
+                    )}
+
+                    <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                      Note: Recommended, Extreme, and Target modes optimize page bitmaps when smaller. Choose{" "}
+                      <strong>{tWork("levelLossless")}</strong> if your file must keep copyable vector text for ATS resume scanners.
+                    </p>
+                  </div>
+                )}
+
+                {tool.slug === "crop-pdf" && (
+                  <div className="space-y-3 text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                        Crop Margins (% of Page Width/Height)
+                      </span>
+                      <div className="flex flex-wrap gap-1.5">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setCropTopPct(6);
+                            setCropRightPct(6);
+                            setCropBottomPct(6);
+                            setCropLeftPct(6);
+                          }}
+                          className="rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 font-semibold hover:border-blue-500 cursor-pointer"
+                        >
+                          Trim Borders (6%)
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setCropTopPct(10);
+                            setCropRightPct(2);
+                            setCropBottomPct(10);
+                            setCropLeftPct(2);
+                          }}
+                          className="rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 font-semibold hover:border-blue-500 cursor-pointer"
+                        >
+                          Remove Headers &amp; Footers
+                        </button>
+                      </div>
+                    </div>
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                      {[
+                        { label: "Top (%)", val: cropTopPct, set: setCropTopPct },
+                        { label: "Right (%)", val: cropRightPct, set: setCropRightPct },
+                        { label: "Bottom (%)", val: cropBottomPct, set: setCropBottomPct },
+                        { label: "Left (%)", val: cropLeftPct, set: setCropLeftPct },
+                      ].map((edge) => (
+                        <label key={edge.label} className="block font-semibold text-slate-700 dark:text-slate-200">
+                          {edge.label}
+                          <input
+                            type="number"
+                            min={0}
+                            max={45}
+                            value={edge.val}
+                            onChange={(e) => edge.set(Math.max(0, Math.min(45, Number(e.target.value) || 0)))}
+                            className="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-sm text-slate-900 dark:text-white"
+                          />
+                        </label>
+                      ))}
+                    </div>
+                    <div>
+                      <label className="block font-semibold text-slate-700 dark:text-slate-200 mb-1">
+                        Optional Page Range (leave blank to crop every page):
+                      </label>
+                      <input
+                        type="text"
+                        value={cropRangeText}
+                        onChange={(e) => setCropRangeText(e.target.value)}
+                        placeholder="e.g. 1-3, 5"
+                        className="w-full sm:w-64 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-sm"
+                      />
                     </div>
                   </div>
                 )}
@@ -1464,6 +1631,26 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
 
                 {tool.slug === "pdf-translator" && (
                   <div className="space-y-3 text-xs">
+                    <div className="rounded-xl border border-blue-200 dark:border-blue-800 bg-blue-50/70 dark:bg-blue-950/40 p-3 text-slate-700 dark:text-slate-200">
+                      <span className="font-bold text-slate-900 dark:text-white">
+                        Translation Engine Status:{" "}
+                      </span>
+                      {hasChromeTranslator ? (
+                        <span className="text-emerald-700 dark:text-emerald-300 font-semibold">
+                          Chrome On-Device AI Translator detected (runs locally).
+                        </span>
+                      ) : serverAiReady ? (
+                        <span className="text-emerald-700 dark:text-emerald-300 font-semibold">
+                          Server Cloud AI translation active.
+                        </span>
+                      ) : (
+                        <span>
+                          Your current browser does not expose Chrome&apos;s on-device Translator API and no server LLM key is enabled. Paste your own temporary{" "}
+                          <strong>Gemini or OpenAI API key</strong> below (never stored on our servers) to translate directly into editable Word &amp; Text.
+                        </span>
+                      )}
+                    </div>
+
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <div>
                         <label className="block font-bold text-slate-700 dark:text-slate-200 mb-1">
@@ -1483,13 +1670,13 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                       </div>
                       <div>
                         <label className="block font-bold text-slate-700 dark:text-slate-200 mb-1">
-                          Optional Session AI Key (if server key not configured)
+                          Session AI Key (Gemini / OpenAI)
                         </label>
                         <input
                           type="password"
                           value={byokApiKey}
                           onChange={(e) => setByokApiKey(e.target.value)}
-                          placeholder="Optional Gemini / OpenAI API key"
+                          placeholder="Paste Gemini AIza... or OpenAI sk-... key"
                           className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-900 dark:text-white"
                         />
                       </div>
@@ -1632,6 +1819,25 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                     <RotateCcw className="w-4 h-4" />
                     {tWork("processAnother")}
                   </button>
+                </div>
+
+                {/* Next Logical Workflow Suggestions */}
+                <div className="pt-3 border-t border-emerald-200/70 dark:border-emerald-900 flex flex-wrap items-center gap-2 text-xs">
+                  <span className="font-bold text-slate-700 dark:text-slate-200">
+                    Next workflow:
+                  </span>
+                  {tool.relatedSlugs.slice(0, 4).map((relSlug) => (
+                    <Link
+                      key={relSlug}
+                      href={`/${relSlug}`}
+                      className="rounded-full border border-emerald-200 dark:border-emerald-800 bg-white dark:bg-slate-900 px-3 py-1 font-semibold text-emerald-700 dark:text-emerald-300 hover:border-blue-400 hover:text-blue-600 transition-colors"
+                    >
+                      {relSlug
+                        .split("-")
+                        .map((w) => (w === "pdf" || w === "jpg" || w === "png" || w === "heic" || w === "ocr" ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1)))
+                        .join(" ")}
+                    </Link>
+                  ))}
                 </div>
 
                 {result.items && result.items.length >= 1 && (

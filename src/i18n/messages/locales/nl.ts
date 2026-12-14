@@ -79,7 +79,7 @@ export const messages: AppMessages = {
     heroTitleHighlight: "Snel, gratis & privé",
     heroSubtitle:
       "Converteer PDF naar Word, Excel, PowerPoint, JPG of PNG; voeg samen, splits, comprimeer, bewerk, teken, beveilig en draai OCR lokaal in uw browser.",
-    trust1Label: "44 tools",
+    trust1Label: "46+ tools",
     trust1Sub: "100% werkende workflows",
     trust2Label: "Lokale RAM",
     trust2Sub: "Bestanden blijven op uw apparaat",
@@ -136,7 +136,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Alle FAQ bekijken",
     faqs: [
       { question: "Worden mijn PDF-bestanden naar externe servers gestuurd?", answer: "Alle kerntools draaien lokaal in het geheugen van uw browser zonder server-upload." },
-      { question: "Is PDF-Converter7 gratis en zonder watermerken?", answer: "Ja. Alle 44 tools werken zonder watermerk (5 gratis taken/dag tot 25 MB)." },
+      { question: "Is PDF-Converter7 gratis en zonder watermerken?", answer: "Ja. Alle 46 tools werken lokaal en onbeperkt in je browser (tot 25 MB/bestand, 50 dagelijkse Server/AI-taken) zonder watermerk." },
       { question: "Hoe houdt PDF naar Word koppen bewerkbaar?", answer: "De engine analyseert X/Y-coördinaten en bouwt echte OpenXML .docx-bestanden." },
       { question: "Kan ik gescande PDF's omzetten?", answer: "Ja, draai eerst OCR PDF om tekst selecteerbaar te maken." },
       { question: "Kan PDF ontgrendelen vergeten wachtwoorden kraken?", answer: "Nee. U moet wettelijke toestemming bevestigen en het geldige wachtwoord opgeven." },
@@ -148,7 +148,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "Privacybeleid lezen",
     dataDeletionInfo: "Gegevensverwijdering",
     planCardTitle: "Gratis plan vs Pro Preview",
-    planBullet1: "Gratis: Alle 44 tools, max 25 MB/bestand, 5 lokale taken per dag",
+    planBullet1: "Gratis: Onbeperkte lokale browsertools (46+), max 25 MB/bestand, 50 Server/AI-taken/dag",
     planBullet2: "Optioneel account: beheer voorkeuren & test Pro Preview",
     planBullet3: "Geen watermerken in resultaten",
     comparePlans: "Abonnementen vergelijken",

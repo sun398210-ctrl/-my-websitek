@@ -24,7 +24,7 @@ export const AI_TOOLS: ToolDefinition[] = [
     featured: true,
     processingMode: "hybrid-ai",
     searchAliases: ["summarize pdf", "tldr pdf", "executive summary pdf"],
-    seoTitle: "AI PDF Summarizer Free Online — Instant Key Takeaways & Executive Briefs",
+    seoTitle: "AI PDF Summarizer Free — Fast Key Takeaways",
     seoDescription:
       "Summarize long PDF documents into executive briefs and bullet points online free. Works locally via extractive NLP or via configured AI models.",
     keywords: ["AI PDF Summarizer", "summarize PDF online", "PDF summary generator"],
@@ -77,7 +77,7 @@ export const AI_TOOLS: ToolDefinition[] = [
     featured: true,
     processingMode: "hybrid-ai",
     searchAliases: ["ask questions about pdf", "pdf chatbot", "query pdf"],
-    seoTitle: "Chat With PDF Free Online — Ask Questions With Page Citations",
+    seoTitle: "Chat With PDF Free — Q&A With Page Citations",
     seoDescription:
       "Ask questions about any PDF document and get grounded, page-cited answers. Runs local passage search in browser plus optional LLM Q&A.",
     keywords: ["Chat With PDF", "Ask Questions About PDF", "PDF Q&A tool"],
@@ -184,7 +184,7 @@ export const AI_TOOLS: ToolDefinition[] = [
     badgeText: "Study Outlines",
     processingMode: "hybrid-ai",
     searchAliases: ["pdf to study notes", "lecture pdf to notes", "cornell notes from pdf"],
-    seoTitle: "PDF to Notes Free Online — Turn Textbooks & Slides Into Study Outlines",
+    seoTitle: "PDF to Notes Free Online — Structured Study Guides",
     seoDescription:
       "Transform long PDFs and lecture handouts into structured study notes, key definitions, and Markdown/Word outlines online free.",
     keywords: ["PDF to Notes", "PDF to study notes", "generate notes from PDF"],
@@ -235,7 +235,7 @@ export const AI_TOOLS: ToolDefinition[] = [
     badgeText: "XLSX / CSV / JSON",
     processingMode: "browser-only",
     searchAliases: ["pdf table extractor", "pdf to csv", "pdf to json table"],
-    seoTitle: "Extract Tables From PDF Free Online — Export to CSV, XLSX, JSON & Markdown",
+    seoTitle: "Extract PDF Tables Free — Export XLSX, CSV, JSON",
     seoDescription:
       "Detect and extract structured tables from PDF documents online free. Preview detected rows and export to Excel, CSV, JSON, or Markdown.",
     keywords: ["Extract tables from PDF", "PDF table extractor", "PDF to JSON table"],
@@ -343,7 +343,7 @@ export const AI_TOOLS: ToolDefinition[] = [
     badgeText: "OCR Engine",
     processingMode: "browser-only",
     searchAliases: ["photo to text", "screenshot to text", "ocr image online"],
-    seoTitle: "Image to Text (OCR) Converter Free Online — JPG & PNG to Text",
+    seoTitle: "Image to Text OCR Free — JPG & PNG Text Extractor",
     seoDescription:
       "Extract editable text from JPG, PNG, WebP, and screenshot images online free using browser-based Tesseract OCR with instant clipboard copy.",
     keywords: ["Image to Text", "OCR image online", "extract text from image free"],
@@ -394,7 +394,7 @@ export const AI_TOOLS: ToolDefinition[] = [
     badgeText: "Forensic Audit",
     processingMode: "browser-only",
     searchAliases: ["inspect pdf metadata", "check pdf fonts", "pdf word count", "analyze pdf"],
-    seoTitle: "PDF Document Analysis Free Online — Inspect Fonts, Metadata & Stats",
+    seoTitle: "PDF Analysis Free — Inspect Fonts, Box & Metadata",
     seoDescription:
       "Analyze PDF metadata, embedded fonts, page dimensions, word counts, form fields, and top keywords online free inside your browser.",
     keywords: ["PDF document analysis", "PDF metadata viewer", "PDF word counter", "check PDF fonts"],

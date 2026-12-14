@@ -22,9 +22,18 @@ export async function loadPdfJsDocument(
 ) {
   const pdfjs = await getPdfJs();
   const copy = new Uint8Array(buffer.slice(0));
+
+  let standardFontDataUrl = "/standard_fonts/";
+  if (typeof window === "undefined") {
+    const path = await import("node:path");
+    const fontDir = path.join(process.cwd(), "public", "standard_fonts").replace(/\\/g, "/");
+    standardFontDataUrl = fontDir.endsWith("/") ? fontDir : `${fontDir}/`;
+  }
+
   const loadingTask = pdfjs.getDocument({
     data: copy,
     password: options.password,
+    standardFontDataUrl,
     useWorkerFetch: false,
     ...(typeof window === "undefined" ? { disableWorker: true } : {}),
   } as Parameters<typeof pdfjs.getDocument>[0]);

@@ -2,7 +2,6 @@ import { BLOG_POSTS } from "@/lib/blog";
 import {
   buildBreadcrumbSchema,
   buildFaqSchema,
-  buildHowToSchema,
   buildWebApplicationSchema,
   SITE_NAME,
 } from "@/lib/seo";
@@ -52,12 +51,6 @@ export function ToolLandingPage({ slug }: { slug: ToolSlug }) {
 
   const faqJsonLd = buildFaqSchema(tool.faqs);
 
-  const howToJsonLd = buildHowToSchema({
-    name: `How to use ${tool.name} online`,
-    description: tool.tagline,
-    steps: tool.steps,
-  });
-
   const breadcrumbJsonLd = buildBreadcrumbSchema([
     { name: "Home", path: "/" },
     { name: "All PDF Tools", path: "/tools" },
@@ -73,10 +66,6 @@ export function ToolLandingPage({ slug }: { slug: ToolSlug }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }}
       />
       <script
         type="application/ld+json"

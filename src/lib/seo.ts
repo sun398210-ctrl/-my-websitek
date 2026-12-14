@@ -19,6 +19,23 @@ interface PageMetadataOptions {
   imageAlt?: string;
 }
 
+export function formatSeoTitle(rawTitle: string, absoluteTitle = false): {
+  titleField: Metadata["title"];
+  renderedTitle: string;
+} {
+  const clean = rawTitle.trim();
+  const suffix = ` | ${SITE_NAME}`;
+  if (absoluteTitle) {
+    const finalTitle = clean.length <= 60 ? clean : `${clean.slice(0, 57).trimEnd()}...`;
+    return { titleField: { absolute: finalTitle }, renderedTitle: finalTitle };
+  }
+  if (clean.length + suffix.length <= 60) {
+    return { titleField: clean, renderedTitle: `${clean}${suffix}` };
+  }
+  const finalAbsolute = clean.length <= 60 ? clean : `${clean.slice(0, 57).trimEnd()}...`;
+  return { titleField: { absolute: finalAbsolute }, renderedTitle: finalAbsolute };
+}
+
 export function buildPageMetadata({
   title,
   description,
@@ -33,11 +50,11 @@ export function buildPageMetadata({
   imageAlt,
 }: PageMetadataOptions): Metadata {
   const canonicalPath = path.startsWith("/") ? path : `/${path}`;
-  const fullOgTitle = absoluteTitle ? title : `${title} | ${SITE_NAME}`;
-  const resolvedAlt = imageAlt || fullOgTitle;
+  const { titleField, renderedTitle } = formatSeoTitle(title, absoluteTitle);
+  const resolvedAlt = imageAlt || renderedTitle;
 
   return {
-    title: absoluteTitle ? { absolute: title } : title,
+    title: titleField,
     description,
     keywords,
     alternates: {
@@ -48,7 +65,7 @@ export function buildPageMetadata({
       url: canonicalPath,
       siteName: SITE_NAME,
       locale: "en_US",
-      title: fullOgTitle,
+      title: renderedTitle,
       description,
       ...(publishedTime ? { publishedTime } : {}),
       ...(modifiedTime ? { modifiedTime } : {}),
@@ -63,7 +80,7 @@ export function buildPageMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: fullOgTitle,
+      title: renderedTitle,
       description,
       images: [imagePath],
     },

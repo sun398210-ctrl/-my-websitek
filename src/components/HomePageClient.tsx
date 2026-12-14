@@ -205,7 +205,7 @@ export function HomePageClient({
 
       {/* 3. ALL PDF TOOLS (INTERACTIVE SEARCH + 6 CATEGORY TABS) */}
       <div className="bg-slate-50 dark:bg-slate-900/40 border-y border-slate-200 dark:border-slate-800">
-        <ToolsCatalogSection />
+        <ToolsCatalogSection maxInitialAll={12} />
       </div>
 
       {/* 4. FEATURED PDF TOOLS */}

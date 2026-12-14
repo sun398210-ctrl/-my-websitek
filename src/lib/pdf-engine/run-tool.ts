@@ -7,8 +7,10 @@ import {
 import { analyzePdfDocumentTool } from "./analyze-pdf";
 import {
   compressPdfBatch,
+  type CompressPdfOptions,
   type CompressionLevel,
 } from "./compress-pdf";
+import { cropPdfFile, type CropPdfOptions } from "./crop-pdf";
 import {
   addPageNumbersToPdf,
   addWatermarkToPdf,
@@ -60,7 +62,8 @@ export interface UnifiedToolOptions {
   pdfToImage?: PdfToImageOptions;
   jpgToPdf?: JpgToPdfOptions;
   splitPdf?: SplitPdfOptions;
-  compressPdf?: { level: CompressionLevel };
+  compressPdf?: CompressPdfOptions | { level: CompressionLevel; targetMaxKb?: number };
+  cropPdf?: CropPdfOptions;
   pdfToText?: PdfToTextOptions;
   pdfToPpt?: PdfToPptOptions;
   excelToPdf?: ExcelToPdfOptions;
@@ -128,8 +131,12 @@ export async function runToolConversion(
       );
     case "image-to-pdf":
       return convertJpgToPdf(files, options.jpgToPdf, onProgress);
+    case "heic-to-pdf":
+      return convertJpgToPdf(files, options.jpgToPdf, onProgress);
     case "merge-pdf":
       return mergePdfFiles(files, onProgress);
+    case "crop-pdf":
+      return cropPdfFile(files[0], options.cropPdf, onProgress);
     case "split-pdf":
       return splitPdfFile(
         files[0],
@@ -173,13 +180,13 @@ export async function runToolConversion(
     case "compress-pdf":
       return compressPdfBatch(
         files,
-        options.compressPdf?.level ?? "recommended",
+        options.compressPdf ?? { level: "recommended" },
         onProgress
       );
     case "batch-compress-pdf":
       return compressPdfBatch(
         files,
-        options.compressPdf?.level ?? "recommended",
+        options.compressPdf ?? { level: "recommended" },
         onProgress
       );
     case "edit-pdf":

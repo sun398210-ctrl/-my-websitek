@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    unoptimized: true,
+    formats: ["image/avif", "image/webp"],
   },
   turbopack: {
     resolveAlias: {
@@ -60,6 +60,16 @@ const nextConfig: NextConfig = {
         destination: "/chat-with-pdf",
         permanent: true,
       },
+      {
+        source: "/privacy",
+        destination: "/privacy-policy",
+        permanent: true,
+      },
+      {
+        source: "/terms",
+        destination: "/terms-and-conditions",
+        permanent: true,
+      },
     ];
   },
   async headers() {
@@ -90,11 +100,24 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: "/(admin|account|login)(.*)",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
+          },
+        ],
+      },
+      {
         source: "/api/(.*)",
         headers: [
           {
             key: "Cache-Control",
             value: "no-store, max-age=0",
+          },
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
           },
         ],
       },

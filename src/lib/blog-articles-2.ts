@@ -5,7 +5,7 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
   {
     id: "art-06",
     slug: "how-to-convert-pdf-to-jpg",
-    title: "PDF to JPG: How to Convert PDF Pages into High-Quality JPG Images",
+    title: "PDF to JPG: Convert PDF Pages to Sharp Images",
     shortTitle: "PDF to JPG High-Quality Guide",
     category: "Conversion Guides",
     tags: ["PDF to JPG", "DPI", "JPEG Export", "Images"],
@@ -15,7 +15,7 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-13",
-    seoTitle: "PDF to JPG: How to Convert PDF Pages into High-Quality JPG Images",
+    seoTitle: "PDF to JPG: Convert PDF Pages to Sharp Images",
     seoDescription:
       "Export sharp 72, 144, or 216 DPI JPG images from any PDF without dark background bugs or blurry screenshots. Complete guide and troubleshooting.",
     keywords: [
@@ -26,7 +26,7 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
     ],
     relatedToolSlug: "pdf-to-jpg",
     relatedToolName: "PDF to JPG",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/how-to-convert-pdf-to-jpg.png",
     featuredImageAlt: "High-DPI PDF to JPG page rendering on PDF-Converter7",
     author: EDITORIAL_AUTHORS.engineering,
     excerpt:
@@ -158,7 +158,7 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-10",
     updatedAt: "2026-12-13",
-    seoTitle: "JPG to PDF: How to Convert Multiple JPG Images into One PDF Free",
+    seoTitle: "JPG to PDF: Combine Multiple JPG Photos Into PDF",
     seoDescription:
       "Turn one or dozens of JPG photos into a single ordered PDF with A4, Letter, or Fit-to-Image sizing and automatic orientation matching.",
     keywords: [
@@ -169,7 +169,7 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
     ],
     relatedToolSlug: "jpg-to-pdf",
     relatedToolName: "JPG to PDF",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/jpg-to-pdf-complete-guide.png",
     featuredImageAlt: "Combining multiple JPG images into one multi-page PDF",
     author: EDITORIAL_AUTHORS.productivity,
     excerpt:
@@ -301,7 +301,7 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-13",
-    seoTitle: "Edit PDF Online: Complete Guide to Editing PDF Documents Free",
+    seoTitle: "Edit PDF Online: Modify PDF Documents Free Guide",
     seoDescription:
       "Learn how to edit PDFs online free without watermarks: add text, insert images, highlight passages, cover typos with whiteout, draw, and save cleanly.",
     keywords: [
@@ -312,7 +312,7 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
     ],
     relatedToolSlug: "edit-pdf",
     relatedToolName: "Edit PDF Online",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/how-to-edit-pdf-online.png",
     featuredImageAlt: "Interactive browser PDF editor canvas adding text, highlights, and shapes",
     author: EDITORIAL_AUTHORS.engineering,
     excerpt:
@@ -443,7 +443,7 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-10",
     updatedAt: "2026-12-13",
-    seoTitle: "PDF to Excel: Extract PDF Tables Into Editable XLSX & CSV Free",
+    seoTitle: "PDF to Excel: Extract Tables to XLSX & CSV Free",
     seoDescription:
       "Extract financial tables, invoices, and structured columns from PDFs into native .xlsx spreadsheets and .csv files without manual retyping.",
     keywords: [
@@ -454,7 +454,7 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
     ],
     relatedToolSlug: "pdf-to-excel",
     relatedToolName: "PDF to Excel",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/pdf-to-excel-extract-tables-guide.png",
     featuredImageAlt: "Extracting structured columns from PDF reports into Excel XLSX workbooks",
     author: EDITORIAL_AUTHORS.engineering,
     excerpt:
@@ -585,7 +585,7 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-13",
-    seoTitle: "Split PDF: How to Separate PDF Pages into Multiple Files Free",
+    seoTitle: "Split PDF: Extract & Separate PDF Pages Online",
     seoDescription:
       "Separate large PDFs into custom page ranges, individual single-page PDFs, or equal N-page chunks visually inside your browser without watermarks.",
     keywords: [
@@ -596,7 +596,7 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
     ],
     relatedToolSlug: "split-pdf",
     relatedToolName: "Split PDF",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/how-to-split-pdf-pages.png",
     featuredImageAlt: "Visual thumbnail grid for splitting PDF pages on PDF-Converter7",
     author: EDITORIAL_AUTHORS.productivity,
     excerpt:

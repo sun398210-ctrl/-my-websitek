@@ -363,7 +363,9 @@ export function Navbar() {
                   { href: "/disclaimer", label: tNav("disclaimer") },
                   { href: "/sitemap", label: tNav("htmlSitemap") },
                   { href: "/account", label: tNav("userDashboard") },
-                  { href: "/admin", label: tNav("adminConsole") },
+                  ...(user?.role === "admin"
+                    ? [{ href: "/admin", label: tNav("adminConsole") }]
+                    : []),
                 ].map((item) => (
                   <Link
                     key={item.href}
@@ -547,7 +549,9 @@ export function Navbar() {
               { href: "/about", label: tNav("about") },
               { href: "/contact", label: tNav("contact") },
               { href: "/account", label: tNav("userDashboard") },
-              { href: "/admin", label: tNav("adminConsole") },
+              ...(user?.role === "admin"
+                ? [{ href: "/admin", label: tNav("adminConsole") }]
+                : []),
               { href: "/privacy-policy", label: tNav("privacyPolicy") },
               { href: "/terms-and-conditions", label: tNav("termsOfService") },
               { href: "/cookie-policy", label: tNav("cookiePolicy") },

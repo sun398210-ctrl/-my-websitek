@@ -24,7 +24,7 @@ export const EDITING_TOOLS: ToolDefinition[] = [
     featured: true,
     processingMode: "browser-only",
     searchAliases: ["pdf editor free", "online pdf editor", "modify pdf online", "whiteout pdf"],
-    seoTitle: "Edit PDF Online Free — Interactive PDF Editor Without Watermarks",
+    seoTitle: "Edit PDF Online Free — Add Text, Draw & Stamp",
     seoDescription:
       "Edit PDF files online free inside your browser. Add text, images, shapes, highlights, whiteout blocks, and drawings with zero watermarks.",
     keywords: ["Edit PDF Online", "PDF Editor Free", "online PDF editor", "edit PDF without Adobe"],
@@ -131,7 +131,7 @@ export const EDITING_TOOLS: ToolDefinition[] = [
     badgeText: "Logo & Stamp",
     processingMode: "browser-only",
     searchAliases: ["insert image in pdf", "add logo to pdf", "paste photo into pdf"],
-    seoTitle: "Add Images to PDF Free Online — Insert Logos & Photos Into PDF",
+    seoTitle: "Add Images to PDF Free — Stamp Photos & Logos",
     seoDescription:
       "Place JPG or PNG images, company logos, and stamps onto any PDF page online free inside your browser with live visual preview.",
     keywords: ["Add images to PDF", "insert photo in PDF", "add logo to PDF online"],
@@ -182,7 +182,7 @@ export const EDITING_TOOLS: ToolDefinition[] = [
     badgeText: "Bates & Page #",
     processingMode: "browser-only",
     searchAliases: ["number pdf pages", "bates numbering pdf", "footer page numbers pdf"],
-    seoTitle: "Add Page Numbers to PDF Free Online — Custom Headers & Footers",
+    seoTitle: "Add Page Numbers to PDF Free — Headers & Footers",
     seoDescription:
       "Insert customizable page numbers into PDF files online free. Pick position, number format, start page, and skip cover page in your browser.",
     keywords: ["Add page numbers to PDF", "number PDF pages online", "PDF pagination tool"],
@@ -438,7 +438,7 @@ export const EDITING_TOOLS: ToolDefinition[] = [
     badgeText: "AcroForm + Flat",
     processingMode: "browser-only",
     searchAliases: ["fillable pdf editor", "fill out pdf form", "flatten pdf form"],
-    seoTitle: "Fill PDF Forms Online Free — Interactive AcroForm & Flat Form Filler",
+    seoTitle: "Fill PDF Forms Online Free — Type & Sign Forms",
     seoDescription:
       "Fill interactive PDF forms (text inputs, checkboxes, dropdowns, radio buttons) or flat PDF forms online free and optionally flatten fields.",
     keywords: ["Fill PDF forms", "fillable PDF online", "fill out PDF form free"],

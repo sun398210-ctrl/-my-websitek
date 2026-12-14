@@ -9,9 +9,9 @@ import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 export const revalidate = 60;
 
 export const metadata = buildPageMetadata({
-  title: "PDF Knowledge Base & Educational Blog Guides",
+  title: "PDF Knowledge Base & Tutorials",
   description:
-    "In-depth, practical guides on converting, merging, compressing, editing, signing, OCR scanning, protecting, and translating PDF documents online safely.",
+    "Practical guides on converting, merging, compressing, editing, signing, OCR scanning, protecting, and translating PDF documents online safely.",
   path: "/blog",
   keywords: [
     "PDF guides",

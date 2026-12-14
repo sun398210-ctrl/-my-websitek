@@ -5,9 +5,9 @@ import { buildBreadcrumbSchema, buildFaqSchema, buildPageMetadata } from "@/lib/
 import { POPULAR_TOOL_SLUGS, TOOLS } from "@/lib/tools";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "FAQ — Frequently Asked Questions About PDF-Converter7",
+  title: "FAQ — Questions About PDF-Converter7",
   description:
-    "Clear answers about PDF-Converter7 privacy, offline browser processing, file limits, PDF to Word, Excel extraction, OCR, QPDF decryption, redaction, and accounts.",
+    "Clear answers about browser PDF privacy, file size limits, PDF to Word formatting, Excel extraction, OCR, QPDF decryption, redaction, and accounts.",
   path: "/faq",
   keywords: [
     "PDF-Converter7 FAQ",
@@ -53,7 +53,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "What are Free Plan vs Pro Preview limits?",
-    a: "Free users can process files right away without registration (default 5 daily local runs up to 25 MB/file). Pro Preview demonstrates unlocked daily limits and larger local file caps without taking real payment until billing is configured.",
+    a: "Free users enjoy unlimited core local conversions right away without registration (up to 25 MB/file in browser memory, plus generous Cloud AI allowance). Pro Preview demonstrates unlocked larger file budgets (150 MB+) without taking payment until billing is configured.",
   },
 ];
 

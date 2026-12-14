@@ -51,7 +51,7 @@ export function PricingCards() {
           <ul className="mt-6 space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
             {[
               `Access to all ${TOOLS.length} PDF-Converter7 tools`,
-              `Up to ${dailyLimit} daily local conversions tracked per browser`,
+              "Unlimited local browser-RAM conversions for core tools",
               "Up to 25 MB per file in local browser memory",
               "Zero promotional watermarks on any download",
               "100% client-side processing for core tools",

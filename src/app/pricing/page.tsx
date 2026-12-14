@@ -6,9 +6,9 @@ import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Pricing & Plans — Free PDF Tools & Pro Preview",
+  title: "Pricing & Plans — Free & Pro Preview",
   description:
-    "Compare PDF-Converter7 Free (no signup required across 44 browser PDF tools) and Pro Workspace Preview (higher file limits, unlimited batch tools, $0 during preview).",
+    "Compare PDF-Converter7 Free access across browser PDF tools (no signup, zero watermarks) with higher file-limit Pro Preview options.",
   path: "/pricing",
 });
 

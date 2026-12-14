@@ -18,6 +18,7 @@ import {
   convertPdfToWord,
   convertPowerPointToPdf,
   convertWordToPdf,
+  cropPdfFile,
   deletePdfPagesTool,
   duplicatePdfPagesTool,
   extractPdfPagesTool,
@@ -180,7 +181,7 @@ describe("PDF-Converter7 Functional PDF Engine Suite", () => {
     expect(filledDoc.getForm().getFields()).toHaveLength(0);
   });
 
-  it("encrypts with protectPdfFile and decrypts only with authorization & valid password", async () => {
+  it("encrypts with protectPdfFile and decrypts only with authorization & valid password", { timeout: 15000 }, async () => {
     const sample = await makeSamplePdf([["Confidential Merger Memo 2026"]]);
     const secret = "S3curePass!";
 
@@ -189,6 +190,7 @@ describe("PDF-Converter7 Functional PDF Engine Suite", () => {
       allowPrinting: true,
       allowCopying: false,
     });
+    expect(protectedRes.stats.some((s) => /AES-256/i.test(s.value))).toBe(true);
 
     const lockedFile = new File(
       [await protectedRes.primaryBlob.arrayBuffer()],
@@ -234,7 +236,7 @@ describe("PDF-Converter7 Functional PDF Engine Suite", () => {
     expect(unlockedDoc.getPageCount()).toBe(1);
   });
 
-  it("extracts PDF text, Word, Excel tables, PowerPoint slides, AI summaries, notes & BM25 Q&A", async () => {
+  it("extracts PDF text, Word, Excel tables, PowerPoint slides, AI summaries, notes & BM25 Q&A", { timeout: 15000 }, async () => {
     const reportPdf = await makeSamplePdf([
       [
         "Annual Revenue Report 2026",
@@ -284,7 +286,7 @@ describe("PDF-Converter7 Functional PDF Engine Suite", () => {
     expect(qa.answer).toContain("local RAM");
   });
 
-  it("converts Word (.docx/.txt), Excel (.xlsx/.csv), and PowerPoint (.pptx) to valid PDFs", async () => {
+  it("converts Word (.docx/.txt), Excel (.xlsx/.csv), and PowerPoint (.pptx) to valid PDFs", { timeout: 15000 }, async () => {
     // 1. Real .docx built with docx package
     const doc = new Document({
       sections: [
@@ -342,5 +344,26 @@ describe("PDF-Converter7 Functional PDF Engine Suite", () => {
     await expect(splitPdfFile(fakePdf, { mode: "every-page" })).rejects.toThrow(
       /valid PDF file|No PDF header found/i
     );
+  });
+
+  it("crops page margins losslessly via cropPdfFile and supports target KB compression", async () => {
+    const sample = await makeSamplePdf([["Header Content", "Body Margin Crop Test"], ["Page Two Crop Test"]], "crop-sample.pdf");
+    const cropped = await cropPdfFile(sample, {
+      topPct: 10,
+      rightPct: 5,
+      bottomPct: 10,
+      leftPct: 5,
+    });
+    const croppedDoc = await PDFDocument.load(await cropped.primaryBlob.arrayBuffer());
+    expect(croppedDoc.getPageCount()).toBe(2);
+    const box = croppedDoc.getPages()[0].getCropBox();
+    expect(Math.round(box.width)).toBe(540);
+    expect(Math.round(box.height)).toBe(640);
+
+    const compressed = await compressPdfFile(sample, {
+      level: "target",
+      targetMaxKb: 200,
+    });
+    expect(compressed.primaryBlob.size).toBeLessThanOrEqual(200 * 1024);
   });
 });

@@ -17,6 +17,64 @@ export interface ProtectPdfOptions {
   allowAnnotating?: boolean;
 }
 
+async function tryEncryptWithQpdfWasm(
+  inputBytes: Uint8Array,
+  userPassword: string,
+  options: ProtectPdfOptions
+): Promise<Uint8Array | null> {
+  try {
+    const qpdfModule = (await import("@neslinesli93/qpdf-wasm")).default;
+    const qpdf = await qpdfModule({
+      locateFile: () =>
+        typeof window !== "undefined"
+          ? "/qpdf.wasm"
+          : `${process.cwd()}/public/qpdf.wasm`,
+    });
+
+    const rawOwner = options.ownerPassword?.trim();
+    const ownerPw =
+      rawOwner && rawOwner !== userPassword ? rawOwner : `${userPassword}-owner`;
+    const allowPrint = (options.allowPrinting ?? true) ? "--print=full" : "--print=none";
+    const allowExtract = (options.allowCopying ?? false) ? "--extract=y" : "--extract=n";
+    const allowModify = (options.allowModifying ?? false) ? "--modify=all" : "--modify=none";
+
+    const inPath = "/protect-in.pdf";
+    const outPath = "/protect-out.pdf";
+    const fsAny = qpdf.FS as unknown as {
+      writeFile: (path: string, data: Uint8Array) => void;
+      readFile: (path: string) => Uint8Array;
+      unlink?: (path: string) => void;
+    };
+    fsAny.writeFile(inPath, inputBytes);
+
+    const exitCode = qpdf.callMain([
+      "--encrypt",
+      userPassword,
+      ownerPw,
+      "256",
+      allowPrint,
+      allowExtract,
+      allowModify,
+      "--",
+      inPath,
+      outPath,
+    ]);
+    if (exitCode !== 0) {
+      return null;
+    }
+    const out = fsAny.readFile(outPath);
+    try {
+      fsAny.unlink?.(inPath);
+      fsAny.unlink?.(outPath);
+    } catch {
+      // Ignore cleanup failures inside Emscripten memory FS
+    }
+    return out && out.byteLength > 0 ? out : null;
+  } catch {
+    return null;
+  }
+}
+
 export async function protectPdfFile(
   file: File,
   options: ProtectPdfOptions,
@@ -31,30 +89,54 @@ export async function protectPdfFile(
   const buffer = await readValidPdfBuffer(file);
   const inputBytes = new Uint8Array(buffer);
 
-  onProgress?.(45, "Encrypting PDF with RC4 128-bit protection...");
-  const { encryptPDF } = await import("@pdfsmaller/pdf-encrypt-lite");
-
-  let encryptedBytes: Uint8Array;
+  // Verify input isn't already password-encrypted before re-encrypting
   try {
-    encryptedBytes = await encryptPDF(inputBytes, userPassword, {
-      ownerPassword: options.ownerPassword?.trim() || `${userPassword}-owner`,
-      allowPrinting: options.allowPrinting ?? true,
-      allowCopying: options.allowCopying ?? false,
-      allowModifying: options.allowModifying ?? false,
-      allowAnnotating: options.allowAnnotating ?? false,
-      allowFillingForms: true,
-      allowExtraction: options.allowCopying ?? false,
-      allowAssembly: options.allowModifying ?? false,
-      allowHighQualityPrint: options.allowPrinting ?? true,
-    });
-  } catch (err) {
-    const msg = err instanceof Error ? err.message : String(err);
-    if (/already.*encrypt/i.test(msg)) {
+    const probeDoc = await PDFDocument.load(buffer, { ignoreEncryption: true });
+    if (probeDoc.isEncrypted) {
       throw new Error(
         "This PDF is already password-encrypted. Unlock it first using Unlock PDF before applying a new password."
       );
     }
-    throw new Error(`PDF encryption failed: ${msg}`);
+  } catch (probeErr) {
+    if (probeErr instanceof Error && /already password-encrypted/i.test(probeErr.message)) {
+      throw probeErr;
+    }
+  }
+
+  onProgress?.(45, "Encrypting PDF with 256-bit AES protection...");
+  const aesBytes = await tryEncryptWithQpdfWasm(inputBytes, userPassword, options);
+
+  let encryptedBytes: Uint8Array;
+  let encryptionLabel = "AES-256 (QPDF)";
+
+  if (aesBytes) {
+    encryptedBytes = aesBytes;
+  } else {
+    encryptionLabel = "RC4 128-bit";
+    onProgress?.(55, "Applying fallback RC4 128-bit PDF encryption...");
+    const { encryptPDF } = await import("@pdfsmaller/pdf-encrypt-lite");
+
+    try {
+      encryptedBytes = await encryptPDF(inputBytes, userPassword, {
+        ownerPassword: options.ownerPassword?.trim() || `${userPassword}-owner`,
+        allowPrinting: options.allowPrinting ?? true,
+        allowCopying: options.allowCopying ?? false,
+        allowModifying: options.allowModifying ?? false,
+        allowAnnotating: options.allowAnnotating ?? false,
+        allowFillingForms: true,
+        allowExtraction: options.allowCopying ?? false,
+        allowAssembly: options.allowModifying ?? false,
+        allowHighQualityPrint: options.allowPrinting ?? true,
+      });
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err);
+      if (/already.*encrypt/i.test(msg)) {
+        throw new Error(
+          "This PDF is already password-encrypted. Unlock it first using Unlock PDF before applying a new password."
+        );
+      }
+      throw new Error(`PDF encryption failed: ${msg}`);
+    }
   }
 
   const blob = new Blob([encryptedBytes.slice()], { type: "application/pdf" });
@@ -63,9 +145,9 @@ export async function protectPdfFile(
   return {
     primaryBlob: blob,
     primaryFilename: `${stripExtension(file.name)}-protected.pdf`,
-    summary: `Encrypted "${file.name}" with 128-bit PDF password protection locally in your browser.`,
+    summary: `Encrypted "${file.name}" with ${encryptionLabel} password protection locally in your browser.`,
     stats: [
-      { label: "Encryption", value: "RC4 128-bit" },
+      { label: "Encryption", value: encryptionLabel },
       { label: "Printing", value: (options.allowPrinting ?? true) ? "Allowed" : "Restricted" },
       { label: "Copying", value: (options.allowCopying ?? false) ? "Allowed" : "Restricted" },
       { label: "Output Size", value: formatBytes(blob.size) },

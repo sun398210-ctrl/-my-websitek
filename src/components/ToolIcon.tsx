@@ -3,6 +3,7 @@ import {
   ArrowDownUp,
   BookOpen,
   CopyPlus,
+  Crop,
   Edit3,
   EyeOff,
   FileCheck2,
@@ -61,7 +62,10 @@ export function ToolIcon({ slug, className = "w-6 h-6" }: ToolIconProps) {
     case "jpg-to-pdf":
     case "png-to-pdf":
     case "image-to-pdf":
+    case "heic-to-pdf":
       return <ImagePlus className={className} strokeWidth={1.9} />;
+    case "crop-pdf":
+      return <Crop className={className} strokeWidth={1.9} />;
     case "pdf-to-text":
       return <AlignLeft className={className} strokeWidth={1.9} />;
     case "merge-pdf":

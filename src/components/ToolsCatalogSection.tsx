@@ -23,6 +23,7 @@ interface ToolsCatalogSectionProps {
   heading?: string;
   subtitle?: string;
   id?: string;
+  maxInitialAll?: number;
 }
 
 function CatalogToolCard({ tool }: { tool: ToolDefinition }) {
@@ -89,6 +90,7 @@ export function ToolsCatalogSection({
   heading,
   subtitle,
   id = "all-tools",
+  maxInitialAll,
 }: ToolsCatalogSectionProps) {
   const tHome = useTranslations("home");
   const tCat = useTranslations("categories");
@@ -98,6 +100,7 @@ export function ToolsCatalogSection({
   const [selectedCategory, setSelectedCategory] = useState<ToolCategoryId | "all">(
     initialCategory
   );
+  const [expandedAll, setExpandedAll] = useState(false);
 
   const resolvedHeading = heading ?? tHome("allToolsTitle");
   const resolvedSubtitle = subtitle ?? tHome("allToolsSubtitle");
@@ -223,11 +226,42 @@ export function ToolsCatalogSection({
           </button>
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {filteredTools.map((tool) => (
-            <CatalogToolCard key={tool.slug} tool={tool} />
-          ))}
-        </div>
+        <>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {(maxInitialAll &&
+            !expandedAll &&
+            selectedCategory === "all" &&
+            !query.trim()
+              ? filteredTools.slice(0, maxInitialAll)
+              : filteredTools
+            ).map((tool) => (
+              <CatalogToolCard key={tool.slug} tool={tool} />
+            ))}
+          </div>
+
+          {maxInitialAll &&
+            !expandedAll &&
+            selectedCategory === "all" &&
+            !query.trim() &&
+            filteredTools.length > maxInitialAll && (
+              <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => setExpandedAll(true)}
+                  className="inline-flex items-center gap-2 rounded-full bg-slate-900 dark:bg-blue-600 px-6 py-3 text-sm font-bold text-white shadow-sm hover:opacity-90 transition-opacity cursor-pointer"
+                >
+                  Show All {filteredTools.length} PDF Tools
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+                <Link
+                  href="/tools"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-400"
+                >
+                  Open Full Tools Directory
+                </Link>
+              </div>
+            )}
+        </>
       )}
     </section>
   );

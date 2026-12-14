@@ -79,7 +79,7 @@ export const messages: AppMessages = {
     heroTitleHighlight: "Schnell, gratis & privat",
     heroSubtitle:
       "Konvertiere PDF in Word, Excel, PowerPoint, JPG oder PNG; füge zusammen, teile, komprimiere, bearbeite, unterschreibe, schütze und starte OCR direkt im Browser.",
-    trust1Label: "44 Tools",
+    trust1Label: "46+ Tools",
     trust1Sub: "100 % echte Funktionen",
     trust2Label: "Lokaler RAM",
     trust2Sub: "Dateien bleiben auf dem Gerät",
@@ -136,7 +136,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Alle FAQ anzeigen",
     faqs: [
       { question: "Werden meine PDFs auf fremde Server hochgeladen?", answer: "Alle Kerntools arbeiten lokal im Arbeitsspeicher deines Browsers ohne Upload." },
-      { question: "Ist PDF-Converter7 kostenlos und ohne Wasserzeichen?", answer: "Ja. Alle 44 Tools sind ohne Wasserzeichen frei nutzbar (5 lokale Vorgänge täglich bis 25 MB)." },
+      { question: "Ist PDF-Converter7 kostenlos und ohne Wasserzeichen?", answer: "Ja. Alle 46 Tools sind unbegrenzt lokal im Browser nutzbar (bis 25 MB/Datei, 50 tägliche Server-/KI-Aufgaben) ohne Wasserzeichen." },
       { question: "Wie bleiben Überschriften in PDF zu Word bearbeitbar?", answer: "Die Engine wertet X/Y-Koordinaten und Schriftgrößen aus und erzeugt echte .docx-Dateien." },
       { question: "Kann ich gescannte PDFs in Text oder Tabellen umwandeln?", answer: "Ja. Nutze zuerst OCR PDF zur Texterkennung vor dem Export." },
       { question: "Kann PDF entsperren vergessene Passwörter knacken?", answer: "Nein. Du musst deine Berechtigung bestätigen und das gültige Passwort angeben." },
@@ -148,7 +148,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "Datenschutzerklärung",
     dataDeletionInfo: "Datenlöschung",
     planCardTitle: "Gratis-Tarif vs. Pro-Vorschau",
-    planBullet1: "Gratis: Alle 44 Tools, bis 25 MB/Datei, 5 lokale Aufgaben pro Tag",
+    planBullet1: "Gratis: Unbegrenzte lokale Browser-Tools (46+), bis 25 MB/Datei, 50 Server-/KI-Aufgaben/Tag",
     planBullet2: "Optionales Konto: Einstellungen speichern & Pro-Vorschau testen",
     planBullet3: "Keine Werbung im Dokument & keine Wasserzeichen",
     comparePlans: "Tarife vergleichen",

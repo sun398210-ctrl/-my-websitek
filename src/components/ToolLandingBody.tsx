@@ -20,6 +20,7 @@ import { SITE_NAME } from "@/lib/seo";
 import { TOOLS, type ToolDefinition } from "@/lib/tools";
 import { ToolIcon } from "./ToolIcon";
 import { ToolWorkspace } from "./ToolWorkspace";
+import { AdSlot } from "./AdSlot";
 
 export interface SerializedRelatedPost {
   slug: string;
@@ -212,6 +213,9 @@ export function ToolLandingBody({
           ))}
         </div>
       </section>
+
+      {/* Policy-Safe Editorial Ad Container (below instructions & FAQs, far from upload/download controls) */}
+      <AdSlot slotId={process.env.NEXT_PUBLIC_ADSENSE_SLOT_TOOL} />
 
       {/* Related Blog Guides */}
       {relatedPosts.length > 0 && (

@@ -8,9 +8,9 @@ import { getToolsByCategory, TOOL_CATEGORIES, TOOLS } from "@/lib/tools";
 export const revalidate = 60;
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "HTML Sitemap — All Tools, Guides & Support Pages",
+  title: "HTML Sitemap — All Tools & Guides",
   description:
-    "Explore the complete PDF-Converter7 HTML sitemap: 44 working browser PDF tools across 6 categories, educational blog tutorials, privacy/legal disclosures, and account tools.",
+    "Browse the full PDF-Converter7 HTML sitemap: 45+ working browser PDF tools across 6 categories, educational blog tutorials, and legal disclosures.",
   path: "/sitemap",
   keywords: ["PDF-Converter7 sitemap", "all PDF tools list", "PDF blog sitemap"],
 });
@@ -99,7 +99,7 @@ export default async function HtmlSitemapPage() {
           </div>
         </section>
 
-        {/* All 44 PDF Tools Grouped by Category */}
+        {/* All PDF Tools Grouped by Category */}
         <section className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xs space-y-6">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2.5">

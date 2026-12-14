@@ -15,7 +15,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-13",
-    seoTitle: "Image to PDF: Turn Any Image Format into Professional PDFs Free",
+    seoTitle: "Image to PDF: Combine JPG, PNG & HEIC to PDF",
     seoDescription:
       "Convert JPG, PNG, WebP, GIF, BMP, and SVG images into formatted PDFs with 1-up, 2-up, and 4-up contact sheet grid layouts in your browser.",
     keywords: [
@@ -26,7 +26,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     ],
     relatedToolSlug: "image-to-pdf",
     relatedToolName: "Image to PDF",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/how-to-convert-image-to-pdf.png",
     featuredImageAlt: "Multi-format Image to PDF studio with 1-up, 2-up, and 4-up grid layouts",
     author: EDITORIAL_AUTHORS.productivity,
     excerpt:
@@ -162,7 +162,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-11",
     updatedAt: "2026-12-13",
-    seoTitle: "PDF to Image: Complete Guide to Extracting Images from PDFs Free",
+    seoTitle: "PDF to Image: Extract Embedded Photos From PDF",
     seoDescription:
       "Learn how to extract original embedded photographs and graphics directly from PDF files—or export whole PDF pages as PNG, JPG, or WebP.",
     keywords: [
@@ -173,7 +173,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     ],
     relatedToolSlug: "pdf-to-image",
     relatedToolName: "PDF to Image",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/pdf-to-image-extract-guide.png",
     featuredImageAlt: "Extracting embedded PDF raster assets and rendering pages as images",
     author: EDITORIAL_AUTHORS.engineering,
     excerpt:
@@ -304,7 +304,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-11",
     updatedAt: "2026-12-13",
-    seoTitle: "Sign PDF Online: How to Sign PDF Documents Electronically Free",
+    seoTitle: "Sign PDF Online: Place Electronic Signatures Free",
     seoDescription:
       "Sign contracts, rental agreements, and permission slips online free by drawing, typing, or uploading an electronic signature locally in your browser.",
     keywords: [
@@ -315,7 +315,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     ],
     relatedToolSlug: "sign-pdf",
     relatedToolName: "Sign PDF Online",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/sign-pdf-online-guide.png",
     featuredImageAlt: "Drawing, typing, and placing electronic signatures onto a PDF page",
     author: EDITORIAL_AUTHORS.security,
     excerpt:
@@ -446,7 +446,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-11",
     updatedAt: "2026-12-13",
-    seoTitle: "Protect PDF: How to Secure PDF Files with Password Protection Free",
+    seoTitle: "Protect PDF: Encrypt Files With AES-256 Passwords",
     seoDescription:
       "Add real 128-bit password encryption and printing/copying restrictions to confidential PDFs locally inside your browser—zero password leakage.",
     keywords: [
@@ -457,7 +457,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     ],
     relatedToolSlug: "protect-pdf",
     relatedToolName: "Protect PDF",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/protect-pdf-password-security-guide.png",
     featuredImageAlt: "Encrypting PDF documents locally with 128-bit password protection",
     author: EDITORIAL_AUTHORS.security,
     excerpt:
@@ -588,7 +588,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-11",
     updatedAt: "2026-12-13",
-    seoTitle: "PDF Translator: How to Translate PDF Documents into Different Languages Free",
+    seoTitle: "PDF Translator: Translate PDF Documents Online",
     seoDescription:
       "Translate multi-page PDF documents cleanly while preserving paragraphs and exporting editable Word (.docx) or text files—including scanned PDF OCR tips.",
     keywords: [
@@ -599,7 +599,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     ],
     relatedToolSlug: "pdf-translator",
     relatedToolName: "PDF Translator",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/pdf-translator-multilingual-guide.png",
     featuredImageAlt: "Translating multi-page PDF documents into multiple languages",
     author: EDITORIAL_AUTHORS.engineering,
     excerpt:

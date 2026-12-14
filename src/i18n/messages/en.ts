@@ -109,7 +109,7 @@ export const enMessages = {
     heroTitleHighlight: "Fast, Free & Private",
     heroSubtitle:
       "Convert PDF to Word, Excel, PowerPoint, JPG, or PNG; merge, split, compress, edit, sign, redact, protect, and run OCR locally right inside your browser tab.",
-    trust1Label: "44 Tools",
+    trust1Label: "46+ Tools",
     trust1Sub: "100% functional workflows",
     trust2Label: "Local RAM",
     trust2Sub: "Core files never leave browser",
@@ -185,7 +185,7 @@ export const enMessages = {
       {
         question: "Is PDF-Converter7 completely free without watermarks?",
         answer:
-          "Yes. All 44 tools are available on the Free tier (5 conversions/day locally, up to 25 MB per file) with zero forced watermarks and direct downloads.",
+          "Yes. All 46 tools are available free with unlimited local browser processing (up to 25 MB per file and up to 50 daily Server/AI tasks) with zero forced watermarks.",
       },
       {
         question: "How does PDF to Word keep headings and spacing editable?",
@@ -215,7 +215,7 @@ export const enMessages = {
     readPrivacyPolicy: "Read Privacy Policy",
     dataDeletionInfo: "Data Deletion & Retention Info",
     planCardTitle: "Free Plan vs Pro Workspace",
-    planBullet1: "Free Plan: All 44 tools, up to 25 MB/file, 5 daily conversions locally",
+    planBullet1: "Free Plan: Unlimited local browser tools (46+), up to 25 MB/file, 50 daily Server/AI tasks",
     planBullet2: "Optional Account: Manage preferences, daily plan tier & Pro Preview",
     planBullet3: "Zero Ads-Inside-Output & Zero PDF Watermarks",
     comparePlans: "Compare Plans",

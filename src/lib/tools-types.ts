@@ -94,7 +94,8 @@ export type ToolSlug =
   | "jpg-to-pdf"
   | "png-to-pdf"
   | "image-to-pdf"
-  // Organization (8)
+  | "heic-to-pdf"
+  // Organization (9)
   | "merge-pdf"
   | "split-pdf"
   | "extract-pdf-pages"
@@ -103,6 +104,7 @@ export type ToolSlug =
   | "rotate-pdf"
   | "organize-pdf"
   | "duplicate-pdf-pages"
+  | "crop-pdf"
   // Optimization (2)
   | "compress-pdf"
   | "batch-compress-pdf"

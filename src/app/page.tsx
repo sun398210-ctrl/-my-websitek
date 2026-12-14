@@ -11,9 +11,9 @@ import {
 export const revalidate = 60;
 
 export const metadata = buildPageMetadata({
-  title: "PDF-Converter7 — Free Online PDF Converter, Editor & AI Tools",
+  title: "PDF-Converter7 — Free PDF Converter, Editor & Tools",
   description:
-    "Convert PDF to Word, Excel, PowerPoint, JPG, PNG, merge, split, compress, edit, sign, OCR, protect, and unlock PDFs fast inside your browser with zero watermarks.",
+    "Convert PDF to Word, Excel, PowerPoint, JPG, PNG, merge, split, compress, edit, sign, OCR, and protect PDFs cleanly inside your browser with zero watermarks.",
   path: "/",
   absoluteTitle: true,
   keywords: [
@@ -42,7 +42,7 @@ const HOME_FAQS = [
   {
     question: "Is PDF-Converter7 completely free without watermarks?",
     answer:
-      "Yes. All 44 tools are available on the Free tier (5 conversions/day locally, up to 25 MB per file) with zero forced watermarks, zero registration walls, and direct downloads.",
+      "Yes. All core browser-based tools are unlimited and free (up to 25 MB per file locally, up to 50 Cloud AI assists/day) with zero forced watermarks, zero registration walls, and direct downloads.",
   },
   {
     question: "How does PDF to Word keep headings and spacing editable?",

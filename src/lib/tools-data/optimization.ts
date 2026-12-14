@@ -24,7 +24,7 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
     featured: true,
     processingMode: "browser-only",
     searchAliases: ["reduce pdf file size", "optimize pdf", "shrink pdf", "pdf compressor"],
-    seoTitle: "Compress PDF Online Free — Reduce PDF Size Without Losing Readability",
+    seoTitle: "Compress PDF Online Free — Fit Portal KB Caps",
     seoDescription:
       "Compress PDF files online free in seconds. Choose Lossless, Recommended, or Maximum compression with guaranteed size savings and browser privacy.",
     keywords: ["Compress PDF", "reduce PDF file size", "optimize PDF", "shrink PDF online"],
@@ -80,7 +80,7 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
     badgeText: "Multi-File Batch",
     processingMode: "browser-only",
     searchAliases: ["bulk compress pdf", "compress multiple pdfs at once", "zip compressed pdfs"],
-    seoTitle: "Batch PDF Compression Online Free — Shrink Multiple PDFs to ZIP",
+    seoTitle: "Batch Compress PDFs Free — Shrink Files to ZIP",
     seoDescription:
       "Compress multiple PDF files at once inside your browser. Compare per-file size savings and download every optimized PDF in a single ZIP.",
     keywords: ["Batch PDF compression", "bulk compress PDF", "compress multiple PDFs online"],

@@ -9,9 +9,9 @@ import {
 import { TOOL_CATEGORIES, TOOLS, type ToolCategoryId } from "@/lib/tools";
 
 export const metadata = buildPageMetadata({
-  title: "All Free Online PDF Tools — Convert, Organize, Compress, Edit & AI",
+  title: "All Free PDF Tools Online",
   description:
-    "Explore all 44 browser-based PDF tools on PDF-Converter7: convert PDF to Word, Excel, PowerPoint, JPG, PNG, merge, split, compress, edit, sign, OCR, protect, unlock, and translate PDFs.",
+    "Explore 45+ browser PDF tools on PDF-Converter7: convert PDF to Word, Excel, JPG, PNG, HEIC, merge, split, compress, crop, edit, sign, OCR, and protect.",
   path: "/tools",
   keywords: [
     "All PDF tools",

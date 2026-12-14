@@ -342,7 +342,7 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
     featured: true,
     processingMode: "browser-only",
     searchAliases: ["pdf page organizer", "insert blank page pdf", "manage pdf pages"],
-    seoTitle: "Organize PDF Pages Free Online — Reorder, Rotate, Duplicate & Delete",
+    seoTitle: "Organize PDF Pages Free — Sort, Rotate & Trim",
     seoDescription:
       "Visual PDF page organizer: rearrange, rotate, duplicate, delete, and combine pages from multiple PDFs locally in your browser.",
     keywords: ["Organize PDF", "PDF page manager", "rearrange and rotate PDF pages"],
@@ -421,6 +421,61 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
       {
         question: "Does duplicating pages make the PDF file huge?",
         answer: "Using pdf-lib object copying and object streams keeps file sizes compact while maintaining sharp quality.",
+      },
+    ],
+  }),
+  defineTool({
+    slug: "crop-pdf",
+    category: "organization",
+    name: "Crop PDF",
+    shortName: "Crop PDF",
+    h1: "Crop PDF Pages Online Free",
+    tagline: "Trim whitespace borders, scanner edges, or headers from PDF pages losslessly",
+    description:
+      "Crop white margins, dark scanner borders, or repeating headers across all or selected PDF pages cleanly without rasterizing vector text.",
+    fromLabel: "PDF",
+    toLabel: "Cropped PDF",
+    accept: ".pdf",
+    acceptLabel: "PDF Documents (.pdf)",
+    multiple: false,
+    minFiles: 1,
+    iconBg: "bg-amber-50 dark:bg-amber-950/60",
+    iconColor: "text-amber-600 dark:text-amber-400",
+    badgeText: "Vector Box Crop",
+    processingMode: "browser-only",
+    searchAliases: ["trim pdf margins", "cut pdf borders", "crop pdf margins online"],
+    seoTitle: "Crop PDF Margins Online Free — Lossless Vector Trim",
+    seoDescription:
+      "Crop whitespace margins and scanner borders from PDF pages online free. Lossless vector CropBox adjustment with custom top, bottom, left, and right trim.",
+    keywords: ["Crop PDF", "trim PDF margins", "crop PDF online free", "remove PDF borders"],
+    sampleIds: ["quarterly-report"],
+    relatedSlugs: ["delete-pdf-pages", "split-pdf", "organize-pdf", "compress-pdf"],
+    steps: [
+      { title: "Upload your PDF", detail: "Load any multi-page or scanned PDF document inside your browser." },
+      { title: "Choose crop margins or preset", detail: "Trim outer margins uniformly, strip headers/footers, or customize top/right/bottom/left percentages." },
+      { title: "Download cropped PDF", detail: "Save your clean trimmed PDF with selectable text and links preserved." },
+    ],
+    seoSections: [
+      {
+        heading: "Trim Scanner Borders & Excess Margins Without Losing Sharpness",
+        paragraphs: [
+          "Wide empty borders make mobile reading awkward and waste ink when printing. Crop PDF adjusts the native PDF CropBox and MediaBox vector coordinates so fonts stay crisp, links keep working, and unneeded whitespace vanishes cleanly.",
+        ],
+        bullets: [
+          "Preserves vector fonts, searchable text, and hyperlinks without blurring.",
+          "Quick presets for uniform whitespace trimming or header/footer margin removal.",
+          "Apply margins globally or target specific page ranges such as 1-3, 5.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does cropping PDF pages reduce text quality?",
+        answer: "No. Cropping updates page boundary boxes directly inside the PDF structure without rasterizing text to images.",
+      },
+      {
+        question: "Can I crop only specific pages instead of the whole file?",
+        answer: "Yes. Enter an optional page range such as 2-4 to leave cover or title pages untouched.",
       },
     ],
   }),

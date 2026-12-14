@@ -24,8 +24,9 @@ function detectToolsForFiles(files: File[]): ToolSlug[] {
   const allPdf = exts.every((e) => e === "pdf");
   const allJpg = exts.every((e) => e === "jpg" || e === "jpeg");
   const allPng = exts.every((e) => e === "png");
+  const allHeic = exts.every((e) => e === "heic" || e === "heif");
   const allImages = exts.every((e) =>
-    ["jpg", "jpeg", "png", "webp", "gif", "bmp", "svg"].includes(e)
+    ["jpg", "jpeg", "png", "heic", "heif", "webp", "gif", "bmp", "svg"].includes(e)
   );
   const allWordOrTxt = exts.every((e) => e === "docx" || e === "txt");
   const allExcelOrCsv = exts.every((e) => e === "xlsx" || e === "csv");
@@ -48,6 +49,7 @@ function detectToolsForFiles(files: File[]): ToolSlug[] {
   }
   if (allJpg) return ["jpg-to-pdf", "image-to-pdf", "image-to-text"];
   if (allPng) return ["png-to-pdf", "image-to-pdf", "image-to-text"];
+  if (allHeic) return ["heic-to-pdf", "image-to-pdf"];
   if (allImages) return ["image-to-pdf", "image-to-text"];
   if (allWordOrTxt) return ["word-to-pdf"];
   if (allExcelOrCsv) return ["excel-to-pdf"];

@@ -138,7 +138,7 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
     featured: true,
     processingMode: "browser-only",
     searchAliases: ["add digital signature", "e-sign pdf", "electronic signature pdf"],
-    seoTitle: "Sign PDF Online Free — Draw, Type & Place Electronic Signatures",
+    seoTitle: "Sign PDF Online Free — Draw & Place E-Signatures",
     seoDescription:
       "Sign PDF documents electronically online free. Draw with mouse/touch, type cursive signature, or upload a stamp locally in your browser.",
     keywords: ["Sign PDF Online", "electronic signature PDF", "e-sign PDF free", "add signature to PDF"],
@@ -195,7 +195,7 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
     badgeText: "Permanent Burn-In",
     processingMode: "browser-only",
     searchAliases: ["black out text in pdf", "hide ssn in pdf", "sanitize pdf"],
-    seoTitle: "Redact Sensitive Information in PDF Free — True Permanent Blackout",
+    seoTitle: "Redact PDF Free Online — Permanent Data Blackout",
     seoDescription:
       "Permanently redact sensitive data from PDFs online free inside your browser. Irreversibly destroys underlying text bytes on redacted pages.",
     keywords: ["Redact PDF", "redact sensitive information PDF", "permanently black out PDF"],

@@ -39,6 +39,80 @@ const WINANSI_REPLACEMENTS: Record<string, string> = {
   "\u2212": "-",
 };
 
+function hasNonWinAnsiUnicode(input: string): boolean {
+  for (const ch of input) {
+    if (ch in WINANSI_REPLACEMENTS) continue;
+    const code = ch.charCodeAt(0);
+    if ((code >= 32 && code <= 126) || (code >= 160 && code <= 255) || code === 9 || code === 10 || code === 13) {
+      continue;
+    }
+    return true;
+  }
+  return false;
+}
+
+async function renderUnicodeLineToPngBytes(
+  text: string,
+  fontSize: number,
+  bold: boolean,
+  italic: boolean,
+  maxWidth: number,
+  isRtl: boolean
+): Promise<{ pngBytes: Uint8Array; width: number; height: number } | null> {
+  if (typeof document === "undefined") return null;
+  const dpr = 2;
+  const linePx = Math.ceil(fontSize * 1.45);
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.max(1, Math.ceil(maxWidth * dpr));
+  canvas.height = Math.max(1, Math.ceil(linePx * dpr));
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return null;
+
+  ctx.scale(dpr, dpr);
+  ctx.clearRect(0, 0, maxWidth, linePx);
+  ctx.font = `${italic ? "italic " : ""}${bold ? "700 " : "400 "}${fontSize}px system-ui, -apple-system, 'Segoe UI', 'Noto Sans Arabic', 'Noto Sans Devanagari', sans-serif`;
+  ctx.fillStyle = "#1e293b";
+  ctx.textBaseline = "middle";
+  ctx.direction = isRtl ? "rtl" : "ltr";
+  ctx.textAlign = isRtl ? "right" : "left";
+  ctx.fillText(text, isRtl ? maxWidth : 0, linePx / 2, maxWidth);
+
+  const blob = await new Promise<Blob | null>((res) => canvas.toBlob(res, "image/png"));
+  canvas.width = 0;
+  canvas.height = 0;
+  if (!blob) return null;
+  return {
+    pngBytes: new Uint8Array(await blob.arrayBuffer()),
+    width: maxWidth,
+    height: linePx,
+  };
+}
+
+function wrapUnicodeText(text: string, maxWidth: number, fontSize: number, bold: boolean): string[] {
+  if (typeof document === "undefined") return [text];
+  const canvas = document.createElement("canvas");
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return [text];
+  ctx.font = `${bold ? "700 " : "400 "}${fontSize}px system-ui, -apple-system, 'Segoe UI', 'Noto Sans Arabic', 'Noto Sans Devanagari', sans-serif`;
+
+  const words = text.split(/\s+/).filter(Boolean);
+  const lines: string[] = [];
+  let curr = "";
+  for (const w of words) {
+    const next = curr ? `${curr} ${w}` : w;
+    if (ctx.measureText(next).width > maxWidth && curr) {
+      lines.push(curr);
+      curr = w;
+    } else {
+      curr = next;
+    }
+  }
+  if (curr) lines.push(curr);
+  canvas.width = 0;
+  canvas.height = 0;
+  return lines.length > 0 ? lines : [text];
+}
+
 function sanitizeWinAnsi(input: string): string {
   let out = "";
   for (const ch of input) {
@@ -339,6 +413,39 @@ export async function convertWordToPdf(
           : rgb(0.12, 0.16, 0.22);
 
     cursorY -= spaceBefore;
+
+    const rawParagraphText = block.runs.map((r) => r.text).join("").replace(/\s+/g, " ").trim();
+    if (rawParagraphText && hasNonWinAnsiUnicode(rawParagraphText) && typeof document !== "undefined") {
+      const isBoldBlock = block.kind.startsWith("h") || block.runs.some((r) => r.bold);
+      const isItalicBlock = block.runs.every((r) => r.italic);
+      const isRtlBlock = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/.test(
+        rawParagraphText
+      );
+      const wrapped = wrapUnicodeText(rawParagraphText, availableWidth, fontSize, isBoldBlock);
+      for (const wLine of wrapped) {
+        ensureSpace(lineHeight);
+        const rendered = await renderUnicodeLineToPngBytes(
+          wLine,
+          fontSize,
+          isBoldBlock,
+          isItalicBlock,
+          availableWidth,
+          isRtlBlock
+        );
+        if (rendered) {
+          const img = await pdfDoc.embedPng(rendered.pngBytes);
+          page.drawImage(img, {
+            x: marginX + indent,
+            y: cursorY - rendered.height + fontSize * 0.85,
+            width: rendered.width,
+            height: rendered.height,
+          });
+        }
+        cursorY -= lineHeight;
+      }
+      cursorY -= spaceAfter;
+      continue;
+    }
 
     // Flatten runs into word tokens keeping style metadata
     const tokens: { text: string; bold: boolean; italic: boolean }[] = [];

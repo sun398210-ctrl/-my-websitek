@@ -15,7 +15,7 @@ export const CORE_ARTICLES_1_TO_5: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-13",
-    seoTitle: "PDF to Word: Complete Guide to Converting PDF to Editable Word Online",
+    seoTitle: "PDF to Word: Convert PDF to Editable DOCX Free",
     seoDescription:
       "Learn how to convert PDF to editable Word (.docx) online cleanly without losing headings, lists, or privacy. Step-by-step workflow, tips, and FAQs.",
     keywords: [
@@ -26,7 +26,7 @@ export const CORE_ARTICLES_1_TO_5: BlogPost[] = [
     ],
     relatedToolSlug: "pdf-to-word",
     relatedToolName: "PDF to Word",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/how-to-convert-pdf-to-word.png",
     featuredImageAlt: "Converting a PDF document into an editable Word DOCX file in PDF-Converter7",
     author: EDITORIAL_AUTHORS.engineering,
     excerpt:
@@ -154,7 +154,7 @@ export const CORE_ARTICLES_1_TO_5: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-10",
     updatedAt: "2026-12-13",
-    seoTitle: "PDF Converter: Complete Guide to Converting PDF Files Online Free",
+    seoTitle: "PDF Converter: Convert PDF Documents Online Free",
     seoDescription:
       "Master every PDF conversion workflow—Word, Excel, PowerPoint, JPG, PNG, and Text—plus safe organization, compression, and security tips.",
     keywords: [
@@ -165,7 +165,7 @@ export const CORE_ARTICLES_1_TO_5: BlogPost[] = [
     ],
     relatedToolSlug: "pdf-to-word",
     relatedToolName: "PDF to Word",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/pdf-converter-complete-guide.png",
     featuredImageAlt: "All-in-one browser PDF converter suite diagram on PDF-Converter7",
     author: EDITORIAL_AUTHORS.engineering,
     excerpt:
@@ -296,7 +296,7 @@ export const CORE_ARTICLES_1_TO_5: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-13",
-    seoTitle: "Merge PDF: How to Combine Multiple PDF Files into One Document Free",
+    seoTitle: "Merge PDF: Combine Multiple PDF Files Into One",
     seoDescription:
       "Learn how to merge multiple PDF files into one organized document losslessly online free. Reorder files, fix page orientation, and protect privacy.",
     keywords: [
@@ -307,7 +307,7 @@ export const CORE_ARTICLES_1_TO_5: BlogPost[] = [
     ],
     relatedToolSlug: "merge-pdf",
     relatedToolName: "Merge PDF",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/how-to-merge-pdf-online-free.png",
     featuredImageAlt: "Combining multiple PDF files in order using PDF-Converter7 Merge PDF",
     author: EDITORIAL_AUTHORS.productivity,
     excerpt:
@@ -440,7 +440,7 @@ export const CORE_ARTICLES_1_TO_5: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-13",
-    seoTitle: "Compress PDF: Reduce PDF File Size Without Losing Readability",
+    seoTitle: "Compress PDF: Shrink PDF File Size Without Blur",
     seoDescription:
       "Learn why PDFs grow huge and how to compress PDF files cleanly without blurry text using lossless compaction and smart image optimization.",
     keywords: [
@@ -451,7 +451,7 @@ export const CORE_ARTICLES_1_TO_5: BlogPost[] = [
     ],
     relatedToolSlug: "compress-pdf",
     relatedToolName: "Compress PDF",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/how-to-compress-pdf-file.png",
     featuredImageAlt: "Reducing PDF file size cleanly with smart compression presets",
     author: EDITORIAL_AUTHORS.engineering,
     excerpt:
@@ -588,7 +588,7 @@ export const CORE_ARTICLES_1_TO_5: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-10",
     updatedAt: "2026-12-13",
-    seoTitle: "Word to PDF: Complete Guide to Converting Word Documents to PDF Free",
+    seoTitle: "Word to PDF: Convert DOCX to Clean PDF Online",
     seoDescription:
       "Convert Microsoft Word (.docx) and .txt files into clean, print-ready A4 PDFs without layout shifts. Step-by-step instructions, tips, and privacy guide.",
     keywords: [
@@ -599,7 +599,7 @@ export const CORE_ARTICLES_1_TO_5: BlogPost[] = [
     ],
     relatedToolSlug: "word-to-pdf",
     relatedToolName: "Word to PDF",
-    featuredImage: "/og-image.png",
+    featuredImage: "/images/blog/word-to-pdf-complete-guide.png",
     featuredImageAlt: "Converting a Microsoft Word DOCX document to a formatted PDF",
     author: EDITORIAL_AUTHORS.productivity,
     excerpt:

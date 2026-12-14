@@ -59,11 +59,64 @@ async function normalizeImageBytes(
   };
 }
 
+function isHeicFile(file: File): boolean {
+  const lower = file.name.toLowerCase();
+  const mime = file.type.toLowerCase();
+  return (
+    lower.endsWith(".heic") ||
+    lower.endsWith(".heif") ||
+    mime === "image/heic" ||
+    mime === "image/heif"
+  );
+}
+
+async function decodeHeicImage(
+  file: File,
+  preferPng: boolean
+): Promise<{ bytes: Uint8Array; kind: "png" | "jpg" }> {
+  if (typeof window === "undefined") {
+    throw new Error("HEIC/HEIF decoding executes locally inside a browser tab.");
+  }
+  try {
+    const mod = await import("heic2any");
+    const convert = (mod.default ?? mod) as (opts: {
+      blob: Blob;
+      toType: string;
+      quality?: number;
+    }) => Promise<Blob | Blob[]>;
+    const out = await convert({
+      blob: file,
+      toType: preferPng ? "image/png" : "image/jpeg",
+      quality: 0.92,
+    });
+    const outBlob = Array.isArray(out) ? out[0] : out;
+    if (!outBlob) {
+      throw new Error("Decoded image output was empty.");
+    }
+    return {
+      bytes: new Uint8Array(await outBlob.arrayBuffer()),
+      kind: preferPng ? "png" : "jpg",
+    };
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : String(err);
+    throw new Error(
+      `Unable to decode HEIC/HEIF photo "${file.name}" (${msg || "unsupported or corrupted HEIC"}).`
+    );
+  }
+}
+
 async function embedAnyImage(
   pdfDoc: PDFDocument,
   file: File,
   preferPng: boolean
 ): Promise<PDFImage> {
+  if (isHeicFile(file)) {
+    const decoded = await decodeHeicImage(file, preferPng);
+    return decoded.kind === "png"
+      ? pdfDoc.embedPng(decoded.bytes)
+      : pdfDoc.embedJpg(decoded.bytes);
+  }
+
   const lower = file.name.toLowerCase();
   const mime = file.type.toLowerCase();
   const rawBytes = new Uint8Array(await file.arrayBuffer());

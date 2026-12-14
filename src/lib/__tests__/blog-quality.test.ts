@@ -1,14 +1,15 @@
 import { describe, expect, it } from "vitest";
-import { CORE_SEO_ARTICLES, evaluateBlogPostQuality } from "@/lib/blog";
+import { BLOG_POSTS, CORE_SEO_ARTICLES, evaluateBlogPostQuality } from "@/lib/blog";
 
-describe("20 Core SEO Articles Quality & Word Count Gate", () => {
-  it("contains all 20 unique core SEO article topics", () => {
+describe("Blog Quality & 1,000–1,500 Word Gate Across All Posts", () => {
+  it("contains all 20 core articles and 26 total unique published articles", () => {
     expect(CORE_SEO_ARTICLES).toHaveLength(20);
-    const slugs = new Set(CORE_SEO_ARTICLES.map((a) => a.slug));
-    expect(slugs.size).toBe(20);
+    expect(BLOG_POSTS.length).toBeGreaterThanOrEqual(26);
+    const slugs = new Set(BLOG_POSTS.map((a) => a.slug));
+    expect(slugs.size).toBe(BLOG_POSTS.length);
   });
 
-  for (const article of CORE_SEO_ARTICLES) {
+  for (const article of BLOG_POSTS) {
     it(`meets 1,000–1,500 words and SEO criteria for "${article.slug}"`, () => {
       const report = evaluateBlogPostQuality(article);
       console.info(

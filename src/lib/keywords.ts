@@ -894,4 +894,111 @@ export const INITIAL_KEYWORD_STRATEGY: KeywordStrategyEntry[] = [
     lastUpdated: "2026-12-13",
     isTrendingTopic: true,
   },
+  {
+    id: "trend-heic-to-pdf",
+    keyword: "HEIC to PDF",
+    ownerDailyEstimate: null,
+    estimatedMonthlyRange: "Unverified (Pending Keyword Planner; rising mobile trend)",
+    volumeNote:
+      "Consistent rising mobile demand across iOS markets (US, UK, Canada, Australia) when portals reject .heic camera uploads.",
+    searchIntent: "Transactional / Utility",
+    locationLanguage: "United States, United Kingdom, Canada, Australia / English",
+    trendDirection: "Rising",
+    keywordDifficulty: "Medium (45–62)",
+    primarySecondaryKeywords: [
+      "HEIC to PDF",
+      "convert HEIC to PDF online free",
+      "iPhone photo to PDF Windows",
+      "HEIF to PDF converter",
+    ],
+    longTailOpportunities: [
+      "convert multiple heic photos into one pdf offline",
+      "heic to pdf converter windows 11 no software",
+      "iphone camera photo to A4 pdf portal upload",
+    ],
+    relatedQuestions: [
+      "What is a HEIC file and why won't it open on my PC?",
+      "How do I convert iPhone photos (HEIC) into a single PDF document?",
+    ],
+    competitorObservations:
+      "Smallpdf ranks dedicated HEIC pages; PDF24 avoids server-side HEIC licensing. Local WASM decoding gives PDF-Converter7 a major privacy advantage.",
+    targetToolPath: "/heic-to-pdf",
+    targetBlogPath: "/blog/heic-to-pdf-convert-iphone-photos-guide",
+    suggestedArticleTitle:
+      "HEIC to PDF: Convert iPhone Photos for Windows, Mac & Portals",
+    researchSource: "Dec 2026 SERP & iOS Portal Audit (Keyword Planner pending)",
+    lastUpdated: "2026-12-14",
+    isTrendingTopic: true,
+  },
+  {
+    id: "trend-compress-pdf-portal-kb",
+    keyword: "Compress PDF Under 200KB / 1MB / 2MB",
+    ownerDailyEstimate: null,
+    estimatedMonthlyRange: "Unverified (Pending Keyword Planner; high IN/PK/UK/CA volume)",
+    volumeNote:
+      "Extreme seasonal spikes tied to UPSC, SSC, JEE, FPSC, PPSC, HEC, UKVI, and IRCC portal size caps (exact GKP counts pending owner login).",
+    searchIntent: "Transactional / Utility",
+    locationLanguage: "India, Pakistan, UK, Canada, Australia / English & Bilingual",
+    trendDirection: "Seasonal Peak",
+    keywordDifficulty: "Low-Medium (28–52)",
+    primarySecondaryKeywords: [
+      "compress pdf below 200kb",
+      "reduce pdf size under 1mb",
+      "compress pdf under 4mb ircc",
+      "mobile se pdf size kam kaise kare",
+    ],
+    longTailOpportunities: [
+      "compress pdf under 200kb without losing text clarity",
+      "reduce scanned marksheet pdf under 500kb on mobile",
+      "compress immigration packet under 2mb browser tool",
+    ],
+    relatedQuestions: [
+      "How do I shrink a mobile camera PDF under 200 KB for government forms?",
+      "Why do scanned PDFs stay large after standard lossless compression?",
+    ],
+    competitorObservations:
+      "Major rivals expose generic Low/Recommended/Extreme buttons; adding direct 100KB/200KB/500KB/1MB presets captures high-intent regional searches.",
+    targetToolPath: "/compress-pdf",
+    targetBlogPath: "/blog/how-to-compress-pdf-file",
+    suggestedArticleTitle:
+      "How to Compress PDF Under 200 KB or 1 MB for Application Portals",
+    researchSource: "Dec 2026 Regional Portal Search Audit (India/Pakistan/UK/CA/AU)",
+    lastUpdated: "2026-12-14",
+    isTrendingTopic: true,
+  },
+  {
+    id: "trend-crop-organize-pdf",
+    keyword: "Crop PDF Margins & Delete Pages",
+    ownerDailyEstimate: null,
+    estimatedMonthlyRange: "Unverified (Pending Keyword Planner; steady academic/legal utility)",
+    volumeNote:
+      "High practical completion intent for trimming scanner edges, dropping trailing blank pages, and paginating multi-file bundles.",
+    searchIntent: "Transactional / Utility",
+    locationLanguage: "US, UK, India, Pakistan, Canada, Australia / English",
+    trendDirection: "Stable High",
+    keywordDifficulty: "Low-Medium (35–58)",
+    primarySecondaryKeywords: [
+      "Crop PDF",
+      "trim pdf margins online",
+      "delete pages from pdf free",
+      "add page numbers to pdf",
+    ],
+    longTailOpportunities: [
+      "crop scanner margins from pdf without losing sharpness",
+      "remove blank pages and add page numbers skipping cover",
+    ],
+    relatedQuestions: [
+      "Does cropping PDF margins make text blurry?",
+      "How do I add page numbers to a merged PDF starting from page 2?",
+    ],
+    competitorObservations:
+      "iLovePDF ranks dedicated Crop PDF pages cleanly; pairing Crop PDF + Delete Pages + Page Numbers captures full cleanup workflows.",
+    targetToolPath: "/crop-pdf",
+    targetBlogPath: "/blog/organize-delete-number-pdf-pages-guide",
+    suggestedArticleTitle:
+      "Organize, Delete, Crop & Number PDF Pages Online Without Quality Loss",
+    researchSource: "Dec 2026 Competitor & Cluster Audit",
+    lastUpdated: "2026-12-14",
+    isTrendingTopic: true,
+  },
 ];

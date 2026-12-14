@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { FileText, Lock, ShieldCheck } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { useApp } from "@/contexts/AppContext";
 import { useTranslatedToolLabel } from "@/i18n/useToolTranslation";
 import { CORE_SEO_ARTICLES } from "@/lib/blog";
 import { SUPPORT_EMAIL } from "@/lib/seo";
@@ -30,6 +31,7 @@ export function Footer() {
   const tFooter = useTranslations("footer");
   const tCat = useTranslations("categories");
   const tNav = useTranslations("nav");
+  const { user, hydrated } = useApp();
 
   const popularTools = TOOLS.filter((t) =>
     POPULAR_TOOL_SLUGS.slice(0, 9).includes(t.slug)
@@ -246,9 +248,11 @@ export function Footer() {
             <Link href="/data-deletion" className="hover:text-slate-900 dark:hover:text-white">
               {tNav("dataDeletion")}
             </Link>
-            <Link href="/admin" className="hover:text-slate-900 dark:hover:text-white">
-              {tNav("admin")}
-            </Link>
+            {hydrated && user?.role === "admin" && (
+              <Link href="/admin" className="hover:text-slate-900 dark:hover:text-white">
+                {tNav("admin")}
+              </Link>
+            )}
           </div>
         </div>
       </div>

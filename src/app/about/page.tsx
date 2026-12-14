@@ -5,9 +5,9 @@ import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "About Us — Privacy-First Online PDF Platform",
+  title: "About Us — Private Browser PDF Tools",
   description:
-    "PDF-Converter7 provides 44+ fast, privacy-conscious PDF tools running locally inside your browser—convert, merge, split, compress, edit, OCR, sign, and analyze PDFs without forced uploads.",
+    "Learn how PDF-Converter7 runs 45+ fast, private PDF conversion, compression, OCR, signing, and editing tools inside your browser without uploads.",
   path: "/about",
 });
 

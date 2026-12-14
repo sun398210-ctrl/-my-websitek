@@ -73,7 +73,7 @@ interface AppContextValue {
 
 const STORAGE_KEY = "pdfc7_state_v1";
 const THEME_STORAGE_KEY = "pdfc7_theme";
-export const FREE_DAILY_LIMIT = 5;
+export const FREE_DAILY_LIMIT = 50;
 
 function getTodayKey(): string {
   const now = new Date();
@@ -134,7 +134,7 @@ function readFromLocalStorage(): PersistedAppState {
       conversionsUsedToday: isSameDay
         ? Math.max(0, Number(parsed.conversionsUsedToday) || 0)
         : 0,
-      dailyLimit: parsed.dailyLimit || FREE_DAILY_LIMIT,
+      dailyLimit: Math.max(Number(parsed.dailyLimit) || FREE_DAILY_LIMIT, FREE_DAILY_LIMIT),
       freeMaxFileMb: parsed.freeMaxFileMb || 25,
       proMaxFileMb: parsed.proMaxFileMb || 150,
       hasAdminAccount: Boolean(parsed.hasAdminAccount),

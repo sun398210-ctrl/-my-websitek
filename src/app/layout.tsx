@@ -43,11 +43,11 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     title: {
       default:
-        "PDF-Converter7 — 44+ Free Online PDF Tools, Converter, Editor & AI Guides",
+        "PDF-Converter7 — Free Online PDF Tools & Converter",
       template: `%s | ${SITE_NAME}`,
     },
     description:
-      "Fast, private browser-based PDF tools: convert PDF to Word, Excel, PowerPoint, JPG, PNG, merge, split, compress, edit, sign, OCR, protect, unlock, and translate PDFs cleanly with zero watermarks.",
+      "Fast, private browser PDF tools: convert PDF to Word, Excel, JPG, PNG, merge, split, compress, edit, sign, OCR, and protect PDFs with zero watermarks.",
     keywords: [
       "PDF Converter",
       "PDF-Converter7",
@@ -77,7 +77,7 @@ export async function generateMetadata(): Promise<Metadata> {
       siteName: SITE_NAME,
       title: "PDF-Converter7 — Fast, Private PDF Converter & Editor Platform",
       description:
-        "44+ working PDF conversion, organization, compression, editing, security, OCR, and AI tools running right in your browser.",
+        "46+ working PDF conversion, organization, compression, editing, security, OCR, and AI tools running right in your browser.",
       images: [
         {
           url: OG_IMAGE_PATH,
@@ -138,6 +138,13 @@ export default async function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
         <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(
+            adsenseId
+          )}`}
+          crossOrigin="anonymous"
+        />
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
         />
@@ -147,13 +154,6 @@ export default async function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
-        <Script
-          strategy="lazyOnload"
-          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(
-            adsenseId
-          )}`}
-          crossOrigin="anonymous"
-        />
 
         {gaId && /^G-[A-Z0-9]+$/i.test(gaId) && (
           <>
