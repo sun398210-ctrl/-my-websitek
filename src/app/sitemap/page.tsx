@@ -10,7 +10,7 @@ export const revalidate = 60;
 export const metadata: Metadata = buildPageMetadata({
   title: "HTML Sitemap — All Tools & Guides",
   description:
-    "Browse the full PDF-Converter7 HTML sitemap: 45+ working browser PDF tools across 6 categories, educational blog tutorials, and legal disclosures.",
+    "Browse the full PDF-Converter7 HTML sitemap: all 46 working browser PDF tools across 6 categories, educational blog tutorials, and legal disclosures.",
   path: "/sitemap",
   keywords: ["PDF-Converter7 sitemap", "all PDF tools list", "PDF blog sitemap"],
 });

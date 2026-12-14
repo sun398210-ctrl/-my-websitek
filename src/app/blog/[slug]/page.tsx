@@ -13,7 +13,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const revalidate = 60;
 
 export function generateStaticParams() {
-  return BLOG_POSTS.filter((p) => p.slug !== "how-to-convert-pdf-to-word").map((p) => ({
+  return BLOG_POSTS.map((p) => ({
     slug: p.slug,
   }));
 }

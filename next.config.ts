@@ -75,6 +75,11 @@ const nextConfig: NextConfig = {
         destination: "/terms-and-conditions",
         permanent: true,
       },
+      {
+        source: "/tools/:slug",
+        destination: "/:slug",
+        permanent: true,
+      },
     ];
   },
   async headers() {

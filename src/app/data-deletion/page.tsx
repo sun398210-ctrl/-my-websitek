@@ -101,6 +101,29 @@ export default function DataDeletionPage() {
               to permanently remove account records or inquiry logs.
             </li>
           </ul>
+
+          <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+            4. Verification, Response Timeline &amp; User Rights
+          </h2>
+          <p>
+            Whether you are covered under the European Union General Data Protection
+            Regulation (GDPR), the California Consumer Privacy Act (CCPA), or other regional
+            data protection laws, you have the right to request confirmation of what account
+            metadata exists and to request full erasure. Because we do not maintain any cloud
+            archive of uploaded PDF documents, deletion requests apply specifically to optional
+            user profile credentials (email and hashed password), contact form messages, and
+            server-side analytics counters.
+          </p>
+          <p>
+            Once we receive your deletion request from the registered email address or via our{" "}
+            <Link href="/contact" className="text-blue-600 dark:text-blue-400 underline">
+              Contact Support
+            </Link>{" "}
+            form, we verify ownership and permanently purge associated database entries within
+            7 business days. Please note that if you never created an optional account, no
+            personal account profile exists on our servers—simply clear browser site storage
+            locally to erase theme, language, and daily counter state instantly.
+          </p>
         </div>
       </div>
     </div>

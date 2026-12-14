@@ -8,20 +8,8 @@ interface DynamicToolPageProps {
   params: Promise<{ toolSlug: string }>;
 }
 
-const LEGACY_EXPLICIT_SLUGS = new Set([
-  "pdf-to-word",
-  "word-to-pdf",
-  "jpg-to-pdf",
-  "pdf-to-jpg",
-  "compress-pdf",
-  "merge-pdf",
-  "split-pdf",
-  "pdf-to-excel",
-  "pdf-to-text",
-]);
-
 export function generateStaticParams() {
-  return TOOLS.filter((t) => !LEGACY_EXPLICIT_SLUGS.has(t.slug)).map((t) => ({
+  return TOOLS.map((t) => ({
     toolSlug: t.slug,
   }));
 }

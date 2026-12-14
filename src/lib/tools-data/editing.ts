@@ -47,6 +47,18 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Whiteout tool, rectangle/circle shapes, highlighter bands, and undo support.",
         ],
       },
+      {
+        heading: "Correcting Typos, Updating Dates, and Preparing Print-Ready Edits",
+        paragraphs: [
+          "Sometimes you only have a finalized PDF export—an event flyer with a changed venue time, a landlord lease listing a prior year, or an invoice missing an updated billing suite—without the original Word or InDesign source file. Rather than rebuilding the layout from scratch, switch smoothly between clean whiteout rectangles to mask outdated digits and crisp overlay text blocks matched to the page scale.",
+          "Every element added on the interactive canvas is serialized cleanly through pdf-lib directly inside browser memory, ensuring crisp borders, clean printable vector ink, and zero trial banners or cloud storage uploads of client proposals.",
+        ],
+        bullets: [
+          "Layer checkboxes, checkmarks, geometric boxes, and callout notes precisely over tabular schedules.",
+          "Navigate multi-page packets by thumbnail while retaining separate edits cleanly per page.",
+          "Pair with Redact PDF instead of whiteout whenever hiding confidential data rather than cosmetic fixes.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -56,6 +68,10 @@ export const EDITING_TOOLS: ToolDefinition[] = [
       {
         question: "Can I undo edits before saving?",
         answer: "Yes. You can undo, clear page edits, or delete individual overlays before exporting the final PDF.",
+      },
+      {
+        question: "When should I use Edit PDF whiteout vs. Redact PDF?",
+        answer: "Whiteout visually masks cosmetic typos on printed flyers. For confidential IDs or bank numbers where underlying text must be destroyed permanently, always use Redact PDF.",
       },
     ],
   }),
@@ -102,11 +118,31 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Supports multi-page placement across any page of your PDF.",
         ],
       },
+      {
+        heading: "Matching Baseline Alignment and Type Scale on Printable Forms",
+        paragraphs: [
+          "School field-trip slips, medical intake packets, warranty cards, and municipal permit forms are routinely saved as flat uneditable PDFs. Printing them solely to handwrite your mailing address in tiny boxes looks messy and slows digital submission.",
+          "Zoom onto any dotted line or table box, pick a readable point size between 10 pt and 12 pt for compact boxes—or 16 pt+ for banner headers—and drag your typed text block until it sits squarely above the baseline. Standard Helvetica vector typography renders crisply across Mac, Windows, iOS, and commercial office printers without substituting missing third-party fonts.",
+        ],
+        bullets: [
+          "Color picker lets you match dark charcoal body copy, crisp black legal print, or blue reviewer notes.",
+          "Separate distinct fields cleanly across pages so street addresses, dates, and ZIP digits line up neatly.",
+          "Keep private taxpayer details and phone numbers local inside browser memory from start to download.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Is the added text selectable in the exported PDF?",
         answer: "Yes! Text is embedded as genuine vector PDF text via pdf-lib so it stays crisp at any zoom level.",
+      },
+      {
+        question: "Can I place text on several different pages before exporting once?",
+        answer: "Yes. Switch between pages inside the workspace preview, type each field cleanly, and export one consolidated PDF when finished.",
+      },
+      {
+        question: "Does Add Text to PDF overwrite existing printed lines beneath my text?",
+        answer: "No. Text overlays float cleanly atop existing page lines so underlined form slots remain visible beneath your answers.",
       },
     ],
   }),
@@ -153,11 +189,31 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Live visual preview lets you place and resize overlays accurately.",
         ],
       },
+      {
+        heading: "Adding Company Letterheads, QR Codes, and Verification Photos",
+        paragraphs: [
+          "Proposals generated from CRM exports or spreadsheets frequently lack visual branding, product snapshots, or scannable payment QR codes. Rather than re-exporting an entire 20-page packet from desktop publishing software, dropping a high-DPI PNG emblem directly onto the cover header or signature footer upgrades plain documents in seconds.",
+          "Similarly, visa checklists, scholarship forms, and contractor onboarding packets often reserve an explicit rectangular box for a digital ID portrait or stamped approval seal. Adjusting overlay opacity and width directly over the interactive page stage keeps aspect ratios undistorted before embedding cleanly into the final PDF.",
+        ],
+        bullets: [
+          "Alpha transparency in PNG graphics prevents white sticker boxes from hiding bordered stationery backgrounds.",
+          "Maintains underlying vector text clarity on pages where only a localized image stamp is embedded.",
+          "All graphic placement executes client-side so unpublished product photos or personal ID portraits never hit external buckets.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Does Add Images to PDF preserve PNG transparency?",
         answer: "Yes. Transparent PNGs keep their alpha channel cleanly over existing PDF content.",
+      },
+      {
+        question: "Will resizing an image stretch or distort its proportions?",
+        answer: "Width scaling preserves natural width-to-height aspect ratios automatically so logos and headshots stay undistorted.",
+      },
+      {
+        question: "Can I insert separate images on different pages?",
+        answer: "Yes. Select the target page preview before placing your image overlay so logos, receipts, or appendices land exactly where needed.",
       },
     ],
   }),
@@ -205,11 +261,31 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Option to skip the title/cover page cleanly.",
         ],
       },
+      {
+        heading: "Pagination Guidelines for Theses, Court Bundles, and Reports",
+        paragraphs: [
+          "Appellate briefs, doctoral dissertations, RFPs, and multi-vendor project manuals assembled from disparate PDF exports frequently suffer from conflicting page counters or unnumbered appendix sheets. Uniform pagination gives readers, arbitrators, and exam graders an unambiguous coordinate when referencing page 14 of 42 during meetings.",
+          "Choose bottom-center or bottom-right margins safely inside typical office printer printable bounds so staples and three-hole punches never obscure digits. Using 'Page 1 of N' lets recipients immediately verify that an emailed attachment arrived complete without truncated trailing exhibits.",
+        ],
+        bullets: [
+          "Start numbering from 1 on page 2 after toggling Skip Cover Page, leaving title typography spotless.",
+          "Customize starting numbers when issuing companion Volume II volumes that continue sequential numbering.",
+          "Renders sharp vector numerals cleanly onto portrait or landscape sheets with zero page rasterization.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Can I skip numbering on the cover page?",
         answer: "Yes. Enable Skip First Page (Cover) so numbering begins neatly on page 2.",
+      },
+      {
+        question: "Does Add Page Numbers preserve clickable hyperlinks and original text?",
+        answer: "Yes. Number labels are stamped onto existing PDF vector streams without flattening typography or breaking searchability.",
+      },
+      {
+        question: "Which position avoids cutting off numbers when printing?",
+        answer: "Bottom-Center or Bottom-Right placement keeps digits comfortably outside binding staples and standard printer margin crop zones.",
       },
     ],
   }),
@@ -256,11 +332,31 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Fine opacity slider (10%–90%), color picker, and rotation angle.",
         ],
       },
+      {
+        heading: "Choosing Tiled vs. Center Watermarks for Client Proofs and Drafts",
+        paragraphs: [
+          "Architects sharing preliminary floor plans, agencies circulating unpaid mockups, and legal teams reviewing early settlement terms use watermarks to make draft status unmistakable on every printed sheet. Choosing between a bold centered diagonal label and a subtle tiled grid depends on how reviewers inspect the document.",
+          "A single 45-degree stamp in muted slate (around 20% opacity) works cleanly over contracts and pitch decks where dense body clauses must remain effortlessly readable. Repeated multi-row tiling deters casual screenshot cropping over visual portfolios, sample certificates, and paid digital worksheets.",
+        ],
+        bullets: [
+          "Pair subtle watermarks with Protect PDF owner restrictions when distributing sensitive investor handouts.",
+          "Preview opacity balance so fine table numbers stay legible underneath diagonal stamp lettering.",
+          "Apply standard labels like DRAFT, INTERNAL ONLY, SAMPLE, or client-specific recipient tracking names locally.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Can I adjust watermark transparency so underlying text remains readable?",
         answer: "Yes. Set opacity between 15% and 35% for subtle readable background stamps.",
+      },
+      {
+        question: "Can I also stamp an image logo watermark onto PDFs?",
+        answer: "Yes! Switch between custom text strings and transparent PNG logo marks using the same browser-side watermarking pipeline.",
+      },
+      {
+        question: "Are my confidential drafts uploaded to remote watermarking servers?",
+        answer: "No. Everything stamps locally in browser memory via pdf-lib so pre-release concepts stay strictly private.",
       },
     ],
   }),
@@ -307,11 +403,31 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Zero uploads: private drafts stay strictly inside your browser.",
         ],
       },
+      {
+        heading: "Structured Document Review Workflows Without Account Signups",
+        paragraphs: [
+          "Collaborating across legal counsel, manuscript editors, and engineering supervisors often hits a wall when proprietary desktop markup apps require paid seats or cloud account sign-ins just to circle a figure or add margin feedback. Opening the PDF straight inside Annotate PDF lets any reviewer mark changes visually in seconds.",
+          "Combine color-coded highlighter passes for ambiguous clauses, crisp margin comment callouts explaining exact wording swaps, and vector boxes or arrows highlighting mismatched table totals—then send one compact annotated copy straight back via email.",
+        ],
+        bullets: [
+          "Color-code contractor feedback (red pen for urgent fixes, amber sticky callouts for clarification queries).",
+          "Inspect multi-page architectural plans, essays, and vendor SOWs smoothly across desktop or tablet.",
+          "Undo accidental strokes effortlessly per element prior to writing the final output PDF.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Will recipients see my annotations in standard PDF viewers?",
         answer: "Yes. Highlights, comment text, and strokes are baked directly into the exported PDF pages.",
+      },
+      {
+        question: "Do collaborators need special software to open annotated outputs?",
+        answer: "No. Exported PDFs display every highlight, callout, shape, and ink note identically across Chrome, Edge, macOS Preview, mobile viewers, and Acrobat.",
+      },
+      {
+        question: "Can I remove or undo an annotation before exporting?",
+        answer: "Yes. Use Undo or clear individual overlays on the preview page until your markup looks clean.",
       },
     ],
   }),
@@ -358,11 +474,31 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Works smoothly with mouse, trackpad, or touch screen.",
         ],
       },
+      {
+        heading: "Color-Coding Techniques for Textbooks, Leases, and Briefs",
+        paragraphs: [
+          "Dedicated highlighting avoids visual toolbar clutter when reading academic journals, appellate rulings, or apartment leases before signing. Applying distinct marker colors assigns instant meaning to skimming passes—such as yellow for core thesis arguments, pink for unfamiliar glossary terms, green for statistical evidence, and blue for due dates or financial obligations.",
+          "Unlike sloppy screenshots scribbled over with thick opaque markers, translucent alpha strips keep serif stems and small footnote numerals sharp on both retina screens and grayscale laser printouts.",
+        ],
+        bullets: [
+          "Mark scanned textbooks and searchable vector PDFs identically with clean click-and-drag highlighter bars.",
+          "Prepare highlighted study excerpts or team reading packets without installing browser extensions.",
+          "Export directly for storage in local folders, LMS portals, or paired conversion to PDF to Notes.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Does highlighting cover up the underlying text?",
         answer: "No. Highlights render with translucent alpha opacity so the text underneath remains completely readable.",
+      },
+      {
+        question: "Can I highlight scanned image-based PDF pages too?",
+        answer: "Yes! Because highlight bands place visually over rendered page coordinates, scanned pages and vector PDFs highlight identically.",
+      },
+      {
+        question: "Will highlighted colors print noticeably on black-and-white printers?",
+        answer: "Translucent light yellow prints as a subtle readable shade while preserving sharp black letter contrast underneath.",
       },
     ],
   }),
@@ -409,11 +545,31 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Supports Undo and per-page clearing before saving.",
         ],
       },
+      {
+        heading: "Precision Vector Ink for Teachers, Engineers, and Diagram Reviews",
+        paragraphs: [
+          "Typed comment paragraphs often struggle to describe spatial feedback—showing an architect exactly which beam needs shifting, circling an algebraic sign mistake on a student worksheet, or sketching arrows between flowchart branches. Freehand digital ink communicates visual intent immediately in half the time.",
+          "Because Draw on PDF captures pointer events smoothly across trackpads, mice, and tablet styluses, strokes translate into clean lightweight PDF path commands rather than blurry screen captures—keeping exported technical drawings and graded assignments crisp even when zoomed to 400%.",
+        ],
+        bullets: [
+          "Choose fine pen widths (1–2 px) for math formulas or bold ink strokes for circling map zones and receipts.",
+          "Ideal for circling totals on expense PDFs, initialing checkboxes, and grading digital homework packets.",
+          "Runs strictly in browser memory with zero remote document retention.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Does Draw on PDF work on touchscreens and tablets?",
         answer: "Yes. Pointer Events support mouse, finger touch, and stylus input smoothly.",
+      },
+      {
+        question: "Can I erase or undo my last ink stroke?",
+        answer: "Yes. Click Undo to step backward stroke-by-stroke or clear the active page ink before exporting.",
+      },
+      {
+        question: "Do freehand drawings inflate PDF file size noticeably?",
+        answer: "No. Ink paths embed as compact PDF vector strokes, adding only a few kilobytes per sketched page.",
       },
     ],
   }),
@@ -461,6 +617,18 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "100% browser privacy for sensitive tax, visa, and onboarding forms.",
         ],
       },
+      {
+        heading: "Why Flattening Filled PDF Forms Prevents Submission Rejections",
+        paragraphs: [
+          "Interactive AcroForms frequently behave unpredictably across different operating systems: a completed field might look crisp inside Chrome yet appear blank when an HR portal's automated preview generator opens the unflattened stream on Linux or macOS. Flattening converts every filled textbox, checkbox, and radio selection into standard visual page graphics before you submit.",
+          "If a government agency or school distributes a legacy scanned application without interactive field tags at all, Click-to-Type overlay mode ensures you never have to reach for a printer and black ballpoint pen just to complete basic boxes.",
+        ],
+        bullets: [
+          "Prevents accidental edits or shifting font metrics inside court, tax, and university portal uploads.",
+          "Pair with Sign PDF Online if the finished application also requires an electronic signature and date stamp.",
+          "All taxpayer names, Social Security digits, and medical disclosures stay strictly inside local browser memory.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -470,6 +638,10 @@ export const EDITING_TOOLS: ToolDefinition[] = [
       {
         question: "What if my PDF has no fillable fields?",
         answer: "You can immediately switch to Click-to-Type mode on the visual page preview to type answers onto any blank line.",
+      },
+      {
+        question: "Can I leave fields editable instead of flattening?",
+        answer: "Yes. Uncheck the Flatten Form option before saving if a colleague or supervisor still needs to edit fields afterward.",
       },
     ],
   }),

@@ -7,7 +7,6 @@ import { countPostWords } from "@/lib/blog";
 import { getBlogUiLabels } from "@/lib/blog-ui-labels";
 import { readStore } from "@/lib/db/store";
 import {
-  getBlogIndexLanguageAlternates,
   getBlogIndexLanguageLinks,
 } from "@/lib/localized-blog";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
@@ -29,7 +28,6 @@ export function generateMetadata() {
       "PDF security tips",
     ],
     locale: "en",
-    languageAlternates: getBlogIndexLanguageAlternates(),
   });
 }
 

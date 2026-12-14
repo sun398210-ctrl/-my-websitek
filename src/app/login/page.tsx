@@ -5,7 +5,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "Sign In or Create Account",
   description:
-    "Sign in to your PDF-Converter7 account, manage plan settings, or continue using all 44 free PDF tools without registering.",
+    "Sign in to your PDF-Converter7 account, manage plan settings, or continue using all 46 free PDF tools without registering.",
   path: "/login",
   noIndex: true,
 });

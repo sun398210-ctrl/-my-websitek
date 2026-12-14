@@ -47,6 +47,18 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
           "Zero server uploads: tax forms, CVs, and IDs stay on your device.",
         ],
       },
+      {
+        heading: "Choosing Between Lossless, Recommended, and Extreme Modes",
+        paragraphs: [
+          "Different portals impose strict megabyte or kilobyte caps. Visa applications, university admissions systems, and government procurement websites frequently reject uploads above 2 MB or even 500 KB. Picking the right compression profile prevents blurry signatures while meeting strict file-size rules.",
+          "Lossless optimization removes redundant object streams, unused font subsets, and hidden metadata without touching page images or sharp vector typography. Recommended mode re-renders bitmap-heavy pages at 1.35x clarity using tuned JPEG quantization, cutting multi-megabyte phone scans down dramatically. Extreme mode targets aggressive email or SMS attachments where legibility of coarse text is sufficient.",
+        ],
+        bullets: [
+          "Invoices, legal contracts, and resumes with selectable fonts benefit most from Lossless or Recommended profiles.",
+          "Scanned property deeds, receipts, and camera photos inside a PDF see the largest percentage shrinkage.",
+          "Inspect the live file-size comparison badge before saving so you know the exact kilobyte reduction achieved.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -56,6 +68,14 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
       {
         question: "Why did a 3 KB PDF stay the same size?",
         answer: "Tiny vector-only PDFs are already near minimum byte size. Our smart size guard detects when re-encoding would not help and keeps the smallest valid file.",
+      },
+      {
+        question: "Can I shrink a PDF under 200 KB for job or scholarship portals?",
+        answer: "Yes. Start with Recommended compression and review the output readout. If a scan still exceeds the portal quota, run Extreme mode or split unneeded appendix pages first.",
+      },
+      {
+        question: "Does compression strip digital form fields or bookmarks?",
+        answer: "Lossless optimization preserves structural metadata cleanly, while rasterized modes flatten visual layers into compact standalone pages suited for static archiving.",
       },
     ],
   }),
@@ -102,11 +122,31 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
           "Download individual compressed PDFs or grab the entire ZIP archive.",
         ],
       },
+      {
+        heading: "Practical Workflows for Bulk Document Archives",
+        paragraphs: [
+          "Accounting teams closing monthly books, HR departments collecting candidate dossiers, and students bundling semester lab reports often deal with dozens of oversized PDFs exported from scanners at 300 DPI or higher. Shrinking each attachment individually wastes valuable administrative time and invites missed files.",
+          "Dropping an entire folder selection into the batch compressor processes every PDF sequentially inside your browser memory without uploading sensitive payroll records or ID scans to external servers. Once complete, the workspace displays per-file original megabytes, final kilobytes, and percentage saved side by side before packaging clean downloads into a single ZIP bundle.",
+        ],
+        bullets: [
+          "Ideal for trimming email attachments so large multi-document quotes stay well below common 10 MB or 25 MB mail relay limits.",
+          "Keeps original filenames intact inside the generated archive for straightforward filing and accounting reconciliation.",
+          "Skip password-locked files safely or unlock authorized documents beforehand so every file in the queue succeeds cleanly.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "How many PDFs can I compress in one batch?",
         answer: "Free accounts can batch-process daily tasks; Pro removes daily caps for large document queues.",
+      },
+      {
+        question: "Are batch compressed files uploaded to cloud workers?",
+        answer: "No. Every document in the queue runs locally inside browser WebAssembly and canvas pipelines so client records stay private.",
+      },
+      {
+        question: "What happens if one PDF in my queue is already tiny?",
+        answer: "Each item runs through an automatic size check so already-compact vector PDFs keep their smaller original byte stream rather than inflating.",
       },
     ],
   }),

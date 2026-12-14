@@ -99,6 +99,81 @@ export default function ContactPage() {
             </div>
           </div>
         </div>
+
+        {/* Helpful Support & Troubleshooting Information */}
+        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+          <section className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs space-y-3">
+            <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+              Quick Troubleshooting Checklist Before Writing
+            </h2>
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Most file-processing questions can be solved in under a minute by verifying
+              your browser environment and document format first:
+            </p>
+            <ul className="list-disc pl-5 space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <li>
+                <strong>Scanned vs. digital PDFs:</strong> If PDF to Word or PDF to Excel
+                outputs an embedded image instead of editable paragraphs, run the file through{" "}
+                <Link href="/ocr-pdf" className="text-blue-600 dark:text-blue-400 underline">
+                  OCR PDF
+                </Link>{" "}
+                first to generate searchable text.
+              </li>
+              <li>
+                <strong>Encrypted files:</strong> Password-locked documents require valid
+                unlocking with{" "}
+                <Link href="/unlock-pdf" className="text-blue-600 dark:text-blue-400 underline">
+                  Unlock PDF
+                </Link>{" "}
+                before merging, splitting, or compressing.
+              </li>
+              <li>
+                <strong>Large multi-page scans:</strong> Files near the 25 MB browser memory
+                threshold process fastest when unneeded tabs or heavy browser extensions are
+                paused temporarily.
+              </li>
+            </ul>
+          </section>
+
+          <section className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs space-y-3">
+            <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+              Support Topics, Response Times &amp; Account Requests
+            </h2>
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              We review every inquiry sent through the form or directly via{" "}
+              <a
+                href={`mailto:${SUPPORT_EMAIL}`}
+                className="font-semibold text-blue-600 dark:text-blue-400 underline"
+              >
+                {SUPPORT_EMAIL}
+              </a>{" "}
+              in chronological order, typically replying within 1–2 business days.
+            </p>
+            <ul className="list-disc pl-5 space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <li>
+                <strong>Bug reports:</strong> Include the tool URL, your browser and OS
+                version (e.g., Chrome on Android or Safari on macOS), and the exact error
+                banner text.
+              </li>
+              <li>
+                <strong>Privacy &amp; data erasure:</strong> For account or inquiry deletion,
+                visit our{" "}
+                <Link href="/data-deletion" className="text-blue-600 dark:text-blue-400 underline">
+                  Data Deletion Policy
+                </Link>{" "}
+                or mention your registered email.
+              </li>
+              <li>
+                <strong>Editorial &amp; advertising notices:</strong> Reach out for factual
+                corrections to our{" "}
+                <Link href="/blog" className="text-blue-600 dark:text-blue-400 underline">
+                  educational guides
+                </Link>
+                , accessibility feedback, or partnership inquiries.
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
     </div>
   );

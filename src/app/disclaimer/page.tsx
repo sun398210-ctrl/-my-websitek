@@ -90,6 +90,14 @@ export default function DisclaimerPage() {
               title: "5. External Links & Advertising",
               body: "PDF-Converter7 displays Google AdSense advertisements (ca-pub-5592778246694287) and cites external standards documentation (ISO, ECMA, Mozilla, OWASP). External destinations follow their own privacy policies and terms.",
             },
+            {
+              title: "6. Device Memory Constraints & Large Document Stability",
+              body: "Browser-based PDF rendering, OCR scanning, and target-size image recompression allocate temporary memory inside your browser process. On older smartphones or devices with limited RAM, opening multiple large scanned files simultaneously may trigger browser tab reloads. Splitting oversized PDFs into smaller batches first helps maintain reliability.",
+            },
+            {
+              title: "7. Educational & Localized Content Accuracy",
+              body: "Tutorials and multi-language guides are published for general informational assistance and updated periodically as web standards and browser APIs evolve. Features, supported file formats, and third-party portal upload limits (such as university or government KB caps) should always be double-checked against the destination portal's latest guidelines.",
+            },
           ].map((sec) => (
             <section
               key={sec.title}

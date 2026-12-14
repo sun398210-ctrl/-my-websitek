@@ -47,6 +47,18 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Ideal for pairing resumes with certificates, invoices, or appendices.",
         ],
       },
+      {
+        heading: "Avoiding Bloated Print-to-PDF Workarounds When Combining Files",
+        paragraphs: [
+          "Opening each attachment in a print dialog and re-printing via Microsoft Print to PDF or macOS Save as PDF frequently flattens bookmarks, expands file weight several times over, and strips embedded form clarity. Direct binary page merging copies underlying content streams cleanly so a crisp 200 KB vector resume paired with a 150 KB certificate stays roughly 350 KB total.",
+          "Whenever one source attachment requires an open password, unlock your authorized document with Unlock PDF beforehand so browser assembly runs cleanly without interrupted streams. Finish long multi-vendor binders by running Add Page Numbers across the unified packet.",
+        ],
+        bullets: [
+          "Reassemble monthly expense invoices, airline boarding passes, and hotel folios for finance reimbursement.",
+          "Reorder uploaded files freely using Up/Down buttons prior to final packet assembly.",
+          "Keeps confidential tax returns, medical insurance claims, and HR portfolios strictly in browser RAM.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -56,6 +68,10 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
       {
         question: "How many PDFs can I merge at once?",
         answer: "You can combine dozens of PDF files directly in browser memory; Pro removes daily task limits.",
+      },
+      {
+        question: "Can I merge a password-protected PDF?",
+        answer: "Encrypted files cannot be merged while locked. Unlock authorized PDFs first with Unlock PDF, then append them seamlessly.",
       },
     ],
   }),
@@ -104,6 +120,18 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Fixed chunk mode splits documents evenly by page count.",
         ],
       },
+      {
+        heading: "Practical Range, Chunk, and Single-Page Splitting Scenarios",
+        paragraphs: [
+          "Office copiers routinely feed a thick stack of client receipts, payroll stubs, or signed delivery dockets into a single giant scan. Bursting every page into individual downloads wrapped inside one ZIP file immediately creates separate file handouts ready for client filing folders without opening and saving pages fifty times manually.",
+          "Fixed N-page splitting shines equally well when university learning portals, tax upload boxes, or email gateways reject large textbook PDFs by megabyte or page limits—dividing a 60-page PDF cleanly into tidy 10-page parts without altering embedded fonts or illustrations.",
+        ],
+        bullets: [
+          "Type intuitive range notations such as 1-3, 7, 12-15 to bundle disconnected chapters cleanly.",
+          "Preserve original visual layout, bookmarks compatibility bounds, and selectable text streams on every split piece.",
+          "Verify exact page selections visually using rendered page thumbnails before downloading.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -113,6 +141,10 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
       {
         question: "How do I split every single page into its own PDF?",
         answer: "Select the Every Page Separate mode and download the generated ZIP archive containing one PDF per page.",
+      },
+      {
+        question: "Will splitting a PDF remove text selection or shrink quality?",
+        answer: "No. Vector characters, hyperlinked annotations, and embedded images transfer losslessly into each split output.",
       },
     ],
   }),
@@ -159,11 +191,31 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Supports both visual thumbnail clicks and range syntax.",
         ],
       },
+      {
+        heading: "Pulling Signature Sheets, Tables, and Exhibits Without Editing Source Files",
+        paragraphs: [
+          "Legal countersignatures, single-page lab certificates inside multi-test clinical reports, and one summary pricing sheet inside a 50-page RFP seldom need the surrounding boilerplate pages attached alongside them. Clicking just those target thumbnails outputs a tight standalone file that loads faster on phones and leaves irrelevant proprietary schedules out of email threads.",
+          "Using client-side pdf-lib object copying ensures every pulled page preserves exact dimensions, crisp serif/sans fonts, and clean transparent diagrams—unlike taking screenshots or cropping printouts back into new files.",
+        ],
+        bullets: [
+          "Click individual thumbnails or type numeric page ranges cleanly without counting index offsets.",
+          "Pull pages in sequential reading order for fast executive briefings or vendor approvals.",
+          "Protect confidential multi-page source packets inside local browser memory with zero remote cloud storage.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Does extracting pages alter my original PDF file?",
         answer: "No. It creates a new download file containing only your chosen pages.",
+      },
+      {
+        question: "Can I extract non-consecutive pages like page 2, page 5, and pages 9 through 11?",
+        answer: "Yes! Click individual thumbnails directly in the preview grid or enter mixed comma-separated ranges like 2, 5, 9-11.",
+      },
+      {
+        question: "Does extracted output stay searchable for Ctrl+F?",
+        answer: "Yes. Underlying Unicode text streams copy losslessly alongside vector borders and embedded graphics.",
       },
     ],
   }),
@@ -210,11 +262,31 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Instant lossless rebuilding in your browser.",
         ],
       },
+      {
+        heading: "Cleaning Duplex Scanner Artifacts and Outdated Cover Sheets",
+        paragraphs: [
+          "Automatic duplex document feeders routinely capture empty reverse sheets whenever you scan one-sided printouts alongside double-sided contracts—padding multi-page bank statements and tax packets with distracting blank white pages. Reviewing live thumbnails visually spots empty sheets or cover fax routing slips at a glance so you drop them before sending files onward.",
+          "Cutting extraneous appendix sheets can also shrink document weight dramatically before running Compress PDF, leaving fewer bitmaps to bundle and letting reviewers read strictly relevant clauses without scrolling past dead pages.",
+        ],
+        bullets: [
+          "Flag sparse separator pages, internal sticky dividers, and outdated cover sheets cleanly.",
+          "Original file remains safely untouched on your hard drive while downloading the newly trimmed PDF.",
+          "Executes inside local browser tabs so medical receipts and HR dossiers stay off third-party clouds.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Can I undo marking a page before downloading?",
         answer: "Yes. Simply click the marked thumbnail again to unmark it before clicking Delete Pages.",
+      },
+      {
+        question: "Does deleting internal pages automatically re-save valid PDF structure?",
+        answer: "Yes. pdf-lib rebuilds a clean cross-reference table and object tree omitting dropped pages without leaving orphan bloat.",
+      },
+      {
+        question: "What happens if I accidentally mark every single page for removal?",
+        answer: "Built-in validation blocks zero-page exports so you can always keep at least one valid page inside the finished PDF.",
       },
     ],
   }),
@@ -261,11 +333,31 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Visual drag-and-button page positioning with live page numbers.",
         ],
       },
+      {
+        heading: "Sorting Out-of-Order Portfolios, Lesson Packets, and Hopper Scans",
+        paragraphs: [
+          "Tray-fed scanners and hurried hand scans frequently leave final documents scrambled—with cover letters landing at the back, two-page figures placed sequentially backwards, or scanned book spreads reversed from end to beginning. Inspecting small thumbnail previews simultaneously helps spot misordered sheets immediately.",
+          "Use one-click Reverse Order to flip reversed stacks cleanly, then move misplaced annexes or signature exhibits forward step by step until table-of-contents sections read seamlessly from page one onward.",
+        ],
+        bullets: [
+          "Ideal for sorting scholarship portfolios, scanned multi-page leases, and architectural handout sets.",
+          "Updates live sequence numbering cards so you verify final reading progression prior to export.",
+          "Preserves vector sharpness, embedded hyperlinks, and existing AcroForm layout geometry losslessly.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Does reordering PDF pages affect hyperlinks or text sharpness?",
         answer: "No. Pages are reassembled losslessly via pdf-lib without degrading resolution.",
+      },
+      {
+        question: "How quickly can I reverse a 20-page backwards scan?",
+        answer: "Click the single Reverse Order action button to invert the entire page sequence immediately before downloading.",
+      },
+      {
+        question: "Does moving pages change individual sheet rotation or size?",
+        answer: "Each page retains its exact original width, height, and orientation cleanly when resequenced.",
       },
     ],
   }),
@@ -312,11 +404,31 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Zero quality loss because only page rotation flags are updated.",
         ],
       },
+      {
+        heading: "Fixing Mixed Portrait and Landscape Scans Permanently Across Devices",
+        paragraphs: [
+          "Documents mixed with wide financial spreadsheets, floor plans, or smartphone-captured certificates routinely appear sideways depending on how the scanner platter lay. Clicking 'Rotate View' inside Chrome or Acrobat only flips your active session temporarily—sending that file onward forces clients, recruiters, and admissions graders to crane their necks again.",
+          "Updating each page dictionary's native /Rotate metadata angle at 90-degree increments fixes viewing orientation permanently across desktop OS previews, mobile email viewers, and automated portal document renderers without touching pixel detail.",
+        ],
+        bullets: [
+          "Fix a single sideways chart on page 4 while leaving vertical prose pages completely unchanged.",
+          "Spin entire upside-down batches by 180 degrees globally using bulk orientation controls.",
+          "Keeps vector glyphs, annotations, and digital signatures razor-sharp with negligible extra file size.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Can I rotate just page 2 without rotating the rest of the PDF?",
         answer: "Yes. Click the rotation button directly on page 2's thumbnail preview, or use quick Rotate All buttons.",
+      },
+      {
+        question: "Does rotating scanned PDFs blur handwritten ink or stamps?",
+        answer: "No. PDF rotation updates page orientation headers natively without decoding or re-compressing underlying bitmap pixels.",
+      },
+      {
+        question: "Will the rotated orientation stick on iPhone and Android PDF viewers?",
+        answer: "Yes. Writing standard PDF Rotate flags ensures Apple Preview, Google Drive, Android viewers, and Windows Edge render upright pages.",
       },
     ],
   }),
@@ -365,11 +477,31 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Lossless vector assembly via pdf-lib in browser memory.",
         ],
       },
+      {
+        heading: "One-Pass Binder Assembly for Real Estate, Court, and Onboarding Files",
+        paragraphs: [
+          "Complex document packets rarely need just one simple tweak. Closing agents, paralegals, and thesis candidates frequently merge half a dozen separate exhibits, trim duplicate cover letters, insert blank section spacer pages before duplex book printing, rotate a sideways survey map, and reorder appendices together.",
+          "Instead of downloading and re-uploading intermediate copies across five single-purpose utilities, Organize PDF brings page-level rotation, insertion, duplication, deletion, and multi-file mixing into one non-destructive thumbnail grid inside browser memory.",
+        ],
+        bullets: [
+          "Insert clean blank divider sheets sized cleanly to match existing document geometry before duplex printing.",
+          "Clone form templates right alongside filled receipts or duplicate divider sheets without extra file reloads.",
+          "Finish complex multi-document binders directly with Add Page Numbers or Protect PDF for final delivery.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Can I upload a second PDF and mix its pages with the first?",
         answer: "Yes. Use Add More Files to append another PDF into the grid, then rearrange pages in any order.",
+      },
+      {
+        question: "What page size does Add Blank Page insert?",
+        answer: "Blank divider pages match standard document dimensions cleanly so printing and digital reading scroll evenly without jarring width jumps.",
+      },
+      {
+        question: "Do changes modify my original PDFs before downloading?",
+        answer: "No. All card moves, rotations, duplicates, and deletions run in preview until you trigger final PDF export.",
       },
     ],
   }),
@@ -416,11 +548,31 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Zero quality loss or file bloat thanks to shared PDF page structures.",
         ],
       },
+      {
+        heading: "Print-Ready Repetition for Coupons, Labels, and Blank Worksheets",
+        paragraphs: [
+          "Repeating identical pages inside a single master PDF simplifies physical batch printing and multi-participant binder preparation. Instructors assembling test booklets with extra graph scratch sheets, logistics desks duplicating identical warehouse barcode labels, or facilitators adding multiple blank feedback sheets avoid toggling custom printer copy quirks across different machines.",
+          "Because pdf-lib shares underlying font resources and embedded streams cleanly during cloning, repeating a page ten times preserves crisp 100% vector quality while avoiding exponential file inflation.",
+        ],
+        bullets: [
+          "Clone selected pages inline immediately next to the original or repeat template forms cleanly.",
+          "Eliminates slow workarounds like copying files on your desktop and merging redundant uploads.",
+          "Combine with Edit PDF afterward if you wish to stamp unique booth numbers or attendee headers onto cloned copies.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Does duplicating pages make the PDF file huge?",
         answer: "Using pdf-lib object copying and object streams keeps file sizes compact while maintaining sharp quality.",
+      },
+      {
+        question: "Can I clone two different pages in the same session?",
+        answer: "Yes. Click Duplicate on as many thumbnail cards as needed before saving the consolidated PDF download.",
+      },
+      {
+        question: "Are interactive form fields or crisp barcodes preserved when cloned?",
+        answer: "Visual vector barcodes, borders, and crisp printable elements clone identically onto every repeated page.",
       },
     ],
   }),
@@ -467,6 +619,18 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Apply margins globally or target specific page ranges such as 1-3, 5.",
         ],
       },
+      {
+        heading: "Optimizing Wide Academic Papers and Dark Scans for Tablets & Print",
+        paragraphs: [
+          "Scanned library books and journal articles frequently suffer from thick black gutter shadows, oversized 1.5-inch typesetting borders, or distracting running page headers that shrink core body copy down on phones and e-ink tablets. Setting a clean percentage trim on Top, Right, Bottom, and Left edges brings readable type right to screen edges.",
+          "Because PDF cropping updates mathematical bounding rectangles (CropBox and MediaBox) rather than slicing pixels destructively, selectable equations, vector figures, and internal bookmarks remain crystal sharp across desktop monitors and commercial print shops.",
+        ],
+        bullets: [
+          "Remove dark copier edge streaks and punched binder margin rings without altering interior illustrations.",
+          "Read multi-page academic PDFs comfortably on compact phones and e-readers by reclaiming wasted border area.",
+          "Target specific page sets when only appendix pages or cover wrappers require custom edge trimming.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -476,6 +640,10 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
       {
         question: "Can I crop only specific pages instead of the whole file?",
         answer: "Yes. Enter an optional page range such as 2-4 to leave cover or title pages untouched.",
+      },
+      {
+        question: "Important privacy note: does cropping permanently erase cropped-out content?",
+        answer: "CropBox trimming hides outer margin regions from view cleanly without blurring fonts. To permanently destroy confidential margins, use Redact PDF or flatten pages.",
       },
     ],
   }),

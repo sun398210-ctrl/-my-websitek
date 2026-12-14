@@ -7,7 +7,7 @@ import { TOOLS } from "@/lib/tools";
 export const metadata: Metadata = buildPageMetadata({
   title: "About Us — Private Browser PDF Tools",
   description:
-    "Learn how PDF-Converter7 runs 45+ fast, private PDF conversion, compression, OCR, signing, and editing tools inside your browser without uploads.",
+    "Learn how PDF-Converter7 runs 46+ fast, private PDF conversion, compression, OCR, signing, and editing tools inside your browser without uploads.",
   path: "/about",
 });
 
@@ -82,7 +82,46 @@ export default function AboutPage() {
           })}
         </div>
 
-        <div className="mt-10 rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-900 text-white p-7 sm:p-9 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+        <div className="mt-10 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-7 sm:p-9 shadow-2xs space-y-5">
+          <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+            Engineering Architecture &amp; Editorial Standards
+          </h2>
+          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+            Many free PDF websites force visitors to wait while personal contracts, medical
+            records, or academic forms are transmitted to remote servers, queued behind ads,
+            and stamped with watermarks. PDF-Converter7 takes a privacy-first engineering
+            approach: routine conversions, compression, cropping, page organization, signing,
+            and AES-256 encryption execute directly inside your browser sandbox using open
+            libraries such as <code>pdf-lib</code>, Mozilla <code>PDF.js</code>,{" "}
+            <code>QPDF WebAssembly</code>, <code>heic2any</code>, and{" "}
+            <code>Tesseract.js</code>.
+          </p>
+          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+            Alongside our {TOOLS.length} interactive tools, our editorial team maintains original
+            educational tutorials across multiple languages so students, job seekers, and
+            small business teams understand formatting trade-offs, government portal size limits
+            (such as KB-capped PDF uploads), OCR workflow limits, and digital security best
+            practices. We never publish fabricated statistics, fake customer testimonials, or
+            deceptive download buttons, and we clearly label when an optional AI feature uses
+            cloud inference versus offline processing.
+          </p>
+          <div className="flex flex-wrap gap-4 text-xs font-semibold text-blue-600 dark:text-blue-400">
+            <Link href="/privacy-policy" className="hover:underline">
+              Privacy Policy
+            </Link>
+            <Link href="/terms-and-conditions" className="hover:underline">
+              Terms of Service
+            </Link>
+            <Link href="/data-deletion" className="hover:underline">
+              Data Deletion Transparency
+            </Link>
+            <Link href="/contact" className="hover:underline">
+              Contact Support
+            </Link>
+          </div>
+        </div>
+
+        <div className="mt-8 rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-900 text-white p-7 sm:p-9 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div>
             <h2 className="text-xl font-extrabold">Ready to get started?</h2>
             <p className="mt-1 text-sm text-slate-300">

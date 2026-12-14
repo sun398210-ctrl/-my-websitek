@@ -47,11 +47,31 @@ export const AI_TOOLS: ToolDefinition[] = [
           "Exports clean Markdown, DOCX, or plain text summaries.",
         ],
       },
+      {
+        heading: "When to Use Extractive Mode vs. Generative AI Summaries",
+        paragraphs: [
+          "Legal briefs, medical chart exports, and pre-earnings board decks frequently prohibit routing text through third-party cloud APIs. Running the built-in TF-IDF and structural sentence scorer keeps every token strictly inside your browser tab while spotlighting thesis claims, numeric findings, and executive recommendations straight from the source wording.",
+          "For public whitepapers, academic preprints, or multi-chapter policy drafts where paraphrased plain-English synthesis helps faster comprehension, enabling your own API key or the configured AI route transforms verbose sections into crisp action lists and executive recaps ready to paste into briefs or emails.",
+        ],
+        bullets: [
+          "Preserves factual exactness in extractive mode because sentences are ranked directly from original prose.",
+          "Handles multi-page PDFs cleanly by processing page text streams progressively without timing out.",
+          "Supports instant Markdown export with section subheadings ready for Notion, Google Docs, or Word.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Does AI PDF Summarizer work without uploading my file?",
         answer: "Yes! Local Extractive NLP mode summarizes the document entirely inside your browser without sending any text over the internet.",
+      },
+      {
+        question: "Can it summarize scanned image-only PDFs?",
+        answer: "Image-only scans lack a selectable text stream. Process your scan through OCR PDF first to add searchable text, then summarize the recognized document here.",
+      },
+      {
+        question: "Which summary export format preserves formatting best?",
+        answer: "Exporting as Word (.docx) keeps clean native paragraph spacing and bullet points, while Markdown (.md) suits developer wikis and note apps.",
       },
     ],
   }),
@@ -99,11 +119,31 @@ export const AI_TOOLS: ToolDefinition[] = [
           "Works offline via local BM25 passage retrieval or online via configured LLM.",
         ],
       },
+      {
+        heading: "Practical Prompts for Research Papers, Contracts, and Manuals",
+        paragraphs: [
+          "Exact-phrase Ctrl+F fails whenever a document phrases concepts using synonyms or spreads obligations across appendix schedules. Because BM25 passage retrieval scores term combinations at the paragraph level, asking natural questions such as 'What notice period applies to early lease termination?' or 'List every safety warning for battery maintenance' surfaces relevant clauses even when words appear in different sentence order.",
+          "Inspect each numbered page badge beside the returned snippet to verify facts directly against the original clause before signing agreements or quoting regulatory guidance in memos.",
+        ],
+        bullets: [
+          "Compare payment terms, warranty exclusions, or compliance deadlines inside dense procurement RFPs within seconds.",
+          "Pull exact metric definitions and sample sizes from multi-section clinical or engineering papers.",
+          "Save your verified Q&A transcript locally as clean text or study reference notes.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "How accurate are the page citations?",
         answer: "Passages are indexed per PDF page directly from extracted PDF text, ensuring citations match exact source pages.",
+      },
+      {
+        question: "Does Chat With PDF invent facts if a topic is missing from my file?",
+        answer: "Local BM25 retrieval returns strictly verbatim passages matched from your PDF, making it immediately obvious when a topic is absent from the uploaded document.",
+      },
+      {
+        question: "Can I query multi-column academic PDFs cleanly?",
+        answer: "Yes. Text extraction normalizes column reading order per page before indexing paragraphs so passages remain coherent.",
       },
     ],
   }),
@@ -151,6 +191,18 @@ export const AI_TOOLS: ToolDefinition[] = [
           "Supports browser on-device Translator API, server AI keys, or private BYOK keys.",
         ],
       },
+      {
+        heading: "Handling Right-to-Left Scripts, Technical Manuals, and Clean DOCX Export",
+        paragraphs: [
+          "Machine translation often breaks badly when raw PDF line breaks chop sentences halfway across narrow columns or right-to-left scripts like Arabic and Urdu mix with embedded English acronyms. PDF-Converter7 reconstructs continuous paragraphs from PDF spatial coordinates prior to translation so clauses, bullet lists, and headings translate as complete grammatical thoughts.",
+          "Exporting finished translations as editable Word (.docx) makes post-editing effortless for bilingual reviewers, immigration attorneys, and international students submitting foreign academic transcripts or instruction manuals.",
+        ],
+        bullets: [
+          "Supports European, South Asian, East Asian, and RTL languages including Arabic, Urdu, Hindi, Chinese, and Spanish.",
+          "Review side-by-side paragraph alignment before downloading editable files for human proofreading.",
+          "Use on-device Chrome Translator models where supported to avoid sending private immigration or medical records over the network.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -160,6 +212,10 @@ export const AI_TOOLS: ToolDefinition[] = [
       {
         question: "Why might translation prompt for an API key or supported browser?",
         answer: "Real neural translation requires either a browser supporting the experimental on-device Translator API or an active server/session AI translation key. We never fake translations.",
+      },
+      {
+        question: "Will numbers, tables, or proper nouns remain intact after translation?",
+        answer: "Numeric figures and dates stay anchored to their paragraphs, though we recommend exporting .docx to double-check legal figures and formal names manually.",
       },
     ],
   }),
@@ -206,11 +262,31 @@ export const AI_TOOLS: ToolDefinition[] = [
           "Markdown output pastes directly into Notion, Obsidian, and Bear.",
         ],
       },
+      {
+        heading: "How Cornell-Style Structured Notes Improve Retention",
+        paragraphs: [
+          "Passive reading or painting half a textbook yellow feels productive while producing low recall during timed exams. Turning raw lecture handouts into structured study outlines separates high-level section themes from core vocabulary terms, worked mechanisms, and active self-test prompts.",
+          "Whether preparing for medical boards, law school case briefs, or engineering midterms, generating Markdown or Word notes directly in the browser lets you reorganize bullet hierarchies inside Notion or Obsidian within minutes instead of retyping chapter headers by hand.",
+        ],
+        bullets: [
+          "Groups glossary concepts and bolded terms cleanly underneath each detected chapter or slide heading.",
+          "Generates self-check review questions at the bottom of your study outline for active spaced repetition.",
+          "Zero server document retention—proprietary company training guides and unpublished thesis drafts remain local.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Can I import the notes into Notion or Obsidian?",
         answer: "Yes! Download the generated .md Markdown file or copy it directly into Notion, Obsidian, or any Markdown editor.",
+      },
+      {
+        question: "Does PDF to Notes work on university lecture slide decks exported as PDF?",
+        answer: "Yes. Slide decks with clear slide headings and concise bullet text parse exceptionally cleanly into topic-by-topic study outlines.",
+      },
+      {
+        question: "Can I customize the notes after exporting?",
+        answer: "Both Markdown and Word (.docx) exports are fully editable so you can annotate instructor examples or add flashcard cloze deletions afterward.",
       },
     ],
   }),
@@ -257,11 +333,31 @@ export const AI_TOOLS: ToolDefinition[] = [
           "100% browser-side table clustering.",
         ],
       },
+      {
+        heading: "How Spatial Column Clustering Recovers Multi-Page Financial Tables",
+        paragraphs: [
+          "Standard copy-paste from PDFs collapses column boundaries into single spaces, turning clean monthly ledgers into scrambled lines that break spreadsheet formulas. Our extraction engine inspects exact X and Y glyph coordinates across every page, grouping horizontal rows by baseline alignment and clustering vertical column gutters automatically.",
+          "Inspect detected rows right in the visual preview pane before picking your target developer or accounting format. JSON arrays feed cleanly into Python pandas or TypeScript pipelines, CSV handles universal UTF-8 spreadsheets cleanly, and XLSX writes separate worksheet tabs automatically.",
+        ],
+        bullets: [
+          "Recovers multi-column bank reconciliations, SaaS price catalogs, and census datasets without manual cell splitting.",
+          "Handles thousands of numeric rows in-memory with zero risk of leaking confidential quarterly P&L numbers.",
+          "Keeps UTF-8 currency symbols and international decimal punctuation intact across exports.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "What formats can I export extracted tables to?",
         answer: "You get .xlsx, .csv, .json, and Markdown table formats in one pass.",
+      },
+      {
+        question: "What should I do if my table sits inside a scanned invoice image?",
+        answer: "Coordinate clustering reads vector PDF text streams. For scanned receipts or paper tables, run OCR PDF first so recognizable text bounds exist.",
+      },
+      {
+        question: "Does each page table merge or stay easy to inspect?",
+        answer: "The interactive table preview lets you inspect every detected row right in the browser before downloading clean structured files.",
       },
     ],
   }),
@@ -310,6 +406,18 @@ export const AI_TOOLS: ToolDefinition[] = [
           "Supports major world languages for international scans.",
         ],
       },
+      {
+        heading: "How to Achieve Maximum OCR Accuracy on Paper Scans",
+        paragraphs: [
+          "Optical character recognition accuracy depends heavily on scan clarity, page orientation, and choosing the matching language traineddata pack before processing. Skewed smartphone photos snapped under yellow desk lamps or compressed below 150 DPI confuse thin serifs such as lowercase 'l', '1', and uppercase 'I'.",
+          "Before running heavy batches of archival deeds, historical contracts, or textbook chapters, rotate sideways pages upright using Rotate PDF and confirm the source script (Latin, Arabic, Devanagari, or CJK). Tesseract processes high-contrast monochrome text cleanly inside your browser tab without uploading passports, birth certificates, or legal evidence abroad.",
+        ],
+        bullets: [
+          "Select the exact document language (including Urdu, Arabic, Hindi, or Chinese) before starting recognition.",
+          "Embeds an aligned invisible Unicode text stream so Ctrl+F keyword highlighting works in Chrome and Adobe Reader.",
+          "Export clean extracted .txt or send the output directly to PDF Translator or AI PDF Summarizer.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -319,6 +427,10 @@ export const AI_TOOLS: ToolDefinition[] = [
       {
         question: "Does OCR PDF keep the original scanned page appearance?",
         answer: "Yes. The original page scan stays visually identical while an invisible selectable text layer is placed at each recognized word's coordinates.",
+      },
+      {
+        question: "Can OCR PDF read handwritten notes cleanly?",
+        answer: "Tesseract excels on printed typefaces and laser-printed forms; messy cursive handwriting yields lower accuracy than machine-set fonts.",
       },
     ],
   }),
@@ -365,11 +477,31 @@ export const AI_TOOLS: ToolDefinition[] = [
           "One-click Copy Text plus .txt download.",
         ],
       },
+      {
+        heading: "Supported Image Formats, Confidence Scores, and Multilingual Tips",
+        paragraphs: [
+          "Modern workflows capture information as quick pixels: error codes in screenshots, nutrition labels, business card phone numbers, classroom whiteboards, and courier waybills. Image to Text handles crisp PNG screen captures alongside camera JPEGs, WebP downloads, and uncompressed BMP scans locally.",
+          "After recognition finishes, inspect the confidence indicator beside your decoded text block. Scores above 85% usually mean dark sharp fonts on bright backgrounds ready for immediate copying into spreadsheets or docs, whereas harsh camera shadows or tilted angles benefit from cropping cleanly around the paragraph first.",
+        ],
+        bullets: [
+          "Avoids cloud image storage of expense receipts, software license keys, and personal letters.",
+          "Works smoothly for code snippets, serial numbers, magazine quotes, and printed tables.",
+          "Pairs seamlessly with Image to PDF if you also want an archival document backup.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "How can I improve OCR accuracy on photos?",
         answer: "Use well-lit, unblurred, upright photos with clear dark text against a light background.",
+      },
+      {
+        question: "Does Image to Text support multiple languages besides English?",
+        answer: "Yes. Switch the language selector to match Spanish, French, German, Arabic, Hindi, Urdu, or CJK text before running extraction.",
+      },
+      {
+        question: "Is there an image pixel resolution limit?",
+        answer: "Standard HD screenshots and 12-megapixel camera photos process cleanly in browser memory; excessively giant panoramas can be cropped to the text area for faster results.",
       },
     ],
   }),
@@ -417,11 +549,31 @@ export const AI_TOOLS: ToolDefinition[] = [
           "Exports clean JSON and Markdown audit summaries.",
         ],
       },
+      {
+        heading: "Why Forensic Metadata & Font Audits Matter Before Sending Documents",
+        paragraphs: [
+          "Desktop word processors automatically write subtle fingerprints into exported PDF trailers—embedding employee usernames, internal folder paths, software versions, and edit timestamps. Checking those hidden headers beforehand stops accidental attribution leaks when submitting blind academic peer reviews, legal oppositions, or anonymous tender bids.",
+          "Beyond metadata privacy, print production teams rely on structural diagnostics to spot mixed US Letter and A4 sheet dimensions, missing font subsets, or unexpectedly high word density before committing large offset print budgets.",
+        ],
+        bullets: [
+          "Verify exact MediaBox and CropBox sheet dimensions in points, inches, or millimeters across every page.",
+          "Detect interactive AcroForm fields, embedded annotations, or security encryption flags in seconds.",
+          "Download structured JSON inspection logs for automated publishing QA checklists.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "How can I strip private Author or Creator metadata found during analysis?",
         answer: "Run your file through Compress PDF (Lossless mode) or Redact PDF to clear document metadata fields cleanly.",
+      },
+      {
+        question: "Can I check exact PDF word count and estimated reading time?",
+        answer: "Yes. The inspection dashboard computes total words, unique vocabulary tokens, and estimated reading minutes automatically from extracted text.",
+      },
+      {
+        question: "Does PDF Document Analysis flag whether a PDF is image-only vs. searchable?",
+        answer: "Yes. Documents reporting zero extracted text tokens reveal scan-only content ready for OCR PDF processing.",
       },
     ],
   }),

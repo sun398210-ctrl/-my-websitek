@@ -58,6 +58,32 @@ export default function TermsAndConditionsPage() {
         </div>
 
         <TermsContent />
+
+        <div className="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          <h2 className="text-base font-bold text-slate-900 dark:text-white">
+            Service Updates, Availability &amp; Questions
+          </h2>
+          <p>
+            PDF-Converter7 continuously updates client-side WebAssembly engines and tutorial
+            content without notice to maintain browser compatibility, security, and accuracy.
+            Core tools remain free for lawful personal, academic, and commercial document
+            preparation without forced watermarks. If any provision of these Terms requires
+            clarification or you wish to report misuse or copyright concerns, contact support
+            via our{" "}
+            <Link href="/contact" className="text-blue-600 dark:text-blue-400 underline">
+              Contact Us
+            </Link>{" "}
+            page or review our{" "}
+            <Link href="/disclaimer" className="text-blue-600 dark:text-blue-400 underline">
+              Platform Disclaimer
+            </Link>{" "}
+            and{" "}
+            <Link href="/privacy-policy" className="text-blue-600 dark:text-blue-400 underline">
+              Privacy Policy
+            </Link>
+            .
+          </p>
+        </div>
       </div>
     </div>
   );

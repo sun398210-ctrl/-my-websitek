@@ -46,6 +46,18 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
           "Zero server transmission of passwords or confidential bank statements.",
         ],
       },
+      {
+        heading: "Removing User Open Passwords vs. Owner Permission Restrictions",
+        paragraphs: [
+          "PDF security operates through two distinct mechanisms defined in the ISO 32000 standard: an open (user) password that scrambles content streams until typed at load time, and an owner password that permits viewing while blocking printing, annotation, or clipboard copying.",
+          "Financial institutions frequently distribute statements with an open password derived from your tax identifier or postal code so attachments stay protected inside email inboxes. Once downloaded into an encrypted vault or accounting folder, repeated password prompts interrupt automated bookkeeping and merging workflows. When you hold full legal rights to that document, running authorized decryption outputs a clean unencrypted stream while preserving embedded vector graphics, crisp tables, and clickable bookmarks.",
+        ],
+        bullets: [
+          "Eliminates repetitive passphrase prompts when combining multi-month utility bills or brokerage statements.",
+          "Preserves searchable Unicode text layers, digital page geometry, and form layouts without rasterization.",
+          "Clears owner print or extract locks only after you confirm lawful authority to modify the file.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -55,6 +67,14 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
       {
         question: "Is my PDF password sent to any server?",
         answer: "Never. Decryption runs 100% locally in your browser via WebAssembly.",
+      },
+      {
+        question: "Why do some unlocked PDFs still disallow form edits in Adobe Reader?",
+        answer: "Dynamic XFA lifecycle forms or hardware certificate-signed government filings use structural signatures outside standard RC4/AES stream locks. Removing encryption clears standard password locks while leaving cryptographic audit seals intact.",
+      },
+      {
+        question: "Will unlocking alter fonts or shrink image resolution?",
+        answer: "No. QPDF writes clean decrypted object streams byte-for-byte without re-encoding images, changing margins, or substituting typefaces.",
       },
     ],
   }),
@@ -103,6 +123,18 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
           "Instant testing reminder: verify your password before sharing.",
         ],
       },
+      {
+        heading: "Best Practices for Choosing Strong Document Passwords",
+        paragraphs: [
+          "Sending HR contracts, passport scans, or quarterly board packets over standard email exposes unencrypted attachments across transit relays and shared inbox folders. Locking those files with AES-256 encryption adds a portable security layer that travels with the PDF everywhere it is forwarded or archived.",
+          "Avoid short dictionary words, birthdays, or sequential phone digits that automated guessing scripts test first. Combine at least twelve characters mixing uppercase letters, numerals, and symbols—or use a four-word random passphrase stored inside your password manager—and transmit the unlock code over a separate channel such as SMS or encrypted chat rather than in the same email thread.",
+        ],
+        bullets: [
+          "Separate User Open Passwords (required just to view pages) from Owner Permissions (governing print and copy rights).",
+          "Test the downloaded locked file in a fresh browser tab immediately to confirm your passphrase works cleanly.",
+          "Keep an unencrypted master copy inside your private encrypted backup drive in case recipients misplace the key.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -112,6 +144,10 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
       {
         question: "What if I forget the password I set?",
         answer: "Because encryption happens locally and we never store your file or password, lost passwords cannot be recovered by us. Store your password safely.",
+      },
+      {
+        question: "Should I share the PDF password in the same email as the attachment?",
+        answer: "No. Always send the password through a secondary channel such as messaging or voice call so anyone intercepting your email inbox cannot open the attachment.",
       },
     ],
   }),
@@ -162,6 +198,18 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
           "100% client-side signing—confidential agreements never hit remote servers.",
         ],
       },
+      {
+        heading: "Positioning Signatures, Initials, and Date Stamps Across Multiple Pages",
+        paragraphs: [
+          "Employment offer letters, lease renewals, freelancer NDAs, and parental permission slips rarely place every signature block in the exact same spot. After loading your document, jump directly to any page thumbnail, scale your handwritten stroke or transparent PNG scan with the interactive handle, and snap an optional formatted date stamp neatly beside your name.",
+          "Keeping a clean vector or transparent-background ink capture eliminates the grey paper rectangle often left behind by flatbed scanners or phone camera snapshots. Because composition executes locally inside browser memory, salaries, client Retainers, and medical authorizations stay private from start to finish.",
+        ],
+        bullets: [
+          "Adjust ink color and stroke thickness to match dark-blue or black fountain-pen standards requested by HR teams.",
+          "Apply initials or repeated approvals cleanly on final signature blocks without distorting surrounding paragraphs.",
+          "Verify alignment in the live page canvas before exporting your flattened final PDF copy.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -171,6 +219,10 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
       {
         question: "What is the difference between a visual e-signature and a cryptographic digital certificate?",
         answer: "This tool embeds a clean visual electronic signature and optional date stamp into the PDF. Cryptographic PKCS#7 certificate signatures require a personal X.509 hardware/cloud certificate.",
+      },
+      {
+        question: "How do I remove a white background behind a scanned paper signature?",
+        answer: "Use the Smooth Draw Pad directly on screen or upload a clean transparent PNG scan so ink strokes blend seamlessly over dotted signature lines.",
       },
     ],
   }),
@@ -219,11 +271,31 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
           "Runs 100% locally—confidential legal and HR filings never leave your machine.",
         ],
       },
+      {
+        heading: "Legal, Healthcare, and Compliance Sanitization Checklist",
+        paragraphs: [
+          "Courts, regulatory agencies, and medical offices enforce strict penalties when private details slip past superficial masking. Sensitive fields frequently hide in places reviewers overlook: invoice headers, footer routing numbers, hidden revision comments, and embedded document properties.",
+          "Before sharing redacted discovery packets, bank verifications, or employee transcripts, zoom into each flagged page and inspect bounding boxes with margin padding around curved letters or descenders. Once flattened into a 216 DPI composite bitmap, search queries (Ctrl+F), screen readers, and raw text dump scripts find zero leftover characters under blackened zones, while unredacted pages keep fast lightweight structure.",
+        ],
+        bullets: [
+          "Cover Social Security numbers, IBAN codes, tax IDs, and home addresses with generous outer padding.",
+          "Double-check the finished download by running a PDF search query for a masked word to verify zero hits remain.",
+          "Scrubs identifying author and software metadata headers automatically so hidden file properties do not leak context.",
+        ],
+      },
     ],
     faqs: [
       {
         question: "Can anyone copy or extract the text behind redaction boxes?",
         answer: "No. Pages with redaction boxes are permanently rasterized with the black boxes flattened into the image, erasing the underlying selectable text.",
+      },
+      {
+        question: "Are unredacted pages also turned into images?",
+        answer: "Only pages containing your redaction zones are rasterized so sensitive character streams are destroyed permanently; pages without boxes stay intact.",
+      },
+      {
+        question: "Should I still inspect metadata after redacting?",
+        answer: "We automatically clear standard Title, Author, and Creator metadata fields during export, though testing the saved file in a viewer is always smart compliance practice.",
       },
     ],
   }),
