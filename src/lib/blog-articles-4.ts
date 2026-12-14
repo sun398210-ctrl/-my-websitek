@@ -448,7 +448,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     updatedAt: "2026-12-13",
     seoTitle: "Protect PDF: Encrypt Files With AES-256 Passwords",
     seoDescription:
-      "Add real 128-bit password encryption and printing/copying restrictions to confidential PDFs locally inside your browser—zero password leakage.",
+      "Add real QPDF WASM AES-256 password encryption and printing/copying restrictions to confidential PDFs locally inside your browser—zero password leakage.",
     keywords: [
       "Protect PDF",
       "password protect PDF online",
@@ -458,14 +458,14 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
     relatedToolSlug: "protect-pdf",
     relatedToolName: "Protect PDF",
     featuredImage: "/images/blog/protect-pdf-password-security-guide.png",
-    featuredImageAlt: "Encrypting PDF documents locally with 128-bit password protection",
+    featuredImageAlt: "Encrypting PDF documents locally with QPDF WASM AES-256 password protection",
     author: EDITORIAL_AUTHORS.security,
     excerpt:
-      "Never upload unencrypted tax filings or medical records just to lock them. Learn how real browser-side 128-bit PDF encryption works and how to choose strong passwords.",
+      "Never upload unencrypted tax filings or medical records just to lock them. Learn how real browser-side QPDF WASM AES-256 encryption works and how to choose strong passwords.",
     intro: [
       "Emailing tax returns, payroll spreadsheets, medical lab reports, signed leases, or bank statements over standard messaging apps exposes confidential personal information if a mailbox is ever compromised or an attachment is accidentally forwarded to the wrong recipient.",
       "Adding password protection encrypts the document's internal streams using the PDF Standard Security Handler so anyone attempting to view the file in Adobe Acrobat, Chrome, Edge, Firefox, or macOS Preview must enter your secret password first.",
-      "Crucially, uploading an unencrypted document and typing your secret password onto a random remote server defeats the purpose of security. In this guide, you will learn how PDF-Converter7 performs genuine 128-bit encryption directly inside your browser, how User vs Owner permissions work, and how to combine encryption with true redaction.",
+      "Crucially, uploading an unencrypted document and typing your secret password onto a random remote server defeats the purpose of security. In this guide, you will learn how PDF-Converter7 performs genuine QPDF WASM AES-256 encryption directly inside your browser, how User vs Owner permissions work, and how to combine encryption with true redaction.",
     ],
     sections: [
       {
@@ -484,7 +484,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
           "Step 1: Open Protect PDF on PDF-Converter7 and drop your .pdf document.",
           "Step 2: Enter a strong Open Password (at least 10–12 mixed characters or a memorable multi-word passphrase).",
           "Step 3: Optionally set a separate Owner Permissions Password, and toggle whether recipients may Print, Copy Text, or Edit Pages.",
-          "Step 4: Click Protect PDF Now. Real RC4 128-bit PDF encryption executes right inside browser memory.",
+          "Step 4: Click Protect PDF Now. Real QPDF WASM AES-256 PDF encryption executes right inside browser memory (with RC4 128-bit fallback if WebAssembly is unavailable).",
           "Step 5: Download your encrypted PDF and test opening it in a browser tab or PDF viewer to confirm the password prompt triggers properly.",
         ],
       },
@@ -524,7 +524,7 @@ export const CORE_ARTICLES_16_TO_20: BlogPost[] = [
       {
         heading: "Zero-Retention Security Architecture",
         paragraphs: [
-          "PDF-Converter7 runs encryption completely in local JavaScript memory using standard PDF Standard Security Handler algorithms—meaning zero passwords, keys, or documents are logged or stored.",
+          "PDF-Converter7 runs encryption completely in local WebAssembly and JavaScript memory using QPDF WASM AES-256 (PDF Standard Security Handler)—meaning zero passwords, keys, or documents are logged or stored.",
           "Because passphrases never leave your local tab, IT compliance teams and solo practitioners can protect tax filings, patient referral packets, or candidate background checks cleanly offline without auditing vendor storage policies.",
         ],
       },

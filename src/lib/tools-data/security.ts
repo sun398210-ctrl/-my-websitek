@@ -67,7 +67,7 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
     h1: "Free Online Password Protect PDF Tool",
     tagline: "Encrypt confidential PDFs with password protection and permission controls",
     description:
-      "Add real 128-bit PDF password encryption (user open password, optional owner password, print/copy/edit restrictions) locally inside your browser.",
+      "Add real QPDF WASM AES-256 PDF password encryption (user open password, optional owner password, print/copy/edit restrictions) locally inside your browser.",
     fromLabel: "PDF",
     toLabel: "LOCKED",
     accept: ".pdf,application/pdf",
@@ -76,20 +76,20 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
     minFiles: 1,
     iconBg: "bg-rose-50 dark:bg-rose-950/60",
     iconColor: "text-rose-600 dark:text-rose-400",
-    badgeText: "128-Bit Encrypted",
+    badgeText: "QPDF AES-256",
     popular: true,
     processingMode: "browser-only",
     searchAliases: ["password protect pdf", "encrypt pdf", "lock pdf with password"],
     seoTitle: "Protect PDF Online Free — Password Encrypt PDF in Browser",
     seoDescription:
-      "Password protect PDF files online free with real 128-bit encryption and print/copy permission controls—100% locally in your browser.",
+      "Password protect PDF files online free with QPDF WASM AES-256 encryption and print/copy permission controls—100% locally in your browser.",
     keywords: ["Protect PDF", "password protect PDF", "encrypt PDF online", "lock PDF file"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["unlock-pdf", "redact-pdf", "sign-pdf", "add-watermark"],
     steps: [
       { title: "Select your PDF document", detail: "Drop a confidential invoice, contract, or HR record." },
       { title: "Set password & permissions", detail: "Enter an open password and configure printing, copying, and editing permissions." },
-      { title: "Download encrypted PDF", detail: "Encrypt locally using real PDF Standard Security Handler encryption." },
+      { title: "Download encrypted PDF", detail: "Encrypt locally using QPDF WASM AES-256 PDF encryption." },
     ],
     seoSections: [
       {
@@ -98,7 +98,7 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
           "Uploading an unencrypted tax return or medical record to an unknown cloud server just to put a password on it defeats the purpose of security. PDF-Converter7 encrypts your PDF right inside browser memory so both the plain document and your secret password never leave your device.",
         ],
         bullets: [
-          "Standard RC4 128-bit PDF encryption compatible with Adobe Acrobat, Chrome, Edge, and macOS Preview.",
+          "QPDF WASM AES-256 PDF encryption compatible with Adobe Acrobat, Chrome, Edge, and macOS Preview (with automatic RC4 128-bit fallback if WASM is restricted).",
           "Granular owner permissions to restrict printing, copying text, or modifying pages.",
           "Instant testing reminder: verify your password before sharing.",
         ],

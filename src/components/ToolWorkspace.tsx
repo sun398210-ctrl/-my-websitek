@@ -1522,6 +1522,9 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                         Allow Editing Pages
                       </label>
                     </div>
+                    <p className="text-[11px] font-medium text-emerald-700 dark:text-emerald-300">
+                      Encrypted locally using QPDF WASM AES-256 (with automatic RC4 128-bit fallback if WebAssembly is restricted).
+                    </p>
                   </div>
                 )}
 

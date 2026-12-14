@@ -262,7 +262,7 @@ export const CORE_ARTICLES_11_TO_15: BlogPost[] = [
       {
         question: "Can I combine editing with password protection?",
         answer:
-          "Yes! Save your edited PDF first, then open Protect PDF to encrypt it with a 128-bit password locally.",
+          "Yes! Save your edited PDF first, then open Protect PDF to encrypt it locally with QPDF WASM AES-256 encryption.",
       },
     ],
     references: [
