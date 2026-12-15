@@ -22,6 +22,7 @@ export async function generateSharedRootMetadata(): Promise<Metadata> {
     metadataBase: new URL(SITE_URL),
     verification: {
       google: "WOcxsu7QXrGvLFyN5MxqsfEH5uPDQIDUh7QAmzM9KeQ",
+      yandex: "39ef55640864e619",
       ...(bingCode ? { other: { "msvalidate.01": bingCode } } : {}),
     },
     other: {
