@@ -236,6 +236,10 @@ export function LanguageSwitcher({
               </div>
             )}
           </div>
+
+          <div className="px-3 py-2 border-t border-slate-100 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-950/60 text-[10px] leading-snug text-slate-500 dark:text-slate-400 shrink-0">
+            {tNav("translationScopeNote")}
+          </div>
         </div>
       )}
 
@@ -303,6 +307,10 @@ export function LanguageSwitcher({
                     No languages found
                   </div>
                 )}
+              </div>
+
+              <div className="px-4 py-2.5 border-t border-slate-100 dark:border-slate-800 bg-slate-50/90 dark:bg-slate-950/60 text-[11px] leading-snug text-slate-500 dark:text-slate-400 shrink-0">
+                {tNav("translationScopeNote")}
               </div>
             </div>
           </div>,

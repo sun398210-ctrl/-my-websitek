@@ -59,6 +59,7 @@ export default async function BlogIndexPage({ searchParams }: BlogPageProps) {
       relatedToolSlug: p.relatedToolSlug,
       relatedToolName: p.relatedToolName,
       wordCount: countPostWords(p),
+      isCoreSeoArticle: Boolean(p.isCoreSeoArticle),
     }));
 
   const breadcrumbSchema = buildBreadcrumbSchema([

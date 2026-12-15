@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "HTML-sitemap",
     userDashboard: "Gebruikersdashboard",
     adminConsole: "Admin-console",
+    translationScopeNote: "Interface, homepage & top 8 tools vertaald; overige specialistische tools blijven Engels.",
   },
   categories: {
     conversion: "PDF converteren",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "Geen bestand bij de hand? Kies hieronder een voorbeeld.",
   },
   home: {
-    heroPill: "44 echte PDF-tools · Lokaal in de browser · Zonder watermerken",
+    heroPill: "46 echte PDF-tools · Lokaal in de browser · Zonder watermerken",
     heroTitleLead: "Elke PDF-tool die u nodig heeft—",
     heroTitleHighlight: "Snel, gratis & privé",
     heroSubtitle:
       "Converteer PDF naar Word, Excel, PowerPoint, JPG of PNG; voeg samen, splits, comprimeer, bewerk, teken, beveilig en draai OCR lokaal in uw browser.",
-    trust1Label: "46+ tools",
+    trust1Label: "46 tools",
     trust1Sub: "100% werkende workflows",
     trust2Label: "Lokale RAM",
     trust2Sub: "Bestanden blijven op uw apparaat",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "Meest gebruikt",
     popularTitle: "Populaire PDF-tools",
     jumpAllTools: "Naar alle {count} tools",
-    allToolsTitle: "Alle 44 gratis PDF-tools",
+    allToolsTitle: "Alle 46 gratis PDF-tools",
     allToolsSubtitle: "Zoek op formaat of taak, of filter via 6 overzichtelijke categorieën.",
     searchToolsPlaceholder: "Zoek tools: PDF naar Word, OCR, Samenvoegen...",
     allTab: "Alle ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "Contracten, identiteitsbewijzen en jaarrekeningen blijven op uw apparaat.",
     why2Title: "Eerlijke bestands- en formaatcontrole",
     why2Desc: "Smart Size Guard voorkomt grotere PDF's en Excel schrijft echte getallen.",
-    why3Title: "44 gespecialiseerde tools",
+    why3Title: "46 gespecialiseerde tools",
     why3Desc: "Speciale werkruimtes voor AcroForm-formulieren, tekenen en definitief zwart maken.",
     why4Title: "Geautoriseerde encryptie & QPDF",
     why4Desc: "Beveilig met een wachtwoord of ontgrendel geautoriseerde bestanden lokaal.",
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "Privacybeleid lezen",
     dataDeletionInfo: "Gegevensverwijdering",
     planCardTitle: "Gratis plan vs Pro Preview",
-    planBullet1: "Gratis: Onbeperkte lokale browsertools (46+), max 25 MB/bestand, 50 Server/AI-taken/dag",
+    planBullet1: "Gratis: Onbeperkte lokale browsertools (46), max 25 MB/bestand, 50 Server/AI-taken/dag",
     planBullet2: "Optioneel account: beheer voorkeuren & test Pro Preview",
     planBullet3: "Geen watermerken in resultaten",
     comparePlans: "Abonnementen vergelijken",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "Gerelateerde PDF-tools",
     relatedSubtitle: "Ga verder of bekijk",
     allToolsCount: "Alle {count} tools",
+    partialToolNotice: "De uitgebreide uitleg voor deze specialistische tool wordt momenteel in het Engels getoond.",
   },
   tools: {
     "pdf-to-word": {

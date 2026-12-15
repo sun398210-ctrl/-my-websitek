@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "HTML 사이트맵",
     userDashboard: "사용자 대시보드",
     adminConsole: "관리자 콘솔",
+    translationScopeNote: "UI, 홈 및 주요 8개 도구가 번역되었으며 나머지 전문 도구는 영어로 제공됩니다.",
   },
   categories: {
     conversion: "PDF 변환",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "준비된 파일이 없으신가요? 아래 샘플을 선택해 바로 실행해 보세요.",
   },
   home: {
-    heroPill: "44가지 실제 PDF 도구 · 브라우저 로컬 실행 · 워터마크 없음",
+    heroPill: "46가지 실제 PDF 도구 · 브라우저 로컬 실행 · 워터마크 없음",
     heroTitleLead: "필요한 모든 PDF 도구—",
     heroTitleHighlight: "빠르고 무료이며 안전하게",
     heroSubtitle:
       "PDF를 Word, Excel, PowerPoint, JPG, PNG로 변환하고 병합, 분할, 압축, 편집, 서명, 보호 및 OCR까지 브라우저에서 바로 처리하세요.",
-    trust1Label: "44개 도구",
+    trust1Label: "46개 도구",
     trust1Sub: "100% 실제 작동 워크플로",
     trust2Label: "로컬 RAM",
     trust2Sub: "파일이 브라우저를 벗어나지 않음",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "가장 많이 찾는 작업",
     popularTitle: "인기 PDF 도구",
     jumpAllTools: "모든 {count}개 도구로 이동",
-    allToolsTitle: "전체 44개 무료 PDF 도구",
+    allToolsTitle: "전체 46개 무료 PDF 도구",
     allToolsSubtitle: "파일 형식이나 작업명으로 검색하거나 6개 카테고리로 필터링하세요.",
     searchToolsPlaceholder: "도구 검색: PDF Word 변환, OCR, 병합, 압축...",
     allTab: "전체 ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "계약서, 신분증, 거래내역서가 로컬 도구에서 외부로 나가지 않습니다.",
     why2Title: "정확한 용량 및 서식 보장",
     why2Desc: "압축 시 파일 크기 증가를 막고 Excel은 수식이 작동하는 숫자로 저장합니다.",
-    why3Title: "44개의 전문 유틸리티",
+    why3Title: "46개의 전문 유틸리티",
     why3Desc: "AcroForm 입력, 자유 그리기, 복구 불가능한 완전 교정(블랙아웃)을 제공합니다.",
     why4Title: "적법한 암호화 및 QPDF",
     why4Desc: "비밀번호 보호 설정 또는 정당한 비밀번호로 로컬 잠금 해제를 지원합니다.",
@@ -136,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "모든 FAQ 보기",
     faqs: [
       { question: "PDF가 외부 서버로 업로드되나요?", answer: "핵심 변환, 병합, 압축, OCR, 서명 및 보안 도구는 브라우저 RAM에서 로컬 실행됩니다." },
-      { question: "워터마크 없이 완전히 무료인가요?", answer: "네. 44개 도구 모두 워터마크 없이 사용 가능합니다(무료 일일 5회·파일당 25MB)." },
+      { question: "워터마크 없이 완전히 무료인가요?", answer: "네. 46개 도구 모두 워터마크 없이 사용 가능합니다(로컬 처리는 무제한·최대 25MB/파일, 서버/AI 작업 일일 50회)." },
       { question: "PDF를 Word로 바꿀 때 제목과 서식이 유지되나요?", answer: "X/Y 좌표와 글꼴 크기를 분석해 실제 편집 가능한 .docx 문서를 만듭니다." },
       { question: "스캔한 이미지 PDF도 변환할 수 있나요?", answer: "네, 먼저 OCR PDF로 텍스트를 인식시킨 후 내보내면 됩니다." },
       { question: "PDF 잠금 해제로 잊어버린 암호를 풀 수 있나요?", answer: "아니요. 법적 권한 확인과 유효한 비밀번호 입력이 필요합니다." },
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "개인정보 처리방침",
     dataDeletionInfo: "데이터 삭제 안내",
     planCardTitle: "무료 플랜 vs Pro 미리보기",
-    planBullet1: "무료: 44개 도구, 파일당 25MB, 일일 5회 로컬 변환",
+    planBullet1: "무료: 로컬 브라우저 도구 무제한(46개), 최대 25MB/파일, 서버/AI 일일 50회",
     planBullet2: "선택적 계정: 설정 저장 및 Pro 미리보기 이용",
     planBullet3: "결과물 내 워터마크 없음",
     comparePlans: "요금제 비교",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "관련 PDF 도구",
     relatedSubtitle: "이어서 작업하거나 살펴보세요:",
     allToolsCount: "전체 {count}개 도구",
+    partialToolNotice: "이 전문 도구의 상세 가이드는 현재 영어로 표시되며 메뉴는 선택한 언어를 따릅니다.",
   },
   tools: {
     "pdf-to-word": {

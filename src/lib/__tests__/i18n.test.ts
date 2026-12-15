@@ -123,8 +123,8 @@ describe("i18n multi-language support", () => {
       const messages = await loadLocaleMessages(locale);
       // Verify next-intl translator formats parameterized messages & nested arrays cleanly
       const tNav = createTranslator({ locale, messages, namespace: "nav" });
-      expect(tNav("freeLeft", { remaining: 3, limit: 5 })).toContain("3");
-      expect(tNav("browseAllTools", { count: 44 })).toContain("44");
+      expect(tNav("freeLeft", { remaining: 48, limit: 50 })).toContain("48");
+      expect(tNav("browseAllTools", { count: 46 })).toContain("46");
 
       const tTools = createTranslator({ locale, messages, namespace: "tools" });
       expect(tTools("pdf-to-word.steps.0.title").length).toBeGreaterThan(0);

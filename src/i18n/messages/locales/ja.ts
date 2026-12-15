@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "HTMLサイトマップ",
     userDashboard: "ユーザーダッシュボード",
     adminConsole: "管理コンソール",
+    translationScopeNote: "UI・トップページ・主要8ツールを翻訳済み。その他の専門ツールは英語表記となります。",
   },
   categories: {
     conversion: "PDF変換",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "手元にファイルがない場合は下のサンプルをクリックして試せます。",
   },
   home: {
-    heroPill: "44種の本格PDFツール · ローカル高速処理 · 透かしなし",
+    heroPill: "46種の本格PDFツール · ローカル高速処理 · 透かしなし",
     heroTitleLead: "必要なPDFツールをすべてここに—",
     heroTitleHighlight: "高速・無料・プライベート",
     heroSubtitle:
       "PDFからWord・Excel・PowerPoint・JPG・PNGへの変換、結合・分割・圧縮・編集・電子署名・OCR・パスワード保護までブラウザだけで完結します。",
-    trust1Label: "44種ツール",
+    trust1Label: "46種ツール",
     trust1Sub: "100%実用ワークフロー",
     trust2Label: "ローカルメモリ",
     trust2Sub: "端末外へ送信なし",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "人気のワークフロー",
     popularTitle: "よく使われるPDFツール",
     jumpAllTools: "全 {count} ツールを見る",
-    allToolsTitle: "全44種類の無料PDFツール",
+    allToolsTitle: "全46種類の無料PDFツール",
     allToolsSubtitle: "形式や作業名で検索、または6つのカテゴリで絞り込めます。",
     searchToolsPlaceholder: "検索: PDF Word変換、OCR、結合、圧縮...",
     allTab: "すべて ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "契約書や本人確認書類、明細書を外部サーバーに預けずに処理できます。",
     why2Title: "正確なサイズ制御と書式保持",
     why2Desc: "圧縮で逆に容量が増えるのを防ぎ、Excelには計算可能な数値を書き出します。",
-    why3Title: "44種類の専用ユーティリティ",
+    why3Title: "46種類の専用ユーティリティ",
     why3Desc: "AcroForm入力、自由描画、復元不可能な完全墨消しまで専用UIを提供。",
     why4Title: "正規パスワード保護＆QPDF解除",
     why4Desc: "暗号化設定や権限確認済みのPDF解除をローカルで安全に実行します。",
@@ -136,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "FAQ一覧を見る",
     faqs: [
       { question: "PDFファイルは外部サーバーに送信されますか？", answer: "主要な変換・編集・圧縮・OCR・署名・暗号化ツールはブラウザ内のメモリで完結し、送信されません。" },
-      { question: "本当に無料で透かしも入りませんか？", answer: "はい。全44ツールとも出力ファイルに透かしは一切入りません（無料枠は1日5回・25MBまで）。" },
+      { question: "本当に無料で透かしも入りませんか？", answer: "はい。全46ツールとも出力ファイルに透かしは一切入りません（ローカル処理は無制限・最大25MB/件、サーバー/AI処理は1日50回まで）。" },
       { question: "PDFからWordへの変換で見出しやリストは編集できますか？", answer: "X/Y座標とフォントサイズを解析し、Word等で編集できる正規の .docx を生成します。" },
       { question: "スキャンした画像PDFから文字を抽出できますか？", answer: "はい。先にOCR PDFを実行してテキストを認識させてからWordやExcelへ変換できます。" },
       { question: "PDF解除は忘れたパスワードを解析できますか？", answer: "いいえ。法的権限の確認と正しいパスワードの入力が必要です。" },
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "プライバシーポリシー",
     dataDeletionInfo: "データ削除について",
     planCardTitle: "無料プラン vs Proプレビュー",
-    planBullet1: "無料: 全44ツール、25MB/件まで、1日5回ローカル変換",
+    planBullet1: "無料: ローカル処理無制限（全46ツール）、最大25MB/件、サーバー/AI 1日50回",
     planBullet2: "任意アカウント: 設定保存とProプレビュー切替",
     planBullet3: "すべての出力で透かしゼロ",
     comparePlans: "プランを比較",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "関連するPDFツール",
     relatedSubtitle: "続けて作業するか一覧を見る:",
     allToolsCount: "全 {count} ツール",
+    partialToolNotice: "この専門ツールの詳細説明は現在英語で表示されています（ナビゲーションは日本語対応済み）。",
   },
   tools: {
     "pdf-to-word": {

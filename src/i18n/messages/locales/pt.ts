@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "Mapa do site HTML",
     userDashboard: "Painel do usuário",
     adminConsole: "Console Admin",
+    translationScopeNote: "Interface, página inicial e 8 ferramentas principais traduzidas; ferramentas avançadas em inglês.",
   },
   categories: {
     conversion: "Conversão PDF",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "Sem arquivo por perto? Selecione um exemplo abaixo.",
   },
   home: {
-    heroPill: "44 ferramentas PDF funcionais · Execução local privada · Sem marca d'água",
+    heroPill: "46 ferramentas PDF funcionais · Execução local privada · Sem marca d'água",
     heroTitleLead: "Todas as ferramentas PDF que você precisa—",
     heroTitleHighlight: "Rápido, grátis e privado",
     heroSubtitle:
       "Converta PDF para Word, Excel, PowerPoint, JPG ou PNG; junte, divida, comprima, edite, assine, proteja e rode OCR localmente no seu navegador.",
-    trust1Label: "44 ferramentas",
+    trust1Label: "46 ferramentas",
     trust1Sub: "Fluxos 100% funcionais",
     trust2Label: "RAM local",
     trust2Sub: "Arquivos não saem do dispositivo",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "Mais procuradas",
     popularTitle: "Ferramentas PDF populares",
     jumpAllTools: "Ver todas as {count} ferramentas",
-    allToolsTitle: "Todas as 44 ferramentas PDF gratuitas",
+    allToolsTitle: "Todas as 46 ferramentas PDF gratuitas",
     allToolsSubtitle: "Busque por formato ou tarefa, ou filtre pelas 6 categorias.",
     searchToolsPlaceholder: "Buscar: PDF para Word, OCR, Juntar, Comprimir...",
     allTab: "Todas ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "Contratos, documentos e extratos ficam no seu aparelho nos fluxos locais.",
     why2Title: "Precisão real de tamanho e formato",
     why2Desc: "Smart Size Guard evita aumento de bytes e o Excel grava números reais.",
-    why3Title: "44 utilitários dedicados",
+    why3Title: "46 utilitários dedicados",
     why3Desc: "Espaços para formulários AcroForm, desenho livre e tarjamento irreversível.",
     why4Title: "Criptografia autorizada e QPDF",
     why4Desc: "Proteja com senha ou remova proteção autorizada localmente via QPDF.",
@@ -136,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Ver todas as perguntas",
     faqs: [
       { question: "Meus PDFs são enviados para servidores externos?", answer: "Todas as ferramentas principais executam na memória do navegador sem envio para servidores." },
-      { question: "O PDF-Converter7 é grátis e sem marca d'água?", answer: "Sim. Todas as 44 ferramentas funcionam sem marca d'água (5 tarefas locais/dia até 25 MB)." },
+      { question: "O PDF-Converter7 é grátis e sem marca d'água?", answer: "Sim. Todas as 46 ferramentas funcionam sem marca d'água (processamento local ilimitado até 25 MB/arquivo, 50 tarefas de servidor/IA por dia)." },
       { question: "Como PDF para Word mantém títulos editáveis?", answer: "O motor lê coordenadas X/Y e fontes para gerar arquivos OpenXML .docx genuínos." },
       { question: "Consigo extrair texto de PDF escaneado?", answer: "Sim, execute OCR PDF primeiro para reconhecer o texto antes de converter." },
       { question: "Desbloquear PDF remove senhas desconhecidas?", answer: "Não. É obrigatório confirmar autorização legal e digitar a senha correta." },
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "Política de privacidade",
     dataDeletionInfo: "Exclusão de dados",
     planCardTitle: "Plano Grátis vs Prévia Pro",
-    planBullet1: "Plano Grátis: 44 ferramentas, até 25 MB/arquivo, 5 usos locais diários",
+    planBullet1: "Plano Grátis: Ferramentas locais ilimitadas (46), até 25 MB/arquivo, 50 tarefas IA/dia",
     planBullet2: "Conta opcional: salve preferências e experimente a Prévia Pro",
     planBullet3: "Zero marcas d'água nos downloads",
     comparePlans: "Comparar planos",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "Ferramentas PDF relacionadas",
     relatedSubtitle: "Continue seu fluxo ou navegue em",
     allToolsCount: "Todas as {count} ferramentas",
+    partialToolNotice: "A documentação detalhada desta ferramenta especializada é exibida atualmente em inglês.",
   },
   tools: {
     "pdf-to-word": {

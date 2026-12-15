@@ -1,9 +1,11 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Clock, Search, X } from "lucide-react";
+import { ArrowRight, Bookmark, ChevronLeft, ChevronRight, Clock, Search, X } from "lucide-react";
 import type { BlogPost } from "@/lib/blog-types";
+
+const POSTS_PER_PAGE = 9;
 
 interface BlogPostCardData {
   id: string;
@@ -18,6 +20,7 @@ interface BlogPostCardData {
   relatedToolSlug: string;
   relatedToolName: string;
   wordCount: number;
+  isCoreSeoArticle?: boolean;
 }
 
 export function BlogDirectoryClient({
@@ -40,11 +43,23 @@ export function BlogDirectoryClient({
   const [query, setQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState(initialCategory);
   const [selectedTag, setSelectedTag] = useState(initialTag);
+  const [currentPage, setCurrentPage] = useState(1);
+  const directoryTopRef = useRef<HTMLDivElement | null>(null);
 
-  const categories = useMemo(() => {
-    const set = new Set<string>(["All"]);
-    for (const p of posts) set.add(p.category);
-    return Array.from(set);
+  const categoryCounts = useMemo(() => {
+    const counts = new Map<string, number>([["All", posts.length]]);
+    for (const p of posts) {
+      counts.set(p.category, (counts.get(p.category) ?? 0) + 1);
+    }
+    return counts;
+  }, [posts]);
+
+  const categories = useMemo(() => Array.from(categoryCounts.keys()), [categoryCounts]);
+
+  const featuredPosts = useMemo(() => {
+    if (posts.length <= POSTS_PER_PAGE) return [];
+    const core = posts.filter((p) => p.isCoreSeoArticle);
+    return (core.length >= 3 ? core : posts).slice(0, 3);
   }, [posts]);
 
   const filtered = useMemo(() => {
@@ -65,29 +80,129 @@ export function BlogDirectoryClient({
     });
   }, [posts, query, selectedCategory, selectedTag]);
 
+  const totalPages = Math.max(1, Math.ceil(filtered.length / POSTS_PER_PAGE));
+  const safePage = Math.min(currentPage, totalPages);
+  const startIndex = (safePage - 1) * POSTS_PER_PAGE;
+  const paginatedPosts = useMemo(
+    () => filtered.slice(startIndex, startIndex + POSTS_PER_PAGE),
+    [filtered, startIndex]
+  );
+
+  const showFeaturedStrip =
+    featuredPosts.length > 0 &&
+    selectedCategory === "All" &&
+    !selectedTag &&
+    !query.trim() &&
+    safePage === 1;
+
+  const goToPage = (nextPage: number) => {
+    const clamped = Math.max(1, Math.min(totalPages, nextPage));
+    setCurrentPage(clamped);
+    directoryTopRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-      {/* Search + Category Controls */}
-      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8">
-        <div className="flex flex-wrap gap-2">
-          {categories.map((cat) => (
-            <button
-              key={cat}
-              type="button"
-              onClick={() => setSelectedCategory(cat)}
-              className={`rounded-full px-4 py-1.5 text-xs font-bold transition-colors cursor-pointer ${
-                selectedCategory === cat
-                  ? "bg-blue-600 text-white"
-                  : "border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
-              }`}
+      {/* Featured Essential Guides (English hub on page 1 when unfiltered) */}
+      {showFeaturedStrip && (
+        <section aria-labelledby="featured-guides-heading" className="mb-12">
+          <div className="flex items-center justify-between gap-3 mb-5">
+            <h2
+              id="featured-guides-heading"
+              className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white flex items-center gap-2"
             >
-              {cat}
-            </button>
-          ))}
+              <Bookmark className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+              Featured Essential Guides
+            </h2>
+            <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+              Most-read workflows
+            </span>
+          </div>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+            {featuredPosts.map((post) => (
+              <article
+                key={`featured-${post.slug}`}
+                className="flex flex-col justify-between rounded-3xl border border-blue-200 dark:border-blue-900/60 bg-white dark:bg-slate-900 p-6 shadow-xs hover:border-blue-400 hover:shadow-lg transition-all"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2 text-xs mb-3">
+                    <span className="rounded-full bg-blue-50 dark:bg-blue-950/60 px-2.5 py-0.5 font-bold text-blue-700 dark:text-blue-300">
+                      Featured · {post.category}
+                    </span>
+                    <span className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400">
+                      <Clock className="w-3.5 h-3.5" />
+                      {post.readTime}
+                    </span>
+                  </div>
+                  <h3 className="text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
+                    <Link
+                      href={`${baseBlogPath}/${post.slug}`}
+                      className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                    >
+                      {post.title}
+                    </Link>
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400 line-clamp-2">
+                    {post.excerpt}
+                  </p>
+                </div>
+                <div className="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold">
+                  <Link
+                    href={`/${post.relatedToolSlug}`}
+                    className="text-slate-500 dark:text-slate-400 hover:text-blue-600"
+                  >
+                    {post.relatedToolName}
+                  </Link>
+                  <Link
+                    href={`${baseBlogPath}/${post.slug}`}
+                    className="inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 hover:underline"
+                  >
+                    {readLabel} ({post.wordCount.toLocaleString()}
+                    {wordsUnit})
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Search + Category Controls */}
+      <div
+        ref={directoryTopRef}
+        className="scroll-mt-24 flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6"
+      >
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Filter articles by category">
+          {categories.map((cat) => {
+            const count = categoryCounts.get(cat) ?? 0;
+            const isSelected = selectedCategory === cat;
+            return (
+              <button
+                key={cat}
+                type="button"
+                aria-pressed={isSelected}
+                onClick={() => {
+                  setSelectedCategory(cat);
+                  setCurrentPage(1);
+                }}
+                className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors cursor-pointer whitespace-nowrap ${
+                  isSelected
+                    ? "bg-blue-600 text-white"
+                    : "border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+                }`}
+              >
+                {cat} ({count})
+              </button>
+            );
+          })}
           {selectedTag && (
             <button
               type="button"
-              onClick={() => setSelectedTag("")}
+              onClick={() => {
+                setSelectedTag("");
+                setCurrentPage(1);
+              }}
               className="inline-flex items-center gap-1 rounded-full bg-amber-100 dark:bg-amber-950 px-3 py-1.5 text-xs font-bold text-amber-800 dark:text-amber-300 cursor-pointer"
             >
               Tag: #{selectedTag}
@@ -101,7 +216,10 @@ export function BlogDirectoryClient({
           <input
             type="search"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setCurrentPage(1);
+            }}
             placeholder={searchPlaceholder}
             aria-label="Search blog guides"
             className="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 pl-10 pr-8 py-2.5 text-sm text-slate-900 dark:text-white"
@@ -109,15 +227,33 @@ export function BlogDirectoryClient({
           {query && (
             <button
               type="button"
-              onClick={() => setQuery("")}
+              onClick={() => {
+                setQuery("");
+                setCurrentPage(1);
+              }}
               aria-label="Clear search"
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400"
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 cursor-pointer"
             >
               <X className="w-4 h-4" />
             </button>
           )}
         </div>
       </div>
+
+      {/* Results count */}
+      {filtered.length > 0 && (
+        <div className="mb-5 flex flex-wrap items-center justify-between gap-2 text-xs font-medium text-slate-500 dark:text-slate-400">
+          <span>
+            Showing {startIndex + 1}–{Math.min(startIndex + POSTS_PER_PAGE, filtered.length)} of{" "}
+            {filtered.length}
+          </span>
+          {totalPages > 1 && (
+            <span>
+              Page {safePage} / {totalPages}
+            </span>
+          )}
+        </div>
+      )}
 
       {/* Articles Grid */}
       {filtered.length === 0 ? (
@@ -131,6 +267,7 @@ export function BlogDirectoryClient({
               setQuery("");
               setSelectedCategory("All");
               setSelectedTag("");
+              setCurrentPage(1);
             }}
             className="mt-3 rounded-full bg-blue-600 px-5 py-2 text-xs font-bold text-white cursor-pointer"
           >
@@ -138,55 +275,121 @@ export function BlogDirectoryClient({
           </button>
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((post) => (
-            <article
-              key={post.slug}
-              className="flex flex-col justify-between rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs hover:border-blue-400 hover:shadow-lg transition-all"
-            >
-              <div>
-                <div className="flex items-center justify-between gap-2 text-xs mb-3">
-                  <span className="rounded-full bg-blue-50 dark:bg-blue-950/60 px-2.5 py-0.5 font-bold text-blue-700 dark:text-blue-300">
-                    {post.category}
-                  </span>
-                  <span className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400">
-                    <Clock className="w-3.5 h-3.5" />
-                    {post.readTime}
-                  </span>
+        <>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {paginatedPosts.map((post) => (
+              <article
+                key={post.slug}
+                className="flex flex-col justify-between rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs hover:border-blue-400 hover:shadow-lg transition-all"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2 text-xs mb-3">
+                    <span className="rounded-full bg-blue-50 dark:bg-blue-950/60 px-2.5 py-0.5 font-bold text-blue-700 dark:text-blue-300">
+                      {post.category}
+                    </span>
+                    <span className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400">
+                      <Clock className="w-3.5 h-3.5" />
+                      {post.readTime}
+                    </span>
+                  </div>
+
+                  <h2 className="text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
+                    <Link
+                      href={`${baseBlogPath}/${post.slug}`}
+                      className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                    >
+                      {post.title}
+                    </Link>
+                  </h2>
+
+                  <p className="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400 line-clamp-3">
+                    {post.excerpt}
+                  </p>
                 </div>
 
-                <h2 className="text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
+                <div className="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold">
+                  <Link
+                    href={`/${post.relatedToolSlug}`}
+                    className="text-slate-500 dark:text-slate-400 hover:text-blue-600"
+                  >
+                    {post.relatedToolName}
+                  </Link>
                   <Link
                     href={`${baseBlogPath}/${post.slug}`}
-                    className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                    className="inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 hover:underline"
                   >
-                    {post.title}
+                    {readLabel} ({post.wordCount.toLocaleString()}{wordsUnit})
+                    <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
-                </h2>
+                </div>
+              </article>
+            ))}
+          </div>
 
-                <p className="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400 line-clamp-3">
-                  {post.excerpt}
-                </p>
-              </div>
+          {totalPages > 1 && (
+            <nav
+              aria-label="Blog pagination"
+              className="mt-10 flex flex-wrap items-center justify-center gap-2"
+            >
+              <button
+                type="button"
+                onClick={() => goToPage(safePage - 1)}
+                disabled={safePage <= 1}
+                className="inline-flex items-center gap-1 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2 text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+              >
+                <ChevronLeft className="w-4 h-4" />
+                Previous
+              </button>
 
-              <div className="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold">
-                <Link
-                  href={`/${post.relatedToolSlug}`}
-                  className="text-slate-500 dark:text-slate-400 hover:text-blue-600"
+              {Array.from({ length: totalPages }, (_, idx) => idx + 1).map((pageNum) => (
+                <button
+                  key={pageNum}
+                  type="button"
+                  aria-current={pageNum === safePage ? "page" : undefined}
+                  aria-label={`Page ${pageNum}`}
+                  onClick={() => goToPage(pageNum)}
+                  className={`h-9 min-w-9 rounded-full px-3 text-xs font-bold transition-colors cursor-pointer ${
+                    pageNum === safePage
+                      ? "bg-blue-600 text-white"
+                      : "border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+                  }`}
                 >
-                  {post.relatedToolName}
-                </Link>
-                <Link
-                  href={`${baseBlogPath}/${post.slug}`}
-                  className="inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 hover:underline"
-                >
-                  {readLabel} ({post.wordCount.toLocaleString()}{wordsUnit})
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
-              </div>
-            </article>
-          ))}
-        </div>
+                  {pageNum}
+                </button>
+              ))}
+
+              <button
+                type="button"
+                onClick={() => goToPage(safePage + 1)}
+                disabled={safePage >= totalPages}
+                className="inline-flex items-center gap-1 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2 text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+              >
+                Next
+                <ChevronRight className="w-4 h-4" />
+              </button>
+            </nav>
+          )}
+
+          {filtered.length > POSTS_PER_PAGE && (
+            <details className="mt-8 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-5 py-3.5 text-xs">
+              <summary className="cursor-pointer font-bold text-slate-700 dark:text-slate-300 select-none">
+                Complete Guide Index ({filtered.length} articles)
+              </summary>
+              <ul className="mt-3 grid grid-cols-1 gap-1.5 sm:grid-cols-2 lg:grid-cols-3 border-t border-slate-100 dark:border-slate-800 pt-3">
+                {filtered.map((p) => (
+                  <li key={`idx-${p.slug}`}>
+                    <Link
+                      href={`${baseBlogPath}/${p.slug}`}
+                      className="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hover:underline line-clamp-1"
+                    >
+                      {p.shortTitle || p.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )}
+        </>
       )}
     </div>
   );

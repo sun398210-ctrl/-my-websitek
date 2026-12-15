@@ -1,19 +1,28 @@
 import { BLOG_POSTS } from "@/lib/blog";
 import {
   buildBreadcrumbSchema,
-  buildFaqSchema,
   buildWebApplicationSchema,
   SITE_NAME,
 } from "@/lib/seo";
 import {
   getToolBySlug,
   TOOLS,
+  type ToolCategoryId,
   type ToolSlug,
 } from "@/lib/tools";
 import {
   ToolLandingBody,
   type SerializedRelatedPost,
 } from "./ToolLandingBody";
+
+const BLOG_CATEGORY_BY_TOOL_CATEGORY: Record<ToolCategoryId, string[]> = {
+  conversion: ["Conversion Guides", "Core Guides", "Mobile Guides", "Mobile & iOS Guides"],
+  organization: ["Organization Guides"],
+  optimization: ["Optimization Guides"],
+  editing: ["Editing Guides"],
+  security: ["Security Guides"],
+  ai: ["AI & OCR Guides", "AI & Language Guides"],
+};
 
 export function ToolLandingPage({ slug }: { slug: ToolSlug }) {
   const tool = getToolBySlug(slug);
@@ -29,11 +38,24 @@ export function ToolLandingPage({ slug }: { slug: ToolSlug }) {
   ].slice(0, 8);
 
   const matchingPosts = BLOG_POSTS.filter((p) => p.relatedToolSlug === tool.slug);
-  const extraPosts = BLOG_POSTS.filter((p) => p.relatedToolSlug !== tool.slug).slice(
-    0,
-    Math.max(0, 3 - matchingPosts.length)
+  const preferredBlogCats = new Set(BLOG_CATEGORY_BY_TOOL_CATEGORY[tool.category] ?? []);
+  const sameCategorySlugs = new Set(
+    TOOLS.filter((t) => t.category === tool.category).map((t) => t.slug)
   );
-  const relatedPosts: SerializedRelatedPost[] = [...matchingPosts, ...extraPosts]
+  const categoryPosts = BLOG_POSTS.filter(
+    (p) =>
+      p.relatedToolSlug !== tool.slug &&
+      (preferredBlogCats.has(p.category) || sameCategorySlugs.has(p.relatedToolSlug))
+  );
+  const generalFallback = BLOG_POSTS.filter(
+    (p) => p.relatedToolSlug !== tool.slug && !categoryPosts.includes(p)
+  );
+
+  const relatedPosts: SerializedRelatedPost[] = [
+    ...matchingPosts,
+    ...categoryPosts,
+    ...generalFallback,
+  ]
     .slice(0, 3)
     .map((p) => ({
       slug: p.slug,
@@ -49,8 +71,6 @@ export function ToolLandingPage({ slug }: { slug: ToolSlug }) {
     featureList: tool.seoSections.flatMap((s) => s.bullets ?? []).slice(0, 5),
   });
 
-  const faqJsonLd = buildFaqSchema(tool.faqs);
-
   const breadcrumbJsonLd = buildBreadcrumbSchema([
     { name: "Home", path: "/" },
     { name: "All PDF Tools", path: "/tools" },
@@ -62,10 +82,6 @@ export function ToolLandingPage({ slug }: { slug: ToolSlug }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <script
         type="application/ld+json"

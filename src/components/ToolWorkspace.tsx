@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import {
   AlertCircle,
@@ -25,25 +26,41 @@ import { useTranslations } from "next-intl";
 import { useAppContext } from "@/contexts/AppContext";
 import { useTranslatedTool } from "@/i18n/useToolTranslation";
 import { trackAnalyticsEvent } from "@/lib/analytics-client";
-import {
-  formatBytes,
-  getPdfPageCount,
-  renderPdfThumbnails,
-  type CompressionLevel,
-  type ConversionResult,
-  type OrganizedPageSpec,
-  type PageThumbnail,
-  type PdfOverlayAnnotation,
-  type SplitMode,
-} from "@/lib/pdf-engine";
+import type { CompressionLevel } from "@/lib/pdf-engine/compress-pdf";
+import type { PdfOverlayAnnotation } from "@/lib/pdf-engine/edit-bake";
+import type { OrganizedPageSpec } from "@/lib/pdf-engine/organize-pdf";
+import type { PageThumbnail, SplitMode } from "@/lib/pdf-engine/split-pdf";
+import { formatBytes, type ConversionResult } from "@/lib/pdf-engine/types";
 import { runToolConversion, triggerBlobDownload } from "@/lib/pdf-engine/run-tool";
 import { fetchSampleAsFile, SAMPLE_FILES } from "@/lib/sample-files";
 import type { ToolDefinition } from "@/lib/tools";
 import { ToolIcon } from "./ToolIcon";
-import { ChatWithPdfWorkspace } from "./workspaces/ChatWithPdfWorkspace";
-import { InteractivePdfCanvasWorkspace } from "./workspaces/InteractivePdfCanvasWorkspace";
-import { PageOrganizerWorkspace } from "./workspaces/PageOrganizerWorkspace";
-import { PdfFormFillerWorkspace } from "./workspaces/PdfFormFillerWorkspace";
+
+const WorkspaceLoaderFallback = () => (
+  <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-8 text-center text-sm text-slate-500 dark:text-slate-400">
+    Loading interactive workspace...
+  </div>
+);
+
+const ChatWithPdfWorkspace = dynamic(
+  () => import("./workspaces/ChatWithPdfWorkspace").then((m) => m.ChatWithPdfWorkspace),
+  { ssr: false, loading: WorkspaceLoaderFallback }
+);
+const InteractivePdfCanvasWorkspace = dynamic(
+  () =>
+    import("./workspaces/InteractivePdfCanvasWorkspace").then(
+      (m) => m.InteractivePdfCanvasWorkspace
+    ),
+  { ssr: false, loading: WorkspaceLoaderFallback }
+);
+const PageOrganizerWorkspace = dynamic(
+  () => import("./workspaces/PageOrganizerWorkspace").then((m) => m.PageOrganizerWorkspace),
+  { ssr: false, loading: WorkspaceLoaderFallback }
+);
+const PdfFormFillerWorkspace = dynamic(
+  () => import("./workspaces/PdfFormFillerWorkspace").then((m) => m.PdfFormFillerWorkspace),
+  { ssr: false, loading: WorkspaceLoaderFallback }
+);
 
 interface QueuedFileItem {
   id: string;
@@ -265,12 +282,19 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
       }
 
       const selected = tool.multiple ? valid : [valid[0]];
+      const needsPdfPageCount = selected.some(
+        (f) => f.name.toLowerCase().endsWith(".pdf") && tool.slug !== "unlock-pdf"
+      );
+      const getPdfPageCountFn = needsPdfPageCount
+        ? (await import("@/lib/pdf-engine/merge-pdf")).getPdfPageCount
+        : null;
+
       const items: QueuedFileItem[] = await Promise.all(
         selected.map(async (f, idx) => {
           let pageCount: number | undefined;
-          if (f.name.toLowerCase().endsWith(".pdf") && tool.slug !== "unlock-pdf") {
+          if (getPdfPageCountFn && f.name.toLowerCase().endsWith(".pdf")) {
             try {
-              pageCount = await getPdfPageCount(f);
+              pageCount = await getPdfPageCountFn(f);
             } catch {
               pageCount = undefined;
             }
@@ -297,6 +321,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
         setLoadingThumbs(true);
         setSplitThumbnails([]);
         try {
+          const { renderPdfThumbnails } = await import("@/lib/pdf-engine/split-pdf");
           const { totalPages, thumbnails } = await renderPdfThumbnails(items[0].file);
           setSplitTotalPages(totalPages);
           setSplitThumbnails(thumbnails);

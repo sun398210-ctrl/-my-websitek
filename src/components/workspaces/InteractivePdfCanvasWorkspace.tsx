@@ -16,10 +16,8 @@ import {
   Type,
   Undo2,
 } from "lucide-react";
-import {
-  loadPdfJsDocument,
-  type PdfOverlayAnnotation,
-} from "@/lib/pdf-engine";
+import type { PdfOverlayAnnotation } from "@/lib/pdf-engine/edit-bake";
+import { loadPdfJsDocument } from "@/lib/pdf-engine/pdfjs-loader";
 import type { ToolSlug } from "@/lib/tools";
 
 type EditorToolMode =

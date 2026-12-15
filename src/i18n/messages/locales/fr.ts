@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "Plan du site HTML",
     userDashboard: "Tableau de bord",
     adminConsole: "Console Admin",
+    translationScopeNote: "Interface, accueil et top 8 outils traduits ; les outils spécialisés restent en anglais.",
   },
   categories: {
     conversion: "Conversion PDF",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "Pas de fichier sous la main ? Choisissez un exemple ci-dessous.",
   },
   home: {
-    heroPill: "44 outils PDF actifs · Exécution locale privée · Sans filigrane",
+    heroPill: "46 outils PDF actifs · Exécution locale privée · Sans filigrane",
     heroTitleLead: "Tous les outils PDF nécessaires—",
     heroTitleHighlight: "Rapides, gratuits et privés",
     heroSubtitle:
       "Convertissez PDF en Word, Excel, PowerPoint, JPG ou PNG ; fusionnez, divisez, compressez, modifiez, signez, protégez et lancez l'OCR directement dans votre navigateur.",
-    trust1Label: "44 outils",
+    trust1Label: "46 outils",
     trust1Sub: "Workflows 100 % fonctionnels",
     trust2Label: "RAM locale",
     trust2Sub: "Les fichiers restent sur l'appareil",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "Les plus demandés",
     popularTitle: "Outils PDF populaires",
     jumpAllTools: "Voir les {count} outils",
-    allToolsTitle: "Tous les 44 outils PDF gratuits",
+    allToolsTitle: "Tous les 46 outils PDF gratuits",
     allToolsSubtitle: "Recherchez par format ou tâche, ou filtrez parmi 6 catégories.",
     searchToolsPlaceholder: "Rechercher : PDF en Word, OCR, Fusionner...",
     allTab: "Tous ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "Contrats, pièces d'identité et bilans restent sur votre appareil pour les outils locaux.",
     why2Title: "Précision fidèle",
     why2Desc: "Le garde-taille évite les fichiers alourdis et Excel conserve de vraies valeurs numériques.",
-    why3Title: "44 utilitaires spécialisés",
+    why3Title: "46 utilitaires spécialisés",
     why3Desc: "Interfaces dédiées pour formulaires AcroForm, dessin et biffure irréversible.",
     why4Title: "Chiffrement autorisé et QPDF",
     why4Desc: "Protégez vos PDF par mot de passe ou déverrouillez vos fichiers autorisés localement.",
@@ -136,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Voir toute la FAQ",
     faqs: [
       { question: "Mes PDF sont-ils envoyés vers des serveurs externes ?", answer: "Les outils principaux s'exécutent localement dans la mémoire de votre navigateur sans envoi sur serveur." },
-      { question: "PDF-Converter7 est-il gratuit et sans filigrane ?", answer: "Oui. Les 44 outils sont accessibles gratuitement sans filigrane (5 conversions locales par jour jusqu'à 25 Mo)." },
+      { question: "PDF-Converter7 est-il gratuit et sans filigrane ?", answer: "Oui. Les 46 outils sont accessibles gratuitement sans filigrane (traitement local illimité jusqu'à 25 Mo/fichier, 50 tâches serveur/IA par jour)." },
       { question: "Comment PDF en Word garde-t-il une mise en page éditable ?", answer: "Notre moteur analyse les coordonnées et tailles de police pour créer des fichiers OpenXML .docx propres." },
       { question: "Puis-je traiter un PDF scanné ?", answer: "Oui. Utilisez d'abord OCR PDF pour reconnaître le texte avant la conversion en Word ou Excel." },
       { question: "Déverrouiller PDF contourne-t-il un mot de passe inconnu ?", answer: "Non. Vous devez confirmer votre autorisation légale et saisir le mot de passe valide." },
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "Politique de confidentialité",
     dataDeletionInfo: "Suppression des données",
     planCardTitle: "Offre Gratuite vs Aperçu Pro",
-    planBullet1: "Gratuit : 44 outils, jusqu'à 25 Mo/fichier, 5 tâches locales par jour",
+    planBullet1: "Gratuit : Outils locaux illimités (46), jusqu'à 25 Mo/fichier, 50 tâches IA/jour",
     planBullet2: "Compte optionnel : gérez vos préférences et l'aperçu Pro",
     planBullet3: "Zéro filigrane sur tous les téléchargements",
     comparePlans: "Comparer les offres",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "Outils PDF associés",
     relatedSubtitle: "Poursuivez votre tâche ou parcourez",
     allToolsCount: "Les {count} outils",
+    partialToolNotice: "La documentation détaillée de cet outil spécialisé est actuellement affichée en anglais.",
   },
   tools: {
     "pdf-to-word": {

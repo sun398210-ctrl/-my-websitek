@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "HTML 网站地图",
     userDashboard: "用户中心",
     adminConsole: "管理后台",
+    translationScopeNote: "界面、首页及前 8 款核心工具已中文化，其余专业工具说明目前保留英文。",
   },
   categories: {
     conversion: "PDF 格式转换",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "手头没有文件？点击下方示例即可在工具中直接体验。",
   },
   home: {
-    heroPill: "44 款实用 PDF 工具 · 浏览器本地运行 · 绝无水印",
+    heroPill: "46 款实用 PDF 工具 · 浏览器本地运行 · 绝无水印",
     heroTitleLead: "您所需的每款 PDF 工具——",
     heroTitleHighlight: "快速、免费且私密",
     heroSubtitle:
       "在浏览器标签页内直接完成 PDF 转 Word、Excel、PowerPoint、JPG 或 PNG，以及合并、拆分、压缩、编辑、签名、加密和 OCR 识别。",
-    trust1Label: "44 款工具",
+    trust1Label: "46 款工具",
     trust1Sub: "100% 真实可用流程",
     trust2Label: "本地内存",
     trust2Sub: "文件不离开浏览器",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "最受欢迎",
     popularTitle: "热门 PDF 工具",
     jumpAllTools: "查看全部 {count} 款工具",
-    allToolsTitle: "全部 44 款免费 PDF 工具",
+    allToolsTitle: "全部 46 款免费 PDF 工具",
     allToolsSubtitle: "按格式或任务搜索，或在 6 个分类间自由筛选。",
     searchToolsPlaceholder: "搜索工具：PDF转Word、OCR、合并、压缩...",
     allTab: "全部 ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "合同、证件与财务报表在本地工具中始终留在您的设备上。",
     why2Title: "真实体积保护与格式准确",
     why2Desc: "智能体积保护避免压缩变大，Excel 导出真实可用于公式计算的数值。",
-    why3Title: "44 款专精实用工具",
+    why3Title: "46 款专精实用工具",
     why3Desc: "支持 AcroForm 交互填表、手绘批注以及不可逆页面栅格化涂黑。",
     why4Title: "合规加密与 QPDF 解密",
     why4Desc: "在浏览器中设置密码保护，或凭借合法密码用 QPDF 无损解锁。",
@@ -136,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "查看全部常见问题",
     faqs: [
       { question: "我的 PDF 会上传到外部服务器吗？", answer: "所有核心工具都在您的浏览器内存中本地运行，不会上传原始文档。" },
-      { question: "PDF-Converter7 免费且没有水印吗？", answer: "是的。全部 44 款工具均无水印，免费版每日可本地处理 5 次（单文件 25 MB 以内）。" },
+      { question: "PDF-Converter7 免费且没有水印吗？", answer: "是的。全部 46 款工具均无水印，本地浏览器工具不限次数（单文件 25 MB 以内），服务器与 AI 任务每日 50 次。" },
       { question: "PDF 转 Word 如何保持标题和段落可编辑？", answer: "引擎会识别文本 X/Y 坐标与字体大小，生成标准的 OpenXML .docx 文件。" },
       { question: "扫描版图片 PDF 可以提取文字或表格吗？", answer: "可以。请先使用 OCR PDF 工具识别文字后再导出为 Word 或 Excel。" },
       { question: "解锁 PDF 能在不知道密码时破解文件吗？", answer: "不能。必须确认拥有合法授权并输入正确的打开密码。" },
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "查看隐私政策",
     dataDeletionInfo: "数据删除说明",
     planCardTitle: "免费版与 Pro 预览版",
-    planBullet1: "免费版：全部 44 款工具，单文件 25 MB，每日 5 次本地转换",
+    planBullet1: "免费版：46 款本地工具无限使用，单文件 25 MB，每日 50 次服务器/AI 任务",
     planBullet2: "可选账号：管理偏好并体验 Pro 预览模式",
     planBullet3: "导出文件绝无水印",
     comparePlans: "对比方案",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "相关 PDF 工具",
     relatedSubtitle: "继续您的工作流程或浏览",
     allToolsCount: "全部 {count} 款工具",
+    partialToolNotice: "此专业工具的详细指南目前仍显示英文（导航栏与基础控件已适配当前语言）。",
   },
   tools: {
     "pdf-to-word": {

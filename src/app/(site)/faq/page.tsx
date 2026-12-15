@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ChevronRight, HelpCircle, Home, Sparkles } from "lucide-react";
+import { FaqHelpCenterClient, type FaqEntry } from "@/components/FaqHelpCenterClient";
 import { buildBreadcrumbSchema, buildFaqSchema, buildPageMetadata } from "@/lib/seo";
 import { POPULAR_TOOL_SLUGS, TOOLS } from "@/lib/tools";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "FAQ — Questions About PDF-Converter7",
+  title: "FAQ & Help Center — Questions About PDF-Converter7",
   description:
-    "Clear answers about browser PDF privacy, file size limits, PDF to Word formatting, Excel extraction, OCR, QPDF decryption, redaction, and accounts.",
+    "Searchable Help Center covering browser PDF privacy, file size limits, PDF to Word formatting, Excel extraction, OCR, QPDF decryption, redaction, and troubleshooting.",
   path: "/faq",
   keywords: [
     "PDF-Converter7 FAQ",
+    "PDF help center",
     "is PDF-Converter7 safe",
     "browser PDF converter FAQ",
     "PDF to Word formatting",
@@ -18,42 +20,111 @@ export const metadata: Metadata = buildPageMetadata({
   ],
 });
 
-const FAQ_ITEMS = [
+const FAQ_ITEMS: FaqEntry[] = [
   {
+    category: "Privacy & Security",
     q: "Does PDF-Converter7 upload my documents to an external server?",
-    a: "All core tools—PDF to Word, PDF to Excel, Merge, Split, Compress, Word/Excel/PPT/JPG/PNG to PDF, Edit PDF, AcroForm Filling, Signing, Protect, Unlock (QPDF), Irreversible Redaction, and Local OCR/BM25 Q&A—run directly inside your browser memory (RAM). Only optional Cloud LLM / Server AI Translation modes send selected text excerpts over HTTPS when explicitly chosen.",
+    a: `42 core tools—including PDF to Word, PDF to Excel, Merge, Split, Compress, Word/Excel/PPT/JPG/PNG/HEIC to PDF, Edit PDF, AcroForm Filling, Signing, Protect (QPDF AES-256), Unlock (QPDF), and Irreversible Redaction—run directly inside your browser memory (RAM). Our 4 hybrid AI workflows default to local offline algorithms (extractive summarization, BM25 Q&A, Tesseract OCR) and only contact the optional HTTPS API endpoint if you explicitly select Cloud LLM or Server Translation.`,
+    relatedHref: "/privacy-policy",
+    relatedLabel: "Read Privacy & Security Architecture",
   },
   {
+    category: "Privacy & Security",
     q: "Are PDF-Converter7 outputs watermark-free?",
     a: "Yes. Every converted document, merged packet, compressed PDF, spreadsheet, slide deck, or image exports cleanly without promotional stamps or watermarks.",
+    relatedHref: "/tools",
+    relatedLabel: "Browse All PDF Tools",
   },
   {
-    q: "How many tools does PDF-Converter7 include?",
-    a: `PDF-Converter7 includes ${TOOLS.length} dedicated working utilities organized across 6 categories: PDF Conversion, Organization, Optimization, Editing, Security, and AI PDF Intelligence.`,
-  },
-  {
+    category: "Privacy & Security",
     q: "What is the difference between Redact PDF and Whiteout in Edit PDF?",
     a: "Whiteout visually masks text with white ink layers, whereas Redact Sensitive Information permanently flattens and rasterizes the redacted pages so underlying character strings can never be selected, copied, or searched afterward.",
+    relatedHref: "/redact-pdf",
+    relatedLabel: "Open Redact Sensitive Information Tool",
   },
   {
+    category: "Privacy & Security",
     q: "Can Unlock PDF bypass forgotten or unknown passwords?",
     a: "No. Unlock PDF requires you to confirm legal authorization and supply the valid password. No browser tool should attempt unauthorized bypassing of third-party encryption.",
+    relatedHref: "/unlock-pdf",
+    relatedLabel: "Open Unlock PDF Tool",
   },
   {
+    category: "Privacy & Security",
+    q: "How are passwords applied in Protect PDF?",
+    a: "Protect PDF encrypts documents locally using QPDF WebAssembly AES-256 / RC4 encryption, allowing you to require a document-open user password and restrict printing or copying without uploading files.",
+    relatedHref: "/protect-pdf",
+    relatedLabel: "Open Protect PDF Tool",
+  },
+  {
+    category: "File Limits & Formats",
+    q: "How many tools does PDF-Converter7 include?",
+    a: `PDF-Converter7 includes ${TOOLS.length} dedicated working utilities organized across 6 categories: PDF Conversion, Organization, Optimization, Editing, Security, and AI PDF Intelligence.`,
+    relatedHref: "/tools",
+    relatedLabel: `Explore All ${TOOLS.length} Tools`,
+  },
+  {
+    category: "File Limits & Formats",
+    q: "What are Free Plan vs Pro Preview limits?",
+    a: "Free users enjoy unlimited core local browser conversions right away without registration (up to 25 MB per file in browser RAM) plus up to 50 daily Server/Cloud AI tasks when authenticated. Pro Preview demonstrates 150 MB+ client file budgets without taking payment until billing is configured.",
+    relatedHref: "/pricing",
+    relatedLabel: "Compare Free & Pro Limits",
+  },
+  {
+    category: "File Limits & Formats",
+    q: "What image and Office document formats are supported?",
+    a: "You can convert DOCX/DOC to PDF, XLSX/XLS/CSV to PDF, PPTX to PDF, and JPG, JPEG, PNG, WEBP, GIF, BMP, or Apple HEIC/HEIF photos into clean multi-page PDF documents.",
+    relatedHref: "/heic-to-pdf",
+    relatedLabel: "Try HEIC to PDF Converter",
+  },
+  {
+    category: "Conversion & OCR",
     q: "Why did PDF to Word or PDF to Excel say 'No selectable text detected'?",
     a: "Scanned paper documents and camera snapshots store flat pixel images rather than encoded digital fonts. Run your scan through OCR PDF (powered by Tesseract WebAssembly) first to recognize editable characters.",
+    relatedHref: "/ocr-pdf",
+    relatedLabel: "Open OCR PDF (Tesseract WASM)",
   },
   {
+    category: "Conversion & OCR",
     q: "How do PDF to Excel and Extract Tables preserve numbers cleanly?",
     a: "Our spatial clustering parser aligns row Y baselines and column X anchors, writing clean integers and comma-formatted numbers natively as numeric OpenXML cells in .xlsx alongside UTF-8 .csv, JSON, and Markdown exports.",
+    relatedHref: "/pdf-to-excel",
+    relatedLabel: "Open PDF to Excel Tool",
   },
   {
+    category: "Conversion & OCR",
+    q: "How does AI PDF Translation work and can it translate offline?",
+    a: "Our PDF Translator includes a free built-in offline phrase/gloss mode plus an optional Server Translation API mode (sent only when selected). It extracts page paragraphs cleanly so you can export translated text or rebuilt PDFs.",
+    relatedHref: "/pdf-translator",
+    relatedLabel: "Open PDF Translator Tool",
+  },
+  {
+    category: "Editing & Forms",
+    q: "Can I reorder, rotate, delete, or duplicate pages interactively?",
+    a: "Yes. Visual organization workspaces render thumbnails locally in Canvas so you can drag/move, rotate in 90-degree increments, duplicate, delete, or extract selected pages into a new clean PDF.",
+    relatedHref: "/organize-pdf",
+    relatedLabel: "Open Organize PDF Workspace",
+  },
+  {
+    category: "Editing & Forms",
+    q: "Does Fill PDF Forms detect interactive AcroForm fields automatically?",
+    a: "Yes. When you open a fillable PDF form, PDF-Converter7 inspects embedded AcroForm text inputs, checkboxes, radio groups, and dropdown fields so you can populate values and save either an editable or flattened PDF.",
+    relatedHref: "/fill-pdf-forms",
+    relatedLabel: "Open Fill PDF Forms Tool",
+  },
+  {
+    category: "Troubleshooting",
     q: "Can I use PDF-Converter7 on iPhone, Android, Chromebook, Mac, and Windows?",
     a: "Yes. Every tool uses standard web APIs, HTML5 Canvas, Pointer Events, and WebAssembly inside Chrome, Safari, Edge, and Firefox without software downloads.",
+    relatedHref: "/blog",
+    relatedLabel: "Read Step-by-Step Tutorials",
   },
   {
-    q: "What are Free Plan vs Pro Preview limits?",
-    a: "Free users enjoy unlimited core local conversions right away without registration (up to 25 MB/file in browser memory, plus generous Cloud AI allowance). Pro Preview demonstrates unlocked larger file budgets (150 MB+) without taking payment until billing is configured.",
+    category: "Troubleshooting",
+    q: "Why does browser processing slow down on 200+ page image PDFs?",
+    a: "Heavy WebAssembly compression, OCR rasterization, and thumbnail generation run inside your browser tab memory (RAM). For very large multi-hundred-page scans, split the PDF into 20–40 page batches first or compress pages progressively.",
+    relatedHref: "/split-pdf",
+    relatedLabel: "Open Split PDF Tool",
   },
 ];
 
@@ -107,24 +178,7 @@ export default function FaqPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          {FAQ_ITEMS.map((item) => (
-            <details
-              key={item.q}
-              className="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs"
-            >
-              <summary className="cursor-pointer list-none flex items-center justify-between gap-4 text-base font-bold text-slate-900 dark:text-white">
-                <span>{item.q}</span>
-                <span className="text-blue-600 dark:text-blue-400 text-xl font-normal group-open:rotate-45 transition-transform">
-                  +
-                </span>
-              </summary>
-              <p className="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-                {item.a}
-              </p>
-            </details>
-          ))}
-        </div>
+        <FaqHelpCenterClient items={FAQ_ITEMS} />
 
         <div className="mt-10 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-xs">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">

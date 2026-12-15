@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "Mapa del sitio HTML",
     userDashboard: "Panel de usuario",
     adminConsole: "Consola de administración",
+    translationScopeNote: "Interfaz, inicio y 8 herramientas principales traducidas; las herramientas avanzadas siguen en inglés.",
   },
   categories: {
     conversion: "Conversión PDF",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "¿No tienes un archivo a mano? Elige una muestra para abrirla en la herramienta.",
   },
   home: {
-    heroPill: "44 herramientas PDF reales · Privacidad local · Sin marcas de agua",
+    heroPill: "46 herramientas PDF reales · Privacidad local · Sin marcas de agua",
     heroTitleLead: "Cada herramienta PDF que necesitas—",
     heroTitleHighlight: "Rápida, gratis y privada",
     heroSubtitle:
       "Convierte PDF a Word, Excel, PowerPoint, JPG o PNG; une, divide, comprime, edita, firma, protege y aplica OCR localmente desde tu navegador.",
-    trust1Label: "44 herramientas",
+    trust1Label: "46 herramientas",
     trust1Sub: "Flujos 100 % funcionales",
     trust2Label: "RAM local",
     trust2Sub: "Los archivos no salen del navegador",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "Flujos más solicitados",
     popularTitle: "Herramientas PDF populares",
     jumpAllTools: "Ir a las {count} herramientas",
-    allToolsTitle: "Todas las 44 herramientas PDF gratis",
+    allToolsTitle: "Todas las 46 herramientas PDF gratis",
     allToolsSubtitle: "Busca por formato o tarea, o filtra entre las 6 categorías especializadas.",
     searchToolsPlaceholder: "Buscar: PDF a Word, OCR, Unir, Comprimir...",
     allTab: "Todas ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "Contratos, facturas e identificaciones permanecen en tu dispositivo en las herramientas locales.",
     why2Title: "Precisión real de formato y peso",
     why2Desc: "El protector de tamaño evita PDF más grandes y Excel exporta números reales listos para fórmulas.",
-    why3Title: "44 utilidades especializadas reales",
+    why3Title: "46 utilidades especializadas reales",
     why3Desc: "Espacios interactivos para rellenar formularios AcroForm, dibujar y redactar de forma irreversible.",
     why4Title: "Cifrado autorizado y QPDF",
     why4Desc: "Protege con contraseña o desbloquea PDF autorizados localmente con QPDF WebAssembly.",
@@ -141,7 +142,7 @@ export const messages: AppMessages = {
       },
       {
         question: "¿PDF-Converter7 es gratis y sin marcas de agua?",
-        answer: "Sí. Las 44 herramientas están disponibles en el plan gratuito (5 tareas diarias locales, hasta 25 MB por archivo) sin marcas de agua.",
+        answer: "Sí. Las 46 herramientas están disponibles en el plan gratuito (procesamiento local ilimitado hasta 25 MB/archivo, 50 tareas de servidor/IA al día) sin marcas de agua.",
       },
       {
         question: "¿Cómo conserva PDF a Word los títulos y listas editables?",
@@ -166,7 +167,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "Leer política de privacidad",
     dataDeletionInfo: "Política de eliminación de datos",
     planCardTitle: "Plan Gratis vs Vista previa Pro",
-    planBullet1: "Plan Gratis: 44 herramientas, hasta 25 MB/archivo, 5 usos diarios locales",
+    planBullet1: "Plan Gratis: Herramientas locales ilimitadas (46), hasta 25 MB/archivo, 50 tareas IA/día",
     planBullet2: "Cuenta opcional: guarda preferencias y prueba la vista previa Pro",
     planBullet3: "Sin marcas de agua ni archivos almacenados",
     comparePlans: "Comparar planes",
@@ -232,6 +233,7 @@ export const messages: AppMessages = {
     relatedTitle: "Herramientas PDF relacionadas",
     relatedSubtitle: "Continúa tu flujo de trabajo o explora",
     allToolsCount: "Las {count} herramientas",
+    partialToolNotice: "La documentación detallada de esta herramienta especializada se muestra actualmente en inglés.",
   },
   tools: {
     "pdf-to-word": {

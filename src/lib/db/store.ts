@@ -83,7 +83,7 @@ function createSeedStore(): AppStoreData {
     settings: {
       siteName: "PDF-Converter7",
       tagline: "Fast, Private Browser PDF Tools & Educational Guides",
-      freeDailyLimit: 5,
+      freeDailyLimit: 50,
       freeMaxFileMb: 25,
       proMaxFileMb: 150,
       gaMeasurementId: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "",

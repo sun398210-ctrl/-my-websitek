@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "خريطة الموقع HTML",
     userDashboard: "لوحة المستخدم",
     adminConsole: "لوحة الإدارة",
+    translationScopeNote: "تتم ترجمة الواجهة والصفحة الرئيسية وأهم 8 أدوات؛ بينما تبقى الأدوات المتخصصة بالإنجليزية.",
   },
   categories: {
     conversion: "تحويل PDF",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "لا يتوفر ملف لديك الآن؟ اختر عينة أدناه لتجربتها مباشرة.",
   },
   home: {
-    heroPill: "44 أداة PDF فعّالة · تشغيل محلي خاص · بدون علامات مائية",
+    heroPill: "46 أداة PDF فعّالة · تشغيل محلي خاص · بدون علامات مائية",
     heroTitleLead: "كل أداة PDF تحتاجها—",
     heroTitleHighlight: "سريعة ومجانية وخاصة",
     heroSubtitle:
       "حوّل PDF إلى Word و Excel و PowerPoint و JPG و PNG؛ ادمج، قسّم، اضغط، حرّر، وقّع، احمِ وشغّل OCR محلياً داخل متصفحك.",
-    trust1Label: "44 أداة",
+    trust1Label: "46 أداة",
     trust1Sub: "أدوات تعمل بالكامل",
     trust2Label: "ذاكرة محلية",
     trust2Sub: "لا تغادر ملفاتك متصفحك",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "الأكثر طلباً",
     popularTitle: "أشهر أدوات PDF",
     jumpAllTools: "عرض جميع الأدوات ({count})",
-    allToolsTitle: "جميع أدوات PDF الـ 44 المجانية",
+    allToolsTitle: "جميع أدوات PDF الـ 46 المجانية",
     allToolsSubtitle: "ابحث حسب الصيغة أو المهمة أو صفِّ حسب الفئات الست.",
     searchToolsPlaceholder: "ابحث: PDF إلى Word، ضغط، دمج، OCR...",
     allTab: "الكل ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "تبقى العقود والهويات وكشوف الحساب على جهازك في الأدوات المحلية.",
     why2Title: "دقة حقيقية في الحجم والصيغة",
     why2Desc: "يحمي الحجم الملفات الصغيرة من التضخم ويصدّر Excel أرقاماً حقيقية.",
-    why3Title: "44 أداة متخصصة حقيقية",
+    why3Title: "46 أداة متخصصة حقيقية",
     why3Desc: "واجهات مخصصة لتعبئة النماذج والرسم والتنقيح الدائم للبيانات الحساسة.",
     why4Title: "تشفير مصرّح به و QPDF",
     why4Desc: "احمِ ملفاتك بكلمة مرور أو فك قفل الملفات المصرح بها محلياً.",
@@ -136,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "عرض جميع الأسئلة",
     faqs: [
       { question: "هل يتم رفع ملفات PDF الخاصة بي إلى خوادم خارجية؟", answer: "تعمل جميع الأدوات الأساسية محلياً داخل ذاكرة المتصفح دون رفع ملفاتك." },
-      { question: "هل PDF-Converter7 مجاني وبدون علامات مائية؟", answer: "نعم، جميع الأدوات الـ 44 مجانية وبدون أي علامة مائية (5 مهام يومية محلية حتى 25 ميجابايت)." },
+      { question: "هل PDF-Converter7 مجاني وبدون علامات مائية؟", answer: "نعم، جميع الأدوات الـ 46 مجانية وبدون أي علامة مائية (معالجة محلية غير محدودة حتى 25 ميجابايت/ملف، و50 مهمة خادم/ذكاء اصطناعي يومياً)." },
       { question: "كيف يحافظ تحويل PDF إلى Word على العناوين والقوائم؟", answer: "يحلل المحرك الإحداثيات وأحجام الخطوط لبناء ملفات OpenXML .docx حقيقية قابلة للتعديل." },
       { question: "هل يمكن استخراج النص من ملفات ممسوحة ضوئياً؟", answer: "نعم، مرّر الملف أولاً عبر أداة OCR PDF للتعرف على النص." },
       { question: "هل يفتح قفل PDF كلمات المرور المنسية؟", answer: "لا، يجب تأكيد التفويض القانوني وإدخال كلمة المرور الصحيحة." },
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "سياسة الخصوصية",
     dataDeletionInfo: "معلومات حذف البيانات",
     planCardTitle: "الباقة المجانية مقابل معاينة Pro",
-    planBullet1: "المجانية: 44 أداة، حتى 25 ميجابايت/ملف، 5 عمليات محلية يومياً",
+    planBullet1: "المجانية: 46 أداة محلية غير محدودة، حتى 25 ميجابايت/ملف، 50 مهمة AI/خادم يومياً",
     planBullet2: "حساب اختياري: احفظ التفضيلات وجرّب معاينة Pro",
     planBullet3: "لا علامات مائية على أي مخرجات",
     comparePlans: "مقارنة الباقات",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "أدوات PDF ذات صلة",
     relatedSubtitle: "تابع عملك أو تصفح",
     allToolsCount: "جميع الأدوات ({count})",
+    partialToolNotice: "تتوفر تفاصيل هذه الأداة المتخصصة حالياً بالإنجليزية بينما تتبع القوائم لغتك المختارة.",
   },
   tools: {
     "pdf-to-word": {

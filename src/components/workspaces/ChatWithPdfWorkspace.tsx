@@ -12,9 +12,9 @@ import {
 import {
   askPdfQuestion,
   indexPdfPagesForChat,
-  triggerBlobDownload,
   type PdfChunk,
-} from "@/lib/pdf-engine";
+} from "@/lib/pdf-engine/ai-nlp";
+import { triggerBlobDownload } from "@/lib/pdf-engine/run-tool";
 
 interface ChatMessage {
   id: string;

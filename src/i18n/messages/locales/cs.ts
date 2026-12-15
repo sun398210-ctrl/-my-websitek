@@ -36,6 +36,7 @@ export const csMessages: AppMessages = {
     htmlSitemap: "HTML mapa webu",
     userDashboard: "Uživatelský panel",
     adminConsole: "Administrátorská konzole",
+    translationScopeNote: "Přeloženo je rozhraní, úvod a top 8 nástrojů; specializované nástroje jsou v angličtině.",
   },
   categories: {
     conversion: "Převod PDF",
@@ -74,12 +75,12 @@ export const csMessages: AppMessages = {
     samplesSubtitle: "Nemáte po ruce soubor? Vyberte libovolnou ukázku níže pro načtení do živého nástroje.",
   },
   home: {
-    heroPill: "44 funkčních PDF nástrojů · Soukromé spuštění v prohlížeči · Bez vodoznaků",
+    heroPill: "46 funkčních PDF nástrojů · Soukromé spuštění v prohlížeči · Bez vodoznaků",
     heroTitleLead: "Každý PDF nástroj, který potřebujete—",
     heroTitleHighlight: "Rychle, Zdarma & Soukromě",
     heroSubtitle:
       "Převádějte PDF do Wordu, Excelu, PowerPointu, JPG nebo PNG; spojujte, rozdělujte, komprimujte, upravujte, podepisujte, začerňujte, chraňte heslem a spouštějte OCR přímo v prohlížeči.",
-    trust1Label: "44 nástrojů",
+    trust1Label: "46 nástrojů",
     trust1Sub: "100% funkční postupy",
     trust2Label: "Lokální RAM",
     trust2Sub: "Hlavní soubory neopouštějí prohlížeč",
@@ -90,7 +91,7 @@ export const csMessages: AppMessages = {
     popularEyebrow: "Nejžádanější pracovní postupy",
     popularTitle: "Oblíbené nástroje PDF",
     jumpAllTools: "Přejít na všech {count} nástrojů",
-    allToolsTitle: "Všech 44 bezplatných nástrojů PDF",
+    allToolsTitle: "Všech 46 bezplatných nástrojů PDF",
     allToolsSubtitle:
       "Hledejte podle formátu, úkolu nebo postupu—nebo filtrujte mezi Převodem, Uspořádáním, Optimalizací, Úpravou, Zabezpečením a AI.",
     searchToolsPlaceholder: "Hledat nástroje: PDF do Wordu, OCR, Spojit, Komprimovat...",
@@ -126,7 +127,7 @@ export const csMessages: AppMessages = {
     why2Title: "Poctivá přesnost velikosti a formátu",
     why2Desc:
       "Smart Size Guard hlídá velikost bajtů při kompresi a export do Excelu zapisuje skutečné číselné buňky místo prostého textu.",
-    why3Title: "44 skutečných specializovaných nástrojů",
+    why3Title: "46 skutečných specializovaných nástrojů",
     why3Desc:
       "Vyhrazená rozhraní pro interaktivní vyplňování formulářů AcroForm, náhledy stran, kreslení na plátno a nevratné začernění.",
     why4Title: "Autorizované šifrování a QPDF",
@@ -155,7 +156,7 @@ export const csMessages: AppMessages = {
       {
         question: "Je PDF-Converter7 zcela zdarma bez vodoznaků?",
         answer:
-          "Ano. Všech 44 nástrojů je dostupných v bezplatném plánu (5 lokálních převodů/den, až 25 MB na soubor) bez vodoznaků a s přímým stažením.",
+          "Ano. Všech 46 nástrojů je dostupných v bezplatném plánu (neomezené lokální nástroje až 25 MB/soubor, 50 serverových/AI úloh denně) bez vodoznaků a s přímým stažením.",
       },
       {
         question: "Jak PDF do Wordu zachovává nadpisy a rozestupy upravitelné?",
@@ -185,7 +186,7 @@ export const csMessages: AppMessages = {
     readPrivacyPolicy: "Přečíst Zásady ochrany soukromí",
     dataDeletionInfo: "Informace o mazání a uchovávání dat",
     planCardTitle: "Bezplatný plán vs. Pro pracovní prostor",
-    planBullet1: "Bezplatný plán: Všech 44 nástrojů, až 25 MB/soubor, 5 lokálních převodů denně",
+    planBullet1: "Bezplatný plán: Neomezené lokální nástroje (46), až 25 MB/soubor, 50 serverových/AI úloh/den",
     planBullet2: "Volitelný účet: Správa předvoleb, denní limit a Pro náhled",
     planBullet3: "Nula reklam ve výstupech a nula vodoznaků PDF",
     comparePlans: "Porovnat plány",
@@ -251,6 +252,7 @@ export const csMessages: AppMessages = {
     relatedTitle: "Související nástroje PDF",
     relatedSubtitle: "Pokračujte v práci nebo si prohlédněte",
     allToolsCount: "Všech {count} nástrojů",
+    partialToolNotice: "Podrobná dokumentace tohoto specializovaného nástroje je zatím zobrazena v angličtině.",
   },
   tools: {
     "pdf-to-word": {

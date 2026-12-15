@@ -59,13 +59,24 @@ function persistLocale(locale: AppLocale): void {
   }
 }
 
-export function I18nProvider({ children }: { children: React.ReactNode }) {
-  const [locale, setLocaleState] = useState<AppLocale>(DEFAULT_LOCALE);
-  const [messages, setMessages] = useState<AppMessages>(enMessages);
+export function I18nProvider({
+  children,
+  initialLocale = DEFAULT_LOCALE,
+  initialMessages = enMessages,
+}: {
+  children: React.ReactNode;
+  initialLocale?: AppLocale;
+  initialMessages?: AppMessages;
+}) {
+  const [locale, setLocaleState] = useState<AppLocale>(initialLocale);
+  const [messages, setMessages] = useState<AppMessages>(initialMessages);
   const [isSwitching, setIsSwitching] = useState(false);
 
   const cacheRef = useRef<Map<AppLocale, AppMessages>>(
-    new Map([[DEFAULT_LOCALE, enMessages]])
+    new Map<AppLocale, AppMessages>([
+      [DEFAULT_LOCALE, enMessages],
+      [initialLocale, initialMessages],
+    ])
   );
   const requestIdRef = useRef(0);
 
@@ -99,9 +110,10 @@ export function I18nProvider({ children }: { children: React.ReactNode }) {
     }
   }, []);
 
-  // Hydrate saved browser preference cleanly after initial English SSR match
+  // Hydrate saved browser preference cleanly after initial SSR match (when on English root routes)
   useEffect(() => {
     let active = true;
+    if (initialLocale !== DEFAULT_LOCALE) return;
     const saved = readSavedLocale();
     if (saved === DEFAULT_LOCALE) return;
 
@@ -119,7 +131,7 @@ export function I18nProvider({ children }: { children: React.ReactNode }) {
     return () => {
       active = false;
     };
-  }, []);
+  }, [initialLocale]);
 
   // Synchronize <html lang> and <html dir> attributes
   useEffect(() => {

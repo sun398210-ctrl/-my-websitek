@@ -66,6 +66,7 @@ export const enMessages = {
     htmlSitemap: "HTML Sitemap",
     userDashboard: "User Dashboard",
     adminConsole: "Admin Console",
+    translationScopeNote: "UI, homepage & top 8 tools are translated; specialized tools stay in English.",
   },
   categories: {
     conversion: "PDF Conversion",
@@ -85,7 +86,7 @@ export const enMessages = {
     categoriesTitle: "Tool Categories",
     allToolsLink: "All {count} PDF Tools",
     guidesTitle: "Educational Guides",
-    blogHubLink: "Blog Hub (20+ Guides)",
+    blogHubLink: "Blog Hub (26 Guides)",
     companyTitle: "Company & Legal",
     copyright: "All rights reserved. Built with privacy-first document engineering.",
   },
@@ -104,12 +105,12 @@ export const enMessages = {
     samplesSubtitle: "No file handy? Pick any sample below to load it into a live tool.",
   },
   home: {
-    heroPill: "44 Working PDF Tools · Privacy-First Browser Execution · Zero Watermarks",
+    heroPill: "46 Working PDF Tools · Privacy-First Browser Execution · Zero Watermarks",
     heroTitleLead: "Every PDF Tool You Need—",
     heroTitleHighlight: "Fast, Free & Private",
     heroSubtitle:
       "Convert PDF to Word, Excel, PowerPoint, JPG, or PNG; merge, split, compress, edit, sign, redact, protect, and run OCR locally right inside your browser tab.",
-    trust1Label: "46+ Tools",
+    trust1Label: "46 Tools",
     trust1Sub: "100% functional workflows",
     trust2Label: "Local RAM",
     trust2Sub: "Core files never leave browser",
@@ -120,7 +121,7 @@ export const enMessages = {
     popularEyebrow: "Most Requested Workflows",
     popularTitle: "Popular PDF Tools",
     jumpAllTools: "Jump to All {count} Tools",
-    allToolsTitle: "All 44 Free PDF Tools",
+    allToolsTitle: "All 46 Free PDF Tools",
     allToolsSubtitle:
       "Search by format, workflow, or task—or filter across Conversion, Organization, Optimization, Editing, Security, and AI tools.",
     searchToolsPlaceholder: "Search tools: PDF to Word, OCR, Merge, Compress...",
@@ -156,7 +157,7 @@ export const enMessages = {
     why2Title: "Honest Byte & Format Accuracy",
     why2Desc:
       "Smart Size Guard checks output byte sizes during compression, and Excel extraction writes authentic numeric cells rather than plain strings.",
-    why3Title: "44 Genuine Specialized Utilities",
+    why3Title: "46 Genuine Specialized Utilities",
     why3Desc:
       "Dedicated interfaces for interactive AcroForm filling, page thumbnails, canvas drawing, and irreversible raster redaction.",
     why4Title: "Authorized Encryption & QPDF",
@@ -215,7 +216,7 @@ export const enMessages = {
     readPrivacyPolicy: "Read Privacy Policy",
     dataDeletionInfo: "Data Deletion & Retention Info",
     planCardTitle: "Free Plan vs Pro Workspace",
-    planBullet1: "Free Plan: Unlimited local browser tools (46+), up to 25 MB/file, 50 daily Server/AI tasks",
+    planBullet1: "Free Plan: Unlimited local browser tools (46), up to 25 MB/file, 50 daily Server/AI tasks",
     planBullet2: "Optional Account: Manage preferences, daily plan tier & Pro Preview",
     planBullet3: "Zero Ads-Inside-Output & Zero PDF Watermarks",
     comparePlans: "Compare Plans",
@@ -281,6 +282,7 @@ export const enMessages = {
     relatedTitle: "Related PDF Tools",
     relatedSubtitle: "Continue your workflow or browse",
     allToolsCount: "All {count} Tools",
+    partialToolNotice: "This specialized tool's detailed documentation is currently shown in English while navigation and core controls follow your selected language.",
   },
   tools: {
     "pdf-to-word": {

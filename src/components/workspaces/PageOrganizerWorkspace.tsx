@@ -11,10 +11,8 @@ import {
   RotateCw,
   Trash2,
 } from "lucide-react";
-import {
-  loadPdfJsDocument,
-  type OrganizedPageSpec,
-} from "@/lib/pdf-engine";
+import type { OrganizedPageSpec } from "@/lib/pdf-engine/organize-pdf";
+import { loadPdfJsDocument } from "@/lib/pdf-engine/pdfjs-loader";
 import type { ToolSlug } from "@/lib/tools";
 
 export interface OrganizerPageItem {

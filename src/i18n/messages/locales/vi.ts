@@ -36,6 +36,7 @@ export const viMessages: AppMessages = {
     htmlSitemap: "Sơ đồ trang HTML",
     userDashboard: "Bảng điều khiển",
     adminConsole: "Trang quản trị",
+    translationScopeNote: "Đã dịch giao diện, trang chủ & 8 công cụ chính; các công cụ chuyên sâu khác giữ tiếng Anh.",
   },
   categories: {
     conversion: "Chuyển đổi PDF",
@@ -74,12 +75,12 @@ export const viMessages: AppMessages = {
     samplesSubtitle: "Không có sẵn tệp? Chọn bất kỳ mẫu nào bên dưới để nạp vào công cụ.",
   },
   home: {
-    heroPill: "44 Công cụ PDF hoạt động thực · Chạy riêng tư trên trình duyệt · Không hình mờ",
+    heroPill: "46 Công cụ PDF hoạt động thực · Chạy riêng tư trên trình duyệt · Không hình mờ",
     heroTitleLead: "Mọi công cụ PDF bạn cần—",
     heroTitleHighlight: "Nhanh, Miễn phí & Riêng tư",
     heroSubtitle:
       "Chuyển PDF sang Word, Excel, PowerPoint, JPG hoặc PNG; ghép, tách, nén, chỉnh sửa, ký tên, che thông tin, bảo vệ và chạy OCR ngay trong tab trình duyệt của bạn.",
-    trust1Label: "44 Công cụ",
+    trust1Label: "46 Công cụ",
     trust1Sub: "Quy trình hoạt động 100%",
     trust2Label: "RAM cục bộ",
     trust2Sub: "Tệp chính không rời trình duyệt",
@@ -90,7 +91,7 @@ export const viMessages: AppMessages = {
     popularEyebrow: "Quy trình được dùng nhiều nhất",
     popularTitle: "Công cụ PDF phổ biến",
     jumpAllTools: "Xem tất cả {count} công cụ",
-    allToolsTitle: "Tất cả 44 công cụ PDF miễn phí",
+    allToolsTitle: "Tất cả 46 công cụ PDF miễn phí",
     allToolsSubtitle:
       "Tìm theo định dạng, tác vụ—hoặc lọc qua Chuyển đổi, Sắp xếp, Tối ưu hóa, Chỉnh sửa, Bảo mật và AI.",
     searchToolsPlaceholder: "Tìm công cụ: PDF sang Word, OCR, Ghép, Nén...",
@@ -126,7 +127,7 @@ export const viMessages: AppMessages = {
     why2Title: "Độ chính xác dung lượng & định dạng",
     why2Desc:
       "Smart Size Guard kiểm tra kích thước byte thực khi nén, và công cụ trích xuất Excel ghi giá trị số thực thay vì chuỗi văn bản thô.",
-    why3Title: "44 tiện ích chuyên sâu thực thụ",
+    why3Title: "46 tiện ích chuyên sâu thực thụ",
     why3Desc:
       "Giao diện chuyên biệt để điền biểu mẫu AcroForm, xem ảnh thu nhỏ từng trang, vẽ trên canvas và che xóa vĩnh viễn thông tin nhạy cảm.",
     why4Title: "Mã hóa hợp lệ & QPDF",
@@ -155,7 +156,7 @@ export const viMessages: AppMessages = {
       {
         question: "PDF-Converter7 có hoàn toàn miễn phí và không có hình mờ không?",
         answer:
-          "Có. Toàn bộ 44 công cụ đều dùng được ở gói Miễn phí (5 lượt chuyển đổi/ngày cục bộ, tối đa 25 MB mỗi tệp) không hình mờ bắt buộc và tải xuống trực tiếp.",
+          "Có. Toàn bộ 46 công cụ đều dùng được ở gói Miễn phí (xử lý cục bộ không giới hạn tối đa 25 MB/tệp, 50 tác vụ máy chủ/AI mỗi ngày) không hình mờ bắt buộc và tải xuống trực tiếp.",
       },
       {
         question: "PDF sang Word giữ tiêu đề và khoảng cách chỉnh sửa được như thế nào?",
@@ -185,7 +186,7 @@ export const viMessages: AppMessages = {
     readPrivacyPolicy: "Đọc Chính sách bảo mật",
     dataDeletionInfo: "Thông tin Xóa & Lưu giữ dữ liệu",
     planCardTitle: "Gói Miễn phí vs Không gian Pro",
-    planBullet1: "Gói Miễn phí: Đầy đủ 44 công cụ, tối đa 25 MB/tệp, 5 lượt chuyển đổi cục bộ mỗi ngày",
+    planBullet1: "Gói Miễn phí: Công cụ cục bộ không giới hạn (46), tối đa 25 MB/tệp, 50 tác vụ Máy chủ/AI/ngày",
     planBullet2: "Tài khoản tùy chọn: Quản lý tùy chọn cá nhân, hạn mức ngày & bản xem trước Pro",
     planBullet3: "Không quảng cáo trong kết quả & Không hình mờ PDF",
     comparePlans: "So sánh các gói",
@@ -251,6 +252,7 @@ export const viMessages: AppMessages = {
     relatedTitle: "Công cụ PDF liên quan",
     relatedSubtitle: "Tiếp tục quy trình hoặc khám phá",
     allToolsCount: "Tất cả {count} công cụ",
+    partialToolNotice: "Tài liệu chi tiết của công cụ chuyên sâu này hiện hiển thị bằng tiếng Anh.",
   },
   tools: {
     "pdf-to-word": {

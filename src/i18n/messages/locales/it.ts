@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "Mappa del sito HTML",
     userDashboard: "Area utente",
     adminConsole: "Console Admin",
+    translationScopeNote: "Interfaccia, home e 8 strumenti principali tradotti; gli strumenti avanzati restano in inglese.",
   },
   categories: {
     conversion: "Conversione PDF",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "Non hai un file? Scegli un esempio qui sotto per provarlo subito.",
   },
   home: {
-    heroPill: "44 strumenti PDF reali · Esecuzione locale · Zero filigrane",
+    heroPill: "46 strumenti PDF reali · Esecuzione locale · Zero filigrane",
     heroTitleLead: "Ogni strumento PDF di cui hai bisogno—",
     heroTitleHighlight: "Veloce, gratuito e privato",
     heroSubtitle:
       "Converti PDF in Word, Excel, PowerPoint, JPG o PNG; unisci, dividi, comprimi, modifica, firma, proteggi ed esegui OCR direttamente nel browser.",
-    trust1Label: "44 strumenti",
+    trust1Label: "46 strumenti",
     trust1Sub: "Flussi 100% funzionanti",
     trust2Label: "RAM locale",
     trust2Sub: "I file non lasciano il browser",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "I più richiesti",
     popularTitle: "Strumenti PDF popolari",
     jumpAllTools: "Vai a tutti i {count} strumenti",
-    allToolsTitle: "Tutti i 44 strumenti PDF gratuiti",
+    allToolsTitle: "Tutti i 46 strumenti PDF gratuiti",
     allToolsSubtitle: "Cerca per formato o attività o filtra per categoria.",
     searchToolsPlaceholder: "Cerca: PDF in Word, OCR, Unisci...",
     allTab: "Tutti ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "Contratti, documenti d'identità e bilanci restano sul tuo dispositivo.",
     why2Title: "Precisione reale di formato e peso",
     why2Desc: "Il controllo dimensione evita file gonfiati ed Excel esporta numeri autentici.",
-    why3Title: "44 utilità dedicate reali",
+    why3Title: "46 utilità dedicate reali",
     why3Desc: "Interfacce specifiche per moduli AcroForm, disegno e oscuramento permanente.",
     why4Title: "Crittografia e QPDF autorizzati",
     why4Desc: "Proteggi con password o sblocca PDF autorizzati localmente.",
@@ -136,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Vedi tutte le FAQ",
     faqs: [
       { question: "I miei PDF vengono caricati su server esterni?", answer: "Tutti gli strumenti principali lavorano localmente nella memoria del browser senza invio su server." },
-      { question: "PDF-Converter7 è gratis e senza filigrane?", answer: "Sì. Tutti i 44 strumenti sono utilizzabili gratis senza filigrane." },
+      { question: "PDF-Converter7 è gratis e senza filigrane?", answer: "Sì. Tutti i 46 strumenti funzionano gratis e senza limiti in locale (fino a 25 MB/file, 50 attività IA/giorno) senza filigrane." },
       { question: "Come mantiene modificabili i titoli PDF in Word?", answer: "Il motore analizza coordinate X/Y e dimensioni dei font creando file .docx OpenXML reali." },
       { question: "Posso convertire PDF scansionati?", answer: "Sì, usa prima OCR PDF per riconoscere il testo selezionabile." },
       { question: "Sblocca PDF rimuove password dimenticate?", answer: "No, occorre confermare l'autorizzazione legale e inserire la password valida." },
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "Leggi Privacy Policy",
     dataDeletionInfo: "Cancellazione dati",
     planCardTitle: "Piano Gratis vs Anteprima Pro",
-    planBullet1: "Piano Gratis: 44 strumenti, fino a 25 MB/file, 5 elaborazioni locali al giorno",
+    planBullet1: "Piano Gratis: Strumenti locali illimitati (46), fino a 25 MB/file, 50 attività Server/IA/giorno",
     planBullet2: "Account opzionale: gestisci preferenze e anteprima Pro",
     planBullet3: "Zero filigrane su tutti i file",
     comparePlans: "Confronta piani",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "Strumenti PDF correlati",
     relatedSubtitle: "Continua il flusso o esplora",
     allToolsCount: "Tutti i {count} strumenti",
+    partialToolNotice: "La documentazione dettagliata di questo strumento specializzato è attualmente in inglese.",
   },
   tools: {
     "pdf-to-word": {

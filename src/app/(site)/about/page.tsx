@@ -7,7 +7,7 @@ import { TOOLS } from "@/lib/tools";
 export const metadata: Metadata = buildPageMetadata({
   title: "About Us — Private Browser PDF Tools",
   description:
-    "Learn how PDF-Converter7 runs 46+ fast, private PDF conversion, compression, OCR, signing, and editing tools inside your browser without uploads.",
+    `Learn how PDF-Converter7 runs ${TOOLS.length} fast, private PDF conversion, compression, OCR, signing, and editing tools inside your browser without uploads.`,
   path: "/about",
 });
 

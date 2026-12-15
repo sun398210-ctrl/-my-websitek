@@ -12,6 +12,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { useI18n } from "@/i18n/I18nProvider";
 import {
   useTranslatedTool,
   useTranslatedToolLabel,
@@ -65,6 +66,7 @@ export function ToolLandingBody({
   relatedTools: ToolDefinition[];
   relatedPosts: SerializedRelatedPost[];
 }) {
+  const { locale } = useI18n();
   const translated = useTranslatedTool(tool);
   const tPage = useTranslations("toolPage");
   const tCat = useTranslations("categories");
@@ -100,8 +102,79 @@ export function ToolLandingBody({
         </span>
       </nav>
 
+      {locale !== "en" && !translated.isTranslated && (
+        <div
+          role="note"
+          className="mb-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/90 dark:bg-slate-900/70 px-4 py-2.5 text-xs text-slate-600 dark:text-slate-300"
+        >
+          {tPage("partialToolNotice")}
+        </div>
+      )}
+
       {/* Interactive Tool Workspace (renders the page H1) */}
       <ToolWorkspace tool={tool} />
+
+      {/* Technical Specifications, Limits & Troubleshooting Summary */}
+      <section
+        aria-label={`${translated.name} technical specifications`}
+        className="mx-auto mt-10 max-w-4xl rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-2xs"
+      >
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 text-xs">
+          <div className="rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-3.5">
+            <div className="font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 text-[10px]">
+              Supported Formats
+            </div>
+            <div className="mt-1 font-semibold text-slate-900 dark:text-white">
+              {translated.acceptLabel}
+            </div>
+          </div>
+          <div className="rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-3.5">
+            <div className="font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 text-[10px]">
+              Output Format
+            </div>
+            <div className="mt-1 font-semibold text-slate-900 dark:text-white">
+              {tool.toLabel} {tool.multiple ? "· Multi-file batch" : "· Single document"}
+            </div>
+          </div>
+          <div className="rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-3.5">
+            <div className="font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 text-[10px]">
+              File Size &amp; Quotas
+            </div>
+            <div className="mt-1 font-semibold text-slate-900 dark:text-white">
+              25 MB Free · 150 MB Pro
+            </div>
+          </div>
+          <div className="rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-3.5">
+            <div className="font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 text-[10px]">
+              Processing Architecture
+            </div>
+            <div className="mt-1 font-semibold text-slate-900 dark:text-white">
+              {tool.processingMode === "hybrid-ai"
+                ? "Local RAM + Optional AI"
+                : "100% Browser RAM (No Upload)"}
+            </div>
+          </div>
+        </div>
+        <p className="mt-4 text-xs text-slate-600 dark:text-slate-400 leading-relaxed flex flex-wrap items-center justify-between gap-2">
+          <span>
+            <strong>Technical limitations:</strong> Encrypted PDFs require valid authorized decryption via{" "}
+            <Link href="/unlock-pdf" className="text-blue-600 dark:text-blue-400 hover:underline font-semibold">
+              Unlock PDF
+            </Link>{" "}
+            first; image-only scans need{" "}
+            <Link href="/ocr-pdf" className="text-blue-600 dark:text-blue-400 hover:underline font-semibold">
+              OCR PDF
+            </Link>{" "}
+            to extract editable text.
+          </span>
+          <Link
+            href="/faq#troubleshooting"
+            className="font-semibold text-blue-600 dark:text-blue-400 hover:underline shrink-0"
+          >
+            Troubleshooting Guide →
+          </Link>
+        </p>
+      </section>
 
       {/* How It Works */}
       <section className="mx-auto mt-16 max-w-4xl">

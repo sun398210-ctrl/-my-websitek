@@ -36,6 +36,7 @@ export const msMessages: AppMessages = {
     htmlSitemap: "Peta Laman HTML",
     userDashboard: "Papan Pemuka Pengguna",
     adminConsole: "Konsol Admin",
+    translationScopeNote: "Antara muka, laman utama & 8 alat teratas diterjemahkan; alat khusus lain dalam bahasa Inggeris.",
   },
   categories: {
     conversion: "Penukaran PDF",
@@ -74,12 +75,12 @@ export const msMessages: AppMessages = {
     samplesSubtitle: "Tiada fail di tangan? Pilih mana-mana sampel di bawah untuk dimuatkan ke alat sebenar.",
   },
   home: {
-    heroPill: "44 Alat PDF Berfungsi · Pelaksanaan Pelayar Peribadi · Sifar Tera Air",
+    heroPill: "46 Alat PDF Berfungsi · Pelaksanaan Pelayar Peribadi · Sifar Tera Air",
     heroTitleLead: "Setiap Alat PDF Yang Anda Perlukan—",
     heroTitleHighlight: "Pantas, Percuma & Peribadi",
     heroSubtitle:
       "Tukar PDF kepada Word, Excel, PowerPoint, JPG atau PNG; gabung, pisah, mampat, sunting, tandatangan, sunting sulit, lindungi dan jalankan OCR terus dalam tab pelayar anda.",
-    trust1Label: "44 Alat",
+    trust1Label: "46 Alat",
     trust1Sub: "Aliran kerja berfungsi 100%",
     trust2Label: "RAM Setempat",
     trust2Sub: "Fail teras kekal dalam pelayar",
@@ -90,7 +91,7 @@ export const msMessages: AppMessages = {
     popularEyebrow: "Aliran Kerja Paling Diminta",
     popularTitle: "Alat PDF Popular",
     jumpAllTools: "Pergi ke Semua {count} Alat",
-    allToolsTitle: "Semua 44 Alat PDF Percuma",
+    allToolsTitle: "Semua 46 Alat PDF Percuma",
     allToolsSubtitle:
       "Cari mengikut format, aliran kerja atau tugas—atau tapis merentasi Penukaran, Susunan, Pengoptimuman, Penyuntingan, Keselamatan dan AI.",
     searchToolsPlaceholder: "Cari alat: PDF ke Word, OCR, Gabung, Mampat...",
@@ -126,7 +127,7 @@ export const msMessages: AppMessages = {
     why2Title: "Ketepatan Bait & Format Tulen",
     why2Desc:
       "Smart Size Guard menyemak saiz bait sebenar semasa pemampatan, dan pengekstrakan Excel menulis sel nombor tulen.",
-    why3Title: "44 Utiliti Khusus Sebenar",
+    why3Title: "46 Utiliti Khusus Sebenar",
     why3Desc:
       "Antara muka khusus untuk pengisian borang AcroForm, lakaran kecil halaman, lukisan kanvas dan penutupan data kekal.",
     why4Title: "Penyulitan Sah & QPDF",
@@ -155,7 +156,7 @@ export const msMessages: AppMessages = {
       {
         question: "Adakah PDF-Converter7 percuma sepenuhnya tanpa tera air?",
         answer:
-          "Ya. Kesemua 44 alat tersedia di pelan Percuma (5 penukaran/hari setempat, sehingga 25 MB setiap fail) tanpa tera air paksa dan muat turun terus.",
+          "Ya. Kesemua 46 alat tersedia di pelan Percuma (pemprosesan setempat tanpa had sehingga 25 MB/fail, 50 tugasan pelayan/AI sehari) tanpa tera air paksa dan muat turun terus.",
       },
       {
         question: "Bagaimanakah PDF ke Word mengekalkan tajuk dan jarak yang boleh disunting?",
@@ -185,7 +186,7 @@ export const msMessages: AppMessages = {
     readPrivacyPolicy: "Baca Dasar Privasi",
     dataDeletionInfo: "Maklumat Pemadaman & Pengekalan Data",
     planCardTitle: "Pelan Percuma vs Ruang Kerja Pro",
-    planBullet1: "Pelan Percuma: Semua 44 alat, sehingga 25 MB/fail, 5 penukaran setempat sehari",
+    planBullet1: "Pelan Percuma: Alat setempat tanpa had (46), sehingga 25 MB/fail, 50 tugasan Pelayan/AI/hari",
     planBullet2: "Akaun Pilihan: Urus keutamaan, had harian & Pratonton Pro",
     planBullet3: "Sifar Iklan Dalam Hasil & Sifar Tera Air PDF",
     comparePlans: "Bandingkan Pelan",
@@ -251,6 +252,7 @@ export const msMessages: AppMessages = {
     relatedTitle: "Alat PDF Berkaitan",
     relatedSubtitle: "Teruskan aliran kerja anda atau teroka",
     allToolsCount: "Semua {count} Alat",
+    partialToolNotice: "Dokumentasi terperinci untuk alat khusus ini kini dipaparkan dalam bahasa Inggeris.",
   },
   tools: {
     "pdf-to-word": {

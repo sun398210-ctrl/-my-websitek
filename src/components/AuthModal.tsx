@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { CheckCircle2, Lock, Sparkles, X } from "lucide-react";
 import { useApp } from "@/contexts/AppContext";
+import { TOOLS } from "@/lib/tools";
 
 export function AuthModal() {
   const {
@@ -199,7 +200,7 @@ export function AuthModal() {
 
           <p className="text-[11px] text-slate-500 dark:text-slate-400 text-center flex items-center justify-center gap-1">
             <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-            All 44 core PDF tools remain accessible without an account.{" "}
+            All {TOOLS.length} PDF tools remain accessible without an account.{" "}
             <Link
               href="/pricing"
               onClick={() => setAuthModalOpen(false)}

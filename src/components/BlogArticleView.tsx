@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -16,6 +17,7 @@ import {
 import { BlogEngagementTracker } from "@/components/BlogEngagementTracker";
 import { BlogLanguageSwitcher } from "@/components/BlogLanguageSwitcher";
 import { AdSlot } from "@/components/AdSlot";
+import { ShareArticleButtons } from "@/components/ShareArticleButtons";
 import { isRtlLocale, type AppLocale } from "@/i18n/locales";
 import { countPostWords, type BlogPost } from "@/lib/blog";
 import { getBlogUiLabels } from "@/lib/blog-ui-labels";
@@ -26,7 +28,6 @@ import {
 import {
   buildBlogPostingSchema,
   buildBreadcrumbSchema,
-  buildFaqSchema,
 } from "@/lib/seo";
 import { POPULAR_TOOL_SLUGS, TOOLS } from "@/lib/tools";
 
@@ -73,14 +74,23 @@ export function BlogArticleView({
     { name: post.shortTitle || post.title, path: canonicalPath },
   ]);
 
-  const faqSchema =
-    post.faqs && post.faqs.length > 0 ? buildFaqSchema(post.faqs) : null;
-
   const relatedPosts = allPublishedPosts
     .filter((p) => p.slug !== post.slug)
     .slice(0, 3);
 
   const quickTools = TOOLS.filter((t) => POPULAR_TOOL_SLUGS.includes(t.slug));
+
+  const tocSections = post.sections.map((section, idx) => {
+    const ascii = section.heading
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "")
+      .slice(0, 48);
+    return {
+      id: ascii ? `sec-${idx + 1}-${ascii}` : `sec-${idx + 1}`,
+      heading: section.heading,
+    };
+  });
 
   return (
     <div lang={locale} dir={dir} className="min-h-screen bg-slate-50 dark:bg-slate-950">
@@ -94,12 +104,6 @@ export function BlogArticleView({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      {faqSchema && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-        />
-      )}
 
       <article className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
         {/* Breadcrumb Navigation */}
@@ -159,13 +163,14 @@ export function BlogArticleView({
           {/* Featured Cover Banner with Descriptive Alt */}
           {post.featuredImage && (
             <figure className="mt-6 overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <Image
                 src={post.featuredImage}
                 alt={post.featuredImageAlt || post.title}
-                loading="eager"
-                fetchPriority="high"
-                className="w-full max-h-72 object-cover"
+                width={1200}
+                height={630}
+                preload
+                sizes="(max-width: 896px) 100vw, 896px"
+                className="w-full h-auto max-h-72 object-cover"
               />
               <figcaption className="px-4 py-2 text-[11px] text-slate-500 dark:text-slate-400 bg-white/90 dark:bg-slate-900/90 border-t border-slate-100 dark:border-slate-800">
                 {post.featuredImageAlt}
@@ -219,10 +224,56 @@ export function BlogArticleView({
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
+
+          {/* Quick Share Bar */}
+          <div className="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800">
+            <ShareArticleButtons urlPath={canonicalPath} title={post.title} />
+          </div>
         </header>
 
         {/* Article Body */}
         <div className="mt-8 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-10 shadow-xs space-y-8">
+          {/* Table of Contents */}
+          {tocSections.length >= 2 && (
+            <nav
+              aria-label="Table of Contents"
+              className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-4 sm:p-5"
+            >
+              <div className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3 flex items-center gap-1.5">
+                <BookOpen className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" aria-hidden="true" />
+                {locale === "en" ? "In This Guide" : labels.blog}
+              </div>
+              <ol className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-xs sm:text-sm">
+                {tocSections.map((item, idx) => (
+                  <li key={item.id}>
+                    <a
+                      href={`#${item.id}`}
+                      className="inline-flex items-baseline gap-1.5 text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 hover:underline transition-colors"
+                    >
+                      <span className="font-bold text-blue-600 dark:text-blue-400 tabular-nums shrink-0">
+                        {idx + 1}.
+                      </span>
+                      <span className="line-clamp-1">{item.heading}</span>
+                    </a>
+                  </li>
+                ))}
+                {post.faqs && post.faqs.length > 0 && (
+                  <li>
+                    <a
+                      href="#article-faq"
+                      className="inline-flex items-baseline gap-1.5 text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 hover:underline transition-colors"
+                    >
+                      <span className="font-bold text-blue-600 dark:text-blue-400 tabular-nums shrink-0">
+                        {tocSections.length + 1}.
+                      </span>
+                      <span className="line-clamp-1">{labels.faqTitle}</span>
+                    </a>
+                  </li>
+                )}
+              </ol>
+            </nav>
+          )}
+
           {/* Introduction */}
           <div className="space-y-4 text-base leading-relaxed text-slate-700 dark:text-slate-300">
             {post.intro.map((para, i) => (
@@ -231,8 +282,10 @@ export function BlogArticleView({
           </div>
 
           {/* Body Sections */}
-          {post.sections.map((section) => (
-            <section key={section.heading} className="space-y-3 pt-2">
+          {post.sections.map((section, idx) => {
+            const sectionAnchorId = tocSections[idx]?.id ?? `sec-${idx + 1}`;
+            return (
+            <section key={section.heading} id={sectionAnchorId} className="scroll-mt-24 space-y-3 pt-2">
               <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white flex items-center gap-2.5">
                 <span className="h-6 w-1.5 rounded-full bg-gradient-to-b from-blue-600 to-indigo-600 shrink-0" />
                 {section.heading}
@@ -281,11 +334,12 @@ export function BlogArticleView({
                 </div>
               )}
             </section>
-          ))}
+            );
+          })}
 
           {/* Article FAQ Section */}
           {post.faqs && post.faqs.length > 0 && (
-            <section className="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-4">
+            <section id="article-faq" className="scroll-mt-24 pt-4 border-t border-slate-100 dark:border-slate-800 space-y-4">
               <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
                 {labels.faqTitle}
               </h2>

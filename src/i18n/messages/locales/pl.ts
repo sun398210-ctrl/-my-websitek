@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "Mapa strony HTML",
     userDashboard: "Panel użytkownika",
     adminConsole: "Konsola Admina",
+    translationScopeNote: "Interfejs, strona główna i 8 głównych narzędzi są przetłumaczone; pozostałe są po angielsku.",
   },
   categories: {
     conversion: "Konwersja PDF",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "Nie masz pliku pod ręką? Kliknij przykład poniżej.",
   },
   home: {
-    heroPill: "44 sprawne narzędzia PDF · Prywatność w przeglądarce · Bez znaków wodnych",
+    heroPill: "46 sprawne narzędzia PDF · Prywatność w przeglądarce · Bez znaków wodnych",
     heroTitleLead: "Każde narzędzie PDF, którego potrzebujesz—",
     heroTitleHighlight: "Szybkie, darmowe i prywatne",
     heroSubtitle:
       "Konwertuj PDF na Word, Excel, PowerPoint, JPG lub PNG; łącz, dziel, kompresuj, edytuj, podpisuj, chroń i uruchamiaj OCR bezpośrednio w przeglądarce.",
-    trust1Label: "44 narzędzia",
+    trust1Label: "46 narzędzia",
     trust1Sub: "100% działające funkcje",
     trust2Label: "Lokalny RAM",
     trust2Sub: "Pliki nie opuszczają urządzenia",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "Najczęściej używane",
     popularTitle: "Popularne narzędzia PDF",
     jumpAllTools: "Przejdź do wszystkich {count} narzędzi",
-    allToolsTitle: "Wszystkie 44 darmowe narzędzia PDF",
+    allToolsTitle: "Wszystkie 46 darmowe narzędzia PDF",
     allToolsSubtitle: "Szukaj według formatu lub zadania albo filtruj w 6 kategoriach.",
     searchToolsPlaceholder: "Szukaj: PDF na Word, OCR, Łączenie, Kompresja...",
     allTab: "Wszystkie ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "Umowy, dokumenty tożsamości i wyciągi pozostają na Twoim urządzeniu.",
     why2Title: "Uczciwa kontrola rozmiaru i liczb",
     why2Desc: "Strażnik rozmiaru zapobiega powiększaniu plików, a Excel zapisuje prawdziwe liczby.",
-    why3Title: "44 wyspecjalizowane narzędzia",
+    why3Title: "46 wyspecjalizowane narzędzia",
     why3Desc: "Dedykowane tryby do formularzy AcroForm, rysowania i trwałej redakcji.",
     why4Title: "Szyfrowanie i QPDF",
     why4Desc: "Chroń hasłem lub lokalnie odblokuj autoryzowane pliki PDF.",
@@ -136,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Zobacz wszystkie FAQ",
     faqs: [
       { question: "Czy moje pliki PDF trafiają na obce serwery?", answer: "Wszystkie kluczowe narzędzia działają lokalnie w pamięci RAM przeglądarki bez wysyłania plików." },
-      { question: "Czy serwis jest darmowy i bez znaków wodnych?", answer: "Tak. Wszystkie 44 narzędzia działają bez znaków wodnych (5 darmowych zadań dziennie do 25 MB)." },
+      { question: "Czy serwis jest darmowy i bez znaków wodnych?", answer: "Tak. Wszystkie 46 narzędzia działają bez znaków wodnych (nielimitowane przetwarzanie lokalne do 25 MB/plik, 50 zadań serwera/AI dziennie)." },
       { question: "Czy PDF do Word zachowuje nagłówki?", answer: "Tak, analizujemy współrzędne X/Y tworząc prawdziwe dokumenty OpenXML .docx." },
       { question: "Czy obsłuży skanowane dokumenty?", answer: "Tak, użyj najpierw OCR PDF, aby rozpoznać warstwę tekstową." },
       { question: "Czy Odblokuj PDF usuwa zapomniane hasło?", answer: "Nie. Wymagane jest potwierdzenie uprawnień oraz podanie poprawnego hasła." },
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "Polityka prywatności",
     dataDeletionInfo: "Usuwanie danych",
     planCardTitle: "Plan Darmowy vs Podgląd Pro",
-    planBullet1: "Darmowy: 44 narzędzia, do 25 MB/plik, 5 lokalnych zadań dziennie",
+    planBullet1: "Darmowy: Nielimitowane narzędzia lokalne (46), do 25 MB/plik, 50 zadań Serwer/AI dziennie",
     planBullet2: "Opcjonalne konto: zapis ustawień i podgląd Pro",
     planBullet3: "Zero znaków wodnych",
     comparePlans: "Porównaj plany",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "Powiązane narzędzia PDF",
     relatedSubtitle: "Kontynuuj pracę lub przejrzyj",
     allToolsCount: "Wszystkie {count} narzędzi",
+    partialToolNotice: "Szczegółowa dokumentacja tego specjalistycznego narzędzia jest obecnie wyświetlana po angielsku.",
   },
   tools: {
     "pdf-to-word": {

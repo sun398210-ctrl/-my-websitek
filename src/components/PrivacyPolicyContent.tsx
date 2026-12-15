@@ -14,11 +14,13 @@ export function PrivacyPolicyContent() {
               Privacy-First Summary (Honest &amp; Verifiable)
             </h2>
             <p className="mt-1.5 text-sm text-slate-700 dark:text-slate-300">
-              All 36+ core local PDF tools on <strong>PDF-Converter7</strong> (conversion,
+              All 42 local PDF tools on <strong>PDF-Converter7</strong> (conversion,
               organization, compression, editing, form filling, password encryption/decryption,
-              digital signing, irreversible raster redaction, and offline OCR/BM25 analysis)
-              execute strictly inside your web browser&apos;s local RAM. Those document files
-              are never transmitted to or archived on PDF-Converter7 servers.
+              digital signing, irreversible raster redaction, and offline OCR/table/metadata
+              analysis) execute strictly inside your web browser&apos;s local RAM, while our 4
+              hybrid AI tools default to local offline processing with optional cloud AI over HTTPS
+              only when chosen—46 tools total. Local files are never transmitted to or archived on
+              PDF-Converter7 servers.
             </p>
           </div>
         </div>

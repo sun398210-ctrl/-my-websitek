@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "HTML साइटमैप",
     userDashboard: "यूज़र डैशबोर्ड",
     adminConsole: "एडमिन कंसोल",
+    translationScopeNote: "इंटरफ़ेस, होमपेज और शीर्ष 8 टूल्स अनुवादित हैं; अन्य विशेष टूल्स अंग्रेज़ी में हैं।",
   },
   categories: {
     conversion: "PDF रूपांतरण",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "पास में फ़ाइल नहीं है? लाइव टूल में खोलने के लिए नीचे कोई सैंपल चुनें।",
   },
   home: {
-    heroPill: "44 कार्यशील PDF टूल्स · ब्राउज़र में गोपनीय प्रोसेसिंग · बिना वॉटरमार्क",
+    heroPill: "46 कार्यशील PDF टूल्स · ब्राउज़र में गोपनीय प्रोसेसिंग · बिना वॉटरमार्क",
     heroTitleLead: "हर ज़रूरी PDF टूल एक जगह—",
     heroTitleHighlight: "तेज़, मुफ़्त और सुरक्षित",
     heroSubtitle:
       "PDF को Word, Excel, PowerPoint, JPG या PNG में बदलें; ब्राउज़र टैब के अंदर ही मर्ज, स्प्लिट, कंप्रेस, एडिट, साइन, प्रोटेक्ट और OCR करें।",
-    trust1Label: "44 टूल्स",
+    trust1Label: "46 टूल्स",
     trust1Sub: "100% वास्तविक कार्यक्षमता",
     trust2Label: "लोकल RAM",
     trust2Sub: "फ़ाइलें डिवाइस से बाहर नहीं जातीं",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "सबसे ज़्यादा उपयोग किए जाने वाले",
     popularTitle: "लोकप्रिय PDF टूल्स",
     jumpAllTools: "सभी {count} टूल्स देखें",
-    allToolsTitle: "सभी 44 मुफ़्त PDF टूल्स",
+    allToolsTitle: "सभी 46 मुफ़्त PDF टूल्स",
     allToolsSubtitle: "फ़ॉर्मेट या कार्य के अनुसार खोजें, या 6 श्रेणियों में फ़िल्टर करें।",
     searchToolsPlaceholder: "खोजें: PDF से Word, OCR, मर्ज, कंप्रेस...",
     allTab: "सभी ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "लोकल टूल्स में अनुबंध, पहचान पत्र और बैंक स्टेटमेंट आपके डिवाइस पर ही रहते हैं।",
     why2Title: "सटीक साइज और फ़ॉर्मेट",
     why2Desc: "स्मार्ट साइज गार्ड फ़ाइल को बड़ा नहीं होने देता और Excel में वास्तविक संख्याएँ लिखता है।",
-    why3Title: "44 विशिष्ट टूल्स",
+    why3Title: "46 विशिष्ट टूल्स",
     why3Desc: "AcroForm फ़ॉर्म भरने, ड्रॉइंग और स्थायी रिडैक्शन के लिए समर्पित इंटरफ़ेस।",
     why4Title: "अधिकृत एन्क्रिप्शन और QPDF",
     why4Desc: "पासवर्ड सुरक्षा जोड़ें या वैध पासवर्ड से अधिकृत PDF को लोकल अनलॉक करें।",
@@ -136,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "सभी प्रश्न देखें",
     faqs: [
       { question: "क्या मेरी PDF फ़ाइलें बाहरी सर्वर पर भेजी जाती हैं?", answer: "सभी मुख्य टूल्स आपके ब्राउज़र की लोकल मेमोरी में चलते हैं और सर्वर पर अपलोड नहीं होते।" },
-      { question: "क्या PDF-Converter7 पूरी तरह मुफ़्त और बिना वॉटरमार्क है?", answer: "हाँ, सभी 44 टूल्स बिना किसी वॉटरमार्क के उपलब्ध हैं (रोज़ाना 5 मुफ़्त लोकल कार्य, 25 MB तक)।" },
+      { question: "क्या PDF-Converter7 पूरी तरह मुफ़्त और बिना वॉटरमार्क है?", answer: "हाँ, सभी 46 टूल्स बिना किसी वॉटरमार्क के उपलब्ध हैं (असीमित लोकल प्रोसेसिंग 25 MB/फ़ाइल तक, रोज़ाना 50 सर्वर/AI कार्य)।" },
       { question: "PDF से Word में हेडिंग और लिस्ट कैसे सुरक्षित रहती हैं?", answer: "हमारा इंजन X/Y स्थिति और फ़ॉन्ट आकार पढ़कर असली .docx फ़ाइल बनाता है।" },
       { question: "क्या स्कैन किए गए PDF से टेक्स्ट निकल सकता है?", answer: "हाँ, पहले OCR PDF चलाकर टेक्स्ट पहचानें फिर Word या Excel में बदलें।" },
       { question: "क्या Unlock PDF बिना पासवर्ड जाने फ़ाइल खोल सकता है?", answer: "नहीं। आपको कानूनी अनुमति की पुष्टि और सही पासवर्ड दर्ज करना आवश्यक है।" },
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "गोपनीयता नीति पढ़ें",
     dataDeletionInfo: "डेटा हटाने की जानकारी",
     planCardTitle: "मुफ़्त प्लान बनाम Pro प्रीव्यू",
-    planBullet1: "मुफ़्त: सभी 44 टूल्स, 25 MB/फ़ाइल तक, रोज़ाना 5 लोकल कार्य",
+    planBullet1: "मुफ़्त: सभी 46 असीमित लोकल टूल्स, 25 MB/फ़ाइल तक, रोज़ाना 50 सर्वर/AI कार्य",
     planBullet2: "वैकल्पिक खाता: प्राथमिकताएँ सहेजें और Pro प्रीव्यू आज़माएँ",
     planBullet3: "डाउनलोड में शून्य वॉटरमार्क",
     comparePlans: "प्लान तुलना करें",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "संबंधित PDF टूल्स",
     relatedSubtitle: "अपना कार्य आगे बढ़ाएँ या देखें",
     allToolsCount: "सभी {count} टूल्स",
+    partialToolNotice: "इस विशेष टूल की विस्तृत जानकारी फ़िलहाल अंग्रेज़ी में दिखाई जा रही है।",
   },
   tools: {
     "pdf-to-word": {

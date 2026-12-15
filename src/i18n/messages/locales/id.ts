@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "Peta Situs HTML",
     userDashboard: "Dasbor Pengguna",
     adminConsole: "Konsol Admin",
+    translationScopeNote: "Antarmuka, beranda & 8 alat utama diterjemahkan; alat lanjutan lainnya tersedia dalam bahasa Inggris.",
   },
   categories: {
     conversion: "Konversi PDF",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "Belum punya file? Pilih salah satu contoh di bawah untuk langsung dicoba.",
   },
   home: {
-    heroPill: "44 Alat PDF Aktif · Proses Lokal di Browser · Tanpa Tanda Air",
+    heroPill: "46 Alat PDF Aktif · Proses Lokal di Browser · Tanpa Tanda Air",
     heroTitleLead: "Semua Alat PDF yang Anda Butuhkan—",
     heroTitleHighlight: "Cepat, Gratis & Pribadi",
     heroSubtitle:
       "Ubah PDF ke Word, Excel, PowerPoint, JPG, atau PNG; gabungkan, pisahkan, kompres, edit, tanda tangani, lindungi, dan jalankan OCR langsung di tab browser.",
-    trust1Label: "44 Alat",
+    trust1Label: "46 Alat",
     trust1Sub: "100% alur kerja berfungsi",
     trust2Label: "RAM Lokal",
     trust2Sub: "File tidak keluar dari browser",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "Paling Sering Digunakan",
     popularTitle: "Alat PDF Populer",
     jumpAllTools: "Lihat Semua {count} Alat",
-    allToolsTitle: "Semua 44 Alat PDF Gratis",
+    allToolsTitle: "Semua 46 Alat PDF Gratis",
     allToolsSubtitle: "Cari berdasarkan format atau tugas, atau filter dari 6 kategori.",
     searchToolsPlaceholder: "Cari alat: PDF ke Word, OCR, Gabung, Kompres...",
     allTab: "Semua ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "Kontrak, KTP, dan laporan keuangan tetap di perangkat Anda untuk alat lokal.",
     why2Title: "Akurasi Ukuran & Format Nyata",
     why2Desc: "Penjaga ukuran mencegah PDF membengkak dan Excel menyimpan angka siap rumus.",
-    why3Title: "44 Utilitas Khusus Nyata",
+    why3Title: "46 Utilitas Khusus Nyata",
     why3Desc: "Antarmuka khusus untuk mengisi formulir AcroForm, menggambar, dan redaksi permanen.",
     why4Title: "Enkripsi Sah & QPDF",
     why4Desc: "Lindungi PDF dengan kata sandi atau buka kunci file resmi secara lokal.",
@@ -136,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Lihat Semua FAQ",
     faqs: [
       { question: "Apakah file PDF saya diunggah ke server luar?", answer: "Semua alat inti berjalan lokal di memori browser tanpa mengirim file Anda ke server." },
-      { question: "Apakah PDF-Converter7 gratis tanpa tanda air?", answer: "Ya. Semua 44 alat bebas tanda air (gratis 5 tugas lokal/hari hingga 25 MB)." },
+      { question: "Apakah PDF-Converter7 gratis tanpa tanda air?", answer: "Ya. Semua 46 alat bebas tanda air (pemrosesan lokal tanpa batas hingga 25 MB/file, 50 tugas server/AI harian)." },
       { question: "Bagaimana PDF ke Word menjaga judul tetap bisa diedit?", answer: "Mesin membaca koordinat X/Y serta ukuran font untuk membuat file .docx OpenXML asli." },
       { question: "Bisakah mengolah PDF hasil scan?", answer: "Ya, jalankan dulu OCR PDF untuk mengenali teks sebelum konversi." },
       { question: "Apakah Buka Kunci PDF membobol kata sandi yang lupa?", answer: "Tidak. Anda wajib menyatakan izin sah dan memasukkan kata sandi yang valid." },
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "Baca Kebijakan Privasi",
     dataDeletionInfo: "Info Penghapusan Data",
     planCardTitle: "Paket Gratis vs Pratinjau Pro",
-    planBullet1: "Gratis: 44 alat, maks 25 MB/file, 5 konversi lokal harian",
+    planBullet1: "Gratis: Alat browser lokal tanpa batas (46), maks 25 MB/file, 50 tugas Server/AI/hari",
     planBullet2: "Akun opsional: simpan preferensi & coba Pratinjau Pro",
     planBullet3: "Bebas tanda air di setiap unduhan",
     comparePlans: "Bandingkan Paket",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "Alat PDF Terkait",
     relatedSubtitle: "Lanjutkan alur kerja atau telusuri",
     allToolsCount: "Semua {count} Alat",
+    partialToolNotice: "Dokumentasi lengkap untuk alat khusus ini saat ini ditampilkan dalam bahasa Inggris.",
   },
   tools: {
     "pdf-to-word": {

@@ -2,11 +2,11 @@
 
 import React, { useEffect, useState } from "react";
 import { CheckSquare, Loader2 } from "lucide-react";
+import type { PdfOverlayAnnotation } from "@/lib/pdf-engine/edit-bake";
 import {
   inspectPdfFormFields,
   type DetectedFormField,
-  type PdfOverlayAnnotation,
-} from "@/lib/pdf-engine";
+} from "@/lib/pdf-engine/forms-pdf";
 import { InteractivePdfCanvasWorkspace } from "./InteractivePdfCanvasWorkspace";
 
 interface PdfFormFillerWorkspaceProps {

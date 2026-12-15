@@ -192,4 +192,39 @@ describe("Duplicate Route Cleanup & Clean XML Sitemap", () => {
     expect(urls.some((u) => /\/(privacy|terms|en\/blog)$/.test(u))).toBe(false);
     expect(urls.some((u) => /\/[a-z]{2}\/blog$/.test(u))).toBe(false);
   });
+
+  it("enforces exact 46 tool count across English messages, default store quota (50), and FAQ-only FAQPage schema", () => {
+    const srcRoot = path.resolve(process.cwd(), "src");
+
+    // 1. Default AI limit is 50 (no stale 5 limit)
+    const storeSrc = fs.readFileSync(path.join(srcRoot, "lib/db/store.ts"), "utf8");
+    expect(storeSrc).toMatch(/freeDailyLimit:\s*50\b/);
+
+    // 2. English i18n messages never quote stale "44" or "46+" tool counts
+    const enMsgSrc = fs.readFileSync(path.join(srcRoot, "i18n/messages/en.ts"), "utf8");
+    expect(enMsgSrc).not.toMatch(/\b44\s+(PDF|tools|workspac|browser)/i);
+    expect(enMsgSrc).not.toContain("46+");
+    expect(enMsgSrc).toContain("46");
+
+    // 3. FAQPage JSON-LD strictly kept ONLY on /faq (removed from homepage, tools, blogs)
+    const faqPageSrc = fs.readFileSync(path.join(srcRoot, "app/(site)/faq/page.tsx"), "utf8");
+    expect(faqPageSrc).toContain("buildFaqSchema");
+
+    for (const rel of [
+      "app/(site)/page.tsx",
+      "components/ToolLandingPage.tsx",
+      "components/BlogArticleView.tsx",
+    ]) {
+      const content = fs.readFileSync(path.join(srcRoot, rel), "utf8");
+      expect(content, `Unexpected buildFaqSchema in ${rel}`).not.toContain("buildFaqSchema");
+    }
+
+    // 4. Admin posts API uses valid /og-image.png fallback and enforces duplicate check
+    const adminPostsApi = fs.readFileSync(
+      path.join(srcRoot, "app/api/admin/posts/route.ts"),
+      "utf8"
+    );
+    expect(adminPostsApi).not.toContain("/og-default.png");
+    expect(adminPostsApi).toContain("Duplicate content blocked");
+  });
 });

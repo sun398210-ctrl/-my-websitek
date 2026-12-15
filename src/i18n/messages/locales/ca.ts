@@ -36,6 +36,7 @@ export const caMessages: AppMessages = {
     htmlSitemap: "Mapa web HTML",
     userDashboard: "Tauler d'usuari",
     adminConsole: "Consola d'administració",
+    translationScopeNote: "La interfície, l'inici i les 8 eines principals estan traduïdes; la resta són en anglès.",
   },
   categories: {
     conversion: "Conversió de PDF",
@@ -74,12 +75,12 @@ export const caMessages: AppMessages = {
     samplesSubtitle: "No tens cap fitxer a mà? Tria qualsevol exemple següent per carregar-lo en una eina real.",
   },
   home: {
-    heroPill: "44 eines PDF funcionals · Execució privada al navegador · Zero marques d'aigua",
+    heroPill: "46 eines PDF funcionals · Execució privada al navegador · Zero marques d'aigua",
     heroTitleLead: "Totes les eines PDF que necessites—",
     heroTitleHighlight: "Ràpid, Gratuït i Privat",
     heroSubtitle:
       "Converteix PDF a Word, Excel, PowerPoint, JPG o PNG; uneix, divideix, comprimeix, edita, signa, redacta informació sensible, protegeix i aplica OCR localment a la pestanya del navegador.",
-    trust1Label: "44 eines",
+    trust1Label: "46 eines",
     trust1Sub: "Fluxos 100% funcionals",
     trust2Label: "RAM local",
     trust2Sub: "Els fitxers no surten del navegador",
@@ -90,7 +91,7 @@ export const caMessages: AppMessages = {
     popularEyebrow: "Fluxos més sol·licitats",
     popularTitle: "Eines PDF populars",
     jumpAllTools: "Ves a totes les {count} eines",
-    allToolsTitle: "Totes les 44 eines PDF gratuïtes",
+    allToolsTitle: "Totes les 46 eines PDF gratuïtes",
     allToolsSubtitle:
       "Cerca per format, tasca o flux—o filtra per Conversió, Organització, Optimització, Edició, Seguretat i IA.",
     searchToolsPlaceholder: "Cerca eines: PDF a Word, OCR, Unir, Comprimir...",
@@ -126,7 +127,7 @@ export const caMessages: AppMessages = {
     why2Title: "Precisió real de bytes i format",
     why2Desc:
       "Smart Size Guard verifica la mida en bytes en comprimir, i l'extracció d'Excel escriu cel·les numèriques autèntiques en comptes de text pla.",
-    why3Title: "44 utilitats especialitzades genuïnes",
+    why3Title: "46 utilitats especialitzades genuïnes",
     why3Desc:
       "Interfícies dedicades per emplenar formularis AcroForm, miniatures de pàgina, dibuix en llenç i redacció ràster irreversible.",
     why4Title: "Xifratge autoritzat i QPDF",
@@ -155,7 +156,7 @@ export const caMessages: AppMessages = {
       {
         question: "És PDF-Converter7 totalment gratuït i sense marques d'aigua?",
         answer:
-          "Sí. Totes 44 eines estan disponibles al nivell Gratuït (5 conversions/dia locals, fins a 25 MB per fitxer) sense marques d'aigua forçades i amb descàrrega directa.",
+          "Sí. Totes 46 eines estan disponibles al nivell Gratuït (processament local il·limitat fins a 25 MB/fitxer, 50 tasques de servidor/IA al dia) sense marques d'aigua forçades i amb descàrrega directa.",
       },
       {
         question: "Com manté PDF a Word els encapçalaments i els espais editables?",
@@ -185,7 +186,7 @@ export const caMessages: AppMessages = {
     readPrivacyPolicy: "Llegeix la Política de privadesa",
     dataDeletionInfo: "Informació de supressió i retenció",
     planCardTitle: "Pla Gratuït vs Espai Pro",
-    planBullet1: "Pla Gratuït: Totes les 44 eines, fins a 25 MB/fitxer, 5 conversions locals al dia",
+    planBullet1: "Pla Gratuït: Eines locals il·limitades (46), fins a 25 MB/fitxer, 50 tasques servidor/IA/dia",
     planBullet2: "Compte opcional: Gestiona preferències, pla diari i previsualització Pro",
     planBullet3: "Zero anuncis als resultats i zero marques d'aigua PDF",
     comparePlans: "Compara plans",
@@ -251,6 +252,7 @@ export const caMessages: AppMessages = {
     relatedTitle: "Eines PDF relacionades",
     relatedSubtitle: "Continua el flux de treball o explora",
     allToolsCount: "Totes les {count} eines",
+    partialToolNotice: "La documentació detallada d'aquesta eina especialitzada es mostra actualment en anglès.",
   },
   tools: {
     "pdf-to-word": {

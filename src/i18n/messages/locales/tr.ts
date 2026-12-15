@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "HTML Site Haritası",
     userDashboard: "Kullanıcı Paneli",
     adminConsole: "Yönetim Konsolu",
+    translationScopeNote: "Arayüz, ana sayfa ve ilk 8 araç çevrildi; diğer uzman araçlar şimdilik İngilizce.",
   },
   categories: {
     conversion: "PDF Dönüştürme",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "Elinizde dosya yoksa aşağıdaki bir örneği canlı araçta açın.",
   },
   home: {
-    heroPill: "44 Çalışan PDF Aracı · Tarayıcıda Yerel Çalışma · Filigran Yok",
+    heroPill: "46 Çalışan PDF Aracı · Tarayıcıda Yerel Çalışma · Filigran Yok",
     heroTitleLead: "İhtiyacınız Olan Her PDF Aracı—",
     heroTitleHighlight: "Hızlı, Ücretsiz & Gizli",
     heroSubtitle:
       "PDF'i Word, Excel, PowerPoint, JPG veya PNG'ye dönüştürün; birleştirin, bölün, sıkıştırın, düzenleyin, imzalayın, şifreleyin ve yerel OCR çalıştırın.",
-    trust1Label: "44 Araç",
+    trust1Label: "46 Araç",
     trust1Sub: "%100 işlevsel akışlar",
     trust2Label: "Yerel RAM",
     trust2Sub: "Dosyalar cihazdan çıkmaz",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "En Çok Kullanılanlar",
     popularTitle: "Popüler PDF Araçları",
     jumpAllTools: "Tüm {count} Araca Git",
-    allToolsTitle: "Tüm 44 Ücretsiz PDF Aracı",
+    allToolsTitle: "Tüm 46 Ücretsiz PDF Aracı",
     allToolsSubtitle: "Format veya işleme göre arayın ya da 6 kategoride filtreleyin.",
     searchToolsPlaceholder: "Ara: PDF'den Word'e, OCR, Birleştir...",
     allTab: "Tümü ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "Sözleşmeler, kimlikler ve ekstreler yerel araçlarda cihazınızda kalır.",
     why2Title: "Dürüst Boyut & Format Hassasiyeti",
     why2Desc: "Akıllı Boyut Koruması dosyayı büyütmez; Excel gerçek sayılar yazar.",
-    why3Title: "44 Uzmanlaşmış Araç",
+    why3Title: "46 Uzmanlaşmış Araç",
     why3Desc: "AcroForm doldurma, serbest çizim ve geri döndürülemez karartma stüdyosu.",
     why4Title: "Yetkili Şifreleme & QPDF",
     why4Desc: "Parola koruyun veya geçerli parolanızla yetkili PDF'lerin kilidini açın.",
@@ -136,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Tüm SSS'leri Görüntüle",
     faqs: [
       { question: "PDF dosyalarım sunucuya yükleniyor mu?", answer: "Tüm temel araçlar tarayıcı belleğinde yerel çalışır; dosyalar dışarı gönderilmez." },
-      { question: "PDF-Converter7 ücretsiz ve filigransız mı?", answer: "Evet. Tüm 44 araçta filigran yoktur (günde 5 yerel işlem, 25 MB'a kadar)." },
+      { question: "PDF-Converter7 ücretsiz ve filigransız mı?", answer: "Evet. Tüm 46 araçta filigran yoktur (dosya başına 25 MB'a kadar sınırsız yerel işlem, günde 50 sunucu/YZ görevi)." },
       { question: "PDF'den Word'e başlıklar düzenlenebilir kalır mı?", answer: "Evet, X/Y koordinatları ve yazı tipi boyutları analiz edilip gerçek .docx oluşturulur." },
       { question: "Taranmış PDF'ten metin alınabilir mi?", answer: "Evet, önce OCR PDF ile metni tanıyıp sonra Word veya Excel'e aktarabilirsiniz." },
       { question: "PDF Kilit Açma bilinmeyen şifreyi kırar mı?", answer: "Hayır. Yasal yetki onayı ve geçerli parola gereklidir." },
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "Gizlilik Politikası",
     dataDeletionInfo: "Veri Silme Bilgisi",
     planCardTitle: "Ücretsiz Plan vs Pro Önizleme",
-    planBullet1: "Ücretsiz: 44 araç, 25 MB/dosya, günde 5 yerel dönüşüm",
+    planBullet1: "Ücretsiz: Sınırsız yerel tarayıcı aracı (46), 25 MB/dosya, günde 50 Sunucu/YZ görevi",
     planBullet2: "İsteğe bağlı hesap: tercihleri kaydedin & Pro önizlemeyi deneyin",
     planBullet3: "Çıktılarda sıfır filigran",
     comparePlans: "Planları Karşılaştır",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "İlgili PDF Araçları",
     relatedSubtitle: "İş akışınıza devam edin veya göz atın:",
     allToolsCount: "Tüm {count} Araç",
+    partialToolNotice: "Bu uzman aracın ayrıntılı açıklaması şu anda İngilizce olarak gösterilmektedir.",
   },
   tools: {
     "pdf-to-word": {

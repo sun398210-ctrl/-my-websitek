@@ -13,7 +13,7 @@ import {
 import { useTranslations } from "next-intl";
 import { useApp } from "@/contexts/AppContext";
 import { useTranslatedToolLabel } from "@/i18n/useToolTranslation";
-import { formatBytes } from "@/lib/pdf-engine";
+import { formatBytes } from "@/lib/pdf-engine/types";
 import { fetchSampleAsFile, SAMPLE_FILES } from "@/lib/sample-files";
 import { getToolBySlug, type ToolDefinition, type ToolSlug } from "@/lib/tools";
 import { ToolIcon } from "./ToolIcon";

@@ -37,6 +37,7 @@ import {
   summarizePdfTool,
   unlockPdfFile,
 } from "@/lib/pdf-engine";
+import { runToolConversion } from "@/lib/pdf-engine/run-tool";
 
 async function makeSamplePdf(
   linesPerPage: string[][],
@@ -365,5 +366,47 @@ describe("PDF-Converter7 Functional PDF Engine Suite", () => {
       targetMaxKb: 200,
     });
     expect(compressed.primaryBlob.size).toBeLessThanOrEqual(200 * 1024);
+  });
+
+  it("dispatches tools cleanly via code-split runToolConversion and batch compresses multiple PDFs into a ZIP", async () => {
+    const f1 = await makeSamplePdf([["Invoice 101 | Amount $120"]], "inv1.pdf");
+    const f2 = await makeSamplePdf([["Invoice 102 | Amount $240"]], "inv2.pdf");
+
+    const mergedViaRouter = await runToolConversion("merge-pdf", [f1, f2]);
+    const mergedDoc = await PDFDocument.load(await mergedViaRouter.primaryBlob.arrayBuffer());
+    expect(mergedDoc.getPageCount()).toBe(2);
+
+    const textViaRouter = await runToolConversion("pdf-to-text", [f1]);
+    expect(await textViaRouter.primaryBlob.text()).toContain("Invoice 101");
+
+    const cropViaRouter = await runToolConversion("crop-pdf", [f1], {
+      cropPdf: { topPct: 5, rightPct: 5, bottomPct: 5, leftPct: 5 },
+    });
+    expect(cropViaRouter.primaryBlob.size).toBeGreaterThan(200);
+
+    const batchZip = await runToolConversion("batch-compress-pdf", [f1, f2], {
+      compressPdf: { level: "lossless" },
+    });
+    expect(batchZip.primaryFilename).toMatch(/\.zip$/i);
+    const zip = await JSZip.loadAsync(await batchZip.primaryBlob.arrayBuffer());
+    const entryNames = Object.keys(zip.files).filter((n) => !zip.files[n].dir);
+    expect(entryNames).toHaveLength(2);
+  });
+
+  it("fails loudly on corrupted Office and non-PDF inputs without fake conversions", async () => {
+    const garbageDocx = new File([new Uint8Array([1, 2, 3, 4])], "bad.docx", {
+      type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    });
+    await expect(convertWordToPdf(garbageDocx)).rejects.toThrow();
+
+    const garbageXlsx = new File([new Uint8Array([9, 8, 7, 6])], "bad.xlsx", {
+      type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    });
+    await expect(convertExcelToPdf(garbageXlsx)).rejects.toThrow();
+
+    const garbagePptx = new File([new Uint8Array([5, 5, 5, 5])], "bad.pptx", {
+      type: "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    });
+    await expect(convertPowerPointToPdf(garbagePptx)).rejects.toThrow();
   });
 });

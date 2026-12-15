@@ -36,6 +36,7 @@ export const svMessages: AppMessages = {
     htmlSitemap: "HTML-webbkarta",
     userDashboard: "Användarpanel",
     adminConsole: "Adminkonsol",
+    translationScopeNote: "Gränssnitt, startsida och topp 8 verktyg är översatta; specialverktyg visas på engelska.",
   },
   categories: {
     conversion: "PDF-konvertering",
@@ -74,12 +75,12 @@ export const svMessages: AppMessages = {
     samplesSubtitle: "Ingen fil till hands? Välj ett exempel nedan för att ladda det i ett aktivt verktyg.",
   },
   home: {
-    heroPill: "44 fungerande PDF-verktyg · Integritetsfokuserad webbläsarkörning · Noll vattenstämplar",
+    heroPill: "46 fungerande PDF-verktyg · Integritetsfokuserad webbläsarkörning · Noll vattenstämplar",
     heroTitleLead: "Varje PDF-verktyg du behöver—",
     heroTitleHighlight: "Snabbt, Gratis & Privat",
     heroSubtitle:
       "Konvertera PDF till Word, Excel, PowerPoint, JPG eller PNG; slå ihop, dela, komprimera, redigera, signera, maskera, skydda och kör OCR lokalt i webbläsarfliken.",
-    trust1Label: "44 Verktyg",
+    trust1Label: "46 Verktyg",
     trust1Sub: "100 % fungerande arbetsflöden",
     trust2Label: "Lokalt RAM",
     trust2Sub: "Kärnfiler lämnar aldrig webbläsaren",
@@ -90,7 +91,7 @@ export const svMessages: AppMessages = {
     popularEyebrow: "Mest efterfrågade flöden",
     popularTitle: "Populära PDF-verktyg",
     jumpAllTools: "Hoppa till alla {count} verktyg",
-    allToolsTitle: "Alla 44 gratis PDF-verktyg",
+    allToolsTitle: "Alla 46 gratis PDF-verktyg",
     allToolsSubtitle:
       "Sök efter format, flöde eller uppgift—eller filtrera mellan Konvertering, Organisering, Optimering, Redigering, Säkerhet och AI.",
     searchToolsPlaceholder: "Sök verktyg: PDF till Word, OCR, Slå ihop, Komprimera...",
@@ -126,7 +127,7 @@ export const svMessages: AppMessages = {
     why2Title: "Ärlig byte- & formatnoggrannhet",
     why2Desc:
       "Smart Size Guard kontrollerar utdatastorleken vid komprimering, och Excel-extraktion skriver äkta talceller istället för vanlig text.",
-    why3Title: "44 genuina specialverktyg",
+    why3Title: "46 genuina specialverktyg",
     why3Desc:
       "Dedikerade gränssnitt för interaktiv AcroForm-ifyllning, sidminiatyrer, ritverktyg på canvas och oåterkallelig rastermaskering.",
     why4Title: "Auktoriserad kryptering & QPDF",
@@ -155,7 +156,7 @@ export const svMessages: AppMessages = {
       {
         question: "Är PDF-Converter7 helt gratis utan vattenstämplar?",
         answer:
-          "Ja. Alla 44 verktyg ingår i gratisnivån (5 konverteringar/dag lokalt, upp till 25 MB per fil) utan påtvingade vattenstämplar och med direkt nedladdning.",
+          "Ja. Alla 46 verktyg ingår i gratisnivån (obegränsad lokal bearbetning upp till 25 MB/fil, 50 server/AI-uppgifter per dag) utan påtvingade vattenstämplar och med direkt nedladdning.",
       },
       {
         question: "Hur behåller PDF till Word rubriker och avstånd redigerbara?",
@@ -185,7 +186,7 @@ export const svMessages: AppMessages = {
     readPrivacyPolicy: "Läs integritetspolicyn",
     dataDeletionInfo: "Information om radering & lagring",
     planCardTitle: "Gratisplan vs Pro-arbetsyta",
-    planBullet1: "Gratisplan: Alla 44 verktyg, upp till 25 MB/fil, 5 lokala konverteringar per dag",
+    planBullet1: "Gratisplan: Obegränsade lokala verktyg (46), upp till 25 MB/fil, 50 server/AI-uppgifter/dag",
     planBullet2: "Valfritt konto: Hantera inställningar, dagsgräns & Pro-förhandsvisning",
     planBullet3: "Inga annonser i dokument & inga PDF-vattenstämplar",
     comparePlans: "Jämför planer",
@@ -251,6 +252,7 @@ export const svMessages: AppMessages = {
     relatedTitle: "Relaterade PDF-verktyg",
     relatedSubtitle: "Fortsätt ditt arbetsflöde eller utforska",
     allToolsCount: "Alla {count} verktyg",
+    partialToolNotice: "Detaljerad dokumentation för detta specialverktyg visas för närvarande på engelska.",
   },
   tools: {
     "pdf-to-word": {

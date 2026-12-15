@@ -36,6 +36,7 @@ export const messages: AppMessages = {
     htmlSitemap: "HTML-Sitemap",
     userDashboard: "Benutzer-Dashboard",
     adminConsole: "Admin-Konsole",
+    translationScopeNote: "Oberfläche, Startseite & Top-8-Tools sind übersetzt; weitere Spezial-Tools bleiben Englisch.",
   },
   categories: {
     conversion: "PDF konvertieren",
@@ -74,12 +75,12 @@ export const messages: AppMessages = {
     samplesSubtitle: "Keine Datei zur Hand? Wähle unten direkt ein Testdokument aus.",
   },
   home: {
-    heroPill: "44 echte PDF-Tools · Lokale Ausführung im Browser · Keine Wasserzeichen",
+    heroPill: "46 echte PDF-Tools · Lokale Ausführung im Browser · Keine Wasserzeichen",
     heroTitleLead: "Jedes PDF-Tool, das du brauchst —",
     heroTitleHighlight: "Schnell, gratis & privat",
     heroSubtitle:
       "Konvertiere PDF in Word, Excel, PowerPoint, JPG oder PNG; füge zusammen, teile, komprimiere, bearbeite, unterschreibe, schütze und starte OCR direkt im Browser.",
-    trust1Label: "46+ Tools",
+    trust1Label: "46 Tools",
     trust1Sub: "100 % echte Funktionen",
     trust2Label: "Lokaler RAM",
     trust2Sub: "Dateien bleiben auf dem Gerät",
@@ -90,7 +91,7 @@ export const messages: AppMessages = {
     popularEyebrow: "Am häufigsten genutzt",
     popularTitle: "Beliebte PDF-Tools",
     jumpAllTools: "Zu allen {count} Tools springen",
-    allToolsTitle: "Alle 44 kostenlosen PDF-Tools",
+    allToolsTitle: "Alle 46 kostenlosen PDF-Tools",
     allToolsSubtitle: "Suche nach Format oder Aufgabe oder filtere in 6 Kategorien.",
     searchToolsPlaceholder: "Suchen: PDF in Word, OCR, Zusammenfügen...",
     allTab: "Alle ({count})",
@@ -118,7 +119,7 @@ export const messages: AppMessages = {
     why1Desc: "Verträge, Ausweise und Kontoauszüge bleiben bei lokalen Tools auf deinem Gerät.",
     why2Title: "Ehrliche Größe & Formatgenauigkeit",
     why2Desc: "Smart Size Guard verhindert Vergrößerungen; Excel exportiert echte Rechenwerte.",
-    why3Title: "44 echte Spezial-Tools",
+    why3Title: "46 echte Spezial-Tools",
     why3Desc: "Eigene Oberflächen für AcroForm-Formulare, Zeichnungen und sichere Schwärzung.",
     why4Title: "Autorisierte Verschlüsselung & QPDF",
     why4Desc: "Schütze PDFs per Passwort oder entsperre autorisierte PDFs lokal mit QPDF.",
@@ -148,7 +149,7 @@ export const messages: AppMessages = {
     readPrivacyPolicy: "Datenschutzerklärung",
     dataDeletionInfo: "Datenlöschung",
     planCardTitle: "Gratis-Tarif vs. Pro-Vorschau",
-    planBullet1: "Gratis: Unbegrenzte lokale Browser-Tools (46+), bis 25 MB/Datei, 50 Server-/KI-Aufgaben/Tag",
+    planBullet1: "Gratis: Unbegrenzte lokale Browser-Tools (46), bis 25 MB/Datei, 50 Server-/KI-Aufgaben/Tag",
     planBullet2: "Optionales Konto: Einstellungen speichern & Pro-Vorschau testen",
     planBullet3: "Keine Werbung im Dokument & keine Wasserzeichen",
     comparePlans: "Tarife vergleichen",
@@ -214,6 +215,7 @@ export const messages: AppMessages = {
     relatedTitle: "Verwandte PDF-Tools",
     relatedSubtitle: "Nächsten Schritt starten oder durchsuchen",
     allToolsCount: "Alle {count} Tools",
+    partialToolNotice: "Die ausführliche Beschreibung dieses Spezial-Tools wird derzeit auf Englisch angezeigt.",
   },
   tools: {
     "pdf-to-word": {

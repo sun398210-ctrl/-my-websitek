@@ -5,6 +5,10 @@ import { requireAdminSession } from "@/lib/security/admin-guard";
 import { sanitizeTextInput } from "@/lib/security/validation";
 import { TOOLS } from "@/lib/tools";
 
+function normalizePostKey(value: string): string {
+  return value.trim().toLowerCase().replace(/\s+/g, " ");
+}
+
 export async function GET() {
   const auth = await requireAdminSession();
   if (auth.errorResponse) return auth.errorResponse;
@@ -46,6 +50,24 @@ export async function POST(request: Request) {
       );
     }
 
+    const seoTitle = sanitizeTextInput(body.seoTitle ?? title, 160);
+    const titleKey = normalizePostKey(title);
+    const seoTitleKey = normalizePostKey(seoTitle);
+    const conflictingPost = store.posts.find(
+      (p) =>
+        normalizePostKey(p.title) === titleKey ||
+        normalizePostKey(p.seoTitle || p.title) === seoTitleKey
+    );
+    if (conflictingPost) {
+      return NextResponse.json(
+        {
+          ok: false,
+          error: `Duplicate content blocked: matches existing article "${conflictingPost.title}" (/${conflictingPost.slug}).`,
+        },
+        { status: 409 }
+      );
+    }
+
     const validTool =
       TOOLS.find((t) => t.slug === body.relatedToolSlug)?.slug ?? "pdf-to-word";
     const validToolName =
@@ -71,14 +93,14 @@ export async function POST(request: Request) {
       readTime: sanitizeTextInput(body.readTime ?? "6 min read", 30),
       publishedAt: body.publishedAt || today,
       updatedAt: today,
-      seoTitle: sanitizeTextInput(body.seoTitle ?? title, 160),
+      seoTitle,
       seoDescription: sanitizeTextInput(body.seoDescription ?? body.excerpt ?? "", 260),
       keywords: Array.isArray(body.keywords)
         ? body.keywords.map((k) => sanitizeTextInput(String(k), 60)).filter(Boolean)
         : [slug.replace(/-/g, " ")],
       relatedToolSlug: validTool,
       relatedToolName: validToolName,
-      featuredImage: sanitizeTextInput(body.featuredImage ?? "/og-default.png", 240),
+      featuredImage: sanitizeTextInput(body.featuredImage ?? "/og-image.png", 240),
       featuredImageAlt: sanitizeTextInput(
         body.featuredImageAlt ?? `${title} workflow illustration`,
         200
@@ -135,9 +157,31 @@ export async function PATCH(request: Request) {
     }
 
     const existing = store.posts[idx];
+    const nextTitle = body.title !== undefined ? sanitizeTextInput(body.title, 180) : existing.title;
+    const nextSeoTitle =
+      body.seoTitle !== undefined ? sanitizeTextInput(body.seoTitle, 160) : existing.seoTitle;
+
+    const nextTitleKey = normalizePostKey(nextTitle);
+    const nextSeoTitleKey = normalizePostKey(nextSeoTitle || nextTitle);
+    const dup = store.posts.find(
+      (p) =>
+        p.id !== existing.id &&
+        (normalizePostKey(p.title) === nextTitleKey ||
+          normalizePostKey(p.seoTitle || p.title) === nextSeoTitleKey)
+    );
+    if (dup) {
+      return NextResponse.json(
+        {
+          ok: false,
+          error: `Duplicate title blocked: matches existing article "${dup.title}" (/${dup.slug}).`,
+        },
+        { status: 409 }
+      );
+    }
+
     const updated: BlogPost = {
       ...existing,
-      title: body.title !== undefined ? sanitizeTextInput(body.title, 180) : existing.title,
+      title: nextTitle,
       shortTitle:
         body.shortTitle !== undefined ? sanitizeTextInput(body.shortTitle, 90) : existing.shortTitle,
       category:
@@ -150,8 +194,7 @@ export async function PATCH(request: Request) {
           ? body.status
           : existing.status,
       scheduledFor: body.scheduledFor !== undefined ? body.scheduledFor : existing.scheduledFor,
-      seoTitle:
-        body.seoTitle !== undefined ? sanitizeTextInput(body.seoTitle, 160) : existing.seoTitle,
+      seoTitle: nextSeoTitle,
       seoDescription:
         body.seoDescription !== undefined
           ? sanitizeTextInput(body.seoDescription, 260)

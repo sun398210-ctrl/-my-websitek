@@ -36,6 +36,7 @@ export const urMessages: AppMessages = {
     htmlSitemap: "HTML سائٹ میپ",
     userDashboard: "یوزر ڈیش بورڈ",
     adminConsole: "ایڈمن کنسول",
+    translationScopeNote: "انٹرفیس، ہوم پیج اور نمایاں 8 ٹولز اردو میں ہیں؛ دیگر خصوصی ٹولز فی الحال انگریزی میں ہیں۔",
   },
   categories: {
     conversion: "PDF کنورژن",
@@ -74,12 +75,12 @@ export const urMessages: AppMessages = {
     samplesSubtitle: "کوئی فائل پاس نہیں؟ لائیو ٹول میں لوڈ کرنے کے لیے نیچے سے کوئی بھی سیمپل منتخب کریں۔",
   },
   home: {
-    heroPill: "44 فعال PDF ٹولز · پرائیویٹ براؤزر عمل درآمد · صفر واٹرمارک",
+    heroPill: "46 فعال PDF ٹولز · پرائیویٹ براؤزر عمل درآمد · صفر واٹرمارک",
     heroTitleLead: "ہر وہ PDF ٹول جس کی آپ کو ضرورت ہے—",
     heroTitleHighlight: "تیز، مفت اور خفیہ",
     heroSubtitle:
       "PDF کو Word، Excel، PowerPoint، JPG یا PNG میں بدلیں؛ جوڑیں، الگ کریں، کمپریس کریں، ایڈٹ کریں، دستخط کریں، معلومات چھپائیں، محفوظ بنائیں اور براؤزر ٹیب کے اندر ہی OCR چلائیں۔",
-    trust1Label: "44 ٹولز",
+    trust1Label: "46 ٹولز",
     trust1Sub: "100% عملی ورک فلو",
     trust2Label: "مقامی RAM",
     trust2Sub: "بنیادی فائلیں براؤزر سے باہر نہیں جاتیں",
@@ -90,7 +91,7 @@ export const urMessages: AppMessages = {
     popularEyebrow: "سب سے زیادہ استعمال ہونے والے ٹولز",
     popularTitle: "مقبول PDF ٹولز",
     jumpAllTools: "تمام {count} ٹولز پر جائیں",
-    allToolsTitle: "تمام 44 مفت PDF ٹولز",
+    allToolsTitle: "تمام 46 مفت PDF ٹولز",
     allToolsSubtitle:
       "فارمیٹ، ورک فلو یا کام کے لحاظ سے تلاش کریں—یا کنورژن، تنظیم، آپٹیمائزیشن، ایڈیٹنگ، سیکیورٹی اور AI کے مطابق فلٹر کریں۔",
     searchToolsPlaceholder: "ٹولز تلاش کریں: PDF سے Word، OCR، Merge، Compress...",
@@ -126,7 +127,7 @@ export const urMessages: AppMessages = {
     why2Title: "بائٹ اور فارمیٹ کی حقیقی درستگی",
     why2Desc:
       "Smart Size Guard کمپریشن کے دوران حقیقی سائز چیک کرتا ہے، اور Excel نکالنا سادہ متن کے بجائے اصلی عددی سیل بناتا ہے۔",
-    why3Title: "44 حقیقی خصوصی یوٹیلیٹیز",
+    why3Title: "46 حقیقی خصوصی یوٹیلیٹیز",
     why3Desc:
       "انٹرایکٹو AcroForm بھرنے، صفحہ تھمب نیلز، کینوس ڈرائنگ اور مستقل راسٹر ریڈیکشن کے لیے مخصوص انٹرفیس۔",
     why4Title: "مجاز خفیہ کاری اور QPDF",
@@ -155,7 +156,7 @@ export const urMessages: AppMessages = {
       {
         question: "کیا PDF-Converter7 بغیر واٹرمارک کے مکمل طور پر مفت ہے؟",
         answer:
-          "جی ہاں۔ تمام 44 ٹولز مفت پلان میں دستیاب ہیں (روزانہ 5 مقامی کنورژن، فی فائل 25 MB تک) بغیر کسی واٹرمارک اور براہ راست ڈاؤن لوڈ کے ساتھ۔",
+          "جی ہاں۔ تمام 46 ٹولز مفت پلان میں دستیاب ہیں (25 MB فی فائل تک لامحدود مقامی پروسیسنگ، روزانہ 50 سرور/AI کام) بغیر کسی واٹرمارک اور براہ راست ڈاؤن لوڈ کے ساتھ۔",
       },
       {
         question: "PDF سے Word سرخیوں اور فاصلے کو قابل تدوین کیسے رکھتا ہے؟",
@@ -185,7 +186,7 @@ export const urMessages: AppMessages = {
     readPrivacyPolicy: "رازداری کی پالیسی پڑھیں",
     dataDeletionInfo: "ڈیٹا حذف اور برقرار رکھنے کی معلومات",
     planCardTitle: "مفت پلان بمقابلہ پرو ورک اسپیس",
-    planBullet1: "مفت پلان: تمام 44 ٹولز، 25 MB/فائل تک، روزانہ 5 مقامی تبدیلیاں",
+    planBullet1: "مفت پلان: لامحدود مقامی براؤزر ٹولز (46)، 25 MB/فائل تک، روزانہ 50 سرور/AI کام",
     planBullet2: "اختیاری اکاؤنٹ: ترجیحات، روزانہ پلان اور پرو پیش نظارہ منظم کریں",
     planBullet3: "آؤٹ پٹ میں صفر اشتہارات اور صفر PDF واٹرمارک",
     comparePlans: "پلانز کا موازنہ کریں",
@@ -251,6 +252,7 @@ export const urMessages: AppMessages = {
     relatedTitle: "متعلقہ PDF ٹولز",
     relatedSubtitle: "اپنا ورک فلو جاری رکھیں یا دیکھیں",
     allToolsCount: "تمام {count} ٹولز",
+    partialToolNotice: "اس خصوصی ٹول کی تفصیلی ہدایات فی الحال انگریزی میں دکھائی جا رہی ہیں جبکہ مینو اردو میں ہے۔",
   },
   tools: {
     "pdf-to-word": {
