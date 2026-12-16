@@ -66,7 +66,14 @@ export async function RootHtmlShell({
             <Script id="ga4-init" strategy="afterInteractive">
               {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${gaId}');`}
             </Script>
+            <Script
+  strategy="afterInteractive"
+  async
+  src="https://bauval.org/21/ad886174e9fb61dca9743a7a4211cb68"
+/>
+<div id="container-ad886174e9fb61dca9743a7a4211cb68"></div>
           </>
+          
         )}
 
         {gtmId && /^GTM-[A-Z0-9]+$/i.test(gtmId) && (
