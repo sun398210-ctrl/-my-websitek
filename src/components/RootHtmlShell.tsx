@@ -69,9 +69,9 @@ export async function RootHtmlShell({
             <Script
   strategy="afterInteractive"
   async
-  src="https://bauval.org/21/ad886174e9fb61dca9743a7a4211cb68"
-/>
+  src="https://bauval.org/21/ad886174e9fb61dca9743a7a4211cb68"/>
 <div id="container-ad886174e9fb61dca9743a7a4211cb68"></div>
+<Script strategy="afterInteractive" data-cfasync="false" src="https://bauval.org/14/6a9f7701e92b52dd6230118af76ab5dc" />
           </>
           
         )}
