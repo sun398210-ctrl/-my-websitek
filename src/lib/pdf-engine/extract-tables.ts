@@ -9,10 +9,11 @@ import {
 
 export async function extractTablesFromPdfTool(
   file: File,
-  onProgress?: ProgressCallback
+  onProgress?: ProgressCallback,
+  signal?: AbortSignal
 ): Promise<ConversionResult> {
   const buffer = await readValidPdfBuffer(file);
-  const extracted = await extractPdfTablesCore(buffer, file.name, onProgress);
+  const extracted = await extractPdfTablesCore(buffer, file.name, onProgress, signal);
   const baseName = stripExtension(file.name);
 
   // Build JSON and Markdown representations in addition to XLSX & CSV
@@ -52,12 +53,16 @@ export async function extractTablesFromPdfTool(
   return {
     primaryBlob: extracted.xlsxBlob,
     primaryFilename: `${baseName}-tables.xlsx`,
-    summary: `Detected ${extracted.totalRows} structured rows and ${extracted.totalCells} cells across ${extracted.pageCount} page(s). Download as Excel, CSV, JSON, or Markdown.`,
+    summary: `Detected ${extracted.totalRows} structured rows and ${extracted.totalCells} cells (${extracted.numericCells} numeric) across ${extracted.pageCount} page(s). Download as Excel, CSV, JSON, or Markdown.`,
     textPreview: mdSections.slice(0, 2200),
+    tablePreview: extracted.sheets.slice(0, 5).map((s) => ({
+      title: s.name,
+      rows: s.rows.slice(0, 40),
+    })),
     stats: [
       { label: "Pages", value: String(extracted.pageCount) },
       { label: "Rows", value: String(extracted.totalRows) },
-      { label: "Cells", value: String(extracted.totalCells) },
+      { label: "Numeric Cells", value: String(extracted.numericCells) },
       { label: "XLSX Size", value: formatBytes(extracted.xlsxBlob.size) },
     ],
     items: [

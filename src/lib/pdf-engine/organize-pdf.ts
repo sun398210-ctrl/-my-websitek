@@ -1,9 +1,10 @@
 import { PDFDocument, degrees } from "pdf-lib";
-import { parsePageRanges, splitPdfFile } from "./split-pdf";
 import { loadPdfLibChecked, readValidPdfBuffer } from "./shared";
+import { parsePageRanges, splitPdfFile } from "./split-pdf";
 import {
   formatBytes,
   stripExtension,
+  throwIfAborted,
   type ConversionResult,
   type ProgressCallback,
 } from "./types";
@@ -18,7 +19,8 @@ export interface OrganizedPageSpec {
 export async function organizePdfPages(
   files: File[],
   specs: OrganizedPageSpec[],
-  onProgress?: ProgressCallback
+  onProgress?: ProgressCallback,
+  signal?: AbortSignal
 ): Promise<ConversionResult> {
   if (files.length === 0) {
     throw new Error("Please upload at least one PDF file.");
@@ -27,24 +29,39 @@ export async function organizePdfPages(
     throw new Error("Your organized document must keep at least 1 page.");
   }
 
+  throwIfAborted(signal);
   onProgress?.(12, "Loading source PDF documents...");
   const srcDocs: PDFDocument[] = [];
   for (const f of files) {
+    throwIfAborted(signal);
     const buf = await readValidPdfBuffer(f);
-    srcDocs.push(await loadPdfLibChecked(buf, { allowEncrypted: true }));
+    srcDocs.push(await loadPdfLibChecked(buf, { allowEncrypted: false }));
   }
 
   const outPdf = await PDFDocument.create();
   outPdf.setCreator("PDF-Converter7");
   outPdf.setProducer("PDF-Converter7 Page Organizer");
+  const title = srcDocs[0].getTitle();
+  const author = srcDocs[0].getAuthor();
+  if (title) outPdf.setTitle(title);
+  if (author) outPdf.setAuthor(author);
+
+  // Use first real page dimensions as template for inserted blank pages
+  let defaultSize: [number, number] = [595.28, 841.89];
+  if (srcDocs[0]?.getPageCount() > 0) {
+    const s = srcDocs[0].getPage(0).getSize();
+    defaultSize = [s.width, s.height];
+  }
 
   for (let i = 0; i < specs.length; i++) {
+    throwIfAborted(signal);
     const spec = specs[i];
     const pct = 20 + Math.round(((i + 1) / specs.length) * 68);
     onProgress?.(pct, `Assembling page ${i + 1} of ${specs.length}...`);
 
     if (spec.isBlank || spec.pageIndex < 0) {
-      outPdf.addPage([595.28, 841.89]);
+      const prevPage = outPdf.getPageCount() > 0 ? outPdf.getPage(outPdf.getPageCount() - 1).getSize() : null;
+      outPdf.addPage(prevPage ? [prevPage.width, prevPage.height] : defaultSize);
       continue;
     }
 
@@ -55,7 +72,7 @@ export async function organizePdfPages(
     const [copied] = await outPdf.copyPages(src, [spec.pageIndex]);
     if (spec.rotationDeg && spec.rotationDeg % 360 !== 0) {
       const current = copied.getRotation().angle;
-      copied.setRotation(degrees((current + spec.rotationDeg) % 360));
+      copied.setRotation(degrees((current + spec.rotationDeg + 360) % 360));
     }
     outPdf.addPage(copied);
   }
@@ -64,6 +81,7 @@ export async function organizePdfPages(
     throw new Error("No valid pages were selected for export.");
   }
 
+  throwIfAborted(signal);
   onProgress?.(94, "Saving organized PDF...");
   const bytes = await outPdf.save({ useObjectStreams: true });
   const blob = new Blob([bytes.slice()], { type: "application/pdf" });
@@ -92,19 +110,30 @@ export interface RotatePdfOptions {
 export async function rotatePdfFile(
   file: File,
   options: RotatePdfOptions = {},
-  onProgress?: ProgressCallback
+  onProgress?: ProgressCallback,
+  signal?: AbortSignal
 ): Promise<ConversionResult> {
+  throwIfAborted(signal);
   onProgress?.(15, "Loading PDF...");
   const buf = await readValidPdfBuffer(file);
-  const doc = await loadPdfLibChecked(buf, { allowEncrypted: true });
+  const doc = await loadPdfLibChecked(buf, { allowEncrypted: false });
   const totalPages = doc.getPageCount();
+  const hasPerPageMap =
+    options.pageRotations !== undefined && Object.keys(options.pageRotations).length > 0;
+
+  if (options.pageRotations !== undefined && !hasPerPageMap && options.angle === undefined) {
+    throw new Error(
+      "Rotate at least one page (or use Rotate All Left / Right) before saving."
+    );
+  }
+
   const defaultDelta = options.angle ?? 90;
 
   let rotatedCount = 0;
   for (let p = 1; p <= totalPages; p++) {
-    const perPage = options.pageRotations?.[p];
+    const perPage = hasPerPageMap ? options.pageRotations?.[p] : undefined;
     const shouldRotateAll =
-      !options.pageRotations &&
+      !hasPerPageMap &&
       (!options.selectedPages ||
         options.selectedPages.length === 0 ||
         options.selectedPages.includes(p));
@@ -118,6 +147,7 @@ export async function rotatePdfFile(
     }
   }
 
+  throwIfAborted(signal);
   onProgress?.(85, "Saving rotated PDF...");
   const bytes = await doc.save({ useObjectStreams: true });
   const blob = new Blob([bytes.slice()], { type: "application/pdf" });
@@ -140,12 +170,15 @@ export async function extractPdfPagesTool(
   file: File,
   selectedPages: number[],
   rangeText?: string,
-  onProgress?: ProgressCallback
+  onProgress?: ProgressCallback,
+  separateFiles = false,
+  signal?: AbortSignal
 ): Promise<ConversionResult> {
   return splitPdfFile(
     file,
-    { mode: "extract", selectedPages, rangeText },
-    onProgress
+    { mode: "extract", selectedPages, rangeText, separateFiles },
+    onProgress,
+    signal
   );
 }
 
@@ -153,11 +186,13 @@ export async function deletePdfPagesTool(
   file: File,
   pagesToDelete: number[],
   rangeText?: string,
-  onProgress?: ProgressCallback
+  onProgress?: ProgressCallback,
+  signal?: AbortSignal
 ): Promise<ConversionResult> {
+  throwIfAborted(signal);
   onProgress?.(12, "Loading PDF...");
   const buf = await readValidPdfBuffer(file);
-  const doc = await loadPdfLibChecked(buf, { allowEncrypted: true });
+  const doc = await loadPdfLibChecked(buf, { allowEncrypted: false });
   const totalPages = doc.getPageCount();
 
   let removeSet = new Set(pagesToDelete);
@@ -179,8 +214,11 @@ export async function deletePdfPagesTool(
     throw new Error("Select at least one page to delete.");
   }
 
+  throwIfAborted(signal);
   onProgress?.(60, `Removing ${totalPages - keepIndices.length} page(s)...`);
   const outDoc = await PDFDocument.create();
+  const title = doc.getTitle();
+  if (title) outDoc.setTitle(title);
   const copied = await outDoc.copyPages(doc, keepIndices);
   copied.forEach((p) => outDoc.addPage(p));
 
@@ -204,13 +242,14 @@ export async function deletePdfPagesTool(
 export async function reorderPdfPagesTool(
   file: File,
   newOrderOneBased: number[],
-  onProgress?: ProgressCallback
+  onProgress?: ProgressCallback,
+  signal?: AbortSignal
 ): Promise<ConversionResult> {
   const specs: OrganizedPageSpec[] = newOrderOneBased.map((p) => ({
     fileIndex: 0,
     pageIndex: p - 1,
   }));
-  const res = await organizePdfPages([file], specs, onProgress);
+  const res = await organizePdfPages([file], specs, onProgress, signal);
   return {
     ...res,
     primaryFilename: `${stripExtension(file.name)}-reordered.pdf`,
@@ -221,13 +260,14 @@ export async function reorderPdfPagesTool(
 export async function duplicatePdfPagesTool(
   file: File,
   pageOrderOneBased: number[],
-  onProgress?: ProgressCallback
+  onProgress?: ProgressCallback,
+  signal?: AbortSignal
 ): Promise<ConversionResult> {
   const specs: OrganizedPageSpec[] = pageOrderOneBased.map((p) => ({
     fileIndex: 0,
     pageIndex: p - 1,
   }));
-  const res = await organizePdfPages([file], specs, onProgress);
+  const res = await organizePdfPages([file], specs, onProgress, signal);
   return {
     ...res,
     primaryFilename: `${stripExtension(file.name)}-duplicated.pdf`,

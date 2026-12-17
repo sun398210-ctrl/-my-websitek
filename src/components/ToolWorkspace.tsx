@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useCallback, useEffect, useRef, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import {
@@ -13,6 +13,7 @@ import {
   Crown,
   Download,
   File as FileIcon,
+  GripVertical,
   Loader2,
   Lock,
   Plus,
@@ -21,6 +22,7 @@ import {
   Sparkles,
   Trash2,
   UploadCloud,
+  X,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useAppContext } from "@/contexts/AppContext";
@@ -30,9 +32,14 @@ import type { CompressionLevel } from "@/lib/pdf-engine/compress-pdf";
 import type { PdfOverlayAnnotation } from "@/lib/pdf-engine/edit-bake";
 import type { OrganizedPageSpec } from "@/lib/pdf-engine/organize-pdf";
 import type { PageThumbnail, SplitMode } from "@/lib/pdf-engine/split-pdf";
-import { formatBytes, type ConversionResult } from "@/lib/pdf-engine/types";
+import {
+  formatBytes,
+  OperationCancelledError,
+  type ConversionResult,
+} from "@/lib/pdf-engine/types";
 import { runToolConversion, triggerBlobDownload } from "@/lib/pdf-engine/run-tool";
 import { fetchSampleAsFile, SAMPLE_FILES } from "@/lib/sample-files";
+import { inspectMagicBytes } from "@/lib/security/validation";
 import type { ToolDefinition } from "@/lib/tools";
 import { ToolIcon } from "./ToolIcon";
 
@@ -129,6 +136,8 @@ const TRANSLATE_LANGUAGES = [
   { code: "en", name: "English" },
 ];
 
+const RTL_SCRIPT_REGEX = /[\u0590-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+
 export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   const tWork = useTranslations("workspace");
   const translatedTool = useTranslatedTool(tool);
@@ -148,7 +157,9 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   } = useAppContext();
 
   const [queue, setQueue] = useState<QueuedFileItem[]>([]);
+  const queuedFiles = useMemo(() => queue.map((q) => q.file), [queue]);
   const [dragging, setDragging] = useState(false);
+  const [dragFileIdx, setDragFileIdx] = useState<number | null>(null);
   const [converting, setConverting] = useState(false);
   const [progress, setProgress] = useState(0);
   const [statusText, setStatusText] = useState("");
@@ -156,12 +167,19 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   const [result, setResult] = useState<ConversionResult | null>(null);
   const [copiedText, setCopiedText] = useState(false);
   const [loadingSample, setLoadingSample] = useState(false);
+  const abortControllerRef = useRef<AbortController | null>(null);
 
   // Image / PDF conversion options
   const [jpgDpiScale, setJpgDpiScale] = useState<number>(2);
+  const [jpgQuality, setJpgQuality] = useState<number>(0.9);
+  const [pageRangeFilter, setPageRangeFilter] = useState<string>("");
   const [pngTransparent, setPngTransparent] = useState<boolean>(false);
   const [pdfToImageMode, setPdfToImageMode] = useState<"embedded" | "pages">("embedded");
   const [pdfToImageFmt, setPdfToImageFmt] = useState<"png" | "jpg" | "webp">("png");
+  const [pdfToWordImages, setPdfToWordImages] = useState<boolean>(true);
+  const [pdfToWordTables, setPdfToWordTables] = useState<boolean>(true);
+  const [wordPageSize, setWordPageSize] = useState<"a4" | "letter">("a4");
+  const [pdfToTextFormat, setPdfToTextFormat] = useState<"txt" | "md">("txt");
   const [imgToPdfSize, setImgToPdfSize] = useState<"fit" | "a4" | "letter">("a4");
   const [imgToPdfMargin, setImgToPdfMargin] = useState<"none" | "small" | "medium">("small");
   const [imgGridLayout, setImgGridLayout] = useState<"1-up" | "2-up" | "4-up">("1-up");
@@ -169,17 +187,23 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   const [excelOrientation, setExcelOrientation] = useState<"landscape" | "portrait">("landscape");
   const [compressLevel, setCompressLevel] = useState<CompressionLevel>("recommended");
   const [targetMaxKb, setTargetMaxKb] = useState<number>(200);
+  const [compressCustomQuality, setCompressCustomQuality] = useState<number>(0.72);
+  const [compressMaxDim, setCompressMaxDim] = useState<number>(1400);
+  const [compressStripMeta, setCompressStripMeta] = useState<boolean>(true);
+  const [compressPreserveVectors, setCompressPreserveVectors] = useState<boolean>(true);
   const [cropTopPct, setCropTopPct] = useState<number>(6);
   const [cropRightPct, setCropRightPct] = useState<number>(6);
   const [cropBottomPct, setCropBottomPct] = useState<number>(6);
   const [cropLeftPct, setCropLeftPct] = useState<number>(6);
   const [cropRangeText, setCropRangeText] = useState<string>("");
+  const [cropPreviewThumb, setCropPreviewThumb] = useState<string>("");
   const [includePageHeaders, setIncludePageHeaders] = useState<boolean>(true);
 
   // Split PDF state
   const [splitMode, setSplitMode] = useState<SplitMode>("extract");
   const [splitRangeText, setSplitRangeText] = useState<string>("1");
   const [splitChunkSize, setSplitChunkSize] = useState<number>(1);
+  const [splitSeparateFiles, setSplitSeparateFiles] = useState<boolean>(false);
   const [splitSelectedPages, setSplitSelectedPages] = useState<number[]>([1]);
   const [splitThumbnails, setSplitThumbnails] = useState<PageThumbnail[]>([]);
   const [splitTotalPages, setSplitTotalPages] = useState<number>(0);
@@ -191,10 +215,11 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   const [orgRotations, setOrgRotations] = useState<Record<number, number>>({});
   const [orgOrder, setOrgOrder] = useState<number[]>([1]);
   const [orgRangeOverride, setOrgRangeOverride] = useState<string>("");
+  const [extractSeparateFiles, setExtractSeparateFiles] = useState<boolean>(false);
 
   // Canvas / Form state
   const [annotations, setAnnotations] = useState<PdfOverlayAnnotation[]>([]);
-  const [formValues, setFormValues] = useState<Record<string, string | boolean>>({});
+  const [formValues, setFormValues] = useState<Record<string, string | boolean | string[]>>({});
   const [formFlatten, setFormFlatten] = useState<boolean>(false);
 
   // Page numbers & watermark options
@@ -204,11 +229,17 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   const [numFormat, setNumFormat] = useState<"number" | "slash" | "page-of">("page-of");
   const [numStart, setNumStart] = useState<number>(1);
   const [numSkipFirst, setNumSkipFirst] = useState<boolean>(false);
+  const [numFontSize, setNumFontSize] = useState<number>(10);
+  const [numColorHex, setNumColorHex] = useState<string>("#475569");
+  const [numRangeText, setNumRangeText] = useState<string>("");
   const [watermarkText, setWatermarkText] = useState<string>("CONFIDENTIAL");
+  const [watermarkLogoDataUrl, setWatermarkLogoDataUrl] = useState<string>("");
   const [watermarkOpacity, setWatermarkOpacity] = useState<number>(0.28);
+  const [watermarkFontSize, setWatermarkFontSize] = useState<number>(44);
   const [watermarkAngle, setWatermarkAngle] = useState<number>(45);
   const [watermarkColor, setWatermarkColor] = useState<string>("#dc2626");
   const [watermarkTiled, setWatermarkTiled] = useState<boolean>(false);
+  const [watermarkRangeText, setWatermarkRangeText] = useState<string>("");
 
   // Security options
   const [protectUserPw, setProtectUserPw] = useState("");
@@ -216,15 +247,19 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   const [allowPrint, setAllowPrint] = useState(true);
   const [allowCopy, setAllowCopy] = useState(false);
   const [allowModify, setAllowModify] = useState(false);
+  const [allowAnnotate, setAllowAnnotate] = useState(false);
   const [unlockPw, setUnlockPw] = useState("");
   const [unlockAuthorized, setUnlockAuthorized] = useState(false);
 
   // AI & OCR options
   const [ocrLang, setOcrLang] = useState("eng");
+  const [ocrEnhance, setOcrEnhance] = useState(true);
   const [summaryMode, setSummaryMode] = useState<"concise" | "detailed" | "bullets">("detailed");
   const [aiEngine, setAiEngine] = useState<"local" | "cloud">("local");
+  const [aiCloudConsent, setAiCloudConsent] = useState(false);
   const [byokApiKey, setByokApiKey] = useState("");
   const [targetLang, setTargetLang] = useState("es");
+  const [translateSourceLang, setTranslateSourceLang] = useState("auto");
   const [serverAiReady, setServerAiReady] = useState<boolean | null>(null);
   const hasChromeTranslator =
     hydrated &&
@@ -282,6 +317,17 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
       }
 
       const selected = tool.multiple ? valid : [valid[0]];
+      for (const f of selected) {
+        const headBytes = new Uint8Array(await f.slice(0, 1024).arrayBuffer());
+        const sig = inspectMagicBytes(headBytes, f.name);
+        if (!sig.valid) {
+          setError(
+            sig.reason || `Invalid or corrupted file signature for "${f.name}".`
+          );
+          return;
+        }
+      }
+
       const needsPdfPageCount = selected.some(
         (f) => f.name.toLowerCase().endsWith(".pdf") && tool.slug !== "unlock-pdf"
       );
@@ -322,7 +368,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
         setSplitThumbnails([]);
         try {
           const { renderPdfThumbnails } = await import("@/lib/pdf-engine/split-pdf");
-          const { totalPages, thumbnails } = await renderPdfThumbnails(items[0].file);
+          const { totalPages, thumbnails } = await renderPdfThumbnails(items[0].file, 36, 1);
           setSplitTotalPages(totalPages);
           setSplitThumbnails(thumbnails);
           setSplitSelectedPages([1]);
@@ -331,6 +377,17 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
           setSplitThumbnails([]);
         } finally {
           setLoadingThumbs(false);
+        }
+      }
+
+      if (tool.slug === "crop-pdf" && items[0]) {
+        setCropPreviewThumb("");
+        try {
+          const { renderPdfThumbnails } = await import("@/lib/pdf-engine/split-pdf");
+          const { thumbnails } = await renderPdfThumbnails(items[0].file, 1, 1);
+          if (thumbnails[0]?.dataUrl) setCropPreviewThumb(thumbnails[0].dataUrl);
+        } catch {
+          setCropPreviewThumb("");
         }
       }
     },
@@ -399,8 +456,34 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
     });
   };
 
+  const reorderQueue = (fromIndex: number, toIndex: number) => {
+    if (fromIndex === toIndex || fromIndex < 0 || toIndex < 0) return;
+    setQueue((prev) => {
+      if (fromIndex >= prev.length || toIndex >= prev.length) return prev;
+      const next = [...prev];
+      const [moved] = next.splice(fromIndex, 1);
+      next.splice(toIndex, 0, moved);
+      return next;
+    });
+  };
+
   const removeItem = (id: string) => {
     setQueue((prev) => prev.filter((item) => item.id !== id));
+  };
+
+  const loadMoreSplitThumbs = async () => {
+    if (!queue[0] || loadingThumbs) return;
+    setLoadingThumbs(true);
+    try {
+      const { renderPdfThumbnails } = await import("@/lib/pdf-engine/split-pdf");
+      const startPage = splitThumbnails.length + 1;
+      const { thumbnails } = await renderPdfThumbnails(queue[0].file, 36, startPage);
+      setSplitThumbnails((prev) => [...prev, ...thumbnails]);
+    } catch {
+      // ignore thumbnail load error
+    } finally {
+      setLoadingThumbs(false);
+    }
   };
 
   const toggleSplitPage = (pageNum: number) => {
@@ -414,12 +497,16 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   };
 
   const handleFormStateChange = useCallback(
-    (values: Record<string, string | boolean>, flatten: boolean) => {
+    (values: Record<string, string | boolean | string[]>, flatten: boolean) => {
       setFormValues(values);
       setFormFlatten(flatten);
     },
     []
   );
+
+  const handleCancelConversion = () => {
+    abortControllerRef.current?.abort();
+  };
 
   const handleConvert = async () => {
     if (queue.length < tool.minFiles) {
@@ -439,6 +526,27 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
       return;
     }
 
+    if (
+      ((tool.slug === "ai-pdf-summarizer" || tool.slug === "pdf-to-notes") &&
+        aiEngine === "cloud" &&
+        !aiCloudConsent) ||
+      (tool.slug === "pdf-translator" && !hasChromeTranslator && !aiCloudConsent)
+    ) {
+      setError(
+        "Please confirm consent to send extracted document text to the selected Cloud AI provider before starting."
+      );
+      return;
+    }
+
+    if (tool.slug === "protect-pdf" && !protectUserPw.trim()) {
+      setError("Please enter an open password to encrypt this PDF.");
+      return;
+    }
+
+    abortControllerRef.current?.abort();
+    const controller = new AbortController();
+    abortControllerRef.current = controller;
+
     setConverting(true);
     setError("");
     setResult(null);
@@ -449,17 +557,33 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
     try {
       const files = queue.map((q) => q.file);
       const langObj = TRANSLATE_LANGUAGES.find((l) => l.code === targetLang);
+      const srcLangObj = TRANSLATE_LANGUAGES.find((l) => l.code === translateSourceLang);
 
       const output = await runToolConversion(
         tool.slug,
         files,
         {
-          pdfToJpg: { scale: jpgDpiScale, quality: jpgDpiScale === 1 ? 0.8 : 0.9 },
-          pdfToPng: { scale: jpgDpiScale, transparent: pngTransparent },
+          pdfToWord: {
+            includeImages: pdfToWordImages,
+            detectTables: pdfToWordTables,
+          },
+          wordToPdf: { pageSize: wordPageSize },
+          pdfToJpg: {
+            scale: jpgDpiScale,
+            quality: jpgQuality,
+            pageRange: pageRangeFilter.trim() || undefined,
+          },
+          pdfToPng: {
+            scale: jpgDpiScale,
+            transparent: pngTransparent,
+            pageRange: pageRangeFilter.trim() || undefined,
+          },
           pdfToImage: {
             extractEmbeddedOnly: pdfToImageMode === "embedded",
             format: pdfToImageFmt,
             scale: jpgDpiScale,
+            quality: jpgQuality,
+            pageRange: pageRangeFilter.trim() || undefined,
           },
           jpgToPdf: {
             pageSize: imgToPdfSize,
@@ -473,10 +597,15 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             selectedPages: splitSelectedPages,
             rangeText: splitMode === "extract" ? splitRangeText : undefined,
             chunkSize: splitChunkSize,
+            separateFiles: splitMode === "extract" ? splitSeparateFiles : undefined,
           },
           compressPdf: {
             level: compressLevel,
             targetMaxKb: compressLevel === "target" ? targetMaxKb : undefined,
+            customQuality: compressLevel === "custom" ? compressCustomQuality : undefined,
+            customMaxDim: compressLevel === "custom" ? compressMaxDim : undefined,
+            stripMetadata: compressStripMeta,
+            preserveVectorText: compressPreserveVectors,
           },
           cropPdf: {
             topPct: cropTopPct,
@@ -485,12 +614,13 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             leftPct: cropLeftPct,
             rangeText: cropRangeText.trim() || undefined,
           },
-          pdfToText: { includePageHeaders },
+          pdfToText: { includePageHeaders, format: pdfToTextFormat },
           organizePages: { specs: orgSpecs },
           rotatePdf: { pageRotations: orgRotations },
           extractPages: {
             selectedPages: orgSelectedPages,
             rangeText: orgRangeOverride || undefined,
+            separateFiles: extractSeparateFiles,
           },
           deletePages: {
             selectedPages: orgSelectedPages,
@@ -503,13 +633,19 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             format: numFormat,
             startNumber: numStart,
             skipFirstPage: numSkipFirst,
+            fontSize: numFontSize,
+            colorHex: numColorHex,
+            rangeText: numRangeText.trim() || undefined,
           },
           watermark: {
             text: watermarkText,
+            imageDataUrl: watermarkLogoDataUrl || undefined,
             opacity: watermarkOpacity,
+            fontSize: watermarkFontSize,
             rotationDeg: watermarkAngle,
             colorHex: watermarkColor,
             tiled: watermarkTiled,
+            rangeText: watermarkRangeText.trim() || undefined,
           },
           annotations,
           fillForm: { values: formValues, flatten: formFlatten },
@@ -519,31 +655,40 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             allowPrinting: allowPrint,
             allowCopying: allowCopy,
             allowModifying: allowModify,
+            allowAnnotating: allowAnnotate,
           },
           unlockPdf: {
             password: unlockPw,
             authorizedConfirmed: unlockAuthorized,
           },
-          ocr: { language: ocrLang },
+          ocr: { language: ocrLang, enhanceContrast: ocrEnhance },
           summarize: {
             mode: summaryMode,
             engine: aiEngine,
             apiKey: byokApiKey.trim() || undefined,
+            cloudConsent: aiEngine === "cloud" ? aiCloudConsent : false,
           },
           notes: {
             engine: aiEngine,
             apiKey: byokApiKey.trim() || undefined,
+            cloudConsent: aiEngine === "cloud" ? aiCloudConsent : false,
           },
           translate: {
             targetLanguage: targetLang,
             targetLanguageName: langObj?.name ?? targetLang,
+            sourceLanguage:
+              translateSourceLang === "auto"
+                ? undefined
+                : srcLangObj?.name ?? translateSourceLang,
             apiKey: byokApiKey.trim() || undefined,
+            cloudConsent: aiCloudConsent,
           },
         },
         (pct, msg) => {
           setProgress(pct);
           setStatusText(msg);
-        }
+        },
+        controller.signal
       );
 
       recordConversion();
@@ -555,6 +700,10 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
         fileSizeBytes: files.reduce((a, b) => a + b.size, 0),
       });
     } catch (err) {
+      if (err instanceof OperationCancelledError) {
+        setError("Processing cancelled.");
+        return;
+      }
       const message =
         err instanceof Error
           ? err.message
@@ -567,6 +716,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
         errorMessage: message.slice(0, 200),
       });
     } finally {
+      abortControllerRef.current = null;
       setConverting(false);
     }
   };
@@ -588,6 +738,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   };
 
   const handleReset = () => {
+    abortControllerRef.current?.abort();
     setQueue([]);
     setResult(null);
     setProgress(0);
@@ -595,6 +746,8 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
     setError("");
     setSplitThumbnails([]);
     setSplitTotalPages(0);
+    setCropPreviewThumb("");
+    setWatermarkLogoDataUrl("");
     setAnnotations([]);
     if (inputRef.current) inputRef.current.value = "";
   };
@@ -793,9 +946,32 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 {queue.map((item, idx) => (
                   <div
                     key={item.id}
-                    className="flex items-center justify-between gap-3 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/50 px-4 py-3"
+                    draggable={tool.multiple && queue.length > 1}
+                    onDragStart={() => setDragFileIdx(idx)}
+                    onDragOver={(e) => {
+                      if (tool.multiple && queue.length > 1) e.preventDefault();
+                    }}
+                    onDrop={(e) => {
+                      e.preventDefault();
+                      if (dragFileIdx !== null) reorderQueue(dragFileIdx, idx);
+                      setDragFileIdx(null);
+                    }}
+                    onDragEnd={() => setDragFileIdx(null)}
+                    className={`flex items-center justify-between gap-3 rounded-2xl border px-4 py-3 transition-colors ${
+                      dragFileIdx === idx
+                        ? "border-blue-500 bg-blue-50/70 dark:bg-blue-950/40"
+                        : "border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/50"
+                    }`}
                   >
                     <div className="flex items-center gap-3 min-w-0">
+                      {tool.multiple && queue.length > 1 && (
+                        <span
+                          title="Drag to reorder"
+                          className="cursor-grab text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
+                        >
+                          <GripVertical className="w-4 h-4" />
+                        </span>
+                      )}
                       <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-100 dark:bg-blue-950 text-blue-700 dark:text-blue-300 font-bold text-xs">
                         {tool.multiple ? `#${idx + 1}` : <FileIcon className="w-5 h-5" />}
                       </div>
@@ -862,22 +1038,35 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 {ORGANIZER_TOOLS.has(tool.slug) && (
                   <div className="space-y-3">
                     {(tool.slug === "extract-pdf-pages" || tool.slug === "delete-pdf-pages") && (
-                      <div>
-                        <label className="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">
-                          Optional page range override (e.g., 1-2, 4) — or click thumbnails below:
-                        </label>
-                        <input
-                          type="text"
-                          value={orgRangeOverride}
-                          onChange={(e) => setOrgRangeOverride(e.target.value)}
-                          placeholder="Leave blank to use visual selection"
-                          className="w-full sm:w-80 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-xs text-slate-900 dark:text-white"
-                        />
+                      <div className="flex flex-wrap items-end gap-4">
+                        <div>
+                          <label className="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                            Optional page range override (e.g., 1-2, 4) — or click thumbnails below:
+                          </label>
+                          <input
+                            type="text"
+                            value={orgRangeOverride}
+                            onChange={(e) => setOrgRangeOverride(e.target.value)}
+                            placeholder="Leave blank to use visual selection"
+                            className="w-full sm:w-80 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-xs text-slate-900 dark:text-white"
+                          />
+                        </div>
+                        {tool.slug === "extract-pdf-pages" && (
+                          <label className="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-200 cursor-pointer pb-1.5">
+                            <input
+                              type="checkbox"
+                              checked={extractSeparateFiles}
+                              onChange={(e) => setExtractSeparateFiles(e.target.checked)}
+                            />
+                            Save each page as separate PDF (ZIP)
+                          </label>
+                        )}
                       </div>
                     )}
                     <PageOrganizerWorkspace
                       slug={tool.slug}
-                      files={queue.map((q) => q.file)}
+                      files={queuedFiles}
+                      rangeOverride={orgRangeOverride}
                       onSpecsChange={setOrgSpecs}
                       onSelectedPagesChange={setOrgSelectedPages}
                       onPageRotationsChange={setOrgRotations}
@@ -902,16 +1091,60 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                   />
                 )}
 
+                {tool.slug === "pdf-to-word" && (
+                  <div className="flex flex-wrap gap-4 text-xs">
+                    <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
+                      <input
+                        type="checkbox"
+                        checked={pdfToWordTables}
+                        onChange={(e) => setPdfToWordTables(e.target.checked)}
+                      />
+                      Detect &amp; rebuild bordered Word tables
+                    </label>
+                    <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
+                      <input
+                        type="checkbox"
+                        checked={pdfToWordImages}
+                        onChange={(e) => setPdfToWordImages(e.target.checked)}
+                      />
+                      Extract &amp; embed PDF images
+                    </label>
+                  </div>
+                )}
+
+                {tool.slug === "word-to-pdf" && (
+                  <div className="flex flex-wrap items-center gap-3 text-xs">
+                    <span className="font-bold uppercase tracking-wider text-slate-500">
+                      Target Page Size:
+                    </span>
+                    {(["a4", "letter"] as const).map((sz) => (
+                      <button
+                        key={sz}
+                        type="button"
+                        onClick={() => setWordPageSize(sz)}
+                        className={`rounded-xl border px-4 py-1.5 font-semibold uppercase cursor-pointer ${
+                          wordPageSize === sz
+                            ? "border-blue-600 bg-blue-600 text-white"
+                            : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200"
+                        }`}
+                      >
+                        {sz}
+                      </button>
+                    ))}
+                  </div>
+                )}
+
                 {(tool.slug === "pdf-to-jpg" || tool.slug === "pdf-to-png") && (
                   <div className="space-y-3">
                     <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       {tWork("dpiResolutionLabel")}
                     </label>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                       {[
                         { scale: 1, title: "Compact (72 DPI)", desc: "Lightweight web size" },
                         { scale: 2, title: "Standard (144 DPI)", desc: "Recommended clarity" },
                         { scale: 3, title: "High Res (216 DPI)", desc: "Crisp print detail" },
+                        { scale: 4.17, title: "Print HD (300 DPI)", desc: "Maximum detail" },
                       ].map((opt) => (
                         <button
                           key={opt.scale}
@@ -930,65 +1163,117 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                         </button>
                       ))}
                     </div>
-                    {tool.slug === "pdf-to-png" && (
-                      <label className="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-200 cursor-pointer pt-1">
+                    <div className="flex flex-wrap items-center gap-4 pt-1 text-xs">
+                      <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200">
+                        Page Range (optional):
                         <input
-                          type="checkbox"
-                          checked={pngTransparent}
-                          onChange={(e) => setPngTransparent(e.target.checked)}
+                          type="text"
+                          value={pageRangeFilter}
+                          onChange={(e) => setPageRangeFilter(e.target.value)}
+                          placeholder="e.g. 1-3, 5 (blank = all)"
+                          className="w-44 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1"
                         />
-                        Preserve transparent background (for vector PDFs without solid fills)
                       </label>
-                    )}
+                      {tool.slug === "pdf-to-jpg" && (
+                        <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200">
+                          JPEG Quality ({Math.round(jpgQuality * 100)}%):
+                          <input
+                            type="range"
+                            min={0.6}
+                            max={0.95}
+                            step={0.05}
+                            value={jpgQuality}
+                            onChange={(e) => setJpgQuality(Number(e.target.value))}
+                          />
+                        </label>
+                      )}
+                      {tool.slug === "pdf-to-png" && (
+                        <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
+                          <input
+                            type="checkbox"
+                            checked={pngTransparent}
+                            onChange={(e) => setPngTransparent(e.target.checked)}
+                          />
+                          Preserve transparent background (for vector PDFs without solid fills)
+                        </label>
+                      )}
+                    </div>
                   </div>
                 )}
 
                 {tool.slug === "pdf-to-image" && (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
-                        Extraction Mode
-                      </label>
-                      <div className="grid grid-cols-2 gap-2">
-                        {[
-                          { id: "embedded" as const, label: "Extract Embedded Images" },
-                          { id: "pages" as const, label: "Render Full Pages" },
-                        ].map((m) => (
-                          <button
-                            key={m.id}
-                            type="button"
-                            onClick={() => setPdfToImageMode(m.id)}
-                            className={`rounded-xl border py-2 px-2.5 text-xs font-semibold cursor-pointer ${
-                              pdfToImageMode === m.id
-                                ? "border-blue-600 bg-blue-600 text-white"
-                                : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200"
-                            }`}
-                          >
-                            {m.label}
-                          </button>
-                        ))}
+                  <div className="space-y-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
+                          Extraction Mode
+                        </label>
+                        <div className="grid grid-cols-2 gap-2">
+                          {[
+                            { id: "embedded" as const, label: "Extract Embedded Images" },
+                            { id: "pages" as const, label: "Render Full Pages" },
+                          ].map((m) => (
+                            <button
+                              key={m.id}
+                              type="button"
+                              onClick={() => setPdfToImageMode(m.id)}
+                              className={`rounded-xl border py-2 px-2.5 text-xs font-semibold cursor-pointer ${
+                                pdfToImageMode === m.id
+                                  ? "border-blue-600 bg-blue-600 text-white"
+                                  : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200"
+                              }`}
+                            >
+                              {m.label}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                      <div>
+                        <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
+                          Output Image Format
+                        </label>
+                        <div className="grid grid-cols-3 gap-2">
+                          {(["png", "jpg", "webp"] as const).map((fmt) => (
+                            <button
+                              key={fmt}
+                              type="button"
+                              onClick={() => setPdfToImageFmt(fmt)}
+                              className={`rounded-xl border py-2 text-xs font-semibold uppercase cursor-pointer ${
+                                pdfToImageFmt === fmt
+                                  ? "border-blue-600 bg-blue-600 text-white"
+                                  : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200"
+                              }`}
+                            >
+                              {fmt}
+                            </button>
+                          ))}
+                        </div>
                       </div>
                     </div>
-                    <div>
-                      <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
-                        Output Image Format
+                    <div className="flex flex-wrap items-center gap-4 text-xs">
+                      <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200">
+                        Resolution Scale:
+                        <select
+                          value={jpgDpiScale}
+                          onChange={(e) => setJpgDpiScale(Number(e.target.value))}
+                          className="rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1"
+                        >
+                          <option value={1}>72 DPI (Compact)</option>
+                          <option value={2}>144 DPI (Standard)</option>
+                          <option value={3}>216 DPI (High Res)</option>
+                          <option value={4.17}>300 DPI (Print HD)</option>
+                        </select>
                       </label>
-                      <div className="grid grid-cols-3 gap-2">
-                        {(["png", "jpg", "webp"] as const).map((fmt) => (
-                          <button
-                            key={fmt}
-                            type="button"
-                            onClick={() => setPdfToImageFmt(fmt)}
-                            className={`rounded-xl border py-2 text-xs font-semibold uppercase cursor-pointer ${
-                              pdfToImageFmt === fmt
-                                ? "border-blue-600 bg-blue-600 text-white"
-                                : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200"
-                            }`}
-                          >
-                            {fmt}
-                          </button>
-                        ))}
-                      </div>
+                      <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200">
+                        Page Range:
+                        <input
+                          type="text"
+                          value={pageRangeFilter}
+                          onChange={(e) => setPageRangeFilter(e.target.value)}
+                          placeholder="All pages"
+                          className="w-36 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1"
+                        />
+                      </label>
                     </div>
                   </div>
                 )}
@@ -1127,11 +1412,13 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                     <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       {tWork("compressionLevelLabel")}
                     </label>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
                       {[
-                        { id: "recommended" as const, title: tWork("levelRecommended"), desc: "Balanced quality & size" },
+                        { id: "low" as const, title: "Low (High Quality)", desc: "Minimal loss, sharp images + vector text" },
+                        { id: "recommended" as const, title: tWork("levelRecommended"), desc: "Balanced quality & file reduction" },
                         { id: "extreme" as const, title: tWork("levelMaximum"), desc: "Smallest output size" },
-                        { id: "lossless" as const, title: tWork("levelLossless"), desc: "Vector text preserved" },
+                        { id: "lossless" as const, title: tWork("levelLossless"), desc: "100% vector & object compaction" },
+                        { id: "custom" as const, title: "Custom Profile", desc: "Choose JPEG quality & image resolution" },
                         { id: "target" as const, title: "Target File Size", desc: "Fit under portal KB/MB cap" },
                       ].map((lvl) => (
                         <button
@@ -1151,6 +1438,35 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                         </button>
                       ))}
                     </div>
+
+                    {compressLevel === "custom" && (
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 rounded-xl border border-blue-200 dark:border-blue-800 bg-blue-50/50 dark:bg-blue-950/30 p-3.5 text-xs">
+                        <label className="font-semibold text-slate-700 dark:text-slate-200">
+                          Image JPEG Quality ({Math.round(compressCustomQuality * 100)}%)
+                          <input
+                            type="range"
+                            min={0.25}
+                            max={0.95}
+                            step={0.05}
+                            value={compressCustomQuality}
+                            onChange={(e) => setCompressCustomQuality(Number(e.target.value))}
+                            className="w-full mt-1"
+                          />
+                        </label>
+                        <label className="font-semibold text-slate-700 dark:text-slate-200">
+                          Max Embedded Image Dimension ({compressMaxDim} px)
+                          <input
+                            type="range"
+                            min={600}
+                            max={2400}
+                            step={100}
+                            value={compressMaxDim}
+                            onChange={(e) => setCompressMaxDim(Number(e.target.value))}
+                            className="w-full mt-1"
+                          />
+                        </label>
+                      </div>
+                    )}
 
                     {compressLevel === "target" && (
                       <div className="rounded-xl border border-blue-200 dark:border-blue-800 bg-blue-50/50 dark:bg-blue-950/30 p-3.5 space-y-2.5 text-xs">
@@ -1198,15 +1514,29 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                       </div>
                     )}
 
-                    <p className="text-[11px] text-slate-500 dark:text-slate-400">
-                      Note: Recommended, Extreme, and Target modes optimize page bitmaps when smaller. Choose{" "}
-                      <strong>{tWork("levelLossless")}</strong> if your file must keep copyable vector text for ATS resume scanners.
-                    </p>
+                    <div className="flex flex-wrap gap-4 pt-1 text-xs">
+                      <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
+                        <input
+                          type="checkbox"
+                          checked={compressPreserveVectors}
+                          onChange={(e) => setCompressPreserveVectors(e.target.checked)}
+                        />
+                        Preserve sharp vector text &amp; graphics
+                      </label>
+                      <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
+                        <input
+                          type="checkbox"
+                          checked={compressStripMeta}
+                          onChange={(e) => setCompressStripMeta(e.target.checked)}
+                        />
+                        Strip redundant document metadata
+                      </label>
+                    </div>
                   </div>
                 )}
 
                 {tool.slug === "crop-pdf" && (
-                  <div className="space-y-3 text-xs">
+                  <div className="space-y-4 text-xs">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <span className="font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                         Crop Margins (% of Page Width/Height)
@@ -1238,50 +1568,110 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                         </button>
                       </div>
                     </div>
-                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                      {[
-                        { label: "Top (%)", val: cropTopPct, set: setCropTopPct },
-                        { label: "Right (%)", val: cropRightPct, set: setCropRightPct },
-                        { label: "Bottom (%)", val: cropBottomPct, set: setCropBottomPct },
-                        { label: "Left (%)", val: cropLeftPct, set: setCropLeftPct },
-                      ].map((edge) => (
-                        <label key={edge.label} className="block font-semibold text-slate-700 dark:text-slate-200">
-                          {edge.label}
+
+                    <div className="grid grid-cols-1 md:grid-cols-[1fr_180px] gap-4 items-center">
+                      <div className="space-y-3">
+                        <div className="grid grid-cols-2 gap-3">
+                          {[
+                            { label: "Top (%)", val: cropTopPct, set: setCropTopPct },
+                            { label: "Right (%)", val: cropRightPct, set: setCropRightPct },
+                            { label: "Bottom (%)", val: cropBottomPct, set: setCropBottomPct },
+                            { label: "Left (%)", val: cropLeftPct, set: setCropLeftPct },
+                          ].map((edge) => (
+                            <label key={edge.label} className="block font-semibold text-slate-700 dark:text-slate-200">
+                              {edge.label}
+                              <input
+                                type="number"
+                                min={0}
+                                max={45}
+                                value={edge.val}
+                                onChange={(e) => edge.set(Math.max(0, Math.min(45, Number(e.target.value) || 0)))}
+                                className="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-sm text-slate-900 dark:text-white"
+                              />
+                            </label>
+                          ))}
+                        </div>
+                        <div>
+                          <label className="block font-semibold text-slate-700 dark:text-slate-200 mb-1">
+                            Optional Page Range (leave blank to crop every page):
+                          </label>
                           <input
-                            type="number"
-                            min={0}
-                            max={45}
-                            value={edge.val}
-                            onChange={(e) => edge.set(Math.max(0, Math.min(45, Number(e.target.value) || 0)))}
-                            className="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-sm text-slate-900 dark:text-white"
+                            type="text"
+                            value={cropRangeText}
+                            onChange={(e) => setCropRangeText(e.target.value)}
+                            placeholder="e.g. 1-3, 5"
+                            className="w-full sm:w-64 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-sm"
                           />
-                        </label>
-                      ))}
-                    </div>
-                    <div>
-                      <label className="block font-semibold text-slate-700 dark:text-slate-200 mb-1">
-                        Optional Page Range (leave blank to crop every page):
-                      </label>
-                      <input
-                        type="text"
-                        value={cropRangeText}
-                        onChange={(e) => setCropRangeText(e.target.value)}
-                        placeholder="e.g. 1-3, 5"
-                        className="w-full sm:w-64 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-sm"
-                      />
+                        </div>
+                      </div>
+
+                      <div className="mx-auto text-center">
+                        <div className="relative w-36 h-48 mx-auto rounded-lg border border-slate-300 dark:border-slate-700 bg-white overflow-hidden shadow-xs">
+                          {cropPreviewThumb ? (
+                            // eslint-disable-next-line @next/next/no-img-element
+                            <img
+                              src={cropPreviewThumb}
+                              alt="Page 1 crop preview"
+                              className="w-full h-full object-contain"
+                            />
+                          ) : (
+                            <div className="flex h-full items-center justify-center text-[11px] text-slate-400">
+                              Page 1 Preview
+                            </div>
+                          )}
+                          <div
+                            className="absolute border-2 border-blue-600 shadow-[0_0_0_9999px_rgba(15,23,42,0.42)] pointer-events-none"
+                            style={{
+                              top: `${cropTopPct}%`,
+                              right: `${cropRightPct}%`,
+                              bottom: `${cropBottomPct}%`,
+                              left: `${cropLeftPct}%`,
+                            }}
+                          />
+                        </div>
+                        <span className="block mt-1.5 text-[11px] text-slate-500">
+                          Blue frame = kept area
+                        </span>
+                      </div>
                     </div>
                   </div>
                 )}
 
                 {tool.slug === "pdf-to-text" && (
-                  <label className="flex items-center gap-2.5 text-sm font-medium text-slate-700 dark:text-slate-200 cursor-pointer">
-                    <input
-                      type="checkbox"
-                      checked={includePageHeaders}
-                      onChange={(e) => setIncludePageHeaders(e.target.checked)}
-                    />
-                    Include page separators (=== Page 1 ===)
-                  </label>
+                  <div className="flex flex-wrap items-center gap-4 text-xs">
+                    <div className="inline-flex items-center gap-1.5">
+                      <span className="font-bold uppercase tracking-wider text-slate-500 mr-1">
+                        Output Format:
+                      </span>
+                      {(
+                        [
+                          { id: "txt", label: "Plain Text (.txt)" },
+                          { id: "md", label: "Markdown (.md)" },
+                        ] as const
+                      ).map((f) => (
+                        <button
+                          key={f.id}
+                          type="button"
+                          onClick={() => setPdfToTextFormat(f.id)}
+                          className={`rounded-xl border px-3 py-1.5 font-semibold cursor-pointer ${
+                            pdfToTextFormat === f.id
+                              ? "border-blue-600 bg-blue-600 text-white"
+                              : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200"
+                          }`}
+                        >
+                          {f.label}
+                        </button>
+                      ))}
+                    </div>
+                    <label className="flex items-center gap-2 font-medium text-slate-700 dark:text-slate-200 cursor-pointer">
+                      <input
+                        type="checkbox"
+                        checked={includePageHeaders}
+                        onChange={(e) => setIncludePageHeaders(e.target.checked)}
+                      />
+                      Include page separators
+                    </label>
+                  </div>
                 )}
 
                 {tool.slug === "split-pdf" && (
@@ -1314,13 +1704,23 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
 
                     {splitMode === "extract" && (
                       <div className="space-y-3">
-                        <input
-                          type="text"
-                          value={splitRangeText}
-                          onChange={(e) => setSplitRangeText(e.target.value)}
-                          placeholder="1-3, 5"
-                          className="w-full sm:w-72 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-sm text-slate-900 dark:text-white"
-                        />
+                        <div className="flex flex-wrap items-center gap-4">
+                          <input
+                            type="text"
+                            value={splitRangeText}
+                            onChange={(e) => setSplitRangeText(e.target.value)}
+                            placeholder="1-3, 5"
+                            className="w-full sm:w-72 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-sm text-slate-900 dark:text-white"
+                          />
+                          <label className="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
+                            <input
+                              type="checkbox"
+                              checked={splitSeparateFiles}
+                              onChange={(e) => setSplitSeparateFiles(e.target.checked)}
+                            />
+                            Save each selected page as a separate PDF (ZIP)
+                          </label>
+                        </div>
                         {loadingThumbs ? (
                           <div className="flex items-center gap-2 text-xs text-slate-500">
                             <Loader2 className="w-4 h-4 animate-spin text-blue-600" />
@@ -1328,30 +1728,41 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                           </div>
                         ) : (
                           splitThumbnails.length > 0 && (
-                            <div className="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 gap-2.5">
-                              {splitThumbnails.map((thumb) => {
-                                const selected = splitSelectedPages.includes(thumb.pageNumber);
-                                return (
-                                  <button
-                                    key={thumb.pageNumber}
-                                    type="button"
-                                    onClick={() => toggleSplitPage(thumb.pageNumber)}
-                                    className={`rounded-xl border-2 bg-white p-1 cursor-pointer ${
-                                      selected ? "border-blue-600 ring-2 ring-blue-600/20" : "border-slate-200 opacity-70"
-                                    }`}
-                                  >
-                                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                                    <img
-                                      src={thumb.dataUrl}
-                                      alt={`Page ${thumb.pageNumber}`}
-                                      className="w-full h-24 object-contain bg-white rounded-lg"
-                                    />
-                                    <div className="mt-1 text-[11px] font-bold text-slate-700">
-                                      Page {thumb.pageNumber}
-                                    </div>
-                                  </button>
-                                );
-                              })}
+                            <div className="space-y-3">
+                              <div className="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 gap-2.5">
+                                {splitThumbnails.map((thumb) => {
+                                  const selected = splitSelectedPages.includes(thumb.pageNumber);
+                                  return (
+                                    <button
+                                      key={thumb.pageNumber}
+                                      type="button"
+                                      onClick={() => toggleSplitPage(thumb.pageNumber)}
+                                      className={`rounded-xl border-2 bg-white p-1 cursor-pointer ${
+                                        selected ? "border-blue-600 ring-2 ring-blue-600/20" : "border-slate-200 opacity-70"
+                                      }`}
+                                    >
+                                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                                      <img
+                                        src={thumb.dataUrl}
+                                        alt={`Page ${thumb.pageNumber}`}
+                                        className="w-full h-24 object-contain bg-white rounded-lg"
+                                      />
+                                      <div className="mt-1 text-[11px] font-bold text-slate-700">
+                                        Page {thumb.pageNumber}
+                                      </div>
+                                    </button>
+                                  );
+                                })}
+                              </div>
+                              {splitThumbnails.length < splitTotalPages && (
+                                <button
+                                  type="button"
+                                  onClick={loadMoreSplitThumbs}
+                                  className="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-blue-600 hover:border-blue-500 cursor-pointer"
+                                >
+                                  Load More Pages ({splitThumbnails.length} of {splitTotalPages} shown)
+                                </button>
+                              )}
                             </div>
                           )
                         )}
@@ -1377,118 +1788,269 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 )}
 
                 {tool.slug === "add-page-numbers" && (
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
-                    <div>
-                      <label className="block font-bold text-slate-600 dark:text-slate-300 mb-1.5">
-                        Position
+                  <div className="grid grid-cols-1 md:grid-cols-[1fr_150px] gap-4 items-center text-xs">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                      <div>
+                        <label className="block font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+                          Position
+                        </label>
+                        <select
+                          value={numPosition}
+                          onChange={(e) =>
+                            setNumPosition(e.target.value as typeof numPosition)
+                          }
+                          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-slate-900 dark:text-white"
+                        >
+                          <option value="bottom-center">Bottom Center</option>
+                          <option value="bottom-right">Bottom Right</option>
+                          <option value="bottom-left">Bottom Left</option>
+                          <option value="top-center">Top Center</option>
+                          <option value="top-right">Top Right</option>
+                          <option value="top-left">Top Left</option>
+                        </select>
+                      </div>
+                      <div>
+                        <label className="block font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+                          Format
+                        </label>
+                        <select
+                          value={numFormat}
+                          onChange={(e) => setNumFormat(e.target.value as typeof numFormat)}
+                          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-slate-900 dark:text-white"
+                        >
+                          <option value="page-of">Page 1 of 10</option>
+                          <option value="slash">1 / 10</option>
+                          <option value="number">1</option>
+                        </select>
+                      </div>
+                      <div>
+                        <label className="block font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+                          Start Number
+                        </label>
+                        <input
+                          type="number"
+                          min={1}
+                          value={numStart}
+                          onChange={(e) => setNumStart(Math.max(1, Number(e.target.value) || 1))}
+                          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-slate-900 dark:text-white"
+                        />
+                      </div>
+                      <div>
+                        <label className="block font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+                          Font Size ({numFontSize} pt)
+                        </label>
+                        <input
+                          type="number"
+                          min={7}
+                          max={24}
+                          value={numFontSize}
+                          onChange={(e) =>
+                            setNumFontSize(Math.max(7, Math.min(24, Number(e.target.value) || 10)))
+                          }
+                          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-slate-900 dark:text-white"
+                        />
+                      </div>
+                      <div>
+                        <label className="block font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+                          Page Range (optional)
+                        </label>
+                        <input
+                          type="text"
+                          value={numRangeText}
+                          onChange={(e) => setNumRangeText(e.target.value)}
+                          placeholder="All pages"
+                          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-slate-900 dark:text-white"
+                        />
+                      </div>
+                      <div>
+                        <label className="block font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+                          Color
+                        </label>
+                        <input
+                          type="color"
+                          value={numColorHex}
+                          onChange={(e) => setNumColorHex(e.target.value)}
+                          className="h-9 w-12 rounded cursor-pointer"
+                        />
+                      </div>
+                      <label className="sm:col-span-3 inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
+                        <input
+                          type="checkbox"
+                          checked={numSkipFirst}
+                          onChange={(e) => setNumSkipFirst(e.target.checked)}
+                        />
+                        Skip cover / first page
                       </label>
-                      <select
-                        value={numPosition}
-                        onChange={(e) =>
-                          setNumPosition(e.target.value as typeof numPosition)
-                        }
-                        className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-slate-900 dark:text-white"
-                      >
-                        <option value="bottom-center">Bottom Center</option>
-                        <option value="bottom-right">Bottom Right</option>
-                        <option value="bottom-left">Bottom Left</option>
-                        <option value="top-center">Top Center</option>
-                        <option value="top-right">Top Right</option>
-                        <option value="top-left">Top Left</option>
-                      </select>
                     </div>
-                    <div>
-                      <label className="block font-bold text-slate-600 dark:text-slate-300 mb-1.5">
-                        Format
-                      </label>
-                      <select
-                        value={numFormat}
-                        onChange={(e) => setNumFormat(e.target.value as typeof numFormat)}
-                        className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-slate-900 dark:text-white"
-                      >
-                        <option value="page-of">Page 1 of 10</option>
-                        <option value="slash">1 / 10</option>
-                        <option value="number">1</option>
-                      </select>
+
+                    <div className="mx-auto text-center">
+                      <div className="relative w-32 h-44 rounded-lg border border-slate-300 dark:border-slate-700 bg-white p-2 shadow-xs">
+                        <div className="space-y-1.5 opacity-30 mt-3">
+                          <div className="h-1.5 bg-slate-400 rounded w-3/4" />
+                          <div className="h-1.5 bg-slate-300 rounded w-full" />
+                          <div className="h-1.5 bg-slate-300 rounded w-5/6" />
+                        </div>
+                        <span
+                          style={{ color: numColorHex }}
+                          className={`absolute font-bold text-[10px] ${
+                            numPosition === "top-left"
+                              ? "top-2 left-2"
+                              : numPosition === "top-center"
+                                ? "top-2 left-1/2 -translate-x-1/2"
+                                : numPosition === "top-right"
+                                  ? "top-2 right-2"
+                                  : numPosition === "bottom-left"
+                                    ? "bottom-2 left-2"
+                                    : numPosition === "bottom-right"
+                                      ? "bottom-2 right-2"
+                                      : "bottom-2 left-1/2 -translate-x-1/2"
+                          }`}
+                        >
+                          {numFormat === "number"
+                            ? String(numStart)
+                            : numFormat === "slash"
+                              ? `${numStart} / 10`
+                              : `Page ${numStart} of 10`}
+                        </span>
+                      </div>
                     </div>
-                    <div>
-                      <label className="block font-bold text-slate-600 dark:text-slate-300 mb-1.5">
-                        Start Number
-                      </label>
-                      <input
-                        type="number"
-                        min={1}
-                        value={numStart}
-                        onChange={(e) => setNumStart(Math.max(1, Number(e.target.value) || 1))}
-                        className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-slate-900 dark:text-white"
-                      />
-                    </div>
-                    <label className="sm:col-span-3 inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
-                      <input
-                        type="checkbox"
-                        checked={numSkipFirst}
-                        onChange={(e) => setNumSkipFirst(e.target.checked)}
-                      />
-                      Skip cover / first page
-                    </label>
                   </div>
                 )}
 
                 {tool.slug === "add-watermark" && (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-                    <div>
-                      <label className="block font-bold text-slate-600 dark:text-slate-300 mb-1">
-                        Watermark Text
-                      </label>
-                      <input
-                        type="text"
-                        value={watermarkText}
-                        onChange={(e) => setWatermarkText(e.target.value)}
-                        placeholder="CONFIDENTIAL"
-                        className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-900 dark:text-white"
-                      />
+                  <div className="grid grid-cols-1 md:grid-cols-[1fr_150px] gap-4 items-center text-xs">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label className="block font-bold text-slate-600 dark:text-slate-300 mb-1">
+                          Watermark Text
+                        </label>
+                        <input
+                          type="text"
+                          value={watermarkText}
+                          onChange={(e) => setWatermarkText(e.target.value)}
+                          placeholder="CONFIDENTIAL"
+                          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-900 dark:text-white"
+                        />
+                      </div>
+                      <div className="flex items-center gap-4">
+                        <label className="flex-1 font-bold text-slate-600 dark:text-slate-300">
+                          Opacity ({Math.round(watermarkOpacity * 100)}%)
+                          <input
+                            type="range"
+                            min={0.1}
+                            max={0.9}
+                            step={0.05}
+                            value={watermarkOpacity}
+                            onChange={(e) => setWatermarkOpacity(Number(e.target.value))}
+                            className="w-full mt-1"
+                          />
+                        </label>
+                        <label className="font-bold text-slate-600 dark:text-slate-300">
+                          Color
+                          <input
+                            type="color"
+                            value={watermarkColor}
+                            onChange={(e) => setWatermarkColor(e.target.value)}
+                            className="block mt-1 h-8 w-10 rounded cursor-pointer"
+                          />
+                        </label>
+                      </div>
+                      <div className="flex flex-wrap items-center gap-4">
+                        <label className="font-bold text-slate-600 dark:text-slate-300">
+                          Angle (°)
+                          <input
+                            type="number"
+                            value={watermarkAngle}
+                            onChange={(e) => setWatermarkAngle(Number(e.target.value) || 0)}
+                            className="ml-2 w-16 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1"
+                          />
+                        </label>
+                        <label className="font-bold text-slate-600 dark:text-slate-300">
+                          Font Size
+                          <input
+                            type="number"
+                            min={12}
+                            max={120}
+                            value={watermarkFontSize}
+                            onChange={(e) =>
+                              setWatermarkFontSize(Math.max(12, Math.min(120, Number(e.target.value) || 44)))
+                            }
+                            className="ml-2 w-16 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1"
+                          />
+                        </label>
+                      </div>
+                      <div className="flex flex-wrap items-center gap-4">
+                        <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
+                          <input
+                            type="checkbox"
+                            checked={watermarkTiled}
+                            onChange={(e) => setWatermarkTiled(e.target.checked)}
+                          />
+                          Repeat in tiled grid
+                        </label>
+                        <input
+                          type="text"
+                          value={watermarkRangeText}
+                          onChange={(e) => setWatermarkRangeText(e.target.value)}
+                          placeholder="Pages (blank = all)"
+                          className="w-36 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1"
+                        />
+                      </div>
+                      <div className="sm:col-span-2 flex flex-wrap items-center gap-3">
+                        <label className="inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 font-semibold cursor-pointer hover:border-blue-500">
+                          Optional Image/Logo Watermark
+                          <input
+                            type="file"
+                            accept="image/png,image/jpeg"
+                            className="hidden"
+                            onChange={(e) => {
+                              const img = e.target.files?.[0];
+                              if (!img) return;
+                              const reader = new FileReader();
+                              reader.onload = () =>
+                                setWatermarkLogoDataUrl(String(reader.result || ""));
+                              reader.readAsDataURL(img);
+                            }}
+                          />
+                        </label>
+                        {watermarkLogoDataUrl && (
+                          <button
+                            type="button"
+                            onClick={() => setWatermarkLogoDataUrl("")}
+                            className="text-red-600 font-semibold cursor-pointer"
+                          >
+                            Remove Logo
+                          </button>
+                        )}
+                      </div>
                     </div>
-                    <div className="flex items-center gap-4">
-                      <label className="flex-1 font-bold text-slate-600 dark:text-slate-300">
-                        Opacity ({Math.round(watermarkOpacity * 100)}%)
-                        <input
-                          type="range"
-                          min={0.1}
-                          max={0.9}
-                          step={0.05}
-                          value={watermarkOpacity}
-                          onChange={(e) => setWatermarkOpacity(Number(e.target.value))}
-                          className="w-full mt-1"
-                        />
-                      </label>
-                      <label className="font-bold text-slate-600 dark:text-slate-300">
-                        Color
-                        <input
-                          type="color"
-                          value={watermarkColor}
-                          onChange={(e) => setWatermarkColor(e.target.value)}
-                          className="block mt-1 h-8 w-10 rounded cursor-pointer"
-                        />
-                      </label>
-                    </div>
-                    <div className="flex items-center gap-4">
-                      <label className="font-bold text-slate-600 dark:text-slate-300">
-                        Angle (°)
-                        <input
-                          type="number"
-                          value={watermarkAngle}
-                          onChange={(e) => setWatermarkAngle(Number(e.target.value) || 0)}
-                          className="ml-2 w-20 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1"
-                        />
-                      </label>
-                      <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
-                        <input
-                          type="checkbox"
-                          checked={watermarkTiled}
-                          onChange={(e) => setWatermarkTiled(e.target.checked)}
-                        />
-                        Repeat in tiled grid
-                      </label>
+
+                    <div className="mx-auto text-center">
+                      <div className="relative w-32 h-44 rounded-lg border border-slate-300 dark:border-slate-700 bg-white overflow-hidden flex items-center justify-center shadow-xs">
+                        {watermarkLogoDataUrl ? (
+                          // eslint-disable-next-line @next/next/no-img-element
+                          <img
+                            src={watermarkLogoDataUrl}
+                            alt="Watermark preview"
+                            style={{
+                              opacity: watermarkOpacity,
+                              transform: `rotate(${-watermarkAngle}deg)`,
+                            }}
+                            className="max-w-[75%] max-h-[75%] object-contain"
+                          />
+                        ) : (
+                          <span
+                            style={{
+                              color: watermarkColor,
+                              opacity: watermarkOpacity,
+                              transform: `rotate(${-watermarkAngle}deg)`,
+                            }}
+                            className="font-black text-xs tracking-wider select-none"
+                          >
+                            {watermarkText || "WATERMARK"}
+                          </span>
+                        )}
+                      </div>
                     </div>
                   </div>
                 )}
@@ -1546,6 +2108,14 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                         />
                         Allow Editing Pages
                       </label>
+                      <label className="inline-flex items-center gap-2 font-medium text-slate-700 dark:text-slate-200 cursor-pointer">
+                        <input
+                          type="checkbox"
+                          checked={allowAnnotate}
+                          onChange={(e) => setAllowAnnotate(e.target.checked)}
+                        />
+                        Allow Annotating &amp; Forms
+                      </label>
                     </div>
                     <p className="text-[11px] font-medium text-emerald-700 dark:text-emerald-300">
                       Encrypted locally using QPDF WASM AES-256 (with automatic RC4 128-bit fallback if WebAssembly is restricted).
@@ -1583,21 +2153,31 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 )}
 
                 {(tool.slug === "ocr-pdf" || tool.slug === "image-to-text") && (
-                  <div className="flex flex-wrap items-center gap-3 text-xs">
-                    <label className="font-bold text-slate-700 dark:text-slate-200">
-                      Document Language:
+                  <div className="flex flex-wrap items-center gap-4 text-xs">
+                    <div className="flex items-center gap-2">
+                      <label className="font-bold text-slate-700 dark:text-slate-200">
+                        Document Language:
+                      </label>
+                      <select
+                        value={ocrLang}
+                        onChange={(e) => setOcrLang(e.target.value)}
+                        className="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-900 dark:text-white"
+                      >
+                        {OCR_LANGUAGES.map((l) => (
+                          <option key={l.code} value={l.code}>
+                            {l.label}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+                    <label className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
+                      <input
+                        type="checkbox"
+                        checked={ocrEnhance}
+                        onChange={(e) => setOcrEnhance(e.target.checked)}
+                      />
+                      Auto-enhance faint scan contrast
                     </label>
-                    <select
-                      value={ocrLang}
-                      onChange={(e) => setOcrLang(e.target.value)}
-                      className="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-900 dark:text-white"
-                    >
-                      {OCR_LANGUAGES.map((l) => (
-                        <option key={l.code} value={l.code}>
-                          {l.label}
-                        </option>
-                      ))}
-                    </select>
                   </div>
                 )}
 
@@ -1646,13 +2226,26 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                       </button>
                     </div>
                     {aiEngine === "cloud" && (
-                      <input
-                        type="password"
-                        value={byokApiKey}
-                        onChange={(e) => setByokApiKey(e.target.value)}
-                        placeholder="Optional: Paste Gemini or OpenAI key for this session (not saved)"
-                        className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-xs text-slate-900 dark:text-white"
-                      />
+                      <div className="space-y-2.5">
+                        <input
+                          type="password"
+                          value={byokApiKey}
+                          onChange={(e) => setByokApiKey(e.target.value)}
+                          placeholder="Optional: Paste Gemini or OpenAI key for this session (not saved)"
+                          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-xs text-slate-900 dark:text-white"
+                        />
+                        <label className="flex items-start gap-2 rounded-xl border border-cyan-200 dark:border-cyan-800 bg-cyan-50/60 dark:bg-cyan-950/30 p-2.5 text-slate-700 dark:text-slate-200 cursor-pointer">
+                          <input
+                            type="checkbox"
+                            checked={aiCloudConsent}
+                            onChange={(e) => setAiCloudConsent(e.target.checked)}
+                            className="mt-0.5"
+                          />
+                          <span>
+                            I explicitly consent to sending extracted text chunks to the Cloud AI endpoint (<code>/api/ai/process</code>) for LLM processing.
+                          </span>
+                        </label>
+                      </div>
                     )}
                   </div>
                 )}
@@ -1679,7 +2272,24 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                       )}
                     </div>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                      <div>
+                        <label className="block font-bold text-slate-700 dark:text-slate-200 mb-1">
+                          Source Language
+                        </label>
+                        <select
+                          value={translateSourceLang}
+                          onChange={(e) => setTranslateSourceLang(e.target.value)}
+                          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-900 dark:text-white"
+                        >
+                          <option value="auto">Auto-detect</option>
+                          {TRANSLATE_LANGUAGES.map((l) => (
+                            <option key={l.code} value={l.code}>
+                              {l.name}
+                            </option>
+                          ))}
+                        </select>
+                      </div>
                       <div>
                         <label className="block font-bold text-slate-700 dark:text-slate-200 mb-1">
                           Target Language
@@ -1709,6 +2319,20 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                         />
                       </div>
                     </div>
+
+                    <label className="flex items-start gap-2 rounded-xl border border-cyan-200 dark:border-cyan-800 bg-cyan-50/60 dark:bg-cyan-950/30 p-2.5 text-slate-700 dark:text-slate-200 cursor-pointer">
+                      <input
+                        type="checkbox"
+                        checked={aiCloudConsent}
+                        onChange={(e) => setAiCloudConsent(e.target.checked)}
+                        className="mt-0.5"
+                      />
+                      <span>
+                        {hasChromeTranslator
+                          ? "I explicitly consent to sending extracted text to Cloud AI (/api/ai/process) as a fallback if my browser's on-device Translator does not support this language pair."
+                          : "I explicitly consent to sending extracted document text to Cloud AI (/api/ai/process) for translation."}
+                      </span>
+                    </label>
                   </div>
                 )}
 
@@ -1724,12 +2348,22 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             {/* Progress Bar */}
             {converting && (
               <div className="rounded-2xl border border-blue-200 dark:border-blue-800 bg-blue-50/70 dark:bg-blue-950/40 p-4 sm:p-5 space-y-2.5">
-                <div className="flex items-center justify-between text-xs sm:text-sm font-semibold text-blue-900 dark:text-blue-200">
-                  <span className="inline-flex items-center gap-2">
-                    <Loader2 className="w-4 h-4 animate-spin text-blue-600" />
-                    {statusText || tWork("processing")}
+                <div className="flex items-center justify-between gap-2 text-xs sm:text-sm font-semibold text-blue-900 dark:text-blue-200">
+                  <span className="inline-flex items-center gap-2 min-w-0">
+                    <Loader2 className="w-4 h-4 animate-spin text-blue-600 shrink-0" />
+                    <span className="truncate">{statusText || tWork("processing")}</span>
                   </span>
-                  <span>{progress}%</span>
+                  <div className="flex items-center gap-3 shrink-0">
+                    <span>{progress}%</span>
+                    <button
+                      type="button"
+                      onClick={handleCancelConversion}
+                      className="inline-flex items-center gap-1 rounded-lg border border-blue-300 dark:border-blue-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-red-50 hover:text-red-600 cursor-pointer"
+                    >
+                      <X className="w-3.5 h-3.5" />
+                      Cancel
+                    </button>
+                  </div>
                 </div>
                 <div className="h-2.5 w-full overflow-hidden rounded-full bg-blue-100 dark:bg-slate-800">
                   <div
@@ -1909,12 +2543,58 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                   </div>
                 )}
 
+                {result.tablePreview && result.tablePreview.length > 0 && (
+                  <div className="pt-3 border-t border-emerald-200/70 dark:border-emerald-900 space-y-3">
+                    <span className="block text-xs font-bold uppercase tracking-wider text-slate-500">
+                      Detected Spreadsheet / Table Preview
+                    </span>
+                    {result.tablePreview.slice(0, 3).map((sheet, sIdx) => (
+                      <div
+                        key={`${sheet.title}-${sIdx}`}
+                        className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden"
+                      >
+                        <div className="bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-bold text-slate-700 dark:text-slate-200 border-b border-slate-200 dark:border-slate-700">
+                          {sheet.title} ({sheet.rows.length} rows previewed)
+                        </div>
+                        <div className="max-h-64 overflow-auto">
+                          <table className="w-full text-left border-collapse text-xs">
+                            <tbody>
+                              {sheet.rows.slice(0, 30).map((row, rIdx) => (
+                                <tr
+                                  key={rIdx}
+                                  className={
+                                    rIdx === 0
+                                      ? "bg-blue-50/70 dark:bg-blue-950/40 font-semibold text-slate-900 dark:text-white"
+                                      : "border-t border-slate-100 dark:border-slate-800 text-slate-700 dark:text-slate-200"
+                                  }
+                                >
+                                  {row.map((cell, cIdx) => (
+                                    <td
+                                      key={cIdx}
+                                      className="px-2.5 py-1.5 border-r border-slate-100 dark:border-slate-800 last:border-r-0 whitespace-nowrap"
+                                    >
+                                      {cell}
+                                    </td>
+                                  ))}
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
                 {result.textPreview && (
                   <div className="pt-3 border-t border-emerald-200/70 dark:border-emerald-900">
                     <span className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
                       {tWork("outputPreview")}
                     </span>
-                    <pre className="max-h-72 overflow-y-auto whitespace-pre-wrap rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-4 font-mono text-xs leading-relaxed text-slate-800 dark:text-slate-100">
+                    <pre
+                      dir={RTL_SCRIPT_REGEX.test(result.textPreview) ? "rtl" : "ltr"}
+                      className="max-h-72 overflow-y-auto whitespace-pre-wrap rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-4 font-mono text-xs leading-relaxed text-slate-800 dark:text-slate-100"
+                    >
                       {result.textPreview}
                     </pre>
                   </div>

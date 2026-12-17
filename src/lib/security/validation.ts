@@ -10,7 +10,8 @@ export type AllowedFileKind =
   | "webp"
   | "gif"
   | "bmp"
-  | "svg";
+  | "svg"
+  | "heic";
 
 export interface MagicSignatureResult {
   valid: boolean;
@@ -110,6 +111,15 @@ export function inspectMagicBytes(
     headText.slice(8, 12) === "WEBP"
   ) {
     return { valid: true, detectedKind: "webp" };
+  }
+
+  // HEIC / HEIF ISO BMFF: ....ftyp(heic|heix|hevc|hevx|heim|heis|mif1|msf1)
+  if (
+    bytes.length >= 12 &&
+    headText.slice(4, 8) === "ftyp" &&
+    /^(heic|heix|hevc|hevx|heim|heis|mif1|msf1|avci)$/i.test(headText.slice(8, 12))
+  ) {
+    return { valid: true, detectedKind: "heic" };
   }
 
   // ZIP-based OpenXML formats (.docx, .xlsx, .pptx): PK\x03\x04

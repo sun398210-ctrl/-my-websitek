@@ -2,9 +2,18 @@ import type * as PdfJsType from "pdfjs-dist";
 
 let cachedPdfJs: typeof PdfJsType | null = null;
 
+function isNodeEnvironment(): boolean {
+  return (
+    typeof process !== "undefined" &&
+    Boolean(process.versions?.node) &&
+    typeof window === "undefined" &&
+    typeof (globalThis as { WorkerGlobalScope?: unknown }).WorkerGlobalScope === "undefined"
+  );
+}
+
 export async function getPdfJs(): Promise<typeof PdfJsType> {
   if (!cachedPdfJs) {
-    if (typeof window === "undefined") {
+    if (isNodeEnvironment()) {
       const legacy = (await import("pdfjs-dist/legacy/build/pdf.mjs")) as unknown as typeof PdfJsType;
       cachedPdfJs = legacy;
     } else {
@@ -24,7 +33,7 @@ export async function loadPdfJsDocument(
   const copy = new Uint8Array(buffer.slice(0));
 
   let standardFontDataUrl = "/standard_fonts/";
-  if (typeof window === "undefined") {
+  if (isNodeEnvironment()) {
     const path = await import("node:path");
     const fontDir = path.join(process.cwd(), "public", "standard_fonts").replace(/\\/g, "/");
     standardFontDataUrl = fontDir.endsWith("/") ? fontDir : `${fontDir}/`;
@@ -35,7 +44,7 @@ export async function loadPdfJsDocument(
     password: options.password,
     standardFontDataUrl,
     useWorkerFetch: false,
-    ...(typeof window === "undefined" ? { disableWorker: true } : {}),
+    ...(isNodeEnvironment() ? { disableWorker: true } : {}),
   } as Parameters<typeof pdfjs.getDocument>[0]);
 
   try {

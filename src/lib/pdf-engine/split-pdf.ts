@@ -2,8 +2,15 @@ import JSZip from "jszip";
 import { PDFDocument } from "pdf-lib";
 import { loadPdfJsDocument } from "./pdfjs-loader";
 import {
+  createWorkingCanvas,
+  disposeCanvas,
+  loadPdfLibChecked,
+  readValidPdfBuffer,
+} from "./shared";
+import {
   formatBytes,
   stripExtension,
+  throwIfAborted,
   type ConversionResult,
   type GeneratedOutputItem,
   type ProgressCallback,
@@ -16,6 +23,7 @@ export interface SplitPdfOptions {
   selectedPages?: number[]; // 1-based page numbers
   rangeText?: string;
   chunkSize?: number;
+  separateFiles?: boolean;
 }
 
 export interface PageThumbnail {
@@ -59,56 +67,68 @@ export function parsePageRanges(rangeText: string, totalPages: number): number[]
 
 export async function renderPdfThumbnails(
   file: File,
-  maxThumbnails = 24
+  maxThumbnails = 36,
+  startPage = 1
 ): Promise<{ totalPages: number; thumbnails: PageThumbnail[] }> {
   const buffer = await file.arrayBuffer();
   const pdf = await loadPdfJsDocument(buffer);
   const totalPages = pdf.numPages;
-  const count = Math.min(totalPages, maxThumbnails);
+  const first = Math.max(1, startPage);
+  const last = Math.min(totalPages, first + maxThumbnails - 1);
   const thumbnails: PageThumbnail[] = [];
 
-  for (let p = 1; p <= count; p++) {
-    const page = await pdf.getPage(p);
-    const unscaled = page.getViewport({ scale: 1 });
-    const targetWidth = 180;
-    const scale = targetWidth / Math.max(1, unscaled.width);
-    const viewport = page.getViewport({ scale });
+  try {
+    for (let p = first; p <= last; p++) {
+      const page = await pdf.getPage(p);
+      const unscaled = page.getViewport({ scale: 1 });
+      const targetWidth = 180;
+      const scale = targetWidth / Math.max(1, unscaled.width);
+      const viewport = page.getViewport({ scale });
 
-    const canvas = document.createElement("canvas");
-    canvas.width = Math.max(1, Math.floor(viewport.width));
-    canvas.height = Math.max(1, Math.floor(viewport.height));
-    const ctx = canvas.getContext("2d");
-    if (ctx) {
-      ctx.fillStyle = "#ffffff";
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-      await page.render({
-        canvas,
-        canvasContext: ctx,
-        viewport,
-        background: "rgb(255,255,255)",
-      }).promise;
-      thumbnails.push({
-        pageNumber: p,
-        dataUrl: canvas.toDataURL("image/jpeg", 0.72),
-      });
+      const canvas = createWorkingCanvas(viewport.width, viewport.height);
+      const ctx = canvas.getContext("2d") as CanvasRenderingContext2D | null;
+      if (ctx) {
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        await page.render({
+          canvas: canvas as HTMLCanvasElement,
+          canvasContext: ctx,
+          viewport,
+          background: "rgb(255,255,255)",
+        }).promise;
+        if ("toDataURL" in canvas) {
+          thumbnails.push({
+            pageNumber: p,
+            dataUrl: (canvas as HTMLCanvasElement).toDataURL("image/jpeg", 0.72),
+          });
+        }
+      }
+      disposeCanvas(canvas);
     }
-    canvas.width = 0;
-    canvas.height = 0;
+  } finally {
+    await pdf.destroy();
   }
 
-  await pdf.destroy();
   return { totalPages, thumbnails };
+}
+
+function buildCompactPagesSuffix(pages: number[]): string {
+  const joined = pages.join("-");
+  if (joined.length <= 24) return `pages-${joined}`;
+  return `${pages.length}-pages-${pages[0]}-to-${pages[pages.length - 1]}`;
 }
 
 export async function splitPdfFile(
   file: File,
   options: SplitPdfOptions,
-  onProgress?: ProgressCallback
+  onProgress?: ProgressCallback,
+  signal?: AbortSignal
 ): Promise<ConversionResult> {
+  throwIfAborted(signal);
   onProgress?.(10, "Loading PDF document...");
   const baseName = stripExtension(file.name);
-  const bytes = await file.arrayBuffer();
-  const srcPdf = await PDFDocument.load(bytes, { ignoreEncryption: true });
+  const bytes = await readValidPdfBuffer(file);
+  const srcPdf = await loadPdfLibChecked(bytes, { allowEncrypted: false });
   const totalPages = srcPdf.getPageCount();
 
   if (options.mode === "extract") {
@@ -120,8 +140,45 @@ export async function splitPdfFile(
       throw new Error("Select at least one page or enter a page range (e.g. 1-2).");
     }
 
+    if (options.separateFiles && pagesToExtract.length > 1) {
+      const items: GeneratedOutputItem[] = [];
+      for (let idx = 0; idx < pagesToExtract.length; idx++) {
+        throwIfAborted(signal);
+        const pNum = pagesToExtract[idx];
+        const pct = 20 + Math.round(((idx + 1) / pagesToExtract.length) * 68);
+        onProgress?.(pct, `Extracting page ${pNum} (${idx + 1}/${pagesToExtract.length})...`);
+        const singleDoc = await PDFDocument.create();
+        const [copied] = await singleDoc.copyPages(srcPdf, [pNum - 1]);
+        singleDoc.addPage(copied);
+        const outBytes = await singleDoc.save({ useObjectStreams: true });
+        const blob = new Blob([outBytes.slice()], { type: "application/pdf" });
+        items.push({
+          name: `${baseName}-page-${pNum}.pdf`,
+          blob,
+          meta: `Page ${pNum} · ${formatBytes(blob.size)}`,
+        });
+      }
+      const zip = new JSZip();
+      for (const item of items) zip.file(item.name, item.blob);
+      const zipBlob = await zip.generateAsync({ type: "blob" });
+      onProgress?.(100, "Extracted pages ready");
+      return {
+        primaryBlob: zipBlob,
+        primaryFilename: `${baseName}-extracted-pages.zip`,
+        summary: `Extracted ${pagesToExtract.length} separate PDF file(s) from ${totalPages} total pages.`,
+        stats: [
+          { label: "Output PDFs", value: String(items.length) },
+          { label: "Original Pages", value: String(totalPages) },
+          { label: "ZIP Size", value: formatBytes(zipBlob.size) },
+        ],
+        items,
+      };
+    }
+
     onProgress?.(55, `Extracting ${pagesToExtract.length} selected page(s)...`);
     const outPdf = await PDFDocument.create();
+    const title = srcPdf.getTitle();
+    if (title) outPdf.setTitle(title);
     const indices = pagesToExtract.map((p) => p - 1);
     const copied = await outPdf.copyPages(srcPdf, indices);
     for (const p of copied) outPdf.addPage(p);
@@ -133,8 +190,8 @@ export async function splitPdfFile(
 
     return {
       primaryBlob: blob,
-      primaryFilename: `${baseName}-pages-${pagesToExtract.join("-")}.pdf`,
-      summary: `Extracted ${pagesToExtract.length} page${pagesToExtract.length === 1 ? "" : "s"} (${pagesToExtract.join(", ")}) from ${totalPages} pages.`,
+      primaryFilename: `${baseName}-${buildCompactPagesSuffix(pagesToExtract)}.pdf`,
+      summary: `Extracted ${pagesToExtract.length} page${pagesToExtract.length === 1 ? "" : "s"} (${pagesToExtract.slice(0, 12).join(", ")}${pagesToExtract.length > 12 ? "…" : ""}) from ${totalPages} pages.`,
       stats: [
         { label: "Extracted Pages", value: String(pagesToExtract.length) },
         { label: "Original Pages", value: String(totalPages) },
@@ -148,6 +205,7 @@ export async function splitPdfFile(
   const items: GeneratedOutputItem[] = [];
 
   for (let start = 0; start < totalPages; start += chunkSize) {
+    throwIfAborted(signal);
     const end = Math.min(start + chunkSize, totalPages);
     const pct = 18 + Math.round((end / totalPages) * 70);
     onProgress?.(pct, `Creating split part for pages ${start + 1}-${end}...`);
@@ -186,6 +244,7 @@ export async function splitPdfFile(
     };
   }
 
+  throwIfAborted(signal);
   onProgress?.(92, "Bundling split PDFs into ZIP...");
   const zip = new JSZip();
   for (const item of items) {

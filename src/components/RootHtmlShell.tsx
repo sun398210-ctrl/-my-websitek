@@ -43,6 +43,7 @@ export async function RootHtmlShell({
 
   return (
     <html lang={lang} dir={dir} suppressHydrationWarning className="h-full antialiased">
+      {/* eslint-disable-next-line @next/next/no-head-element */}
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
         <script

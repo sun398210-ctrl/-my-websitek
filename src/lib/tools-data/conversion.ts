@@ -963,7 +963,7 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
     seoDescription:
       "Convert Apple HEIC and HEIF photos to clean PDF files locally in your browser. Merge multiple iPhone pictures into one A4 or Letter PDF without uploads.",
     keywords: ["HEIC to PDF", "convert HEIC to PDF", "HEIF to PDF online", "iPhone photo to PDF"],
-    sampleIds: ["product-jpg"],
+    sampleIds: [],
     relatedSlugs: ["image-to-pdf", "jpg-to-pdf", "compress-pdf", "merge-pdf"],
     steps: [
       { title: "Select HEIC/HEIF photos", detail: "Drop one or multiple iPhone .heic photos from Windows, Mac, or iOS." },

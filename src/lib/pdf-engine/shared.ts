@@ -70,6 +70,40 @@ export function parseHexRgb(hex?: string) {
   return rgb(0.1, 0.14, 0.22);
 }
 
+export function isNodeRuntime(): boolean {
+  return (
+    typeof process !== "undefined" &&
+    Boolean(process.versions?.node) &&
+    typeof window === "undefined"
+  );
+}
+
+export function yieldToUi(): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, 0));
+}
+
+export type AnyCanvas = HTMLCanvasElement | OffscreenCanvas;
+
+export function createWorkingCanvas(width: number, height: number): AnyCanvas {
+  const w = Math.max(1, Math.floor(width));
+  const h = Math.max(1, Math.floor(height));
+  if (typeof document !== "undefined") {
+    const c = document.createElement("canvas");
+    c.width = w;
+    c.height = h;
+    return c;
+  }
+  if (typeof OffscreenCanvas !== "undefined") {
+    return new OffscreenCanvas(w, h);
+  }
+  throw new Error("Canvas rendering is unavailable in this environment.");
+}
+
+export function disposeCanvas(canvas: AnyCanvas): void {
+  canvas.width = 0;
+  canvas.height = 0;
+}
+
 export async function readValidPdfBuffer(file: File): Promise<ArrayBuffer> {
   if (!file || file.size === 0) {
     throw new Error(`The file "${file?.name || "PDF"}" is empty (0 bytes).`);
@@ -90,10 +124,16 @@ export async function loadPdfLibChecked(
   buffer: ArrayBuffer,
   options: { allowEncrypted?: boolean } = {}
 ): Promise<PDFDocument> {
+  const allowEncrypted = options.allowEncrypted ?? false;
   try {
     const doc = await PDFDocument.load(buffer, {
-      ignoreEncryption: options.allowEncrypted ?? false,
+      ignoreEncryption: allowEncrypted,
     });
+    if (doc.isEncrypted && !allowEncrypted) {
+      throw new Error(
+        "This PDF is password-protected or encrypted. Please unlock it first using our Unlock PDF tool if you have authorization."
+      );
+    }
     if (doc.getPageCount() === 0) {
       throw new Error("This PDF contains 0 pages.");
     }
@@ -111,13 +151,16 @@ export async function loadPdfLibChecked(
   }
 }
 
-export function canvasToBlob(
-  canvas: HTMLCanvasElement,
+export async function canvasToBlob(
+  canvas: AnyCanvas,
   mimeType: string,
   quality?: number
 ): Promise<Blob> {
+  if (typeof OffscreenCanvas !== "undefined" && canvas instanceof OffscreenCanvas) {
+    return canvas.convertToBlob({ type: mimeType, quality });
+  }
   return new Promise((resolve, reject) => {
-    canvas.toBlob(
+    (canvas as HTMLCanvasElement).toBlob(
       (blob) => {
         if (!blob) {
           reject(new Error(`Browser failed to encode ${mimeType} image.`));

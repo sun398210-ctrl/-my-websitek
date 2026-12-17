@@ -6,6 +6,7 @@ import {
   Download,
   Loader2,
   Send,
+  ShieldCheck,
   Sparkles,
   User as UserIcon,
 } from "lucide-react";
@@ -34,6 +35,7 @@ export function ChatWithPdfWorkspace({ file }: { file: File }) {
   const [indexError, setIndexError] = useState("");
 
   const [engine, setEngine] = useState<"local" | "cloud">("local");
+  const [cloudConsent, setCloudConsent] = useState(false);
   const [apiKey, setApiKey] = useState("");
   const [question, setQuestion] = useState("");
   const [asking, setAsking] = useState(false);
@@ -55,7 +57,7 @@ export function ChatWithPdfWorkspace({ file }: { file: File }) {
             role: "assistant",
             text:
               res.chunks.length > 0
-                ? `Indexed ${res.pageCount} page(s) (${res.wordCount.toLocaleString()} words). Ask anything about "${file.name}" below!`
+                ? `Indexed ${res.pageCount} page(s) (${res.wordCount.toLocaleString()} words, ${res.chunks.length} passage chunks). Ask anything about "${file.name}" below!`
                 : "No selectable text was found in this PDF. Run scanned files through OCR PDF first.",
           },
         ]);
@@ -77,11 +79,28 @@ export function ChatWithPdfWorkspace({ file }: { file: File }) {
     const q = (promptText ?? question).trim();
     if (!q || asking) return;
 
+    if (engine === "cloud" && !cloudConsent) {
+      setMessages((prev) => [
+        ...prev,
+        {
+          id: `consent-${Date.now()}`,
+          role: "assistant",
+          text: "Please check the Cloud AI consent box above before sending document passages over HTTPS, or switch back to Local BM25 (Offline).",
+        },
+      ]);
+      return;
+    }
+
     const userMsg: ChatMessage = {
       id: `u-${Date.now()}`,
       role: "user",
       text: q,
     };
+    const priorHistory = messages
+      .filter((m) => m.id !== "welcome")
+      .slice(-6)
+      .map((m) => ({ role: m.role, text: m.text }));
+
     setMessages((prev) => [...prev, userMsg]);
     if (!promptText) setQuestion("");
     setAsking(true);
@@ -89,6 +108,8 @@ export function ChatWithPdfWorkspace({ file }: { file: File }) {
     try {
       const res = await askPdfQuestion(chunks, q, {
         engine,
+        cloudConsent: engine === "cloud" ? cloudConsent : undefined,
+        history: priorHistory,
         apiKey: apiKey.trim() || undefined,
       });
       setMessages((prev) => [
@@ -149,7 +170,7 @@ export function ChatWithPdfWorkspace({ file }: { file: File }) {
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-3 text-xs">
         <span className="font-semibold text-slate-600 dark:text-slate-300">
-          Indexed {stats.pageCount} pages · {stats.wordCount.toLocaleString()} words
+          Indexed {stats.pageCount} pages · {stats.wordCount.toLocaleString()} words · {chunks.length} chunks
         </span>
 
         <div className="flex flex-wrap items-center gap-2">
@@ -189,13 +210,27 @@ export function ChatWithPdfWorkspace({ file }: { file: File }) {
       </div>
 
       {engine === "cloud" && (
-        <input
-          type="password"
-          value={apiKey}
-          onChange={(e) => setApiKey(e.target.value)}
-          placeholder="Optional: Paste your own Gemini/OpenAI API key (if server AI key isn't configured)"
-          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs text-slate-900 dark:text-white"
-        />
+        <div className="rounded-xl border border-cyan-200 dark:border-cyan-800 bg-cyan-50/60 dark:bg-cyan-950/30 p-3 space-y-2 text-xs">
+          <label className="flex items-start gap-2 font-semibold text-cyan-950 dark:text-cyan-100 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={cloudConsent}
+              onChange={(e) => setCloudConsent(e.target.checked)}
+              className="mt-0.5"
+            />
+            <span>
+              <ShieldCheck className="w-3.5 h-3.5 inline mr-1 text-cyan-600" />
+              I consent to sending matching document excerpts over HTTPS to Cloud AI for this Q&amp;A session.
+            </span>
+          </label>
+          <input
+            type="password"
+            value={apiKey}
+            onChange={(e) => setApiKey(e.target.value)}
+            placeholder="Optional: Paste your own Gemini/OpenAI API key (not stored)"
+            className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs text-slate-900 dark:text-white"
+          />
+        </div>
       )}
 
       {/* Suggested Starter Prompts */}
@@ -245,15 +280,18 @@ export function ChatWithPdfWorkspace({ file }: { file: File }) {
                 </div>
               )}
               {msg.citations && msg.citations.length > 0 && (
-                <div className="mt-2 pt-2 border-t border-slate-200/70 dark:border-slate-700 flex flex-wrap gap-1.5">
-                  {msg.citations.map((c, idx) => (
-                    <span
-                      key={idx}
-                      className="rounded-md bg-white dark:bg-slate-900 px-2 py-0.5 text-[10px] font-bold text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800"
-                    >
-                      Page {c.pageNumber}
-                    </span>
-                  ))}
+                <div className="mt-2 pt-2 border-t border-slate-200/70 dark:border-slate-700 space-y-1">
+                  <div className="flex flex-wrap gap-1.5">
+                    {msg.citations.map((c, idx) => (
+                      <span
+                        key={idx}
+                        title={c.excerpt}
+                        className="rounded-md bg-white dark:bg-slate-900 px-2 py-0.5 text-[10px] font-bold text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800"
+                      >
+                        Page {c.pageNumber}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               )}
             </div>

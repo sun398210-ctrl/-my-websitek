@@ -1,8 +1,10 @@
-import { parsePageRanges } from "./split-pdf";
+import { getVisualPageGeometry, mapVisualCropMargins } from "./pdf-coords";
 import { loadPdfLibChecked, readValidPdfBuffer } from "./shared";
+import { parsePageRanges } from "./split-pdf";
 import {
   formatBytes,
   stripExtension,
+  throwIfAborted,
   type ConversionResult,
   type ProgressCallback,
 } from "./types";
@@ -23,11 +25,13 @@ function clampMarginPct(value: number | undefined): number {
 export async function cropPdfFile(
   file: File,
   options: CropPdfOptions = {},
-  onProgress?: ProgressCallback
+  onProgress?: ProgressCallback,
+  signal?: AbortSignal
 ): Promise<ConversionResult> {
+  throwIfAborted(signal);
   onProgress?.(12, "Validating PDF pages...");
   const buf = await readValidPdfBuffer(file);
-  const doc = await loadPdfLibChecked(buf, { allowEncrypted: true });
+  const doc = await loadPdfLibChecked(buf, { allowEncrypted: false });
   const totalPages = doc.getPageCount();
 
   const topPct = clampMarginPct(options.topPct ?? 6);
@@ -51,24 +55,33 @@ export async function cropPdfFile(
   const pages = doc.getPages();
 
   for (const pNum of targetPages) {
+    throwIfAborted(signal);
     const page = pages[pNum - 1];
     if (!page) continue;
 
-    const currentBox = page.getCropBox();
-    const cropLeft = currentBox.width * (leftPct / 100);
-    const cropRight = currentBox.width * (rightPct / 100);
-    const cropBottom = currentBox.height * (bottomPct / 100);
-    const cropTop = currentBox.height * (topPct / 100);
+    const geom = getVisualPageGeometry(page);
+    const mapped = mapVisualCropMargins(geom.rotation, {
+      topPct,
+      rightPct,
+      bottomPct,
+      leftPct,
+    });
 
-    const newX = currentBox.x + cropLeft;
-    const newY = currentBox.y + cropBottom;
-    const newWidth = Math.max(24, currentBox.width - cropLeft - cropRight);
-    const newHeight = Math.max(24, currentBox.height - cropTop - cropBottom);
+    const cropLeft = geom.cropW * (mapped.pdfLeftPct / 100);
+    const cropRight = geom.cropW * (mapped.pdfRightPct / 100);
+    const cropBottom = geom.cropH * (mapped.pdfBottomPct / 100);
+    const cropTop = geom.cropH * (mapped.pdfTopPct / 100);
+
+    const newX = geom.cropX + cropLeft;
+    const newY = geom.cropY + cropBottom;
+    const newWidth = Math.max(24, geom.cropW - cropLeft - cropRight);
+    const newHeight = Math.max(24, geom.cropH - cropTop - cropBottom);
 
     page.setCropBox(newX, newY, newWidth, newHeight);
     page.setMediaBox(newX, newY, newWidth, newHeight);
   }
 
+  throwIfAborted(signal);
   onProgress?.(90, "Saving cropped PDF...");
   const bytes = await doc.save({ useObjectStreams: true });
   const blob = new Blob([bytes.slice()], { type: "application/pdf" });

@@ -12,16 +12,25 @@ function buildPrompt(body: {
   question?: string;
   targetLanguage?: string;
   style?: string;
+  history?: { role: "user" | "assistant"; text: string }[];
 }): string {
   switch (body.task) {
     case "summarize":
-      return `Summarize the following PDF document clearly in Markdown (${body.style || "detailed"} style). Only state facts grounded in the supplied document.\n\nDOCUMENT:\n${body.text}`;
+      return `Summarize the following PDF document clearly in Markdown (${body.style || "detailed"} style) with sections (Executive Overview, Key Takeaways with [Page N] citations, and Outline). Only state facts grounded in the supplied document.\n\nDOCUMENT:\n${body.text}`;
     case "notes":
-      return `Convert the following PDF text into structured study notes with concise headings, bullet takeaways, key definitions, and action items in Markdown.\n\nDOCUMENT:\n${body.text}`;
-    case "chat":
-      return `Answer the user's question accurately using ONLY the provided PDF passages. Cite page numbers when visible.\n\nQUESTION: ${body.question || ""}\n\nPDF PASSAGES:\n${body.text}`;
+      return `Convert the following PDF text into structured Cornell-style study notes with headings, key terms/definitions, bullet takeaways citing [Page N], and review questions in Markdown.\n\nDOCUMENT:\n${body.text}`;
+    case "chat": {
+      const historyBlock =
+        body.history && body.history.length > 0
+          ? `\nCONVERSATION HISTORY:\n${body.history
+              .slice(-6)
+              .map((h) => `${h.role === "user" ? "User" : "Assistant"}: ${h.text}`)
+              .join("\n")}\n`
+          : "";
+      return `Answer the user's question accurately using ONLY the provided PDF passages. Cite page numbers when visible. If the passages do not contain the answer, state that clearly instead of guessing.${historyBlock}\nQUESTION: ${body.question || ""}\n\nPDF PASSAGES:\n${body.text}`;
+    }
     case "translate":
-      return `Translate the following document text faithfully into ${body.targetLanguage || "Spanish"}. Preserve paragraphs, headings, and lists without omitting information.\n\nDOCUMENT:\n${body.text}`;
+      return `Translate the following document text faithfully into ${body.targetLanguage || "Spanish"}. Preserve paragraph breaks, headings, lists, and [Page N] markers without omitting information.\n\nDOCUMENT:\n${body.text}`;
   }
 }
 
@@ -98,6 +107,7 @@ export async function POST(request: Request) {
       question?: string;
       targetLanguage?: string;
       style?: string;
+      history?: { role: "user" | "assistant"; text: string }[];
       apiKey?: string;
     };
 
@@ -145,6 +155,20 @@ export async function POST(request: Request) {
       );
     }
 
+    const cleanHistory = Array.isArray(body.history)
+      ? body.history
+          .filter(
+            (h) =>
+              (h?.role === "user" || h?.role === "assistant") &&
+              typeof h?.text === "string"
+          )
+          .slice(-6)
+          .map((h) => ({
+            role: h.role,
+            text: sanitizeTextInput(h.text, 1000),
+          }))
+      : undefined;
+
     const prompt = buildPrompt({
       task: body.task,
       text: cleanText,
@@ -153,6 +177,7 @@ export async function POST(request: Request) {
         ? sanitizeTextInput(body.targetLanguage, 50)
         : undefined,
       style: body.style ? sanitizeTextInput(body.style, 30) : undefined,
+      history: cleanHistory,
     });
 
     if (geminiKey) {

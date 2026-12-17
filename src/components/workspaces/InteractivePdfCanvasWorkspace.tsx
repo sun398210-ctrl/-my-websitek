@@ -1,7 +1,9 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
+import type * as PdfJsType from "pdfjs-dist";
 import {
+  ArrowUpRight,
   ChevronLeft,
   ChevronRight,
   Circle,
@@ -10,20 +12,29 @@ import {
   Highlighter,
   ImagePlus,
   Loader2,
+  MessageSquarePlus,
+  MousePointer,
   PenTool,
+  Redo2,
+  Search,
   Square,
   Trash2,
   Type,
   Undo2,
+  ZoomIn,
+  ZoomOut,
 } from "lucide-react";
 import type { PdfOverlayAnnotation } from "@/lib/pdf-engine/edit-bake";
 import { loadPdfJsDocument } from "@/lib/pdf-engine/pdfjs-loader";
 import type { ToolSlug } from "@/lib/tools";
 
 type EditorToolMode =
+  | "select"
   | "text"
+  | "note"
   | "highlight"
   | "draw"
+  | "arrow"
   | "rect"
   | "circle"
   | "whiteout"
@@ -64,6 +75,7 @@ export function InteractivePdfCanvasWorkspace({
   const bgCanvasRef = useRef<HTMLCanvasElement>(null);
   const sigCanvasRef = useRef<HTMLCanvasElement>(null);
   const imgInputRef = useRef<HTMLInputElement>(null);
+  const pdfDocRef = useRef<PdfJsType.PDFDocumentProxy | null>(null);
 
   const [modeOverride, setModeOverride] = useState<{
     slug: ToolSlug;
@@ -77,14 +89,21 @@ export function InteractivePdfCanvasWorkspace({
     (next: EditorToolMode) => setModeOverride({ slug, mode: next }),
     [slug]
   );
+
   const [pageNumber, setPageNumber] = useState(1);
   const [totalPages, setTotalPages] = useState(1);
+  const [loadedDocSeq, setLoadedDocSeq] = useState(0);
+  const [zoom, setZoom] = useState(1.25);
   const [rendering, setRendering] = useState(false);
 
   const [annotations, setAnnotations] = useState<PdfOverlayAnnotation[]>([]);
+  const [redoStack, setRedoStack] = useState<PdfOverlayAnnotation[][]>([]);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+
   const [textInput, setTextInput] = useState("Sample Text");
   const [fontSize, setFontSize] = useState(14);
   const [boldText, setBoldText] = useState(false);
+  const [italicText, setItalicText] = useState(false);
   const [colorHex, setColorHex] = useState(
     slug === "highlight-pdf"
       ? "#fde047"
@@ -94,26 +113,75 @@ export function InteractivePdfCanvasWorkspace({
   );
   const [strokeWidth, setStrokeWidth] = useState(2.5);
 
-  // Uploaded image / signature DataURL ready to place
-  const [pendingImageDataUrl, setPendingImageDataUrl] = useState<string | null>(null);
+  // Uploaded image / signature DataURL + natural aspect ratio
+  const [pendingImage, setPendingImage] = useState<{
+    dataUrl: string;
+    aspect: number;
+  } | null>(null);
   const [sigTab, setSigTab] = useState<"draw" | "type" | "upload">("draw");
   const [typedSignature, setTypedSignature] = useState("Alex Morgan");
+  const [sigFontStyle, setSigFontStyle] = useState<"cursive" | "serif" | "sans">("cursive");
+  const [sigColor, setSigColor] = useState("#0f172a");
+  const [sigIncludeDate, setSigIncludeDate] = useState(true);
   const [sigDrawing, setSigDrawing] = useState(false);
 
-  // Active drag state on stage
+  // Search-to-redact helper
+  const [redactSearchQuery, setRedactSearchQuery] = useState("");
+  const [redactSearchMsg, setRedactSearchMsg] = useState("");
+
+  // Active interaction state on stage
   const [dragStart, setDragStart] = useState<{ x: number; y: number } | null>(null);
   const [dragCurrent, setDragCurrent] = useState<{ x: number; y: number } | null>(null);
   const [activeStroke, setActiveStroke] = useState<{ x: number; y: number }[]>([]);
+  const [movingObj, setMovingObj] = useState<{
+    id: string;
+    action: "move" | "resize";
+    startPt: { x: number; y: number };
+    origAnn: PdfOverlayAnnotation;
+  } | null>(null);
+
+  const commitAnnotations = useCallback(
+    (updater: (prev: PdfOverlayAnnotation[]) => PdfOverlayAnnotation[]) => {
+      setAnnotations((prev) => {
+        const next = updater(prev);
+        setRedoStack([]);
+        return next;
+      });
+    },
+    []
+  );
+
+  const handleUndo = () => {
+    setAnnotations((prev) => {
+      if (prev.length === 0) return prev;
+      setRedoStack((r) => [prev, ...r]);
+      return prev.slice(0, -1);
+    });
+    setSelectedId(null);
+  };
+
+  const handleRedo = () => {
+    setRedoStack((r) => {
+      if (r.length === 0) return r;
+      const [restored, ...rest] = r;
+      setAnnotations(restored);
+      return rest;
+    });
+  };
 
   useEffect(() => {
     onAnnotationsChange(annotations);
   }, [annotations, onAnnotationsChange]);
 
-  // Render PDF background page
+  // Load PDF document once per file change
   useEffect(() => {
     let cancelled = false;
-    async function renderPage() {
+    async function openPdf() {
       setRendering(true);
+      if (pdfDocRef.current) {
+        await pdfDocRef.current.destroy().catch(() => {});
+        pdfDocRef.current = null;
+      }
       try {
         const buf = await file.arrayBuffer();
         const pdf = await loadPdfJsDocument(buf);
@@ -121,12 +189,39 @@ export function InteractivePdfCanvasWorkspace({
           await pdf.destroy();
           return;
         }
+        pdfDocRef.current = pdf;
         setTotalPages(pdf.numPages);
-        const safePage = Math.max(1, Math.min(pdf.numPages, pageNumber));
-        if (safePage !== pageNumber) setPageNumber(safePage);
+        setPageNumber(1);
+        setSelectedId(null);
+        setLoadedDocSeq((s) => s + 1);
+      } catch {
+        // Parent handles corrupt file messaging
+      } finally {
+        if (!cancelled) setRendering(false);
+      }
+    }
+    void openPdf();
+    return () => {
+      cancelled = true;
+      if (pdfDocRef.current) {
+        void pdfDocRef.current.destroy().catch(() => {});
+        pdfDocRef.current = null;
+      }
+    };
+  }, [file]);
 
+  // Render active page from cached PDFDocumentProxy when pageNumber or zoom changes
+  useEffect(() => {
+    let cancelled = false;
+    async function renderActivePage() {
+      const pdf = pdfDocRef.current;
+      if (!pdf) return;
+      setRendering(true);
+      try {
+        const safePage = Math.max(1, Math.min(pdf.numPages, pageNumber));
         const page = await pdf.getPage(safePage);
-        const vp = page.getViewport({ scale: 1.5 });
+        if (cancelled) return;
+        const vp = page.getViewport({ scale: zoom });
         const canvas = bgCanvasRef.current;
         if (canvas) {
           canvas.width = Math.max(1, Math.floor(vp.width));
@@ -143,18 +238,17 @@ export function InteractivePdfCanvasWorkspace({
             }).promise;
           }
         }
-        await pdf.destroy();
       } catch {
-        // Handled by parent file validation
+        // Ignore cancelled render
       } finally {
         if (!cancelled) setRendering(false);
       }
     }
-    void renderPage();
+    void renderActivePage();
     return () => {
       cancelled = true;
     };
-  }, [file, pageNumber]);
+  }, [file, totalPages, pageNumber, zoom, loadedDocSeq]);
 
   const getNormalizedPoint = (e: React.PointerEvent<HTMLDivElement>) => {
     const rect = stageRef.current?.getBoundingClientRect();
@@ -167,17 +261,94 @@ export function InteractivePdfCanvasWorkspace({
     };
   };
 
+  const getAnnBounds = (ann: PdfOverlayAnnotation) => {
+    switch (ann.type) {
+      case "text":
+      case "note":
+        return {
+          x: ann.x,
+          y: ann.y,
+          width:
+            ann.type === "note"
+              ? 0.25
+              : Math.min(0.45, Math.max(0.12, ann.text.length * 0.012)),
+          height: ann.type === "note" ? 0.08 : 0.035,
+        };
+      case "arrow": {
+        const x = Math.min(ann.x1, ann.x2);
+        const y = Math.min(ann.y1, ann.y2);
+        return {
+          x,
+          y,
+          width: Math.max(0.03, Math.abs(ann.x2 - ann.x1)),
+          height: Math.max(0.03, Math.abs(ann.y2 - ann.y1)),
+        };
+      }
+      case "draw": {
+        const xs = ann.points.map((p) => p.x);
+        const ys = ann.points.map((p) => p.y);
+        const minX = Math.min(...xs);
+        const minY = Math.min(...ys);
+        return {
+          x: minX,
+          y: minY,
+          width: Math.max(0.03, Math.max(...xs) - minX),
+          height: Math.max(0.03, Math.max(...ys) - minY),
+        };
+      }
+      case "highlight":
+      case "rect":
+      case "whiteout":
+      case "redact":
+      case "circle":
+      case "image":
+      case "signature":
+        return { x: ann.x, y: ann.y, width: ann.width, height: ann.height };
+    }
+  };
+
   const handleStagePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     const pt = getNormalizedPoint(e);
 
-    if (mode === "text") {
+    if (mode === "select") {
+      const pageAnns = annotations.filter((a) => a.pageNumber === pageNumber);
+      for (let i = pageAnns.length - 1; i >= 0; i--) {
+        const ann = pageAnns[i];
+        const b = getAnnBounds(ann);
+        if (
+          pt.x >= b.x - 0.015 &&
+          pt.x <= b.x + b.width + 0.015 &&
+          pt.y >= b.y - 0.015 &&
+          pt.y <= b.y + b.height + 0.015
+        ) {
+          setSelectedId(ann.id);
+          const nearResizeCorner =
+            "width" in ann &&
+            pt.x >= b.x + b.width - 0.025 &&
+            pt.y >= b.y + b.height - 0.025;
+          e.currentTarget.setPointerCapture(e.pointerId);
+          setMovingObj({
+            id: ann.id,
+            action: nearResizeCorner ? "resize" : "move",
+            startPt: pt,
+            origAnn: ann,
+          });
+          return;
+        }
+      }
+      setSelectedId(null);
+      return;
+    }
+
+    if (mode === "text" || mode === "note") {
       const content = textInput.trim();
       if (!content) return;
-      setAnnotations((prev) => [
+      const newId = `${mode}-${Date.now()}`;
+      commitAnnotations((prev) => [
         ...prev,
         {
-          id: `txt-${Date.now()}`,
-          type: "text",
+          id: newId,
+          type: mode,
           pageNumber,
           x: pt.x,
           y: pt.y,
@@ -185,27 +356,37 @@ export function InteractivePdfCanvasWorkspace({
           fontSize,
           colorHex,
           bold: boldText,
+          italic: italicText,
         },
       ]);
+      setSelectedId(newId);
       return;
     }
 
-    if ((mode === "image" || mode === "signature") && pendingImageDataUrl) {
-      const boxW = mode === "signature" ? 0.26 : 0.25;
-      const boxH = mode === "signature" ? 0.09 : 0.16;
-      setAnnotations((prev) => [
+    if ((mode === "image" || mode === "signature") && pendingImage) {
+      const canvasEl = bgCanvasRef.current;
+      const pageAspect =
+        canvasEl && canvasEl.height > 0 ? canvasEl.width / canvasEl.height : 0.7;
+      const boxW = mode === "signature" ? 0.24 : 0.26;
+      const boxH = Math.max(
+        0.04,
+        Math.min(0.45, (boxW * pageAspect) / Math.max(0.2, pendingImage.aspect))
+      );
+      const newId = `${mode}-${Date.now()}`;
+      commitAnnotations((prev) => [
         ...prev,
         {
-          id: `${mode}-${Date.now()}`,
+          id: newId,
           type: mode,
           pageNumber,
           x: Math.max(0, Math.min(1 - boxW, pt.x - boxW / 2)),
           y: Math.max(0, Math.min(1 - boxH, pt.y - boxH / 2)),
           width: boxW,
           height: boxH,
-          dataUrl: pendingImageDataUrl,
+          dataUrl: pendingImage.dataUrl,
         },
       ]);
+      setSelectedId(newId);
       return;
     }
 
@@ -220,7 +401,8 @@ export function InteractivePdfCanvasWorkspace({
       mode === "rect" ||
       mode === "circle" ||
       mode === "whiteout" ||
-      mode === "redact"
+      mode === "redact" ||
+      mode === "arrow"
     ) {
       e.currentTarget.setPointerCapture(e.pointerId);
       setDragStart(pt);
@@ -230,6 +412,47 @@ export function InteractivePdfCanvasWorkspace({
 
   const handleStagePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
     const pt = getNormalizedPoint(e);
+    if (movingObj) {
+      const dx = pt.x - movingObj.startPt.x;
+      const dy = pt.y - movingObj.startPt.y;
+      setAnnotations((prev) =>
+        prev.map((a) => {
+          if (a.id !== movingObj.id) return a;
+          const orig = movingObj.origAnn;
+          if (movingObj.action === "resize" && "width" in orig && "width" in a) {
+            return {
+              ...a,
+              width: Math.max(0.03, Math.min(1 - orig.x, orig.width + dx)),
+              height: Math.max(0.02, Math.min(1 - orig.y, orig.height + dy)),
+            };
+          }
+          if ("x" in orig && "x" in a) {
+            return {
+              ...a,
+              x: Math.max(0, Math.min(0.95, orig.x + dx)),
+              y: Math.max(0, Math.min(0.95, orig.y + dy)),
+            };
+          }
+          if (orig.type === "arrow" && a.type === "arrow") {
+            return {
+              ...a,
+              x1: orig.x1 + dx,
+              y1: orig.y1 + dy,
+              x2: orig.x2 + dx,
+              y2: orig.y2 + dy,
+            };
+          }
+          if (orig.type === "draw" && a.type === "draw") {
+            return {
+              ...a,
+              points: orig.points.map((p) => ({ x: p.x + dx, y: p.y + dy })),
+            };
+          }
+          return a;
+        })
+      );
+      return;
+    }
     if (mode === "draw" && activeStroke.length > 0) {
       setActiveStroke((prev) => [...prev, pt]);
       return;
@@ -240,8 +463,13 @@ export function InteractivePdfCanvasWorkspace({
   };
 
   const handleStagePointerUp = () => {
+    if (movingObj) {
+      setMovingObj(null);
+      return;
+    }
+
     if (mode === "draw" && activeStroke.length >= 2) {
-      setAnnotations((prev) => [
+      commitAnnotations((prev) => [
         ...prev,
         {
           id: `draw-${Date.now()}`,
@@ -258,50 +486,70 @@ export function InteractivePdfCanvasWorkspace({
     setActiveStroke([]);
 
     if (dragStart && dragCurrent) {
-      const x = Math.min(dragStart.x, dragCurrent.x);
-      const y = Math.min(dragStart.y, dragCurrent.y);
-      const width = Math.abs(dragCurrent.x - dragStart.x);
-      const height = Math.abs(dragCurrent.y - dragStart.y);
-      if (width > 0.012 && height > 0.01) {
-        if (
-          mode === "highlight" ||
-          mode === "rect" ||
-          mode === "whiteout" ||
-          mode === "redact"
-        ) {
-          setAnnotations((prev) => [
+      if (mode === "arrow") {
+        const dist = Math.hypot(dragCurrent.x - dragStart.x, dragCurrent.y - dragStart.y);
+        if (dist > 0.015) {
+          commitAnnotations((prev) => [
             ...prev,
             {
-              id: `${mode}-${Date.now()}`,
-              type: mode,
+              id: `arrow-${Date.now()}`,
+              type: "arrow",
               pageNumber,
-              x,
-              y,
-              width,
-              height,
-              colorHex:
-                mode === "whiteout"
-                  ? "#ffffff"
-                  : mode === "redact"
-                    ? "#000000"
-                    : colorHex,
-              opacity: mode === "highlight" ? 0.35 : 1,
-            },
-          ]);
-        } else if (mode === "circle") {
-          setAnnotations((prev) => [
-            ...prev,
-            {
-              id: `circle-${Date.now()}`,
-              type: "circle",
-              pageNumber,
-              x,
-              y,
-              width,
-              height,
+              x1: dragStart.x,
+              y1: dragStart.y,
+              x2: dragCurrent.x,
+              y2: dragCurrent.y,
               colorHex,
+              strokeWidth,
             },
           ]);
+        }
+      } else {
+        const x = Math.min(dragStart.x, dragCurrent.x);
+        const y = Math.min(dragStart.y, dragCurrent.y);
+        const width = Math.abs(dragCurrent.x - dragStart.x);
+        const height = Math.abs(dragCurrent.y - dragStart.y);
+        if (width > 0.005 && height > 0.005) {
+          if (
+            mode === "highlight" ||
+            mode === "rect" ||
+            mode === "whiteout" ||
+            mode === "redact"
+          ) {
+            commitAnnotations((prev) => [
+              ...prev,
+              {
+                id: `${mode}-${Date.now()}`,
+                type: mode,
+                pageNumber,
+                x,
+                y,
+                width,
+                height,
+                colorHex:
+                  mode === "whiteout"
+                    ? "#ffffff"
+                    : mode === "redact"
+                      ? "#000000"
+                      : colorHex,
+                opacity: mode === "highlight" ? 0.35 : 1,
+              },
+            ]);
+          } else if (mode === "circle") {
+            commitAnnotations((prev) => [
+              ...prev,
+              {
+                id: `circle-${Date.now()}`,
+                type: "circle",
+                pageNumber,
+                x,
+                y,
+                width,
+                height,
+                colorHex,
+              },
+            ]);
+          }
         }
       }
     }
@@ -313,9 +561,15 @@ export function InteractivePdfCanvasWorkspace({
     if (!incoming) return;
     const reader = new FileReader();
     reader.onload = () => {
-      if (typeof reader.result === "string") {
-        setPendingImageDataUrl(reader.result);
-      }
+      if (typeof reader.result !== "string") return;
+      const dataUrl = reader.result;
+      const img = new Image();
+      img.onload = () => {
+        const aspect = img.naturalHeight > 0 ? img.naturalWidth / img.naturalHeight : 1.5;
+        setPendingImage({ dataUrl, aspect });
+      };
+      img.onerror = () => setPendingImage({ dataUrl, aspect: 1.5 });
+      img.src = dataUrl;
     };
     reader.readAsDataURL(incoming);
   };
@@ -328,8 +582,8 @@ export function InteractivePdfCanvasWorkspace({
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
     e.currentTarget.setPointerCapture(e.pointerId);
-    ctx.strokeStyle = "#0f172a";
-    ctx.lineWidth = 2.6;
+    ctx.strokeStyle = sigColor;
+    ctx.lineWidth = 2.8;
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
     ctx.beginPath();
@@ -359,28 +613,95 @@ export function InteractivePdfCanvasWorkspace({
     setSigDrawing(false);
     const canvas = sigCanvasRef.current;
     if (canvas) {
-      setPendingImageDataUrl(canvas.toDataURL("image/png"));
+      setPendingImage({
+        dataUrl: canvas.toDataURL("image/png"),
+        aspect: canvas.width / canvas.height,
+      });
     }
   };
 
   const generateTypedSignaturePng = (name: string) => {
     const canvas = document.createElement("canvas");
-    canvas.width = 480;
-    canvas.height = 140;
+    canvas.width = 500;
+    canvas.height = sigIncludeDate ? 145 : 115;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
     ctx.clearRect(0, 0, canvas.width, canvas.height);
-    ctx.fillStyle = "#0f172a";
-    ctx.font = 'italic 52px "Georgia", "Times New Roman", serif';
+    ctx.fillStyle = sigColor;
+    ctx.font =
+      sigFontStyle === "cursive"
+        ? 'italic 50px "Brush Script MT", "Segoe Script", "Lucida Handwriting", cursive'
+        : sigFontStyle === "serif"
+          ? 'italic 48px "Georgia", "Times New Roman", serif'
+          : 'bold 42px system-ui, -apple-system, sans-serif';
     ctx.textBaseline = "middle";
-    ctx.fillText(name.trim() || "Signature", 24, 65);
-    ctx.font = "13px sans-serif";
-    ctx.fillStyle = "#475569";
-    ctx.fillText(`Signed electronically · ${new Date().toISOString().slice(0, 10)}`, 24, 118);
-    setPendingImageDataUrl(canvas.toDataURL("image/png"));
+    ctx.fillText(name.trim() || "Signature", 20, 56);
+    if (sigIncludeDate) {
+      ctx.font = "13px sans-serif";
+      ctx.fillStyle = "#475569";
+      ctx.fillText(
+        `Signed electronically · ${new Date().toISOString().slice(0, 10)}`,
+        20,
+        118
+      );
+    }
+    setPendingImage({
+      dataUrl: canvas.toDataURL("image/png"),
+      aspect: canvas.width / canvas.height,
+    });
+  };
+
+  const handleFindAndRedact = async () => {
+    const q = redactSearchQuery.trim().toLowerCase();
+    const pdf = pdfDocRef.current;
+    if (!q || !pdf) return;
+    setRedactSearchMsg("");
+    const page = await pdf.getPage(pageNumber);
+    const vp = page.getViewport({ scale: 1 });
+    const tc = await page.getTextContent();
+    const found: PdfOverlayAnnotation[] = [];
+
+    for (const item of tc.items) {
+      if (!("str" in item) || !("transform" in item)) continue;
+      if (!item.str.toLowerCase().includes(q)) continue;
+      const t = item.transform as number[];
+      const fontH = Math.max(10, Math.hypot(t[0], t[1]) || item.height || 12);
+      const itemW = Math.max(20, item.width || item.str.length * fontH * 0.55);
+      // Convert PDF point box to normalized viewport coordinates
+      const rectPts = vp.convertToViewportRectangle([
+        t[4],
+        t[5] - fontH * 0.25,
+        t[4] + itemW,
+        t[5] + fontH * 1.05,
+      ]);
+      const minX = Math.min(rectPts[0], rectPts[2]) / Math.max(1, vp.width);
+      const maxX = Math.max(rectPts[0], rectPts[2]) / Math.max(1, vp.width);
+      const minY = Math.min(rectPts[1], rectPts[3]) / Math.max(1, vp.height);
+      const maxY = Math.max(rectPts[1], rectPts[3]) / Math.max(1, vp.height);
+
+      found.push({
+        id: `redact-${Date.now()}-${found.length}`,
+        type: "redact",
+        pageNumber,
+        x: Math.max(0, minX - 0.004),
+        y: Math.max(0, minY - 0.002),
+        width: Math.min(1, maxX - minX + 0.008),
+        height: Math.min(1, maxY - minY + 0.004),
+        colorHex: "#000000",
+        opacity: 1,
+      });
+    }
+
+    if (found.length === 0) {
+      setRedactSearchMsg(`No matches for "${redactSearchQuery}" on page ${pageNumber}.`);
+    } else {
+      commitAnnotations((prev) => [...prev, ...found]);
+      setRedactSearchMsg(`Added ${found.length} redaction box(es) on page ${pageNumber}.`);
+    }
   };
 
   const pageAnnotations = annotations.filter((a) => a.pageNumber === pageNumber);
+  const selectedAnn = pageAnnotations.find((a) => a.id === selectedId);
 
   const availableTools: {
     id: EditorToolMode;
@@ -388,26 +709,57 @@ export function InteractivePdfCanvasWorkspace({
     icon: React.ComponentType<{ className?: string }>;
   }[] =
     slug === "sign-pdf"
-      ? [{ id: "signature", label: "Signature", icon: PenTool }]
+      ? [
+          { id: "signature", label: "Signature", icon: PenTool },
+          { id: "select", label: "Move / Resize", icon: MousePointer },
+        ]
       : slug === "redact-pdf"
-        ? [{ id: "redact", label: "Redact Box", icon: EyeOff }]
+        ? [
+            { id: "redact", label: "Redact Box", icon: EyeOff },
+            { id: "select", label: "Move / Resize", icon: MousePointer },
+          ]
         : slug === "highlight-pdf"
-          ? [{ id: "highlight", label: "Highlight", icon: Highlighter }]
+          ? [
+              { id: "highlight", label: "Highlight", icon: Highlighter },
+              { id: "select", label: "Move / Resize", icon: MousePointer },
+            ]
           : slug === "draw-on-pdf"
-            ? [{ id: "draw", label: "Pen", icon: PenTool }]
+            ? [
+                { id: "draw", label: "Pen", icon: PenTool },
+                { id: "select", label: "Select / Move", icon: MousePointer },
+              ]
             : slug === "add-text-to-pdf"
-              ? [{ id: "text", label: "Text", icon: Type }]
+              ? [
+                  { id: "text", label: "Text", icon: Type },
+                  { id: "select", label: "Move / Edit", icon: MousePointer },
+                ]
               : slug === "add-images-to-pdf"
-                ? [{ id: "image", label: "Image", icon: ImagePlus }]
-                : [
-                    { id: "text", label: "Text", icon: Type },
-                    { id: "highlight", label: "Highlight", icon: Highlighter },
-                    { id: "draw", label: "Draw", icon: PenTool },
-                    { id: "rect", label: "Rect", icon: Square },
-                    { id: "circle", label: "Circle", icon: Circle },
-                    { id: "whiteout", label: "Whiteout", icon: Eraser },
+                ? [
                     { id: "image", label: "Image", icon: ImagePlus },
-                  ];
+                    { id: "select", label: "Move / Resize", icon: MousePointer },
+                  ]
+                : slug === "annotate-pdf"
+                  ? [
+                      { id: "highlight", label: "Highlight", icon: Highlighter },
+                      { id: "note", label: "Sticky Note", icon: MessageSquarePlus },
+                      { id: "draw", label: "Pen", icon: PenTool },
+                      { id: "arrow", label: "Arrow", icon: ArrowUpRight },
+                      { id: "rect", label: "Rect", icon: Square },
+                      { id: "circle", label: "Circle", icon: Circle },
+                      { id: "text", label: "Text", icon: Type },
+                      { id: "select", label: "Move / Resize", icon: MousePointer },
+                    ]
+                  : [
+                      { id: "select", label: "Select / Move", icon: MousePointer },
+                      { id: "text", label: "Text", icon: Type },
+                      { id: "highlight", label: "Highlight", icon: Highlighter },
+                      { id: "draw", label: "Draw", icon: PenTool },
+                      { id: "arrow", label: "Arrow", icon: ArrowUpRight },
+                      { id: "rect", label: "Rect", icon: Square },
+                      { id: "circle", label: "Circle", icon: Circle },
+                      { id: "whiteout", label: "Whiteout", icon: Eraser },
+                      { id: "image", label: "Image", icon: ImagePlus },
+                    ];
 
   return (
     <div className="space-y-4">
@@ -420,9 +772,35 @@ export function InteractivePdfCanvasWorkspace({
       />
 
       {slug === "redact-pdf" && (
-        <div className="rounded-xl border border-rose-200 dark:border-rose-800 bg-rose-50 dark:bg-rose-950/40 px-4 py-2.5 text-xs text-rose-800 dark:text-rose-200">
-          <strong>Irreversible Redaction:</strong> Drag black boxes over sensitive text.
-          Redacted pages are permanently rasterized at 216 DPI so hidden text cannot be copied or recovered.
+        <div className="rounded-xl border border-rose-200 dark:border-rose-800 bg-rose-50 dark:bg-rose-950/40 px-4 py-3 space-y-2 text-xs text-rose-800 dark:text-rose-200">
+          <p>
+            <strong>Irreversible Redaction:</strong> Drag black boxes over sensitive text.
+            Redacted pages are permanently burned at 216 DPI so underlying text, links, and metadata cannot be copied or recovered.
+          </p>
+          <div className="flex flex-wrap items-center gap-2">
+            <input
+              type="text"
+              value={redactSearchQuery}
+              onChange={(e) => setRedactSearchQuery(e.target.value)}
+              placeholder="Find text on page to auto-redact (e.g. SSN or name)..."
+              className="flex-1 min-w-[200px] rounded-lg border border-rose-300 dark:border-rose-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-slate-900 dark:text-white"
+            />
+            <button
+              type="button"
+              onClick={() => void handleFindAndRedact()}
+              className="inline-flex items-center gap-1 rounded-lg bg-rose-700 px-3 py-1.5 font-semibold text-white hover:bg-rose-800 cursor-pointer"
+            >
+              <Search className="w-3.5 h-3.5" />
+              Mark Matches
+            </button>
+            {redactSearchMsg && <span className="font-semibold">{redactSearchMsg}</span>}
+          </div>
+        </div>
+      )}
+
+      {slug === "sign-pdf" && (
+        <div className="rounded-xl border border-blue-200 dark:border-blue-800 bg-blue-50/70 dark:bg-blue-950/40 px-4 py-2 text-[11px] text-blue-900 dark:text-blue-200">
+          <strong>Electronic Visual Signature:</strong> Embeds a clean visual e-signature into your PDF locally. This is not a PKCS#7 / X.509 cryptographic hardware certificate signature.
         </div>
       )}
 
@@ -450,11 +828,11 @@ export function InteractivePdfCanvasWorkspace({
           })}
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-1.5">
           <button
             type="button"
             disabled={annotations.length === 0}
-            onClick={() => setAnnotations((prev) => prev.slice(0, -1))}
+            onClick={handleUndo}
             className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-40 cursor-pointer"
           >
             <Undo2 className="w-3.5 h-3.5" />
@@ -462,12 +840,33 @@ export function InteractivePdfCanvasWorkspace({
           </button>
           <button
             type="button"
+            disabled={redoStack.length === 0}
+            onClick={handleRedo}
+            className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-40 cursor-pointer"
+          >
+            <Redo2 className="w-3.5 h-3.5" />
+            Redo
+          </button>
+          {selectedId && (
+            <button
+              type="button"
+              onClick={() => {
+                commitAnnotations((prev) => prev.filter((a) => a.id !== selectedId));
+                setSelectedId(null);
+              }}
+              className="inline-flex items-center gap-1 rounded-lg bg-red-50 dark:bg-red-950/60 border border-red-200 dark:border-red-800 px-2.5 py-1 text-xs font-semibold text-red-700 dark:text-red-300 cursor-pointer"
+            >
+              <Trash2 className="w-3.5 h-3.5" />
+              Delete Selected
+            </button>
+          )}
+          <button
+            type="button"
             disabled={pageAnnotations.length === 0}
-            onClick={() =>
-              setAnnotations((prev) =>
-                prev.filter((a) => a.pageNumber !== pageNumber)
-              )
-            }
+            onClick={() => {
+              commitAnnotations((prev) => prev.filter((a) => a.pageNumber !== pageNumber));
+              setSelectedId(null);
+            }}
             className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-semibold text-red-600 hover:bg-red-50 dark:hover:bg-red-950/30 disabled:opacity-40 cursor-pointer"
           >
             <Trash2 className="w-3.5 h-3.5" />
@@ -477,13 +876,13 @@ export function InteractivePdfCanvasWorkspace({
       </div>
 
       {/* Mode-specific Controls */}
-      {mode === "text" && (
+      {(mode === "text" || mode === "note") && (
         <div className="flex flex-wrap items-center gap-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-3 text-xs">
           <input
             type="text"
             value={textInput}
             onChange={(e) => setTextInput(e.target.value)}
-            placeholder="Text to place on click..."
+            placeholder={mode === "note" ? "Review comment note..." : "Text to place on click..."}
             className="flex-1 min-w-[180px] rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-slate-900 dark:text-white"
           />
           <label className="inline-flex items-center gap-1.5 font-semibold text-slate-600 dark:text-slate-300">
@@ -497,13 +896,21 @@ export function InteractivePdfCanvasWorkspace({
               className="w-16 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-1 text-slate-900 dark:text-white"
             />
           </label>
-          <label className="inline-flex items-center gap-1.5 font-semibold text-slate-600 dark:text-slate-300 cursor-pointer">
+          <label className="inline-flex items-center gap-1 font-semibold text-slate-600 dark:text-slate-300 cursor-pointer">
             <input
               type="checkbox"
               checked={boldText}
               onChange={(e) => setBoldText(e.target.checked)}
             />
             Bold
+          </label>
+          <label className="inline-flex items-center gap-1 font-semibold text-slate-600 dark:text-slate-300 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={italicText}
+              onChange={(e) => setItalicText(e.target.checked)}
+            />
+            Italic
           </label>
           <input
             type="color"
@@ -516,10 +923,36 @@ export function InteractivePdfCanvasWorkspace({
         </div>
       )}
 
-      {(mode === "highlight" || mode === "draw" || mode === "rect" || mode === "circle") && (
+      {mode === "select" && (
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2.5 text-xs text-slate-600 dark:text-slate-300">
+          <span>
+            {selectedAnn
+              ? `Selected ${selectedAnn.type} — drag to move, drag bottom-right corner to resize, or edit text below.`
+              : "Click any placed element on the page to move, resize, or delete it."}
+          </span>
+          {selectedAnn && (selectedAnn.type === "text" || selectedAnn.type === "note") && (
+            <input
+              type="text"
+              value={selectedAnn.text}
+              onChange={(e) =>
+                setAnnotations((prev) =>
+                  prev.map((a) =>
+                    a.id === selectedAnn.id && (a.type === "text" || a.type === "note")
+                      ? { ...a, text: e.target.value }
+                      : a
+                  )
+                )
+              }
+              className="rounded-lg border border-blue-400 bg-white dark:bg-slate-800 px-2.5 py-1 text-slate-900 dark:text-white"
+            />
+          )}
+        </div>
+      )}
+
+      {(mode === "highlight" || mode === "draw" || mode === "arrow" || mode === "rect" || mode === "circle") && (
         <div className="flex flex-wrap items-center gap-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-3 text-xs">
           <span className="font-semibold text-slate-600 dark:text-slate-300">Color:</span>
-          {["#fde047", "#86efac", "#f9a8d4", "#1d4ed8", "#dc2626", "#0f172a"].map(
+          {["#fde047", "#86efac", "#f9a8d4", "#93c5fd", "#1d4ed8", "#dc2626", "#0f172a"].map(
             (c) => (
               <button
                 key={c}
@@ -533,7 +966,7 @@ export function InteractivePdfCanvasWorkspace({
               />
             )
           )}
-          {mode === "draw" && (
+          {(mode === "draw" || mode === "arrow") && (
             <label className="inline-flex items-center gap-2 font-semibold text-slate-600 dark:text-slate-300 ml-2">
               Stroke
               <input
@@ -558,11 +991,11 @@ export function InteractivePdfCanvasWorkspace({
             className="inline-flex items-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-2 font-semibold text-white hover:bg-blue-700 cursor-pointer"
           >
             <ImagePlus className="w-4 h-4" />
-            {pendingImageDataUrl ? "Change Overlay Image" : "Select PNG / JPG Image"}
+            {pendingImage ? "Change Overlay Image" : "Select PNG / JPG Image"}
           </button>
           <span className="text-slate-600 dark:text-slate-300">
-            {pendingImageDataUrl
-              ? "Image loaded! Click anywhere on the PDF page below to stamp it."
+            {pendingImage
+              ? "Image loaded (aspect ratio preserved)! Click anywhere on the PDF page below to stamp it, then switch to Move / Resize if needed."
               : "Upload a PNG logo or JPG photo, then click on the page to place it."}
           </span>
         </div>
@@ -591,12 +1024,28 @@ export function InteractivePdfCanvasWorkspace({
                 </button>
               ))}
             </div>
-            {pendingImageDataUrl && (
-              <span className="text-xs font-semibold text-emerald-600">
-                Signature ready — click on the PDF page below to place it!
-              </span>
-            )}
+            <div className="flex items-center gap-2 text-xs">
+              <span className="font-semibold text-slate-500">Ink:</span>
+              {["#0f172a", "#1d4ed8", "#334155"].map((c) => (
+                <button
+                  key={c}
+                  type="button"
+                  onClick={() => setSigColor(c)}
+                  style={{ backgroundColor: c }}
+                  className={`h-5 w-5 rounded-full border-2 cursor-pointer ${
+                    sigColor === c ? "border-blue-500 scale-110" : "border-slate-300"
+                  }`}
+                  aria-label={`Ink ${c}`}
+                />
+              ))}
+            </div>
           </div>
+
+          {pendingImage && (
+            <p className="text-xs font-semibold text-emerald-600">
+              Signature ready — click on the PDF page below to place it (use Move / Resize to reposition).
+            </p>
+          )}
 
           {sigTab === "draw" && (
             <div className="space-y-2">
@@ -614,14 +1063,9 @@ export function InteractivePdfCanvasWorkspace({
                 onClick={() => {
                   const ctx = sigCanvasRef.current?.getContext("2d");
                   if (ctx && sigCanvasRef.current) {
-                    ctx.clearRect(
-                      0,
-                      0,
-                      sigCanvasRef.current.width,
-                      sigCanvasRef.current.height
-                    );
+                    ctx.clearRect(0, 0, sigCanvasRef.current.width, sigCanvasRef.current.height);
                   }
-                  setPendingImageDataUrl(null);
+                  setPendingImage(null);
                 }}
                 className="text-xs font-semibold text-slate-500 hover:text-red-600 cursor-pointer"
               >
@@ -631,7 +1075,7 @@ export function InteractivePdfCanvasWorkspace({
           )}
 
           {sigTab === "type" && (
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2 text-xs">
               <input
                 type="text"
                 value={typedSignature}
@@ -639,10 +1083,27 @@ export function InteractivePdfCanvasWorkspace({
                 placeholder="Your full name"
                 className="rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2 text-sm text-slate-900 dark:text-white"
               />
+              <select
+                value={sigFontStyle}
+                onChange={(e) => setSigFontStyle(e.target.value as typeof sigFontStyle)}
+                className="rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-2.5 py-2"
+              >
+                <option value="cursive">Cursive Script</option>
+                <option value="serif">Formal Serif</option>
+                <option value="sans">Clean Sans</option>
+              </select>
+              <label className="inline-flex items-center gap-1.5 font-semibold text-slate-600 dark:text-slate-300 cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked={sigIncludeDate}
+                  onChange={(e) => setSigIncludeDate(e.target.checked)}
+                />
+                Include Date Stamp
+              </label>
               <button
                 type="button"
                 onClick={() => generateTypedSignaturePng(typedSignature)}
-                className="rounded-lg bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-700 cursor-pointer"
+                className="rounded-lg bg-blue-600 px-4 py-2 font-semibold text-white hover:bg-blue-700 cursor-pointer"
               >
                 Create Typed Signature
               </button>
@@ -661,30 +1122,53 @@ export function InteractivePdfCanvasWorkspace({
         </div>
       )}
 
-      {/* Page Navigation */}
-      <div className="flex items-center justify-between text-xs font-semibold text-slate-600 dark:text-slate-300">
+      {/* Page Navigation & Zoom Bar */}
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-slate-600 dark:text-slate-300">
         <span>
           Page {pageNumber} of {totalPages} · {annotations.length} total edit(s) queued
         </span>
-        <div className="flex items-center gap-1.5">
-          <button
-            type="button"
-            disabled={pageNumber <= 1}
-            onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
-            className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 disabled:opacity-40 cursor-pointer"
-          >
-            <ChevronLeft className="w-3.5 h-3.5" />
-            Prev
-          </button>
-          <button
-            type="button"
-            disabled={pageNumber >= totalPages}
-            onClick={() => setPageNumber((p) => Math.min(totalPages, p + 1))}
-            className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 disabled:opacity-40 cursor-pointer"
-          >
-            Next
-            <ChevronRight className="w-3.5 h-3.5" />
-          </button>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-1.5 py-0.5">
+            <button
+              type="button"
+              disabled={zoom <= 0.75}
+              onClick={() => setZoom((z) => Math.max(0.75, Number((z - 0.25).toFixed(2))))}
+              aria-label="Zoom out"
+              className="p-1 disabled:opacity-40 cursor-pointer"
+            >
+              <ZoomOut className="w-3.5 h-3.5" />
+            </button>
+            <span className="min-w-[44px] text-center">{Math.round(zoom * 100)}%</span>
+            <button
+              type="button"
+              disabled={zoom >= 2.25}
+              onClick={() => setZoom((z) => Math.min(2.25, Number((z + 0.25).toFixed(2))))}
+              aria-label="Zoom in"
+              className="p-1 disabled:opacity-40 cursor-pointer"
+            >
+              <ZoomIn className="w-3.5 h-3.5" />
+            </button>
+          </div>
+          <div className="flex items-center gap-1">
+            <button
+              type="button"
+              disabled={pageNumber <= 1}
+              onClick={() => setPageNumber((p) => Math.max(1, p - 1))}
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 disabled:opacity-40 cursor-pointer"
+            >
+              <ChevronLeft className="w-3.5 h-3.5" />
+              Prev
+            </button>
+            <button
+              type="button"
+              disabled={pageNumber >= totalPages}
+              onClick={() => setPageNumber((p) => Math.min(totalPages, p + 1))}
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 disabled:opacity-40 cursor-pointer"
+            >
+              Next
+              <ChevronRight className="w-3.5 h-3.5" />
+            </button>
+          </div>
         </div>
       </div>
 
@@ -692,10 +1176,13 @@ export function InteractivePdfCanvasWorkspace({
       <div className="overflow-auto rounded-2xl border border-slate-300 dark:border-slate-700 bg-slate-200/70 dark:bg-slate-950 p-3 flex justify-center">
         <div
           ref={stageRef}
+          data-pdf-ready={!rendering && loadedDocSeq > 0 ? "true" : "false"}
           onPointerDown={handleStagePointerDown}
           onPointerMove={handleStagePointerMove}
           onPointerUp={handleStagePointerUp}
-          className="relative inline-block shadow-lg select-none touch-none cursor-crosshair bg-white"
+          className={`relative inline-block shadow-lg select-none touch-none bg-white ${
+            mode === "select" ? "cursor-default" : "cursor-crosshair"
+          }`}
         >
           {rendering && (
             <div className="absolute inset-0 z-20 flex items-center justify-center bg-white/70">
@@ -712,7 +1199,12 @@ export function InteractivePdfCanvasWorkspace({
             className="pointer-events-none absolute inset-0 h-full w-full"
           >
             {pageAnnotations.map((ann) => {
-              if (ann.type === "highlight" || ann.type === "rect" || ann.type === "whiteout" || ann.type === "redact") {
+              if (
+                ann.type === "highlight" ||
+                ann.type === "rect" ||
+                ann.type === "whiteout" ||
+                ann.type === "redact"
+              ) {
                 return (
                   <rect
                     key={ann.id}
@@ -720,14 +1212,16 @@ export function InteractivePdfCanvasWorkspace({
                     y={ann.y * 1000}
                     width={ann.width * 1000}
                     height={ann.height * 1000}
-                    fill={
-                      ann.type === "rect"
-                        ? "none"
-                        : ann.colorHex
-                    }
+                    fill={ann.type === "rect" ? "none" : ann.colorHex}
                     fillOpacity={ann.type === "highlight" ? 0.35 : 1}
-                    stroke={ann.type === "rect" ? ann.colorHex : "none"}
-                    strokeWidth={ann.type === "rect" ? 3 : 0}
+                    stroke={
+                      selectedId === ann.id
+                        ? "#2563eb"
+                        : ann.type === "rect"
+                          ? ann.colorHex
+                          : "none"
+                    }
+                    strokeWidth={selectedId === ann.id || ann.type === "rect" ? 3 : 0}
                   />
                 );
               }
@@ -745,10 +1239,22 @@ export function InteractivePdfCanvasWorkspace({
                   />
                 );
               }
+              if (ann.type === "arrow") {
+                return (
+                  <line
+                    key={ann.id}
+                    x1={ann.x1 * 1000}
+                    y1={ann.y1 * 1000}
+                    x2={ann.x2 * 1000}
+                    y2={ann.y2 * 1000}
+                    stroke={ann.colorHex}
+                    strokeWidth={ann.strokeWidth * 1.5}
+                    strokeLinecap="round"
+                  />
+                );
+              }
               if (ann.type === "draw" && ann.points.length >= 2) {
-                const pts = ann.points
-                  .map((p) => `${p.x * 1000},${p.y * 1000}`)
-                  .join(" ");
+                const pts = ann.points.map((p) => `${p.x * 1000},${p.y * 1000}`).join(" ");
                 return (
                   <polyline
                     key={ann.id}
@@ -774,7 +1280,18 @@ export function InteractivePdfCanvasWorkspace({
               />
             )}
 
-            {dragStart && dragCurrent && (
+            {dragStart && dragCurrent && mode === "arrow" && (
+              <line
+                x1={dragStart.x * 1000}
+                y1={dragStart.y * 1000}
+                x2={dragCurrent.x * 1000}
+                y2={dragCurrent.y * 1000}
+                stroke={colorHex}
+                strokeWidth={strokeWidth * 1.5}
+              />
+            )}
+
+            {dragStart && dragCurrent && mode !== "arrow" && (
               <rect
                 x={Math.min(dragStart.x, dragCurrent.x) * 1000}
                 y={Math.min(dragStart.y, dragCurrent.y) * 1000}
@@ -788,8 +1305,9 @@ export function InteractivePdfCanvasWorkspace({
             )}
           </svg>
 
-          {/* HTML Positioned Text & Image Previews */}
+          {/* HTML Positioned Text, Sticky Notes, Images & Selection Handles */}
           {pageAnnotations.map((ann) => {
+            const isSel = selectedId === ann.id;
             if (ann.type === "text") {
               return (
                 <div
@@ -798,10 +1316,30 @@ export function InteractivePdfCanvasWorkspace({
                     left: `${ann.x * 100}%`,
                     top: `${ann.y * 100}%`,
                     color: ann.colorHex,
-                    fontSize: `${ann.fontSize}px`,
+                    fontSize: `${ann.fontSize * (zoom / 1.25)}px`,
                     fontWeight: ann.bold ? 700 : 400,
+                    fontStyle: ann.italic ? "italic" : "normal",
                   }}
-                  className="pointer-events-none absolute leading-none whitespace-nowrap"
+                  className={`pointer-events-none absolute leading-none whitespace-nowrap ${
+                    isSel ? "ring-2 ring-blue-600 rounded px-0.5 bg-blue-50/40" : ""
+                  }`}
+                >
+                  {ann.text}
+                </div>
+              );
+            }
+            if (ann.type === "note") {
+              return (
+                <div
+                  key={ann.id}
+                  style={{
+                    left: `${ann.x * 100}%`,
+                    top: `${ann.y * 100}%`,
+                    maxWidth: "32%",
+                  }}
+                  className={`pointer-events-none absolute rounded-lg border border-amber-400 bg-amber-100/95 px-2 py-1 text-[11px] font-medium text-slate-800 shadow-xs ${
+                    isSel ? "ring-2 ring-blue-600" : ""
+                  }`}
                 >
                   {ann.text}
                 </div>
@@ -809,19 +1347,28 @@ export function InteractivePdfCanvasWorkspace({
             }
             if (ann.type === "image" || ann.type === "signature") {
               return (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
+                <div
                   key={ann.id}
-                  src={ann.dataUrl}
-                  alt={ann.type}
                   style={{
                     left: `${ann.x * 100}%`,
                     top: `${ann.y * 100}%`,
                     width: `${ann.width * 100}%`,
                     height: `${ann.height * 100}%`,
                   }}
-                  className="pointer-events-none absolute object-contain"
-                />
+                  className={`pointer-events-none absolute ${
+                    isSel ? "ring-2 ring-blue-600" : ""
+                  }`}
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={ann.dataUrl}
+                    alt={ann.type}
+                    className="h-full w-full object-contain"
+                  />
+                  {isSel && (
+                    <span className="absolute -bottom-1 -right-1 h-3 w-3 rounded-sm bg-blue-600 border border-white" />
+                  )}
+                </div>
               );
             }
             return null;

@@ -1,8 +1,9 @@
 import { PDFDocument, type PDFImage } from "pdf-lib";
-import { canvasToBlob } from "./shared";
+import { canvasToBlob, createWorkingCanvas, disposeCanvas } from "./shared";
 import {
   formatBytes,
   stripExtension,
+  throwIfAborted,
   type ConversionResult,
   type ProgressCallback,
 } from "./types";
@@ -25,17 +26,92 @@ const MARGINS = {
   medium: 48,
 };
 
+/**
+ * Reads JPEG EXIF Orientation tag (1..8) from APP1 header so camera photos
+ * taken in portrait/rotated orientation are oriented upright automatically.
+ */
+function readJpegExifOrientation(bytes: Uint8Array): number {
+  if (bytes.length < 12 || bytes[0] !== 0xff || bytes[1] !== 0xd8) return 1;
+  const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+  let offset = 2;
+  while (offset + 4 < bytes.length) {
+    const marker = view.getUint16(offset, false);
+    offset += 2;
+    if (marker === 0xffe1) {
+      if (offset + 10 >= bytes.length) return 1;
+      // Check "Exif\0\0"
+      if (view.getUint32(offset + 2, false) !== 0x45786966) return 1;
+      const tiffStart = offset + 8;
+      const little = view.getUint16(tiffStart, false) === 0x4949;
+      const ifdOffset = view.getUint32(tiffStart + 4, little);
+      const dirStart = tiffStart + ifdOffset;
+      if (dirStart + 2 > bytes.length) return 1;
+      const entries = view.getUint16(dirStart, little);
+      for (let i = 0; i < entries; i++) {
+        const entryOffset = dirStart + 2 + i * 12;
+        if (entryOffset + 12 > bytes.length) break;
+        if (view.getUint16(entryOffset, little) === 0x0112) {
+          return view.getUint16(entryOffset + 8, little);
+        }
+      }
+      return 1;
+    }
+    if ((marker & 0xff00) !== 0xff00) break;
+    const segLen = view.getUint16(offset, false);
+    if (segLen < 2) break;
+    offset += segLen;
+  }
+  return 1;
+}
+
+async function decodeSvgInDom(file: File): Promise<{ bytes: Uint8Array; kind: "png" }> {
+  if (typeof document === "undefined" || typeof Image === "undefined") {
+    throw new Error("SVG rasterization requires a browser environment.");
+  }
+  const url = URL.createObjectURL(file);
+  try {
+    const img = await new Promise<HTMLImageElement>((resolve, reject) => {
+      const el = new Image();
+      el.onload = () => resolve(el);
+      el.onerror = () => reject(new Error(`Unable to decode SVG "${file.name}".`));
+      el.src = url;
+    });
+    const w = Math.max(1, img.naturalWidth || 1200);
+    const h = Math.max(1, img.naturalHeight || 900);
+    const scale = w < 800 ? 2 : 1;
+    const canvas = createWorkingCanvas(w * scale, h * scale);
+    const ctx = canvas.getContext("2d") as CanvasRenderingContext2D | null;
+    if (!ctx) {
+      disposeCanvas(canvas);
+      throw new Error("Could not create canvas context for SVG processing.");
+    }
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    const blob = await canvasToBlob(canvas, "image/png");
+    disposeCanvas(canvas);
+    return { bytes: new Uint8Array(await blob.arrayBuffer()), kind: "png" };
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}
+
 async function normalizeImageBytes(
   file: File,
   preferPng: boolean
 ): Promise<{ bytes: Uint8Array; kind: "png" | "jpg" }> {
-  const bitmap = await createImageBitmap(file);
-  const canvas = document.createElement("canvas");
-  canvas.width = bitmap.width;
-  canvas.height = bitmap.height;
-  const ctx = canvas.getContext("2d");
+  const lower = file.name.toLowerCase();
+  if (lower.endsWith(".svg") || file.type.toLowerCase() === "image/svg+xml") {
+    return decodeSvgInDom(file);
+  }
+
+  const bitmap = await createImageBitmap(file, { imageOrientation: "from-image" });
+  const canvas = createWorkingCanvas(bitmap.width, bitmap.height);
+  const ctx = canvas.getContext("2d") as
+    | CanvasRenderingContext2D
+    | OffscreenCanvasRenderingContext2D
+    | null;
   if (!ctx) {
     bitmap.close();
+    disposeCanvas(canvas);
     throw new Error("Could not create canvas context for image processing.");
   }
 
@@ -51,8 +127,7 @@ async function normalizeImageBytes(
     preferPng ? "image/png" : "image/jpeg",
     preferPng ? undefined : 0.92
   );
-  canvas.width = 0;
-  canvas.height = 0;
+  disposeCanvas(canvas);
   return {
     bytes: new Uint8Array(await blob.arrayBuffer()),
     kind: preferPng ? "png" : "jpg",
@@ -76,6 +151,14 @@ async function decodeHeicImage(
 ): Promise<{ bytes: Uint8Array; kind: "png" | "jpg" }> {
   if (typeof window === "undefined") {
     throw new Error("HEIC/HEIF decoding executes locally inside a browser tab.");
+  }
+  // 1. Try native browser decoder first (works natively in Safari / iOS)
+  if (typeof createImageBitmap === "function") {
+    try {
+      return await normalizeImageBytes(file, preferPng);
+    } catch {
+      // Fall through to heic2any WebAssembly decoder
+    }
   }
   try {
     const mod = await import("heic2any");
@@ -131,7 +214,14 @@ async function embedAnyImage(
       lower.endsWith(".jpg") ||
       lower.endsWith(".jpeg")
     ) {
-      return await pdfDoc.embedJpg(rawBytes);
+      const exifOrientation = readJpegExifOrientation(rawBytes);
+      // If standard upright orientation (1), embed raw JPEG bytes losslessly
+      if (exifOrientation === 1 || typeof createImageBitmap === "undefined") {
+        return await pdfDoc.embedJpg(rawBytes);
+      }
+      // Re-orient upright when EXIF Orientation !== 1
+      const normalized = await normalizeImageBytes(file, false);
+      return await pdfDoc.embedJpg(normalized.bytes);
     }
   } catch {
     // Fallback to canvas normalization below
@@ -146,7 +236,8 @@ async function embedAnyImage(
 export async function convertJpgToPdf(
   files: File[],
   options: JpgToPdfOptions = {},
-  onProgress?: ProgressCallback
+  onProgress?: ProgressCallback,
+  signal?: AbortSignal
 ): Promise<ConversionResult> {
   if (files.length === 0) {
     throw new Error("Please add at least one image file.");
@@ -158,6 +249,7 @@ export async function convertJpgToPdf(
     }
   }
 
+  throwIfAborted(signal);
   const pageSize = options.pageSize ?? "a4";
   const marginPt = MARGINS[options.margin ?? "small"];
   const grid = options.gridLayout ?? "1-up";
@@ -170,6 +262,7 @@ export async function convertJpgToPdf(
 
   const embeddedList: PDFImage[] = [];
   for (let i = 0; i < files.length; i++) {
+    throwIfAborted(signal);
     const pct = 12 + Math.round(((i + 1) / files.length) * 65);
     onProgress?.(pct, `Preparing image ${i + 1} of ${files.length}...`);
     embeddedList.push(await embedAnyImage(pdfDoc, files[i], preferPng));
@@ -210,7 +303,6 @@ export async function convertJpgToPdf(
       }
     }
   } else {
-    // 2-up (1 col x 2 rows) or 4-up (2 cols x 2 rows) on A4/Letter
     const baseDim = pageSize === "letter" ? PAGE_DIMENSIONS.letter : PAGE_DIMENSIONS.a4;
     const cols = grid === "4-up" ? 2 : 1;
     const rows = 2;
@@ -242,6 +334,7 @@ export async function convertJpgToPdf(
     }
   }
 
+  throwIfAborted(signal);
   onProgress?.(94, "Saving PDF...");
   const pdfBytes = await pdfDoc.save({ useObjectStreams: true });
   const blob = new Blob([pdfBytes.slice()], { type: "application/pdf" });

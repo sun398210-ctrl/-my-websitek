@@ -5,19 +5,19 @@ import { getToolPageMetadata } from "@/lib/tool-metadata";
 import { getToolBySlug, TOOLS } from "@/lib/tools";
 
 interface DynamicToolPageProps {
-  params: Promise<{ toolSlug: string }>;
+  params: Promise<{ locale: string }>;
 }
 
 export function generateStaticParams() {
   return TOOLS.map((t) => ({
-    toolSlug: t.slug,
+    locale: t.slug,
   }));
 }
 
 export async function generateMetadata({
   params,
 }: DynamicToolPageProps): Promise<Metadata> {
-  const { toolSlug } = await params;
+  const { locale: toolSlug } = await params;
   const tool = getToolBySlug(toolSlug);
   if (!tool) {
     return { title: "Tool Not Found" };
@@ -26,7 +26,7 @@ export async function generateMetadata({
 }
 
 export default async function DynamicToolPage({ params }: DynamicToolPageProps) {
-  const { toolSlug } = await params;
+  const { locale: toolSlug } = await params;
   const tool = getToolBySlug(toolSlug);
   if (!tool) {
     notFound();

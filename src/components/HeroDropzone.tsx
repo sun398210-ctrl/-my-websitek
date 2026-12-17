@@ -164,7 +164,7 @@ export function HeroDropzone() {
           ref={inputRef}
           type="file"
           multiple
-          accept=".pdf,.docx,.txt,.xlsx,.csv,.pptx,.jpg,.jpeg,.png,.webp,.gif,.bmp,.svg"
+          accept=".pdf,.docx,.txt,.xlsx,.csv,.pptx,.jpg,.jpeg,.png,.webp,.gif,.bmp,.svg,.heic,.heif"
           onChange={(e) => handleFiles(e.target.files)}
           className="hidden"
           aria-label={tDrop("selectFiles")}

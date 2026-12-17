@@ -1,10 +1,28 @@
 export type ProgressCallback = (percent: number, message: string) => void;
 
+export class OperationCancelledError extends Error {
+  constructor(message = "Operation was cancelled by user.") {
+    super(message);
+    this.name = "OperationCancelledError";
+  }
+}
+
+export function throwIfAborted(signal?: AbortSignal): void {
+  if (signal?.aborted) {
+    throw new OperationCancelledError();
+  }
+}
+
 export interface GeneratedOutputItem {
   name: string;
   blob: Blob;
   previewUrl?: string;
   meta?: string;
+}
+
+export interface TablePreviewSheet {
+  title: string;
+  rows: string[][];
 }
 
 export interface ConversionResult {
@@ -13,6 +31,7 @@ export interface ConversionResult {
   summary: string;
   stats: { label: string; value: string }[];
   textPreview?: string;
+  tablePreview?: TablePreviewSheet[];
   items?: GeneratedOutputItem[];
 }
 
