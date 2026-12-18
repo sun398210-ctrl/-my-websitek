@@ -1,6 +1,7 @@
 import { Analytics } from "@vercel/analytics/next";
 import Script from "next/script";
 import { AdSenseScript } from "@/components/AdSenseScript";
+import { AdsterraAds } from "@/components/AdsterraAds";
 import { AuthModal } from "@/components/AuthModal";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
@@ -67,14 +68,7 @@ export async function RootHtmlShell({
             <Script id="ga4-init" strategy="afterInteractive">
               {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${gaId}');`}
             </Script>
-            <Script
-  strategy="afterInteractive"
-  async
-  src="https://bauval.org/21/ad886174e9fb61dca9743a7a4211cb68"/>
-<div id="container-ad886174e9fb61dca9743a7a4211cb68"></div>
-<Script strategy="afterInteractive" data-cfasync="false" src="https://bauval.org/14/6a9f7701e92b52dd6230118af76ab5dc" />
           </>
-          
         )}
 
         {gtmId && /^GTM-[A-Z0-9]+$/i.test(gtmId) && (
@@ -89,6 +83,7 @@ export async function RootHtmlShell({
             <main id="main-content" className="flex-1">
               {children}
             </main>
+            <AdsterraAds />
             <Footer />
             <AuthModal />
           </AppProvider>
