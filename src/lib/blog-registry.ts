@@ -520,6 +520,386 @@ export const BLOG_REGISTRY: Record<string, BlogRegistryEntry> = {
       afterSectionIndex: 1,
     },
   },
+  "excel-to-pdf-convert-spreadsheets-guide": {
+    sourceSlug: "excel-to-pdf-convert-spreadsheets-guide",
+    primaryKeyword: "Excel to PDF",
+    relatedToolSlug: "excel-to-pdf",
+    relatedBlogSlugs: [
+      "pdf-to-excel-extract-tables-guide",
+      "extract-tables-from-pdf-csv-json-guide",
+      "word-to-pdf-complete-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/excel-to-pdf-workflow.webp",
+      width: 1200,
+      height: 675,
+      alt: "Excel to PDF workflow turning XLSX and CSV spreadsheets into paginated PDF reports with live interface preview",
+      caption:
+        "Choose Portrait for narrow lists or Landscape for 6+ columns so multi-sheet .xlsx workbooks and .csv tables paginate cleanly in browser RAM.",
+      afterSectionIndex: 1,
+    },
+  },
+  "powerpoint-to-pdf-convert-slides-guide": {
+    sourceSlug: "powerpoint-to-pdf-convert-slides-guide",
+    primaryKeyword: "PowerPoint to PDF",
+    relatedToolSlug: "powerpoint-to-pdf",
+    relatedBlogSlugs: [
+      "pdf-to-ppt-powerpoint-guide",
+      "word-to-pdf-complete-guide",
+      "how-to-compress-pdf-file",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/powerpoint-to-pdf-workflow.webp",
+      width: 1200,
+      height: 675,
+      alt: "PowerPoint to PDF guide locking PPTX slides into universal PDF decks paired with live browser interface",
+      caption:
+        "Convert modern .pptx presentations into locked widescreen PDF handouts locally—ideal for pitch decks, lectures, and email review.",
+      afterSectionIndex: 1,
+    },
+  },
+  "png-to-pdf-convert-screenshots-guide": {
+    sourceSlug: "png-to-pdf-convert-screenshots-guide",
+    primaryKeyword: "PNG to PDF",
+    relatedToolSlug: "png-to-pdf",
+    relatedBlogSlugs: [
+      "pdf-to-png-guide",
+      "how-to-convert-image-to-pdf",
+      "jpg-to-pdf-complete-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/png-to-pdf-lossless-guide.webp",
+      width: 1200,
+      height: 675,
+      alt: "Lossless PNG to PDF screenshot guide comparing Fit-to-Image and A4 layouts with white or transparent backdrops",
+      caption:
+        "Embed screenshots, charts, and transparent logos losslessly so crisp UI labels never suffer blocky JPEG compression halos.",
+      afterSectionIndex: 1,
+    },
+  },
+  "extract-pdf-pages-save-selected-guide": {
+    sourceSlug: "extract-pdf-pages-save-selected-guide",
+    primaryKeyword: "Extract PDF Pages",
+    relatedToolSlug: "extract-pdf-pages",
+    relatedBlogSlugs: [
+      "how-to-split-pdf-pages",
+      "reorder-pdf-pages-arrange-sequence-guide",
+      "organize-delete-number-pdf-pages-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/extract-pdf-pages-selector.webp",
+      width: 1200,
+      height: 675,
+      alt: "Extract PDF Pages thumbnail selector guide showing custom ranges like 1, 4, 9 and 4-7 vs Split and Delete tools",
+      caption:
+        "Copy original PDF page dictionaries losslessly for non-consecutive ranges instead of re-encoding through Print-to-PDF.",
+      afterSectionIndex: 1,
+    },
+  },
+  "rotate-pdf-pages-permanently-guide": {
+    sourceSlug: "rotate-pdf-pages-permanently-guide",
+    primaryKeyword: "Rotate PDF",
+    relatedToolSlug: "rotate-pdf",
+    relatedBlogSlugs: [
+      "ocr-pdf-make-scanned-documents-searchable",
+      "reorder-pdf-pages-arrange-sequence-guide",
+      "organize-delete-number-pdf-pages-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/rotate-pdf-permanent-fix.webp",
+      width: 1200,
+      height: 675,
+      alt: "Permanent Rotate PDF guide explaining 90, 180, and 270 degree /Rotate metadata updates vs temporary viewer rotation",
+      caption:
+        "Save permanent upright page rotation metadata locally so sideways scans open cleanly across viewers, printers, and OCR engines.",
+      afterSectionIndex: 1,
+    },
+  },
+  "reorder-pdf-pages-arrange-sequence-guide": {
+    sourceSlug: "reorder-pdf-pages-arrange-sequence-guide",
+    primaryKeyword: "Reorder PDF Pages",
+    relatedToolSlug: "reorder-pdf-pages",
+    relatedBlogSlugs: [
+      "extract-pdf-pages-save-selected-guide",
+      "rotate-pdf-pages-permanently-guide",
+      "how-to-merge-pdf-online-free",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/reorder-pdf-pages-sequence.webp",
+      width: 1200,
+      height: 675,
+      alt: "Reorder PDF Pages visual grid guide showing thumbnail sorting and one-click Reverse Order workflow",
+      caption:
+        "Fix backwards stack scans or move cover letters to page 1 losslessly by sorting internal page-tree order inside browser RAM.",
+      afterSectionIndex: 1,
+    },
+  },
+  "duplicate-pdf-pages-clone-template-guide": {
+    sourceSlug: "duplicate-pdf-pages-clone-template-guide",
+    primaryKeyword: "Duplicate PDF Pages",
+    relatedToolSlug: "duplicate-pdf-pages",
+    relatedBlogSlugs: [
+      "reorder-pdf-pages-arrange-sequence-guide",
+      "extract-pdf-pages-save-selected-guide",
+      "fill-pdf-forms-acroform-flat-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/duplicate-pdf-pages-templates.webp",
+      width: 1200,
+      height: 675,
+      alt: "Duplicate PDF Pages workflow showing in-place cloning for blank notes templates and print runs",
+      caption:
+        "Insert lossless clones right next to selected thumbnails without tedious split, rename, and re-merge detours.",
+      afterSectionIndex: 1,
+    },
+  },
+  "batch-compress-pdf-multiple-files-guide": {
+    sourceSlug: "batch-compress-pdf-multiple-files-guide",
+    primaryKeyword: "Batch Compress PDF",
+    relatedToolSlug: "batch-compress-pdf",
+    relatedBlogSlugs: [
+      "how-to-compress-pdf-file",
+      "how-to-merge-pdf-online-free",
+      "pdf-document-analysis-metadata-fonts-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/batch-compress-pdf-zip-flow.webp",
+      width: 1200,
+      height: 675,
+      alt: "Batch Compress PDF workflow comparing Lossless, Recommended, and Maximum profiles with deduplicated ZIP output",
+      caption:
+        "Queue multiple PDFs locally with per-file Smart Size Guard checks and save every optimized document in one clean ZIP archive.",
+      afterSectionIndex: 1,
+    },
+  },
+  "add-watermark-to-pdf-text-logo-guide": {
+    sourceSlug: "add-watermark-to-pdf-text-logo-guide",
+    primaryKeyword: "Add Watermark to PDF",
+    relatedToolSlug: "add-watermark",
+    relatedBlogSlugs: [
+      "protect-pdf-password-security-guide",
+      "redact-pdf-permanently-black-out-guide",
+      "sign-pdf-online-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/add-watermark-opacity-guide.webp",
+      width: 1200,
+      height: 675,
+      alt: "Add Watermarks guide showing 12-25% opacity best practices, diagonal vs tiled layouts, and security boundaries",
+      caption:
+        "Stamp subtle DRAFT, CONFIDENTIAL, or transparent PNG logo marks cleanly across pages—while pairing Protect or Redact PDF for real security.",
+      afterSectionIndex: 1,
+    },
+  },
+  "annotate-pdf-comments-markups-guide": {
+    sourceSlug: "annotate-pdf-comments-markups-guide",
+    primaryKeyword: "Annotate PDF Online",
+    relatedToolSlug: "annotate-pdf",
+    relatedBlogSlugs: [
+      "highlight-pdf-online-study-review-guide",
+      "draw-on-pdf-freehand-stylus-guide",
+      "how-to-edit-pdf-online",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/annotate-pdf-markup-studio.webp",
+      width: 1200,
+      height: 675,
+      alt: "Annotate PDF markup studio guide with team color legend for highlights, sticky notes, shapes, and ink",
+      caption:
+        "Combine translucent highlights, comment callouts, shapes, and freehand pens inside one private browser review workspace.",
+      afterSectionIndex: 1,
+    },
+  },
+  "highlight-pdf-online-study-review-guide": {
+    sourceSlug: "highlight-pdf-online-study-review-guide",
+    primaryKeyword: "Highlight PDF Online",
+    relatedToolSlug: "highlight-pdf",
+    relatedBlogSlugs: [
+      "annotate-pdf-comments-markups-guide",
+      "pdf-to-notes-study-outlines-guide",
+      "ocr-pdf-make-scanned-documents-searchable",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/highlight-pdf-color-system.webp",
+      width: 1200,
+      height: 675,
+      alt: "Highlight PDF four-color revision system showing translucent band highlighting over digital and scanned PDFs",
+      caption:
+        "Smooth translucent highlight bands work on both vector text and flat scanned pages without hiding underlying dark ink.",
+      afterSectionIndex: 1,
+    },
+  },
+  "draw-on-pdf-freehand-stylus-guide": {
+    sourceSlug: "draw-on-pdf-freehand-stylus-guide",
+    primaryKeyword: "Draw on PDF Online",
+    relatedToolSlug: "draw-on-pdf",
+    relatedBlogSlugs: [
+      "annotate-pdf-comments-markups-guide",
+      "sign-pdf-online-guide",
+      "highlight-pdf-online-study-review-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/draw-on-pdf-vector-ink.webp",
+      width: 1200,
+      height: 675,
+      alt: "Draw on PDF freehand vector ink workflow supporting mouse, touch, and stylus input with crisp export",
+      caption:
+        "Sketch arrows, circles, checks, and handwritten feedback with vector path export so original PDF typography remains razor sharp.",
+      afterSectionIndex: 1,
+    },
+  },
+  "fill-pdf-forms-acroform-flat-guide": {
+    sourceSlug: "fill-pdf-forms-acroform-flat-guide",
+    primaryKeyword: "Fill PDF Forms Online",
+    relatedToolSlug: "fill-pdf-forms",
+    relatedBlogSlugs: [
+      "sign-pdf-online-guide",
+      "how-to-edit-pdf-online",
+      "protect-pdf-password-security-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/fill-pdf-forms-workflow.webp",
+      width: 1200,
+      height: 675,
+      alt: "Fill PDF Forms guide comparing interactive AcroForm widgets, flat click-to-type mode, and optional flattening",
+      caption:
+        "Complete fillable text inputs, checkboxes, radio groups, and dropdowns—or type directly on flat forms—all inside browser RAM.",
+      afterSectionIndex: 1,
+    },
+  },
+  "redact-pdf-permanently-black-out-guide": {
+    sourceSlug: "redact-pdf-permanently-black-out-guide",
+    primaryKeyword: "Redact PDF Permanently",
+    relatedToolSlug: "redact-pdf",
+    relatedBlogSlugs: [
+      "protect-pdf-password-security-guide",
+      "pdf-document-analysis-metadata-fonts-guide",
+      "add-watermark-to-pdf-text-logo-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/redact-pdf-burn-in-vs-whiteout.webp",
+      width: 1200,
+      height: 675,
+      alt: "Security comparison between unsafe visual whiteout rectangles and irreversible raster burn-in PDF redaction",
+      caption:
+        "True burn-in redaction flattens masked pages locally so hidden SSNs, bank numbers, and addresses cannot be copied or found via Ctrl+F.",
+      afterSectionIndex: 1,
+    },
+  },
+  "ai-pdf-summarizer-local-cloud-guide": {
+    sourceSlug: "ai-pdf-summarizer-local-cloud-guide",
+    primaryKeyword: "AI PDF Summarizer",
+    relatedToolSlug: "ai-pdf-summarizer",
+    relatedBlogSlugs: [
+      "chat-with-pdf-page-citations-guide",
+      "pdf-to-notes-study-outlines-guide",
+      "ocr-pdf-make-scanned-documents-searchable",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/ai-pdf-summarizer-modes.webp",
+      width: 1200,
+      height: 675,
+      alt: "AI PDF Summarizer guide comparing 100% local extractive NLP against explicit consent-based cloud AI synthesis",
+      caption:
+        "Pick zero-upload extractive NLP for confidential briefs or explicit opt-in cloud synthesis—exported cleanly as Markdown, Word, or TXT.",
+      afterSectionIndex: 1,
+    },
+  },
+  "chat-with-pdf-page-citations-guide": {
+    sourceSlug: "chat-with-pdf-page-citations-guide",
+    primaryKeyword: "Chat With PDF",
+    relatedToolSlug: "chat-with-pdf",
+    relatedBlogSlugs: [
+      "ai-pdf-summarizer-local-cloud-guide",
+      "pdf-to-notes-study-outlines-guide",
+      "pdf-document-analysis-metadata-fonts-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/chat-with-pdf-citations-flow.webp",
+      width: 1200,
+      height: 675,
+      alt: "Chat With PDF grounded BM25 local retrieval diagram delivering page-cited answers without hallucination",
+      caption:
+        "Local page-level indexing answers natural questions with verifiable source citations and honestly reports when information is absent.",
+      afterSectionIndex: 1,
+    },
+  },
+  "pdf-to-notes-study-outlines-guide": {
+    sourceSlug: "pdf-to-notes-study-outlines-guide",
+    primaryKeyword: "PDF to Notes",
+    relatedToolSlug: "pdf-to-notes",
+    relatedBlogSlugs: [
+      "highlight-pdf-online-study-review-guide",
+      "ai-pdf-summarizer-local-cloud-guide",
+      "chat-with-pdf-page-citations-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/pdf-to-notes-cornell-flow.webp",
+      width: 1200,
+      height: 675,
+      alt: "PDF to Notes Cornell-style study outline guide exporting glossary definitions and bullets to Markdown or Word",
+      caption:
+        "Convert dense lectures and articles into scannable headings, glossary terms, and active-recall notes for Notion, Obsidian, or Word.",
+      afterSectionIndex: 1,
+    },
+  },
+  "extract-tables-from-pdf-csv-json-guide": {
+    sourceSlug: "extract-tables-from-pdf-csv-json-guide",
+    primaryKeyword: "Extract Tables From PDF",
+    relatedToolSlug: "extract-tables-from-pdf",
+    relatedBlogSlugs: [
+      "pdf-to-excel-extract-tables-guide",
+      "excel-to-pdf-convert-spreadsheets-guide",
+      "pdf-document-analysis-metadata-fonts-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/extract-tables-multi-format.webp",
+      width: 1200,
+      height: 675,
+      alt: "Extract Tables From PDF multi-format guide exporting previewed grids to XLSX, CSV, JSON, and Markdown",
+      caption:
+        "Inspect detected PDF rows visually inside browser RAM before exporting structured data to XLSX, CSV, JSON, or Markdown.",
+      afterSectionIndex: 1,
+    },
+  },
+  "image-to-text-ocr-photos-screenshots-guide": {
+    sourceSlug: "image-to-text-ocr-photos-screenshots-guide",
+    primaryKeyword: "Image to Text OCR",
+    relatedToolSlug: "image-to-text",
+    relatedBlogSlugs: [
+      "ocr-pdf-make-scanned-documents-searchable",
+      "png-to-pdf-convert-screenshots-guide",
+      "pdf-to-text-extract-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/image-to-text-tesseract-ocr.webp",
+      width: 1200,
+      height: 675,
+      alt: "Image to Text Tesseract WebAssembly OCR pipeline reading JPG, PNG, WebP, and BMP images locally",
+      caption:
+        "Extract editable printed text from screenshots, receipts, and book photos inside browser RAM—copy instantly or save UTF-8 .txt.",
+      afterSectionIndex: 1,
+    },
+  },
+  "pdf-document-analysis-metadata-fonts-guide": {
+    sourceSlug: "pdf-document-analysis-metadata-fonts-guide",
+    primaryKeyword: "PDF Document Analysis",
+    relatedToolSlug: "pdf-document-analysis",
+    relatedBlogSlugs: [
+      "redact-pdf-permanently-black-out-guide",
+      "ocr-pdf-make-scanned-documents-searchable",
+      "batch-compress-pdf-multiple-files-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/pdf-document-analysis-audit.webp",
+      width: 1200,
+      height: 675,
+      alt: "PDF Document Analysis forensic audit guide covering metadata, embedded fonts, page sizes, and word counts",
+      caption:
+        "Inspect PDF metadata, font inventories, mixed A4/Letter dimensions, forms, and word counts locally—exported as JSON or Markdown.",
+      afterSectionIndex: 1,
+    },
+  },
 };
 
 export function getBlogRegistryEntry(sourceSlug: string): BlogRegistryEntry | undefined {

@@ -1,0 +1,2279 @@
+{
+  "sourceId": "art-36",
+  "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "es",
+      "slug": "rellenar-formularios-pdf-online-acroform",
+      "title": "Rellenar formularios PDF online: Completa AcroForms y PDF planos gratis",
+      "shortTitle": "Rellenar formularios PDF",
+      "category": "Guías de edición",
+      "tags": [
+        "Rellenar formularios PDF",
+        "AcroForm",
+        "PDF plano",
+        "Aplanar PDF"
+      ],
+      "seoTitle": "Rellenar formularios PDF gratis — AcroForm y planos",
+      "seoDescription": "Detecta campos de texto, casillas, botones de opción y listas desplegables AcroForm o usa el modo clic para escribir en formularios planos dentro del navegador.",
+      "keywords": [
+        "rellenar formularios pdf online gratis",
+        "editar formulario pdf rellenable",
+        "llenar pdf no rellenable",
+        "aplanar campos pdf"
+      ],
+      "featuredImageAlt": "Rellenado de campos AcroForm interactivos, casillas, botones de opción y modo clic en formularios planos",
+      "visualGuideAlt": "Guía visual comparando formularios AcroForm editables, modo clic para escribir y aplanado opcional",
+      "visualGuideCaption": "Completa campos interactivos o escribe sobre formularios planos en la memoria RAM del navegador sin subir datos.",
+      "excerpt": "Deja de imprimir solicitudes para llenarlas a mano. Completa formularios AcroForm interactivos y PDF planos de forma privada en tu navegador.",
+      "intro": [
+        "Casi todas las solicitudes de empleo, trámites fiscales o fichas médicas llegan en PDF: unas incluyen campos rellenables AcroForm y otras son documentos planos sin casillas activas.",
+        "Con [Rellenar formularios PDF](/fill-pdf-forms) detectas campos interactivos al instante o usas el modo clic para escribir en PDF planos, con opción de aplanar las respuestas localmente."
+      ],
+      "sections": [
+        {
+          "heading": "AcroForms interactivos frente a formularios PDF planos",
+          "paragraphs": [
+            "Identificar qué tipo de archivo recibiste explica por qué algunos campos se iluminan en azul y otros no responden al clic."
+          ],
+          "bullets": [
+            "AcroForms interactivos: incluyen campos de texto, casillas, botones de opción y menús desplegables estructurados.",
+            "Formularios planos: proceden de Word o escáneres sin controles; se rellenan colocando texto sobre las líneas en blanco.",
+            "Aplanado opcional: fija tus respuestas en la página para evitar cambios accidentales tras enviar.",
+            "Privacidad total: los datos personales nunca abandonan la memoria local del navegador."
+          ],
+          "subsections": [
+            {
+              "heading": "Cuándo conviene aplanar un formulario completado",
+              "paragraphs": [
+                "Déjalo editable mientras compartes un borrador con otra persona; aplánalo justo antes del envío final para que todo lector muestre exactamente tus respuestas."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cómo rellenar cualquier formulario PDF en el navegador",
+          "paragraphs": [
+            "Completa solicitudes limpiamente desde escritorio o móvil sin imprimir papel:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Rellenar formularios PDF](/fill-pdf-forms) y carga tu archivo localmente.",
+            "Paso 2: En AcroForms escribe en los campos detectados, marca casillas y elige desplegables.",
+            "Paso 3: En PDF planos activa clic para escribir y alinea tus respuestas sobre cada línea.",
+            "Paso 4: Aplana si está listo para entrega, descarga y añade tu firma en [Firmar PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Formularios XFA, verificación visual y privacidad",
+          "paragraphs": [
+            "Algunos portales gubernamentales aún distribuyen formularios XML dinámicos XFA que solo abren en Adobe Acrobat de escritorio. En formularios estándar, abre siempre el archivo guardado en Chrome o Preview para verificar que casillas, teléfonos y códigos postales se lean bien al 100 %. Guarda un borrador sin aplanar por si necesitas corregir una errata, protege envíos sensibles con [Proteger PDF](/protect-pdf) y reduce anexos pesados con [Comprimir PDF](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Admite casillas, botones de opción y desplegables?",
+          "answer": "Sí. Detecta y rellena automáticamente campos AcroForm estándar de texto, casillas, radio y listas."
+        },
+        {
+          "question": "¿Qué hago si mi PDF es escaneado o no rellenable?",
+          "answer": "Usa el modo clic para escribir y coloca texto limpio sobre las líneas vacías."
+        },
+        {
+          "question": "¿Mis datos personales se envían a un servidor?",
+          "answer": "No. Todo se analiza, rellena y aplana localmente en la memoria de tu navegador."
+        }
+      ],
+      "conclusion": [
+        "Rellenar formularios en el navegador mantiene tus trámites claros, rápidos y privados. Abre [Rellenar formularios PDF](/fill-pdf-forms) ahora."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "fr",
+      "slug": "remplir-formulaires-pdf-en-ligne-acroform",
+      "title": "Remplir un formulaire PDF en ligne : AcroForms et formulaires plats gratuits",
+      "shortTitle": "Remplir formulaires PDF",
+      "category": "Guides d’édition",
+      "tags": [
+        "Remplir formulaire PDF",
+        "AcroForm",
+        "PDF plat",
+        "Aplatir PDF"
+      ],
+      "seoTitle": "Remplir un formulaire PDF gratuit — AcroForm et plats",
+      "seoDescription": "Détectez champs texte, cases à cocher, boutons radio et listes AcroForm, ou cliquez pour saisir sur un PDF plat avec aplatissement optionnel local.",
+      "keywords": [
+        "remplir formulaire pdf en ligne gratuit",
+        "éditeur formulaire pdf",
+        "remplir pdf non remplissable",
+        "aplatir formulaire pdf"
+      ],
+      "featuredImageAlt": "Remplissage de champs AcroForm interactifs, cases, boutons radio et saisie sur formulaire plat",
+      "visualGuideAlt": "Guide visuel comparant champs AcroForm, saisie directe sur PDF plat et aplatissement optionnel",
+      "visualGuideCaption": "Complétez des formulaires interactifs ou tapez sur des PDF plats dans la RAM locale du navigateur.",
+      "excerpt": "Arrêtez d’imprimer vos dossiers pour les remplir au stylo. Complétez AcroForms et PDF plats en toute confidentialité dans le navigateur.",
+      "intro": [
+        "La plupart des dossiers administratifs, fiscaux ou médicaux arrivent en PDF : certains possèdent des champs cliquables AcroForm, d’autres sont de simples scans figés.",
+        "Avec [Remplir des formulaires PDF](/fill-pdf-forms), vous remplissez les champs détectés ou saisissez en mode clic-pour-écrire sur un PDF plat, avec option d’aplatissement local."
+      ],
+      "sections": [
+        {
+          "heading": "AcroForms interactifs ou formulaires PDF plats",
+          "paragraphs": [
+            "Distinguer ces deux formats explique pourquoi certains champs s’affichent en bleu tandis que d’autres restent inertes."
+          ],
+          "bullets": [
+            "AcroForms interactifs : vrais champs texte, cases, boutons radio et menus déroulants structurés.",
+            "Formulaires plats : issus de Word ou d’un scan ; complétés en plaçant du texte au-dessus des lignes.",
+            "Aplatissement optionnel : verrouille vos réponses dans la page pour empêcher toute modification accidentelle.",
+            "Confidentialité locale : vos données sensibles restent entièrement sur votre appareil."
+          ],
+          "subsections": [
+            {
+              "heading": "Quand aplatir un formulaire rempli ?",
+              "paragraphs": [
+                "Laissez les champs modifiables tant qu’un proche ou collègue doit compléter le dossier ; aplatissez juste avant l’envoi final pour un affichage garanti partout."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour remplir un formulaire PDF en privé",
+          "paragraphs": [
+            "Finalisez vos démarches sur ordinateur ou téléphone sans imprimer :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Remplir des formulaires PDF](/fill-pdf-forms) et chargez votre fichier local.",
+            "Étape 2 : Remplissez les champs AcroForm détectés, cochez les cases et sélectionnez les listes.",
+            "Étape 3 : Sur un PDF plat, passez en mode clic-pour-écrire afin d’aligner chaque réponse.",
+            "Étape 4 : Aplatissez si le dossier est final, téléchargez et signez via [Signer PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Cas des formulaires XFA, vérification et protection",
+          "paragraphs": [
+            "Certaines administrations diffusent encore d’anciens formulaires XML XFA réservés à Adobe Acrobat bureau. Pour les formulaires standards, vérifiez toujours le fichier exporté dans Chrome ou Aperçu à 100 % pour contrôler numéros, cases cochées et marges. Gardez une copie non aplatie pour corriger une faute éventuelle, chiffrez vos envois sensibles via [Protéger PDF](/protect-pdf) et allégez les justificatifs lourds avec [Compresser PDF](/compress-pdf).",
+            "Pensez à ouvrir également la version finale sur smartphone avant tout envoi officiel afin de contrôler que chaque case cochée reste bien nette."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Les cases, boutons radio et listes sont-ils gérés ?",
+          "answer": "Oui. Les champs AcroForm standards sont détectés et remplis automatiquement."
+        },
+        {
+          "question": "Et si le PDF est scanné ou non remplissable ?",
+          "answer": "Activez le mode clic-pour-écrire afin de placer un texte propre sur chaque ligne vide."
+        },
+        {
+          "question": "Mes informations personnelles sont-elles envoyées ?",
+          "answer": "Non. Lecture, remplissage et aplatissement restent 100 % locaux dans le navigateur."
+        }
+      ],
+      "conclusion": [
+        "Remplir vos formulaires directement dans le navigateur rend chaque démarche plus rapide et plus sûre. Ouvrez [Remplir des formulaires PDF](/fill-pdf-forms)."
+      ],
+      "readTime": "5 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "de",
+      "slug": "pdf-formulare-online-ausfuellen-acroform",
+      "title": "PDF-Formulare online ausfüllen: AcroForms und flache PDFs gratis bearbeiten",
+      "shortTitle": "PDF-Formulare ausfüllen",
+      "category": "Bearbeitungs-Ratgeber",
+      "tags": [
+        "PDF-Formular ausfüllen",
+        "AcroForm",
+        "Flaches PDF",
+        "PDF glätten"
+      ],
+      "seoTitle": "PDF-Formulare gratis ausfüllen — AcroForm & flache PDFs",
+      "seoDescription": "Erkenne ausfüllbare AcroForm-Textfelder, Checkboxen, Optionsfelder und Dropdowns oder tippe per Klick lokal im Browser auf flache Formulare.",
+      "keywords": [
+        "pdf formulare online ausfüllen kostenlos",
+        "ausfüllbares pdf bearbeiten",
+        "nicht ausfüllbares pdf ausfüllen",
+        "pdf formular abflachen"
+      ],
+      "featuredImageAlt": "Ausfüllen interaktiver AcroForm-Textfelder, Checkboxen, Optionsfelder und flacher PDF-Formulare",
+      "visualGuideAlt": "Visueller Vergleich von interaktiven AcroForms, Klick-Eingabe auf flachen PDFs und optionalem Abflachen",
+      "visualGuideCaption": "Bearbeite ausfüllbare Felder oder tippe direkt auf gescannte Formulare komplett im Browser-Speicher.",
+      "excerpt": "Keine Formulare mehr ausdrucken und abfotografieren. Fülle interaktive AcroForms und flache PDFs privat direkt im Browser aus.",
+      "intro": [
+        "Bewerbungsbögen, Steuerformulare und Patientenfragebögen kommen fast immer als PDF — manche bieten anklickbare AcroForm-Felder, andere sind starre Scans ohne Eingabehilfe.",
+        "Mit [PDF-Formulare ausfüllen](/fill-pdf-forms) erkennst du interaktive Felder automatisch oder tippst per Klick direkt auf flache PDFs und kannst Antworten auf Wunsch lokal fixieren."
+      ],
+      "sections": [
+        {
+          "heading": "Interaktive AcroForms versus flache PDF-Formulare",
+          "paragraphs": [
+            "Dieser Unterschied erklärt sofort, warum manche Formulare blaue Eingabefelder zeigen und andere gar nicht auf Klicks reagieren."
+          ],
+          "bullets": [
+            "Interaktive AcroForms: echte Formularfelder für Text, Häkchen, Optionsgruppen und Auswahllisten.",
+            "Flache PDF-Formulare: aus Word oder vom Scanner exportiert; werden per Klick-Textfeld über leeren Linien ausgefüllt.",
+            "Optionales Abflachen: brennt deine Eingaben fest in die Seite ein, damit nichts versehentlich geändert wird.",
+            "Lokaler Datenschutz: Geburtsdatum, Ausweisnummer und Adresse verlassen dein Gerät nie."
+          ],
+          "subsections": [
+            {
+              "heading": "Wann sollte man ein PDF-Formular abflachen?",
+              "paragraphs": [
+                "Lasse Felder editierbar, solange jemand noch Ergänzungen einträgt. Flache erst unmittelbar vor dem finalen Versand ab, damit jeder Reader exakt dieselben Antworten anzeigt."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: PDF-Formulare privat im Browser ausfüllen",
+          "paragraphs": [
+            "Erledige Anträge sauber am PC oder Smartphone ohne Drucker:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [PDF-Formulare ausfüllen](/fill-pdf-forms) und lade dein PDF lokal.",
+            "Schritt 2: Fülle erkannte AcroForm-Textfelder, Checkboxen, Radio-Buttons und Dropdowns aus.",
+            "Schritt 3: Wechsle bei flachen PDFs in den Klick-Textmodus und richte Einträge sauber auf den Linien aus.",
+            "Schritt 4: Bei Bedarf abflachen, herunterladen und danach über [PDF unterschreiben](/sign-pdf) signieren."
+          ]
+        },
+        {
+          "heading": "XFA-Grenzen, Qualitätsprüfung und sichere Weitergabe",
+          "paragraphs": [
+            "Manche Behörden nutzen noch ältere dynamische Adobe-XFA-Formulare, die nur im Desktop-Acrobat korrekt öffnen. Prüfe Standardformulare nach dem Speichern immer kurz bei 100 Prozent Zoom in Chrome oder Vorschau, damit alle Häkchen, Telefonnummern und Postleitzahlen sichtbar bleiben. Bewahre eine ungeglättete Entwurfskopie für schnelle Tippfehlerkorrekturen auf, schütze heikle E-Mail-Anhänge mit [PDF schützen](/protect-pdf) und verkleinere große Nachweise über [PDF komprimieren](/compress-pdf).",
+            "Öffne das gespeicherte Formular kurz auch auf einem mobilen Bildschirm, um zu bestätigen, dass alle Kontrollkästchen, Optionspunkte und eingetippten Zahlen sauber über den Linien stehen und nichts am Seitenrand abgeschnitten wurde. So reichst du Anträge fehlerfrei und vollkommen privat ein."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Werden Checkboxen, Radio-Buttons und Dropdowns erkannt?",
+          "answer": "Ja. Standardmäßige AcroForm-Eingaben aller genannten Typen werden automatisch erkannt und ausgefüllt."
+        },
+        {
+          "question": "Was mache ich bei gescannten, nicht ausfüllbaren Formularen?",
+          "answer": "Nutze den Klick-zum-Tippen-Modus, um sauberen Text passgenau auf freie Zeilen zu setzen."
+        },
+        {
+          "question": "Werden meine persönlichen Eingaben hochgeladen?",
+          "answer": "Nein. Auslesen, Ausfüllen und Abflachen geschehen vollständig lokal im Browser."
+        }
+      ],
+      "conclusion": [
+        "Digitale Formulare direkt im Browser zu bearbeiten spart Papier und schützt sensible Daten. Starte [PDF-Formulare ausfüllen](/fill-pdf-forms) sofort.",
+        "Öffnen Sie das gespeicherte Formular abschließend noch einmal in einem Standard-Reader, um Zeilenumbrüche, Kontrollkästchen und Datumsfelder vor dem Versand zuverlässig zu prüfen."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "it",
+      "slug": "compilare-moduli-pdf-online-acroform",
+      "title": "Compilare moduli PDF online: AcroForm interattivi e PDF piatti gratis",
+      "shortTitle": "Compila moduli PDF",
+      "category": "Guide di modifica",
+      "tags": [
+        "Compilare moduli PDF",
+        "AcroForm",
+        "PDF piatto",
+        "Appiattire PDF"
+      ],
+      "seoTitle": "Compilare moduli PDF gratis — AcroForm e PDF piatti",
+      "seoDescription": "Rileva automaticamente campi di testo, caselle, pulsanti di opzione e menu AcroForm oppure scrivi con un clic sui moduli piatti nel browser.",
+      "keywords": [
+        "compilare moduli pdf online gratis",
+        "moduli pdf compilabili",
+        "compilare pdf non compilabile",
+        "appiattire campi pdf"
+      ],
+      "featuredImageAlt": "Compilazione di campi AcroForm interattivi, caselle, pulsanti radio e testo su moduli PDF piatti",
+      "visualGuideAlt": "Confronto visivo tra moduli AcroForm editabili, modalità clic su PDF piatti e appiattimento opzionale",
+      "visualGuideCaption": "Compila moduli interattivi o scrivi su PDF scansionati interamente nella memoria del browser.",
+      "excerpt": "Basta stampare moduli per compilarli a penna. Completa AcroForm interattivi e PDF piatti in sicurezza direttamente nel browser.",
+      "intro": [
+        "Quasi tutte le domande di lavoro, i moduli fiscali o le schede mediche arrivano in PDF: alcuni hanno campi AcroForm cliccabili, altri sono fogli statici.",
+        "Con [Compila moduli PDF](/fill-pdf-forms) rilevi i campi interattivi o usi la scrittura a clic sui moduli piatti, scegliendo se appiattire le risposte localmente."
+      ],
+      "sections": [
+        {
+          "heading": "Moduli AcroForm interattivi contro PDF piatti",
+          "paragraphs": [
+            "Capire questa differenza spiega subito perché certi campi si evidenziano automaticamente mentre altri restano bloccati."
+          ],
+          "bullets": [
+            "AcroForm interattivi: campi di testo, caselle, pulsanti radio e menu a discesa strutturati.",
+            "Moduli piatti: creati da Word o scanner senza controlli; si compilano sovrapponendo testo pulito.",
+            "Appiattimento opzionale: fissa i valori nella pagina impedendo modifiche accidentali dopo l’invio.",
+            "Privacy locale: dati anagrafici, indirizzi e codici restano solo sul tuo dispositivo."
+          ],
+          "subsections": [
+            {
+              "heading": "Quando conviene appiattire un modulo compilato?",
+              "paragraphs": [
+                "Mantieni i campi modificabili finché qualcun altro deve completarli; appiattisci subito prima dell’invio definitivo affinché ogni lettore mostri i dati corretti."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come compilare un modulo PDF in privato nel browser",
+          "paragraphs": [
+            "Completa richieste e questionari da PC o telefono senza sprecare carta:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Compila moduli PDF](/fill-pdf-forms) e carica il file PDF locale.",
+            "Passo 2: Negli AcroForm compila i campi rilevati, spunta le caselle e scegli i menu.",
+            "Passo 3: Nei moduli piatti usa il clic per scrivere allineando il testo sulle righe vuote.",
+            "Passo 4: Appiattisci se pronto, scarica e aggiungi la firma con [Firma PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Limiti XFA, verifica visiva e invio sicuro",
+          "paragraphs": [
+            "Alcuni enti usano ancora vecchi moduli XML dinamici XFA apribili solo con Adobe Acrobat desktop. Sui moduli standard controlla sempre il file salvato in Chrome o Anteprima allo zoom 100 % per confermare che spunte, telefoni e codici postali siano ben visibili. Tieni da parte una bozza non appiattita per correggere eventuali refusi, proteggi gli invii riservati con [Proteggi PDF](/protect-pdf) e riduci allegati pesanti usando [Comprimi PDF](/compress-pdf).",
+            "Apri il modulo salvato anche su smartphone prima della consegna ufficiale per verificare che ogni spunta e numero resti nitido e ben allineato sopra le righe stampate senza ritagli."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Supporta caselle, pulsanti radio e menu a discesa?",
+          "answer": "Sì. Rileva e popola automaticamente tutti i comuni controlli AcroForm."
+        },
+        {
+          "question": "E se il modulo è scansionato o non compilabile?",
+          "answer": "Passa alla modalità clic per scrivere e posiziona testo ordinato sulle righe bianche."
+        },
+        {
+          "question": "I dati inseriti vengono inviati online?",
+          "answer": "No. Parsing, compilazione e appiattimento restano interamente nella RAM del browser."
+        }
+      ],
+      "conclusion": [
+        "Compilare moduli nel browser rende ogni pratica rapida, leggibile e privata. Apri [Compila moduli PDF](/fill-pdf-forms) ora."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "pt",
+      "slug": "preencher-formularios-pdf-online-acroform",
+      "title": "Preencher formulários PDF online: AcroForms interativos e PDFs planos grátis",
+      "shortTitle": "Preencher formulários PDF",
+      "category": "Guias de edição",
+      "tags": [
+        "Preencher formulário PDF",
+        "AcroForm",
+        "PDF plano",
+        "Achatar PDF"
+      ],
+      "seoTitle": "Preencher formulários PDF grátis — AcroForm e planos",
+      "seoDescription": "Detecte campos de texto, caixas, botões de opção e listas AcroForm ou clique para digitar em formulários planos localmente no navegador.",
+      "keywords": [
+        "preencher formularios pdf online gratis",
+        "editar formulario pdf preenchivel",
+        "preencher pdf nao preenchivel",
+        "achatar campos pdf"
+      ],
+      "featuredImageAlt": "Preenchimento de campos AcroForm interativos, caixas de seleção, botões de opção e formulários planos",
+      "visualGuideAlt": "Guia visual comparando AcroForms editáveis, clique para digitar em PDFs planos e achatamento opcional",
+      "visualGuideCaption": "Complete formulários interativos ou digite em PDFs digitalizados sem sair da memória do navegador.",
+      "excerpt": "Pare de imprimir fichas para preencher à caneta. Complete AcroForms interativos e PDFs planos com privacidade total no navegador.",
+      "intro": [
+        "Vagas de emprego, declarações fiscais e fichas de saúde chegam quase sempre em PDF: uns trazem campos clicáveis AcroForm, outros são apenas imagens estáticas.",
+        "Com [Preencher formulários PDF](/fill-pdf-forms), você detecta campos interativos ou usa o modo clique para digitar em PDFs planos e pode achatar as respostas localmente."
+      ],
+      "sections": [
+        {
+          "heading": "AcroForms interativos versus formulários PDF planos",
+          "paragraphs": [
+            "Entender a diferença esclarece por que alguns formulários destacam campos azuis enquanto outros não reagem ao clique."
+          ],
+          "bullets": [
+            "AcroForms interativos: campos reais de texto, caixas, botões de opção e menus suspensos.",
+            "Formulários planos: gerados no Word ou scanner sem widgets; preenchidos digitando sobre as linhas.",
+            "Achatamento opcional: fixa as respostas na página evitando alterações acidentais após envio.",
+            "Privacidade local: seus dados pessoais e documentos nunca saem do dispositivo."
+          ],
+          "subsections": [
+            {
+              "heading": "Quando achatar um formulário preenchido?",
+              "paragraphs": [
+                "Deixe editável enquanto outra pessoa ainda precisa completar dados; achate antes do envio final para garantir exibição idêntica em qualquer leitor."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: Preencher formulários PDF no navegador",
+          "paragraphs": [
+            "Finalize cadastros e fichas no computador ou celular sem imprimir:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Preencher formulários PDF](/fill-pdf-forms) e carregue o PDF local.",
+            "Passo 2: Em AcroForms, digite nos campos, marque caixas e escolha opções nas listas.",
+            "Passo 3: Em PDFs planos, clique para digitar alinhando as respostas sobre cada linha.",
+            "Passo 4: Achate se pronto para entrega, baixe e assine usando [Assinar PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Formulários XFA, revisão visual e segurança no envio",
+          "paragraphs": [
+            "Alguns órgãos públicos ainda distribuem formulários XML XFA dinâmicos compatíveis apenas com Adobe Acrobat desktop. Em arquivos comuns, abra o PDF baixado no Chrome ou Pré-Visualização a 100 % para conferir caixas marcadas, telefones e CEP. Guarde uma cópia sem achatar para ajustes rápidos, proteja arquivos confidenciais com [Proteger PDF](/protect-pdf) e reduza anexos pesados em [Comprimir PDF](/compress-pdf).",
+            "Antes da entrega oficial, abra o formulário salvo também no celular para confirmar que todas as marcações e números continuam bem alinhados acima das linhas impressas sem cortes."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Suporta caixas, botões de opção e menus suspensos?",
+          "answer": "Sim. Campos AcroForm padrão desses tipos são detectados e preenchidos automaticamente."
+        },
+        {
+          "question": "E se o PDF for escaneado ou não preenchível?",
+          "answer": "Use o modo clique para digitar e posicione texto alinhado sobre as linhas em branco."
+        },
+        {
+          "question": "Meus dados digitados são enviados ao servidor?",
+          "answer": "Não. Leitura, preenchimento e achatamento ocorrem 100 % localmente no navegador."
+        }
+      ],
+      "conclusion": [
+        "Preencher formulários no navegador deixa seus envios legíveis, rápidos e privados. Abra [Preencher formulários PDF](/fill-pdf-forms) agora.",
+        "Antes de enviar o formulário preenchido, reabra o PDF exportado para conferir rapidamente caixas de seleção, datas e alinhamento dos textos em cada campo."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "nl",
+      "slug": "pdf-formulieren-online-invullen-acroform",
+      "title": "PDF-formulieren online invullen: AcroForms en platte PDF’s gratis",
+      "shortTitle": "PDF-formulieren invullen",
+      "category": "Bewerkingsgidsen",
+      "tags": [
+        "PDF-formulier invullen",
+        "AcroForm",
+        "Platte PDF",
+        "PDF afvlakken"
+      ],
+      "seoTitle": "PDF-formulieren gratis invullen — AcroForm & plat",
+      "seoDescription": "Herken invulbare AcroForm-tekstvelden, selectievakjes, keuzerondjes en keuzelijsten of klik om lokaal in je browser op platte PDF’s te typen.",
+      "keywords": [
+        "pdf formulieren online invullen gratis",
+        "invulbare pdf bewerken",
+        "niet invulbare pdf invullen",
+        "pdf formulier afvlakken"
+      ],
+      "featuredImageAlt": "Invullen van interactieve AcroForm-tekstvelden, vakjes, keuzerondjes en platte PDF-formulieren",
+      "visualGuideAlt": "Visuele vergelijking tussen bewerkbare AcroForms, klik-en-typ voor platte PDF’s en optioneel afvlakken",
+      "visualGuideCaption": "Vul interactieve velden in of typ direct op gescande formulieren binnen het browsergeheugen.",
+      "excerpt": "Geen formulieren meer uitprinten voor een balpen. Vul AcroForms en platte PDF’s privé en netjes direct in je browser in.",
+      "intro": [
+        "Sollicitatieformulieren, belastingbladen en intakeformulieren arriveren meestal als PDF: sommige hebben aanklikbare AcroForm-velden, andere zijn platte scans.",
+        "Met [PDF-formulieren invullen](/fill-pdf-forms) herken je interactieve velden automatisch of typ je per klik op platte PDF’s, met optioneel lokaal afvlakken."
+      ],
+      "sections": [
+        {
+          "heading": "Interactieve AcroForms versus platte PDF-formulieren",
+          "paragraphs": [
+            "Dit onderscheid verklaart meteen waarom sommige PDF’s blauwe invulvakken tonen en andere helemaal niet reageren."
+          ],
+          "bullets": [
+            "Interactieve AcroForms: echte tekstvelden, selectievakjes, keuzerondjes en keuzelijsten.",
+            "Platte formulieren: afkomstig uit Word of scanner; ingevuld door tekst netjes boven lijnen te zetten.",
+            "Optioneel afvlakken: zet antwoorden vast in de pagina tegen per ongeluk wijzigen.",
+            "Lokale privacy: persoonsgegevens, adressen en nummers verlaten je toestel nooit."
+          ],
+          "subsections": [
+            {
+              "heading": "Wanneer moet je een formulier afvlakken?",
+              "paragraphs": [
+                "Laat velden bewerkbaar zolang iemand nog iets moet aanvullen. Vlak pas af vlak vóór de definitieve verzending zodat elke PDF-viewer dezelfde inhoud toont."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: Privé een PDF-formulier invullen",
+          "paragraphs": [
+            "Rond aanvragen netjes af op laptop of smartphone zonder printer:"
+          ],
+          "bullets": [
+            "Stap 1: Open [PDF-formulieren invullen](/fill-pdf-forms) en laad je PDF lokaal.",
+            "Stap 2: Vul gedetecteerde AcroForm-velden, vinkjes en keuzelijsten in.",
+            "Stap 3: Gebruik op platte PDF’s de klik-en-typ modus voor strakke plaatsing.",
+            "Stap 4: Vlak desgewenst af, download en zet een handtekening in [PDF ondertekenen](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "XFA-beperkingen, nacontrole en veilig verzenden",
+          "paragraphs": [
+            "Sommige instanties verspreiden nog oudere dynamische Adobe XFA-formulieren die alleen in desktop Acrobat werken. Open standaardformulieren na opslaan altijd even op 100 procent in Chrome of Voorvertoning om vinkjes, telefoonnummers en postcodes te controleren. Bewaar een niet-afgevlakte kopie voor snelle correcties, vergrendel gevoelige bijlagen met [PDF beveiligen](/protect-pdf) en verklein zware scans via [PDF comprimeren](/compress-pdf).",
+            "Open het opgeslagen formulier ook nog even op een mobiel scherm vóór verzending om te bevestigen dat elk vinkje, keuzerondje en getypt getal scherp boven de lijnen staat zonder afgesneden randen. Zo dien je aanvragen foutloos en volledig privé in zonder onnodig papierverbruik of risico op datalekken."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ondersteunt het vakjes, keuzerondjes en keuzelijsten?",
+          "answer": "Ja. Standaard AcroForm-velden worden automatisch herkend en ingevuld."
+        },
+        {
+          "question": "Wat als mijn PDF gescand of niet invulbaar is?",
+          "answer": "Schakel naar klik-en-typ om tekst netjes op de lege invullijnen te plaatsen."
+        },
+        {
+          "question": "Worden mijn ingevulde gegevens geüpload?",
+          "answer": "Nee. Alles draait 100 procent lokaal in het geheugen van je browser."
+        }
+      ],
+      "conclusion": [
+        "Formulieren in je browser invullen bespaart papier en beschermt gevoelige gegevens. Open [PDF-formulieren invullen](/fill-pdf-forms) meteen.",
+        "Open het opgeslagen formulier nog eenmaal in uw standaard PDF-viewer om tekstvakken, datumnotaties, selectievakjes en keuzemenu’s rustig na te lopen voordat u het verstuurt.",
+        "Bewaar eventueel een bewerkbare kopie voor uw eigen administratie naast de platgeslagen versie die u officieel verzendt of afdrukt."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "ru",
+      "slug": "zapolnit-formy-pdf-onlajn-acroform",
+      "title": "Заполнение форм PDF онлайн: интерактивные AcroForm и плоские PDF бесплатно",
+      "shortTitle": "Заполнить формы PDF",
+      "category": "Руководства по редактированию",
+      "tags": [
+        "Заполнить форму PDF",
+        "AcroForm",
+        "Плоская PDF-форма",
+        "Сведение PDF"
+      ],
+      "seoTitle": "Заполнить формы PDF бесплатно — AcroForm и плоские",
+      "seoDescription": "Автоматически находите текстовые поля, галочки, переключатели и списки AcroForm либо кликайте и вводите текст в плоских формах локально в браузере.",
+      "keywords": [
+        "заполнить форму pdf онлайн бесплатно",
+        "редактор pdf форм",
+        "заполнить нередактируемый pdf",
+        "свести поля формы pdf"
+      ],
+      "featuredImageAlt": "Заполнение интерактивных полей AcroForm, флажков, переключателей и плоских PDF-форм",
+      "visualGuideAlt": "Сравнение редактируемых AcroForm, режима ввода по клику на плоских PDF и опционального сведения",
+      "visualGuideCaption": "Заполняйте интерактивные поля или печатайте прямо на сканах в оперативной памяти браузера.",
+      "excerpt": "Хватит печатать анкеты для заполнения ручкой. Заполняйте интерактивные AcroForm и плоские PDF приватно прямо в браузере.",
+      "intro": [
+        "Почти все анкеты, налоговые справки и опросники приходят в PDF: одни содержат активные поля AcroForm, другие являются плоскими сканами без кликабельных строк.",
+        "С инструментом [Заполнение форм PDF](/fill-pdf-forms) интерактивные поля определяются автоматически, а плоские формы удобно заполняются по клику с возможностью локального сведения."
+      ],
+      "sections": [
+        {
+          "heading": "Интерактивные AcroForm и плоские формы PDF",
+          "paragraphs": [
+            "Это отличие объясняет, почему одни анкеты сразу подсвечивают голубые поля ввода, а другие никак не реагируют на щелчок."
+          ],
+          "bullets": [
+            "Интерактивные AcroForm: настоящие текстовые поля, флажки, радиокнопки и выпадающие списки.",
+            "Плоские формы: созданы из Word или сканера; заполняются текстом поверх пустых строк.",
+            "Сведение полей (Flatten): навсегда впечатывает ответы в страницу от случайных правок.",
+            "Локальная приватность: паспортные данные, адреса и телефоны не покидают устройство."
+          ],
+          "subsections": [
+            {
+              "heading": "Когда нужно свести заполненную форму",
+              "paragraphs": [
+                "Оставляйте поля редактируемыми, пока коллега или родственник дополняет анкету. Сводите перед окончательной отправкой, чтобы все программы отображали ответы одинаково."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговое приватное заполнение PDF-формы",
+          "paragraphs": [
+            "Оформляйте заявки аккуратно на компьютере или телефоне без принтера:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Заполнение форм PDF](/fill-pdf-forms) и загрузите файл локально.",
+            "Шаг 2: В AcroForm введите текст, отметьте флажки и выберите пункты из списков.",
+            "Шаг 3: Для плоских PDF включите ввод по клику и выровняйте текст по линиям.",
+            "Шаг 4: При готовности сведите поля, скачайте и подпишите в [Подписать PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Формы XFA, проверка отображения и защита отправки",
+          "paragraphs": [
+            "Некоторые госорганы до сих пор публикуют старые динамические XML-формы XFA, открывающиеся только в настольном Adobe Acrobat. Обычные анкеты после сохранения всегда откройте в Chrome или Просмотре при 100 процентах, чтобы убедиться в видимости галочек, телефонов и индексов. Сохраняйте несведённую черновую копию для быстрой правки опечаток, закрывайте важные вложения паролем в [Защитить PDF](/protect-pdf) и уменьшайте тяжёлые приложения через [Сжать PDF](/compress-pdf).",
+            "Перед официальной отправкой дополнительно откройте сохранённую анкету на смартфоне и убедитесь, что все галочки, точки выбора и введённые цифры чётко отображаются строго над линиями без смещений и обрезки краёв. Такой быстрый контроль полностью исключает пустые поля на порталах приёма документов."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Поддерживаются ли галочки, переключатели и списки?",
+          "answer": "Да. Стандартные элементы AcroForm всех этих типов определяются автоматически."
+        },
+        {
+          "question": "Что делать со сканированной или нередактируемой формой?",
+          "answer": "Используйте режим ввода по клику, чтобы разместить аккуратный текст поверх пустых строк."
+        },
+        {
+          "question": "Отправляются ли введённые данные на сервер?",
+          "answer": "Нет. Разбор, заполнение и сведение выполняются полностью локально в браузере."
+        }
+      ],
+      "conclusion": [
+        "Заполнение анкет прямо в браузере экономит бумагу и бережёт личные данные. Откройте [Заполнение форм PDF](/fill-pdf-forms) сейчас.",
+        "Перед отправкой готовой анкеты откройте сохранённый PDF в обычном просмотрщике и проверьте, правильно ли отображаются все галочки, даты и длинные строки текста.",
+        "При желании сохраняйте отдельно редактируемую копию для собственного архива и закреплённую версию для официальной отправки или печати."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "ar",
+      "slug": "mala-namadhij-pdf-online-acroform",
+      "title": "تعبئة نماذج PDF أونلاين: إكمال نماذج AcroForm والمسطحة مجاناً",
+      "shortTitle": "تعبئة نماذج PDF",
+      "category": "أدلة التحرير",
+      "tags": [
+        "تعبئة نماذج PDF",
+        "AcroForm",
+        "نموذج PDF مسطح",
+        "تسطيح PDF"
+      ],
+      "seoTitle": "تعبئة نماذج PDF مجاناً — AcroForm والمسطحة",
+      "seoDescription": "اكتشف تلقائياً حقول النص ومربعات الاختيار وأزرار الراديو والقوائم في AcroForm أو انقر للكتابة فوق النماذج المسطحة محلياً داخل المتصفح.",
+      "keywords": [
+        "تعبئة نماذج pdf اونلاين مجانا",
+        "ملء نموذج pdf قابل للتحرير",
+        "الكتابة على pdf غير قابل للتعبئة",
+        "تسطيح حقول pdf"
+      ],
+      "featuredImageAlt": "تعبئة حقول AcroForm التفاعلية ومربعات الاختيار والقوائم والنماذج المسطحة",
+      "visualGuideAlt": "مقارنة مرئية بين نماذج AcroForm التفاعلية ووضع النقر للكتابة والتسطيح الاختياري",
+      "visualGuideCaption": "أكمل الحقول التفاعلية أو اكتب فوق النماذج الممسوحة مباشرة داخل ذاكرة المتصفح دون رفع.",
+      "excerpt": "توقف عن طباعة الطلبات لملئها يدوياً. أكمل نماذج AcroForm التفاعلية وملفات PDF المسطحة بخصوصية داخل متصفحك.",
+      "intro": [
+        "تصل معظم طلبات العمل والنماذج الضريبية والطبية بصيغة PDF: بعضها يضم حقول AcroForm تفاعلية، وبعضها الآخر مجرد صور ممسوحة ثابتة.",
+        "عبر [تعبئة نماذج PDF](/fill-pdf-forms) تُكتشف الحقول التفاعلية تلقائياً أو تستخدم وضع النقر للكتابة على النماذج المسطحة مع خيار تثبيت الإجابات محلياً."
+      ],
+      "sections": [
+        {
+          "heading": "نماذج AcroForm التفاعلية مقابل نماذج PDF المسطحة",
+          "paragraphs": [
+            "معرفة هذا الفرق توضح فوراً سبب ظهور حقول زرقاء في بعض الملفات وعدم استجابة غيرها للنقر."
+          ],
+          "bullets": [
+            "نماذج AcroForm: حقول حقيقية للنص ومربعات الاختيار وأزرار الراديو والقوائم المنسدلة.",
+            "النماذج المسطحة: مصدّرة من Word أو الماسح الضوئي وتُملأ بكتابة النص فوق السطور الفارغة.",
+            "التسطيح الاختياري: يثبّت إجاباتك داخل الصفحة لمنع التغيير العرضي بعد الإرسال.",
+            "خصوصية محلية: معلوماتك الشخصية وهوياتك لا تغادر جهازك مطلقاً."
+          ],
+          "subsections": [
+            {
+              "heading": "متى يُفضّل تسطيح النموذج المكتمل؟",
+              "paragraphs": [
+                "أبقِ الحقول قابلة للتعديل أثناء مراجعة المسودة، وسطّح الملف قبل الإرسال النهائي لتعرضه جميع القارئات بشكل مطابق تماماً."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات تعبئة أي نموذج PDF بخصوصية في المتصفح",
+          "paragraphs": [
+            "أكمل معاملاتك بترتيب ووضوح على الحاسوب أو الهاتف دون طباعة:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [تعبئة نماذج PDF](/fill-pdf-forms) وحمّل النموذج محلياً.",
+            "الخطوة 2: في AcroForm اكتب في الحقول المكتشفة وحدد الخيارات والقوائم.",
+            "الخطوة 3: في النماذج المسطحة انقر للكتابة وحاذِ كل إجابة فوق السطر الفارغ.",
+            "الخطوة 4: سطّح عند الجاهزية ثم نزّل الملف ووقّعه عبر [توقيع PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "نماذج XFA وفحص العرض وحماية الإرسال",
+          "paragraphs": [
+            "لا تزال بعض الجهات الرسمية توزع نماذج XFA القديمة التي لا تعمل إلا في Adobe Acrobat المكتبي. بالنسبة للنماذج القياسية، افتح الملف المحفوظ في Chrome أو المعاينة بنسبة 100 بالمئة للتأكد من ظهور جميع العلامات والأرقام والرموز البريدية. احتفظ بنسخة غير مسطحة لتصحيح أي خطأ بسرعة، واحمِ المرفقات الحساسة عبر [حماية PDF](/protect-pdf) وصغّر المستندات الثقيلة داخل [ضغط PDF](/compress-pdf).",
+            "قبل التسليم الرسمي افتح النموذج المحفوظ على الهاتف أيضاً للتحقق من ظهور كل علامة اختيار ورقم هاتف بوضوح فوق السطور المطبوعة دون أي قص في الهوامش أو انزياح في النص. هذه الخطوة السريعة تحميك من رفض الطلبات بسبب حقول مخفية في بعض العارضات."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل تدعم الأداة مربعات الاختيار وأزرار الراديو والقوائم؟",
+          "answer": "نعم. تُكتشف عناصر AcroForm القياسية من هذه الأنواع وتُملأ تلقائياً."
+        },
+        {
+          "question": "ماذا لو كان الملف ممسوحاً أو غير قابل للتعبئة؟",
+          "answer": "انتقل إلى وضع النقر للكتابة لوضع نص واضح ومرتب فوق السطور الفارغة."
+        },
+        {
+          "question": "هل تُرسل بياناتي الشخصية إلى خادم خارجي؟",
+          "answer": "لا. التحليل والتعبئة والتسطيح تتم كلها محلياً داخل ذاكرة متصفحك."
+        }
+      ],
+      "conclusion": [
+        "تعبئة النماذج في المتصفح توفر الورق وتحفظ خصوصية بياناتك الحساسة. افتح [تعبئة نماذج PDF](/fill-pdf-forms) الآن.",
+        "افتح النموذج بعد حفظه مرة أخرى في قارئ PDF قياسي للتأكد من ظهور علامات الاختيار والتواريخ والنصوص الطويلة بوضوح ودون أي قص قبل إرساله للجهة المستلمة."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "zh",
+      "slug": "zaixian-tianxie-pdf-biaodan-acroform",
+      "title": "在线填写 PDF 表单：免费完成 AcroForm 与非交互式平面表单",
+      "shortTitle": "填写 PDF 表单",
+      "category": "编辑指南",
+      "tags": [
+        "填写 PDF 表单",
+        "AcroForm",
+        "平面表单",
+        "扁平化 PDF"
+      ],
+      "seoTitle": "免费在线填写 PDF 表单 — 支持 AcroForm 与扫描件",
+      "seoDescription": "在浏览器本地自动识别 AcroForm 文本域、复选框、单选组与下拉菜单，并支持平面 PDF 点击输入与可选扁平化锁定，全程不上传任何个人隐私字段。",
+      "keywords": [
+        "在线填写 pdf 表单免费",
+        "可填写 pdf 编辑器",
+        "填写不可编辑 pdf 表单",
+        "扁平化 pdf 表单"
+      ],
+      "featuredImageAlt": "填写交互式 AcroForm 文本框、复选框、单选按钮与平面 PDF 表单示意",
+      "visualGuideAlt": "交互式 AcroForm 与平面 PDF 点击输入及扁平化锁定对比图解",
+      "visualGuideCaption": "无需离开浏览器内存即可填好交互式字段或在扫描表单上对齐输入文字。",
+      "excerpt": "别再打印申请表手写了。直接在浏览器中私密填写可交互 AcroForm 与平面扫描 PDF 表单。",
+      "intro": [
+        "求职申请、税务报表和登记表大多以 PDF 交付：有的带可点击 AcroForm 字段，有的则是静态扫描件。",
+        "使用 [填写 PDF 表单](/fill-pdf-forms) 可自动识别交互式字段，也支持点击输入平面表单并按需扁平化锁定答案。"
+      ],
+      "sections": [
+        {
+          "heading": "交互式 AcroForm 与平面 PDF 表单的区别",
+          "paragraphs": [
+            "了解两种类型就能明白为何有的 PDF 自动高亮输入框，有的点上去没反应："
+          ],
+          "bullets": [
+            "AcroForm 交互表单：含真实文本域、复选框、单选与下拉菜单。",
+            "平面 PDF 表单：由 Word 或扫描生成，通过点击输入把文字对齐到横线上。",
+            "可选扁平化：将填写结果烧录进页面，防止寄出后被误改。",
+            "本地隐私：生日、证件号和地址绝不离开你的设备。"
+          ],
+          "subsections": [
+            {
+              "heading": "什么时候需要扁平化锁定表单？",
+              "paragraphs": [
+                "草稿阶段保持可编辑；正式提交前扁平化，确保各阅读器显示完全一致。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步在浏览器中私密填写表单",
+          "paragraphs": [
+            "无需打印机也能整洁完成申请表："
+          ],
+          "bullets": [
+            "步骤 1：打开 [填写 PDF 表单](/fill-pdf-forms) 并本地加载文件。",
+            "步骤 2：在 AcroForm 中输入文本、勾选框和下拉选项。",
+            "步骤 3：在平面 PDF 中点击空白横线对齐文字。",
+            "步骤 4：按需扁平化并下载，接着可用 [签署 PDF](/sign-pdf) 落款。"
+          ]
+        },
+        {
+          "heading": "XFA 限制与提交前复查",
+          "paragraphs": [
+            "极少数旧式政府 XML XFA 表单仅支持桌面 Acrobat。常规表单下载后请在浏览器 100% 缩放检查勾选与号码，保留未扁平化草稿备用，敏感附件用 [保护 PDF](/protect-pdf) 加密或 [压缩 PDF](/compress-pdf) 减重。",
+            "正式提交前也建议在手机上预览一次，确认每个勾选框与电话号码清晰对齐。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "支持复选框、单选和下拉列表吗？",
+          "answer": "支持，标准 AcroForm 控件均会自动识别填写。"
+        },
+        {
+          "question": "扫描版不可填表单怎么办？",
+          "answer": "切换到点击输入模式即可在空白横线对齐文字。"
+        },
+        {
+          "question": "填写的个人信息会上传吗？",
+          "answer": "不会，全部解析与扁平化均在本地浏览器内存完成。"
+        }
+      ],
+      "conclusion": [
+        "在浏览器里填写表单既省纸又保护隐私，立即打开 [填写 PDF 表单](/fill-pdf-forms)。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "ja",
+      "slug": "pdf-fomu-nyuryoku-acroform-hirata",
+      "title": "PDFフォーム入力オンライン：AcroFormと通常PDFを無料で記入",
+      "shortTitle": "PDFフォーム入力",
+      "category": "編集ガイド",
+      "tags": [
+        "PDFフォーム入力",
+        "AcroForm",
+        "フラットPDF",
+        "フラット化"
+      ],
+      "seoTitle": "PDFフォーム入力無料 — AcroForm・スキャン対応",
+      "seoDescription": "入力可能なAcroFormのテキスト欄・チェックボックス・ラジオボタン・ドロップダウンを自動検出し、スキャンPDFにもクリック入力できます。ローカル完結で安心です。",
+      "keywords": [
+        "pdf フォーム 入力 無料",
+        "入力可能 pdf 編集",
+        "スキャン pdf 書き込み",
+        "pdf フォーム フラット化"
+      ],
+      "featuredImageAlt": "AcroFormの入力欄・チェックボックス・ドロップダウンおよびフラットPDF記入のイメージ",
+      "visualGuideAlt": "編集可能AcroFormとクリック入力・任意フラット化を比較した図解",
+      "visualGuideCaption": "ブラウザメモリ内で入力欄を自動処理でき、個人情報を外部送信しません。",
+      "excerpt": "印刷して手書きする手間を解消。AcroFormと非対応スキャンPDFの両方をブラウザ内で安全に記入できます。",
+      "intro": [
+        "申請書や申込書はPDFで届きますが、入力欄付きAcroFormと静的スキャンの2種類があります。",
+        "[PDFフォーム入力](/fill-pdf-forms)なら自動検出とクリック入力の両方に対応し、必要に応じてローカルでフラット化もできます。"
+      ],
+      "sections": [
+        {
+          "heading": "AcroFormとフラットPDFの違い",
+          "paragraphs": [
+            "形式を知ると入力欄が反応する理由がすぐに分かります："
+          ],
+          "bullets": [
+            "AcroForm：テキスト欄・チェック・ラジオ・リストを持つ標準フォーム。",
+            "フラットPDF：スキャン等で欄がなく、クリック配置で記入。",
+            "任意フラット化：記入内容を固定し誤変更を防止。",
+            "ローカル処理：住所や番号は端末から送信されません。"
+          ],
+          "subsections": [
+            {
+              "heading": "フラット化のタイミング",
+              "paragraphs": [
+                "下書き中は編集可能のまま残し、提出直前にフラット化すると表示崩れを防げます。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ブラウザでPDFフォームを記入する手順",
+          "paragraphs": [
+            "印刷せずにPCやスマホで整った申請書を作成できます："
+          ],
+          "bullets": [
+            "手順1：[PDFフォーム入力](/fill-pdf-forms)でPDFをローカル読込。",
+            "手順2：検出されたAcroForm欄へ入力・選択。",
+            "手順3：フラットPDFはクリック入力モードで線に揃える。",
+            "手順4：必要に応じて固定し、[PDF署名](/sign-pdf)で署名。"
+          ]
+        },
+        {
+          "heading": "XFA制限と提出前チェック",
+          "paragraphs": [
+            "一部の旧XFA形式はデスクトップAcrobat専用です。標準PDFは保存後に100%表示でチェック欄や電話番号を確認し、必要なら[PDF保護](/protect-pdf)や[PDF圧縮](/compress-pdf)を使ってください。",
+            "提出前にはスマホでも開いてチェックマークや電話番号が枠内に収まり見やすく表示されているか確認しましょう。控えるべき下書きは別名で保存しておくと安心です。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "チェックボックスやドロップダウン対応ですか？",
+          "answer": "はい。標準AcroForm欄を自動検出します。"
+        },
+        {
+          "question": "スキャンPDFにも記入できますか？",
+          "answer": "はい。クリック入力で空欄に文字を置けます。"
+        },
+        {
+          "question": "個人情報はサーバー送信されますか？",
+          "answer": "いいえ。すべてローカルメモリで処理されます。"
+        }
+      ],
+      "conclusion": [
+        "ブラウザ完結のフォーム記入で手間を削減し安全を守れます。[PDFフォーム入力](/fill-pdf-forms)をお試しください。",
+        "入力して保存したPDFは送信前に通常のビューアで再度開き、チェックボックス・日付・長い住所や氏名が見切れていないか一通り確認しておくと安心です。"
+      ],
+      "readTime": "5分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "ko",
+      "slug": "pdf-yangsik-jakseong-acroform-pyeongmyeon",
+      "title": "PDF 양식 작성하기: 입력형 AcroForm과 일반 스캔 PDF 무료 채우기",
+      "shortTitle": "PDF 양식 작성",
+      "category": "편집 가이드",
+      "tags": [
+        "PDF 양식 작성",
+        "AcroForm",
+        "일반 PDF 양식",
+        "PDF 평탄화"
+      ],
+      "seoTitle": "PDF 양식 작성 무료 — AcroForm·평면 양식 채우기",
+      "seoDescription": "브라우저에서 입력형 PDF 텍스트 칸, 체크박스, 라디오 버튼, 드롭다운을 자동 인식하고 스캔 양식에도 클릭 입력과 선택형 평탄화를 지원합니다.",
+      "keywords": [
+        "pdf 양식 작성 무료",
+        "입력 가능한 pdf 편집",
+        "스캔 pdf 양식 채우기",
+        "pdf 폼 평탄화"
+      ],
+      "featuredImageAlt": "대화형 AcroForm 텍스트 칸, 체크박스, 라디오 버튼과 평면 PDF 양식을 작성하는 모습",
+      "visualGuideAlt": "편집 가능한 AcroForm, 평면 PDF 클릭 입력 및 선택적 평탄화를 비교한 가이드",
+      "visualGuideCaption": "개인 정보를 외부로 전송하지 않고 브라우저 메모리에서 양식을 채우고 고정합니다.",
+      "excerpt": "지원서를 출력해 볼펜으로 적을 필요가 없습니다. 입력형 AcroForm과 평면 PDF를 브라우저에서 비공개로 작성하세요.",
+      "intro": [
+        "입사 지원서, 세금 신고서, 동의서 대부분은 PDF로 전달되며 클릭 가능한 AcroForm 필드가 있는 파일과 정적인 스캔본으로 나뉩니다.",
+        "[PDF 양식 작성](/fill-pdf-forms)은 대화형 필드를 자동 인식하고 평면 PDF에는 클릭 입력 모드를 제공하며 필요할 때 응답을 평탄화해 잠급니다."
+      ],
+      "sections": [
+        {
+          "heading": "대화형 AcroForm과 평면 PDF 양식 비교",
+          "paragraphs": [
+            "두 형식을 구분하면 어떤 문서에서 파란 입력 칸이 바로 뜨고 어떤 문서가 반응하지 않는지 즉시 알 수 있습니다."
+          ],
+          "bullets": [
+            "대화형 AcroForm: 텍스트 칸, 체크박스, 라디오 버튼, 드롭다운 목록이 구조화된 양식.",
+            "평면 PDF 양식: Word나 스캐너에서 내보낸 정적 문서로 빈 줄 위 클릭 입력으로 채움.",
+            "선택적 평탄화: 입력 값을 페이지에 고정해 전송 후 실수로 바뀌지 않도록 보호.",
+            "로컬 개인정보 보호: 생년월일, 주소, 신분 번호가 기기 밖으로 나가지 않음."
+          ],
+          "subsections": [
+            {
+              "heading": "언제 평탄화(Flatten)를 사용해야 할까요?",
+              "paragraphs": [
+                "다른 사람이 내용을 마저 채워야 한다면 편집 가능 상태를 유지하고, 최종 제출 직전에 평탄화하면 어느 뷰어에서도 똑같이 표시됩니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "브라우저에서 PDF 양식을 비공개로 작성하는 단계",
+          "paragraphs": [
+            "종이 출력 없이 데스크톱과 모바일에서 깔끔하게 작성하세요:"
+          ],
+          "bullets": [
+            "1단계: [PDF 양식 작성](/fill-pdf-forms)을 열고 로컬 PDF 파일을 불러옵니다.",
+            "2단계: AcroForm이면 감지된 입력 칸, 체크박스, 드롭다운을 채웁니다.",
+            "3단계: 평면 PDF라면 클릭 입력 모드로 빈 줄에 글자를 맞춥니다.",
+            "4단계: 완료 시 평탄화 후 저장하고 [PDF 서명](/sign-pdf)에서 서명을 넣습니다."
+          ]
+        },
+        {
+          "heading": "XFA 양식 한계, 저장 후 점검 및 보안 전송",
+          "paragraphs": [
+            "일부 공공기관은 여전히 데스크톱 Adobe Acrobat 전용 구형 동적 XFA 양식을 배포합니다. 일반 표준 양식은 내려받은 뒤 반드시 Chrome이나 미리 보기에서 100퍼센트 배율로 열어 체크 표시, 전화번호, 우편번호가 잘 보이는지 점검하세요. 오타를 고칠 수 있도록 평탄화 전 초안도 따로 보관해 두고, 민감한 첨부파일은 [PDF 보호](/protect-pdf)로 암호화하거나 [PDF 압축](/compress-pdf)으로 용량을 줄여 제출하면 안전합니다.",
+            "공식 제출 전에는 스마트폰 미리 보기로도 파일을 열어 모든 체크박스, 라디오 버튼, 전화번호가 인쇄된 선 위에 또렷하게 정렬되어 잘리지 않았는지 확인하세요. 오타를 발견했을 때 빠르게 고칠 수 있도록 평탄화하기 전 원본 초안을 별도 폴더에 남겨 두는 습관이 유용합니다. 이렇게 하면 개인정보를 외부 서버에 맡기지 않고도 깔끔한 제출용 PDF를 완성할 수 있습니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "체크박스, 라디오 버튼, 드롭다운을 지원하나요?",
+          "answer": "네. 표준 AcroForm 구성 요소를 자동으로 감지해 입력할 수 있습니다."
+        },
+        {
+          "question": "스캔되었거나 입력 칸이 없는 PDF는 어떡하나요?",
+          "answer": "클릭 입력 모드로 전환해 빈 줄 위에 정렬된 텍스트를 바로 놓으면 됩니다."
+        },
+        {
+          "question": "입력한 개인정보가 서버로 전송되나요?",
+          "answer": "아니요. 양식 분석, 작성, 평탄화 모두 로컬 브라우저 메모리에서만 이루어집니다."
+        }
+      ],
+      "conclusion": [
+        "브라우저 양식 작성은 종이를 아끼면서 개인정보까지 지켜 줍니다. 지금 [PDF 양식 작성](/fill-pdf-forms)을 열어 보세요.",
+        "작성을 마치고 저장한 양식은 발송하기 전에 기본 PDF 뷰어에서 반드시 다시 열어 체크박스, 드롭다운 선택값, 날짜 형식, 긴 주소가 칸 밖으로 잘리지 않았는지 확인하세요. 제출용 사본을 평탄화하면 모바일이나 인쇄기에서도 입력값이 움직이지 않습니다.",
+        "본인 보관용으로 편집 가능한 원본 사본을 따로 두고, 기관 제출이나 인쇄용으로 평탄화한 최종본을 함께 저장하면 추후 수정이 생겼을 때도 매우 편리합니다."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "hi",
+      "slug": "pdf-form-online-kaise-bharen-acroform",
+      "title": "PDF फ़ॉर्म ऑनलाइन भरें: AcroForm और नॉन-फिलेबल फ्लैट PDF मुफ़्त",
+      "shortTitle": "PDF फ़ॉर्म भरें",
+      "category": "संपादन गाइड",
+      "tags": [
+        "PDF फ़ॉर्म भरें",
+        "AcroForm",
+        "फ्लैट PDF",
+        "फ्लैटन PDF"
+      ],
+      "seoTitle": "PDF फ़ॉर्म मुफ़्त भरें — AcroForm और फ्लैट फ़ॉर्म",
+      "seoDescription": "ब्राउज़र में इंटरैक्टिव AcroForm टेक्स्ट बॉक्स, चेकबॉक्स, रेडियो बटन और ड्रॉपडाउन पहचानें या फ्लैट स्कैन PDF पर क्लिक कर टाइप करें।",
+      "keywords": [
+        "pdf फ़ॉर्म ऑनलाइन कैसे भरें",
+        "मुफ़्त pdf फॉर्म एडिटर",
+        "नॉन फिलेबल pdf कैसे भरें",
+        "pdf फ़ॉर्म फ्लैटन करें"
+      ],
+      "featuredImageAlt": "इंटरैक्टिव AcroForm फ़ील्ड, चेकबॉक्स, रेडियो बटन और फ्लैट PDF फ़ॉर्म भरने का उदाहरण",
+      "visualGuideAlt": "एडिटेबल AcroForm, फ्लैट PDF क्लिक-टू-टाइप मोड और वैकल्पिक फ्लैटन की तुलना गाइड",
+      "visualGuideCaption": "बिना डेटा अपलोड किए लोकल ब्राउज़र रैम में इंटरैक्टिव और स्कैन फ़ॉर्म आसानी से भरें।",
+      "excerpt": "अब आवेदन प्रिंट कर पेन से भरने की ज़रूरत नहीं। इंटरैक्टिव AcroForm और फ्लैट PDF को ब्राउज़र में ही सुरक्षित भरें।",
+      "intro": [
+        "अधिकांश नौकरी आवेदन, टैक्स शीट और मेडिकल फ़ॉर्म PDF में आते हैं: कुछ में क्लिक करने योग्य AcroForm फ़ील्ड होते हैं और कुछ साधारण स्कैन कॉपी होते हैं।",
+        "[PDF फ़ॉर्म भरें](/fill-pdf-forms) इंटरैक्टिव फ़ील्ड को अपने-आप पहचानता है और फ्लैट PDF के लिए क्लिक-टू-टाइप मोड व वैकल्पिक फ्लैटन सुविधा देता है।"
+      ],
+      "sections": [
+        {
+          "heading": "इंटरैक्टिव AcroForm बनाम फ्लैट PDF फ़ॉर्म",
+          "paragraphs": [
+            "दोनों के बीच का फ़र्क समझते ही स्पष्ट हो जाता है कि कुछ फ़ॉर्म में बॉक्स नीले क्यों दिखते हैं और कुछ में क्लिक क्यों नहीं होता।"
+          ],
+          "bullets": [
+            "इंटरैक्टिव AcroForm: वास्तविक टेक्स्ट फ़ील्ड, चेकबॉक्स, रेडियो बटन और ड्रॉपडाउन सूची।",
+            "फ्लैट फ़ॉर्म: Word या स्कैनर से बनी कॉपी जिसे खाली लाइनों पर टाइप कर भरा जाता है।",
+            "वैकल्पिक फ्लैटन: आपके उत्तरों को पेज पर स्थायी रूप से लॉक कर अनचाहे बदलाव रोकता है।",
+            "लोकल गोपनीयता: नाम, पता और पहचान संख्या आपके डिवाइस से बाहर नहीं जाती।"
+          ],
+          "subsections": [
+            {
+              "heading": "फ़ॉर्म को फ्लैटन कब करना चाहिए?",
+              "paragraphs": [
+                "जब किसी और को भी जानकारी भरनी हो तो फ़ील्ड एडिटेबल रखें; अंतिम सबमिशन से पहले फ्लैटन करें ताकि हर रीडर पर समान उत्तर दिखें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ब्राउज़र में निजी रूप से PDF फ़ॉर्म भरने के चरण",
+          "paragraphs": [
+            "बिना प्रिंटर डेस्कटॉप या मोबाइल से साफ़ आवेदन तैयार करें:"
+          ],
+          "bullets": [
+            "चरण 1: [PDF फ़ॉर्म भरें](/fill-pdf-forms) खोलें और अपनी लोकल फ़ाइल लोड करें।",
+            "चरण 2: AcroForm फ़ील्ड में टाइप करें, चेकबॉक्स चुनें और ड्रॉपडाउन सेट करें।",
+            "चरण 3: फ्लैट फ़ॉर्म में क्लिक-टू-टाइप मोड से खाली रेखाओं पर सही स्थान पर लिखें।",
+            "चरण 4: तैयार होने पर फ्लैटन करें, डाउनलोड करें और [PDF साइन करें](/sign-pdf) से हस्ताक्षर जोड़ें।"
+          ]
+        },
+        {
+          "heading": "XFA सीमा, अंतिम जाँच और सुरक्षित शेयरिंग",
+          "paragraphs": [
+            "कुछ सरकारी विभाग अभी भी पुराने डायनैमिक Adobe XFA फ़ॉर्म देते हैं जो केवल डेस्कटॉप Acrobat में खुलते हैं। सामान्य फ़ॉर्म डाउनलोड के बाद हमेशा Chrome या प्रीव्यू में 100 प्रतिशत ज़ूम पर चेकबॉक्स, फ़ोन नंबर और पिनकोड जाँच लें। सुधार के लिए बिना फ्लैटन की गई ड्राफ्ट कॉपी अलग रखें, संवेदनशील फ़ाइल को [PDF सुरक्षित करें](/protect-pdf) से लॉक करें और भारी दस्तावेज़ [PDF कंप्रेस](/compress-pdf) से छोटे करें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या चेकबॉक्स, रेडियो बटन और ड्रॉपडाउन चलते हैं?",
+          "answer": "हाँ। सभी मानक AcroForm फ़ील्ड अपने-आप पहचाने और भरे जाते हैं।"
+        },
+        {
+          "question": "अगर PDF स्कैन या नॉन-फिलेबल हो तो?",
+          "answer": "क्लिक-टू-टाइप मोड चुनें और खाली लाइनों पर साफ़ टेक्स्ट रख दें।"
+        },
+        {
+          "question": "क्या मेरे भरे गए निजी विवरण सर्वर पर जाते हैं?",
+          "answer": "नहीं। पूरी प्रक्रिया लोकल ब्राउज़र मेमोरी में होती है।"
+        }
+      ],
+      "conclusion": [
+        "ब्राउज़र में फ़ॉर्म भरना कागज़ बचाता है और व्यक्तिगत जानकारी को सुरक्षित रखता है। अभी [PDF फ़ॉर्म भरें](/fill-pdf-forms) खोलें।"
+      ],
+      "readTime": "5 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "tr",
+      "slug": "pdf-form-doldurma-online-acroform",
+      "title": "PDF Form Doldurma: Etkileşimli AcroForm ve Düz PDF’leri Ücretsiz Doldurun",
+      "shortTitle": "PDF Form Doldurma",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF Form Doldurma",
+        "AcroForm",
+        "Düz PDF Form",
+        "PDF Düzleştirme"
+      ],
+      "seoTitle": "PDF Form Doldurma Ücretsiz — AcroForm ve Düz PDF",
+      "seoDescription": "Tarayıcıda etkileşimli AcroForm metin alanları, onay kutuları, radyo düğmeleri ve açılır listeleri otomatik algılayın veya düz PDF’lere tıklayarak yazın.",
+      "keywords": [
+        "pdf form doldurma ücretsiz",
+        "doldurulabilir pdf düzenle",
+        "doldurulmayan pdf doldurma",
+        "pdf form düzleştirme"
+      ],
+      "featuredImageAlt": "Etkileşimli AcroForm alanları, onay kutuları, radyo düğmeleri ve düz PDF form doldurma görünümü",
+      "visualGuideAlt": "Düzenlenebilir AcroForm, düz PDF tıklayarak yazma modu ve isteğe bağlı düzleştirme karşılaştırması",
+      "visualGuideCaption": "Etkileşimli alanları tamamlayın veya taranmış formlara hiçbir veri yüklemeden tarayıcı belleğinde yazın.",
+      "excerpt": "Başvuruları yazdırıp kalemle doldurmayı bırakın. AcroForm ve düz PDF formlarını tarayıcınızda güvenle tamamlayın.",
+      "intro": [
+        "İş başvuruları, vergi belgeleri ve kayıt formları çoğunlukla PDF gelir: bazıları tıklanabilir AcroForm alanlarına sahiptir, bazılarıysa sabit taramalardır.",
+        "[PDF Form Doldurma](/fill-pdf-forms) etkileşimli alanları kendiliğinden tanır, düz formlarda tıklayarak yazma sunar ve isteğe bağlı yerel düzleştirme yapar."
+      ],
+      "sections": [
+        {
+          "heading": "Etkileşimli AcroForm ve Düz PDF Formu Farkı",
+          "paragraphs": [
+            "Bu ayrım bazı belgelerde neden mavi kutuların açıldığını, diğerlerinin neden tıklamaya yanıt vermediğini hemen açıklar."
+          ],
+          "bullets": [
+            "Etkileşimli AcroForm: gerçek metin kutuları, onay kutuları, radyo düğmeleri ve açılır listeler.",
+            "Düz PDF formlar: Word veya tarayıcıdan üretilmiş statik sayfalar; boş çizgilere tıklayarak doldurulur.",
+            "İsteğe bağlı düzleştirme: girilen yanıtları sayfaya kilitleyerek gönderim sonrası değişimi önler.",
+            "Yerel gizlilik: kimlik, adres ve iletişim bilgileriniz cihazınızdan çıkmaz."
+          ],
+          "subsections": [
+            {
+              "heading": "Doldurulmuş Form Ne Zaman Düzleştirilmeli?",
+              "paragraphs": [
+                "Başka biri eksik bölümleri tamamlayacaksa düzenlenebilir bırakın; son gönderimden hemen önce düzleştirirseniz her okuyucu aynı değerleri gösterir."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım Tarayıcıda Gizli PDF Form Doldurma",
+          "paragraphs": [
+            "Yazıcıya ihtiyaç duymadan bilgisayar veya telefonda başvurularınızı tamamlayın:"
+          ],
+          "bullets": [
+            "Adım 1: [PDF Form Doldurma](/fill-pdf-forms) aracını açıp PDF dosyanızı yerel yükleyin.",
+            "Adım 2: AcroForm alanlarına yazın, kutuları işaretleyin ve açılır listeleri seçin.",
+            "Adım 3: Düz PDF’lerde tıklayarak yazma moduyla yanıtları çizgilere hizalayın.",
+            "Adım 4: Hazırsa düzleştirin, indirin ve [PDF İmzala](/sign-pdf) üzerinden imzanızı ekleyin."
+          ]
+        },
+        {
+          "heading": "XFA Sınırı, Gönderim Öncesi Kontrol ve Güvenlik",
+          "paragraphs": [
+            "Bazı kurumlar hâlâ yalnızca masaüstü Adobe Acrobat’ta çalışan eski dinamik XFA formlarını kullanır. Standart formları indirdikten sonra Chrome veya Önizleme’de yüzde 100 yakınlaştırmayla açıp onay kutuları, telefonlar ve posta kodlarını mutlaka kontrol edin. Olası yazım düzeltmeleri için düzleştirilmemiş taslak kopyayı saklayın, hassas ekleri [PDF Koru](/protect-pdf) ile şifreleyin ve büyük taramaları [PDF Sıkıştırma](/compress-pdf) ile küçültün.",
+            "Resmî teslimden önce kaydedilen formu telefonda da açarak tüm onay kutularının, radyo seçimlerinin ve telefon numaralarının basılı çizgiler üzerinde net hizalandığını ve kenarlardan kesilmediğini doğrulayın. İleride küçük bir yazım hatasını düzeltmek gerekirse düzleştirilmemiş kopyayı ayrı bir klasörde saklamak büyük kolaylık sağlar."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Onay kutuları, radyo düğmeleri ve açılır listeler destekleniyor mu?",
+          "answer": "Evet. Tüm standart AcroForm bileşenleri otomatik tanınır ve doldurulur."
+        },
+        {
+          "question": "PDF taranmış veya doldurulabilir değilse ne yapmalıyım?",
+          "answer": "Tıklayarak yazma moduna geçip boş çizgilere düzenli metin yerleştirebilirsiniz."
+        },
+        {
+          "question": "Yazdığım kişisel bilgiler sunucuya gider mi?",
+          "answer": "Hayır. Okuma, doldurma ve düzleştirme tamamen yerel tarayıcı belleğinde çalışır."
+        }
+      ],
+      "conclusion": [
+        "Tarayıcıda form doldurmak kâğıt tasarrufu sağlar ve kişisel verilerinizi korur. Hemen [PDF Form Doldurma](/fill-pdf-forms) sayfasını açın.",
+        "Doldurduğunuz formu karşı tarafa göndermeden önce standart bir PDF görüntüleyicide yeniden açarak onay kutularının, tarihlerin ve uzun satırların taşmadan göründüğünü mutlaka doğrulayın.",
+        "İleride küçük bir düzeltme gerekirse tekrar baştan yazmamak için düzenlenebilir bir yedek kopyayı kendi arşivinizde saklayıp yalnızca düzleştirilmiş son sürümü karşı tarafa iletmeyi alışkanlık hâline getirebilirsiniz."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "pl",
+      "slug": "wypelnianie-formularzy-pdf-online-acroform",
+      "title": "Wypełnianie formularzy PDF online: Interaktywne AcroForm i płaskie PDF",
+      "shortTitle": "Wypełnij formularze PDF",
+      "category": "Poradniki edycji",
+      "tags": [
+        "Wypełnij formularz PDF",
+        "AcroForm",
+        "Płaski PDF",
+        "Spłaszczanie PDF"
+      ],
+      "seoTitle": "Wypełnianie formularzy PDF za darmo — AcroForm",
+      "seoDescription": "Automatycznie wykrywaj pola tekstowe, pola wyboru, przyciski opcji i listy AcroForm albo wpisuj tekst kliknięciem na płaskich formularzach w przeglądarce.",
+      "keywords": [
+        "wypełnianie formularzy pdf za darmo",
+        "edytor formularzy pdf",
+        "jak wypełnić niewypełnialny pdf",
+        "spłaszczanie pól pdf"
+      ],
+      "featuredImageAlt": "Wypełnianie interaktywnych pól AcroForm, pól wyboru, przycisków radio i płaskich formularzy PDF",
+      "visualGuideAlt": "Porównanie edytowalnych AcroForm, trybu kliknij-i-pisz na płaskich PDF oraz opcjonalnego spłaszczania",
+      "visualGuideCaption": "Uzupełniaj formularze interaktywne i skany wyłącznie w pamięci lokalnej przeglądarki bez wysyłania danych.",
+      "excerpt": "Koniec z drukowaniem wniosków do ręcznego wypisywania. Wypełniaj AcroForm i płaskie PDF prywatnie prosto w przeglądarce.",
+      "intro": [
+        "Większość wniosków o pracę, formularzy podatkowych i ankiet trafia jako PDF: część ma aktywne pola AcroForm, a reszta to zwykłe skany.",
+        "Dzięki [Wypełnij formularze PDF](/fill-pdf-forms) pola interaktywne wykrywają się automatycznie, a płaskie formularze uzupełnisz kliknięciem z opcją lokalnego spłaszczenia."
+      ],
+      "sections": [
+        {
+          "heading": "Interaktywne AcroForm a płaskie formularze PDF",
+          "paragraphs": [
+            "Ten podział wyjaśnia, czemu jedne dokumenty od razu pokazują niebieskie pola, a inne nie reagują na kliknięcia."
+          ],
+          "bullets": [
+            "Interaktywne AcroForm: prawdziwe pola tekstowe, pola wyboru, przyciski opcji i listy rozwijane.",
+            "Płaskie formularze: zapisane z Worda lub skanera, uzupełniane tekstem nad pustymi liniami.",
+            "Opcjonalne spłaszczenie: utrwala odpowiedzi na stronie i zapobiega przypadkowym zmianom.",
+            "Lokalna prywatność: PESEL, adres i telefon nigdy nie opuszczają Twojego urządzenia."
+          ],
+          "subsections": [
+            {
+              "heading": "Kiedy warto spłaszczyć gotowy formularz?",
+              "paragraphs": [
+                "Zostaw edytowalną wersję, jeśli ktoś jeszcze ma ją uzupełnić. Spłaszcz przed finalnym wysłaniem, aby każdy czytnik pokazywał dokładnie te same dane."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak prywatnie wypełnić formularz PDF w przeglądarce",
+          "paragraphs": [
+            "Złóż estetyczne wnioski bez użycia drukarki na komputerze albo telefonie:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Wypełnij formularze PDF](/fill-pdf-forms) i wczytaj plik lokalnie.",
+            "Krok 2: W AcroForm wpisz tekst, zaznacz pola wyboru i wybierz opcje z list.",
+            "Krok 3: W płaskich PDF użyj trybu kliknij-i-pisz i wyrównaj wpis na linii.",
+            "Krok 4: W razie potrzeby spłaszcz, pobierz i podpisz w [Podpisz PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Ograniczenia XFA, kontrola i bezpieczne przesyłanie",
+          "paragraphs": [
+            "Niektóre urzędy nadal udostępniają starsze dynamiczne formularze Adobe XFA działające wyłącznie w pełnym Acrobat na komputerze. Standardowe pliki po pobraniu otwórz zawsze w Chrome lub Podglądzie w skali 100 procent, aby zweryfikować zaznaczone kratki, numery i kody pocztowe. Zachowaj niespłaszczony szkic na wypadek literówek, zabezpiecz wrażliwe załączniki przez [Zabezpiecz PDF](/protect-pdf) i zmniejsz ciężkie skany w [Kompresuj PDF](/compress-pdf).",
+            "Przed oficjalnym wysłaniem otwórz zapisany formularz także na telefonie, aby upewnić się, że wszystkie zaznaczone kratki, kropki wyboru i wpisane cyfry leżą równo nad liniami bez przycięcia na brzegach. Ten krótki nawyk zapobiega błędom wyświetlania w systemach rekrutacyjnych i urzędowych."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy obsługuje pola wyboru, przyciski opcji i listy?",
+          "answer": "Tak. Standardowe elementy AcroForm są wykrywane i wypełniane automatycznie."
+        },
+        {
+          "question": "Co zrobić, gdy PDF jest skanem bez pól?",
+          "answer": "Przełącz się na tryb kliknij-i-pisz, aby równo wstawić tekst nad pustymi wierszami."
+        },
+        {
+          "question": "Czy moje dane osobowe są wysyłane online?",
+          "answer": "Nie. Analiza, wypełnianie i spłaszczanie przebiegają wyłącznie lokalnie w przeglądarce."
+        }
+      ],
+      "conclusion": [
+        "Wypełnianie formularzy w przeglądarce oszczędza papier i chroni Twoje dane. Otwórz [Wypełnij formularze PDF](/fill-pdf-forms) już teraz.",
+        "Przed wysłaniem wypełnionego formularza otwórz zapisany plik PDF jeszcze raz w standardowym czytniku, aby sprawdzić zaznaczone pola wyboru, daty i poprawność długich wpisów."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "id",
+      "slug": "isi-formulir-pdf-online-acroform-datar",
+      "title": "Isi Formulir PDF Online: Lengkapi AcroForm Interaktif & PDF Datar Gratis",
+      "shortTitle": "Isi Formulir PDF",
+      "category": "Panduan Edit",
+      "tags": [
+        "Isi formulir PDF",
+        "AcroForm",
+        "PDF datar",
+        "Ratakan PDF"
+      ],
+      "seoTitle": "Isi Formulir PDF Gratis — AcroForm & PDF Datar",
+      "seoDescription": "Deteksi otomatis kolom teks, kotak centang, tombol radio, dan dropdown AcroForm atau ketik lewat klik pada formulir PDF datar langsung di browser.",
+      "keywords": [
+        "isi formulir pdf online gratis",
+        "edit form pdf bisa diisi",
+        "isi pdf hasil scan",
+        "ratakan kolom formulir pdf"
+      ],
+      "featuredImageAlt": "Pengisian kolom AcroForm interaktif, kotak centang, tombol radio, dan formulir PDF datar",
+      "visualGuideAlt": "Perbandingan visual AcroForm interaktif, mode klik-untuk-ketik PDF datar, dan perataan opsional",
+      "visualGuideCaption": "Lengkapi formulir interaktif atau ketik di atas hasil scan langsung di memori lokal browser.",
+      "excerpt": "Berhenti mencetak formulir hanya untuk diisi pulpen. Lengkapi AcroForm interaktif dan PDF datar secara privat di browser.",
+      "intro": [
+        "Lamaran kerja, formulir pajak, dan berkas medis hampir selalu dikirim dalam PDF: sebagian punya kolom AcroForm aktif, sisanya sekadar hasil pindaian datar.",
+        "Dengan [Isi Formulir PDF](/fill-pdf-forms), kolom interaktif terdeteksi otomatis sementara PDF datar dapat diketik langsung dengan opsi perataan lokal."
+      ],
+      "sections": [
+        {
+          "heading": "AcroForm Interaktif versus Formulir PDF Datar",
+          "paragraphs": [
+            "Mengetahui perbedaannya menjelaskan mengapa sebagian file menampilkan kotak biru sedangkan lainnya tidak merespons klik."
+          ],
+          "bullets": [
+            "AcroForm interaktif: kotak teks, kotak centang, tombol radio, dan daftar pilihan terstruktur.",
+            "Formulir datar: diekspor dari Word atau scanner; diisi dengan menempatkan teks tepat di garis kosong.",
+            "Perataan opsional (Flatten): mengunci jawaban ke halaman agar tidak berubah setelah dikirim.",
+            "Privasi lokal: tanggal lahir, nomor identitas, dan alamat tidak pernah keluar dari perangkat."
+          ],
+          "subsections": [
+            {
+              "heading": "Kapan Sebaiknya Meratakan Formulir?",
+              "paragraphs": [
+                "Biarkan tetap bisa diedit selama orang lain masih perlu melengkapi bagian tersisa; ratakan tepat sebelum pengiriman akhir agar semua pembaca menampilkan data identik."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Mengisi Formulir PDF Secara Privat di Browser",
+          "paragraphs": [
+            "Selesaikan berkas dengan rapi di laptop maupun ponsel tanpa printer:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Isi Formulir PDF](/fill-pdf-forms) dan muat PDF lokal Anda.",
+            "Langkah 2: Di AcroForm, isi kotak teks, centang kotak, dan pilih menu dropdown.",
+            "Langkah 3: Pada PDF datar, klik untuk mengetik dan sejajarkan jawaban di atas garis.",
+            "Langkah 4: Ratakan bila siap kirim, unduh, lalu tanda tangani lewat [Tanda Tangan PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Batas XFA, Pemeriksaan Akhir, dan Keamanan Kirim",
+          "paragraphs": [
+            "Sebagian instansi masih memakai formulir XML dinamis Adobe XFA yang hanya terbuka di Acrobat desktop. Untuk formulir standar, selalu buka file simpanan di Chrome atau Preview pada zoom 100 persen agar centang, nomor telepon, dan kode pos terlihat utuh. Simpan draf tanpa diratakan guna koreksi cepat, kunci lampiran sensitif memakai [Lindungi PDF](/protect-pdf), dan perkecil dokumen berat lewat [Kompres PDF](/compress-pdf).",
+            "Sebelum dikirim resmi, buka kembali formulir tersimpan di ponsel guna memastikan setiap centang, pilihan radio, dan angka terlihat jelas di atas garis cetak tanpa terpotong di tepi halaman. Kebiasaan sederhana ini mencegah kendala kolom tampak kosong di portal penerimaan berkas."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah mendukung kotak centang, radio, dan dropdown?",
+          "answer": "Ya. Seluruh kontrol AcroForm standar terdeteksi dan terisi otomatis."
+        },
+        {
+          "question": "Bagaimana jika PDF berupa scan atau tidak bisa diisi?",
+          "answer": "Pakai mode klik-untuk-ketik agar teks rapi diletakkan pada setiap garis kosong."
+        },
+        {
+          "question": "Apakah data pribadi saya diunggah ke server?",
+          "answer": "Tidak. Pembacaan, pengisian, dan perataan berjalan 100 persen lokal di browser."
+        }
+      ],
+      "conclusion": [
+        "Mengisi formulir di browser menghemat kertas dan menjaga kerahasiaan data pribadi. Buka [Isi Formulir PDF](/fill-pdf-forms) sekarang.",
+        "Buka kembali formulir PDF yang telah disimpan di penampil standar untuk memastikan kotak centang, tanggal, dan teks panjang tampil rapi sebelum dikirimkan."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "th",
+      "slug": "krok-baep-fom-pdf-online-acroform",
+      "title": "กรอกแบบฟอร์ม PDF ออนไลน์: กรอก AcroForm และไฟล์สแกนแบบฟรี",
+      "shortTitle": "กรอกแบบฟอร์ม PDF",
+      "category": "คู่มือการแก้ไข",
+      "tags": [
+        "กรอกแบบฟอร์ม PDF",
+        "AcroForm",
+        "PDF แบน",
+        "รวมชั้น PDF"
+      ],
+      "seoTitle": "กรอกแบบฟอร์ม PDF ฟรี — AcroForm และไฟล์สแกน",
+      "seoDescription": "ตรวจจับช่องกรอกข้อความ เช็กบ็อกซ์ ปุ่มตัวเลือก และดรอปดาวน์ AcroForm อัตโนมัติ หรือคลิกพิมพ์ลงบนแบบฟอร์มสแกนได้อย่างส่วนตัวในเบราว์เซอร์",
+      "keywords": [
+        "กรอกแบบฟอร์ม pdf ออนไลน์ ฟรี",
+        "แก้ไขฟอร์ม pdf",
+        "กรอก pdf ที่พิมพ์ไม่ได้",
+        "ล็อกฟอร์ม pdf"
+      ],
+      "featuredImageAlt": "การกรอกช่องข้อความ AcroForm เช็กบ็อกซ์ ปุ่มตัวเลือก และแบบฟอร์ม PDF แบน",
+      "visualGuideAlt": "เปรียบเทียบฟอร์ม AcroForm แบบโต้ตอบ โหมดคลิกพิมพ์บน PDF แบน และการรวมชั้น",
+      "visualGuideCaption": "กรอกแบบฟอร์มโต้ตอบหรือพิมพ์ลงบนไฟล์สแกนในหน่วยความจำเบราว์เซอร์โดยไม่อัปโหลดข้อมูล",
+      "excerpt": "เลิกพิมพ์กระดาษเพื่อเขียนด้วยปากกา กรอกทั้งแบบฟอร์ม AcroForm และ PDF แบนได้อย่างปลอดภัยในเบราว์เซอร์",
+      "intro": [
+        "ใบสมัครงานและเอกสารราชการมักมาในรูป PDF บางไฟล์มีช่องกรอก AcroForm แต่บางไฟล์เป็นเพียงหน้าสแกนนิ่งๆ",
+        "ด้วย [กรอกแบบฟอร์ม PDF](/fill-pdf-forms) คุณกรอกช่องโต้ตอบได้ทันทีหรือคลิกพิมพ์ลงบน PDF แบน พร้อมตัวเลือกผสานล็อกคำตอบในเครื่อง"
+      ],
+      "sections": [
+        {
+          "heading": "ความต่างระหว่าง AcroForm กับ PDF แบน",
+          "paragraphs": [
+            "เข้าใจสองรูปแบบนี้แล้วจะรู้ทันทีว่าทำไมบางไฟล์คลิกกรอกได้แต่บางไฟล์นิ่งสนิท"
+          ],
+          "bullets": [
+            "AcroForm: ช่องข้อความ เช็กบ็อกซ์ ปุ่มวิทยุ และรายการเลือกจริง",
+            "PDF แบน: ส่งออกจาก Word หรือสแกนเนอร์ เติมได้ด้วยการคลิกพิมพ์เหนือเส้น",
+            "การผสานล็อก (Flatten): ฝังคำตอบลงหน้าเอกสารกันแก้พลาด",
+            "ความเป็นส่วนตัวในเครื่อง: ข้อมูลส่วนบุคคลไม่ออกจากอุปกรณ์"
+          ],
+          "subsections": [
+            {
+              "heading": "ควรกดผสานล็อกเมื่อใด",
+              "paragraphs": [
+                "คงช่องแก้ไขไว้ระหว่างให้คนอื่นช่วยเติม และกดผสานล็อกก่อนส่งจริงเพื่อให้ทุกโปรแกรมแสดงผลเหมือนกัน"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการกรอกแบบฟอร์ม PDF อย่างส่วนตัว",
+          "paragraphs": [
+            "จัดการเอกสารสมัครงานได้โดยไม่ต้องใช้เครื่องพิมพ์:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [กรอกแบบฟอร์ม PDF](/fill-pdf-forms) และโหลดไฟล์ในเครื่อง",
+            "ขั้นที่ 2: กรอกช่อง AcroForm เช็กถูก และเลือกรายการที่ตรวจพบ",
+            "ขั้นที่ 3: สำหรับ PDF แบน ให้ใช้โหมดคลิกพิมพ์จัดวางเหนือเส้นว่าง",
+            "ขั้นที่ 4: ล็อกหากพร้อมส่ง ดาวน์โหลด และเซ็นต่อที่ [เซ็น PDF](/sign-pdf)"
+          ]
+        },
+        {
+          "heading": "ข้อจำกัด XFA และการตรวจก่อนส่ง",
+          "paragraphs": [
+            "ฟอร์ม XFA รุ่นเก่าบางหน่วยงานเปิดได้เฉพาะ Acrobat บนเดสก์ท็อป สำหรับไฟล์มาตรฐานให้ตรวจดูอีกครั้งใน Chrome และเก็บสำรองฉบับยังไม่ล็อกไว้เสมอ ป้องกันไฟล์สำคัญด้วย [ป้องกัน PDF](/protect-pdf) หรือลดขนาดด้วย [บีบอัด PDF](/compress-pdf)",
+            "ก่อนส่งจริงควรเปิดดูบนมือถือด้วยเพื่อให้แน่ใจว่าเครื่องหมายถูกและตัวเลขอยู่ครบ"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "รองรับเช็กบ็อกซ์ ปุ่มตัวเลือก และดรอปดาวน์ไหม?",
+          "answer": "รองรับ ตรวจจับช่อง AcroForm มาตรฐานได้อัตโนมัติ"
+        },
+        {
+          "question": "ถ้าไฟล์เป็นสแกนกรอกไม่ได้ทำอย่างไร?",
+          "answer": "เปลี่ยนเป็นโหมดคลิกพิมพ์เพื่อวางข้อความบนเส้นว่างได้เลย"
+        },
+        {
+          "question": "ข้อมูลที่กรอกถูกส่งขึ้นเซิร์ฟเวอร์ไหม?",
+          "answer": "ไม่ ทุกขั้นตอนทำงานภายในเบราว์เซอร์ของคุณเท่านั้น"
+        }
+      ],
+      "conclusion": [
+        "การกรอกแบบฟอร์มในเบราว์เซอร์ช่วยประหยัดกระดาษและปกป้องข้อมูลส่วนตัว เปิด [กรอกแบบฟอร์ม PDF](/fill-pdf-forms) ได้ทันที"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "vi",
+      "slug": "dien-bieu-mau-pdf-online-acroform",
+      "title": "Điền biểu mẫu PDF online: AcroForm tương tác và PDF phẳng miễn phí",
+      "shortTitle": "Điền biểu mẫu PDF",
+      "category": "Hướng dẫn chỉnh sửa",
+      "tags": [
+        "Điền biểu mẫu PDF",
+        "AcroForm",
+        "PDF phẳng",
+        "Làm phẳng PDF"
+      ],
+      "seoTitle": "Điền biểu mẫu PDF miễn phí — AcroForm & bản quét",
+      "seoDescription": "Tự nhận diện ô nhập văn bản, hộp kiểm, nút radio và danh sách thả xuống AcroForm hoặc nhấp gõ lên PDF phẳng ngay trong trình duyệt.",
+      "keywords": [
+        "điền biểu mẫu pdf online miễn phí",
+        "chỉnh sửa form pdf",
+        "điền pdf không có ô nhập",
+        "khóa form pdf"
+      ],
+      "featuredImageAlt": "Điền các trường AcroForm tương tác, hộp kiểm, nút radio và biểu mẫu PDF phẳng",
+      "visualGuideAlt": "So sánh AcroForm chỉnh sửa được, chế độ nhấp gõ trên PDF phẳng và làm phẳng tùy chọn",
+      "visualGuideCaption": "Hoàn thành form tương tác hoặc gõ lên bản quét ngay trong RAM trình duyệt không cần tải lên.",
+      "excerpt": "Ngừng in đơn ra để viết tay. Điền biểu mẫu AcroForm và PDF phẳng riêng tư ngay trong trình duyệt.",
+      "intro": [
+        "Đơn xin việc và tờ khai thường gửi dạng PDF: một số có ô AcroForm nhấp được, số khác là bản quét tĩnh.",
+        "Với [Điền biểu mẫu PDF](/fill-pdf-forms), ô tương tác được nhận diện tự động còn PDF phẳng dễ dàng nhấp để gõ và khóa phẳng cục bộ."
+      ],
+      "sections": [
+        {
+          "heading": "AcroForm tương tác và biểu mẫu PDF phẳng",
+          "paragraphs": [
+            "Phân biệt hai loại giúp biết vì sao tệp này sáng ô xanh còn tệp kia không phản hồi."
+          ],
+          "bullets": [
+            "AcroForm: ô văn bản, hộp kiểm, nút radio và menu thả xuống thực thụ.",
+            "PDF phẳng: xuất từ Word hay máy quét, điền bằng cách đặt chữ trên dòng trống.",
+            "Làm phẳng tùy chọn: khóa cố định đáp án tránh sửa nhầm.",
+            "Riêng tư cục bộ: thông tin cá nhân không bao giờ rời khỏi máy."
+          ],
+          "subsections": [
+            {
+              "heading": "Khi nào nên làm phẳng biểu mẫu?",
+              "paragraphs": [
+                "Giữ mở khi còn người khác bổ sung; làm phẳng trước khi gửi chính thức để mọi trình đọc hiển thị đồng nhất."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước điền biểu mẫu PDF riêng tư",
+          "paragraphs": [
+            "Hoàn thiện giấy tờ không cần máy in:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Điền biểu mẫu PDF](/fill-pdf-forms) và nạp tệp cục bộ.",
+            "Bước 2: Điền ô AcroForm, tích hộp kiểm và chọn menu thả xuống.",
+            "Bước 3: Với PDF phẳng, bật nhấp để gõ rồi căn thẳng theo dòng.",
+            "Bước 4: Khóa nếu xong, tải về và ký tại [Ký PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Lưu ý XFA và kiểm tra trước khi nộp",
+          "paragraphs": [
+            "Một số mẫu XFA cũ chỉ mở được trên Acrobat máy tính. Với tệp chuẩn, hãy mở lại ở mức 100% để rà soát dấu tích và số điện thoại, giữ bản nháp chưa làm phẳng phòng khi cần sửa, khóa mật khẩu bằng [Bảo vệ PDF](/protect-pdf) hoặc giảm dung lượng bằng [Nén PDF](/compress-pdf).",
+            "Trước khi nộp chính thức, mở lại biểu mẫu trên điện thoại để chắc chắn mọi dấu tích và số điện thoại hiển thị rõ ràng, không lệch dòng."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có hỗ trợ hộp kiểm, radio và menu thả xuống?",
+          "answer": "Có, các thành phần AcroForm chuẩn được tự nhận diện."
+        },
+        {
+          "question": "PDF quét không có ô thì điền thế nào?",
+          "answer": "Dùng chế độ nhấp để gõ đặt chữ gọn trên dòng trống."
+        },
+        {
+          "question": "Dữ liệu cá nhân có bị tải lên máy chủ?",
+          "answer": "Không, toàn bộ chạy cục bộ trong RAM trình duyệt."
+        }
+      ],
+      "conclusion": [
+        "Điền đơn trực tiếp trên trình duyệt tiết kiệm giấy và bảo vệ dữ liệu riêng tư. Mở [Điền biểu mẫu PDF](/fill-pdf-forms) ngay."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "sv",
+      "slug": "fylla-i-pdf-formular-online-acroform",
+      "title": "Fylla i PDF-formulär online: AcroForms och platta PDF:er gratis",
+      "shortTitle": "Fyll i PDF-formulär",
+      "category": "Redigeringsguider",
+      "tags": [
+        "Fylla i PDF-formulär",
+        "AcroForm",
+        "Platt PDF",
+        "Platta till PDF"
+      ],
+      "seoTitle": "Fylla i PDF-formulär gratis — AcroForm & platta",
+      "seoDescription": "Identifiera interaktiva AcroForm-textfält, kryssrutor, alternativknappar och listor eller klicka och skriv på platta PDF-formulär lokalt i webbläsaren.",
+      "keywords": [
+        "fylla i pdf formulär online gratis",
+        "ifyllningsbar pdf redigerare",
+        "fylla i icke ifyllningsbar pdf",
+        "platta till pdf formulär"
+      ],
+      "featuredImageAlt": "Ifyllnad av interaktiva AcroForm-fält, kryssrutor, alternativknappar och platta PDF-formulär",
+      "visualGuideAlt": "Visuell jämförelse av redigerbara AcroForms, klicka-för-att-skriva på platta PDF:er och tillplattning",
+      "visualGuideCaption": "Fyll i interaktiva fält eller skriv direkt på skanningar lokalt i webbläsarens arbetsminne.",
+      "excerpt": "Sluta skriva ut blanketter för att fylla i med penna. Kompletta AcroForms och platta PDF:er fylls i privat direkt i webbläsaren.",
+      "intro": [
+        "Arbetsansökningar, skatteblanketter och hälsoformulär kommer oftast som PDF: vissa har klickbara AcroForm-fält medan andra är statiska skanningar.",
+        "Med [Fyll i PDF-formulär](/fill-pdf-forms) känns interaktiva fält igen automatiskt och platta PDF:er fylls i med klicka-och-skriv samt valfri tillplattning."
+      ],
+      "sections": [
+        {
+          "heading": "Interaktiva AcroForms jämfört med platta PDF-formulär",
+          "paragraphs": [
+            "Denna skillnad förklarar direkt varför vissa blanketter lyser upp blå rutor medan andra inte reagerar."
+          ],
+          "bullets": [
+            "Interaktiva AcroForms: verkliga textfält, kryssrutor, radioknappar och rullgardinsmenyer.",
+            "Platta formulär: exporterade från Word eller skanner; fylls i med text ovanför tomma linjer.",
+            "Valfri tillplattning: låser svaren i sidan så ingen råkar ändra efter utskick.",
+            "Lokal integritet: personnummer, adresser och telefonnummer lämnar aldrig din enhet."
+          ],
+          "subsections": [
+            {
+              "heading": "När ska du platta till ett formulär?",
+              "paragraphs": [
+                "Behåll fälten redigerbara medan någon annan kompletterar; platta till precis före slutinlämning så varje läsare visar exakt samma svar."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Fyll i ett PDF-formulär privat",
+          "paragraphs": [
+            "Ordna ansökningar prydligt på dator eller mobil utan skrivare:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Fyll i PDF-formulär](/fill-pdf-forms) och ladda filen lokalt.",
+            "Steg 2: Fyll i upptäckta AcroForm-fält, rutor och rullgardinslistor.",
+            "Steg 3: På platta PDF:er klickar du och justerar texten snyggt på varje linje.",
+            "Steg 4: Platta till vid behov, hämta och signera i [Signera PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "XFA-gränser, slutkontroll och säker delning",
+          "paragraphs": [
+            "Vissa myndigheter använder fortfarande äldre dynamiska XFA-formulär som bara fungerar i Adobe Acrobat på dator. Öppna alltid sparade standardformulär i 100 procents zoom i Chrome eller Förhandsvisning för att verifiera kryssrutor, nummer och postnummer. Behåll ett oplattat utkast för snabba rättelser, lås känsliga bilagor med [Skydda PDF](/protect-pdf) och minska tunga skanningar via [Komprimera PDF](/compress-pdf).",
+            "Öppna även det sparade formuläret i mobilen före slutlig inlämning för att bekräfta att alla kryssrutor, alternativpunkter och nummer ligger snyggt ovanför linjerna utan kapade marginaler. Den snabba kontrollen förhindrar tomma fält i ansökningsportaler och håller uppgifterna helt privata."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Stöds kryssrutor, radioknappar och listor?",
+          "answer": "Ja. Standardiserade AcroForm-komponenter känns igen och fylls i automatiskt."
+        },
+        {
+          "question": "Vad gör jag om PDF:en är skannad?",
+          "answer": "Byt till klicka-och-skriv för att lägga tydlig text på de tomma raderna."
+        },
+        {
+          "question": "Skickas mina uppgifter till en server?",
+          "answer": "Nej. All tolkning, ifyllnad och tillplattning körs lokalt i webbläsaren."
+        }
+      ],
+      "conclusion": [
+        "Att fylla i formulär i webbläsaren sparar papper och skyddar personliga uppgifter. Öppna [Fyll i PDF-formulär](/fill-pdf-forms) nu.",
+        "Öppna alltid det sparade formuläret en gång till i en vanlig PDF-läsare för att kontrollera kryssrutor, datumformat, rullgardinsval och längre textrader innan du skickar in det.",
+        "Spara gärna en redigerbar arbetskopia för eget bruk tillsammans med den slutgiltiga utplattade versionen som du skickar in, så slipper du fylla i hela formuläret på nytt vid en mindre ändring."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "ca",
+      "slug": "omplir-formularis-pdf-online-acroform",
+      "title": "Omplir formularis PDF online: AcroForms i PDF plans gratis",
+      "shortTitle": "Omplir formularis PDF",
+      "category": "Guies d’edició",
+      "tags": [
+        "Omplir formulari PDF",
+        "AcroForm",
+        "PDF pla",
+        "Aplanar PDF"
+      ],
+      "seoTitle": "Omplir formularis PDF gratis — AcroForm i plans",
+      "seoDescription": "Detecta camps de text, caselles, botons d’opció i desplegables AcroForm o fes clic per escriure en formularis plans localment al navegador.",
+      "keywords": [
+        "omplir formularis pdf online gratis",
+        "editar formulari pdf emplenable",
+        "omplir pdf no emplenable",
+        "aplanar camps pdf"
+      ],
+      "featuredImageAlt": "Emplenament de camps AcroForm interactius, caselles, botons d’opció i formularis PDF plans",
+      "visualGuideAlt": "Comparativa visual entre AcroForms editables, clic per escriure en PDF plans i aplanat opcional",
+      "visualGuideCaption": "Completa formularis interactius o escriu sobre escaneigs dins la memòria local del navegador.",
+      "excerpt": "Deixa d’imprimir sol·licituds per omplir-les a bolígraf. Completa AcroForms i PDF plans amb total privadesa al navegador.",
+      "intro": [
+        "Gairebé totes les sol·licituds de feina, tràmits fiscals o fitxes mèdiques arriben en PDF: uns porten camps AcroForm clicables i d’altres són escaneigs plans.",
+        "Amb [Omplir formularis PDF](/fill-pdf-forms) detectes camps interactius o escrius per clic en PDF plans, amb opció d’aplanar localment les respostes."
+      ],
+      "sections": [
+        {
+          "heading": "AcroForms interactius enfront de formularis PDF plans",
+          "paragraphs": [
+            "Entendre la diferència explica per què alguns fitxers ressalten camps blaus mentre d’altres no responen al clic."
+          ],
+          "bullets": [
+            "AcroForms interactius: camps reals de text, caselles, botons d’opció i llistes desplegables.",
+            "Formularis plans: creats des de Word o escàner; s’omplen col·locant text sobre les línies.",
+            "Aplanat opcional: fixa les respostes a la pàgina evitant canvis accidentals.",
+            "Privadesa local: les teves dades personals i adreces no surten mai del dispositiu."
+          ],
+          "subsections": [
+            {
+              "heading": "Quan convé aplanar un formulari?",
+              "paragraphs": [
+                "Deixa els camps editables mentre algú altre hagi de completar dades; aplana just abans de l’enviament final per assegurar una lectura idèntica."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per omplir un formulari PDF al navegador",
+          "paragraphs": [
+            "Completa tràmits nets des d’ordinador o mòbil sense imprimir:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Omplir formularis PDF](/fill-pdf-forms) i carrega el fitxer local.",
+            "Pas 2: En AcroForms escriu als camps detectats, marca caselles i tria desplegables.",
+            "Pas 3: En PDF plans activa clic per escriure alineant cada resposta.",
+            "Pas 4: Aplana si ja està llest, descarrega i signa a [Signar PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Formularis XFA, revisió visual i enviament segur",
+          "paragraphs": [
+            "Alguns organismes encara usen antics formularis XML dinàmics XFA compatibles només amb Adobe Acrobat d’escriptori. Als formularis estàndard obre sempre el PDF desat a Chrome o Vista Prèvia al 100 per cent per revisar marques, telèfons i codis postals. Desa un esborrany sense aplanar per corregir errates, protegeix annexos sensibles amb [Protegir PDF](/protect-pdf) i redueix escaneigs pesants amb [Comprimir PDF](/compress-pdf).",
+            "Abans del lliurament oficial, obre també el formulari desat al mòbil per confirmar que totes les caselles marcades i els telèfons queden ben alineats sobre les línies sense talls als marges."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Admet caselles, botons d’opció i desplegables?",
+          "answer": "Sí. Detecta i emplena automàticament els controls AcroForm estàndard."
+        },
+        {
+          "question": "I si el PDF és escanejat o no emplenable?",
+          "answer": "Utilitza clic per escriure per col·locar text alineat sobre les línies en blanc."
+        },
+        {
+          "question": "Les meves dades personals s’envien a un servidor?",
+          "answer": "No. Lectura, emplenament i aplanat passen localment dins el navegador."
+        }
+      ],
+      "conclusion": [
+        "Omplir formularis al navegador estalvia paper i protegeix la teva privadesa. Obre [Omplir formularis PDF](/fill-pdf-forms) ara.",
+        "Torna a obrir el formulari desat en un visor PDF estàndard abans d'enviar-lo per comprovar caselles de verificació, dates i textos llargs sense retalls."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "bg",
+      "slug": "popalvane-na-pdf-formulyari-online-acroform",
+      "title": "Попълване на PDF формуляри онлайн: AcroForm и плоски PDF безплатно",
+      "shortTitle": "Попълване на PDF формуляри",
+      "category": "Ръководства за редакция",
+      "tags": [
+        "Попълване PDF формуляр",
+        "AcroForm",
+        "Плосък PDF",
+        "Изравняване PDF"
+      ],
+      "seoTitle": "Попълване на PDF формуляри безплатно — AcroForm",
+      "seoDescription": "Откривайте интерактивни AcroForm полета, отметки, радиобутони и списъци или кликвайте за въвеждане върху плоски PDF формуляри локално в браузъра.",
+      "keywords": [
+        "попълване на pdf формуляри безплатно",
+        "редактор pdf формуляри",
+        "попълни сканиран pdf",
+        "заключване pdf формуляр"
+      ],
+      "featuredImageAlt": "Попълване на интерактивни AcroForm полета, отметки, радиобутони и плоски PDF формуляри",
+      "visualGuideAlt": "Сравнение между AcroForm, режим клик-и-пиши върху плоски PDF и незадължително изравняване",
+      "visualGuideCaption": "Попълвайте интерактивни полета или пишете върху сканове директно в паметта на браузъра.",
+      "excerpt": "Спрете да печатате молби за попълване на ръка. Попълвайте AcroForm и плоски PDF поверително в браузъра.",
+      "intro": [
+        "Почти всички кандидатури, данъчни декларации и анкети пристигат като PDF: част имат кликаеми AcroForm полета, а други са плоски сканове.",
+        "С [Попълване на PDF формуляри](/fill-pdf-forms) полетата се разпознават автоматично, а плоските PDF се попълват с клик и опция за локално заключване."
+      ],
+      "sections": [
+        {
+          "heading": "Интерактивни AcroForm срещу плоски PDF формуляри",
+          "paragraphs": [
+            "Тази разлика обяснява веднага защо някои документи показват сини полета, а други не реагират на клик."
+          ],
+          "bullets": [
+            "Интерактивни AcroForm: истински текстови полета, отметки, радиобутони и падащи менюта.",
+            "Плоски формуляри: от Word или скенер, попълвани чрез текст върху празните линии.",
+            "Незадължително изравняване: фиксира отговорите в страницата против случайни промени.",
+            "Локална поверителност: личните данни и адреси не напускат устройството ви."
+          ],
+          "subsections": [
+            {
+              "heading": "Кога да изравните (Flatten) формуляра?",
+              "paragraphs": [
+                "Оставете полетата редактируеми, докато друг допълва данни. Изравнете точно преди финалното изпращане за еднакъв изглед навсякъде."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпки за поверително попълване на PDF формуляр",
+          "paragraphs": [
+            "Подготвяйте документи чисто на компютър или телефон без принтер:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Попълване на PDF формуляри](/fill-pdf-forms) и заредете файла локално.",
+            "Стъпка 2: В AcroForm въведете текст, отметнете кутийките и изберете от списъците.",
+            "Стъпка 3: В плоски PDF използвайте клик-и-пиши и подравнете върху линиите.",
+            "Стъпка 4: Изравнете при готовност, изтеглете и подпишете чрез [Подпиши PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Ограничения XFA, проверка и сигурно изпращане",
+          "paragraphs": [
+            "Някои институции още разпространяват стари динамични XFA форми, работещи само в настолния Acrobat. Стандартните файлове след запазване винаги проверявайте в Chrome на 100 процента за видими отметки, телефони и пощенски кодове. Пазете неизравнено копие за бърза корекция, защитете важните файлове с [Защити PDF](/protect-pdf) и намалете обема чрез [Компресирай PDF](/compress-pdf).",
+            "Преди официално подаване отворете запазения формуляр и на телефон, за да потвърдите, че всички отметки, радиобутони и въведени цифри стоят ясно над отпечатаните линии без отрязване в краищата. Тази бърза проверка предпазва от празни полета в онлайн портали."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Поддържат ли се отметки, радиобутони и списъци?",
+          "answer": "Да. Стандартните AcroForm елементи се откриват и попълват автоматично."
+        },
+        {
+          "question": "Какво да правя със сканиран непопълваем PDF?",
+          "answer": "Ползвайте режима клик-и-пиши за подравнен текст върху празните редове."
+        },
+        {
+          "question": "Изпращат ли се личните ми данни на сървър?",
+          "answer": "Не. Четенето, попълването и изравняването стават изцяло локално в браузъра."
+        }
+      ],
+      "conclusion": [
+        "Попълването на формуляри в браузъра пести хартия и пази личните ви данни. Отворете [Попълване на PDF формуляри](/fill-pdf-forms) сега.",
+        "Отворете запазения формуляр още веднъж в стандартен PDF четец, за да проверите дали всички отметки, дати, падащи менюта и по-дълги текстове се виждат цялостно преди изпращане.",
+        "Съхранявайте отделно редактируемо работно копие за личния си архив и финалната изравнена версия за подаване, за да избегнете повторно попълване при дребна промяна на данните."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "el",
+      "slug": "symplirosi-formon-pdf-online-acroform",
+      "title": "Συμπλήρωση φορμών PDF online: AcroForm και επίπεδα PDF δωρεάν",
+      "shortTitle": "Συμπλήρωση φορμών PDF",
+      "category": "Οδηγοί επεξεργασίας",
+      "tags": [
+        "Συμπλήρωση φόρμας PDF",
+        "AcroForm",
+        "Επίπεδο PDF",
+        "Επιπέδωση PDF"
+      ],
+      "seoTitle": "Συμπλήρωση φορμών PDF δωρεάν — AcroForm & επίπεδα",
+      "seoDescription": "Εντοπίστε αυτόματα πεδία κειμένου, πλαίσια ελέγχου, κουμπιά επιλογής και λίστες AcroForm ή κάντε κλικ για πληκτρολόγηση σε επίπεδα PDF τοπικά στον browser.",
+      "keywords": [
+        "συμπλήρωση φορμών pdf δωρεάν",
+        "επεξεργασία φόρμας pdf",
+        "συμπλήρωση σαρωμένου pdf",
+        "κλείδωμα πεδίων pdf"
+      ],
+      "featuredImageAlt": "Συμπλήρωση διαδραστικών πεδίων AcroForm, πλαισίων ελέγχου, κουμπιών επιλογής και επίπεδων PDF",
+      "visualGuideAlt": "Οπτική σύγκριση AcroForm, λειτουργίας κλικ-για-πληκτρολόγηση και προαιρετικής επιπέδωσης",
+      "visualGuideCaption": "Συμπληρώστε διαδραστικές φόρμες ή πληκτρολογήστε σε σαρωμένα αρχεία τοπικά στη μνήμη του browser.",
+      "excerpt": "Σταματήστε να εκτυπώνετε αιτήσεις για να τις γεμίζετε με στυλό. Ολοκληρώστε AcroForm και επίπεδα PDF ιδιωτικά στον browser.",
+      "intro": [
+        "Οι περισσότερες αιτήσεις εργασίας και φορολογικά έντυπα έρχονται σε PDF: άλλα έχουν πεδία AcroForm και άλλα είναι απλές στατικές σαρώσεις.",
+        "Με τη [Συμπλήρωση φορμών PDF](/fill-pdf-forms) τα πεδία αναγνωρίζονται αυτόματα και τα επίπεδα PDF γεμίζουν με κλικ-για-πληκτρολόγηση και τοπική επιπέδωση."
+      ],
+      "sections": [
+        {
+          "heading": "Διαδραστικά AcroForm έναντι επίπεδων φορμών PDF",
+          "paragraphs": [
+            "Αυτή η διαφορά εξηγεί αμέσως γιατί ορισμένα PDF φωτίζουν μπλε πλαίσια ενώ άλλα δεν αντιδρούν στο κλικ."
+          ],
+          "bullets": [
+            "AcroForm: πραγματικά πεδία κειμένου, κουτάκια επιλογής, ραδιοκουμπιά και αναπτυσσόμενες λίστες.",
+            "Επίπεδες φόρμες: από Word ή σαρωτή· γεμίζουν τοποθετώντας κείμενο πάνω στις γραμμές.",
+            "Προαιρετική επιπέδωση: κλειδώνει τις απαντήσεις στη σελίδα αποτρέποντας τυχαίες αλλαγές.",
+            "Τοπικό απόρρητο: προσωπικά στοιχεία και διευθύνσεις δεν φεύγουν από τη συσκευή."
+          ],
+          "subsections": [
+            {
+              "heading": "Πότε να επιπεδώσετε μια φόρμα;",
+              "paragraphs": [
+                "Κρατήστε τα πεδία ανοιχτά όσο κάποιος άλλος συμπληρώνει· επιπεδώστε πριν από την τελική αποστολή για όμοια εμφάνιση παντού."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα για ιδιωτική συμπλήρωση φόρμας PDF",
+          "paragraphs": [
+            "Ολοκληρώστε αιτήσεις καθαρά σε υπολογιστή ή κινητό χωρίς εκτυπωτή:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε τη [Συμπλήρωση φορμών PDF](/fill-pdf-forms) και φορτώστε το αρχείο τοπικά.",
+            "Βήμα 2: Στα AcroForm γράψτε στα πεδία, τσεκάρετε κουτάκια και διαλέξτε λίστες.",
+            "Βήμα 3: Σε επίπεδα PDF κάντε κλικ-για-πληκτρολόγηση ευθυγραμμίζοντας πάνω στις γραμμές.",
+            "Βήμα 4: Επιπεδώστε αν είστε έτοιμοι, κατεβάστε και υπογράψτε με [Υπογραφή PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Όρια XFA, τελικός έλεγχος και ασφαλής αποστολή",
+          "paragraphs": [
+            "Ορισμένοι φορείς μοιράζουν ακόμη παλαιότερες δυναμικές φόρμες XFA μόνο για desktop Acrobat. Στα τυπικά έντυπα ανοίξτε το αποθηκευμένο PDF στο Chrome στο 100 τοις εκατό για να ελέγξετε σημάδια, τηλέφωνα και ταχυδρομικούς κώδικες. Φυλάξτε ένα πρόχειρο αντίγραφο, κλειδώστε ευαίσθητα συνημμένα με [Προστασία PDF](/protect-pdf) και μικρύνετε μεγάλα αρχεία μέσω [Συμπίεση PDF](/compress-pdf).",
+            "Πριν από την επίσημη υποβολή ανοίξτε τη φόρμα και στο κινητό ώστε να βεβαιωθείτε ότι όλα τα κουτάκια, οι επιλογές και τα τηλέφωνα εμφανίζονται καθαρά πάνω στις γραμμές χωρίς κοπές. Ο σύντομος αυτός έλεγχος αποφεύγει κενά πεδία σε ηλεκτρονικές πύλες."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Υποστηρίζονται κουτάκια, ραδιοκουμπιά και λίστες;",
+          "answer": "Ναι. Όλα τα τυπικά πεδία AcroForm εντοπίζονται και συμπληρώνονται αυτόματα."
+        },
+        {
+          "question": "Τι γίνεται αν το PDF είναι σαρωμένο;",
+          "answer": "Χρησιμοποιήστε κλικ-για-πληκτρολόγηση για να βάλετε καθαρό κείμενο στις κενές γραμμές."
+        },
+        {
+          "question": "Ανεβαίνουν τα προσωπικά μου στοιχεία;",
+          "answer": "Όχι. Ανάγνωση, συμπλήρωση και επιπέδωση γίνονται τοπικά στον browser."
+        }
+      ],
+      "conclusion": [
+        "Η συμπλήρωση φορμών στον browser εξοικονομεί χαρτί και προστατεύει τα δεδομένα σας. Ανοίξτε τη [Συμπλήρωση φορμών PDF](/fill-pdf-forms).",
+        "Ανοίξτε ξανά την αποθηκευμένη φόρμα σε έναν τυπικό αναγνώστη PDF πριν την αποστείλετε, ώστε να ελέγξετε πλαίσια επιλογής, ημερομηνίες και μεγάλα κείμενα χωρίς αποκοπές.",
+        "Κρατήστε ένα επεξεργάσιμο αντίγραφο στο προσωπικό σας αρχείο παράλληλα με την τελική κλειδωμένη έκδοση που υποβάλλετε, ώστε να μη χρειαστεί να ξαναγράψετε όλη τη φόρμα σε τυχόν διόρθωση."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "uk",
+      "slug": "zapovnennya-form-pdf-online-acroform",
+      "title": "Заповнення форм PDF онлайн: інтерактивні AcroForm та плоскі PDF безкоштовно",
+      "shortTitle": "Заповнити форми PDF",
+      "category": "Посібники з редагування",
+      "tags": [
+        "Заповнити форму PDF",
+        "AcroForm",
+        "Плоска форма PDF",
+        "Зведення PDF"
+      ],
+      "seoTitle": "Заповнити форми PDF безкоштовно — AcroForm і плоскі",
+      "seoDescription": "Автоматично знаходьте текстові поля, прапорці, перемикачі та списки AcroForm або клікайте для введення на плоских формах локально в браузері.",
+      "keywords": [
+        "заповнити форму pdf онлайн безкоштовно",
+        "редактор pdf форм",
+        "заповнити сканований pdf",
+        "звести поля форми pdf"
+      ],
+      "featuredImageAlt": "Заповнення інтерактивних полів AcroForm, прапорців, перемикачів і плоских PDF-форм",
+      "visualGuideAlt": "Порівняння редагованих AcroForm, режиму клік-і-друк на плоских PDF і опціонального зведення",
+      "visualGuideCaption": "Заповнюйте інтерактивні поля або друкуйте поверх сканів у локальній пам’яті браузера.",
+      "excerpt": "Досить друкувати анкети для заповнення ручкою. Заповнюйте AcroForm і плоскі PDF приватно прямо в браузері.",
+      "intro": [
+        "Майже всі анкети, податкові бланки та опитувальники надходять у PDF: одні містять активні поля AcroForm, інші є плоскими сканами.",
+        "Завдяки [Заповнення форм PDF](/fill-pdf-forms) інтерактивні поля розпізнаються автоматично, а плоскі PDF легко заповнюються кліком із можливістю локального зведення."
+      ],
+      "sections": [
+        {
+          "heading": "Інтерактивні AcroForm проти плоских форм PDF",
+          "paragraphs": [
+            "Ця різниця одразу пояснює, чому одні файли підсвічують сині поля введення, а інші не реагують на клік."
+          ],
+          "bullets": [
+            "Інтерактивні AcroForm: справжні текстові поля, прапорці, радіокнопки та випадні списки.",
+            "Плоскі форми: експортовані з Word або сканера, заповнюються текстом над порожніми рядками.",
+            "Опціональне зведення: закріплює відповіді на сторінці від випадкових змін.",
+            "Локальна приватність: персональні дані й адреси не залишають ваш пристрій."
+          ],
+          "subsections": [
+            {
+              "heading": "Коли варто звести заповнену форму?",
+              "paragraphs": [
+                "Залишайте поля відкритими, поки колега доповнює анкету. Зводьте перед остаточним надсиланням для однакового відображення в усіх переглядачах."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокове приватне заповнення PDF-форми",
+          "paragraphs": [
+            "Оформлюйте заявки охайно на комп’ютері або смартфоні без принтера:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Заповнення форм PDF](/fill-pdf-forms) і завантажте файл локально.",
+            "Крок 2: В AcroForm введіть текст, відмітьте прапорці та оберіть пункти списків.",
+            "Крок 3: У плоских PDF натискайте для введення та вирівнюйте текст над лініями.",
+            "Крок 4: За потреби зведіть поля, скачайте й підпишіть у [Підписати PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Обмеження XFA, перевірка вигляду та безпека",
+          "paragraphs": [
+            "Деякі державні установи ще поширюють старі динамічні XML-форми XFA, сумісні лише з настільним Acrobat. Стандартні бланки після збереження відкривайте в Chrome чи Перегляді у масштабі 100 відсотків, щоб перевірити позначки, телефони й індекси. Тримайте незведену чернетку для швидких виправлень, захищайте важливі вкладення через [Захистити PDF](/protect-pdf) і зменшуйте важкі файли у [Стиснути PDF](/compress-pdf).",
+            "Перед офіційною подачею відкрийте збережену анкету ще й на смартфоні, аби переконатися, що всі прапорці, перемикачі та введені цифри чітко розташовані над лініями без зміщення й обрізки країв. Така хвилинна перевірка убезпечує від порожніх полів на порталах прийому документів."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи підтримуються прапорці, радіокнопки та списки?",
+          "answer": "Так. Стандартні елементи AcroForm розпізнаються й заповнюються автоматично."
+        },
+        {
+          "question": "Що робити зі сканованою неактивною формою?",
+          "answer": "Увімкніть режим введення по кліку й охайно розмістіть текст на порожніх рядках."
+        },
+        {
+          "question": "Чи надсилаються особисті дані на сервер?",
+          "answer": "Ні. Уся обробка, заповнення та зведення відбуваються локально в браузері."
+        }
+      ],
+      "conclusion": [
+        "Заповнення анкет у браузері заощаджує папір і береже особисту інформацію. Відкрийте [Заповнення форм PDF](/fill-pdf-forms) зараз.",
+        "Відкрийте збережену форму ще раз у звичайному переглядачі PDF перед надсиланням, щоб перевірити всі прапорці, дати, вибір у списках і перенесення довгих рядків тексту.",
+        "Зручно зберігати окремо редаговану копію для власного архіву та фінальну зафіксовану версію для подання чи друку, щоб не заповнювати анкету з нуля через дрібне уточнення."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "ms",
+      "slug": "isi-borang-pdf-online-acroform-rata",
+      "title": "Isi Borang PDF Online: Lengkapkan AcroForm Interaktif & PDF Rata Percuma",
+      "shortTitle": "Isi Borang PDF",
+      "category": "Panduan Suntingan",
+      "tags": [
+        "Isi borang PDF",
+        "AcroForm",
+        "PDF rata",
+        "Ratakan PDF"
+      ],
+      "seoTitle": "Isi Borang PDF Percuma — AcroForm & PDF Rata",
+      "seoDescription": "Kesan automatik medan teks, kotak semak, butang radio dan senarai juntai AcroForm atau klik untuk taip pada borang PDF rata dalam pelayar.",
+      "keywords": [
+        "isi borang pdf online percuma",
+        "editor borang pdf",
+        "isi pdf tidak boleh diisi",
+        "ratakan medan borang pdf"
+      ],
+      "featuredImageAlt": "Pengisian medan AcroForm interaktif, kotak semak, butang radio dan borang PDF rata",
+      "visualGuideAlt": "Perbandingan visual AcroForm interaktif, mod klik-untuk-taip dan perataan pilihan",
+      "visualGuideCaption": "Lengkapkan borang interaktif atau taip atas imbasan terus dalam memori pelayar tempatan.",
+      "excerpt": "Berhenti mencetak borang semata-mata untuk diisi dengan pen. Lengkapkan AcroForm dan PDF rata secara peribadi dalam pelayar.",
+      "intro": [
+        "Borang permohonan kerja, cukai dan kesihatan hampir semuanya dihantar dalam PDF: sesetengahnya mempunyai medan AcroForm aktif dan selebihnya imbasan rata.",
+        "Melalui [Isi Borang PDF](/fill-pdf-forms), medan interaktif dikesan automatik manakala PDF rata boleh ditaip dengan klik bersama pilihan perataan tempatan."
+      ],
+      "sections": [
+        {
+          "heading": "AcroForm Interaktif berbanding Borang PDF Rata",
+          "paragraphs": [
+            "Mengetahui perbezaan ini menjelaskan sebab sesetengah fail memaparkan kotak biru manakala yang lain tidak bertindak balas."
+          ],
+          "bullets": [
+            "AcroForm interaktif: medan teks sebenar, kotak semak, butang radio dan senarai juntai.",
+            "Borang rata: dieksport daripada Word atau pengimbas; diisi dengan meletakkan teks atas garisan kosong.",
+            "Perataan pilihan: mengunci jawapan pada halaman supaya tidak berubah selepas dihantar.",
+            "Privasi tempatan: nombor pengenalan, alamat dan telefon tidak pernah meninggalkan peranti."
+          ],
+          "subsections": [
+            {
+              "heading": "Bilakah Borang Perlu Diratakan?",
+              "paragraphs": [
+                "Kekalkan boleh sunting selagi orang lain perlu melengkapkan bahagian; ratakan sebelum penghantaran akhir agar semua pembaca memaparkan jawapan serupa."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Mengisi Borang PDF Secara Peribadi",
+          "paragraphs": [
+            "Selesaikan permohonan kemas pada komputer atau telefon tanpa pencetak:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Isi Borang PDF](/fill-pdf-forms) dan muatkan PDF tempatan.",
+            "Langkah 2: Dalam AcroForm isi medan teks, tandakan kotak semak dan pilih senarai juntai.",
+            "Langkah 3: Pada PDF rata gunakan mod klik-untuk-taip dan sejajarkan pada garisan.",
+            "Langkah 4: Ratakan jika sedia, muat turun dan tandatangani melalui [Tandatangan PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Had XFA, Semakan Akhir dan Penghantaran Selamat",
+          "paragraphs": [
+            "Sebilangan agensi masih menggunakan borang XML dinamik Adobe XFA yang hanya dibuka dalam Acrobat desktop. Untuk fail standard, buka semula fail simpanan di Chrome pada zum 100 peratus bagi mengesahkan tanda semak, telefon dan poskod. Simpan draf belum diratakan untuk pembetulan pantas, kunci lampiran sensitif menggunakan [Lindungi PDF](/protect-pdf) dan kecilkan dokumen berat menerusi [Mampat PDF](/compress-pdf).",
+            "Sebelum penghantaran rasmi, buka semula borang tersimpan di telefon bagi memastikan setiap tanda semak, butang radio dan nombor kekal jelas di atas garisan cetak tanpa terpotong pada jidar. Semakan pantas ini mengelakkan masalah medan kelihatan kosong pada portal permohonan."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah ia menyokong kotak semak, radio dan senarai juntai?",
+          "answer": "Ya. Semua kawalan AcroForm standard dikesan dan diisi secara automatik."
+        },
+        {
+          "question": "Bagaimana jika PDF berupa imbasan tanpa medan?",
+          "answer": "Gunakan mod klik-untuk-taip bagi meletakkan teks kemas pada setiap garisan kosong."
+        },
+        {
+          "question": "Adakah data peribadi saya dihantar ke pelayan?",
+          "answer": "Tidak. Semua pembacaan, pengisian dan perataan berlaku 100 peratus secara tempatan dalam pelayar."
+        }
+      ],
+      "conclusion": [
+        "Mengisi borang dalam pelayar menjimatkan kertas dan melindungi maklumat peribadi anda. Buka [Isi Borang PDF](/fill-pdf-forms) sekarang.",
+        "Buka semula borang PDF yang disimpan dalam pemapar biasa sebelum menghantarnya bagi memastikan kotak semak, tarikh dan teks panjang tidak terpotong di mana-mana ruang."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "cs",
+      "slug": "vyplneni-formularu-pdf-online-acroform",
+      "title": "Vyplnění formulářů PDF online: Interaktivní AcroForm i plochá PDF zdarma",
+      "shortTitle": "Vyplnit formuláře PDF",
+      "category": "Průvodce úpravami",
+      "tags": [
+        "Vyplnit formulář PDF",
+        "AcroForm",
+        "Ploché PDF",
+        "Zploštění PDF"
+      ],
+      "seoTitle": "Vyplnění formulářů PDF zdarma — AcroForm i ploché",
+      "seoDescription": "Automaticky detekujte textová pole, zaškrtávací políčka, přepínače a seznamy AcroForm nebo pište kliknutím do plochých formulářů lokálně v prohlížeči.",
+      "keywords": [
+        "vyplnění formulářů pdf zdarma",
+        "editor formulářů pdf",
+        "vyplnit nevyplnitelný pdf",
+        "sloučit pole formuláře pdf"
+      ],
+      "featuredImageAlt": "Vyplňování interaktivních polí AcroForm, zaškrtávacích políček, přepínačů a plochých PDF formulářů",
+      "visualGuideAlt": "Srovnání upravitelných AcroForm, režimu klikni-a-piš na plochých PDF a volitelného zploštění",
+      "visualGuideCaption": "Doplňujte interaktivní formuláře i skeny výhradně v místní paměti prohlížeče bez nahrávání dat.",
+      "excerpt": "Přestaňte tisknout formuláře k ručnímu vyplnění. Vyplňujte AcroForm i plochá PDF soukromě přímo v prohlížeči.",
+      "intro": [
+        "Většina žádostí o práci, daňových tiskopisů a dotazníků chodí jako PDF: část obsahuje klikací pole AcroForm, zbytek tvoří jen ploché skeny.",
+        "S nástrojem [Vyplnit formuláře PDF](/fill-pdf-forms) se interaktivní pole rozpoznají automaticky a ploché PDF doplníte kliknutím s volitelným lokálním zploštěním."
+      ],
+      "sections": [
+        {
+          "heading": "Interaktivní AcroForm oproti plochým formulářům PDF",
+          "paragraphs": [
+            "Tento rozdíl vysvětluje, proč některé dokumenty zobrazují modrá pole a jiné na kliknutí vůbec nereagují."
+          ],
+          "bullets": [
+            "Interaktivní AcroForm: skutečná textová pole, zaškrtávací políčka, přepínače a rozbalovací seznamy.",
+            "Ploché formuláře: exportované z Wordu či skeneru; vyplňují se textem nad prázdnými řádky.",
+            "Volitelné zploštění: pevně zapíše odpovědi do stránky proti nechtěným úpravám.",
+            "Lokální soukromí: osobní údaje, adresy a telefony nikdy neopustí vaše zařízení."
+          ],
+          "subsections": [
+            {
+              "heading": "Kdy formulář zploštit (Flatten)?",
+              "paragraphs": [
+                "Ponechte pole editovatelná, dokud má někdo doplnit údaje. Zploštěte až před finálním odesláním pro shodné zobrazení ve všech čtečkách."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak soukromě vyplnit PDF formulář v prohlížeči",
+          "paragraphs": [
+            "Připravte úhledné žádosti bez tiskárny na počítači i telefonu:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Vyplnit formuláře PDF](/fill-pdf-forms) a načtěte soubor lokálně.",
+            "Krok 2: V AcroForm vyplňte textová pole, zaškrtněte volby a vyberte položky ze seznamů.",
+            "Krok 3: U plochých PDF zapněte režim klikni-a-piš a zarovnejte text na linky.",
+            "Krok 4: Podle potřeby zploštěte, stáhněte a podepište přes [Podepsat PDF](/sign-pdf)."
+          ]
+        },
+        {
+          "heading": "Omezení XFA, kontrola a bezpečné odeslání",
+          "paragraphs": [
+            "Některé úřady ještě používají starší dynamické formuláře Adobe XFA fungující jen ve stolním Acrobatu. Běžné soubory po uložení vždy otevřete v Chromu při stoprocentním zvětšení a zkontrolujte fajfky, telefony a PSČ. Uchovejte nezploštěný koncept pro případ oprav, zamkněte citlivé přílohy přes [Zabezpečit PDF](/protect-pdf) a zmenšete velké skeny v [Komprimovat PDF](/compress-pdf).",
+            "Před oficiálním odevzdáním otevřete uložený formulář také v telefonu a ověřte, že všechna zaškrtnutí, přepínače i čísla sedí zřetelně nad tištěnými linkami bez ořezání okrajů. Tato krátká kontrola zabrání prázdným polím v podacích portálech a uchová vaše údaje v bezpečí."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Podporuje zaškrtávací políčka, přepínače a seznamy?",
+          "answer": "Ano. Standardní prvky AcroForm jsou rozpoznány a vyplňovány automaticky."
+        },
+        {
+          "question": "Co když je PDF naskenované bez polí?",
+          "answer": "Přepněte na klikni-a-piš a vložte úhledný text nad prázdné řádky."
+        },
+        {
+          "question": "Odesílají se mé osobní údaje na server?",
+          "answer": "Ne. Zpracování, vyplnění i zploštění probíhají lokálně v paměti prohlížeče."
+        }
+      ],
+      "conclusion": [
+        "Vyplňování formulářů v prohlížeči šetří papír a chrání vaše soukromí. Otevřete [Vyplnit formuláře PDF](/fill-pdf-forms) nyní.",
+        "Před odesláním otevřete uložený formulář ještě jednou v běžném prohlížeči PDF a zkontrolujte všechna zaškrtávací políčka, data, seznamy i zalomení delších řádků bez ořezu.",
+        "Vyplatí se uchovat vlastní upravitelnou kopii v archivu a zároveň odevzdat finální sloučenou verzi, abyste v případě drobné opravy nemuseli celý formulář vyplňovat úplně znovu."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-36",
+      "sourceSlug": "fill-pdf-forms-acroform-flat-guide",
+      "locale": "ur",
+      "slug": "pdf-form-online-kaise-bharen-acroform",
+      "title": "PDF فارم آن لائن بھریں: AcroForm اور فلیٹ PDF مفت مکمل کریں",
+      "shortTitle": "PDF فارم فلر گائیڈ",
+      "category": "ایڈیٹنگ گائیڈز",
+      "tags": [
+        "PDF فارم بھریں",
+        "AcroForm",
+        "فلیٹ PDF",
+        "فلیٹن PDF"
+      ],
+      "seoTitle": "PDF فارم مفت بھریں — AcroForm اور فلیٹ فارم",
+      "seoDescription": "براؤزر میں انٹرایکٹو AcroForm ٹیکسٹ خانے، چیک باکس، ریڈیو بٹن اور ڈراپ ڈاؤن پہچانیں یا فلیٹ اسکین PDF پر کلک کر کے لکھیں۔",
+      "keywords": [
+        "pdf form online kaise bharen",
+        "fillable pdf editor urdu",
+        "non fillable pdf kaise bharen",
+        "flatten pdf form free"
+      ],
+      "featuredImageAlt": "انٹرایکٹو AcroForm فیلڈز، چیک باکس، ریڈیو بٹن اور فلیٹ PDF فارم بھرنے کا منظر",
+      "visualGuideAlt": "ایڈیٹیبل AcroForm، فلیٹ PDF کلک ٹائپ اور اختیاری فلیٹن کی بصری گائیڈ",
+      "visualGuideCaption": "بغیر ڈیٹا اپ لوڈ کیے لوکل براؤزر ریم میں انٹرایکٹو اور اسکین فارم محفوظ طریقے سے بھریں۔",
+      "excerpt": "اب فارم پرنٹ کر کے قلم سے بھرنے کی ضرورت نہیں۔ انٹرایکٹو AcroForm اور فلیٹ PDF براؤزر میں نجی طور پر بھریں۔",
+      "intro": [
+        "نوکری کی درخواستیں، ٹیکس فارم اور داخلہ شیٹس عموماً PDF میں آتی ہیں: کچھ میں کلک ہونے والے AcroForm خانے ہوتے ہیں اور کچھ سادہ اسکین ہوتی ہیں۔ (PDF form kaise bharen aur save karen.)",
+        "[PDF فارم بھریں](/fill-pdf-forms) انٹرایکٹو فیلڈز خود پہچانتا ہے اور فلیٹ PDF کے لیے کلک ٹو ٹائپ اور اختیاری فلیٹن کی سہولت دیتا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "انٹرایکٹو AcroForm بمقابلہ فلیٹ PDF فارم",
+          "paragraphs": [
+            "یہ فرق سمجھنے سے فوراً پتہ چلتا ہے کہ بعض فارم میں نیلے خانے کیوں کھلتے ہیں اور بعض پر کلک کیوں نہیں ہوتا۔"
+          ],
+          "bullets": [
+            "AcroForm فارم: اصلی ٹیکسٹ فیلڈ، چیک باکس، ریڈیو بٹن اور ڈراپ ڈاؤن مینو۔",
+            "فلیٹ فارم: Word یا اسکینر سے بنی کاپی جسے خالی لائن پر لکھ کر بھرا جاتا ہے۔",
+            "اختیاری فلیٹن: بھرے جواب صفحے پر مستقل لاک کرتا ہے تاکہ غلطی سے بدلے نہ جائیں۔",
+            "لوکل پرائیویسی: ذاتی نمبر، پتہ اور شناختی ڈیٹا ڈیوائس سے باہر نہیں جاتا۔"
+          ],
+          "subsections": [
+            {
+              "heading": "فارم کو فلیٹن کب کرنا چاہیے؟",
+              "paragraphs": [
+                "جب کوئی اور بھی حصہ بھر رہا ہو تو ایڈیٹیبل رکھیں اور آخری جمع کرانے سے پہلے فلیٹن کریں تاکہ ہر ویوئر میں ایک جیسا نظر آئے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "براؤزر میں نجی طور پر PDF فارم بھرنے کے مراحل",
+          "paragraphs": [
+            "بغیر پرنٹر لیپ ٹاپ یا موبائل سے صاف درخواست مکمل کریں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [PDF فارم بھریں](/fill-pdf-forms) کھولیں اور لوکل فائل لوڈ کریں۔",
+            "مرحلہ 2: AcroForm خانے بھریں، چیک باکس لگائیں اور ڈراپ ڈاؤن چنیں۔",
+            "مرحلہ 3: فلیٹ PDF میں کلک ٹو ٹائپ سے خالی سطروں پر صاف تحریر رکھیں۔",
+            "مرحلہ 4: فلیٹن کر کے ڈاؤن لوڈ کریں اور [Sign PDF](/sign-pdf) سے دستخط کریں۔"
+          ]
+        },
+        {
+          "heading": "XFA حد، آخری جانچ اور محفوظ شیئرنگ",
+          "paragraphs": [
+            "بعض سرکاری ادارے اب بھی پرانے XFA فارم دیتے ہیں جو صرف ڈیسک ٹاپ Acrobat میں چلتے ہیں۔ عام فارم ڈاؤن لوڈ کے بعد 100 فیصد زوم پر چیک باکس اور فون نمبرز چیک کریں، حساس فائلیں [Protect PDF](/protect-pdf) سے لاک کریں اور بھاری اسکین [Compress PDF](/compress-pdf) سے ہلکے کریں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا چیک باکس، ریڈیو بٹن اور ڈراپ ڈاؤن چلتے ہیں؟",
+          "answer": "جی ہاں، معیاری AcroForm کنٹرولز خودکار پہچانے اور بھرے جاتے ہیں۔"
+        },
+        {
+          "question": "اگر PDF اسکین یا نان فلیبل ہو تو کیا کریں؟",
+          "answer": "کلک ٹو ٹائپ موڈ سے خالی لائنوں پر صاف ٹیکسٹ رکھ دیں۔"
+        },
+        {
+          "question": "کیا میری ذاتی معلومات سرور پر جاتی ہیں؟",
+          "answer": "نہیں، مکمل عمل لوکل براؤزر میموری میں ہوتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "براؤزر میں فارم بھرنا کاغذ بچاتا ہے اور ذاتی معلومات محفوظ رکھتا ہے۔ ابھی [PDF فارم بھریں](/fill-pdf-forms) کھولیں۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}

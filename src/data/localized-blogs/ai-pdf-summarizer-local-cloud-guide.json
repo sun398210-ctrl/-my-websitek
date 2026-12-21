@@ -1,0 +1,2287 @@
+{
+  "sourceId": "art-38",
+  "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "es",
+      "slug": "resumir-pdf-con-ia-local-privado",
+      "title": "Resumir PDF con IA: Obtén resúmenes estructurados y claros con privacidad",
+      "shortTitle": "Resumidor PDF con IA",
+      "category": "Guías de IA y OCR",
+      "tags": [
+        "Resumir PDF con IA",
+        "Resumen PDF",
+        "NLP local",
+        "Resumen ejecutivo"
+      ],
+      "seoTitle": "Resumir PDF con IA gratis — Modo local y en la nube",
+      "seoDescription": "Resume informes PDF extensos con NLP extractivo 100 % local o síntesis IA en la nube solo con tu permiso. Exporta en Markdown, Word (.docx) o TXT.",
+      "keywords": [
+        "resumir pdf con ia gratis",
+        "resumidor pdf online",
+        "generador resumen pdf",
+        "resumir pdf largo privado"
+      ],
+      "featuredImageAlt": "Resumen de informes PDF extensos mediante NLP extractivo local o síntesis IA opcional con consentimiento",
+      "visualGuideAlt": "Guía del resumidor PDF comparando NLP extractivo 100 % local frente a síntesis IA opcional en la nube",
+      "visualGuideCaption": "Elige NLP extractivo sin subidas para documentos confidenciales o síntesis IA con permiso explícito, exportable a MD, DOCX o TXT.",
+      "excerpt": "¿Necesitas los puntos clave de un informe de 50 páginas en minutos? Conoce la diferencia entre NLP local y síntesis IA con consentimiento.",
+      "intro": [
+        "Leer un informe técnico de sesenta páginas o una tesis solo para saber si aplica a tu proyecto consume una tarde entera. Un buen resumen destaca ideas principales, cifras y conclusiones rápido.",
+        "Muchas webs ocultan cuándo envían tu PDF a servidores externos o inventan datos que no existen. Con [Resumidor PDF con IA](/ai-pdf-summarizer) decides con total claridad entre NLP extractivo 100 % local o síntesis IA en la nube solo si tú lo autorizas."
+      ],
+      "sections": [
+        {
+          "heading": "NLP extractivo local frente a síntesis IA en la nube",
+          "paragraphs": [
+            "Saber qué motor se ejecuta te permite equilibrar privacidad absoluta y redacción ejecutiva fluida:"
+          ],
+          "bullets": [
+            "NLP extractivo 100 % local (sin subida): selecciona frases reales de mayor peso dentro de la memoria del navegador; no inventa hechos y nada sale de tu equipo.",
+            "Síntesis IA opcional en la nube (consentimiento explícito): solo si la activas se envía el texto extraído por HTTPS para una redacción ejecutiva, sin almacenarse después.",
+            "Exportación flexible: copia o descarga tu resumen limpio en Markdown (.md), Word (.docx) o texto plano (.txt).",
+            "Tres niveles de profundidad: elige resumen Corto, Medio o Detallado según la longitud del informe."
+          ],
+          "subsections": [
+            {
+              "heading": "¿Qué hacer si tu PDF es un escaneo en imagen?",
+              "paragraphs": [
+                "Los resumidores necesitan texto legible. Si el archivo solo contiene páginas escaneadas, pásalo primero por [OCR PDF](/ocr-pdf) para añadir una capa de texto seleccionable antes de resumirlo."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cómo resumir un informe PDF paso a paso",
+          "paragraphs": [
+            "Convierte documentos extensos en conclusiones claras en cuatro pasos:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Resumidor PDF con IA](/ai-pdf-summarizer) y carga tu PDF (se analiza localmente).",
+            "Paso 2: Escoge profundidad corta, media o detallada con viñetas clave.",
+            "Paso 3: Ejecuta el modo local sin subidas — o autoriza la síntesis IA en la nube solo para archivos no confidenciales.",
+            "Paso 4: Revisa los puntos junto al PDF original y exporta en Markdown, Word o TXT."
+          ]
+        },
+        {
+          "heading": "Límites honestos, verificación y flujos complementarios",
+          "paragraphs": [
+            "Incluso el mejor resumen acelera la lectura pero no reemplaza leer cláusulas legales, dosis médicas ni notas financieras exactas. Contrasta siempre fechas, importes y excepciones directamente en las páginas originales antes de tomar decisiones críticas. Para documentos muy largos con capítulos distintos, aislar primero el capítulo útil mediante [Extraer páginas PDF](/extract-pdf-pages) mejora notablemente la precisión.",
+            "Después de obtener una vista general, salta a [Chatear con PDF](/chat-with-pdf) para hacer preguntas puntuales con citas de página, o usa [PDF a Notas](/pdf-to-notes) para crear esquemas Cornell de estudio y glosarios exportables."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿El resumidor sube mi PDF automáticamente?",
+          "answer": "No. El análisis siempre es local en tu navegador; el modo extractivo mantiene todo en tu dispositivo y la IA en la nube requiere tu autorización expresa."
+        },
+        {
+          "question": "¿Puedo exportar el resumen a Word o Markdown?",
+          "answer": "Sí. Descárgalo limpio en Markdown (.md), Word editable (.docx) o TXT."
+        },
+        {
+          "question": "¿El modo local inventa datos ajenos al PDF?",
+          "answer": "No. Al extraer frases reales del propio documento evita fabricar afirmaciones."
+        }
+      ],
+      "conclusion": [
+        "Resumir con transparencia te ahorra horas manteniendo tus documentos bajo control. Abre [Resumidor PDF con IA](/ai-pdf-summarizer) y condensa tu próximo informe en local."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "fr",
+      "slug": "resumer-pdf-ia-local-prive",
+      "title": "Résumer un PDF avec l’IA : Synthèses structurées en mode local ou cloud",
+      "shortTitle": "Résumeur PDF IA",
+      "category": "Guides IA et OCR",
+      "tags": [
+        "Résumer PDF IA",
+        "Résumé PDF",
+        "NLP local",
+        "Synthèse"
+      ],
+      "seoTitle": "Résumer un PDF avec l’IA gratuit — Local et cloud",
+      "seoDescription": "Résumez de longs rapports PDF par NLP extractif 100 % local ou synthèse IA cloud uniquement sur accord explicite. Export Markdown, Word ou TXT.",
+      "keywords": [
+        "résumer pdf avec ia gratuit",
+        "résumeur pdf en ligne",
+        "générateur résumé pdf",
+        "résumer long pdf privé"
+      ],
+      "featuredImageAlt": "Synthèse de longs rapports PDF via NLP extractif local ou IA cloud optionnelle sur accord",
+      "visualGuideAlt": "Guide du résumeur PDF comparant le NLP extractif local et la synthèse IA optionnelle",
+      "visualGuideCaption": "Choisissez le NLP sans envoi pour les dossiers sensibles ou l’IA cloud sur accord explicite, export MD, DOCX ou TXT.",
+      "excerpt": "Besoin des idées fortes d’un rapport de 50 pages en minutes ? Comprenez le mode NLP local face à l’IA cloud optionnelle.",
+      "intro": [
+        "Parcourir un rapport de soixante pages juste pour vérifier s’il vous concerne peut prendre tout un après-midi. Un bon résumé isole vite les points essentiels et les chiffres.",
+        "Beaucoup de sites cachent l’envoi des fichiers ou inventent des faits absents. Avec [Résumeur PDF IA](/ai-pdf-summarizer), vous choisissez en toute transparence entre NLP extractif 100 % local et synthèse IA cloud avec accord explicite."
+      ],
+      "sections": [
+        {
+          "heading": "NLP extractif local contre synthèse IA dans le cloud",
+          "paragraphs": [
+            "Connaître le moteur actif vous permet d’arbitrer entre confidentialité maximale et reformulation exécutive fluide :"
+          ],
+          "bullets": [
+            "NLP extractif 100 % local (zéro envoi) : extrait les phrases les plus pertinentes dans votre navigateur sans halluciner ni transférer le texte.",
+            "Synthèse IA cloud optionnelle (accord explicite) : le texte extrait n’est transmis en HTTPS que si vous l’activez, sans conservation après traitement.",
+            "Exports pratiques : copiez ou téléchargez votre synthèse en Markdown (.md), Word (.docx) ou TXT.",
+            "Trois niveaux : sélectionnez un résumé Court, Moyen ou Détaillé selon la densité du rapport."
+          ],
+          "subsections": [
+            {
+              "heading": "Que faire avec un PDF scanné en images ?",
+              "paragraphs": [
+                "Un résumeur exige du texte lisible. Passez d’abord le document dans [OCR PDF](/ocr-pdf) afin de générer une couche de texte sélectionnable."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour résumer un rapport PDF en sécurité",
+          "paragraphs": [
+            "Transformez vos lectures longues en points clairs en quatre étapes :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Résumeur PDF IA](/ai-pdf-summarizer) et chargez votre PDF (lu localement).",
+            "Étape 2 : Choisissez la profondeur courte, moyenne ou détaillée avec puces clés.",
+            "Étape 3 : Lancez le moteur local sans envoi — ou optez explicitement pour l’IA cloud si le fichier n’est pas confidentiel.",
+            "Étape 4 : Vérifiez les points avec l’original puis exportez en Markdown, Word ou TXT."
+          ]
+        },
+        {
+          "heading": "Limites honnêtes, vérifications et outils complémentaires",
+          "paragraphs": [
+            "Même une excellente synthèse accélère la lecture sans remplacer la relecture attentive de clauses juridiques, de dosages ou d’annexes financières. Contrôlez toujours dates, montants et exceptions sur les pages d’origine avant toute décision importante. Sur un manuel massif mêlant plusieurs thèmes, isoler le chapitre pertinent via [Extraire des pages PDF](/extract-pdf-pages) améliore nettement la précision.",
+            "Pour interroger un point précis avec numéros de page, poursuivez dans [Discuter avec un PDF](/chat-with-pdf), ou créez des fiches d’étude structurées avec [PDF vers Notes](/pdf-to-notes)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Le résumeur envoie-t-il mon PDF automatiquement ?",
+          "answer": "Non. L’extraction est toujours locale ; le mode NLP garde tout sur votre appareil et le cloud exige un accord explicite."
+        },
+        {
+          "question": "Puis-je exporter en Word ou Markdown ?",
+          "answer": "Oui. Exportez proprement en Markdown (.md), Word (.docx) ou TXT."
+        },
+        {
+          "question": "Le moteur local invente-t-il des informations ?",
+          "answer": "Non. Il sélectionne des phrases réelles issues directement du document fourni."
+        }
+      ],
+      "conclusion": [
+        "Résumer de façon transparente fait gagner des heures tout en gardant le contrôle de vos fichiers. Ouvrez [Résumeur PDF IA](/ai-pdf-summarizer) maintenant."
+      ],
+      "readTime": "5 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "de",
+      "slug": "pdf-zusammenfassen-ki-lokal-privat",
+      "title": "PDF mit KI zusammenfassen: Strukturierte Zusammenfassungen lokal oder per Cloud",
+      "shortTitle": "KI-PDF-Zusammenfasser",
+      "category": "KI- & OCR-Ratgeber",
+      "tags": [
+        "PDF zusammenfassen KI",
+        "PDF Summary",
+        "Lokales NLP",
+        "Zusammenfassung"
+      ],
+      "seoTitle": "PDF mit KI kostenlos zusammenfassen — Lokal & Cloud",
+      "seoDescription": "Fasse lange PDF-Berichte per 100 % lokalem NLP oder optionaler Cloud-KI nur nach Zustimmung zusammen. Export als Markdown, Word (.docx) oder TXT.",
+      "keywords": [
+        "pdf mit ki zusammenfassen kostenlos",
+        "pdf summarizer online",
+        "lange pdf zusammenfassen privat",
+        "pdf text zusammenfassen"
+      ],
+      "featuredImageAlt": "Zusammenfassung langer PDF-Berichte mit lokalem extraktivem NLP oder optionaler Cloud-KI",
+      "visualGuideAlt": "Vergleich zwischen 100 % lokalem extraktivem NLP und zustimmungsbasierter Cloud-KI-Synthese",
+      "visualGuideCaption": "Wähle lokales NLP ohne Upload für vertrauliche Unterlagen oder Cloud-KI nur mit ausdrücklicher Zustimmung.",
+      "excerpt": "Du brauchst die Kernaussagen eines 50-seitigen Berichts in Minuten? Wähle ehrlich zwischen lokalem NLP und optionaler Cloud-KI.",
+      "intro": [
+        "Sechzig Seiten Fachbericht komplett zu lesen, nur um die Relevanz einzuschätzen, kostet leicht einen halben Tag. Eine klare Zusammenfassung zeigt dir schnell Hauptthemen, Zahlen und Fazit.",
+        "Viele Websites laden Dateien heimlich hoch oder erfinden Fakten. Mit [KI-PDF-Zusammenfasser](/ai-pdf-summarizer) entscheidest du transparent zwischen 100 % lokalem NLP und optionaler Cloud-KI erst nach deiner Zustimmung."
+      ],
+      "sections": [
+        {
+          "heading": "Lokales extraktives NLP versus optionale Cloud-KI",
+          "paragraphs": [
+            "So findest du die richtige Balance aus maximalem Datenschutz und flüssiger Management-Sprache:"
+          ],
+          "bullets": [
+            "100 % lokales NLP (kein Upload): wählt die wichtigsten Originalsätze direkt im Browser aus — ohne Erfindungen und ohne Datenabfluss.",
+            "Optionale Cloud-KI (ausdrückliche Zustimmung): nur auf Wunsch wird extrahierter Text per HTTPS kurzzeitig verarbeitet und danach nicht gespeichert.",
+            "Flexible Exporte: kopiere oder speichere sauber als Markdown (.md), Word (.docx) oder TXT.",
+            "Drei Tiefen: Kurz, Mittel oder Detailliert passend zur Dokumentlänge."
+          ],
+          "subsections": [
+            {
+              "heading": "Was tun bei gescannten Bild-PDFs?",
+              "paragraphs": [
+                "Zusammenfasser brauchen lesbaren Text. Schicke reine Bildscans vorher durch [OCR PDF](/ocr-pdf), damit eine durchsuchbare Textschicht entsteht."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: PDF-Bericht sicher zusammenfassen",
+          "paragraphs": [
+            "Verwandle lange Texte in vier Schritten in klare Stichpunkte:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [KI-PDF-Zusammenfasser](/ai-pdf-summarizer) und lade deine PDF-Datei lokal.",
+            "Schritt 2: Wähle die Tiefe — kurz, mittel oder ausführlich mit Aufzählungspunkten.",
+            "Schritt 3: Starte das lokale NLP ohne Upload — oder aktiviere Cloud-KI bewusst nur für unkritische Inhalte.",
+            "Schritt 4: Gleiche Kernaussagen mit dem Original ab und exportiere in Markdown, Word oder TXT."
+          ]
+        },
+        {
+          "heading": "Ehrliche Grenzen, Prüfung und sinnvolle Ergänzungen",
+          "paragraphs": [
+            "Auch gute Zusammenfassungen ersetzen niemals das genaue Lesen rechtlich bindender Klauseln, Dosierungen oder geprüfter Finanzanhänge. Prüfe exakte Zahlen, Termine und Ausnahmen immer direkt im Ausgangs-PDF. Bei riesigen Sammelhandbüchern erhöht das vorherige Abtrennen des gewünschten Kapitels über [PDF-Seiten extrahieren](/extract-pdf-pages) die Treffsicherheit spürbar.",
+            "Für gezielte Rückfragen mit Seitenangaben lohnt anschließend der Wechsel zu [Mit PDF chatten](/chat-with-pdf), während [PDF zu Notizen](/pdf-to-notes) strukturierte Lernübersichten und Glossare erzeugt.",
+            "Achte bei fremdsprachigen Dokumenten darauf, dass die Textschicht sauber erkannt wurde, bevor du eine Zusammenfassung startest. Bei vertraulichen Verträgen oder internen Finanzdaten liefert der lokale Modus jederzeit volle Kontrolle ohne Risiko einer ungewollten Datenweitergabe."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Lädt das Tool mein PDF automatisch hoch?",
+          "answer": "Nein. Das Auslesen läuft immer lokal; der Standardmodus hält alles im Browser und Cloud-KI verlangt ausdrückliche Zustimmung."
+        },
+        {
+          "question": "Sind Exporte als Word oder Markdown möglich?",
+          "answer": "Ja. Lade strukturierte Zusammenfassungen als Markdown (.md), Word (.docx) oder TXT herunter."
+        },
+        {
+          "question": "Erfindet das lokale NLP fremde Fakten?",
+          "answer": "Nein. Es zieht echte Originalsätze aus deinem Dokument heran und vermeidet Halluzinationen."
+        }
+      ],
+      "conclusion": [
+        "Transparente Zusammenfassungen sparen Zeit und halten vertrauliche Dateien unter deiner Kontrolle. Öffne [KI-PDF-Zusammenfasser](/ai-pdf-summarizer) direkt lokal."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "it",
+      "slug": "riassumere-pdf-con-ia-locale-privato",
+      "title": "Riassumere PDF con IA: Sintesi strutturate in modalità locale o cloud",
+      "shortTitle": "Riassunto PDF con IA",
+      "category": "Guide IA e OCR",
+      "tags": [
+        "Riassumere PDF IA",
+        "Riassunto PDF",
+        "NLP locale",
+        "Sintesi"
+      ],
+      "seoTitle": "Riassumere PDF con IA gratis — Locale e cloud",
+      "seoDescription": "Sintetizza report PDF lunghi con NLP estrattivo 100 % locale o sintesi IA cloud solo con il tuo consenso. Esporta in Markdown, Word (.docx) o TXT.",
+      "keywords": [
+        "riassumere pdf con ia gratis",
+        "riassuntore pdf online",
+        "generatore riassunti pdf",
+        "riassumere pdf lungo privato"
+      ],
+      "featuredImageAlt": "Sintesi di report PDF lunghi con NLP estrattivo locale o IA cloud opzionale su consenso",
+      "visualGuideAlt": "Guida che confronta NLP estrattivo 100 % locale e sintesi IA cloud opzionale",
+      "visualGuideCaption": "Scegli NLP locale senza upload per file riservati oppure sintesi IA con permesso esplicito.",
+      "excerpt": "Ti servono i punti chiave di un report di 50 pagine in pochi minuti? Scopri come scegliere tra NLP locale e IA cloud su consenso.",
+      "intro": [
+        "Leggere sessanta pagine solo per capire se riguardano il tuo lavoro consuma ore. Una buona sintesi evidenzia temi centrali, numeri e conclusioni rapidamente.",
+        "Molti siti inviano file in silenzio o inventano dettagli assenti. Con [Riassuntore PDF IA](/ai-pdf-summarizer) scegli con chiarezza tra NLP estrattivo 100 % locale e sintesi IA cloud solo su consenso."
+      ],
+      "sections": [
+        {
+          "heading": "NLP estrattivo locale contro sintesi IA in cloud",
+          "paragraphs": [
+            "Conoscere il motore attivo ti aiuta a bilanciare privacy assoluta e riscrittura scorrevole:"
+          ],
+          "bullets": [
+            "NLP estrattivo 100 % locale (zero upload): seleziona le frasi più rilevanti nel browser senza inventare fatti né inviare testo.",
+            "Sintesi IA cloud opzionale (consenso esplicito): solo se acconsenti il testo estratto viaggia su HTTPS e non viene salvato.",
+            "Esportazioni utili: copia o scarica il riassunto in Markdown (.md), Word (.docx) o TXT.",
+            "Tre livelli: scegli sintesi Breve, Media o Dettagliata in base al documento."
+          ],
+          "subsections": [
+            {
+              "heading": "E se il PDF è una scansione solo immagine?",
+              "paragraphs": [
+                "Per riassumere serve testo leggibile. Passa prima le pagine scansionate in [OCR PDF](/ocr-pdf) così da ottenere uno strato selezionabile."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come riassumere un report PDF passo dopo passo",
+          "paragraphs": [
+            "Trasforma testi lunghi in punti chiave ordinati in quattro passaggi:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Riassuntore PDF IA](/ai-pdf-summarizer) e carica il PDF (letto in locale).",
+            "Passo 2: Imposta profondità breve, media o dettagliata con elenchi puntati.",
+            "Passo 3: Avvia il motore locale senza upload oppure attiva la sintesi cloud solo per testi non sensibili.",
+            "Passo 4: Confronta i punti con l’originale ed esporta in Markdown, Word o TXT."
+          ]
+        },
+        {
+          "heading": "Limiti onesti, verifiche e strumenti correlati",
+          "paragraphs": [
+            "Anche il miglior riassunto velocizza la lettura ma non sostituisce l’analisi di clausole legali, dosaggi o bilanci certificati. Controlla sempre date, importi ed eccezioni sulle pagine originali. Nei manuali molto ampi, isolare il capitolo utile tramite [Estrai pagine PDF](/extract-pdf-pages) rende la sintesi molto più mirata.",
+            "Per domande puntuali con citazione della pagina passa a [Chatta con PDF](/chat-with-pdf), oppure usa [PDF in Note](/pdf-to-notes) per creare schemi Cornell di studio e glossari."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Il tool carica automaticamente il mio PDF?",
+          "answer": "No. Il parsing è sempre locale; la modalità NLP lascia tutto sul dispositivo e il cloud chiede consenso esplicito."
+        },
+        {
+          "question": "Posso esportare in Word o Markdown?",
+          "answer": "Sì. Scarica comodamente in Markdown (.md), Word (.docx) o TXT."
+        },
+        {
+          "question": "Il motore locale inventa fatti non presenti?",
+          "answer": "No. Estrae frasi autentiche direttamente dal tuo documento."
+        }
+      ],
+      "conclusion": [
+        "Sintetizzare in modo trasparente fa risparmiare ore mantenendo controllo totale sui file. Apri [Riassuntore PDF IA](/ai-pdf-summarizer) ora."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "pt",
+      "slug": "resumir-pdf-com-ia-local-privado",
+      "title": "Resumir PDF com IA: Sínteses estruturadas no modo local ou nuvem",
+      "shortTitle": "Resumidor PDF com IA",
+      "category": "Guias de IA e OCR",
+      "tags": [
+        "Resumir PDF com IA",
+        "Resumo PDF",
+        "NLP local",
+        "Síntese"
+      ],
+      "seoTitle": "Resumir PDF com IA grátis — Modo local e nuvem",
+      "seoDescription": "Resuma relatórios PDF longos com NLP extrativo 100 % local ou síntese IA na nuvem apenas com sua permissão. Exporte em Markdown, Word (.docx) ou TXT.",
+      "keywords": [
+        "resumir pdf com ia gratis",
+        "resumidor de pdf online",
+        "gerador resumo pdf",
+        "resumir pdf longo privado"
+      ],
+      "featuredImageAlt": "Resumo de relatórios PDF extensos via NLP extrativo local ou síntese IA opcional com consentimento",
+      "visualGuideAlt": "Guia do resumidor PDF comparando NLP extrativo local e síntese IA opcional na nuvem",
+      "visualGuideCaption": "Use NLP sem upload para arquivos sigilosos ou síntese IA com consentimento explícito, exportando MD, DOCX ou TXT.",
+      "excerpt": "Precisa das ideias centrais de um relatório de 50 páginas em minutos? Veja quando escolher NLP local ou IA na nuvem.",
+      "intro": [
+        "Ler sessenta páginas só para saber se o documento interessa ao projeto consome uma tarde inteira. Um bom resumo destaca conclusões, temas e números rapidamente.",
+        "Muitos sites enviam arquivos sem avisar ou inventam dados. Com o [Resumidor PDF com IA](/ai-pdf-summarizer), você escolhe com transparência entre NLP extrativo 100 % local e síntese IA na nuvem apenas quando autoriza."
+      ],
+      "sections": [
+        {
+          "heading": "NLP extrativo local versus síntese IA na nuvem",
+          "paragraphs": [
+            "Saber qual motor está ativo ajuda a equilibrar privacidade total e redação executiva fluida:"
+          ],
+          "bullets": [
+            "NLP extrativo 100 % local (sem upload): seleciona frases reais do PDF dentro do navegador sem inventar informações nem enviar texto.",
+            "Síntese IA opcional na nuvem (consentimento explícito): envia apenas texto extraído via HTTPS quando você ativa, sem armazenamento posterior.",
+            "Exportação versátil: copie ou baixe em Markdown (.md), Word (.docx) ou TXT.",
+            "Três níveis: escolha resumo Curto, Médio ou Detalhado conforme o tamanho do arquivo."
+          ],
+          "subsections": [
+            {
+              "heading": "E se o PDF for uma imagem escaneada?",
+              "paragraphs": [
+                "Resumidores precisam de texto legível. Passe primeiro arquivos apenas imagem pelo [OCR PDF](/ocr-pdf) para criar uma camada selecionável."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para resumir um relatório PDF",
+          "paragraphs": [
+            "Transforme documentos longos em tópicos claros em quatro etapas:"
+          ],
+          "bullets": [
+            "Passo 1: Abra o [Resumidor PDF com IA](/ai-pdf-summarizer) e carregue o PDF localmente.",
+            "Passo 2: Defina profundidade curta, média ou detalhada com marcadores.",
+            "Passo 3: Rode o modo local sem upload ou autorize nuvem apenas para arquivos não confidenciais.",
+            "Passo 4: Confira os pontos com o original e exporte em Markdown, Word ou TXT."
+          ]
+        },
+        {
+          "heading": "Limites honestos, conferência e ferramentas úteis",
+          "paragraphs": [
+            "Mesmo ótimos resumos aceleram a leitura mas não substituem ler cláusulas jurídicas, doses médicas ou notas contábeis originais. Confirme sempre datas, valores e exceções no PDF fonte. Em manuais enormes, separar primeiro o capítulo desejado com [Extrair páginas PDF](/extract-pdf-pages) gera sínteses mais precisas.",
+            "Depois da visão geral, avance para [Conversar com PDF](/chat-with-pdf) para perguntas pontuais com citações de página, ou use [PDF para Notas](/pdf-to-notes) para montar resumos de estudo Cornell e glossários."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "O resumidor envia meu PDF automaticamente?",
+          "answer": "Não. A leitura é sempre local; o NLP padrão mantém tudo no dispositivo e a nuvem exige permissão explícita."
+        },
+        {
+          "question": "Posso exportar em Word ou Markdown?",
+          "answer": "Sim. Baixe em Markdown (.md), Word editável (.docx) ou TXT."
+        },
+        {
+          "question": "O modo local inventa fatos fora do texto?",
+          "answer": "Não. Ele extrai frases reais diretamente do próprio documento."
+        }
+      ],
+      "conclusion": [
+        "Resumir com transparência economiza horas mantendo o controle dos seus documentos. Abra o [Resumidor PDF com IA](/ai-pdf-summarizer) agora."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "nl",
+      "slug": "pdf-samenvatten-met-ai-lokaal-prive",
+      "title": "PDF samenvatten met AI: Overzichtelijke samenvattingen lokaal of via cloud",
+      "shortTitle": "AI PDF-samenvatter",
+      "category": "AI- & OCR-gidsen",
+      "tags": [
+        "PDF samenvatten AI",
+        "PDF samenvatting",
+        "Lokaal NLP",
+        "Overzicht"
+      ],
+      "seoTitle": "PDF samenvatten met AI gratis — Lokaal & cloud",
+      "seoDescription": "Vat lange PDF-rapporten samen met 100 % lokaal NLP of optionele cloud-AI alleen na toestemming. Exporteer als Markdown, Word (.docx) of TXT.",
+      "keywords": [
+        "pdf samenvatten met ai gratis",
+        "pdf summarizer online",
+        "grote pdf samenvatten prive",
+        "rapport samenvatten pdf"
+      ],
+      "featuredImageAlt": "Samenvatten van lange PDF-rapporten met lokaal extractief NLP of optionele cloud-AI met toestemming",
+      "visualGuideAlt": "Gids die 100 % lokaal extractief NLP vergelijkt met optionele cloud-AI-synthese",
+      "visualGuideCaption": "Kies lokaal NLP zonder upload voor gevoelige stukken of cloud-AI alleen na expliciete toestemming.",
+      "excerpt": "Snel de kern uit een rapport van 50 pagina’s halen? Kies eerlijk tussen lokaal NLP zonder upload en optionele cloud-AI.",
+      "intro": [
+        "Zestig pagina’s doorlezen puur om te weten of een rapport relevant is kost al snel een hele middag. Een heldere samenvatting toont meteen hoofdthema’s, cijfers en conclusies.",
+        "Veel websites uploaden bestanden stilletjes of verzinnen feiten. Met de [AI PDF-samenvatter](/ai-pdf-summarizer) kies je helder tussen 100 % lokaal NLP en optionele cloud-AI na toestemming."
+      ],
+      "sections": [
+        {
+          "heading": "Lokaal extractief NLP versus optionele cloud-AI",
+          "paragraphs": [
+            "Zo kies je bewust tussen maximale privacy en vloeiende managementsamenvattingen:"
+          ],
+          "bullets": [
+            "100 % lokaal NLP (geen upload): kiest de sterkste originele zinnen in je browser zonder hallucinaties of dataverkeer.",
+            "Optionele cloud-AI (expliciete toestemming): alleen na jouw akkoord gaat tekst via HTTPS tijdelijk mee en wordt niet opgeslagen.",
+            "Handige exports: kopieer of download als Markdown (.md), Word (.docx) of TXT.",
+            "Drie niveaus: Kort, Middel of Gedetailleerd passend bij de omvang."
+          ],
+          "subsections": [
+            {
+              "heading": "Wat als het PDF een ingescande afbeelding is?",
+              "paragraphs": [
+                "Samenvatters vereisen leesbare tekst. Haal pure scans eerst door [OCR PDF](/ocr-pdf) voor een doorzoekbare tekstlaag."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: Een PDF-rapport veilig samenvatten",
+          "paragraphs": [
+            "Maak van dikke documenten in vier stappen overzichtelijke punten:"
+          ],
+          "bullets": [
+            "Stap 1: Open [AI PDF-samenvatter](/ai-pdf-summarizer) en laad het PDF lokaal.",
+            "Stap 2: Kies kort, middel of gedetailleerd met kernpunten.",
+            "Stap 3: Draai lokaal zonder upload — of schakel cloud-AI bewust alleen in voor niet-vertrouwelijke tekst.",
+            "Stap 4: Controleer tegen het origineel en exporteer naar Markdown, Word of TXT."
+          ]
+        },
+        {
+          "heading": "Eerlijke grenzen, controle en aanvullende tools",
+          "paragraphs": [
+            "Ook sterke samenvattingen vervangen nooit het lezen van juridische clausules, doseringen of financiële voetnoten. Controleer data, bedragen en uitzonderingen altijd direct op de bronpagina’s. Bij enorme handboeken geeft eerst het juiste hoofdstuk losmaken met [PDF-pagina’s extraheren](/extract-pdf-pages) scherpere resultaten.",
+            "Voor gerichte vragen met paginaverwijzingen schakel je daarna over naar [Chat met PDF](/chat-with-pdf), terwijl [PDF naar Notities](/pdf-to-notes) Cornell-overzichten en begrippenlijsten bouwt.",
+            "Controleer bij meertalige of gescande bestanden eerst even of de tekstlaag goed leesbaar is voordat je een samenvatting maakt. Voor vertrouwelijke contracten en interne rapporten geeft de lokale modus volledige controle zonder dat gevoelige zinnen jouw eigen apparaat verlaten."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Uploadt de tool mijn PDF automatisch?",
+          "answer": "Nee. Parsing is altijd lokaal; standaard NLP blijft op jouw toestel en cloud-AI vereist expliciet akkoord."
+        },
+        {
+          "question": "Kan ik exporteren naar Word of Markdown?",
+          "answer": "Ja. Download netjes als Markdown (.md), Word (.docx) of TXT."
+        },
+        {
+          "question": "Verzint lokaal NLP feiten buiten het PDF?",
+          "answer": "Nee. Het kiest echte zinnen rechtstreeks uit je eigen document."
+        }
+      ],
+      "conclusion": [
+        "Transparant samenvatten bespaart uren terwijl je volledige controle houdt over je documenten. Open [AI PDF-samenvatter](/ai-pdf-summarizer) meteen.",
+        "Controleer belangrijke cijfers, datums en citaten altijd nog even naast het originele PDF-document voordat u een gegenereerde samenvatting deelt in rapporten of vergaderingen."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "ru",
+      "slug": "summa-pdf-nejroset-lokalno-bezopasno",
+      "title": "Краткое содержание PDF с ИИ: структурированные резюме локально или в облаке",
+      "shortTitle": "ИИ-резюме PDF",
+      "category": "Руководства по ИИ и OCR",
+      "tags": [
+        "Резюме PDF ИИ",
+        "Краткий пересказ PDF",
+        "Локальный NLP",
+        "Саммари"
+      ],
+      "seoTitle": "Краткий пересказ PDF с ИИ бесплатно — локально",
+      "seoDescription": "Делайте резюме длинных PDF-отчётов через 100 % локальный NLP или облачный ИИ только с вашего согласия. Экспорт в Markdown, Word (.docx) и TXT.",
+      "keywords": [
+        "краткое содержание pdf ии бесплатно",
+        "пересказ pdf онлайн",
+        "резюме большого pdf приватно",
+        "суммаризатор pdf"
+      ],
+      "featuredImageAlt": "Создание краткого содержания длинных PDF-отчётов через локальный NLP или опциональный облачный ИИ",
+      "visualGuideAlt": "Сравнение 100 % локального экстрактивного NLP и опционального облачного синтеза ИИ",
+      "visualGuideCaption": "Выбирайте локальный NLP без загрузки для секретных файлов или облачный ИИ только по явному согласию.",
+      "excerpt": "Нужны главные выводы из отчёта на 50 страниц за пару минут? Честный выбор между локальным NLP и облачным ИИ.",
+      "intro": [
+        "Чтение шестидесяти страниц только ради понимания общей сути отнимает целый день. Точное резюме сразу выделяет главные темы, цифры и выводы.",
+        "Многие сайты незаметно отправляют файлы или придумывают несуществующие факты. [ИИ-суммаризатор PDF](/ai-pdf-summarizer) честно разделяет 100 % локальный NLP и облачный ИИ строго по вашему согласию."
+      ],
+      "sections": [
+        {
+          "heading": "Локальный экстрактивный NLP против облачного ИИ",
+          "paragraphs": [
+            "Выбор движка помогает сбалансировать полную приватность и плавную деловую подачу:"
+          ],
+          "bullets": [
+            "100 % локальный NLP (без загрузки): выбирает самые важные реальные предложения прямо в браузере без вымысла и передачи данных.",
+            "Опциональный облачный ИИ (явное согласие): только при вашем выборе текст передаётся по HTTPS и не сохраняется после обработки.",
+            "Гибкий экспорт: копируйте или сохраняйте резюме в Markdown (.md), Word (.docx) или TXT.",
+            "Три глубины: выберите краткий, средний или подробный вариант."
+          ],
+          "subsections": [
+            {
+              "heading": "Что делать со сканированным PDF без текста?",
+              "paragraphs": [
+                "Для резюме нужен читаемый текстовый слой. Сначала обработайте скан через [OCR PDF](/ocr-pdf), чтобы получить распознанный текст."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговое создание резюме PDF-отчёта",
+          "paragraphs": [
+            "Превратите длинный документ в ясные тезисы за четыре шага:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [ИИ-суммаризатор PDF](/ai-pdf-summarizer) и загрузите файл (чтение локальное).",
+            "Шаг 2: Укажите глубину — коротко, средне или подробно со списком ключевых пунктов.",
+            "Шаг 3: Запустите локальный NLP без отправки — или явно разрешите облачный ИИ для открытых данных.",
+            "Шаг 4: Сверьте тезисы с оригиналом и скачайте в Markdown, Word или TXT."
+          ]
+        },
+        {
+          "heading": "Честные ограничения, проверка и полезные связки",
+          "paragraphs": [
+            "Даже отличное резюме ускоряет чтение, но не заменяет изучение юридических условий, медицинских дозировок и финансовых примечаний. Всегда перепроверяйте даты, суммы и исключения прямо в исходном PDF. Для объёмных справочников предварительное выделение нужной главы через [Извлечь страницы PDF](/extract-pdf-pages) заметно повышает точность.",
+            "После общего обзора переходите в [Чат с PDF](/chat-with-pdf) для точечных вопросов со ссылками на страницы либо используйте [PDF в заметки](/pdf-to-notes) для конспектов и глоссария.",
+            "Перед запуском резюме на многоязычном или отсканированном файле убедитесь, что текстовый слой читается чисто. Для конфиденциальных договоров, бюджетов и личных документов всегда оставляйте активным локальный режим без загрузки, чтобы полностью контролировать сохранность данных внутри браузера."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Отправляется ли PDF в облако автоматически?",
+          "answer": "Нет. Разбор всегда локальный; базовый NLP не передаёт данные, а облачный режим требует вашего явного согласия."
+        },
+        {
+          "question": "Можно ли выгрузить резюме в Word или Markdown?",
+          "answer": "Да. Экспорт доступен в Markdown (.md), Word (.docx) и TXT."
+        },
+        {
+          "question": "Выдумывает ли локальный режим несуществующие факты?",
+          "answer": "Нет. Он отбирает реальные предложения прямо из вашего документа."
+        }
+      ],
+      "conclusion": [
+        "Прозрачное резюмирование экономит часы при полном контроле над документами. Откройте [ИИ-суммаризатор PDF](/ai-pdf-summarizer) прямо сейчас.",
+        "Перед использованием готовой сводки в отчётах или презентациях обязательно сверяйте ключевые цифры, даты и формулировки с оригинальными страницами PDF-файла."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "ar",
+      "slug": "talkhees-pdf-bil-thaka-al-istinaee",
+      "title": "تلخيص PDF بالذكاء الاصطناعي: ملخصات منظمة محلياً أو عبر السحابة",
+      "shortTitle": "ملخص PDF بالذكاء",
+      "category": "أدلة الذكاء وOCR",
+      "tags": [
+        "تلخيص PDF بالذكاء",
+        "ملخص PDF",
+        "NLP محلي",
+        "ملخص تنفيذي"
+      ],
+      "seoTitle": "تلخيص PDF بالذكاء الاصطناعي مجاناً — محلي وسحابي",
+      "seoDescription": "لخّص تقارير PDF الطويلة بمحرك NLP محلي بالكامل أو تلخيص سحابي فقط بموافقتك الصريحة. صدّر النتيجة بصيغة Markdown أو Word أو TXT.",
+      "keywords": [
+        "تلخيص pdf بالذكاء الاصطناعي مجانا",
+        "ملخص ملف pdf اونلاين",
+        "توليد ملخص pdf",
+        "تلخيص pdf طويل بخصوصية"
+      ],
+      "featuredImageAlt": "تلخيص تقارير PDF طويلة عبر معالجة لغوية محلية أو ذكاء اصطناعي سحابي اختياري بموافقة",
+      "visualGuideAlt": "دليل يقارن بين المعالجة المحلية بدون رفع والتلخيص السحابي الاختياري بالموافقة",
+      "visualGuideCaption": "اختر التلخيص المحلي دون رفع للملفات السرية أو السحابي بموافقة صريحة مع تصدير MD وDOCX وTXT.",
+      "excerpt": "هل تحتاج خلاصة تقرير من 50 صفحة في دقائق؟ تعرّف على الفرق بين التلخيص المحلي والذكاء السحابي الاختياري.",
+      "intro": [
+        "قراءة ستين صفحة فقط لمعرفة مدى صلتها بعملك تستهلك وقتاً طويلاً. الملخص الدقيق يبرز الأفكار والأرقام والخلاصة بسرعة.",
+        "كثير من المواقع ترسل ملفاتك سراً أو تختلق معلومات. في [ملخص PDF بالذكاء الاصطناعي](/ai-pdf-summarizer) تختار بوضوح بين محرك NLP محلي 100 % أو ذكاء سحابي فقط بموافقتك."
+      ],
+      "sections": [
+        {
+          "heading": "المعالجة المحلية NLP مقابل التلخيص السحابي الاختياري",
+          "paragraphs": [
+            "معرفة المحرك النشط تمنحك التوازن الأمثل بين الخصوصية الكاملة والصياغة السلسة:"
+          ],
+          "bullets": [
+            "معالجة NLP محلية 100 % (دون رفع): تنتقي أهم الجمل الأصلية داخل متصفحك دون اختلاق حقائق أو نقل أي نص.",
+            "ذكاء سحابي اختياري (بموافقة صريحة): لا يُرسل النص المستخرج عبر HTTPS إلا عند تفعيلك ولا يُحتفظ به لاحقاً.",
+            "تصدير مرن: انسخ الملخص أو نزّله بصيغة Markdown (.md) أو Word (.docx) أو TXT.",
+            "ثلاثة مستويات عمق: اختر ملخصاً قصيراً أو متوسطاً أو مفصلاً حسب حجم التقرير."
+          ],
+          "subsections": [
+            {
+              "heading": "ماذا لو كان ملف PDF صورة ممسوحة ضوئياً؟",
+              "paragraphs": [
+                "يتطلب التلخيص نصاً قابلاً للقراءة. مرّر المسح الضوئي أولاً عبر [OCR PDF](/ocr-pdf) لإنشاء طبقة نصية."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات تلخيص تقرير PDF بأمان",
+          "paragraphs": [
+            "حوّل المستندات الطويلة إلى نقاط واضحة في أربع خطوات:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [ملخص PDF بالذكاء الاصطناعي](/ai-pdf-summarizer) وحمّل الملف (يُقرأ محلياً).",
+            "الخطوة 2: اختر العمق القصير أو المتوسط أو المفصل مع نقاط رئيسة.",
+            "الخطوة 3: شغّل المحرك المحلي بلا رفع — أو وافق صراحةً على السحابة للمستندات غير السرية فقط.",
+            "الخطوة 4: راجع النقاط مع الأصل ثم صدّر بصيغة Markdown أو Word أو TXT."
+          ]
+        },
+        {
+          "heading": "الحدود الواقعية والتحقق والأدوات المكملة",
+          "paragraphs": [
+            "رغم سرعة التلخيص، فإنه لا يُغني عن قراءة البنود القانونية أو الجرعات الطبية أو الحواشي المالية مباشرة في الأصل. تحقّق دائماً من التواريخ والمبالغ والاستثناءات قبل اتخاذ قرار مهم. وفي الكتيبات الضخمة، يساعد فصل الفصل المطلوب أولاً عبر [استخراج صفحات PDF](/extract-pdf-pages) على رفع دقة الملخص.",
+            "وبعد النظرة العامة يمكنك الانتقال إلى [الدردشة مع PDF](/chat-with-pdf) لطرح أسئلة محددة مع توثيق الصفحات، أو استخدام [PDF إلى ملاحظات](/pdf-to-notes) لبناء مخططات دراسية وقوائم مصطلحات.",
+            "قبل تلخيص الملفات متعددة اللغات أو الممسوحة ضوئياً تأكد من وضوح الطبقة النصية. وفي العقود السرية والميزانيات الداخلية يضمن الوضع المحلي تحكماً كاملاً دون مغادرة أي نص لجهازك."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يرفع الملخص ملفي تلقائياً؟",
+          "answer": "لا. التحليل محلي دائماً؛ الوضع الافتراضي يبقي كل شيء في جهازك والوضع السحابي يتطلب موافقة صريحة."
+        },
+        {
+          "question": "هل يمكن تصدير الملخص إلى Word أو Markdown؟",
+          "answer": "نعم. صدّر النتيجة بصيغة Markdown (.md) أو Word (.docx) أو TXT."
+        },
+        {
+          "question": "هل يختلق الوضع المحلي معلومات غير موجودة؟",
+          "answer": "لا. إنه يختار جملاً فعلية من مستندك الأصلي مباشرة."
+        }
+      ],
+      "conclusion": [
+        "التلخيص الشفاف يوفر ساعات من القراءة مع بقاء مستنداتك تحت سيطرتك. افتح [ملخص PDF بالذكاء الاصطناعي](/ai-pdf-summarizer) الآن."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "zh",
+      "slug": "ai-zongjie-pdf-bendi-yunduan",
+      "title": "AI 总结 PDF 指南：本地提取与授权云端两种清晰模式",
+      "shortTitle": "AI PDF 总结工具",
+      "category": "AI 与 OCR 指南",
+      "tags": [
+        "AI 总结 PDF",
+        "PDF 摘要",
+        "本地 NLP",
+        "要点提炼"
+      ],
+      "seoTitle": "免费 AI 总结 PDF — 本地隐私与授权云端双模式",
+      "seoDescription": "使用 100% 本地抽取式 NLP 或经明确授权的云端 AI 汇总长篇 PDF 报告，支持导出 Markdown、Word (.docx) 与纯文本 TXT，避免静默上传与胡乱编造。",
+      "keywords": [
+        "ai 总结 pdf 免费",
+        "pdf 摘要生成器",
+        "长篇 pdf 总结隐私",
+        "本地 nlp 总结 pdf"
+      ],
+      "featuredImageAlt": "通过本地抽取式 NLP 或可选授权云端 AI 总结长篇 PDF 报告",
+      "visualGuideAlt": "对比 100% 本地抽取式 NLP 与授权云端 AI 综合的 PDF 总结图解",
+      "visualGuideCaption": "机密文件选择零上传本地模式，或经明确同意后再用云端 AI 润色，可导出 MD/DOCX/TXT。",
+      "excerpt": "想几分钟抓住 50 页报告重点？分清零上传本地抽取与明确授权的云端 AI 汇总。",
+      "intro": [
+        "通读六十页报告才判断相关性十分耗时，可靠摘要能快速提炼主题、关键数据与结论。",
+        "[AI PDF 总结工具](/ai-pdf-summarizer) 清晰区分 100% 本地抽取式 NLP 与经你同意才启用的云端 AI，拒绝静默上传。"
+      ],
+      "sections": [
+        {
+          "heading": "本地抽取式 NLP 与可选云端 AI",
+          "paragraphs": [
+            "按隐私需求选择合适引擎："
+          ],
+          "bullets": [
+            "100% 本地 NLP（零上传）：直接在浏览器选取原文核心句子，不编造也不外发。",
+            "可选云端 AI（明确授权）：仅在主动勾选后经 HTTPS 临时处理且不留存。",
+            "多格式导出：支持 Markdown (.md)、Word (.docx) 和 TXT。",
+            "三档深度：简短、中等与详细摘要任选。"
+          ],
+          "subsections": [
+            {
+              "heading": "扫描版图片 PDF 怎么办？",
+              "paragraphs": [
+                "先通过 [OCR PDF](/ocr-pdf) 添加可识别文字层后再进行摘要。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步安全总结 PDF 报告",
+          "paragraphs": [
+            "四步把长报告变成条理清晰的要点："
+          ],
+          "bullets": [
+            "步骤 1：打开 [AI PDF 总结工具](/ai-pdf-summarizer) 本地加载文件。",
+            "步骤 2：选择简短、中等或详细深度。",
+            "步骤 3：默认运行本地引擎；非机密文件可自愿授权云端。",
+            "步骤 4：对照原文核对后导出 MD、Word 或 TXT。"
+          ]
+        },
+        {
+          "heading": "使用边界与配套工具",
+          "paragraphs": [
+            "摘要无法替代仔细审阅法律条款与财务附注，请务必核对原文数字。大文档可先用 [提取 PDF 页面](/extract-pdf-pages) 拆分章节；查具体条款可去 [与 PDF 对话](/chat-with-pdf)，整理笔记可用 [PDF 转笔记](/pdf-to-notes)。",
+            "在总结多语言或扫描版文档前，建议先确认文字层清晰可读。对于保密合同、未公开预算以及个人医疗或法律文件，请始终保持零上传本地抽取模式运行，这样既能快速提炼关键句，又能牢牢守住文档隐私与数据边界，导出后再对照原文件核验核心日期和金额即可。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "会自动上传我的 PDF 吗？",
+          "answer": "不会。默认本地提取不传数据，云端需明确授权。"
+        },
+        {
+          "question": "能导出 Word 或 Markdown 吗？",
+          "answer": "可以，支持 .md、.docx 与 .txt。"
+        },
+        {
+          "question": "本地模式会编造内容吗？",
+          "answer": "不会，它仅筛选原文真实句子。"
+        }
+      ],
+      "conclusion": [
+        "透明的双模式总结让你既省时又掌握隐私权。打开 [AI PDF 总结工具](/ai-pdf-summarizer) 立即体验。",
+        "在将生成的摘要用于正式报告、会议纪要或学术参考之前，请务必对照原始 PDF 页面核对关键数据、日期、条款编号和专业术语，同时保留原文档以便随时回查完整上下文细节。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "ja",
+      "slug": "ai-pdf-yoyaku-local-cloud-guide",
+      "title": "AI PDF要約ガイド：ローカル抽出と同意型クラウドを使い分け",
+      "shortTitle": "AI PDF要約ツール",
+      "category": "AI・OCRガイド",
+      "tags": [
+        "AI PDF要約",
+        "PDFサマリー",
+        "ローカルNLP",
+        "要点整理"
+      ],
+      "seoTitle": "AI PDF要約無料 — ローカル抽出とクラウド選択",
+      "seoDescription": "長文PDFを100%ローカルNLPまたは明示同意ベースのクラウドAIで要約できます。Markdown・Word (.docx)・TXT形式で安全に出力でき、無断送信の心配がありません。",
+      "keywords": [
+        "ai pdf 要約 無料",
+        "pdf 要約 ツール",
+        "長文 pdf まとめ プライベート",
+        "ローカル nlp 要約"
+      ],
+      "featuredImageAlt": "ローカル抽出NLPまたは同意型クラウドAIで長文PDFレポートを要約する図",
+      "visualGuideAlt": "100%ローカル抽出NLPと同意型クラウドAI要約を比較した図解",
+      "visualGuideCaption": "機密資料は送信ゼロのローカル抽出、公開資料は同意型クラウドAIを選べMD・DOCX・TXTで出力できます。",
+      "excerpt": "50ページの報告書を数分で把握。無断アップロードを避けるローカルNLPと同意型クラウドの違いを解説します。",
+      "intro": [
+        "長文資料の要点を素早くつかむことで読むべき章を見極められます。",
+        "[AI PDF要約](/ai-pdf-summarizer)は100%ローカルNLPと同意ベースのクラウドAIを明確に分けています。"
+      ],
+      "sections": [
+        {
+          "heading": "ローカル抽出NLPと任意クラウドAIの違い",
+          "paragraphs": [
+            "機密性に応じて使い分けましょう："
+          ],
+          "bullets": [
+            "ローカルNLP（送信ゼロ）：ブラウザ内で重要文を抽出、創作せず安全。",
+            "任意クラウドAI（明示同意）：許可時のみHTTPSで一時処理し保存しません。",
+            "柔軟な出力：Markdown・Word・TXTで保存可能。",
+            "3段階の深さ：短め・標準・詳細を選択。"
+          ],
+          "subsections": [
+            {
+              "heading": "スキャン画像PDFの場合",
+              "paragraphs": [
+                "先に[OCR PDF](/ocr-pdf)でテキスト層を追加してから要約してください。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDFレポートを安全に要約する手順",
+          "paragraphs": [
+            "4ステップで要点整理できます："
+          ],
+          "bullets": [
+            "手順1：[AI PDF要約](/ai-pdf-summarizer)を開きPDFを読込。",
+            "手順2：要約の長さを選択。",
+            "手順3：ローカル抽出を実行（または同意時のみクラウド）。",
+            "手順4：原本と照合して出力。"
+          ]
+        },
+        {
+          "heading": "注意点と連携ツール",
+          "paragraphs": [
+            "法的条項や数値は原本で確認しましょう。長大資料は[PDFページ抽出](/extract-pdf-pages)で章分割し、質問検索には[PDFとチャット](/chat-with-pdf)、学習整理には[PDFをノート化](/pdf-to-notes)が役立ちます。",
+            "多言語資料やスキャン文書を要約する前に、文字層が正しく認識されているか確認してください。機密契約書や社内予算、個人情報を含む書類では常に送信ゼロのローカル抽出モードを使うことで、外部漏えいリスクを避けつつ重要文を素早く拾い上げられます。書き出した後は必ず原本で日付や金額を照合してください。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDFは自動送信されますか？",
+          "answer": "いいえ。標準は完全ローカルでクラウドは同意時のみです。"
+        },
+        {
+          "question": "WordやMarkdownで保存できますか？",
+          "answer": "はい、.md・.docx・.txtに対応します。"
+        },
+        {
+          "question": "ローカルで事実を創作しますか？",
+          "answer": "いいえ。原文の実在文をそのまま選び出します。"
+        }
+      ],
+      "conclusion": [
+        "透明性の高い要約で時間を節約しつつプライバシーも守れます。[AI PDF要約](/ai-pdf-summarizer)をお試しください。"
+      ],
+      "readTime": "5分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "ko",
+      "slug": "ai-pdf-yoyak-rokeol-keullaudeu",
+      "title": "AI PDF 요약: 로컬 추출 NLP와 선택형 클라우드 요약 활용법",
+      "shortTitle": "AI PDF 요약 도구",
+      "category": "AI 및 OCR 가이드",
+      "tags": [
+        "AI PDF 요약",
+        "PDF 요약기",
+        "로컬 NLP",
+        "핵심 정리"
+      ],
+      "seoTitle": "AI PDF 요약 무료 — 로컬·클라우드 선택형 요약",
+      "seoDescription": "긴 PDF 보고서를 100% 로컬 추출 NLP 또는 동의 기반 클라우드 AI로 요약하고 Markdown, Word(.docx), TXT로 깔끔하게 내보내세요.",
+      "keywords": [
+        "ai pdf 요약 무료",
+        "pdf 요약 사이트",
+        "긴 pdf 요약 비공개",
+        "보고서 요약 도구"
+      ],
+      "featuredImageAlt": "로컬 추출 NLP 또는 동의 기반 클라우드 AI로 긴 PDF 보고서를 요약하는 모습",
+      "visualGuideAlt": "100% 로컬 추출 NLP와 명시적 동의 기반 클라우드 AI 요약을 비교한 가이드",
+      "visualGuideCaption": "기밀 문서는 업로드 없는 로컬 NLP를, 일반 문서는 동의형 클라우드 AI를 선택해 MD·DOCX·TXT로 저장합니다.",
+      "excerpt": "50쪽짜리 보고서의 핵심만 몇 분 만에 확인하고 싶나요? 업로드 없는 로컬 NLP와 동의형 클라우드 요약 차이를 알아보세요.",
+      "intro": [
+        "육십 페이지가 넘는 백서나 보고서가 내 업무에 필요한지 판단하려고 끝까지 읽는 일은 큰 시간 낭비입니다. 믿을 만한 요약은 주제와 수치, 결론을 빠르게 추려 줍니다.",
+        "많은 서비스가 몰래 문서를 외부로 전송하거나 없는 사실을 지어내곤 합니다. [AI PDF 요약](/ai-pdf-summarizer)은 100% 로컬 추출 NLP와 명시적 동의형 클라우드 AI를 정직하게 구분해 제공합니다."
+      ],
+      "sections": [
+        {
+          "heading": "로컬 추출 NLP 대 선택형 클라우드 AI",
+          "paragraphs": [
+            "어떤 엔진이 돌아가는지 알면 보안과 문장 품질 사이에서 최선의 선택을 할 수 있습니다:"
+          ],
+          "bullets": [
+            "100% 로컬 NLP(업로드 없음): 브라우저 안에서 실제 핵심 문장을 고르므로 환각이나 외부 전송이 없습니다.",
+            "선택형 클라우드 AI(명시적 동의): 동의한 경우에만 추출 텍스트를 HTTPS로 일시 처리하며 완료 후 보관하지 않습니다.",
+            "다양한 내보내기: 요약본을 Markdown(.md), Word(.docx), TXT로 바로 저장합니다.",
+            "세 가지 분량: 문서 길이에 맞춰 짧게·중간·상세 요약을 선택합니다."
+          ],
+          "subsections": [
+            {
+              "heading": "스캔된 이미지 PDF라면 어떻게 해야 하나요?",
+              "paragraphs": [
+                "요약 도구는 읽을 수 있는 글자가 필요합니다. 텍스트 층이 없는 스캔 PDF는 먼저 [OCR PDF](/ocr-pdf)를 거쳐 검색 가능한 문서로 바꿔 주세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF 보고서를 안전하게 요약하는 단계",
+          "paragraphs": [
+            "네 단계만으로 긴 문서를 핵심 정리본으로 바꿀 수 있습니다:"
+          ],
+          "bullets": [
+            "1단계: [AI PDF 요약](/ai-pdf-summarizer)을 열고 PDF를 로컬로 불러옵니다.",
+            "2단계: 글머리표 포함 여부와 짧음·중간·상세 깊이를 고릅니다.",
+            "3단계: 기본 로컬 엔진을 실행하거나 비기밀 문서일 때만 클라우드 AI에 동의합니다.",
+            "4단계: 원본과 비교 점검한 뒤 Markdown, Word, TXT로 내보냅니다."
+          ]
+        },
+        {
+          "heading": "솔직한 한계, 원문 확인 및 연계 도구",
+          "paragraphs": [
+            "아무리 뛰어난 요약도 법적 계약 조항, 의학적 용량, 감사 재무 주석을 대체하지는 못합니다. 중요한 의사 결정 전에는 항상 날짜, 금액, 예외 사항을 원본 PDF 페이지에서 직접 확인하세요. 여러 주제가 섞인 두꺼운 편람이라면 [PDF 페이지 추출](/extract-pdf-pages)로 필요한 장만 먼저 분리하면 요약 정확도가 훨씬 높아집니다.",
+            "전체 흐름을 파악한 뒤 페이지 인용이 필요한 세부 질문은 [PDF와 채팅](/chat-with-pdf)으로 이어 가고, 코넬식 학습 정리나 용어집이 필요하다면 [PDF 노트 변환](/pdf-to-notes)을 활용해 보세요.",
+            "다국어 문서나 스캔본을 요약하기 전에는 텍스트 층이 깨지지 않고 제대로 인식되었는지 먼저 확인하세요. 기밀 계약서나 미공개 예산안, 개인 의료·법률 기록처럼 민감한 자료는 항상 업로드 없는 로컬 모드로 실행해야 안심할 수 있습니다. 요약본을 내보낸 뒤에는 원문 페이지에서 핵심 날짜와 금액을 다시 한 번 대조해 정확성을 확보하세요."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF가 자동으로 서버에 업로드되나요?",
+          "answer": "아니요. 파싱은 항상 로컬이며 기본 NLP는 기기 안에서 끝나고 클라우드는 명시적 동의가 필요합니다."
+        },
+        {
+          "question": "Word나 Markdown으로 저장할 수 있나요?",
+          "answer": "네. Markdown(.md), 편집 가능한 Word(.docx), TXT 형식으로 내려받습니다."
+        },
+        {
+          "question": "로컬 모드에서 없는 사실을 만들어 내나요?",
+          "answer": "아니요. 문서에 실제로 적힌 문장만 선별하므로 허위 내용을 만들지 않습니다."
+        }
+      ],
+      "conclusion": [
+        "투명한 요약 방식은 읽기 시간을 아끼면서도 문서 통제권을 온전히 지켜 줍니다. 지금 [AI PDF 요약](/ai-pdf-summarizer)을 열어 보세요.",
+        "요약본을 회의 자료나 보고서에 활용하기 전에 중요한 숫자, 날짜, 인용 문구는 반드시 원본 PDF 페이지와 직접 대조하여 정확성과 맥락 누락 여부를 확인하세요."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "hi",
+      "slug": "ai-pdf-summarizer-local-aur-cloud-guide",
+      "title": "AI PDF समराइज़र: निजी लोकल मोड और सहमति-आधारित क्लाउड सारांश",
+      "shortTitle": "AI PDF समराइज़र गाइड",
+      "category": "AI और OCR गाइड",
+      "tags": [
+        "AI PDF समराइज़र",
+        "PDF सारांश",
+        "लोकल NLP",
+        "मुख्य बिंदु"
+      ],
+      "seoTitle": "मुफ़्त AI PDF समराइज़र — लोकल और क्लाउड सारांश",
+      "seoDescription": "लंबी PDF रिपोर्ट का 100% लोकल NLP या स्पष्ट सहमति पर क्लाउड AI से सारांश बनाएं और Markdown, Word (.docx) या TXT में एक्सपोर्ट करें।",
+      "keywords": [
+        "ai pdf समराइज़र मुफ़्त",
+        "pdf सारांश ऑनलाइन",
+        "लंबी pdf का सारांश निजी",
+        "pdf समरी जनरेटर"
+      ],
+      "featuredImageAlt": "लोकल एक्सट्रैक्टिव NLP या सहमति-आधारित क्लाउड AI से लंबी PDF रिपोर्ट का सारांश",
+      "visualGuideAlt": "100% लोकल एक्सट्रैक्टिव NLP और वैकल्पिक क्लाउड AI की तुलना गाइड",
+      "visualGuideCaption": "गोपनीय फ़ाइलों के लिए ज़ीरो-अपलोड लोकल मोड या स्पष्ट अनुमति पर क्लाउड सारांश चुनें।",
+      "excerpt": "50 पन्नों की रिपोर्ट का सार कुछ ही मिनट में चाहिए? बिना छिपे अपलोड के लोकल NLP और वैकल्पिक क्लाउड AI को समझें।",
+      "intro": [
+        "सिर्फ़ यह जानने के लिए कि साठ पन्नों की रिपोर्ट काम की है या नहीं, पूरा पढ़ना बहुत समय लेता है। एक अच्छा सारांश मुख्य थीम और आंकड़े तुरंत सामने लाता है।",
+        "कई वेबसाइटें चुपके से फ़ाइल अपलोड करती हैं या गलत तथ्य गढ़ देती हैं। [AI PDF समराइज़र](/ai-pdf-summarizer) 100% लोकल NLP और आपकी अनुमति पर आधारित क्लाउड AI के बीच साफ़ अंतर रखता है।"
+      ],
+      "sections": [
+        {
+          "heading": "लोकल एक्सट्रैक्टिव NLP बनाम वैकल्पिक क्लाउड AI",
+          "paragraphs": [
+            "सही इंजन चुनकर गोपनीयता और सहज लेखन के बीच संतुलन बनाएं:"
+          ],
+          "bullets": [
+            "100% लोकल NLP (बिना अपलोड): ब्राउज़र में मूल दस्तावेज़ के असली महत्वपूर्ण वाक्य चुनता है — कोई मनगढ़ंत तथ्य नहीं।",
+            "वैकल्पिक क्लाउड AI (स्पष्ट सहमति): सिर्फ़ आपके चुनने पर निकला हुआ टेक्स्ट HTTPS से अस्थायी रूप से प्रोसेस होता है।",
+            "सरल एक्सपोर्ट: सारांश को Markdown (.md), Word (.docx) या TXT में सेव करें।",
+            "तीन स्तर: रिपोर्ट के आकार अनुसार छोटा, मध्यम या विस्तृत सारांश।"
+          ],
+          "subsections": [
+            {
+              "heading": "अगर PDF स्कैन की गई इमेज हो तो?",
+              "paragraphs": [
+                "सारांश के लिए पढ़ने योग्य टेक्स्ट चाहिए। पहले इमेज-ओनली स्कैन को [OCR PDF](/ocr-pdf) से गुज़ारकर टेक्स्ट लेयर बना लें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF रिपोर्ट का सुरक्षित सारांश बनाने के चरण",
+          "paragraphs": [
+            "चार आसान चरणों में लंबी रिपोर्ट को साफ़ बिंदुओं में बदलें:"
+          ],
+          "bullets": [
+            "चरण 1: [AI PDF समराइज़र](/ai-pdf-summarizer) खोलें और PDF लोड करें (पार्सिंग लोकल होती है)।",
+            "चरण 2: छोटा, मध्यम या विस्तृत सारांश स्तर चुनें।",
+            "चरण 3: बिना अपलोड वाला लोकल मोड चलाएं या केवल सामान्य फ़ाइलों हेतु क्लाउड की अनुमति दें।",
+            "चरण 4: मूल PDF से बिंदु मिलान कर Markdown, Word या TXT में एक्सपोर्ट करें।"
+          ]
+        },
+        {
+          "heading": "ईमानदार सीमाएं, जाँच और सहायक टूल",
+          "paragraphs": [
+            "बेहतरीन सारांश भी कानूनी शर्तों, दवा की खुराक या वित्तीय फ़ुटनोट्स को पूरा पढ़ने का विकल्प नहीं होता। हमेशा तारीखें, राशियाँ और अपवाद मूल पन्नों पर जांचें। बहुत बड़ी किताबों में पहले [PDF पेज एक्सट्रैक्ट](/extract-pdf-pages) से ज़रूरी अध्याय अलग करने पर सटीकता बढ़ती है।",
+            "खास प्रश्नों के पेज-साइटेड उत्तर के लिए [PDF से चैट](/chat-with-pdf) और अध्ययन नोट्स हेतु [PDF से नोट्स](/pdf-to-notes) का लाभ उठाएं।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या टूल मेरी PDF अपने-आप अपलोड करता है?",
+          "answer": "नहीं। पार्सिंग हमेशा लोकल होती है और क्लाउड सारांश के लिए स्पष्ट सहमति ज़रूरी है।"
+        },
+        {
+          "question": "क्या Word या Markdown में डाउनलोड मिलता है?",
+          "answer": "हाँ। Markdown (.md), Word (.docx) और TXT तीनों उपलब्ध हैं।"
+        },
+        {
+          "question": "क्या लोकल मोड मनगढ़ंत बातें लिखता है?",
+          "answer": "नहीं। यह सीधे आपके दस्तावेज़ के वास्तविक वाक्य ही चुनता है।"
+        }
+      ],
+      "conclusion": [
+        "पारदर्शी सारांश आपका समय बचाता है और गोपनीय फ़ाइलों को आपके नियंत्रण में रखता है। अभी [AI PDF समराइज़र](/ai-pdf-summarizer) खोलें।"
+      ],
+      "readTime": "5 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "tr",
+      "slug": "yapay-zeka-pdf-ozetleme-yerel-bulut",
+      "title": "Yapay Zekâ PDF Özetleyici: Yerel veya İzinli Bulut ile Yapılandırılmış Özet",
+      "shortTitle": "AI PDF Özetleyici",
+      "category": "AI ve OCR Rehberleri",
+      "tags": [
+        "AI PDF Özetleyici",
+        "PDF Özetleme",
+        "Yerel NLP",
+        "Yönetici Özeti"
+      ],
+      "seoTitle": "AI PDF Özetleyici Ücretsiz — Yerel ve Bulut Modu",
+      "seoDescription": "Uzun PDF raporlarını yüzde 100 yerel çıkarımsal NLP veya yalnızca onayınızla bulut AI kullanarak özetleyin. Markdown, Word (.docx) ya da TXT dışa aktarın.",
+      "keywords": [
+        "ai pdf özetleyici ücretsiz",
+        "pdf özetleme online",
+        "uzun pdf özetle gizli",
+        "pdf özet çıkarıcı"
+      ],
+      "featuredImageAlt": "Uzun PDF raporlarının yerel çıkarımsal NLP veya onaylı bulut AI ile özetlenmesi",
+      "visualGuideAlt": "Yüzde 100 yerel NLP ve açık onay gerektiren bulut AI sentezini karşılaştıran rehber",
+      "visualGuideCaption": "Gizli belgeler için yüklemesiz yerel NLP veya açık izinli bulut sentezi seçip MD, DOCX ya da TXT indirin.",
+      "excerpt": "50 sayfalık bir raporun özüne dakikalar içinde ulaşmak ister misiniz? Yüklemesiz yerel NLP ile onaylı bulut AI farkını öğrenin.",
+      "intro": [
+        "Altmış sayfalık bir teknik raporu sadece işinize yarayıp yaramadığını görmek için okumak saatler sürer. Doğru özet ana temaları, sayıları ve sonuçları hızla sunar.",
+        "Birçok site dosyalarınızı habersiz yükler veya olmayan bilgiler uydurur. [AI PDF Özetleyici](/ai-pdf-summarizer) yüzde 100 yerel NLP ile açık onaylı bulut AI arasında net bir ayrım sunar."
+      ],
+      "sections": [
+        {
+          "heading": "Yerel Çıkarımsal NLP ve İsteğe Bağlı Bulut AI",
+          "paragraphs": [
+            "Hangi motorun çalıştığını bilmek gizlilik ile akıcı anlatım arasında doğru dengeyi kurmanızı sağlar:"
+          ],
+          "bullets": [
+            "Yüzde 100 yerel NLP (yükleme yok): tarayıcıda gerçek önemli cümleleri seçer; uydurma ve veri çıkışı olmaz.",
+            "İsteğe bağlı bulut AI (açık onay): yalnızca seçerseniz çıkarılan metin HTTPS ile geçici işlenir ve saklanmaz.",
+            "Esnek dışa aktarım: özeti Markdown (.md), Word (.docx) veya TXT olarak kaydedin.",
+            "Üç derinlik düzeyi: belge uzunluğuna göre Kısa, Orta veya Detaylı özet seçin."
+          ],
+          "subsections": [
+            {
+              "heading": "PDF’niz Taranmış Bir Görselse Ne Yapmalı?",
+              "paragraphs": [
+                "Özetleyiciler okunabilir metin gerektirir. Sadece görsel içeren taramaları önce [OCR PDF](/ocr-pdf) aracından geçirerek seçilebilir metin katmanı ekleyin."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım PDF Raporunu Güvenle Özetleme",
+          "paragraphs": [
+            "Uzun belgeleri dört adımda düzenli maddelere dönüştürün:"
+          ],
+          "bullets": [
+            "Adım 1: [AI PDF Özetleyici](/ai-pdf-summarizer) aracını açıp PDF’nizi yerel olarak yükleyin.",
+            "Adım 2: Kısa, orta veya detaylı özet derinliğini belirleyin.",
+            "Adım 3: Yüklemesiz yerel motoru çalıştırın ya da yalnızca gizli olmayan dosyalarda buluta onay verin.",
+            "Adım 4: Önemli noktaları aslıyla doğrulayın ve Markdown, Word ya da TXT indirin."
+          ]
+        },
+        {
+          "heading": "Dürüst Sınırlar, Doğrulama ve Tamamlayıcı Araçlar",
+          "paragraphs": [
+            "En başarılı özet bile hukuki maddeleri, tıbbi dozajları veya denetlenmiş mali dipnotları bizzat okumanın yerini tutmaz. Tarihleri, tutarları ve istisnaları her zaman kaynak PDF sayfalarında kontrol edin. Çok kalın el kitaplarında önce [PDF Sayfa Çıkarma](/extract-pdf-pages) ile ilgili bölümü ayırmak doğruluğu belirgin şekilde artırır.",
+            "Genel bakıştan sonra sayfa kaynaklı özel sorular için [PDF ile Sohbet](/chat-with-pdf), çalışma özetleri ve sözlükler içinse [PDF’den Notlara](/pdf-to-notes) aracına geçebilirsiniz.",
+            "Çok dilli veya taranmış belgeleri özetlemeden önce metin katmanının temiz okunduğundan emin olun. Gizli sözleşmeler, bütçe taslakları ve kişisel kayıtlar için her zaman yüklemesiz yerel modu açık tutarak verilerin cihazınızda kalmasını güvence altına alın."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Özetleyici PDF’mi otomatik yüklüyor mu?",
+          "answer": "Hayır. Ayrıştırma her zaman yereldir; varsayılan NLP veriyi cihazda tutar ve bulut modu açık onay ister."
+        },
+        {
+          "question": "Word veya Markdown olarak dışa aktarabilir miyim?",
+          "answer": "Evet. Markdown (.md), düzenlenebilir Word (.docx) ve TXT çıktısı alabilirsiniz."
+        },
+        {
+          "question": "Yerel mod belgede olmayan bilgi uydurur mu?",
+          "answer": "Hayır. Doğrudan yüklediğiniz belgedeki gerçek cümleleri seçip sıralar."
+        }
+      ],
+      "conclusion": [
+        "Şeffaf özetleme belgelerin kontrolünü koruyarak saatlerce okuma süresi kazandırır. Şimdi [AI PDF Özetleyici](/ai-pdf-summarizer) sayfasını açın.",
+        "Oluşturulan özeti raporlarda veya toplantı notlarında paylaşmadan önce önemli sayıları, tarihleri ve kritik ifadeleri mutlaka orijinal PDF sayfalarıyla karşılaştırıp doğrulayın."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "pl",
+      "slug": "streszczenie-pdf-ai-lokalne-prywatne",
+      "title": "Streszczanie PDF z AI: Przejrzyste podsumowania lokalnie lub w chmurze",
+      "shortTitle": "Streszczacz PDF AI",
+      "category": "Poradniki AI i OCR",
+      "tags": [
+        "Streszczenie PDF AI",
+        "Podsumowanie PDF",
+        "Lokalny NLP",
+        "Wnioski"
+      ],
+      "seoTitle": "Streszczacz PDF AI za darmo — Tryb lokalny i chmura",
+      "seoDescription": "Streszczaj długie raporty PDF za pomocą 100 % lokalnego NLP albo opcjonalnego AI w chmurze wyłącznie za Twoją zgodą. Eksport MD, DOCX i TXT.",
+      "keywords": [
+        "streszczenie pdf ai za darmo",
+        "podsumowanie pdf online",
+        "streszcz długi pdf prywatnie",
+        "generator streszczeń pdf"
+      ],
+      "featuredImageAlt": "Podsumowywanie długich raportów PDF przy użyciu lokalnego NLP lub opcjonalnej chmury AI",
+      "visualGuideAlt": "Porównanie 100 % lokalnego NLP ekstrakcyjnego z opcjonalną syntezą AI w chmurze",
+      "visualGuideCaption": "Wybierz lokalny NLP bez wysyłki dla poufnych plików lub chmurę AI wyłącznie za wyraźną zgodą.",
+      "excerpt": "Potrzebujesz kluczowych wniosków z 50-stronicowego raportu w kilka minut? Sprawdź różnicę między lokalnym NLP a chmurą AI.",
+      "intro": [
+        "Czytanie sześćdziesięciu stron tylko po to, by ocenić przydatność raportu, pochłania całe popołudnie. Dobre streszczenie szybko wydobywa tezy, liczby i wnioski.",
+        "Wiele stron po cichu wysyła pliki albo zmyśla fakty. [Streszczacz PDF AI](/ai-pdf-summarizer) uczciwie rozdziela 100 % lokalny NLP i opcjonalną chmurę AI uruchamianą wyłącznie za zgodą."
+      ],
+      "sections": [
+        {
+          "heading": "Lokalny ekstrakcyjny NLP a opcjonalne AI w chmurze",
+          "paragraphs": [
+            "Świadomość używanego silnika pozwala zrównoważyć prywatność oraz płynny styl podsumowania:"
+          ],
+          "bullets": [
+            "100 % lokalny NLP (bez wysyłki): wybiera najważniejsze oryginalne zdania w przeglądarce bez halucynacji i transferu danych.",
+            "Opcjonalne AI w chmurze (wyraźna zgoda): tekst leci przez HTTPS dopiero po Twoim wyborze i nie jest przechowywany.",
+            "Wygodny eksport: pobieraj jako Markdown (.md), Word (.docx) lub TXT.",
+            "Trzy poziomy: wybierz wariant Krótki, Średni lub Szczegółowy."
+          ],
+          "subsections": [
+            {
+              "heading": "Co zrobić ze zeskanowanym PDF bez tekstu?",
+              "paragraphs": [
+                "Do podsumowania potrzebny jest tekst. Najpierw przepuść skan przez [OCR PDF](/ocr-pdf), aby utworzyć warstwę możliwego do odczytu tekstu."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak bezpiecznie streścić raport PDF krok po kroku",
+          "paragraphs": [
+            "Zamień długi dokument w zwięzłe punkty w czterech krokach:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Streszczacz PDF AI](/ai-pdf-summarizer) i wczytaj plik lokalnie.",
+            "Krok 2: Wybierz głębokość krótką, średnią lub szczegółową z wypunktowaniem.",
+            "Krok 3: Uruchom tryb lokalny bez wysyłki albo jawnie zatwierdź chmurę dla jawnych treści.",
+            "Krok 4: Porównaj wnioski z oryginałem i wyeksportuj do Markdown, Word lub TXT."
+          ]
+        },
+        {
+          "heading": "Uczciwe ograniczenia, weryfikacja i narzędzia pokrewne",
+          "paragraphs": [
+            "Nawet świetne streszczenie przyspiesza lekturę, lecz nie zastępuje czytania klauzul prawnych, dawek leków czy not finansowych. Zawsze sprawdzaj daty, kwoty i wyjątki na stronach źródłowych. Przy obszernych podręcznikach wcześniejsze wydzielenie rozdziału w [Wyodrębnij strony PDF](/extract-pdf-pages) wyraźnie poprawia trafność.",
+            "Dla pytań z cytowaniem stron przejdź następnie do [Czat z PDF](/chat-with-pdf), a notatki Cornella i słowniczki utworzysz w [PDF do notatek](/pdf-to-notes).",
+            "Przed uruchomieniem streszczenia na pliku wielojęzycznym lub skanie sprawdź, czy warstwa tekstowa odczytuje się bez błędów. Przy poufnych umowach, budżetach i dokumentach osobistych zawsze wybieraj lokalny tryb bez wysyłania danych, zachowując pełną kontrolę nad prywatnością."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy narzędzie automatycznie wysyła mój PDF?",
+          "answer": "Nie. Analiza zawsze jest lokalna; domyślny NLP zostaje w urządzeniu, a chmura wymaga jawnej zgody."
+        },
+        {
+          "question": "Czy można wyeksportować podsumowanie do Worda lub Markdown?",
+          "answer": "Tak. Pobierzesz je jako Markdown (.md), Word (.docx) lub TXT."
+        },
+        {
+          "question": "Czy tryb lokalny wymyśla nieistniejące fakty?",
+          "answer": "Nie. Wybiera rzeczywiste zdania wprost z Twojego dokumentu."
+        }
+      ],
+      "conclusion": [
+        "Przejrzyste streszczanie oszczędza godziny przy pełnej kontroli nad poufnością plików. Otwórz [Streszczacz PDF AI](/ai-pdf-summarizer) teraz.",
+        "Przed wykorzystaniem gotowego streszczenia w raporcie lub prezentacji zawsze zweryfikuj kluczowe liczby, daty oraz definicje bezpośrednio na oryginalnych stronach pliku PDF."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "id",
+      "slug": "meringkas-pdf-dengan-ai-lokal-privat",
+      "title": "Ringkas PDF dengan AI: Rangkuman Terstruktur Lokal atau Cloud Izin",
+      "shortTitle": "Peringkas PDF AI",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "Ringkas PDF AI",
+        "Rangkuman PDF",
+        "NLP lokal",
+        "Poin penting"
+      ],
+      "seoTitle": "Ringkas PDF AI Gratis — Mode Lokal & Cloud Izin",
+      "seoDescription": "Ringkas laporan PDF panjang dengan NLP ekstraktif 100 persen lokal atau sintesis AI cloud hanya atas izin Anda. Ekspor ke Markdown, Word, atau TXT.",
+      "keywords": [
+        "ringkas pdf dengan ai gratis",
+        "peringkas pdf online",
+        "rangkum pdf panjang privat",
+        "generator ringkasan pdf"
+      ],
+      "featuredImageAlt": "Meringkas laporan PDF panjang memakai NLP ekstraktif lokal atau AI cloud opsional atas persetujuan",
+      "visualGuideAlt": "Panduan perbandingan NLP ekstraktif 100 persen lokal terhadap sintesis AI cloud opsional",
+      "visualGuideCaption": "Pilih NLP tanpa unggah untuk file rahasia atau sintesis cloud atas izin eksplisit dengan ekspor MD, DOCX, TXT.",
+      "excerpt": "Butuh poin inti dari laporan 50 halaman dalam hitungan menit? Pahami beda NLP lokal tanpa unggah dan AI cloud berbasis izin.",
+      "intro": [
+        "Membaca enam puluh halaman hanya demi menilai apakah laporan itu relevan memakan setengah hari. Ringkasan tepercaya menyorot tema, angka, dan kesimpulan dengan cepat.",
+        "Banyak situs diam-diam mengunggah dokumen atau mengarang fakta. [Peringkas PDF AI](/ai-pdf-summarizer) memisahkan secara jujur antara NLP ekstraktif 100 % lokal dan AI cloud hanya saat Anda setuju."
+      ],
+      "sections": [
+        {
+          "heading": "NLP Ekstraktif Lokal versus AI Cloud Opsional",
+          "paragraphs": [
+            "Mengetahui mesin yang aktif membantu Anda menyeimbangkan privasi dan kelancaran bahasa:"
+          ],
+          "bullets": [
+            "NLP ekstraktif 100 % lokal (tanpa unggah): memilih kalimat asli terpenting di browser tanpa halusinasi maupun pengiriman data.",
+            "AI cloud opsional (izin eksplisit): hanya saat diaktifkan teks dikirim sementara via HTTPS dan tidak disimpan.",
+            "Ekspor serbaguna: salin atau unduh dalam Markdown (.md), Word (.docx), atau TXT.",
+            "Tiga kedalaman: pilih ringkasan Pendek, Sedang, atau Detail sesuai panjang file."
+          ],
+          "subsections": [
+            {
+              "heading": "Bagaimana Jika PDF Berupa Scan Gambar?",
+              "paragraphs": [
+                "Peringkas memerlukan teks yang dapat dibaca. Proses dulu file scan melalui [OCR PDF](/ocr-pdf) untuk menambahkan lapisan teks."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Meringkas Laporan PDF Secara Aman",
+          "paragraphs": [
+            "Ubah dokumen tebal menjadi poin rapi dalam empat langkah:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Peringkas PDF AI](/ai-pdf-summarizer) dan muat PDF (dibaca lokal).",
+            "Langkah 2: Tentukan tingkat pendek, sedang, atau detail dengan poin-poin.",
+            "Langkah 3: Jalankan mode lokal tanpa unggah atau setujui cloud hanya bagi dokumen non-rahasia.",
+            "Langkah 4: Bandingkan poin dengan aslinya lalu ekspor ke Markdown, Word, atau TXT."
+          ]
+        },
+        {
+          "heading": "Batas Jujur, Verifikasi, dan Alat Pendamping",
+          "paragraphs": [
+            "Ringkasan terbaik pun tidak menggantikan membaca pasal hukum, dosis medis, atau catatan keuangan asli. Selalu cek ulang tanggal, nominal, dan pengecualian di halaman sumber. Pada buku panduan besar, memisahkan bab terkait lewat [Ekstrak Halaman PDF](/extract-pdf-pages) lebih dulu meningkatkan ketepatan.",
+            "Untuk tanya jawab spesifik bersumber nomor halaman lanjutkan ke [Chat dengan PDF](/chat-with-pdf), atau gunakan [PDF ke Catatan](/pdf-to-notes) untuk membuat catatan belajar Cornell dan glosarium.",
+            "Sebelum meringkas dokumen multibahasa atau hasil scan, pastikan lapisan teks sudah terbaca bersih tanpa karakter rusak. Untuk kontrak rahasia, laporan anggaran, dan berkas pribadi, selalu aktifkan mode lokal tanpa unggah agar seluruh isi tetap aman di perangkat Anda."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah PDF saya diunggah otomatis?",
+          "answer": "Tidak. Parsing selalu lokal; NLP bawaan menjaga data di perangkat dan cloud wajib izin eksplisit."
+        },
+        {
+          "question": "Bisakah ekspor ke Word atau Markdown?",
+          "answer": "Ya. Tersedia unduhan bersih dalam Markdown (.md), Word (.docx), dan TXT."
+        },
+        {
+          "question": "Apakah mode lokal mengarang fakta baru?",
+          "answer": "Tidak. Mode ini hanya menyeleksi kalimat nyata dari dokumen Anda."
+        }
+      ],
+      "conclusion": [
+        "Ringkasan transparan menghemat waktu baca sekaligus menjaga kendali dokumen. Buka [Peringkas PDF AI](/ai-pdf-summarizer) sekarang.",
+        "Selalu cocokkan angka penting, tanggal, dan kutipan utama dengan halaman PDF asli sebelum membagikan ringkasan tersebut dalam laporan kerja atau bahan rapat tim."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "th",
+      "slug": "sarup-pdf-duai-ai-local-cloud",
+      "title": "สรุป PDF ด้วย AI: สรุปประเด็นอย่างโปร่งใสทั้งแบบออฟไลน์และคลาวด์",
+      "shortTitle": "สรุป PDF ด้วย AI",
+      "category": "คู่มือ AI และ OCR",
+      "tags": [
+        "สรุป PDF ด้วย AI",
+        "ย่อเอกสาร PDF",
+        "NLP ในเครื่อง",
+        "ประเด็นสำคัญ"
+      ],
+      "seoTitle": "สรุป PDF ด้วย AI ฟรี — เลือกแบบในเครื่องหรือคลาวด์",
+      "seoDescription": "สรุปรายงาน PDF ยาวๆ ด้วย NLP ในเครื่อง 100% หรือคลาวด์ AI เมื่อคุณอนุญาตเท่านั้น ส่งออกเป็น Markdown, Word (.docx) หรือ TXT ได้สะดวก",
+      "keywords": [
+        "สรุป pdf ด้วย ai ฟรี",
+        "ย่อ pdf ออนไลน์",
+        "สรุปรายงาน pdf ส่วนตัว",
+        "เครื่องมือสรุป pdf"
+      ],
+      "featuredImageAlt": "การสรุปรายงาน PDF ยาวด้วย NLP ในเครื่องหรือคลาวด์ AI แบบขออนุญาต",
+      "visualGuideAlt": "แผนภาพเทียบ NLP ในเครื่อง 100% กับคลาวด์ AI เมื่อผู้ใช้ยินยอม",
+      "visualGuideCaption": "เลือก NLP ไม่อัปโหลดสำหรับเอกสารลับ หรือคลาวด์เมื่ออนุญาตแล้วส่งออกเป็น MD/DOCX/TXT",
+      "excerpt": "อยากจับใจความรายงาน 50 หน้าในไม่กี่นาทีไหม มาดูวิธีเลือกใช้ NLP ในเครื่องเทียบกับคลาวด์ AI แบบขออนุญาต",
+      "intro": [
+        "การอ่านรายงานหกสิบหน้าเพื่อดูว่าเกี่ยวข้องหรือไม่ใช้เวลานาน สรุปที่ดีช่วยให้เห็นประเด็นและตัวเลขสำคัญได้เร็วขึ้น",
+        "[สรุป PDF ด้วย AI](/ai-pdf-summarizer) แยกชัดเจนระหว่าง NLP ในเครื่อง 100% กับคลาวด์ AI ที่ทำงานเฉพาะเมื่อคุณยินยอมเท่านั้น"
+      ],
+      "sections": [
+        {
+          "heading": "NLP ในเครื่องเทียบกับคลาวด์ AI แบบเลือกได้",
+          "paragraphs": [
+            "เลือกกลไกให้ตรงกับระดับความเป็นส่วนตัวที่ต้องการ:"
+          ],
+          "bullets": [
+            "NLP ในเครื่อง 100% (ไม่อัปโหลด): ดึงประโยคสำคัญจริงจากเอกสารโดยไม่แต่งเติม",
+            "คลาวด์ AI (ต้องยินยอมก่อน): ส่งเฉพาะข้อความผ่าน HTTPS ชั่วคราวและไม่จัดเก็บ",
+            "ส่งออกได้หลายแบบ: Markdown (.md), Word (.docx) และ TXT",
+            "เลือกได้ 3 ระดับ: สั้น ปานกลาง และละเอียด"
+          ],
+          "subsections": [
+            {
+              "heading": "หาก PDF เป็นภาพสแกนล้วนทำอย่างไร",
+              "paragraphs": [
+                "ควรผ่าน [OCR PDF](/ocr-pdf) ก่อนเพื่อสร้างชั้นข้อความให้เครื่องมืออ่านได้"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการสรุปรายงาน PDF อย่างปลอดภัย",
+          "paragraphs": [
+            "เปลี่ยนเอกสารยาวให้เป็นประเด็นย่อใน 4 ขั้น:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [สรุป PDF ด้วย AI](/ai-pdf-summarizer) และโหลดไฟล์ในเครื่อง",
+            "ขั้นที่ 2: เลือกระดับความละเอียดสั้น กลาง หรือละเอียด",
+            "ขั้นที่ 3: ใช้โหมดในเครื่องไม่อัปโหลด หรืออนุญาตคลาวด์เฉพาะไฟล์ทั่วไป",
+            "ขั้นที่ 4: เทียบตรวจกับต้นฉบับแล้วส่งออกเป็น MD, Word หรือ TXT"
+          ]
+        },
+        {
+          "heading": "ข้อจำกัดและเครื่องมือที่ใช้คู่กันได้",
+          "paragraphs": [
+            "สรุปไม่สามารถแทนการอ่านสัญญาหรือตัวเลขจริง ควรเช็กต้นฉบับเสมอ ใช้ [แยกหน้า PDF](/extract-pdf-pages) เลือกเฉพาะบทก่อนสรุป ถามเจาะจงที่ [แชตกับ PDF](/chat-with-pdf) และสร้างโน้ตเรียนที่ [PDF เป็นโน้ต](/pdf-to-notes)",
+            "ก่อนสรุปเอกสารหลายภาษาหรือสแกนควรตรวจว่าชั้นข้อความอ่านชัด สำหรับสัญญาลับหรือเอกสารการเงินให้เปิดโหมดในเครื่องไม่อัปโหลดเสมอ เพื่อปกป้องข้อมูลสำคัญบนอุปกรณ์ของคุณและตรวจเทียบตัวเลขกับต้นฉบับอีกครั้งก่อนนำไปใช้จริง"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "เครื่องมืออัปโหลดไฟล์อัตโนมัติไหม?",
+          "answer": "ไม่ การอ่านทำในเครื่องเสมอและโหมดคลาวด์ต้องขออนุญาตก่อน"
+        },
+        {
+          "question": "ส่งออกเป็น Word หรือ Markdown ได้ไหม?",
+          "answer": "ได้ รองรับ .md, .docx และ .txt"
+        },
+        {
+          "question": "โหมดในเครื่องแต่งข้อมูลขึ้นเองไหม?",
+          "answer": "ไม่ ระบบคัดประโยคจริงจากเอกสารต้นฉบับเท่านั้น"
+        }
+      ],
+      "conclusion": [
+        "การสรุปที่โปร่งใสช่วยประหยัดเวลาและคุมความเป็นส่วนตัวได้เต็มที่ เปิด [สรุป PDF ด้วย AI](/ai-pdf-summarizer) ได้เลย"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "vi",
+      "slug": "tom-tat-pdf-bang-ai-cuc-bo",
+      "title": "Tóm tắt PDF bằng AI: Rút gọn báo cáo rõ ràng ở chế độ cục bộ hoặc đám mây",
+      "shortTitle": "Tóm tắt PDF AI",
+      "category": "Hướng dẫn AI & OCR",
+      "tags": [
+        "Tóm tắt PDF AI",
+        "Tóm tắt PDF",
+        "NLP cục bộ",
+        "Ý chính"
+      ],
+      "seoTitle": "Tóm tắt PDF bằng AI miễn phí — Cục bộ & đám mây",
+      "seoDescription": "Tóm tắt báo cáo PDF dài bằng NLP cục bộ 100% hoặc tổng hợp AI đám mây chỉ khi bạn đồng ý. Xuất sạch ra Markdown, Word (.docx) hoặc TXT.",
+      "keywords": [
+        "tóm tắt pdf bằng ai miễn phí",
+        "tóm tắt pdf online",
+        "rút gọn pdf dài riêng tư",
+        "tạo tóm tắt pdf"
+      ],
+      "featuredImageAlt": "Tóm tắt báo cáo PDF dài bằng NLP cục bộ hoặc AI đám mây tùy chọn khi có đồng ý",
+      "visualGuideAlt": "So sánh NLP trích xuất cục bộ 100% và tổng hợp AI đám mây cần đồng ý",
+      "visualGuideCaption": "Chọn NLP không tải lên cho tệp mật hoặc AI đám mây khi bạn cho phép, xuất MD/DOCX/TXT.",
+      "excerpt": "Cần nắm ý chính từ báo cáo 50 trang trong vài phút? Hiểu rõ NLP cục bộ và AI đám mây tùy chọn.",
+      "intro": [
+        "Đọc cả sáu mươi trang chỉ để biết tài liệu có phù hợp hay không rất mất thời gian.",
+        "[Tóm tắt PDF AI](/ai-pdf-summarizer) tách bạch rõ NLP cục bộ 100% và AI đám mây chỉ chạy khi bạn đồng ý."
+      ],
+      "sections": [
+        {
+          "heading": "NLP cục bộ và AI đám mây tùy chọn",
+          "paragraphs": [
+            "Chọn đúng chế độ để cân bằng riêng tư và văn phong:"
+          ],
+          "bullets": [
+            "NLP cục bộ 100% (không tải lên): trích câu thật trong trình duyệt, không bịa đặt.",
+            "AI đám mây (cần đồng ý rõ): xử lý tạm qua HTTPS và không lưu trữ.",
+            "Xuất linh hoạt: Markdown (.md), Word (.docx) hoặc TXT.",
+            "Ba mức độ: Ngắn, Vừa và Chi tiết."
+          ],
+          "subsections": [
+            {
+              "heading": "Nếu PDF là bản quét ảnh?",
+              "paragraphs": [
+                "Chạy [OCR PDF](/ocr-pdf) trước để tạo lớp chữ đọc được."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước tóm tắt báo cáo PDF an toàn",
+          "paragraphs": [
+            "Thực hiện nhanh trong 4 bước:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Tóm tắt PDF AI](/ai-pdf-summarizer) và nạp tệp cục bộ.",
+            "Bước 2: Chọn mức độ ngắn, vừa hoặc chi tiết.",
+            "Bước 3: Chạy cục bộ hoặc cho phép đám mây với tệp không mật.",
+            "Bước 4: Đối chiếu bản gốc rồi xuất MD, Word hay TXT."
+          ]
+        },
+        {
+          "heading": "Giới hạn trung thực và công cụ đi kèm",
+          "paragraphs": [
+            "Bản tóm tắt không thay thế việc đọc kỹ điều khoản pháp lý và số liệu gốc. Tách chương trước bằng [Trích xuất trang PDF](/extract-pdf-pages), hỏi trích dẫn qua [Trò chuyện với PDF](/chat-with-pdf) hoặc lập dàn ý bằng [PDF sang ghi chú](/pdf-to-notes).",
+            "Trước khi tóm tắt tài liệu đa ngôn ngữ hoặc bản quét, hãy kiểm tra lớp chữ rõ ràng. Với hợp đồng mật, báo cáo tài chính hay hồ sơ cá nhân, luôn dùng chế độ cục bộ không tải lên để dữ liệu an toàn ngay trên thiết bị, sau đó đối chiếu lại số liệu và ngày tháng với trang gốc."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF có tự tải lên máy chủ không?",
+          "answer": "Không, đọc tệp luôn cục bộ; đám mây chỉ chạy khi bạn đồng ý."
+        },
+        {
+          "question": "Có xuất ra Word hoặc Markdown không?",
+          "answer": "Có, hỗ trợ .md, .docx và .txt."
+        },
+        {
+          "question": "Chế độ cục bộ có bịa dữ liệu không?",
+          "answer": "Không, chỉ trích câu thực tế từ tài liệu."
+        }
+      ],
+      "conclusion": [
+        "Tóm tắt minh bạch giúp tiết kiệm thời gian và giữ quyền kiểm soát tài liệu. Mở [Tóm tắt PDF AI](/ai-pdf-summarizer) ngay.",
+        "Trước khi đưa bản tóm tắt vào báo cáo công việc hay tài liệu họp, hãy luôn đối chiếu lại các con số, ngày tháng và trích dẫn quan trọng trên trang PDF gốc."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "sv",
+      "slug": "sammanfatta-pdf-med-ai-lokalt-privat",
+      "title": "Sammanfatta PDF med AI: Tydliga sammanfattningar lokalt eller i molnet",
+      "shortTitle": "AI PDF-sammanfattare",
+      "category": "AI- och OCR-guider",
+      "tags": [
+        "Sammanfatta PDF AI",
+        "PDF-sammanfattning",
+        "Lokal NLP",
+        "Nyckelpunkter"
+      ],
+      "seoTitle": "Sammanfatta PDF med AI gratis — Lokalt & moln",
+      "seoDescription": "Sammanfatta långa PDF-rapporter med 100 % lokal NLP eller valfri moln-AI först efter ditt samtycke. Exportera till Markdown, Word (.docx) eller TXT.",
+      "keywords": [
+        "sammanfatta pdf med ai gratis",
+        "pdf summarizer online",
+        "sammanfatta lång pdf privat",
+        "skapa pdf sammanfattning"
+      ],
+      "featuredImageAlt": "Sammanfattning av långa PDF-rapporter med lokal extraktiv NLP eller valfri moln-AI med samtycke",
+      "visualGuideAlt": "Guide som jämför 100 % lokal extraktiv NLP med valfri samtyckesbaserad moln-AI",
+      "visualGuideCaption": "Välj lokal NLP utan uppladdning för känsliga filer eller moln-AI endast efter uttryckligt samtycke.",
+      "excerpt": "Behöver du kärnan ur en 50-sidig rapport på några minuter? Välj ärligt mellan lokal NLP och valfri moln-AI.",
+      "intro": [
+        "Att läsa sextio sidor bara för att avgöra om en rapport är relevant tar en hel eftermiddag. En bra sammanfattning lyfter fram teman, siffror och slutsatser direkt.",
+        "Många sajter laddar upp dokument i smyg eller hittar på fakta. Med [AI PDF-sammanfattare](/ai-pdf-summarizer) väljer du tydligt mellan 100 % lokal NLP och moln-AI endast när du ger samtycke."
+      ],
+      "sections": [
+        {
+          "heading": "Lokal extraktiv NLP jämfört med valfri moln-AI",
+          "paragraphs": [
+            "Så hittar du rätt balans mellan maximal integritet och smidig sammanfattningstext:"
+          ],
+          "bullets": [
+            "100 % lokal NLP (ingen uppladdning): väljer verkliga nyckelmeningar i webbläsaren utan hallucinationer eller datatrafik.",
+            "Valfri moln-AI (uttryckligt samtycke): endast om du godkänner skickas text över HTTPS tillfälligt utan lagring.",
+            "Flexibel export: kopiera eller hämta som Markdown (.md), Word (.docx) eller TXT.",
+            "Tre djupnivåer: Kort, Mellan eller Detaljerad beroende på dokumentets längd."
+          ],
+          "subsections": [
+            {
+              "heading": "Vad gör man med skannade bild-PDF:er?",
+              "paragraphs": [
+                "Sammanfattning kräver läsbar text. Kör rena skanningar genom [OCR PDF](/ocr-pdf) först så att det skapas ett sökbart textlager."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Sammanfatta en PDF-rapport säkert",
+          "paragraphs": [
+            "Gör långa rapporter till tydliga punkter i fyra steg:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [AI PDF-sammanfattare](/ai-pdf-summarizer) och ladda PDF-filen lokalt.",
+            "Steg 2: Välj kort, mellan eller detaljerat djup med punktlistor.",
+            "Steg 3: Kör lokal NLP utan uppladdning — eller tillåt moln-AI enbart för öppna dokument.",
+            "Steg 4: Kontrollera mot originalet och exportera som Markdown, Word eller TXT."
+          ]
+        },
+        {
+          "heading": "Ärliga gränser, kontroll och kompletterande verktyg",
+          "paragraphs": [
+            "Även starka sammanfattningar ersätter aldrig läsning av juridiska villkor, doseringar eller reviderade fotnoter. Kontrollera alltid datum, belopp och undantag direkt på källsidorna. För stora handböcker förbättrar du träffsäkerheten genom att först lyfta ut rätt kapitel med [Extrahera PDF-sidor](/extract-pdf-pages).",
+            "För riktade frågor med sidhänvisningar fortsätter du i [Chatta med PDF](/chat-with-pdf), medan [PDF till Anteckningar](/pdf-to-notes) skapar strukturerade studieöversikter och ordlistor.",
+            "Kontrollera att textlagret läses rent innan du sammanfattar flerspråkiga eller skannade dokument. För konfidentiella avtal, budgetar och personliga handlingar ger lokalt läge utan uppladdning full kontroll så att känsliga meningar aldrig lämnar din egen enhet."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Laddar verktyget upp min PDF automatiskt?",
+          "answer": "Nej. Inläsningen är alltid lokal; standardläget håller allt på enheten och moln-AI kräver samtycke."
+        },
+        {
+          "question": "Kan jag exportera till Word eller Markdown?",
+          "answer": "Ja. Spara enkelt i Markdown (.md), Word (.docx) eller TXT."
+        },
+        {
+          "question": "Hittar det lokala läget på egna fakta?",
+          "answer": "Nej. Det plockar fram verkliga meningar direkt ur ditt dokument."
+        }
+      ],
+      "conclusion": [
+        "Transparent sammanfattning sparar timmar och håller dokumenten under din kontroll. Öppna [AI PDF-sammanfattare](/ai-pdf-summarizer) nu.",
+        "Kontrollera alltid viktiga siffror, datum och citat mot de ursprungliga PDF-sidorna innan du delar sammanfattningen vidare i rapporter eller inför viktiga beslut."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "ca",
+      "slug": "resumir-pdf-amb-ia-local-privat",
+      "title": "Resumir PDF amb IA: Síntesis estructurades en local o al núvol",
+      "shortTitle": "Resumidor PDF IA",
+      "category": "Guies d’IA i OCR",
+      "tags": [
+        "Resumir PDF IA",
+        "Resum PDF",
+        "NLP local",
+        "Punts clau"
+      ],
+      "seoTitle": "Resumir PDF amb IA gratis — Mode local i núvol",
+      "seoDescription": "Resumeix informes PDF llargs amb NLP extractiu 100 % local o síntesi IA al núvol només amb permís explícit. Exporta en Markdown, Word (.docx) o TXT.",
+      "keywords": [
+        "resumir pdf amb ia gratis",
+        "resumidor pdf online",
+        "generador resums pdf",
+        "resumir pdf llarg privat"
+      ],
+      "featuredImageAlt": "Resum d’informes PDF extensos amb NLP extractiu local o IA al núvol opcional amb consentiment",
+      "visualGuideAlt": "Guia que compara NLP extractiu 100 % local i síntesi IA opcional al núvol",
+      "visualGuideCaption": "Tria NLP local sense càrrega per a fitxers confidencials o IA al núvol amb permís explícit.",
+      "excerpt": "Necessites les idees clau d’un informe de 50 pàgines en minuts? Descobreix el NLP local enfront de la IA al núvol.",
+      "intro": [
+        "Llegir seixanta pàgines només per saber si un document t’interessa ocupa una tarda sencera. Un bon resum destaca temes, xifres i conclusions de seguida.",
+        "Moltes webs envien fitxers d’amagat o inventen dades. Amb [Resumidor PDF IA](/ai-pdf-summarizer) tries clarament entre NLP extractiu 100 % local i IA al núvol només si ho autoritzes."
+      ],
+      "sections": [
+        {
+          "heading": "NLP extractiu local enfront de síntesi IA al núvol",
+          "paragraphs": [
+            "Saber quin motor funciona et permet equilibrar privadesa absoluta i redacció fluida:"
+          ],
+          "bullets": [
+            "NLP extractiu 100 % local (zero càrrega): tria frases reals dins el navegador sense inventar fets ni enviar text.",
+            "Síntesi IA opcional al núvol (permís explícit): només si l’actives el text viatja per HTTPS sense desar-se després.",
+            "Exportació versàtil: copia o baixa el resum en Markdown (.md), Word (.docx) o TXT.",
+            "Tres nivells: tria resum Curt, Mitjà o Detallat segons la longitud."
+          ],
+          "subsections": [
+            {
+              "heading": "I si el PDF és un escaneig d’imatge?",
+              "paragraphs": [
+                "Per resumir cal text llegible. Passa primer les pàgines escanejades per [OCR PDF](/ocr-pdf) per afegir una capa de text."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per resumir un informe PDF amb seguretat",
+          "paragraphs": [
+            "Converteix documents llargs en conclusions clares en quatre passos:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Resumidor PDF IA](/ai-pdf-summarizer) i carrega el PDF (llegit en local).",
+            "Pas 2: Selecciona profunditat curta, mitjana o detallada amb vinyetes.",
+            "Pas 3: Executa el mode local sense càrrega o autoritza núvol només per a fitxers públics.",
+            "Pas 4: Contrasta els punts amb l’original i exporta a Markdown, Word o TXT."
+          ]
+        },
+        {
+          "heading": "Límits honestos, verificació i eines complementàries",
+          "paragraphs": [
+            "Fins i tot un bon resum accelera la lectura però no substitueix llegir clàusules legals, dosis mèdiques o notes financeres. Comprova sempre dates, imports i excepcions directament a l’original. En manuals enormes, separar el capítol útil amb [Extreure pàgines PDF](/extract-pdf-pages) millora notablement la precisió.",
+            "Per preguntes concretes amb cites de pàgina salta a [Xateja amb PDF](/chat-with-pdf), o usa [PDF a Notes](/pdf-to-notes) per crear esquemes d’estudi Cornell.",
+            "Abans de resumir documents multilingües o escanejats, comprova que la capa de text es llegeixi netament. En contractes confidencials mantén sempre actiu el mode local sense càrrega externa per preservar la privadesa."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "El resumidor puja el PDF automàticament?",
+          "answer": "No. L’anàlisi és sempre local; el mode NLP deixa tot al dispositiu i el núvol exigeix consentiment explícit."
+        },
+        {
+          "question": "Puc exportar a Word o Markdown?",
+          "answer": "Sí. Baixa’l en Markdown (.md), Word (.docx) o TXT."
+        },
+        {
+          "question": "El mode local inventa dades alienes?",
+          "answer": "No. Selecciona frases autèntiques directament del document original."
+        }
+      ],
+      "conclusion": [
+        "Resumir amb transparència estalvia hores mantenint els teus fitxers sota control. Obre [Resumidor PDF IA](/ai-pdf-summarizer) ara."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "bg",
+      "slug": "obobshtenie-pdf-ai-lokalno-bezopasno",
+      "title": "Обобщаване на PDF с ИИ: структурирани резюмета локално или в облака",
+      "shortTitle": "ИИ резюме на PDF",
+      "category": "Ръководства за ИИ и OCR",
+      "tags": [
+        "Резюме PDF ИИ",
+        "Обобщи PDF",
+        "Локален NLP",
+        "Изводи"
+      ],
+      "seoTitle": "Обобщаване на PDF с ИИ безплатно — локално и облачно",
+      "seoDescription": "Обобщавайте дълги PDF отчети чрез 100 % локален NLP или облачен ИИ само с ваше съгласие. Експорт в Markdown, Word (.docx) и TXT.",
+      "keywords": [
+        "обобщаване на pdf с ии безплатно",
+        "резюме pdf онлайн",
+        "кратко съдържание pdf",
+        "поверително резюме pdf"
+      ],
+      "featuredImageAlt": "Обобщаване на дълги PDF отчети чрез локален NLP или опционален облачен ИИ със съгласие",
+      "visualGuideAlt": "Сравнение между 100 % локален екстрактивен NLP и опционален облачен ИИ синтез",
+      "visualGuideCaption": "Изберете локален NLP без качване за тайни файлове или облачен ИИ само след изрично съгласие.",
+      "excerpt": "Трябват ви главните изводи от 50-страничен отчет за минути? Вижте честната разлика между локален NLP и облачен ИИ.",
+      "intro": [
+        "Четенето на шестдесет страници само за да разберете дали отчетът ви засяга отнема цял следобед. Доброто резюме показва бързо темите, числата и изводите.",
+        "Много сайтове тайно качват документи или измислят факти. С [ИИ обобщаване на PDF](/ai-pdf-summarizer) избирате ясно между 100 % локален NLP и облачен ИИ само по ваше съгласие."
+      ],
+      "sections": [
+        {
+          "heading": "Локален екстрактивен NLP срещу опционален облачен ИИ",
+          "paragraphs": [
+            "Ясният избор на механизъм балансира максимална поверителност и плавно поднасяне:"
+          ],
+          "bullets": [
+            "100 % локален NLP (без качване): подбира реални ключови изречения в браузъра без измислици и трансфер.",
+            "Опционален облачен ИИ (изрично съгласие): текстът се изпраща по HTTPS само ако активирате и не се пази.",
+            "Гъвкав експорт: записвайте като Markdown (.md), Word (.docx) или TXT.",
+            "Три нива: изберете Кратко, Средно или Подробно резюме."
+          ],
+          "subsections": [
+            {
+              "heading": "Какво да правите със сканиран PDF без текст?",
+              "paragraphs": [
+                "Обобщаването изисква четим текст. Първо пуснете скана през [OCR PDF](/ocr-pdf), за да добавите текстов слой."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпки за безопасно обобщаване на PDF отчет",
+          "paragraphs": [
+            "Превърнете дълги документи в ясни точки в четири стъпки:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [ИИ обобщаване на PDF](/ai-pdf-summarizer) и заредете файла (чете се локално).",
+            "Стъпка 2: Изберете къса, средна или подробна дълбочина с точки.",
+            "Стъпка 3: Пуснете локалния NLP без качване или разрешете облака само за публични документи.",
+            "Стъпка 4: Сверете с оригинала и експортирайте в Markdown, Word или TXT."
+          ]
+        },
+        {
+          "heading": "Честни граници, проверка и полезни допълнения",
+          "paragraphs": [
+            "Дори отличното резюме не заменя четенето на правни клаузи, медицински дози или финансови бележки. Винаги проверявайте дати, суми и изключения в изходния PDF. При огромни наръчници отделянето на нужната глава чрез [Извличане на PDF страници](/extract-pdf-pages) повишава точността.",
+            "За въпроси с цитиране на страници продължете в [Чат с PDF](/chat-with-pdf), а за учебни конспекти ползвайте [PDF към бележки](/pdf-to-notes).",
+            "Преди да обобщавате многоезични или сканирани файлове, проверете дали текстовият слой се чете чисто. За поверителни договори, бюджети и лични документи винаги използвайте локалния режим без качване, за да запазите пълен контрол върху информацията си."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Качва ли инструментът файла автоматично?",
+          "answer": "Не. Четенето е винаги локално; базовият NLP пази всичко на устройството, а облакът изисква съгласие."
+        },
+        {
+          "question": "Мога ли да експортирам в Word или Markdown?",
+          "answer": "Да. Изтеглете чисто в Markdown (.md), Word (.docx) или TXT."
+        },
+        {
+          "question": "Измисля ли локалният режим неверни факти?",
+          "answer": "Не. Той избира истински изречения директно от вашия документ."
+        }
+      ],
+      "conclusion": [
+        "Прозрачното обобщаване пести часове при пълен контрол върху документите. Отворете [ИИ обобщаване на PDF](/ai-pdf-summarizer) сега.",
+        "Преди да включите готовото резюме в доклад или презентация, задължително сверете ключовите числа, дати и термини директно с оригиналните страници на PDF файла."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "el",
+      "slug": "perilipsi-pdf-me-ai-topika-cloud",
+      "title": "Περίληψη PDF με AI: Δομημένες συνόψεις τοπικά ή στο cloud",
+      "shortTitle": "Σύνοψη PDF με AI",
+      "category": "Οδηγοί AI και OCR",
+      "tags": [
+        "Περίληψη PDF AI",
+        "Σύνοψη PDF",
+        "Τοπικό NLP",
+        "Βασικά σημεία"
+      ],
+      "seoTitle": "Περίληψη PDF με AI δωρεάν — Τοπικά και cloud",
+      "seoDescription": "Συνοψίστε μεγάλες αναφορές PDF με 100 % τοπικό NLP ή προαιρετικό cloud AI μόνο με συγκατάθεσή σας. Εξαγωγή σε Markdown, Word (.docx) ή TXT.",
+      "keywords": [
+        "περίληψη pdf με ai δωρεάν",
+        "σύνοψη pdf online",
+        "περίληψη μεγάλου pdf ιδιωτικά",
+        "εργαλείο περίληψης pdf"
+      ],
+      "featuredImageAlt": "Σύνοψη μεγάλων αναφορών PDF με τοπικό NLP ή προαιρετικό cloud AI κατόπιν συγκατάθεσης",
+      "visualGuideAlt": "Οδηγός σύγκρισης 100 % τοπικού NLP και προαιρετικής σύνθεσης cloud AI",
+      "visualGuideCaption": "Επιλέξτε τοπικό NLP χωρίς μεταφόρτωση για απόρρητα αρχεία ή cloud AI μόνο με ρητή άδεια.",
+      "excerpt": "Θέλετε τα βασικά σημεία μιας αναφοράς 50 σελίδων σε λεπτά; Μάθετε τη διαφορά τοπικού NLP και προαιρετικού cloud AI.",
+      "intro": [
+        "Η ανάγνωση εξήντα σελίδων μόνο για να δείτε αν σας αφορά κοστίζει ώρες. Μια σωστή περίληψη ξεχωρίζει γρήγορα θέματα, αριθμούς και συμπεράσματα.",
+        "Πολλές ιστοσελίδες ανεβάζουν κρυφά αρχεία ή επινοούν στοιχεία. Το [AI PDF Summarizer](/ai-pdf-summarizer) διαχωρίζει ξεκάθαρα το 100 % τοπικό NLP από το cloud AI με ρητή άδεια."
+      ],
+      "sections": [
+        {
+          "heading": "Τοπικό εξαγωγικό NLP έναντι προαιρετικού cloud AI",
+          "paragraphs": [
+            "Η επιλογή μηχανής ισορροπεί ιδιωτικότητα και ρέουσα εκτελεστική διατύπωση:"
+          ],
+          "bullets": [
+            "100 % τοπικό NLP (χωρίς μεταφόρτωση): επιλέγει αληθινές προτάσεις στον browser χωρίς επινοήσεις ή αποστολή.",
+            "Προαιρετικό cloud AI (ρητή συγκατάθεση): μόνο αν συμφωνήσετε στέλνεται κείμενο προσωρινά μέσω HTTPS χωρίς αποθήκευση.",
+            "Ευέλικτη εξαγωγή: Markdown (.md), Word (.docx) ή TXT.",
+            "Τρία επίπεδα βάθους: Σύντομο, Μεσαίο ή Λεπτομερές."
+          ],
+          "subsections": [
+            {
+              "heading": "Τι γίνεται με σαρωμένα PDF εικόνων;",
+              "paragraphs": [
+                "Χρειάζεται αναγνώσιμο κείμενο. Περάστε πρώτα τη σάρωση από το [OCR PDF](/ocr-pdf) ώστε να αποκτήσει επίπεδο κειμένου."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα για ασφαλή περίληψη αναφοράς PDF",
+          "paragraphs": [
+            "Μετατρέψτε μεγάλα έγγραφα σε καθαρές κουκκίδες σε τέσσερα βήματα:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το [AI PDF Summarizer](/ai-pdf-summarizer) και φορτώστε το PDF (διαβάζεται τοπικά).",
+            "Βήμα 2: Επιλέξτε σύντομο, μεσαίο ή λεπτομερές επίπεδο.",
+            "Βήμα 3: Τρέξτε τη τοπική μηχανή χωρίς αποστολή — ή επιλέξτε cloud μόνο για μη εμπιστευτικά αρχεία.",
+            "Βήμα 4: Ελέγξτε με το πρωτότυπο και εξάγετε σε Markdown, Word ή TXT."
+          ]
+        },
+        {
+          "heading": "Όρια, επαλήθευση και συμπληρωματικά εργαλεία",
+          "paragraphs": [
+            "Ακόμη και η καλύτερη σύνοψη δεν αντικαθιστά την ανάγνωση νομικών όρων, ιατρικών δοσολογιών ή οικονομικών σημειώσεων. Επαληθεύετε πάντα ημερομηνίες, ποσά και εξαιρέσεις στις αρχικές σελίδες. Σε τεράστια εγχειρίδια η απομόνωση κεφαλαίου με [Εξαγωγή σελίδων PDF](/extract-pdf-pages) βελτιώνει την ακρίβεια.",
+            "Για ερωτήσεις με παραπομπές σελίδων προχωρήστε στο [Συνομιλία με PDF](/chat-with-pdf), ενώ το [PDF σε Σημειώσεις](/pdf-to-notes) φτιάχνει διαγράμματα μελέτης και γλωσσάρια.",
+            "Πριν συνοψίσετε πολυγλωσσικά ή σαρωμένα αρχεία, βεβαιωθείτε ότι το επίπεδο κειμένου διαβάζεται καθαρά. Για εμπιστευτικά συμβόλαια, προϋπολογισμούς και προσωπικά έγγραφα διατηρείτε πάντα την τοπική λειτουργία χωρίς αποστολή ώστε να έχετε πλήρη έλεγχο του απορρήτου."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ανεβάζει αυτόματα το PDF μου;",
+          "answer": "Όχι. Η ανάλυση γίνεται πάντα τοπικά· το cloud απαιτεί ρητή συγκατάθεσή σας."
+        },
+        {
+          "question": "Μπορώ να εξάγω σε Word ή Markdown;",
+          "answer": "Ναι. Κατεβάστε σε Markdown (.md), Word (.docx) ή TXT."
+        },
+        {
+          "question": "Επινοεί το τοπικό μοντέλο στοιχεία;",
+          "answer": "Όχι. Διαλέγει αυθεντικές προτάσεις κατευθείαν από το έγγραφό σας."
+        }
+      ],
+      "conclusion": [
+        "Η διαφανής περίληψη εξοικονομεί ώρες κρατώντας τον έλεγχο των εγγράφων σας. Ανοίξτε το [AI PDF Summarizer](/ai-pdf-summarizer) τώρα.",
+        "Πριν ενσωματώσετε τη σύνοψη σε αναφορά ή παρουσίαση, ελέγχετε πάντα τα βασικά νούμερα, τις ημερομηνίες και τους κρίσιμους όρους απευθείας στις αρχικές σελίδες του PDF.",
+        "Αποθηκεύστε τόσο τη σύντομη όσο και την αναλυτική σύνοψη δίπλα στο αρχικό PDF ώστε να έχετε άμεση πρόσβαση στις κύριες αποφάσεις και στα πλήρη αποσπάσματα όποτε χρειαστεί."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "uk",
+      "slug": "styslyj-zmist-pdf-ai-lokalno-bezpechno",
+      "title": "Стислий зміст PDF з ШІ: структуровані резюме локально або у хмарі",
+      "shortTitle": "ШІ-резюме PDF",
+      "category": "Посібники з ШІ та OCR",
+      "tags": [
+        "Резюме PDF ШІ",
+        "Підсумок PDF",
+        "Локальний NLP",
+        "Головні тези"
+      ],
+      "seoTitle": "Резюме PDF із ШІ безкоштовно — локально і хмара",
+      "seoDescription": "Стискайте довгі звіти PDF через 100 % локальний NLP або хмарний ШІ лише за вашою згодою. Експорт у Markdown, Word (.docx) і TXT.",
+      "keywords": [
+        "стислий зміст pdf ші безкоштовно",
+        "резюме pdf онлайн",
+        "підсумок великого pdf приватно",
+        "сумаризатор pdf"
+      ],
+      "featuredImageAlt": "Створення резюме довгих звітів PDF за допомогою локального NLP або хмарного ШІ за згодою",
+      "visualGuideAlt": "Порівняння 100 % локального екстрактивного NLP та опціонального хмарного ШІ",
+      "visualGuideCaption": "Обирайте локальний NLP без вивантаження для секретних файлів або хмарний ШІ лише за явної згоди.",
+      "excerpt": "Потрібні головні висновки з 50-сторінкового звіту за лічені хвилини? Чесний вибір між локальним NLP і хмарним ШІ.",
+      "intro": [
+        "Читання шістдесяти сторінок лише заради розуміння суті забирає купу часу. Вдале резюме миттєво виокремлює теми, цифри та висновки.",
+        "Багато сервісів непомітно відправляють файли або вигадують факти. [ШІ-сумаризатор PDF](/ai-pdf-summarizer) чітко розрізняє 100 % локальний NLP та хмарний ШІ лише за вашою згодою."
+      ],
+      "sections": [
+        {
+          "heading": "Локальний екстрактивний NLP проти хмарного ШІ",
+          "paragraphs": [
+            "Розуміння активного рушія допомагає поєднати приватність і зручну подачу:"
+          ],
+          "bullets": [
+            "100 % локальний NLP (без вивантаження): добирає реальні ключові речення в браузері без вигадок і передачі даних.",
+            "Опціональний хмарний ШІ (явна згода): текст тимчасово йде через HTTPS лише після вашого вибору й не зберігається.",
+            "Гнучкий експорт: зберігайте у Markdown (.md), Word (.docx) або TXT.",
+            "Три рівні: Короткий, Середній або Детальний підсумок."
+          ],
+          "subsections": [
+            {
+              "heading": "Що робити зі сканованим PDF без тексту?",
+              "paragraphs": [
+                "Для резюме потрібен розпізнаний текст. Спочатку пропустіть скан через [OCR PDF](/ocr-pdf), щоб додати текстовий шар."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокове створення резюме PDF-звіту",
+          "paragraphs": [
+            "Перетворіть довгий документ на зрозумілі тези за чотири кроки:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [ШІ-сумаризатор PDF](/ai-pdf-summarizer) і завантажте файл (читається локально).",
+            "Крок 2: Оберіть коротку, середню або детальну глибину зі списком пунктів.",
+            "Крок 3: Запустіть локальний NLP без вивантаження або явно дозвольте хмару для відкритих даних.",
+            "Крок 4: Звірте тези з оригіналом та експортуйте в Markdown, Word чи TXT."
+          ]
+        },
+        {
+          "heading": "Чесні обмеження, перевірка та корисні зв’язки",
+          "paragraphs": [
+            "Навіть якісне резюме не замінює читання юридичних пунктів, дозувань ліків чи фінансових приміток. Завжди звіряйте дати, суми й винятки в оригінальному PDF. У великих довідниках попереднє виділення потрібного розділу через [Витягти сторінки PDF](/extract-pdf-pages) покращує точність.",
+            "Для точкових запитань із посиланнями на сторінки переходьте в [Чат з PDF](/chat-with-pdf), а навчальні конспекти створюйте в [PDF у нотатки](/pdf-to-notes).",
+            "Перед створенням резюме багатомовного або сканованого файлу перевірте чіткість текстового шару. Для конфіденційних договорів, бюджетів і особистих документів завжди залишайте активним локальний режим без вивантаження, аби повністю контролювати безпеку даних у межах свого браузера. Після експорту звірте ключові дати й суми з оригіналом."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи завантажує інструмент PDF автоматично?",
+          "answer": "Ні. Парсинг завжди локальний; базовий NLP залишає все на пристрої, а хмара вимагає згоди."
+        },
+        {
+          "question": "Чи можна експортувати у Word або Markdown?",
+          "answer": "Так. Завантажуйте в Markdown (.md), Word (.docx) чи TXT."
+        },
+        {
+          "question": "Чи вигадує локальний режим неіснуючі факти?",
+          "answer": "Ні. Він обирає справжні речення просто з вашого документа."
+        }
+      ],
+      "conclusion": [
+        "Прозоре резюмування заощаджує години за повного контролю над документами. Відкрийте [ШІ-сумаризатор PDF](/ai-pdf-summarizer) зараз.",
+        "Перш ніж додавати готовий підсумок до звіту чи презентації, обов’язково звірте важливі цифри, дати й точні формулювання з оригінальними сторінками PDF-документа.",
+        "Зберігайте короткий і детальний варіанти конспекту поруч з оригінальним PDF, щоб за потреби миттєво повертатися до ключових тез або повного контексту документа без повторного аналізу."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "ms",
+      "slug": "ringkas-pdf-dengan-ai-tempatan-awan",
+      "title": "Ringkas PDF dengan AI: Rumusan Tersusun Secara Tempatan atau Awan",
+      "shortTitle": "Peringkas PDF AI",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "Ringkas PDF AI",
+        "Rumusan PDF",
+        "NLP tempatan",
+        "Isi penting"
+      ],
+      "seoTitle": "Ringkas PDF AI Percuma — Mod Tempatan & Awan",
+      "seoDescription": "Ringkaskan laporan PDF panjang menggunakan NLP ekstraktif 100 peratus tempatan atau AI awan hanya dengan kebenaran anda. Eksport ke MD, DOCX atau TXT.",
+      "keywords": [
+        "ringkas pdf dengan ai percuma",
+        "peringkas pdf online",
+        "rumus pdf panjang peribadi",
+        "penjana ringkasan pdf"
+      ],
+      "featuredImageAlt": "Meringkaskan laporan PDF panjang melalui NLP ekstraktif tempatan atau AI awan dengan persetujuan",
+      "visualGuideAlt": "Panduan perbandingan NLP ekstraktif 100 peratus tempatan dan sintesis AI awan pilihan",
+      "visualGuideCaption": "Pilih NLP tanpa muat naik bagi fail sulit atau AI awan atas izin jelas dengan eksport MD, DOCX, TXT.",
+      "excerpt": "Perlukan isi utama daripada laporan 50 halaman dalam beberapa minit? Fahami beza NLP tempatan dan AI awan berizin.",
+      "intro": [
+        "Membaca enam puluh halaman semata-mata untuk menilai kesesuaian laporan memakan masa. Rumusan tepat menonjolkan tema, angka dan kesimpulan dengan pantas.",
+        "Banyak laman memuat naik fail secara senyap atau mereka-reka fakta. [Peringkas PDF AI](/ai-pdf-summarizer) memisahkan secara telus antara NLP 100 % tempatan dan AI awan apabila anda bersetuju."
+      ],
+      "sections": [
+        {
+          "heading": "NLP Ekstraktif Tempatan berbanding AI Awan Pilihan",
+          "paragraphs": [
+            "Mengetahui enjin yang aktif memudahkan keseimbangan antara privasi dan kelancaran bahasa:"
+          ],
+          "bullets": [
+            "NLP ekstraktif 100 % tempatan (tiada muat naik): memilih ayat asal terpenting dalam pelayar tanpa rekaan atau penghantaran data.",
+            "AI awan pilihan (izin jelas): teks dihantar sementara melalui HTTPS hanya apabila dipilih dan tidak disimpan.",
+            "Eksport serba guna: salin atau muat turun dalam Markdown (.md), Word (.docx) atau TXT.",
+            "Tiga tahap kedalaman: pilih rumusan Pendek, Sederhana atau Terperinci."
+          ],
+          "subsections": [
+            {
+              "heading": "Bagaimana Jika PDF Merupakan Imbasan Imej?",
+              "paragraphs": [
+                "Peringkas memerlukan teks boleh baca. Jalankan imbasan melalui [OCR PDF](/ocr-pdf) dahulu supaya lapisan teks tersedia."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Meringkaskan Laporan PDF Secara Selamat",
+          "paragraphs": [
+            "Tukar dokumen tebal menjadi poin kemas dalam empat langkah:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Peringkas PDF AI](/ai-pdf-summarizer) dan muatkan PDF (dibaca tempatan).",
+            "Langkah 2: Pilih tahap pendek, sederhana atau terperinci bersama poin utama.",
+            "Langkah 3: Jalankan mod tempatan tanpa muat naik atau benarkan awan bagi dokumen tidak sulit sahaja.",
+            "Langkah 4: Semak semula dengan asal lalu eksport ke Markdown, Word atau TXT."
+          ]
+        },
+        {
+          "heading": "Had Jujur, Pengesahan dan Alat Pelengkap",
+          "paragraphs": [
+            "Rumusan terbaik pun tidak menggantikan pembacaan klausa undang-undang, dos ubat atau nota kewangan asal. Sentiasa semak tarikh, amaun dan pengecualian pada halaman sumber. Bagi buku panduan besar, mengasingkan bab berkaitan melalui [Ekstrak Halaman PDF](/extract-pdf-pages) meningkatkan ketepatan.",
+            "Untuk soalan khusus berserta rujukan halaman teruskan ke [Sembang dengan PDF](/chat-with-pdf), atau guna [PDF ke Nota](/pdf-to-notes) bagi nota ulang kaji Cornell.",
+            "Sebelum meringkaskan dokumen pelbagai bahasa atau imbasan, pastikan lapisan teks terbaca kemas tanpa aksara rosak. Bagi kontrak sulit, bajet dalaman dan rekod peribadi, kekalkan mod tempatan tanpa muat naik agar maklumat sensitif sentiasa selamat pada peranti anda."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah alat memuat naik PDF secara automatik?",
+          "answer": "Tidak. Penghuraian sentiasa tempatan; NLP lalai kekal dalam peranti dan awan memerlukan kebenaran jelas."
+        },
+        {
+          "question": "Bolehkah dieksport ke Word atau Markdown?",
+          "answer": "Ya. Tersedia muat turun dalam Markdown (.md), Word (.docx) dan TXT."
+        },
+        {
+          "question": "Adakah mod tempatan mereka fakta baharu?",
+          "answer": "Tidak. Ia hanya memilih ayat sebenar daripada dokumen anda."
+        }
+      ],
+      "conclusion": [
+        "Rumusan telus menjimatkan masa membaca sambil mengekalkan kawalan dokumen. Buka [Peringkas PDF AI](/ai-pdf-summarizer) sekarang.",
+        "Sentiasa semak semula angka penting, tarikh dan petikan utama dengan halaman PDF asal sebelum berkongsi ringkasan itu dalam laporan rasmi atau pembentangan kerja."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "cs",
+      "slug": "shrnuti-pdf-s-ai-lokalne-soukrome",
+      "title": "Shrnutí PDF s AI: Strukturované souhrny lokálně nebo se souhlasem v cloudu",
+      "shortTitle": "AI shrnutí PDF",
+      "category": "Průvodce AI a OCR",
+      "tags": [
+        "Shrnutí PDF AI",
+        "Souhrn PDF",
+        "Lokální NLP",
+        "Hlavní body"
+      ],
+      "seoTitle": "Shrnutí PDF s AI zdarma — Lokálně i v cloudu",
+      "seoDescription": "Shrňte dlouhé zprávy PDF pomocí 100 % lokálního NLP nebo cloudového AI jen s vaším souhlasem. Export do Markdownu, Wordu (.docx) nebo TXT.",
+      "keywords": [
+        "shrnutí pdf s ai zdarma",
+        "souhrn pdf online",
+        "shrnout dlouhé pdf soukromě",
+        "generátor souhrnu pdf"
+      ],
+      "featuredImageAlt": "Shrnutí dlouhých PDF zpráv pomocí lokálního extraktivního NLP nebo volitelného cloudového AI",
+      "visualGuideAlt": "Srovnání 100 % lokálního extraktivního NLP a volitelné syntézy v cloudu se souhlasem",
+      "visualGuideCaption": "Zvolte lokální NLP bez nahrávání pro důvěrné spisy nebo cloudové AI jen po výslovném souhlasu.",
+      "excerpt": "Potřebujete hlavní body z 50stránkové zprávy během minut? Pochopte rozdíl mezi lokálním NLP a cloudovým AI.",
+      "intro": [
+        "Pročítat šedesát stran jen kvůli zjištění, zda je dokument relevantní, zabere půl dne. Dobré shrnutí rychle vybere témata, čísla a závěry.",
+        "Řada webů tiše odesílá soubory nebo si vymýšlí fakta. [AI shrnutí PDF](/ai-pdf-summarizer) jasně odděluje 100 % lokální NLP od cloudového AI spouštěného jen na váš pokyn."
+      ],
+      "sections": [
+        {
+          "heading": "Lokální extraktivní NLP oproti volitelnému cloudovému AI",
+          "paragraphs": [
+            "Přehled o aktivním režimu vyváží maximální soukromí a plynulou stylistiku:"
+          ],
+          "bullets": [
+            "100 % lokální NLP (bez nahrávání): vybírá skutečné nejdůležitější věty přímo v prohlížeči bez vymýšlení a přenosu dat.",
+            "Volitelné cloudové AI (výslovný souhlas): text se přenáší po HTTPS dočasně až po vašem výběru a neukládá se.",
+            "Snadný export: uložte jako Markdown (.md), Word (.docx) nebo TXT.",
+            "Tři hloubky: zvolte Krátké, Střední nebo Podrobné shrnutí."
+          ],
+          "subsections": [
+            {
+              "heading": "Co dělat u naskenovaného obrázkového PDF?",
+              "paragraphs": [
+                "Shrnutí vyžaduje čitelný text. Čisté skeny nejdříve projeďte nástrojem [OCR PDF](/ocr-pdf) pro vytvoření textové vrstvy."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak bezpečně shrnout zprávu PDF krok za krokem",
+          "paragraphs": [
+            "Proměňte rozsáhlý text v přehledné body ve čtyřech krocích:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [AI shrnutí PDF](/ai-pdf-summarizer) a načtěte PDF (zpracování je lokální).",
+            "Krok 2: Zvolte krátkou, střední nebo podrobnou hloubku s odrážkami.",
+            "Krok 3: Spusťte lokální mód bez odesílání — nebo výslovně schvalte cloud jen pro veřejná data.",
+            "Krok 4: Zkontrolujte závěry proti originálu a exportujte do Markdownu, Wordu či TXT."
+          ]
+        },
+        {
+          "heading": "Poctivé limity, kontrola a užitečné doplňky",
+          "paragraphs": [
+            "Ani skvělé shrnutí nenahradí přečtení právních ustanovení, dávkování léků nebo finančních poznámek. Vždy ověřujte data, částky a výjimky na zdrojových stránkách. U rozsáhlých příruček pomůže nejdříve oddělit kapitolu přes [Extrahovat stránky PDF](/extract-pdf-pages).",
+            "Pro cílené dotazy s citací stránek pak přejděte do [Chat s PDF](/chat-with-pdf), zatímco [PDF do poznámek](/pdf-to-notes) vytvoří přehledné studijní osnovy a slovníčky.",
+            "Před shrnutím vícejazyčného nebo naskenovaného dokumentu ověřte, že je textová vrstva čistě čitelná. U důvěrných smluv, rozpočtů a osobních záznamů vždy ponechte zapnutý lokální režim bez odesílání, abyste si udrželi plnou kontrolu nad soukromím přímo ve svém prohlížeči."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Nahrává nástroj mé PDF automaticky?",
+          "answer": "Ne. Čtení je vždy lokální; výchozí NLP nechává vše na zařízení a cloud vyžaduje výslovný souhlas."
+        },
+        {
+          "question": "Lze exportovat do Wordu nebo Markdownu?",
+          "answer": "Ano. Stáhněte čistý Markdown (.md), Word (.docx) nebo TXT."
+        },
+        {
+          "question": "Vymýšlí si lokální režim fakta mimo dokument?",
+          "answer": "Ne. Vybírá skutečné věty přímo z vašeho nahraného PDF."
+        }
+      ],
+      "conclusion": [
+        "Průhledné shrnování šetří hodiny při plné kontrole nad dokumenty. Otevřete [AI shrnutí PDF](/ai-pdf-summarizer) rovnou.",
+        "Než vložíte hotové shrnutí do zprávy nebo prezentace, vždy ověřte klíčová čísla, data a přesné formulace přímo na původních stránkách zdrojového dokumentu PDF."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-38",
+      "sourceSlug": "ai-pdf-summarizer-local-cloud-guide",
+      "locale": "ur",
+      "slug": "ai-pdf-summarizer-local-aur-cloud-urdu",
+      "title": "AI PDF سمرائزر: لوکل پرائیویٹ اور اجازت پر مبنی کلاؤڈ خلاصہ",
+      "shortTitle": "AI PDF سمرائزر گائیڈ",
+      "category": "AI اور OCR گائیڈز",
+      "tags": [
+        "AI PDF سمرائزر",
+        "PDF خلاصہ",
+        "لوکل NLP",
+        "اہم نکات"
+      ],
+      "seoTitle": "مفت AI PDF سمرائزر — لوکل اور کلاؤڈ خلاصہ",
+      "seoDescription": "لمبی PDF رپورٹس کا 100 فیصد لوکل NLP یا صرف آپ کی اجازت پر کلاؤڈ AI سے خلاصہ بنائیں اور Markdown، Word (.docx) یا TXT میں محفوظ کریں۔",
+      "keywords": [
+        "pdf summary kaise banayen",
+        "ai pdf summarizer urdu",
+        "summarize pdf private free",
+        "lamba pdf khulasa"
+      ],
+      "featuredImageAlt": "لوکل NLP یا اجازت پر مبنی کلاؤڈ AI سے لمبی PDF رپورٹ کا خلاصہ بنانے کا منظر",
+      "visualGuideAlt": "100 فیصد لوکل NLP اور اختیاری کلاؤڈ AI کا شفاف موازنہ",
+      "visualGuideCaption": "خفیہ فائلوں کے لیے لوکل NLP اور غیر خفیہ کے لیے اجازت پر مبنی کلاؤڈ AI چن کر MD یا DOCX حاصل کریں۔",
+      "excerpt": "پچاس صفحات کی رپورٹ کا نچوڑ چند منٹوں میں چاہیے؟ لوکل NLP اور اجازت پر مبنی کلاؤڈ خلاصے کا واضح فرق سمجھیں۔",
+      "intro": [
+        "صرف یہ دیکھنے کے لیے کہ ساٹھ صفحات کی رپورٹ کام کی ہے یا نہیں پورا پڑھنا وقت لیتا ہے۔ اچھا خلاصہ اہم نکات اور اعداد فوراً دکھا دیتا ہے۔ (PDF ka khulasa kaise banayen.)",
+        "[AI PDF سمرائزر](/ai-pdf-summarizer) صاف طور پر 100 فیصد لوکل NLP اور آپ کی واضح اجازت پر چلنے والے کلاؤڈ AI میں فرق رکھتا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "لوکل ایکسٹریکٹیو NLP بمقابلہ اختیاری کلاؤڈ AI",
+          "paragraphs": [
+            "درست موڈ منتخب کرنے سے پرائیویسی اور روانی کا بہترین توازن ملتا ہے:"
+          ],
+          "bullets": [
+            "100 فیصد لوکل NLP (بغیر اپ لوڈ): براؤزر میں اصل دستاویز کے اہم جملے نکالتا ہے — کوئی فرضی دعویٰ نہیں۔",
+            "اختیاری کلاؤڈ AI (واضح اجازت): صرف آپ کے انتخاب پر متن HTTPS سے عارضی پراسیس ہو کر محفوظ نہیں ہوتا۔",
+            "آسان ایکسپورٹ: Markdown (.md)، Word (.docx) یا TXT میں محفوظ کریں۔",
+            "تین درجے: مختصر، درمیانہ یا تفصیلی خلاصہ۔"
+          ],
+          "subsections": [
+            {
+              "heading": "اگر PDF صرف اسکین تصویر ہو تو کیا کریں؟",
+              "paragraphs": [
+                "خلاصے کے لیے پڑھے جانے والا متن درکار ہے۔ پہلے اسکین فائل کو [OCR PDF](/ocr-pdf) سے گزاریں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF رپورٹ کا محفوظ خلاصہ بنانے کے مراحل",
+          "paragraphs": [
+            "چار آسان مراحل میں لمبی دستاویز کو اہم نکات میں بدلیں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [AI PDF سمرائزر](/ai-pdf-summarizer) کھولیں اور PDF لوڈ کریں (پارسنگ لوکل ہوتی ہے)۔",
+            "مرحلہ 2: مختصر، درمیانہ یا تفصیلی خلاصہ منتخب کریں۔",
+            "مرحلہ 3: لوکل موڈ چلائیں یا صرف غیر خفیہ فائل کے لیے کلاؤڈ کی اجازت دیں۔",
+            "مرحلہ 4: اصل PDF سے ملا کر Markdown، Word یا TXT میں ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "حقیقت پسندانہ حدود اور مددگار ٹولز",
+          "paragraphs": [
+            "اہم قانونی شقوں، تاریخوں اور مالی اعداد کو ہمیشہ اصل صفحے پر چیک کریں۔ لمبی کتابوں میں پہلے [Extract PDF Pages](/extract-pdf-pages) سے باب الگ کریں، مخصوص سوال کے لیے [Chat With PDF](/chat-with-pdf) اور اسٹڈی نوٹس کے لیے [PDF to Notes](/pdf-to-notes) استعمال کریں۔",
+            "خفیہ معاہدوں اور ذاتی رپورٹس کے لیے ہمیشہ لوکل موڈ آن رکھیں تاکہ ڈیٹا ڈیوائس سے باہر نہ جائے اور آخر میں تاریخیں و اعداد اصل فائل سے لازمی چیک کریں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا سمرائزر میری PDF خود بخود اپ لوڈ کرتا ہے؟",
+          "answer": "نہیں، پارسنگ ہمیشہ لوکل ہے اور کلاؤڈ موڈ کے لیے آپ کی واضح اجازت ضروری ہے۔"
+        },
+        {
+          "question": "کیا Word یا Markdown میں ایکسپورٹ ملتا ہے؟",
+          "answer": "جی ہاں، .md، .docx اور .txt تینوں فارمیٹس دستیاب ہیں۔"
+        },
+        {
+          "question": "کیا لوکل موڈ خود سے باتیں بناتا ہے؟",
+          "answer": "نہیں، یہ آپ کی اصل دستاویز سے ہی اہم جملے نکالتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "شفاف خلاصہ وقت بچاتا ہے اور دستاویز کو آپ کے اختیار میں رکھتا ہے۔ ابھی [AI PDF سمرائزر](/ai-pdf-summarizer) کھولیں۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}

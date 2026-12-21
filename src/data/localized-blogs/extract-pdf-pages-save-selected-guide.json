@@ -1,0 +1,2244 @@
+{
+  "sourceId": "art-27",
+  "sourceSlug": "extract-pdf-pages-save-selected-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "es",
+      "slug": "extraer-paginas-pdf-guardar-seleccionadas-gratis",
+      "title": "Extraer páginas PDF: Guarda solo las páginas que necesitas sin pérdida",
+      "shortTitle": "Extraer páginas PDF",
+      "category": "Guías de organización",
+      "tags": [
+        "Extraer páginas PDF",
+        "Guardar páginas",
+        "Rango PDF",
+        "Sin pérdida"
+      ],
+      "seoTitle": "Extraer páginas PDF gratis — Guarda solo las exactas",
+      "seoDescription": "Selecciona páginas concretas de un PDF con miniaturas visuales o rangos como 2, 4-7 y expórtalas en un archivo limpio o PDFs individuales sin pérdida.",
+      "keywords": [
+        "extraer páginas de PDF",
+        "guardar páginas seleccionadas PDF",
+        "sacar hojas PDF gratis",
+        "rango páginas PDF"
+      ],
+      "featuredImageAlt": "Selector visual de miniaturas extrayendo rangos de páginas 2 y 4-7 de un PDF",
+      "visualGuideAlt": "Guía visual de Extraer páginas PDF con ejemplos de rangos",
+      "visualGuideCaption": "Copia páginas exactas sin pérdida en lugar de usar Imprimir como PDF y evita márgenes añadidos.",
+      "excerpt": "Saca solo la página de firmas o un rango 4-7 de un PDF largo sin perder nitidez ni subir el archivo.",
+      "intro": [
+        "Muchas veces no necesitas dividir un contrato entero de 80 páginas, sino extraer únicamente la hoja firmada, una factura puntual o las páginas 4 a 7 para enviarlas por correo.",
+        "Usar Imprimir como PDF añade márgenes y suele perder enlaces. Con [Extraer páginas PDF](/extract-pdf-pages) copias las páginas originales exactas dentro de tu navegador sin pérdida."
+      ],
+      "sections": [
+        {
+          "heading": "Extraer frente a Dividir o Eliminar páginas",
+          "paragraphs": [
+            "Usa Extraer cuando deseas conservar un subconjunto pequeño (por ejemplo, 3 de 50 hojas) dejando intacto el archivo original. Usa [Dividir PDF](/blog/how-to-split-pdf-pages) para partir todo el documento en bloques iguales o [Eliminar páginas](/delete-pdf-pages) si solo quieres quitar dos hojas sobrantes."
+          ],
+          "bullets": [
+            "Selección visual con miniaturas o rangos personalizados como 1, 5, 9-12.",
+            "Exporta un único PDF combinado o archivos individuales separados.",
+            "Conserva fuentes vectoriales, nitidez original y privacidad local."
+          ],
+          "subsections": [
+            {
+              "heading": "Número impreso frente al índice real del PDF",
+              "paragraphs": [
+                "Las portadas y prólogos desplazan la numeración real: la página impresa 12 puede ocupar el índice 16 del PDF. Guía tu selección por las miniaturas visuales para no extraer un anexo equivocado."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso para extraer páginas exactas",
+          "paragraphs": [
+            "Abre [Extraer páginas PDF](/extract-pdf-pages) en cualquier navegador moderno:"
+          ],
+          "bullets": [
+            "Paso 1: Carga tu archivo PDF localmente en memoria.",
+            "Paso 2: Haz clic en las miniaturas que quieras conservar o escribe un rango como 2, 4-7.",
+            "Paso 3: Elige unir la selección en un PDF o exportar cada hoja por separado.",
+            "Paso 4: Descarga tu nuevo archivo sin marcas de agua."
+          ]
+        },
+        {
+          "heading": "Casos prácticos y errores frecuentes",
+          "paragraphs": [
+            "Los equipos legales comparten solo la página firmada para reducir exposición de datos. Los estudiantes reúnen temas concretos antes de usar [Resaltar PDF](/highlight-pdf) o [PDF a Notas](/pdf-to-notes). Separa números individuales con comas y tramos con un guion sin exceder el total de páginas. Si el PDF tiene contraseña autorizada, pásalo primero por [Desbloquear PDF](/unlock-pdf) y luego extrae con normalidad. Revisa siempre la primera y última página extraída antes de enviar el archivo por correo."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Extraer páginas reduce la calidad del texto?",
+          "answer": "No. Se copian los flujos originales del PDF sin rasterizar fuentes ni imágenes."
+        },
+        {
+          "question": "¿Puedo sacar páginas no consecutivas como 2, 5 y 10-12?",
+          "answer": "Sí. Escribe el rango o pulsa las miniaturas y expórtalas juntas en un PDF limpio."
+        },
+        {
+          "question": "¿Se modifica mi archivo PDF original?",
+          "answer": "Nunca. El original permanece intacto en tu dispositivo y descargas una copia nueva."
+        }
+      ],
+      "conclusion": [
+        "Extrae únicamente las páginas esenciales sin pérdida de calidad ni riesgos de privacidad. Abre [Extraer páginas PDF](/extract-pdf-pages) ahora en tu navegador."
+      ],
+      "readTime": "4 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "fr",
+      "slug": "extraire-pages-pdf-enregistrer-selection-gratuit",
+      "title": "Extraire des pages PDF : Gardez uniquement les pages voulues sans perte",
+      "shortTitle": "Extraire pages PDF",
+      "category": "Guides d'organisation",
+      "tags": [
+        "Extraire pages PDF",
+        "Garder pages",
+        "Plage PDF",
+        "Sans perte"
+      ],
+      "seoTitle": "Extraire pages PDF gratuit — Sélection exacte rapide",
+      "seoDescription": "Sélectionnez des pages précises via vignettes visuelles ou plages comme 2, 4-7 et exportez un PDF propre ou des fichiers séparés sans perte de qualité.",
+      "keywords": [
+        "extraire pages PDF",
+        "enregistrer pages sélectionnées PDF",
+        "sortir pages PDF gratuit",
+        "plage pages PDF"
+      ],
+      "featuredImageAlt": "Sélecteur visuel extrayant les pages 2 et 4-7 d'un document PDF",
+      "visualGuideAlt": "Guide visuel Extraire pages PDF avec syntaxe de plages",
+      "visualGuideCaption": "Copiez les pages d'origine sans perte plutôt que d'utiliser Imprimer en PDF.",
+      "excerpt": "Extrayez uniquement la page signée ou les pages 4 à 7 d'un long PDF sans perte de netteté ni téléversement.",
+      "intro": [
+        "Il est souvent inutile de découper un contrat entier de 80 pages quand vous avez seulement besoin de la page signée, d'une facture précise ou des pages 4 à 7.",
+        "Imprimer en PDF ajoute des marges et supprime souvent les liens. Avec [Extraire les pages PDF](/extract-pdf-pages), vous copiez les vraies pages originales dans votre navigateur sans perte."
+      ],
+      "sections": [
+        {
+          "heading": "Extraire, diviser ou supprimer des pages",
+          "paragraphs": [
+            "Choisissez Extraire pour isoler quelques pages (par exemple 3 sur 50) sans toucher au fichier source. Préférez [Diviser PDF](/blog/how-to-split-pdf-pages) pour fractionner tout le dossier ou [Supprimer pages PDF](/delete-pdf-pages) pour retirer juste deux feuilles inutiles."
+          ],
+          "bullets": [
+            "Vignettes cliquables ou plages personnalisées comme 1, 5, 9-12.",
+            "Export en un seul PDF ou en fichiers individuels séparés.",
+            "Polices vectorielles, netteté et confidentialité locale préservées."
+          ],
+          "subsections": [
+            {
+              "heading": "Numéro imprimé et position réelle du PDF",
+              "paragraphs": [
+                "Les couvertures et sommaires décalent la numérotation : la page imprimée 12 peut être à l'index 16. Fiez-vous aux vignettes visuelles pour éviter de sélectionner la mauvaise annexe."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour extraire des pages précises",
+          "paragraphs": [
+            "Ouvrez [Extraire les pages PDF](/extract-pdf-pages) depuis votre navigateur :"
+          ],
+          "bullets": [
+            "Étape 1 : Chargez votre PDF localement en mémoire.",
+            "Étape 2 : Cliquez sur les vignettes souhaitées ou saisissez 2, 4-7.",
+            "Étape 3 : Choisissez un PDF combiné ou des fichiers séparés.",
+            "Étape 4 : Téléchargez votre nouveau fichier sans filigrane."
+          ]
+        },
+        {
+          "heading": "Exemples concrets et dépannage rapide",
+          "paragraphs": [
+            "Les équipes juridiques ne partagent que la page signée pour limiter la diffusion de données sensibles. Les étudiants isolent un chapitre avant d'utiliser [Surligner PDF](/highlight-pdf) ou [PDF en Notes](/pdf-to-notes). Séparez les pages avec des virgules et les intervalles avec un tiret. Un PDF protégé doit d'abord passer par [Déverrouiller PDF](/unlock-pdf) avec votre mot de passe autorisé. Vérifiez toujours la première et la dernière page extraite avant l'envoi par e-mail.",
+            "Renommez ensuite le fichier extrait de manière explicite (par exemple `Contrat_Signature.pdf`) afin d'éviter d'envoyer par erreur l'intégralité du dossier confidentiel en pièce jointe lors d'une réponse rapide."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "L'extraction réduit-elle la qualité du PDF ?",
+          "answer": "Non. Les flux d'origine sont copiés sans perte sans pixelliser polices ni images."
+        },
+        {
+          "question": "Puis-je extraire les pages 2, 5 et 10-12 ensemble ?",
+          "answer": "Oui. Saisissez la plage ou cliquez sur les vignettes pour les réunir dans un seul PDF."
+        },
+        {
+          "question": "Mon fichier d'origine est-il modifié ?",
+          "answer": "Jamais. La source reste intacte sur votre appareil et une nouvelle copie est créée."
+        }
+      ],
+      "conclusion": [
+        "Isolez uniquement les pages utiles en gardant la qualité d'origine et la confidentialité locale. Ouvrez [Extraire les pages PDF](/extract-pdf-pages) maintenant."
+      ],
+      "readTime": "4 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "de",
+      "slug": "pdf-seiten-extrahieren-auswaehlen-kostenlos",
+      "title": "PDF-Seiten extrahieren: Nur benötigte Seiten verlustfrei speichern",
+      "shortTitle": "PDF-Seiten extrahieren",
+      "category": "Organisationsanleitungen",
+      "tags": [
+        "PDF-Seiten extrahieren",
+        "Seiten speichern",
+        "Seitenbereich",
+        "Verlustfrei"
+      ],
+      "seoTitle": "PDF-Seiten extrahieren kostenlos — Exakte Auswahl",
+      "seoDescription": "Wählen Sie gezielte PDF-Seiten per Vorschaubild oder Bereich wie 2, 4-7 und speichern Sie diese verlustfrei als eine Datei oder Einzel-PDFs im Browser.",
+      "keywords": [
+        "PDF Seiten extrahieren",
+        "einzelne Seiten aus PDF speichern",
+        "PDF Seitenbereich extrahieren",
+        "PDF Seiten rauskopieren"
+      ],
+      "featuredImageAlt": "Visuelle Miniaturauswahl beim Extrahieren der Seiten 2 und 4-7 aus einem PDF",
+      "visualGuideAlt": "Visuelle Anleitung PDF-Seiten extrahieren mit Bereichssyntax",
+      "visualGuideCaption": "Kopiert Original-Seiten verlustfrei statt über Als PDF drucken mit unerwünschten Rändern.",
+      "excerpt": "Holen Sie genau die Unterschriftenseite oder Seiten 4-7 verlustfrei aus großen PDFs direkt im Browser.",
+      "intro": [
+        "Oft müssen Sie keinen 80-seitigen Vertrag komplett zerschneiden, sondern lediglich die unterschriebene Seite, eine einzelne Rechnung oder die Seiten 4 bis 7 versenden.",
+        "Der Umweg über Als PDF drucken erzeugt oft weiße Ränder und zerstört Links. Mit [PDF-Seiten extrahieren](/extract-pdf-pages) kopieren Sie exakt die Originalseiten verlustfrei lokal im Browser."
+      ],
+      "sections": [
+        {
+          "heading": "Extrahieren vs. Teilen vs. Seiten löschen",
+          "paragraphs": [
+            "Nutzen Sie Extrahieren, wenn Sie eine kleine Auswahl (etwa 3 von 50 Seiten) behalten möchten. Für komplettes Zerlegen eignet sich [PDF teilen](/blog/how-to-split-pdf-pages), zum Entfernen weniger Blätter [PDF-Seiten löschen](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Klickbare Vorschaubilder oder Bereiche wie 1, 5, 9-12.",
+            "Export als kombiniertes PDF oder einzelne Seitendateien.",
+            "Vektorschriften, Originalauflösung und Datenschutz bleiben erhalten."
+          ],
+          "subsections": [
+            {
+              "heading": "Gedruckte Seitenzahl vs. echte PDF-Position",
+              "paragraphs": [
+                "Deckblätter und Inhaltsverzeichnisse verschieben die Zählung: Gedruckt Seite 12 liegt im PDF oft an Position 16. Nutzen Sie die Vorschaubilder, damit keine falsche Anlage exportiert wird."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: Gezielte PDF-Seiten speichern",
+          "paragraphs": [
+            "Öffnen Sie [PDF-Seiten extrahieren](/extract-pdf-pages) im Browser:"
+          ],
+          "bullets": [
+            "Schritt 1: Laden Sie Ihre PDF-Datei lokal in den Arbeitsspeicher.",
+            "Schritt 2: Klicken Sie benötigte Miniaturen an oder tippen Sie 2, 4-7 ein.",
+            "Schritt 3: Wählen Sie eine gemeinsame PDF-Datei oder Einzelseiten.",
+            "Schritt 4: Laden Sie das Ergebnis ohne Wasserzeichen herunter."
+          ]
+        },
+        {
+          "heading": "Praxisbeispiele und schnelle Fehlerhilfe",
+          "paragraphs": [
+            "Personal- und Rechtsabteilungen senden nur die benötigte Unterschriftenseite, um unnötige Datenweitergabe zu vermeiden. Studierende lösen einzelne Kapitel heraus und nutzen danach [PDF markieren](/highlight-pdf) oder [PDF zu Notizen](/pdf-to-notes). Trennen Sie Einzelseiten per Komma und Bereiche per Bindestrich. Geschützte Dokumente müssen zuvor mit Ihrem Passwort in [PDF entsperren](/unlock-pdf) geöffnet werden. Prüfen Sie vor dem Versand kurz die erste und letzte extrahierte Seite sowie den Dateinamen.",
+            "Benennen Sie die neue Datei anschließend eindeutig um (zum Beispiel `Vertrag_Unterschrift.pdf`), damit Sie in einer eiligen E-Mail niemals versehentlich das vollständige vertrauliche Originaldokument anhängen. Prüfen Sie bei dieser Gelegenheit auch kurz Dateigröße, Seitenanzahl und Lesbarkeit auf dem Smartphone. Wenn Sie Auszüge aus mehreren verschiedenen Quellen bündeln möchten, kombinieren Sie die extrahierten Dateien direkt danach mit PDF zusammenfügen lokal in Ihrem Browser."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Verliert die Extraktion Text- oder Bildschärfe?",
+          "answer": "Nein. Originalseiten werden verlustfrei kopiert, ohne Schriften oder Grafiken neu zu rastern."
+        },
+        {
+          "question": "Kann ich nicht aufeinanderfolgende Seiten wie 2, 5 und 10-12 ziehen?",
+          "answer": "Ja. Geben Sie den Bereich an oder klicken Sie die Miniaturen für ein einziges Ziel-PDF an."
+        },
+        {
+          "question": "Bleibt meine Originaldatei unverändert?",
+          "answer": "Immer. Es wird eine neue Datei erzeugt, während Ihr Original unberührt auf dem Gerät liegt."
+        }
+      ],
+      "conclusion": [
+        "Speichern Sie gezielt genau die wichtigen Seiten ohne Qualitätsverlust oder Upload. Starten Sie jetzt [PDF-Seiten extrahieren](/extract-pdf-pages)."
+      ],
+      "readTime": "4 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "it",
+      "slug": "estrarre-pagine-pdf-salvare-selezionate-gratis",
+      "title": "Estrai pagine PDF: Salva solo le pagine necessarie senza perdita",
+      "shortTitle": "Estrai pagine PDF",
+      "category": "Guide di organizzazione",
+      "tags": [
+        "Estrai pagine PDF",
+        "Salva pagine",
+        "Intervallo PDF",
+        "Senza perdita"
+      ],
+      "seoTitle": "Estrai pagine PDF gratis — Selezione esatta veloce",
+      "seoDescription": "Seleziona pagine specifiche del PDF con miniature visive o intervalli come 2, 4-7 ed esportale come file unico o PDF singoli senza perdita.",
+      "keywords": [
+        "estrarre pagine PDF",
+        "salvare pagine selezionate PDF",
+        "prendere pagine da PDF gratis",
+        "intervallo pagine PDF"
+      ],
+      "featuredImageAlt": "Selettore visivo di miniature per estrarre le pagine 2 e 4-7 da un PDF",
+      "visualGuideAlt": "Guida visiva Estrai pagine PDF con esempi di intervallo",
+      "visualGuideCaption": "Copia pagine originali senza perdita evitando i bordi indesiderati di Stampa su PDF.",
+      "excerpt": "Preleva solo la pagina firmata o le pagine 4-7 da un PDF lungo senza perdere nitidezza né caricare file online.",
+      "intro": [
+        "Spesso non occorre tagliare un contratto di 80 pagine, ma solo recuperare la pagina firmata, una fattura specifica o le pagine 4-7 da inviare via email.",
+        "Usare Stampa su PDF aggiunge margini e perde collegamenti. Con [Estrai pagine PDF](/extract-pdf-pages) copi le pagine esatte originali localmente nel browser senza perdita."
+      ],
+      "sections": [
+        {
+          "heading": "Estrai, Dividi o Elimina pagine: quale scegliere",
+          "paragraphs": [
+            "Usa Estrai quando vuoi tenere solo poche pagine (per esempio 3 su 50) lasciando intatto l'originale. Usa [Dividi PDF](/blog/how-to-split-pdf-pages) per separare l'intero documento o [Elimina pagine PDF](/delete-pdf-pages) per togliere solo due fogli."
+          ],
+          "bullets": [
+            "Miniature cliccabili o intervalli personalizzati come 1, 5, 9-12.",
+            "Esporta un unico PDF combinato o file individuali separati.",
+            "Mantiene font vettoriali, qualità originale e privacy locale."
+          ],
+          "subsections": [
+            {
+              "heading": "Numero stampato rispetto alla posizione reale nel PDF",
+              "paragraphs": [
+                "Copertine e indici spostano la numerazione: la pagina stampata 12 può trovarsi all'indice 16. Controlla sempre le miniature visive per evitare di estrarre il capitolo sbagliato."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come estrarre pagine precise passo dopo passo",
+          "paragraphs": [
+            "Apri [Estrai pagine PDF](/extract-pdf-pages) dal tuo browser:"
+          ],
+          "bullets": [
+            "Passaggio 1: Carica il PDF localmente in memoria.",
+            "Passaggio 2: Clicca sulle miniature volute o digita 2, 4-7.",
+            "Passaggio 3: Scegli un PDF unico o pagine singole separate.",
+            "Passaggio 4: Scarica il nuovo file senza filigrana."
+          ]
+        },
+        {
+          "heading": "Casi d'uso e risoluzione errori comuni",
+          "paragraphs": [
+            "Gli uffici legali inoltrano solo il foglio firmato evitando di esporre clausole riservate. Gli studenti isolano un capitolo prima di usare [Evidenzia PDF](/highlight-pdf) o [PDF in Note](/pdf-to-notes). Separa pagine singole con virgole e intervalli con un trattino. I PDF protetti richiedono prima [Sblocca PDF](/unlock-pdf) con la password autorizzata. Controlla sempre prima e ultima pagina estratta e rinomina chiaramente il file prima dell'invio.",
+            "Rinomina subito il file estratto in modo chiaro (ad esempio `Contratto_Firma.pdf`) così da non allegare mai per sbaglio l'intero documento riservato in una risposta rapida via email. Verifica anche il numero totale di pagine e la leggibilità sul telefono prima dell'invio. Se devi unire estratti provenienti da più PDF diversi, combinali subito dopo con Unisci PDF direttamente nella memoria locale del tuo browser."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Estrarre pagine peggiora la qualità del PDF?",
+          "answer": "No. I flussi originali del PDF vengono copiati senza perdita né rasterizzazione."
+        },
+        {
+          "question": "Posso estrarre pagine non consecutive come 2, 5 e 10-12?",
+          "answer": "Sì. Inserisci l'intervallo o seleziona le miniature per esportarle insieme in un unico PDF."
+        },
+        {
+          "question": "Il file PDF originale viene modificato?",
+          "answer": "Mai. Il file di partenza resta intatto e scarichi una nuova copia pulita."
+        }
+      ],
+      "conclusion": [
+        "Preleva esattamente le pagine utili mantenendo nitidezza originale e massima riservatezza. Apri [Estrai pagine PDF](/extract-pdf-pages) adesso."
+      ],
+      "readTime": "4 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "pt",
+      "slug": "extrair-paginas-pdf-salvar-selecionadas-gratis",
+      "title": "Extrair páginas PDF: Salve só as páginas necessárias sem perda",
+      "shortTitle": "Extrair páginas PDF",
+      "category": "Guias de organização",
+      "tags": [
+        "Extrair páginas PDF",
+        "Salvar páginas",
+        "Intervalo PDF",
+        "Sem perda"
+      ],
+      "seoTitle": "Extrair páginas PDF grátis — Seleção exata rápida",
+      "seoDescription": "Selecione páginas exatas do PDF com miniaturas visuais ou intervalos como 2, 4-7 e exporte em um único arquivo ou PDFs individuais sem perda.",
+      "keywords": [
+        "extrair páginas PDF",
+        "salvar páginas selecionadas PDF",
+        "tirar páginas PDF grátis",
+        "intervalo páginas PDF"
+      ],
+      "featuredImageAlt": "Seletor visual de miniaturas extraindo as páginas 2 e 4-7 de um PDF",
+      "visualGuideAlt": "Guia visual Extrair páginas PDF com exemplos de intervalo",
+      "visualGuideCaption": "Copie páginas originais sem perda em vez de usar Imprimir como PDF com margens extras.",
+      "excerpt": "Retire apenas a folha assinada ou as páginas 4-7 de um PDF grande sem perder nitidez nem enviar arquivos online.",
+      "intro": [
+        "Muitas vezes você não quer dividir um contrato de 80 páginas inteiro, mas apenas retirar a folha de assinatura, uma fatura ou as páginas 4 a 7 para encaminhar por e-mail.",
+        "Usar Imprimir como PDF cria margens e costuma apagar links. Com [Extrair páginas PDF](/extract-pdf-pages) você copia exatamente as páginas originais localmente no navegador sem perda."
+      ],
+      "sections": [
+        {
+          "heading": "Extrair vs. Dividir vs. Excluir páginas",
+          "paragraphs": [
+            "Use Extrair quando quiser manter um grupo pequeno (por exemplo, 3 de 50 folhas) sem tocar no original. Prefira [Dividir PDF](/blog/how-to-split-pdf-pages) para quebrar todo o documento ou [Excluir páginas PDF](/delete-pdf-pages) para descartar apenas duas folhas."
+          ],
+          "bullets": [
+            "Miniaturas clicáveis ou intervalos como 1, 5, 9-12.",
+            "Exporta um PDF combinado ou arquivos separados por página.",
+            "Mantém fontes vetoriais, nitidez original e privacidade local."
+          ],
+          "subsections": [
+            {
+              "heading": "Número impresso versus índice real no PDF",
+              "paragraphs": [
+                "Capas e sumários deslocam a contagem: a página impressa 12 pode estar no índice 16 do arquivo. Confie nas miniaturas visuais para não extrair um anexo errado."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: extrair páginas específicas",
+          "paragraphs": [
+            "Abra [Extrair páginas PDF](/extract-pdf-pages) no seu navegador:"
+          ],
+          "bullets": [
+            "Passo 1: Carregue seu arquivo PDF localmente na memória.",
+            "Passo 2: Clique nas miniaturas desejadas ou digite 2, 4-7.",
+            "Passo 3: Escolha unir em um PDF ou gerar arquivos individuais.",
+            "Passo 4: Baixe o novo documento sem marca d'água."
+          ]
+        },
+        {
+          "heading": "Casos práticos e soluções rápidas",
+          "paragraphs": [
+            "Equipes jurídicas enviam apenas a folha assinada reduzindo a exposição de cláusulas sensíveis. Estudantes isolam capítulos antes de abrir [Destacar PDF](/highlight-pdf) ou [PDF para Notas](/pdf-to-notes). Separe páginas soltas com vírgulas e sequências com hífen. PDFs com senha devem passar antes por [Desbloquear PDF](/unlock-pdf) com sua senha autorizada. Confira sempre a primeira e última página extraída e renomeie claramente antes de enviar.",
+            "Renomeie imediatamente o arquivo extraído com um nome claro (como `Contrato_Assinatura.pdf`) para nunca anexar sem querer o pacote confidencial completo em um e-mail apressado. Confira também a contagem de páginas e a nitidez na tela do celular antes de enviar. Caso precise juntar trechos tirados de vários documentos diferentes, combine-os logo em seguida com Juntar PDF diretamente na memória local do navegador."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Extrair páginas diminui a qualidade do texto?",
+          "answer": "Não. Os fluxos originais do PDF são copiados sem perda nem conversão para imagem."
+        },
+        {
+          "question": "Posso extrair páginas alternadas como 2, 5 e 10-12?",
+          "answer": "Sim. Digite o intervalo ou clique nas miniaturas para exportar todas juntas em um PDF."
+        },
+        {
+          "question": "O arquivo original é alterado ou apagado?",
+          "answer": "Nunca. Seu arquivo original continua intacto no dispositivo."
+        }
+      ],
+      "conclusion": [
+        "Separe exatamente as páginas essenciais sem perda de qualidade nem uploads. Abra agora [Extrair páginas PDF](/extract-pdf-pages)."
+      ],
+      "readTime": "4 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "nl",
+      "slug": "pdf-paginas-extraheren-selectie-opslaan-gratis",
+      "title": "PDF-pagina's extraheren: Bewaar exact de pagina's die je nodig hebt",
+      "shortTitle": "PDF-pagina's extraheren",
+      "category": "Organisatiegidsen",
+      "tags": [
+        "PDF-pagina's extraheren",
+        "Pagina's opslaan",
+        "Paginabereik",
+        "Verliesvrij"
+      ],
+      "seoTitle": "PDF-pagina's extraheren gratis — Exacte selectie",
+      "seoDescription": "Kies specifieke PDF-pagina's via miniaturen of bereiken zoals 2, 4-7 en exporteer ze verliesvrij als één bestand of losse PDF's lokaal in je browser.",
+      "keywords": [
+        "PDF pagina's extraheren",
+        "geselecteerde pagina's PDF opslaan",
+        "pagina's uit PDF halen",
+        "PDF bereik opslaan"
+      ],
+      "featuredImageAlt": "Visuele miniatuurselectie om pagina's 2 en 4-7 uit een PDF te extraheren",
+      "visualGuideAlt": "Visuele gids PDF-pagina's extraheren met bereikvoorbeelden",
+      "visualGuideCaption": "Kopieert originele pagina's verliesvrij in plaats van Afdrukken naar PDF met extra randen.",
+      "excerpt": "Haal alleen de ondertekende pagina of pagina's 4-7 verliesvrij uit een grote PDF direct in je browser.",
+      "intro": [
+        "Vaak hoef je geen contract van 80 pagina's volledig op te knippen, maar alleen het ondertekende blad, één factuur of pagina's 4 tot en met 7 door te mailen.",
+        "Afdrukken naar PDF voegt marges toe en wist vaak hyperlinks. Met [PDF-pagina's extraheren](/extract-pdf-pages) kopieer je originele pagina's verliesvrij in het geheugen van je browser."
+      ],
+      "sections": [
+        {
+          "heading": "Extraheren vs. Splitsen vs. Pagina's verwijderen",
+          "paragraphs": [
+            "Gebruik Extraheren wanneer je een kleine selectie (zoals 3 van 50 bladen) wilt bewaren zonder het origineel te wijzigen. Kies [PDF splitsen](/blog/how-to-split-pdf-pages) voor volledige opdeling of [PDF-pagina's verwijderen](/delete-pdf-pages) om slechts enkele bladen weg te halen."
+          ],
+          "bullets": [
+            "Klikbare miniaturen of eigen bereiken zoals 1, 5, 9-12.",
+            "Export naar één gecombineerd PDF of losse pagina-bestanden.",
+            "Behoudt vectorlettertypen, scherpte en volledige lokale privacy."
+          ],
+          "subsections": [
+            {
+              "heading": "Gedrukt paginanummer versus echte PDF-positie",
+              "paragraphs": [
+                "Omslagen en inhoudsopgaven verschuiven de nummering: gedrukt pagina 12 kan op index 16 staan. Vertrouw op de miniaturen zodat je nooit de verkeerde bijlage kiest."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: gerichte PDF-pagina's opslaan",
+          "paragraphs": [
+            "Open [PDF-pagina's extraheren](/extract-pdf-pages) in je browser:"
+          ],
+          "bullets": [
+            "Stap 1: Laad je PDF-bestand lokaal in het geheugen.",
+            "Stap 2: Klik op de gewenste miniaturen of typ 2, 4-7.",
+            "Stap 3: Kies één gecombineerd bestand of losse PDF's.",
+            "Stap 4: Download het resultaat zonder watermerk."
+          ]
+        },
+        {
+          "heading": "Praktische toepassingen en snelle oplossingen",
+          "paragraphs": [
+            "Juridische teams sturen alleen het getekende blad om onnodige gegevensdeling te beperken. Studenten halen hoofdstukken los voor [PDF markeren](/highlight-pdf) of [PDF naar notities](/pdf-to-notes). Scheid losse nummers met komma's en reeksen met een koppelteken. Beveiligde bestanden ontgrendel je eerst met je wachtwoord in [PDF ontgrendelen](/unlock-pdf). Controleer tot slot het eerste en laatste blad en geef het bestand een duidelijke naam.",
+            "Geef het opgeslagen uittreksel meteen een duidelijke bestandsnaam zoals `Contract_Handtekening.pdf`, zodat je in een snelle e-mail nooit per ongeluk het volledige vertrouwelijke origineel meestuurt. Controleer kort het aantal pagina's, de randen en de leesbaarheid op je telefoon. Wil je fragmenten uit meerdere losse PDF's samenbrengen? Combineer ze dan direct erna lokaal met PDF samenvoegen zonder enige upload naar externe servers.",
+            "Zo voorkom je onnodige grote bijlagen en houd je gevoelige documenten overzichtelijk in je map."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Verliest extraheren tekst- of beeldkwaliteit?",
+          "answer": "Nee. Originele PDF-pagina's worden verliesvrij gekopieerd zonder omzetting naar afbeelding."
+        },
+        {
+          "question": "Kan ik losse pagina's zoals 2, 5 en 10-12 kiezen?",
+          "answer": "Ja. Typ het bereik of klik de miniaturen aan om ze in één PDF op te slaan."
+        },
+        {
+          "question": "Wordt mijn originele bestand aangepast?",
+          "answer": "Nooit. Het origineel blijft ongemoeid op je apparaat staan."
+        }
+      ],
+      "conclusion": [
+        "Haal precies de nodige pagina's scherp en veilig uit elke PDF. Open nu [PDF-pagina's extraheren](/extract-pdf-pages)."
+      ],
+      "readTime": "4 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "ru",
+      "slug": "izvlech-stranitsy-pdf-sohranit-vybrannye-besplatno",
+      "title": "Извлечь страницы PDF: сохраните только нужные листы без потерь",
+      "shortTitle": "Извлечь страницы PDF",
+      "category": "Руководства по организации",
+      "tags": [
+        "Извлечь страницы PDF",
+        "Сохранить страницы",
+        "Диапазон PDF",
+        "Без потерь"
+      ],
+      "seoTitle": "Извлечь страницы PDF бесплатно — точный выбор",
+      "seoDescription": "Выбирайте нужные страницы PDF по миниатюрам или диапазонам вроде 2, 4-7 и сохраняйте их без потерь одним файлом или отдельными PDF в браузере.",
+      "keywords": [
+        "извлечь страницы из PDF",
+        "сохранить выбранные страницы PDF",
+        "достать листы PDF бесплатно",
+        "диапазон страниц PDF"
+      ],
+      "featuredImageAlt": "Выбор миниатюр для извлечения страниц 2 и 4-7 из файла PDF",
+      "visualGuideAlt": "Наглядная схема Извлечь страницы PDF с синтаксисом диапазонов",
+      "visualGuideCaption": "Копирует исходные страницы без потерь вместо Печати в PDF с лишними полями.",
+      "excerpt": "Достаньте только страницу с подписью или листы 4-7 из большого PDF без потери качества и загрузки.",
+      "intro": [
+        "Часто не нужно резать весь 80-страничный договор — достаточно вытащить лист с подписью, один счёт или страницы 4–7 для отправки по почте.",
+        "Печать в PDF часто добавляет поля и стирает ссылки. Инструмент [Извлечь страницы PDF](/extract-pdf-pages) копирует оригинальные страницы без потерь прямо в памяти браузера."
+      ],
+      "sections": [
+        {
+          "heading": "Извлечь, Разделить или Удалить страницы",
+          "paragraphs": [
+            "Выбирайте Извлечь, когда нужно оставить малую часть (например, 3 листа из 50), не трогая исходник. Для деления всего файла используйте [Разделить PDF](/blog/how-to-split-pdf-pages), а чтобы убрать пару лишних листов — [Удалить страницы PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Удобные миниатюры или диапазоны вроде 1, 5, 9-12.",
+            "Экспорт одним общим PDF или отдельными файлами.",
+            "Сохраняет векторные шрифты, чёткость и локальную приватность."
+          ],
+          "subsections": [
+            {
+              "heading": "Печатный номер и реальный индекс страницы",
+              "paragraphs": [
+                "Обложки и оглавления сдвигают счёт: печатная страница 12 может быть 16-й по счёту в файле. Ориентируйтесь на миниатюры, чтобы случайно не выгрузить не ту главу или приложение."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая инструкция: сохранение нужных страниц",
+          "paragraphs": [
+            "Откройте [Извлечь страницы PDF](/extract-pdf-pages) в любом современном браузере:"
+          ],
+          "bullets": [
+            "Шаг 1: Загрузите файл PDF локально в память устройства.",
+            "Шаг 2: Нажмите на нужные миниатюры или введите диапазон вроде 2, 4-7.",
+            "Шаг 3: Выберите один объединённый файл или отдельные страницы.",
+            "Шаг 4: Скачайте готовый PDF без водяных знаков и регистрации."
+          ]
+        },
+        {
+          "heading": "Практические сценарии и решение частых ошибок",
+          "paragraphs": [
+            "Юристы пересылают только подписанный лист, сокращая риск утечки остальных условий. Студенты выбирают нужные главы перед работой в [Выделить PDF](/highlight-pdf) или [PDF в заметки](/pdf-to-notes). Отдельные номера разделяйте запятыми, а интервалы — дефисом без превышения числа листов. Защищённые паролем документы сначала откройте в [Разблокировать PDF](/unlock-pdf), используя ваш разрешённый пароль. После сохранения проверьте первый и последний лист и задайте понятное имя файла.",
+            "Обязательно переименуйте извлечённый документ понятно (например, `Dogovor_Podpis.pdf`), чтобы в спешке случайно не прикрепить к письму весь конфиденциальный пакет целиком. Перед отправкой проверьте общее число страниц, поля и чёткость мелкого текста на смартфоне. Если нужно собрать выдержки сразу из нескольких разных PDF-файлов, объедините их следом через Объединить PDF прямо в локальной памяти браузера без загрузки данных в сеть.",
+            "Перед отправкой откройте готовый файл на компьютере или телефоне и убедитесь, что все нужные страницы и таблицы сохранились целиком."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Снижается ли качество при извлечении страниц?",
+          "answer": "Нет. Оригинальные потоки PDF копируются без потерь и повторной растеризации шрифтов."
+        },
+        {
+          "question": "Можно ли выбрать непоследовательные страницы 2, 5 и 10-12?",
+          "answer": "Да. Укажите диапазон или отметьте миниатюры и сохраните их вместе в одном PDF."
+        },
+        {
+          "question": "Изменится ли исходный документ PDF?",
+          "answer": "Никогда. Оригинальный файл остаётся нетронутым на вашем компьютере или телефоне."
+        }
+      ],
+      "conclusion": [
+        "Сохраняйте только нужные листы без потери резкости и отправки файлов в облако. Откройте [Извлечь страницы PDF](/extract-pdf-pages) сейчас."
+      ],
+      "readTime": "4 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "ar",
+      "slug": "istikhraj-safahat-pdf-hifz-mukhtara-majanan",
+      "title": "استخراج صفحات PDF: احفظ الصفحات المطلوبة فقط دون فقدان الجودة",
+      "shortTitle": "استخراج صفحات PDF",
+      "category": "أدلة التنظيم",
+      "tags": [
+        "استخراج صفحات PDF",
+        "حفظ صفحات",
+        "نطاق PDF",
+        "دون فقدان"
+      ],
+      "seoTitle": "استخراج صفحات PDF مجاناً — حفظ الصفحات المحددة",
+      "seoDescription": "اختر صفحات PDF محددة عبر الصور المصغرة أو نطاقات مثل 2، 4-7 وصدّرها في ملف واحد نظيف أو ملفات منفصلة دون فقدان الجودة محلياً في متصفحك.",
+      "keywords": [
+        "استخراج صفحات من PDF",
+        "حفظ صفحات محددة PDF",
+        "سحب صفحات PDF مجانا",
+        "نطاق صفحات PDF"
+      ],
+      "featuredImageAlt": "اختيار الصور المصغرة لاستخراج الصفحات 2 و4-7 من ملف PDF",
+      "visualGuideAlt": "دليل مرئي لاستخراج صفحات PDF مع أمثلة النطاقات",
+      "visualGuideCaption": "ينسخ الصفحات الأصلية دون فقدان بدلاً من الطباعة كـ PDF بهوامش غير مرغوبة.",
+      "excerpt": "اسحب صفحة التوقيع أو الصفحات 4-7 فقط من ملف PDF طويل دون فقدان الوضوح أو رفع المستند.",
+      "intro": [
+        "كثيراً ما تحتاج فقط إلى صفحة التوقيع أو فاتورة واحدة أو الصفحات 4 إلى 7 بدلاً من تقطيع عقد كامل من 80 صفحة.",
+        "الطباعة كـ PDF قد تضيف هوامش وتلغي الروابط. مع [استخراج صفحات PDF](/extract-pdf-pages) تنسخ الصفحات الأصلية الدقيقة محلياً في متصفحك دون فقدان."
+      ],
+      "sections": [
+        {
+          "heading": "الفرق بين الاستخراج والتقسيم وحذف الصفحات",
+          "paragraphs": [
+            "اختر الاستخراج للاحتفاظ بمجموعة صغيرة (مثل 3 من 50 صفحة) مع بقاء الأصل سليماً. استخدم [تقسيم PDF](/blog/how-to-split-pdf-pages) لتجزئة الملف كاملاً أو [حذف صفحات PDF](/delete-pdf-pages) لإزالة بضع أوراق فقط."
+          ],
+          "bullets": [
+            "صور مصغرة قابلة للنقر أو نطاقات مثل 1, 5, 9-12.",
+            "تصدير كملف PDF واحد أو ملفات مستقلة لكل صفحة.",
+            "يحفظ الخطوط المتجهة والوضوح الأصلي والخصوصية المحلية."
+          ],
+          "subsections": [
+            {
+              "heading": "الرقم المطبوع مقابل الترتيب الفعلي في الملف",
+              "paragraphs": [
+                "الغلاف والفهرس يزيحان الترقيم: الصفحة المطبوعة 12 قد تكون رقم 16 داخل الملف. اعتمد على الصور المصغرة حتى لا تستخرج قسماً خاطئاً."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات استخراج صفحات محددة بدقة",
+          "paragraphs": [
+            "افتح [استخراج صفحات PDF](/extract-pdf-pages) في متصفحك:"
+          ],
+          "bullets": [
+            "الخطوة 1: حمّل ملف PDF محلياً في الذاكرة.",
+            "الخطوة 2: انقر على الصور المصغرة المطلوبة أو اكتب 2, 4-7.",
+            "الخطوة 3: اختر دمج الاختيار أو تصدير كل صفحة منفردة.",
+            "الخطوة 4: حمّل الملف الجديد بدون علامة مائية."
+          ]
+        },
+        {
+          "heading": "أمثلة عملية وحل أخطاء النطاق",
+          "paragraphs": [
+            "تشارك الفرق القانونية صفحة التوقيع فقط لتقليل كشف البنود الأخرى. ويجمع الطلاب الفصول المطلوبة قبل استخدام [تمييز PDF](/highlight-pdf) أو [PDF إلى ملاحظات](/pdf-to-notes). افصل الأرقام الفردية بفواصل والنطاقات بشرطة دون تجاوز عدد الصفحات. وللملفات المشفرة افتحها أولاً في [فتح قفل PDF](/unlock-pdf) بكلمة المرور المصرح بها. راجع الصفحة الأولى والأخيرة قبل الإرسال وأعد تسمية الملف بوضوح.",
+            "احرص على إعادة تسمية الملف المستخرج باسم واضح (مثل `Contract_Signature.pdf`) حتى لا ترسل الملف الأصلي السري كاملاً عن طريق الخطأ في بريد إلكتروني مستعجل. راجع أيضاً عدد الصفحات والهوامش ووضوح النصوص الصغيرة على شاشة الهاتف قبل الإرسال. وإذا رغبت في تجميع مقتطفات من عدة ملفات PDF مختلفة، يمكنك دمجها مباشرة بعد ذلك باستخدام أداة دمج PDF محلياً داخل متصفحك دون رفع أي ملف خاص إلى خوادم خارجية.",
+            "قبل إرسال الملف الجديد، افتحه سريعاً على الحاسوب أو الهاتف للتأكد من بقاء جميع الجداول والهوامش والأرقام واضحة ومكتملة تماماً."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يقلل الاستخراج من وضوح النص أو الصور؟",
+          "answer": "لا. تُنسخ تدفقات الصفحات الأصلية دون فقدان ودون تحويلها لصور."
+        },
+        {
+          "question": "هل يمكن استخراج صفحات متفرقة مثل 2 و5 و10-12؟",
+          "answer": "نعم. اكتب النطاق أو حدد الصور المصغرة لتصديرها معاً في ملف واحد."
+        },
+        {
+          "question": "هل يتغير ملف PDF الأصلي؟",
+          "answer": "أبداً. يبقى الأصل سليماً على جهازك وتحصل على نسخة جديدة منفصلة."
+        }
+      ],
+      "conclusion": [
+        "اسحب الصفحات المهمة فقط بجودة أصلية وخصوصية كاملة داخل جهازك. افتح [استخراج صفحات PDF](/extract-pdf-pages) الآن."
+      ],
+      "readTime": "4 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "zh",
+      "slug": "tiqu-pdf-yemian-wusun-baocun-zhidingye",
+      "title": "提取 PDF 页面：无损保存指定页码或页码范围",
+      "shortTitle": "提取 PDF 页面",
+      "category": "页面整理指南",
+      "tags": [
+        "提取 PDF 页面",
+        "保存指定页",
+        "页码范围",
+        "无损提取"
+      ],
+      "seoTitle": "提取 PDF 页面免费 — 无损保存指定页码",
+      "seoDescription": "通过可视化缩略图或输入 2, 4-7 等页码范围，在浏览器本地无损提取指定 PDF 页面并导出为单个文档或独立文件，零上传无水印，保护私密合同。",
+      "keywords": [
+        "提取 PDF 页面",
+        "保存指定 PDF 页",
+        "PDF 提取页码范围",
+        "无损提取 PDF"
+      ],
+      "featuredImageAlt": "通过缩略图可视化提取 PDF 第 2 页及第 4-7 页",
+      "visualGuideAlt": "提取 PDF 页面操作流程图解与范围示例",
+      "visualGuideCaption": "直接无损复制原始页面对象，避免打印为 PDF 造成额外白边与链接丢失。",
+      "excerpt": "只需 80 页合同中的签名页或第 4-7 页？在浏览器本地无损提取指定页面，零上传不失真。",
+      "intro": [
+        "实际办公中，我们往往并不想把整份八十页的合同彻底切碎，而是只想取出已签署的那一页、某张单独发票或报告里的第 4 到第 7 页发给同事。",
+        "直接用浏览器的打印为 PDF 快捷方式经常会多出白边、改变比例或丢失可点击链接。使用 [提取 PDF 页面](/extract-pdf-pages) 可在本地浏览器内存中无损复制原始页面。"
+      ],
+      "sections": [
+        {
+          "heading": "提取、拆分与删除页面的区别",
+          "paragraphs": [
+            "只需要保留少量页面（如 50 页中取 3 页）且保持原文件完好时，选择提取最快。要把整份文档拆成多段请用 [拆分 PDF](/blog/how-to-split-pdf-pages)，仅需丢掉几页空白页则用 [删除 PDF 页面](/delete-pdf-pages)。"
+          ],
+          "bullets": [
+            "支持缩略图点选或输入自定义范围，如 1, 5, 9-12。",
+            "可合并导出单份精简 PDF，或拆为独立单页文件。",
+            "完整保留矢量字体、原始清晰度与本地隐私安全。"
+          ],
+          "subsections": [
+            {
+              "heading": "印刷页码与 PDF 实际序号的区别",
+              "paragraphs": [
+                "封面、目录和罗马数字前言会让页码偏移，例如印着第 12 页的内容可能位于文件第 16 位。建议对照缩略图预览核对，避免提取错章节。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步操作：无损提取指定 PDF 页面",
+          "paragraphs": [
+            "在 Chrome、Edge、Firefox 或 Safari 中打开 [提取 PDF 页面](/extract-pdf-pages)："
+          ],
+          "bullets": [
+            "步骤一：将 PDF 文件本地加载到浏览器内存中。",
+            "步骤二：点击缩略图选中要保留的页，或输入 2, 4-7。",
+            "步骤三：选择合并为一份 PDF 或导出多份单页。",
+            "步骤四：下载无水印新文件，原文件保持完好。"
+          ]
+        },
+        {
+          "heading": "常见场景与范围报错排查",
+          "paragraphs": [
+            "法务和人事团队常只外发签名页以减少机密条款暴露；学生可抽出重点章节后再用 [高亮 PDF](/highlight-pdf) 或 [PDF 转笔记](/pdf-to-notes) 复习。填写范围时请用英文逗号分隔单页、连字符连接区间，且勿超出总页数。如遇加密文件，先用合法授权密码经 [解锁 PDF](/unlock-pdf) 解密后再提取。保存后建议确认首尾页码并清晰重命名文件以免误发原件。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "提取页面会降低文字或图片清晰度吗？",
+          "answer": "不会，工具无损复制原始 PDF 页面流，不会将矢量文字变成模糊图片。"
+        },
+        {
+          "question": "能提取 2、5 和 10-12 这类不连续页码吗？",
+          "answer": "可以，直接输入范围或点选缩略图即可合并导出为一份干净 PDF。"
+        },
+        {
+          "question": "原来的 PDF 文件会被修改吗？",
+          "answer": "绝不会，原文件在设备中保持完好无损。"
+        }
+      ],
+      "conclusion": [
+        "无损提取关键页面既节省体积又避免机密信息外泄。立即打开 [提取 PDF 页面](/extract-pdf-pages) 开始操作。"
+      ],
+      "readTime": "4 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "ja",
+      "slug": "pdf-page-chushutsu-shitei-hozon-guide",
+      "title": "PDF ページ抽出：必要なページだけを無劣化で保存",
+      "shortTitle": "PDF ページ抽出",
+      "category": "整理ガイド",
+      "tags": [
+        "PDF ページ抽出",
+        "ページ保存",
+        "範囲指定",
+        "無劣化"
+      ],
+      "seoTitle": "PDF ページ抽出無料 — 指定ページを無劣化保存",
+      "seoDescription": "サムネイル選択や 2, 4-7 のような範囲指定で、必要な PDF ページだけをブラウザ内で無劣化抽出し、1つのファイルまたは個別 PDF として保存できます。",
+      "keywords": [
+        "PDF ページ 抽出",
+        "PDF 一部 ページ 保存",
+        "PDF 範囲 抽出",
+        "PDF 抜き出し 無料"
+      ],
+      "featuredImageAlt": "サムネイルから PDF の 2 ページと 4-7 ページを抽出する操作画面",
+      "visualGuideAlt": "範囲指定の例を示す PDF ページ抽出ワークフロー図解",
+      "visualGuideCaption": "PDF 印刷の余白ずれを避け、元ページを無劣化のまま直接複製して抽出します。",
+      "excerpt": "80ページの契約書から署名ページや 4〜7 ページだけを、画質を落とさずブラウザ内で抽出します。",
+      "intro": [
+        "長い資料のすべてを分割する必要はなく、署名済みの1ページや請求書1枚、あるいは 4〜7 ページだけを取り出して送りたい場面がよくあります。",
+        "ブラウザの「PDF に印刷」は余白が入ったりリンクが消えたりしがちです。[PDF ページ抽出](/extract-pdf-pages) なら元ページをそのまま無劣化コピーできます。"
+      ],
+      "sections": [
+        {
+          "heading": "抽出・分割・削除の使い分け",
+          "paragraphs": [
+            "元ファイルを残しつつ少数のページ（例：50ページ中3枚）だけ抜き出すなら抽出が最適です。全体を分けるなら [PDF 分割](/blog/how-to-split-pdf-pages)、数枚だけ捨てるなら [PDF ページ削除](/delete-pdf-pages) を選びます。"
+          ],
+          "bullets": [
+            "サムネイルクリックまたは 1, 5, 9-12 の範囲指定に対応。",
+            "1本の PDF に結合または1枚ずつ個別出力を選択可能。",
+            "ベクター文字と鮮明さ、ローカルのプライバシーを保持。"
+          ],
+          "subsections": [
+            {
+              "heading": "印字ページ番号と PDF 実順番の違い",
+              "paragraphs": [
+                "表紙や目次があると番号がずれ、印字の12ページ目がファイル上では16番目にあることも珍しくありません。必ずサムネイルを見て確認しましょう。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "手順：必要なページだけを抽出する",
+          "paragraphs": [
+            "ブラウザで [PDF ページ抽出](/extract-pdf-pages) を開き、4ステップで完了します。"
+          ],
+          "bullets": [
+            "手順1：PDF ファイルをメモリにローカル読込。",
+            "手順2：必要なサムネイルをクリックするか 2, 4-7 と入力。",
+            "手順3：結合出力か個別出力かを選択。",
+            "手順4：透かしなしで新しい PDF を保存。"
+          ]
+        },
+        {
+          "heading": "活用例とエラー時のチェック",
+          "paragraphs": [
+            "法務担当は署名ページだけを送付して情報漏えいを抑えられます。学生は試験範囲だけ抜いて [PDF ハイライト](/highlight-pdf) や [PDF をノート化](/pdf-to-notes) へ連携できます。範囲入力は半角カンマとハイフンを使い、総ページ数を超えないよう確認してください。パスワード保護 PDF は正当なパスワードで [PDF ロック解除](/unlock-pdf) してから抽出します。最後に先頭と末尾ページとファイル名を必ず見直しましょう。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ページ抽出で画質は落ちますか？",
+          "answer": "いいえ、元の PDF データを無劣化コピーするため文字や画像は鮮明なままです。"
+        },
+        {
+          "question": "2、5、10-12 のように飛び番で抜けますか？",
+          "answer": "はい、範囲指定またはサムネイル選択でまとめて1本に出力できます。"
+        },
+        {
+          "question": "元の PDF ファイルは上書きされますか？",
+          "answer": "いいえ、元ファイルは端末上にそのまま残ります。"
+        }
+      ],
+      "conclusion": [
+        "必要なページだけを鮮明・安全に取り出しましょう。今すぐ [PDF ページ抽出](/extract-pdf-pages) を開いてお試しください。"
+      ],
+      "readTime": "4分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "ko",
+      "slug": "pdf-page-chuchul-seontaek-jeojang-guide",
+      "title": "PDF 페이지 추출: 필요한 페이지들만 무손실로 깔끔하게 저장",
+      "shortTitle": "PDF 페이지 추출",
+      "category": "정리 가이드",
+      "tags": [
+        "PDF 페이지 추출",
+        "선택 페이지 저장",
+        "페이지 범위",
+        "무손실"
+      ],
+      "seoTitle": "PDF 페이지 추출 무료 — 원하는 페이지만 무손실 저장",
+      "seoDescription": "썸네일 클릭 또는 2, 4-7 같은 범위 입력으로 필요한 PDF 페이지만 브라우저에서 무손실 추출해 한 파일 또는 개별 파일로 저장하세요.",
+      "keywords": [
+        "PDF 페이지 추출",
+        "PDF 특정 페이지 저장",
+        "PDF 페이지 범위 추출",
+        "PDF 쪽 빼기 무료"
+      ],
+      "featuredImageAlt": "썸네일 선택기로 PDF에서 2페이지와 4-7페이지를 추출하는 화면",
+      "visualGuideAlt": "페이지 범위 입력 예시가 담긴 PDF 페이지 추출 가이드",
+      "visualGuideCaption": "PDF 인쇄 시 생기는 여백 왜곡 없이 원본 페이지를 그대로 무손실 복사합니다.",
+      "excerpt": "80페이지 계약서에서 서명 페이지나 4~7페이지만 화질 저하 없이 브라우저에서 바로 꺼내 저장하세요.",
+      "intro": [
+        "문서 전체를 잘게 나눌 필요 없이 서명된 한 장이나 특정 영수증, 혹은 4~7페이지만 골라 메일로 보내야 할 때가 많습니다.",
+        "브라우저의 PDF 인쇄 저장은 불필요한 여백을 만들거나 링크를 없애기도 합니다. [PDF 페이지 추출](/extract-pdf-pages)을 쓰면 원본 페이지를 브라우저 메모리에서 그대로 무손실 복사할 수 있습니다."
+      ],
+      "sections": [
+        {
+          "heading": "추출 vs 분할 vs 삭제 언제 무엇을 쓸까",
+          "paragraphs": [
+            "원본을 유지한 채 소수 페이지(예: 50장 중 3장)만 빼려면 추출이 가장 빠릅니다. 전체를 나누려면 [PDF 분할](/blog/how-to-split-pdf-pages), 몇 장만 지우려면 [PDF 페이지 삭제](/delete-pdf-pages)를 선택하세요."
+          ],
+          "bullets": [
+            "클릭형 썸네일 미리보기 또는 1, 5, 9-12 같은 범위 입력 지원.",
+            "하나의 PDF로 합치거나 개별 단일 파일로 분리 저장.",
+            "벡터 글꼴과 원본 화질, 로컬 보안 환경을 그대로 보존."
+          ],
+          "subsections": [
+            {
+              "heading": "인쇄된 쪽 번호와 실제 PDF 순서 차이",
+              "paragraphs": [
+                "표지나 목차가 앞에 있으면 쪽 번호가 밀려 인쇄된 12쪽이 실제로는 파일의 16번째 페이지일 수 있습니다. 엉뚱한 부록을 뽑지 않도록 항상 썸네일을 보고 확인하세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 안내: 원하는 PDF 페이지만 추출하기",
+          "paragraphs": [
+            "Chrome, Edge, Firefox 또는 Safari에서 [PDF 페이지 추출](/extract-pdf-pages)을 열어 보세요."
+          ],
+          "bullets": [
+            "1단계: PDF 파일을 로컬 브라우저 메모리에 불러옵니다.",
+            "2단계: 필요한 썸네일을 누르거나 2, 4-7 범위를 입력합니다.",
+            "3단계: 한 파일로 합칠지 개별 파일로 내보낼지 고릅니다.",
+            "4단계: 워터마크 없이 새 PDF를 바로 다운로드합니다."
+          ]
+        },
+        {
+          "heading": "실무 활용 예시와 범위 오류 해결",
+          "paragraphs": [
+            "법무팀이나 인사팀은 서명란 페이지만 추출해 불필요한 조항 노출을 줄입니다. 학생들은 시험 범위만 골라낸 뒤 [PDF 형광펜](/highlight-pdf)이나 [PDF 노트 변환](/pdf-to-notes)으로 학습 효율을 높일 수 있습니다. 개별 페이지는 쉼표로, 연속 구간은 하이픈으로 구분하세요. 암호로 잠긴 문서는 정당한 비밀번호로 [PDF 잠금 해제](/unlock-pdf)를 먼저 실행해야 합니다. 다운로드 후에는 첫 페이지와 마지막 페이지를 열어 파일 이름까지 명확하게 정리해 두면 실수를 막을 수 있습니다.",
+            "추출이 끝난 뒤에는 급한 이메일 회신에서 원본 기밀 문서 전체를 실수로 첨부하지 않도록 `계약서_서명페이지.pdf`처럼 명확한 이름으로 저장해 두세요. 또한 파일의 총 페이지 수와 첫·마지막 화면 여백, 모바일에서의 가독성을 한 번 더 확인하면 실수를 크게 줄일 수 있습니다. 여러 PDF 문서에서 뽑은 핵심 페이지를 하나로 묶어야 할 때는 바로 PDF 병합 도구를 이어서 활용하면 모든 작업이 서버 업로드 없이 브라우저 메모리에서 안전하게 완료됩니다.",
+            "파일을 보내기 전에는 컴퓨터와 스마트폰에서 새 PDF를 한 번 더 열어 표와 글꼴, 여백이 빠짐없이 그대로 유지되었는지 확인해 두면 한층 안심할 수 있습니다.",
+            "추출을 마친 뒤에는 새 브라우저 탭에서 파일의 첫 페이지와 마지막 페이지를 빠르게 확인하여 의도한 모든 쪽이 빠짐없이 포함되었고 여백이나 회전 상태가 올바른지 점검하세요."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "페이지를 추출하면 글씨나 화질이 흐려지나요?",
+          "answer": "아니요. 원본 PDF 스트림을 이미지로 바꾸지 않고 무손실 복사하므로 그대로 선명합니다."
+        },
+        {
+          "question": "2, 5, 10-12처럼 떨어진 페이지도 함께 추출되나요?",
+          "answer": "네. 범위를 입력하거나 썸네일을 클릭해 하나의 깔끔한 PDF로 내보낼 수 있습니다."
+        },
+        {
+          "question": "원본 PDF 파일이 변경되거나 사라지나요?",
+          "answer": "절대 아닙니다. 원본은 기기에 그대로 남고 새 파일만 다운로드됩니다."
+        }
+      ],
+      "conclusion": [
+        "꼭 필요한 페이지만 화질 저하와 서버 업로드 없이 빠르게 분리하세요. 지금 [PDF 페이지 추출](/extract-pdf-pages)을 열어 시작하세요."
+      ],
+      "readTime": "4분 분량"
+    },
+    "hi": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "hi",
+      "slug": "pdf-se-chune-hue-page-kaise-nikale-muft",
+      "title": "PDF पेज निकालें: केवल ज़रूरी पन्ने बिना क्वालिटी खोए सेव करें",
+      "shortTitle": "PDF पेज निकालें",
+      "category": "ऑर्गनाइज़ गाइड",
+      "tags": [
+        "PDF पेज निकालें",
+        "सेलेक्टेड पेज",
+        "पेज रेंज",
+        "लॉसलेस PDF"
+      ],
+      "seoTitle": "PDF से पेज निकालें मुफ्त — चुने हुए पन्ने सेव करें",
+      "seoDescription": "विज़ुअल थंबनेल या 2, 4-7 जैसी रेंज से केवल ज़रूरी PDF पेज चुनें और अपने ब्राउज़र में बिना क्वालिटी खोए एक या अलग PDF फाइल में सेव करें।",
+      "keywords": [
+        "PDF से पेज निकालें",
+        "PDF में से पन्ने सेव करें",
+        "PDF पेज रेंज मुफ्त",
+        "अलग पेज निकालें"
+      ],
+      "featuredImageAlt": "थंबनेल सेलेक्ट कर PDF से पेज 2 और 4-7 निकालने का तरीका",
+      "visualGuideAlt": "रेंज उदाहरण सहित PDF पेज निकालने का विज़ुअल गाइड",
+      "visualGuideCaption": "Print-to-PDF की मार्जिन दिक्कत से बचें और मूल पेज बिना नुकसान कॉपी करें।",
+      "excerpt": "80 पन्नों के अनुबंध से केवल हस्ताक्षर वाला पन्ना या पेज 4-7 बिना धुंधलेपन और बिना अपलोड निकालें।",
+      "intro": [
+        "अक्सर हमें पूरी 80 पन्नों की फाइल बाँटने की ज़रूरत नहीं होती, बल्कि केवल साइन वाला पन्ना, कोई एक बिल या पेज 4 से 7 ईमेल करने के लिए चाहिए होते हैं।",
+        "Print-to-PDF से मार्जिन बदल जाते हैं और लिंक हट जाते हैं। [PDF पेज निकालें](/extract-pdf-pages) से आप मूल पन्ने सीधे ब्राउज़र में लॉसलेस कॉपी कर सकते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "Extract, Split और Delete में सही चुनाव",
+          "paragraphs": [
+            "जब मूल फाइल सुरक्षित रखकर केवल कुछ पन्ने (जैसे 50 में से 3) निकालने हों तो Extract सबसे तेज़ है। पूरी फाइल टुकड़ों में बाँटने हेतु [Split PDF](/blog/how-to-split-pdf-pages) और कुछ पेज हटाने हेतु [Delete PDF Pages](/delete-pdf-pages) चुनें।"
+          ],
+          "bullets": [
+            "थंबनेल क्लिक करें या 1, 5, 9-12 जैसी रेंज लिखें।",
+            "एक संयुक्त PDF या अलग-अलग फाइलों में एक्सपोर्ट।",
+            "वेक्टर फ़ॉन्ट, साफ क्वालिटी और लोकल प्राइवेसी सुरक्षित।"
+          ],
+          "subsections": [
+            {
+              "heading": "छपा हुआ नंबर बनाम वास्तविक PDF क्रम",
+              "paragraphs": [
+                "कवर और इंडेक्स की वजह से छपा पेज 12 असल फाइल में 16वाँ हो सकता है। गलत पन्ना निकालने से बचने के लिए हमेशा थंबनेल देखकर चुनें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF से ज़रूरी पन्ने निकालने के चरण",
+          "paragraphs": [
+            "अपने ब्राउज़र में [PDF पेज निकालें](/extract-pdf-pages) खोलें:"
+          ],
+          "bullets": [
+            "कदम 1: अपनी PDF फाइल लोकल मेमोरी में लोड करें।",
+            "कदम 2: थंबनेल चुनें या 2, 4-7 जैसी रेंज टाइप करें।",
+            "कदम 3: एक फाइल या अलग-अलग पेज का विकल्प चुनें।",
+            "कदम 4: बिना वॉटरमार्क नई PDF डाउनलोड करें।"
+          ]
+        },
+        {
+          "heading": "उपयोगी उदाहरण और सामान्य गलतियाँ",
+          "paragraphs": [
+            "ऑफिस टीमें डेटा सुरक्षित रखने को केवल हस्ताक्षर पेज भेजती हैं। छात्र जरूरी अध्याय निकालकर [Highlight PDF](/highlight-pdf) या [PDF to Notes](/pdf-to-notes) इस्तेमाल करते हैं। अलग पेज कॉमा से और रेंज डैश से जोड़ें। पासवर्ड वाली फाइलों को पहले अपने सही पासवर्ड से [Unlock PDF](/unlock-pdf) में खोलें। डाउनलोड के बाद पहला व आखिरी पन्ना जाँच लें और स्पष्ट नाम से सेव करें।",
+            "एक्सट्रैक्ट करने के बाद नई फाइल को साफ नाम जैसे `Contract_Signature.pdf` से सेव करें ताकि जल्दबाज़ी में पूरी गोपनीय फाइल गलती से अटैच न हो जाए। भेजने से पहले कुल पेज संख्या और मोबाइल स्क्रीन पर साफ पढ़ाई ज़रूर देख लें। अगर अलग-अलग PDF से निकाले गए पन्ने एक साथ जोड़ने हों तो तुरंत Merge PDF का उपयोग करें — सब कुछ बिना अपलोड आपके ब्राउज़र में सुरक्षित पूरा होता है।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या पेज निकालने से टेक्स्ट धुंधला होता है?",
+          "answer": "नहीं, मूल PDF पेज बिना इमेज में बदले लॉसलेस कॉपी किए जाते हैं।"
+        },
+        {
+          "question": "क्या 2, 5 और 10-12 जैसे पेज एक साथ निकल सकते हैं?",
+          "answer": "हाँ, रेंज लिखकर या थंबनेल चुनकर एक साफ PDF में सेव करें।"
+        },
+        {
+          "question": "क्या मेरी मूल PDF फाइल बदलेगी?",
+          "answer": "बिल्कुल नहीं, मूल फाइल सुरक्षित रहती है और नई कॉपी डाउनलोड होती है।"
+        }
+      ],
+      "conclusion": [
+        "सिर्फ ज़रूरी पन्ने बिना क्वालिटी नुकसान और बिना अपलोड निकालें। अभी [PDF पेज निकालें](/extract-pdf-pages) खोलें।"
+      ],
+      "readTime": "4 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "tr",
+      "slug": "pdf-sayfa-cikarma-secili-sayfalari-kaydet",
+      "title": "PDF Sayfa Çıkarma: Sadece İstediğiniz Sayfaları Kayıpsız Kaydedin",
+      "shortTitle": "PDF Sayfa Çıkarma",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF Sayfa Çıkarma",
+        "Seçili Sayfalar",
+        "Sayfa Aralığı",
+        "Kayıpsız"
+      ],
+      "seoTitle": "PDF Sayfa Çıkarma Ücretsiz — Seçili Sayfaları Kaydet",
+      "seoDescription": "Görsel küçük resimler veya 2, 4-7 gibi aralıklarla belirli PDF sayfalarını seçip tarayıcınızda kayıpsız tek PDF veya ayrı dosyalar olarak dışa aktarın.",
+      "keywords": [
+        "PDF sayfa çıkarma",
+        "PDF seçili sayfa kaydet",
+        "PDF sayfa aralığı ayır",
+        "PDF sayfa alma ücretsiz"
+      ],
+      "featuredImageAlt": "Küçük resimlerle PDF içinden 2 ve 4-7 sayfalarını çıkarma ekranı",
+      "visualGuideAlt": "Sayfa aralığı örnekleri gösteren PDF sayfa çıkarma rehberi",
+      "visualGuideCaption": "PDF Olarak Yazdır kenar boşluğu hataları olmadan orijinal sayfaları kayıpsız kopyalar.",
+      "excerpt": "80 sayfalık sözleşmeden sadece imza sayfasını veya 4-7 arasını netlik kaybetmeden tarayıcınızda ayırın.",
+      "intro": [
+        "Bazen 80 sayfalık bir sözleşmenin tamamını bölmek yerine yalnızca imzalı sayfayı, tek bir faturayı veya 4-7 arası sayfaları e-postayla göndermeniz gerekir.",
+        "PDF Olarak Yazdır seçeneği ekstra kenar boşluğu ekleyip bağlantıları bozabilir. [PDF Sayfa Çıkar](/extract-pdf-pages) ile orijinal sayfaları tarayıcı belleğinizde kayıpsız kopyalayabilirsiniz."
+      ],
+      "sections": [
+        {
+          "heading": "Çıkarma, Bölme ve Silme araçları arasındaki fark",
+          "paragraphs": [
+            "Orijinal dosyayı bozmadan küçük bir seçimi (örneğin 50 sayfadan 3 tanesini) almak için Çıkarma idealdir. Tüm belgeyi parçalamak için [PDF Böl](/blog/how-to-split-pdf-pages), birkaç boş sayfayı atmak için [PDF Sayfa Sil](/delete-pdf-pages) aracını kullanın."
+          ],
+          "bullets": [
+            "Tıklanabilir küçük resimler veya 1, 5, 9-12 gibi özel aralıklar.",
+            "Tek birleştirilmiş PDF veya her sayfa için ayrı dosya çıktısı.",
+            "Vektör yazı tipleri, netlik ve yerel gizlilik korunur."
+          ],
+          "subsections": [
+            {
+              "heading": "Basılı sayfa numarası ile gerçek PDF sırası farkı",
+              "paragraphs": [
+                "Kapak ve içindekiler numaralandırmayı kaydırabilir; basılı 12. sayfa aslında PDF içinde 16. sırada yer alabilir. Yanlış eki almamak için her zaman küçük resim önizlemelerini kontrol edin."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım adım: Belirli PDF sayfalarını çıkarma",
+          "paragraphs": [
+            "Tarayıcınızda [PDF Sayfa Çıkar](/extract-pdf-pages) aracını açın:"
+          ],
+          "bullets": [
+            "Adım 1: PDF dosyanızı yerel belleğe yükleyin.",
+            "Adım 2: İstenen küçük resimlere tıklayın veya 2, 4-7 aralığını yazın.",
+            "Adım 3: Tek dosya veya ayrı sayfalar seçeneğini belirleyin.",
+            "Adım 4: Filigransız yeni PDF dosyanızı indirin."
+          ]
+        },
+        {
+          "heading": "Uygulama örnekleri ve aralık hata çözümleri",
+          "paragraphs": [
+            "Hukuk ekipleri gereksiz madde paylaşımını önlemek için yalnızca imza sayfasını çıkarıp gönderir. Öğrenciler sınav bölümlerini ayırdıktan sonra [PDF Vurgula](/highlight-pdf) veya [PDF'ten Nota](/pdf-to-notes) araçlarıyla çalışır. Tekli sayfaları virgülle, ardışık aralıkları tireyle yazın ve toplam sayfa sayısını aşmayın. Şifreli dosyaları önce yetkili parolanızla [PDF Kilidi Aç](/unlock-pdf) üzerinden açın. Göndermeden önce ilk ve son sayfayı doğrulayıp dosyayı açık biçimde yeniden adlandırın.",
+            "Hızlı bir e-posta yanıtında yanlışlıkla tüm gizli sözleşmeyi eklememek için çıkarılan yeni dosyayı `Sozlesme_Imza.pdf` gibi açık bir adla kaydedin. Göndermeden önce toplam sayfa sayısını, kenar boşluklarını ve telefon ekranındaki netliği kısaca kontrol edin. Farklı kaynak PDF'lerden aldığınız seçili sayfaları tek bir dosyada toplamak gerekirse hemen ardından tarayıcınızda yerel çalışan PDF Birleştir aracını kullanabilirsiniz; böylece hiçbir belge dış sunucuya yüklenmez.",
+            "Dosyayı paylaşmadan önce yeni PDF'yi bilgisayar ve telefonda kısaca açarak tablo, başlık ve sayfa kenarlarının eksiksiz korunduğunu doğrulayın."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Sayfa çıkarmak yazı kalitesini düşürür mü?",
+          "answer": "Hayır. Orijinal PDF sayfa akışları görüntüye çevrilmeden kayıpsız kopyalanır."
+        },
+        {
+          "question": "2, 5 ve 10-12 gibi ardışık olmayan sayfaları alabilir miyim?",
+          "answer": "Evet. Aralığı yazın veya küçük resimleri seçerek tek temiz PDF olarak dışa aktarın."
+        },
+        {
+          "question": "Orijinal PDF dosyam değişir mi?",
+          "answer": "Asla. Kaynak dosya cihazınızda dokunulmadan kalır."
+        }
+      ],
+      "conclusion": [
+        "Yalnızca gerekli sayfaları kalite kaybı ve yükleme riski olmadan ayırın. Şimdi [PDF Sayfa Çıkar](/extract-pdf-pages) aracını açın."
+      ],
+      "readTime": "4 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "pl",
+      "slug": "wyodrebnij-strony-pdf-zapisz-wybrane-za-darmo",
+      "title": "Wyodrębnij strony PDF: Zapisz tylko potrzebne arkusze bez strat",
+      "shortTitle": "Wyodrębnij strony PDF",
+      "category": "Poradniki organizacji",
+      "tags": [
+        "Wyodrębnij strony PDF",
+        "Zapisz strony",
+        "Zakres PDF",
+        "Bezstratnie"
+      ],
+      "seoTitle": "Wyodrębnij strony PDF za darmo — Dokładny wybór",
+      "seoDescription": "Wybierz konkretne strony PDF na miniaturach lub zakresem np. 2, 4-7 i wyeksportuj bezstratnie jako jeden plik albo osobne PDF-y lokalnie w przeglądarce.",
+      "keywords": [
+        "wyodrębnij strony PDF",
+        "zapisz wybrane strony PDF",
+        "wyciągnij strony z PDF",
+        "zakres stron PDF"
+      ],
+      "featuredImageAlt": "Wizualny wybór miniatur do wyodrębnienia stron 2 i 4-7 z dokumentu PDF",
+      "visualGuideAlt": "Poradnik Wyodrębnij strony PDF z przykładami zakresów",
+      "visualGuideCaption": "Kopiuje oryginalne strony bezstratnie zamiast Drukuj do PDF z dodatkowymi marginesami.",
+      "excerpt": "Wyciągnij tylko stronę z podpisem lub zakres 4-7 z dużego PDF bez utraty jakości i wysyłania pliku.",
+      "intro": [
+        "Często nie chcesz dzielić całej 80-stronicowej umowy, lecz wyjąć jedynie podpisaną stronę, jedną fakturę lub strony 4–7 do wysłania mailem.",
+        "Opcja Drukuj do PDF dodaje zbędne marginesy i kasuje linki. Z [Wyodrębnij strony PDF](/extract-pdf-pages) kopiujesz oryginalne strony bezstratnie lokalnie w przeglądarce."
+      ],
+      "sections": [
+        {
+          "heading": "Wyodrębnij, Podziel czy Usuń strony",
+          "paragraphs": [
+            "Użyj Wyodrębnij, gdy chcesz zachować mały zestaw (np. 3 z 50 kartek) bez zmian w oryginale. Do dzielenia całego pliku służy [Podziel PDF](/blog/how-to-split-pdf-pages), a do wyrzucenia kilku kartek — [Usuń strony PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Klikalne miniatury lub własne zakresy typu 1, 5, 9-12.",
+            "Eksport do jednego pliku PDF lub osobnych stron.",
+            "Zachowane czcionki wektorowe, ostrość i lokalna prywatność."
+          ],
+          "subsections": [
+            {
+              "heading": "Numer wydrukowany a faktyczny indeks PDF",
+              "paragraphs": [
+                "Okładki i spisy treści przesuwają numerację: wydrukowana strona 12 może być szesnastą kartką w pliku. Kieruj się podglądem miniatur, aby nie pobrać złego załącznika."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: pobieranie wybranych stron PDF",
+          "paragraphs": [
+            "Otwórz [Wyodrębnij strony PDF](/extract-pdf-pages) w przeglądarce:"
+          ],
+          "bullets": [
+            "Krok 1: Wczytaj plik PDF lokalnie do pamięci.",
+            "Krok 2: Kliknij wybrane miniatury lub wpisz zakres 2, 4-7.",
+            "Krok 3: Wybierz jeden połączony plik albo osobne strony.",
+            "Krok 4: Pobierz nowy PDF bez znaków wodnych."
+          ]
+        },
+        {
+          "heading": "Przykłady użycia i unikanie błędów zakresu",
+          "paragraphs": [
+            "Działy prawne wysyłają wyłącznie kartkę z podpisem, aby nie ujawniać pozostałych warunków umowy. Studenci wydzielają rozdziały przed nauką w [Podświetl PDF](/highlight-pdf) lub [PDF na notatki](/pdf-to-notes). Pojedyncze numery oddzielaj przecinkami, a przedziały myślnikiem. Pliki zabezpieczone hasłem odblokuj najpierw autoryzowanym hasłem w [Odblokuj PDF](/unlock-pdf). Po zapisie sprawdź pierwszą oraz ostatnią stronę i nadaj plikowi czytelną nazwę.",
+            "Natychmiast nadaj wyodrębnionemu plikowi czytelną nazwę (na przykład `Umowa_Podpis.pdf`), aby w pośpiechu nie załączyć do wiadomości całej poufnej umowy. Przed wysyłką sprawdź też łączną liczbę stron, marginesy oraz czytelność drobnego druku na telefonie. Gdy chcesz połączyć fragmenty wyciągnięte z kilku różnych dokumentów PDF, użyj zaraz potem narzędzia Połącz PDF działającego całkowicie lokalnie w pamięci przeglądarki bez wysyłania danych w chmurę.",
+            "Przed wysłaniem pliku otwórz nowe PDF na komputerze i telefonie, aby upewnić się, że tabele, czcionki oraz marginesy pozostały całkowicie nienaruszone.",
+            "Po zakończeniu wyodrębniania otwórz nowy plik w osobnej karcie przeglądarki i sprawdź pierwszą oraz ostatnią stronę, aby mieć pewność, że zachowano właściwą kolejność, pełną ostrość tekstu i kompletność załącznika przed wysyłką."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy wyodrębnianie obniża ostrość tekstu?",
+          "answer": "Nie. Oryginalne strony PDF kopiowane są bezstratnie bez zamiany na obraz."
+        },
+        {
+          "question": "Czy wybiorę niekolejne strony jak 2, 5 i 10-12?",
+          "answer": "Tak. Wpisz zakres lub kliknij miniatury i zapisz je razem w jednym PDF."
+        },
+        {
+          "question": "Czy oryginalny plik zostanie zmieniony?",
+          "answer": "Nigdy. Źródło pozostaje nienaruszone na Twoim urządzeniu."
+        }
+      ],
+      "conclusion": [
+        "Wydziel wyłącznie potrzebne strony bez utraty jakości i bez wysyłki w chmurę. Otwórz teraz [Wyodrębnij strony PDF](/extract-pdf-pages)."
+      ],
+      "readTime": "4 min czytania"
+    },
+    "id": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "id",
+      "slug": "ekstrak-halaman-pdf-simpan-pilihan-gratis",
+      "title": "Ekstrak Halaman PDF: Simpan Hanya Halaman yang Diperlukan",
+      "shortTitle": "Ekstrak Halaman PDF",
+      "category": "Panduan Pengaturan",
+      "tags": [
+        "Ekstrak Halaman PDF",
+        "Simpan Halaman",
+        "Rentang PDF",
+        "Tanpa Turun Kualitas"
+      ],
+      "seoTitle": "Ekstrak Halaman PDF Gratis — Pilihan Tepat Cepat",
+      "seoDescription": "Pilih halaman PDF tertentu lewat thumbnail visual atau rentang seperti 2, 4-7 lalu ekspor menjadi satu file bersih atau PDF terpisah tanpa turun kualitas.",
+      "keywords": [
+        "ekstrak halaman PDF",
+        "simpan halaman pilihan PDF",
+        "ambil halaman dari PDF gratis",
+        "rentang halaman PDF"
+      ],
+      "featuredImageAlt": "Pemilih thumbnail visual untuk mengekstrak halaman 2 dan 4-7 dari PDF",
+      "visualGuideAlt": "Panduan visual Ekstrak Halaman PDF dengan contoh penulisan rentang",
+      "visualGuideCaption": "Menyalin halaman asli tanpa kehilangan kualitas dibandingkan Cetak ke PDF.",
+      "excerpt": "Ambil hanya halaman tanda tangan atau rentang 4-7 dari PDF tebal tanpa buram atau unggah ke server.",
+      "intro": [
+        "Sering kali Anda tidak perlu memotong kontrak 80 halaman seluruhnya, cukup mengambil halaman tanda tangan, satu faktur, atau halaman 4 sampai 7 untuk dikirim via email.",
+        "Fitur Cetak ke PDF kerap menambah margin dan menghapus tautan. Dengan [Ekstrak Halaman PDF](/extract-pdf-pages) Anda menyalin halaman asli secara lokal di browser."
+      ],
+      "sections": [
+        {
+          "heading": "Beda Ekstrak, Pisah, dan Hapus halaman PDF",
+          "paragraphs": [
+            "Gunakan Ekstrak bila hanya menyimpan sebagian kecil (misalnya 3 dari 50 halaman) tanpa mengubah file asli. Pakai [Pisah PDF](/blog/how-to-split-pdf-pages) untuk memecah seluruh file, atau [Hapus Halaman PDF](/delete-pdf-pages) bila cuma membuang dua lembar."
+          ],
+          "bullets": [
+            "Thumbnail klik atau rentang khusus seperti 1, 5, 9-12.",
+            "Ekspor satu PDF gabungan atau file terpisah tiap halaman.",
+            "Menjaga font vektor, ketajaman asli, dan privasi lokal."
+          ],
+          "subsections": [
+            {
+              "heading": "Nomor cetak vs. urutan indeks asli PDF",
+              "paragraphs": [
+                "Sampul dan daftar isi menggeser nomor halaman: halaman cetak 12 bisa berada di urutan 16. Selalu periksa thumbnail visual agar tidak salah mengambil lampiran."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah mudah mengekstrak halaman tertentu",
+          "paragraphs": [
+            "Buka [Ekstrak Halaman PDF](/extract-pdf-pages) di browser Anda:"
+          ],
+          "bullets": [
+            "Langkah 1: Muat file PDF secara lokal di memori.",
+            "Langkah 2: Klik thumbnail yang dibutuhkan atau ketik 2, 4-7.",
+            "Langkah 3: Pilih satu PDF gabungan atau file terpisah.",
+            "Langkah 4: Unduh PDF baru tanpa tanda air."
+          ]
+        },
+        {
+          "heading": "Contoh praktis dan perbaikan kesalahan rentang",
+          "paragraphs": [
+            "Tim legal cukup mengirim halaman bertanda tangan untuk menekan risiko kebocoran klausul lain. Pelajar mengambil bab penting sebelum memakai [Sorot PDF](/highlight-pdf) atau [PDF ke Catatan](/pdf-to-notes). Pisahkan halaman tunggal dengan koma dan rentang dengan tanda hubung. PDF berpassword harus dibuka dulu via [Buka Kunci PDF](/unlock-pdf) dengan sandi resmi. Selalu cek halaman awal dan akhir lalu beri nama file yang jelas.",
+            "Segera beri nama jelas pada file hasil ekstrak (misalnya `Kontrak_TandaTangan.pdf`) agar Anda tidak salah melampirkan dokumen rahasia utuh saat membalas email dengan cepat. Periksa pula jumlah halaman, margin cetak, dan ketajaman tulisan di layar ponsel sebelum mengirim. Jika perlu menggabungkan potongan halaman dari beberapa file PDF berbeda, satukan langsung memakai Gabung PDF secara lokal di memori browser tanpa unggah ke server luar.",
+            "Sebelum mengirim file baru, buka sebentar di komputer maupun ponsel untuk memastikan seluruh tabel, font, dan margin tetap rapi dan lengkap."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah ekstrak halaman menurunkan ketajaman?",
+          "answer": "Tidak. Halaman asli PDF disalin langsung tanpa diubah menjadi gambar."
+        },
+        {
+          "question": "Bisakah mengambil halaman acak seperti 2, 5, dan 10-12?",
+          "answer": "Ya. Ketik rentang atau klik thumbnail untuk mengekspornya dalam satu PDF."
+        },
+        {
+          "question": "Apakah file PDF asli ikut berubah?",
+          "answer": "Tidak pernah. Dokumen asli tetap utuh di perangkat Anda."
+        }
+      ],
+      "conclusion": [
+        "Ambil hanya halaman penting dengan kualitas asli dan privasi terjaga. Buka [Ekstrak Halaman PDF](/extract-pdf-pages) sekarang."
+      ],
+      "readTime": "4 mnt baca"
+    },
+    "th": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "th",
+      "slug": "dueng-na-pdf-bantuek-na-thi-tongkan-fri",
+      "title": "ดึงหน้า PDF: บันทึกเฉพาะหน้าที่ต้องการโดยไม่ลดคุณภาพ",
+      "shortTitle": "ดึงหน้า PDF",
+      "category": "คู่มือจัดการหน้า",
+      "tags": [
+        "ดึงหน้า PDF",
+        "บันทึกเฉพาะหน้า",
+        "ช่วงหน้า PDF",
+        "คมชัด"
+      ],
+      "seoTitle": "ดึงหน้า PDF ฟรี — บันทึกเฉพาะหน้าที่ต้องการคมชัด",
+      "seoDescription": "เลือกหน้า PDF เฉพาะเจาะจงด้วยภาพตัวอย่างหรือช่วงหน้าเช่น 2, 4-7 แล้วส่งออกเป็นไฟล์เดียวหรือไฟล์แยกโดยไม่เสียความคมชัดในเบราว์เซอร์ของคุณ",
+      "keywords": [
+        "ดึงหน้า PDF",
+        "บันทึกบางหน้า PDF",
+        "แยกเฉพาะหน้า PDF ฟรี",
+        "เลือกช่วงหน้า PDF"
+      ],
+      "featuredImageAlt": "ตัวเลือกภาพตัวอย่างสำหรับดึงหน้า 2 และ 4-7 จากไฟล์ PDF",
+      "visualGuideAlt": "แผนภาพคู่มือการดึงหน้า PDF พร้อมตัวอย่างช่วงหน้า",
+      "visualGuideCaption": "คัดลอกหน้าต้นฉบับโดยไม่เสียความคมชัด แทนการสั่งพิมพ์เป็น PDF ที่เพิ่มขอบขาว",
+      "excerpt": "ดึงเฉพาะหน้าลายเซ็นหรือหน้า 4-7 จากเอกสารยาวโดยไม่ลดความคมชัดและไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "intro": [
+        "บ่อยครั้งคุณไม่จำเป็นต้องแยกสัญญา 80 หน้าทั้งหมด แต่ต้องการเพียงหน้าลงนาม ใบแจ้งหนี้ใบเดียว หรือหน้า 4 ถึง 7 เพื่อส่งต่อทางอีเมล",
+        "การใช้คำสั่งพิมพ์เป็น PDF มักเพิ่มขอบขาวและทำให้ลิงก์หาย แต่ [ดึงหน้า PDF](/extract-pdf-pages) คัดลอกหน้าต้นฉบับได้ทันทีในเบราว์เซอร์"
+      ],
+      "sections": [
+        {
+          "heading": "ความต่างของดึงหน้า แยกไฟล์ และลบหน้า",
+          "paragraphs": [
+            "ใช้ดึงหน้าเมื่อต้องการเก็บเพียงไม่กี่หน้า (เช่น 3 จาก 50 หน้า) โดยไม่แตะต้นฉบับ ใช้ [แยก PDF](/blog/how-to-split-pdf-pages) หากแบ่งทั้งไฟล์ หรือ [ลบหน้า PDF](/delete-pdf-pages) เมื่อต้องการเอาออกแค่บางแผ่น"
+          ],
+          "bullets": [
+            "คลิกภาพตัวอย่างหรือพิมพ์ช่วงหน้า เช่น 1, 5, 9-12",
+            "ส่งออกรวมเป็น PDF เดียวหรือแยกไฟล์รายหน้า",
+            "คงความคมชัดตัวอักษรและความเป็นส่วนตัวในเครื่อง"
+          ],
+          "subsections": [
+            {
+              "heading": "เลขหน้าที่พิมพ์ต่างจากลำดับจริงในไฟล์",
+              "paragraphs": [
+                "หน้าปกและสารบัญทำให้เลขหน้าคลาดเคลื่อน เช่น เลขพิมพ์ 12 อาจอยู่ลำดับที่ 16 จึงควรดูจากภาพตัวอย่างเสมอ"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการดึงเฉพาะหน้า",
+          "paragraphs": [
+            "เปิด [ดึงหน้า PDF](/extract-pdf-pages) ในเบราว์เซอร์:"
+          ],
+          "bullets": [
+            "ขั้นตอน 1: โหลดไฟล์ PDF เข้าหน่วยความจำเครื่อง",
+            "ขั้นตอน 2: คลิกภาพตัวอย่างที่ต้องการหรือพิมพ์ 2, 4-7",
+            "ขั้นตอน 3: เลือกรวมเป็นไฟล์เดียวหรือแยกเป็นไฟล์ย่อย",
+            "ขั้นตอน 4: ดาวน์โหลดไฟล์ใหม่แบบไม่มีลายน้ำ"
+          ]
+        },
+        {
+          "heading": "ตัวอย่างการใช้งานและการแก้ปัญหา",
+          "paragraphs": [
+            "ทีมกฎหมายส่งเฉพาะหน้าลงนามเพื่อลดความเสี่ยงข้อมูลรั่วไหล นักเรียนเลือกเฉพาะบทสอบก่อนนำไปใช้กับ [ไฮไลต์ PDF](/highlight-pdf) หรือ [PDF เป็นโน้ต](/pdf-to-notes) คั่นหน้าเดี่ยวด้วยจุลภาคและช่วงด้วยขีด หากไฟล์มีรหัสผ่าน ให้ปลดล็อกก่อนผ่าน [ปลดล็อก PDF](/unlock-pdf) และตรวจหน้าแรกกับหน้าสุดท้ายก่อนส่งเสมอ"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "การดึงหน้าทำให้ความคมชัดลดลงไหม",
+          "answer": "ไม่ลดลง เพราะคัดลอกข้อมูลหน้าต้นฉบับโดยไม่แปลงเป็นรูปภาพ"
+        },
+        {
+          "question": "ดึงหน้าแบบไม่ต่อเนื่องเช่น 2, 5 และ 10-12 ได้ไหม",
+          "answer": "ได้ พิมพ์ช่วงหรือคลิกภาพตัวอย่างแล้วส่งออกเป็นไฟล์เดียวได้เลย"
+        },
+        {
+          "question": "ไฟล์ PDF ต้นฉบับจะเปลี่ยนไหม",
+          "answer": "ไม่เปลี่ยน ต้นฉบับยังอยู่ครบถ้วนบนอุปกรณ์ของคุณ"
+        }
+      ],
+      "conclusion": [
+        "ดึงเฉพาะหน้าที่จำเป็นด้วยความคมชัดระดับต้นฉบับและความปลอดภัยสูงสุด เปิด [ดึงหน้า PDF](/extract-pdf-pages) เลย"
+      ],
+      "readTime": "อ่าน 4 นาที"
+    },
+    "vi": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "vi",
+      "slug": "trich-xuat-trang-pdf-luu-trang-tuy-chon-mien-phi",
+      "title": "Trích xuất trang PDF: Lưu đúng các trang bạn cần không mất nét",
+      "shortTitle": "Trích xuất trang PDF",
+      "category": "Hướng dẫn sắp xếp",
+      "tags": [
+        "Trích xuất trang PDF",
+        "Lưu trang PDF",
+        "Khoảng trang",
+        "Không giảm chất lượng"
+      ],
+      "seoTitle": "Trích xuất trang PDF miễn phí — Chọn trang chính xác",
+      "seoDescription": "Chọn chính xác các trang PDF qua ảnh thu nhỏ hoặc khoảng như 2, 4-7 để xuất thành một tệp gọn hoặc từng tệp rời ngay trên trình duyệt không mất nét.",
+      "keywords": [
+        "trích xuất trang PDF",
+        "lưu trang tùy chọn PDF",
+        "tách một vài trang PDF",
+        "chọn khoảng trang PDF"
+      ],
+      "featuredImageAlt": "Chọn ảnh thu nhỏ để trích xuất trang 2 và 4-7 từ tệp PDF",
+      "visualGuideAlt": "Sơ đồ hướng dẫn trích xuất trang PDF theo khoảng số",
+      "visualGuideCaption": "Sao chép trực tiếp trang gốc sắc nét thay vì dùng In thành PDF làm lệch lề.",
+      "excerpt": "Chỉ cần trang chữ ký hoặc trang 4-7 từ tệp PDF dài? Trích xuất ngay trên trình duyệt không mờ nét, không tải lên.",
+      "intro": [
+        "Nhiều lúc bạn không muốn cắt nát cả hợp đồng 80 trang mà chỉ cần lấy đúng trang đã ký, một hóa đơn lẻ hoặc trang 4 đến 7 để gửi email.",
+        "Lệnh In thành PDF thường thêm lề trắng và làm mất liên kết. Dùng [Trích xuất trang PDF](/extract-pdf-pages) sẽ sao chép nguyên bản gốc cục bộ trong trình duyệt."
+      ],
+      "sections": [
+        {
+          "heading": "Khác biệt giữa Trích xuất, Tách và Xóa trang",
+          "paragraphs": [
+            "Dùng Trích xuất khi muốn giữ một vài trang nhỏ (ví dụ 3 trên 50 trang) mà vẫn nguyên bản gốc. Dùng [Tách PDF](/blog/how-to-split-pdf-pages) khi chia toàn bộ tệp hoặc [Xóa trang PDF](/delete-pdf-pages) khi bỏ bớt ít tờ."
+          ],
+          "bullets": [
+            "Nhấp ảnh thu nhỏ hoặc nhập khoảng như 1, 5, 9-12.",
+            "Xuất gộp thành một PDF hoặc nhiều tệp riêng biệt.",
+            "Giữ nguyên phông chữ vector, độ nét và bảo mật cục bộ."
+          ],
+          "subsections": [
+            {
+              "heading": "Số trang in khác với thứ tự thực trong PDF",
+              "paragraphs": [
+                "Trang bìa và mục lục làm lệch số: trang in 12 có thể nằm ở vị trí 16. Hãy nhìn ảnh thu nhỏ để chọn đúng phần cần trích xuất."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước trích xuất đúng trang cần dùng",
+          "paragraphs": [
+            "Mở [Trích xuất trang PDF](/extract-pdf-pages) trên trình duyệt:"
+          ],
+          "bullets": [
+            "Bước 1: Tải tệp PDF cục bộ vào bộ nhớ.",
+            "Bước 2: Chọn ảnh thu nhỏ hoặc nhập 2, 4-7.",
+            "Bước 3: Chọn xuất gộp hay từng tệp đơn.",
+            "Bước 4: Tải tệp PDF mới không đóng dấu."
+          ]
+        },
+        {
+          "heading": "Ví dụ thực tế và tránh lỗi nhập khoảng",
+          "paragraphs": [
+            "Bộ phận pháp lý chỉ gửi trang chữ ký nhằm giảm lộ điều khoản khác. Sinh viên tách chương ôn tập trước khi mở [Tô sáng PDF](/highlight-pdf) hoặc [PDF sang Ghi chú](/pdf-to-notes). Ngăn cách trang lẻ bằng dấu phẩy và đoạn liền bằng dấu gạch ngang. Tệp có mật khẩu cần qua [Mở khóa PDF](/unlock-pdf) trước. Luôn kiểm tra trang đầu, cuối và đặt tên rõ ràng."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Trích xuất trang có làm giảm chất lượng không?",
+          "answer": "Không, dữ liệu gốc được sao chép nguyên vẹn không nén thành ảnh."
+        },
+        {
+          "question": "Có lấy được các trang 2, 5 và 10-12 cùng lúc không?",
+          "answer": "Có, nhập khoảng hoặc nhấp ảnh thu nhỏ để xuất chung một PDF."
+        },
+        {
+          "question": "Tệp PDF gốc có bị thay đổi không?",
+          "answer": "Không bao giờ, bản gốc luôn giữ nguyên trên thiết bị."
+        }
+      ],
+      "conclusion": [
+        "Lấy đúng những trang cần thiết với độ nét gốc và bảo mật tối đa. Mở [Trích xuất trang PDF](/extract-pdf-pages) ngay."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "sv",
+      "slug": "extrahera-pdf-sidor-spara-valda-gratis",
+      "title": "Extrahera PDF-sidor: Spara bara sidorna du behöver utan förlust",
+      "shortTitle": "Extrahera PDF-sidor",
+      "category": "Organisationsguider",
+      "tags": [
+        "Extrahera PDF-sidor",
+        "Spara sidor",
+        "Sidintervall",
+        "Förlustfritt"
+      ],
+      "seoTitle": "Extrahera PDF-sidor gratis — Exakt urval utan förlust",
+      "seoDescription": "Välj specifika PDF-sidor med miniatyrer eller intervall som 2, 4-7 och exportera förlustfritt som en samlad fil eller enskilda PDF:er i webbläsaren.",
+      "keywords": [
+        "extrahera PDF sidor",
+        "spara valda sidor PDF",
+        "plocka ut sidor ur PDF gratis",
+        "sidintervall PDF"
+      ],
+      "featuredImageAlt": "Visuell miniatyrväljare som extraherar sidorna 2 och 4-7 ur en PDF",
+      "visualGuideAlt": "Visuell guide Extrahera PDF-sidor med intervallsyntax",
+      "visualGuideCaption": "Kopierar originalsidor förlustfritt i stället för Skriv ut till PDF med extra marginaler.",
+      "excerpt": "Plocka ut bara signatursidan eller sidorna 4-7 från en lång PDF utan kvalitetsförlust eller uppladdning.",
+      "intro": [
+        "Ofta behöver du inte dela ett helt 80-sidigt avtal utan bara spara signatursidan, en enda faktura eller sidorna 4 till 7.",
+        "Skriv ut till PDF lägger ofta till marginaler och tar bort länkar. Med [Extrahera PDF-sidor](/extract-pdf-pages) kopierar du originalsidorna förlustfritt lokalt i webbläsaren."
+      ],
+      "sections": [
+        {
+          "heading": "Extrahera vs. Dela vs. Ta bort sidor",
+          "paragraphs": [
+            "Välj Extrahera när du vill behålla ett litet urval (exempelvis 3 av 50 sidor) utan att ändra originalet. Använd [Dela PDF](/blog/how-to-split-pdf-pages) för att klyva hela filen eller [Ta bort PDF-sidor](/delete-pdf-pages) när bara några blad ska bort."
+          ],
+          "bullets": [
+            "Klickbara miniatyrer eller egna intervall som 1, 5, 9-12.",
+            "Export till en samlad PDF eller separata enkelsidor.",
+            "Behåller vektortypsnitt, skärpa och lokal integritet."
+          ],
+          "subsections": [
+            {
+              "heading": "Tryckt sidnummer mot faktisk PDF-plats",
+              "paragraphs": [
+                "Omslag och innehållsförteckningar förskjuter räkningen: tryckt sida 12 kan ligga på plats 16. Kontrollera alltid miniatyrbilderna så du inte får fel bilaga."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: spara exakta PDF-sidor",
+          "paragraphs": [
+            "Öppna [Extrahera PDF-sidor](/extract-pdf-pages) i webbläsaren:"
+          ],
+          "bullets": [
+            "Steg 1: Ladda din PDF lokalt i minnet.",
+            "Steg 2: Klicka på önskade miniatyrer eller skriv 2, 4-7.",
+            "Steg 3: Välj en kombinerad fil eller separata PDF:er.",
+            "Steg 4: Ladda ner ditt nya dokument utan vattenstämpel."
+          ]
+        },
+        {
+          "heading": "Praktiska exempel och felsökning",
+          "paragraphs": [
+            "Juridikteam delar bara signatursidan för att minska spridning av övriga villkor. Studenter tar ut rätt kapitel före [Markera PDF](/highlight-pdf) eller [PDF till anteckningar](/pdf-to-notes). Skilj enstaka sidor med kommatecken och serier med bindestreck. Låsta filer öppnas först med behörigt lösenord i [Lås upp PDF](/unlock-pdf). Granska första och sista sidan samt döp om filen tydligt innan den skickas vidare.",
+            "Döp genast om det extraherade dokumentet tydligt (exempelvis `Avtal_Signatur.pdf`) så att du aldrig av misstag bifogar hela den konfidentiella originalfilen i ett snabbt mejl. Kontrollera också totala sidantalet, marginaler och läsbarhet i mobilen före utskick. Behöver du samla utdrag från flera olika PDF-filer kombinerar du dem direkt därefter med Slå ihop PDF helt lokalt i webbläsarens minne utan någon molnuppladdning.",
+            "Öppna den nya filen kort på dator eller mobil före utskick så att du ser att tabeller, typsnitt och marginaler är helt intakta."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Försämras skärpan när man extraherar sidor?",
+          "answer": "Nej. Originalets PDF-data kopieras direkt utan att göras om till bilder."
+        },
+        {
+          "question": "Kan jag ta ut sidorna 2, 5 och 10-12 samtidigt?",
+          "answer": "Ja. Ange intervallet eller klicka på miniatyrerna för en ren samlad PDF."
+        },
+        {
+          "question": "Ändras min original-PDF?",
+          "answer": "Aldrig. Originalet ligger kvar orört på din enhet."
+        }
+      ],
+      "conclusion": [
+        "Plocka ut exakt de viktiga sidorna skarpt och säkert utan molnuppladdning. Öppna [Extrahera PDF-sidor](/extract-pdf-pages) nu."
+      ],
+      "readTime": "4 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "ca",
+      "slug": "extreure-pagines-pdf-desar-seleccionades-gratis",
+      "title": "Extreure pàgines PDF: Desa només les pàgines que necessites sense pèrdua",
+      "shortTitle": "Extreure pàgines PDF",
+      "category": "Guies d'organització",
+      "tags": [
+        "Extreure pàgines PDF",
+        "Desar pàgines",
+        "Interval PDF",
+        "Sense pèrdua"
+      ],
+      "seoTitle": "Extreure pàgines PDF gratis — Selecció exacta",
+      "seoDescription": "Tria pàgines concretes d'un PDF amb miniatures visuals o intervals com 2, 4-7 i exporta-les en un únic fitxer o PDFs separats sense pèrdua de qualitat.",
+      "keywords": [
+        "extreure pàgines PDF",
+        "desar pàgines seleccionades PDF",
+        "treure fulles PDF gratis",
+        "interval pàgines PDF"
+      ],
+      "featuredImageAlt": "Selector visual de miniatures extraient les pàgines 2 i 4-7 d'un PDF",
+      "visualGuideAlt": "Guia visual Extreure pàgines PDF amb exemples d'intervals",
+      "visualGuideCaption": "Copia pàgines originals sense pèrdua evitant marges afegits per Imprimir com PDF.",
+      "excerpt": "Treu només la pàgina signada o les pàgines 4-7 d'un PDF llarg sense perdre nitidesa ni pujar fitxers.",
+      "intro": [
+        "Sovint no cal tallar tot un contracte de 80 pàgines, sinó extreure únicament el full signat, una factura puntual o les pàgines 4 a 7 per correu.",
+        "Imprimir com PDF afegeix marges i perd enllaços. Amb [Extreure pàgines PDF](/extract-pdf-pages) copies les pàgines exactes originals dins el navegador."
+      ],
+      "sections": [
+        {
+          "heading": "Extreure, Dividir o Suprimir pàgines",
+          "paragraphs": [
+            "Usa Extreure quan vulguis quedar-te un subconjunt petit (p. ex. 3 de 50 pàgines) deixant intacte l'original. Per partir tot el document usa [Dividir PDF](/blog/how-to-split-pdf-pages) i per treure dues fulles [Suprimir pàgines PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Miniatures clicables o intervals com 1, 5, 9-12.",
+            "Exportació en un sol PDF o fitxers individuals.",
+            "Conserva fonts vectorials, nitidesa i privadesa local."
+          ],
+          "subsections": [
+            {
+              "heading": "Número imprès respecte a l'índex real del PDF",
+              "paragraphs": [
+                "Les portades desplacen la numeració: la pàgina impresa 12 pot estar a l'índex 16. Fia't de les miniatures per no extreure l'annex equivocat."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: extreure pàgines concretes",
+          "paragraphs": [
+            "Obre [Extreure pàgines PDF](/extract-pdf-pages) des del navegador:"
+          ],
+          "bullets": [
+            "Pas 1: Carrega el PDF localment a la memòria.",
+            "Pas 2: Clica les miniatures o escriu 2, 4-7.",
+            "Pas 3: Tria un PDF combinat o fitxers separats.",
+            "Pas 4: Descarrega el nou fitxer sense marques d'aigua."
+          ]
+        },
+        {
+          "heading": "Exemples pràctics i correcció d'errors",
+          "paragraphs": [
+            "Els equips legals comparteixen només el full signat per reduir l'exposició de dades. Els estudiants separen capítols abans de fer servir [Ressaltar PDF](/highlight-pdf) o [PDF a Notes](/pdf-to-notes). Separa números amb comes i trams amb guió. Si el PDF té contrasenya autoritzada, passa'l primer per [Desbloquejar PDF](/unlock-pdf). Revisa la primera i última pàgina extreta abans d'enviar el document.",
+            "Canvia de seguida el nom del fitxer extret per un d'explícit (per exemple `Contracte_Signatura.pdf`) per no adjuntar mai per error tot l'expedient confidencial complet. Verifica també el nombre total de pàgines, els marges i la lectura al mòbil abans d'enviar-lo. Si necessites ajuntar fragments trets de diversos PDFs diferents, uneix-los tot seguit localment amb Unir PDF dins la memòria del navegador sense pujar res a la xarxa."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Extreure pàgines baixa la qualitat del text?",
+          "answer": "No. Els fluxos originals del PDF es copien sense pèrdua ni conversió a imatge."
+        },
+        {
+          "question": "Puc treure pàgines no consecutives com 2, 5 i 10-12?",
+          "answer": "Sí. Escriu l'interval o clica les miniatures per exportar-les juntes en un PDF."
+        },
+        {
+          "question": "Es modifica el fitxer PDF original?",
+          "answer": "Mai. L'original roman intacte al dispositiu."
+        }
+      ],
+      "conclusion": [
+        "Extreu només les pàgines essencials amb nitidesa original i privadesa total. Obre [Extreure pàgines PDF](/extract-pdf-pages) ara."
+      ],
+      "readTime": "4 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "bg",
+      "slug": "izvlichane-stranitsi-pdf-zapazvane-bez-zaguba",
+      "title": "Извличане на PDF страници: запазете само нужните листове без загуба",
+      "shortTitle": "Извличане на страници",
+      "category": "Ръководства за организация",
+      "tags": [
+        "Извличане на страници",
+        "Запазване на PDF",
+        "Диапазон",
+        "Без загуба"
+      ],
+      "seoTitle": "Извличане на PDF страници безплатно — точен избор",
+      "seoDescription": "Изберете конкретни PDF страници чрез миниатюри или диапазони като 2, 4-7 и ги експортирайте без загуба като един файл или отделни PDF документи.",
+      "keywords": [
+        "извличане на страници PDF",
+        "запазване избрани страници PDF",
+        "отделяне на листове PDF",
+        "диапазон страници PDF"
+      ],
+      "featuredImageAlt": "Визуален избор на миниатюри за извличане на страници 2 и 4-7 от PDF",
+      "visualGuideAlt": "Визуално ръководство за извличане на PDF страници с примери",
+      "visualGuideCaption": "Копира оригиналните страници без загуба вместо Печат като PDF с нежелани полета.",
+      "excerpt": "Извадете само подписания лист или страници 4-7 от дълъг PDF без загуба на яснота и без качване.",
+      "intro": [
+        "Често не е нужно да режете цял договор от 80 страници, а просто да отделите подписания лист, една фактура или страници 4–7 за изпращане по имейл.",
+        "Печатът като PDF често добавя бели полета и губи връзки. С [Извлечи PDF страници](/extract-pdf-pages) копирате оригиналните листове без загуба локално в браузъра."
+      ],
+      "sections": [
+        {
+          "heading": "Извличане срещу Разделяне и Изтриване",
+          "paragraphs": [
+            "Ползвайте Извличане, когато пазите малка извадка (напр. 3 от 50 страници) без да пипате оригинала. За пълно разделяне изберете [Раздели PDF](/blog/how-to-split-pdf-pages), а за премахване на няколко листа — [Изтрий PDF страници](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Кликаеми миниатюри или диапазони като 1, 5, 9-12.",
+            "Експорт в един общ PDF или отделни файлове.",
+            "Запазва векторните шрифтове, качеството и локалната поверителност."
+          ],
+          "subsections": [
+            {
+              "heading": "Печатен номер срещу реален индекс на PDF",
+              "paragraphs": [
+                "Кориците и съдържанието изместват номерацията: печатна страница 12 може да е на позиция 16. Разчитайте на миниатюрите, за да не извлечете грешен раздел."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: запазване на точни страници",
+          "paragraphs": [
+            "Отворете [Извлечи PDF страници](/extract-pdf-pages) в браузъра си:"
+          ],
+          "bullets": [
+            "Стъпка 1: Заредете PDF файла локално в паметта.",
+            "Стъпка 2: Кликнете миниатюрите или въведете 2, 4-7.",
+            "Стъпка 3: Изберете един общ файл или отделни страници.",
+            "Стъпка 4: Изтеглете новия документ без воден знак."
+          ]
+        },
+        {
+          "heading": "Практически примери и отстраняване на грешки",
+          "paragraphs": [
+            "Правните екипи изпращат само подписания лист за по-голяма сигурност. Студентите отделят нужните глави преди работа с [Маркирай PDF](/highlight-pdf) или [PDF към бележки](/pdf-to-notes). Отделяйте номерата със запетая, а интервалите с тире. Защитените файлове първо отключете с валидната си парола през [Отключи PDF](/unlock-pdf). Накрая проверете първата и последната страница и задайте ясно име на файла.",
+            "Преименувайте веднага извлечения файл ясно (например `Dogovor_Podpis.pdf`), за да не прикачите по погрешка целия поверителен документ в бърз имейл. Проверете също общия брой страници, полетата и четимостта на телефона преди изпращане. Ако трябва да обедините извадки от няколко различни PDF файла, използвайте веднага след това Обедини PDF локално в паметта на браузъра си без качване в облак.",
+            "Преди изпращане отворете новия файл на компютър и телефон, за да се уверите, че таблиците, шрифтовете и полетата са запазени напълно.",
+            "След като изтеглите извлечените страници, отворете новия PDF файл в отделен раздел на браузъра и проверете първата и последната страница, за да сте сигурни в правилния ред и четливостта."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Намалява ли качеството при извличане?",
+          "answer": "Не. Оригиналните PDF потоци се копират директно без превръщане в изображения."
+        },
+        {
+          "question": "Мога ли да извлека непоследователни страници 2, 5 и 10-12?",
+          "answer": "Да. Въведете диапазона или отбележете миниатюрите за експорт в един PDF."
+        },
+        {
+          "question": "Променя ли се оригиналният ми файл?",
+          "answer": "Никога. Изходният файл остава непокътнат на вашето устройство."
+        }
+      ],
+      "conclusion": [
+        "Отделете точно важните страници с оригинална яснота и пълна поверителност. Отворете [Извлечи PDF страници](/extract-pdf-pages) сега."
+      ],
+      "readTime": "4 мин четене"
+    },
+    "el": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "el",
+      "slug": "exagogi-selidon-pdf-apothikeusi-epilegmenon-dorean",
+      "title": "Εξαγωγή σελίδων PDF: Κρατήστε μόνο τις σελίδες που χρειάζεστε",
+      "shortTitle": "Εξαγωγή σελίδων PDF",
+      "category": "Οδηγοί οργάνωσης",
+      "tags": [
+        "Εξαγωγή σελίδων PDF",
+        "Αποθήκευση σελίδων",
+        "Εύρος PDF",
+        "Χωρίς απώλεια"
+      ],
+      "seoTitle": "Εξαγωγή σελίδων PDF δωρεάν — Ακριβής επιλογή",
+      "seoDescription": "Επιλέξτε συγκεκριμένες σελίδες PDF με μικρογραφίες ή εύρη όπως 2, 4-7 και εξαγάγετέ τις χωρίς απώλεια σε ένα αρχείο ή ξεχωριστά PDF στον browser.",
+      "keywords": [
+        "εξαγωγή σελίδων PDF",
+        "αποθήκευση επιλεγμένων σελίδων PDF",
+        "αφαίρεση σελίδων από PDF",
+        "εύρος σελίδων PDF"
+      ],
+      "featuredImageAlt": "Επιλογέας μικρογραφιών για εξαγωγή των σελίδων 2 και 4-7 από PDF",
+      "visualGuideAlt": "Οπτικός οδηγός εξαγωγής σελίδων PDF με παραδείγματα εύρους",
+      "visualGuideCaption": "Αντιγράφει τις αρχικές σελίδες χωρίς απώλεια αντί για Εκτύπωση σε PDF με περιττά περιθώρια.",
+      "excerpt": "Πάρτε μόνο τη σελίδα υπογραφής ή τις σελίδες 4-7 από ένα μεγάλο PDF χωρίς απώλεια ποιότητας ή ανέβασμα.",
+      "intro": [
+        "Συχνά δεν χρειάζεται να κόψετε ολόκληρο συμβόλαιο 80 σελίδων, παρά μόνο τη σελίδα υπογραφής, ένα τιμολόγιο ή τις σελίδες 4 έως 7.",
+        "Η Εκτύπωση σε PDF προσθέτει περιθώρια και συχνά σβήνει συνδέσμους. Με την [Εξαγωγή σελίδων PDF](/extract-pdf-pages) αντιγράφετε τις αρχικές σελίδες τοπικά στον browser."
+      ],
+      "sections": [
+        {
+          "heading": "Εξαγωγή vs. Διαίρεση vs. Διαγραφή σελίδων",
+          "paragraphs": [
+            "Επιλέξτε Εξαγωγή όταν θέλετε ένα μικρό υποσύνολο (π.χ. 3 από 50 σελίδες) αφήνοντας ανέπαφο το πρωτότυπο. Χρησιμοποιήστε [Διαίρεση PDF](/blog/how-to-split-pdf-pages) για πλήρες χώρισμα ή [Διαγραφή σελίδων PDF](/delete-pdf-pages) για λίγα περιττά φύλλα."
+          ],
+          "bullets": [
+            "Μικρογραφίες με κλικ ή προσαρμοσμένα εύρη όπως 1, 5, 9-12.",
+            "Εξαγωγή ως ενιαίο PDF ή ξεχωριστά μεμονωμένα αρχεία.",
+            "Διατηρεί διανυσματικές γραμματοσειρές, ευκρίνεια και τοπικό απόρρητο."
+          ],
+          "subsections": [
+            {
+              "heading": "Τυπωμένος αριθμός vs. πραγματική θέση PDF",
+              "paragraphs": [
+                "Εξώφυλλα και πίνακες περιεχομένων μετακινούν την αρίθμηση: η σελίδα 12 μπορεί να βρίσκεται στη θέση 16. Ελέγξτε τις μικρογραφίες για να μην πάρετε λάθος παράρτημα."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: εξαγωγή συγκεκριμένων σελίδων",
+          "paragraphs": [
+            "Ανοίξτε την [Εξαγωγή σελίδων PDF](/extract-pdf-pages) στον browser:"
+          ],
+          "bullets": [
+            "Βήμα 1: Φορτώστε το PDF τοπικά στη μνήμη.",
+            "Βήμα 2: Επιλέξτε μικρογραφίες ή πληκτρολογήστε 2, 4-7.",
+            "Βήμα 3: Διαλέξτε ενιαίο PDF ή ξεχωριστές σελίδες.",
+            "Βήμα 4: Κατεβάστε το νέο αρχείο χωρίς υδατογράφημα."
+          ]
+        },
+        {
+          "heading": "Πρακτικά παραδείγματα και επίλυση λαθών",
+          "paragraphs": [
+            "Νομικά τμήματα στέλνουν μόνο τη σελίδα υπογραφής περιορίζοντας την έκθεση δεδομένων. Φοιτητές απομονώνουν κεφάλαια πριν από [Επισήμανση PDF](/highlight-pdf) ή [PDF σε Σημειώσεις](/pdf-to-notes). Χωρίστε μονές σελίδες με κόμμα και διαστήματα με παύλα. Τα κλειδωμένα αρχεία ανοίγουν πρώτα στο [Ξεκλείδωμα PDF](/unlock-pdf) με τον έγκυρο κωδικό σας. Ελέγξτε πάντα την πρώτη και την τελευταία σελίδα πριν την αποστολή.",
+            "Μετονομάστε αμέσως το εξαγόμενο αρχείο καθαρά (π.χ. `Symvolaio_Ypografi.pdf`) ώστε να μην επισυνάψετε κατά λάθος ολόκληρο το απόρρητο έγγραφο σε ένα βιαστικό email. Ελέγξτε επίσης τον συνολικό αριθμό σελίδων, τα περιθώρια και την ανάγνωση στο κινητό πριν την αποστολή. Αν θέλετε να ενώσετε αποσπάσματα από πολλά διαφορετικά PDF, συνδυάστε τα αμέσως με Συγχώνευση PDF τοπικά στη μνήμη του browser χωρίς αποστολή αρχείων.",
+            "Πριν από την αποστολή, ανοίξτε το νέο αρχείο σε υπολογιστή και κινητό ώστε να βεβαιωθείτε ότι πίνακες, γραμματοσειρές και περιθώρια έμειναν ανέπαφα."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Χάνεται ποιότητα κατά την εξαγωγή σελίδων;",
+          "answer": "Όχι. Τα αρχικά δεδομένα PDF αντιγράφονται χωρίς μετατροπή σε εικόνα."
+        },
+        {
+          "question": "Μπορώ να εξαγάγω τις σελίδες 2, 5 και 10-12 μαζί;",
+          "answer": "Ναι. Πληκτρολογήστε το εύρος ή επιλέξτε τις μικρογραφίες για εξαγωγή σε ένα PDF."
+        },
+        {
+          "question": "Αλλάζει το αρχικό μου αρχείο PDF;",
+          "answer": "Ποτέ. Το πρωτότυπο παραμένει ανέπαφο στη συσκευή σας."
+        }
+      ],
+      "conclusion": [
+        "Αποθηκεύστε ακριβώς τις απαραίτητες σελίδες με αρχική ευκρίνεια και ιδιωτικότητα. Ανοίξτε την [Εξαγωγή σελίδων PDF](/extract-pdf-pages) τώρα."
+      ],
+      "readTime": "4 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "uk",
+      "slug": "vytyahnuty-storinky-pdf-zberehty-vybrani-bezkoshtovno",
+      "title": "Витягнути сторінки PDF: збережіть лише потрібні аркуші без втрат",
+      "shortTitle": "Витягнути сторінки PDF",
+      "category": "Посібники з організації",
+      "tags": [
+        "Витягнути сторінки PDF",
+        "Зберегти сторінки",
+        "Діапазон PDF",
+        "Без втрат"
+      ],
+      "seoTitle": "Витягнути сторінки PDF безкоштовно — точний вибір",
+      "seoDescription": "Обирайте потрібні сторінки PDF за мініатюрами або діапазонами на кшталт 2, 4-7 і експортуйте без втрат одним файлом або окремими PDF у браузері.",
+      "keywords": [
+        "витягнути сторінки з PDF",
+        "зберегти вибрані сторінки PDF",
+        "дістати аркуші PDF",
+        "діапазон сторінок PDF"
+      ],
+      "featuredImageAlt": "Вибір мініатюр для витягування сторінок 2 та 4-7 із документа PDF",
+      "visualGuideAlt": "Наочна схема Витягнути сторінки PDF із прикладами діапазонів",
+      "visualGuideCaption": "Копіює оригінальні сторінки без втрат замість Друку у PDF із зайвими полями.",
+      "excerpt": "Витягніть лише аркуш із підписом або сторінки 4-7 із великого PDF без втрати якості та завантаження.",
+      "intro": [
+        "Часто не потрібно різати весь 80-сторінковий договір — достатньо витягти аркуш із підписом, один рахунок чи сторінки 4–7 для надсилання поштою.",
+        "Друк у PDF нерідко додає поля й прибирає посилання. З [Витягнути сторінки PDF](/extract-pdf-pages) ви копіюєте оригінальні сторінки без втрат локально в браузері."
+      ],
+      "sections": [
+        {
+          "heading": "Витягнути, Розділити чи Видалити сторінки",
+          "paragraphs": [
+            "Обирайте Витягнути, коли потрібна мала вибірка (напр., 3 із 50 аркушів), не змінюючи оригінал. Для повного поділу підійде [Розділити PDF](/blog/how-to-split-pdf-pages), а щоб прибрати кілька зайвих листів — [Видалити сторінки PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Зручні мініатюри або власні діапазони типу 1, 5, 9-12.",
+            "Експорт в один спільний PDF або окремі файли.",
+            "Зберігає векторні шрифти, чіткість і локальну приватність."
+          ],
+          "subsections": [
+            {
+              "heading": "Друкований номер і справжня позиція PDF",
+              "paragraphs": [
+                "Обкладинки та зміст зміщують нумерацію: надрукована сторінка 12 може стояти на 16-й позиції. Орієнтуйтесь на мініатюри, аби не витягти інший розділ чи додаток."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Крок за кроком: збереження потрібних сторінок",
+          "paragraphs": [
+            "Відкрийте [Витягнути сторінки PDF](/extract-pdf-pages) у браузері:"
+          ],
+          "bullets": [
+            "Крок 1: Завантажте PDF локально в пам'ять пристрою.",
+            "Крок 2: Натисніть потрібні мініатюри або введіть 2, 4-7.",
+            "Крок 3: Оберіть один об'єднаний файл або окремі аркуші.",
+            "Крок 4: Завантажте готовий PDF без водяних знаків."
+          ]
+        },
+        {
+          "heading": "Практичні приклади та вирішення помилок",
+          "paragraphs": [
+            "Юридичні відділи надсилають лише підписану сторінку, зменшуючи витік зайвих умов. Студенти виділяють потрібні глави перед роботою у [Виділити PDF](/highlight-pdf) або [PDF у нотатки](/pdf-to-notes). Відокремлюйте окремі номери комами, а проміжки — дефісом, не перевищуючи кількості сторінок. Захищені файли спочатку відкрийте з вашим дозволеним паролем у [Розблокувати PDF](/unlock-pdf). Наприкінці перегляньте першу й останню сторінку та задайте зрозумілу назву файла перед відправленням.",
+            "Обов'язково надайте витягнутому файлу зрозумілу назву (наприклад, `Dohovir_Pidpys.pdf`), щоб у поспіху випадково не прикріпити до листа весь конфіденційний пакет. Також перевірте загальну кількість сторінок, поля та чіткість на смартфоні перед відправленням. Якщо потрібно з'єднати уривки з кількох різних PDF-документів, об'єднайте їх одразу через Об'єднати PDF локально в пам'яті браузера без надсилання даних на сервери.",
+            "Перед відправленням відкрийте новий файл на комп'ютері та телефоні, щоб переконатися, що всі таблиці, шрифти, виноски та поля збереглися без жодних спотворень.",
+            "Після збереження відкрийте новий PDF в окремій вкладці браузера та швидко перевірте першу й останню сторінки, щоб переконатися у правильному порядку, чіткості шрифтів та відсутності зайвих аркушів."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи погіршується якість під час витягування?",
+          "answer": "Ні. Оригінальні потоки PDF копіюються без втрат і без перетворення на картинки."
+        },
+        {
+          "question": "Чи можна витягнути сторінки 2, 5 та 10-12 разом?",
+          "answer": "Так. Введіть діапазон або виберіть мініатюри для збереження в одному файлі PDF."
+        },
+        {
+          "question": "Чи змінюється початковий документ PDF?",
+          "answer": "Ніколи. Оригінал залишається недоторканим на вашому пристрої."
+        }
+      ],
+      "conclusion": [
+        "Зберігайте лише важливі аркуші з оригінальною чіткістю й без хмарних завантажень. Відкрийте [Витягнути сторінки PDF](/extract-pdf-pages) зараз."
+      ],
+      "readTime": "4 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "ms",
+      "slug": "ekstrak-halaman-pdf-simpan-pilihan-percuma",
+      "title": "Ekstrak Halaman PDF: Simpan Hanya Halaman Diperlukan Tanpa Kabur",
+      "shortTitle": "Ekstrak Halaman PDF",
+      "category": "Panduan Penyusunan",
+      "tags": [
+        "Ekstrak Halaman PDF",
+        "Simpan Halaman",
+        "Julat PDF",
+        "Tanpa Kehilangan"
+      ],
+      "seoTitle": "Ekstrak Halaman PDF Percuma — Pilihan Tepat Pantas",
+      "seoDescription": "Pilih halaman PDF tertentu melalui imej kecil atau julat seperti 2, 4-7 dan eksport sebagai satu fail bersih atau PDF berasingan tanpa kehilangan kualiti.",
+      "keywords": [
+        "ekstrak halaman PDF",
+        "simpan halaman pilihan PDF",
+        "tarik halaman PDF percuma",
+        "julat halaman PDF"
+      ],
+      "featuredImageAlt": "Pemilih imej kecil visual untuk mengekstrak halaman 2 dan 4-7 daripada PDF",
+      "visualGuideAlt": "Panduan visual Ekstrak Halaman PDF dengan contoh julat",
+      "visualGuideCaption": "Menyalin halaman asal tanpa kehilangan kualiti berbanding Cetak ke PDF yang menambah margin.",
+      "excerpt": "Tarik hanya halaman tandatangan atau julat 4-7 daripada PDF panjang tanpa kabur atau muat naik ke pelayan.",
+      "intro": [
+        "Selalunya anda tidak perlu memotong kontrak 80 halaman sepenuhnya, cukup sekadar mengambil halaman tandatangan, satu invois atau halaman 4 hingga 7 untuk e-mel.",
+        "Pilihan Cetak ke PDF kerap menambah margin serta membuang pautan. Dengan [Ekstrak Halaman PDF](/extract-pdf-pages) anda menyalin halaman asal secara tempatan dalam pelayar."
+      ],
+      "sections": [
+        {
+          "heading": "Beza Ekstrak, Pisah dan Padam halaman PDF",
+          "paragraphs": [
+            "Gunakan Ekstrak apabila hanya menyimpan kumpulan kecil (contohnya 3 daripada 50 halaman) tanpa menyentuh fail asal. Pilih [Pisah PDF](/blog/how-to-split-pdf-pages) bagi memecah keseluruhan fail atau [Padam Halaman PDF](/delete-pdf-pages) untuk membuang beberapa helai."
+          ],
+          "bullets": [
+            "Imej kecil boleh klik atau julat tersuai seperti 1, 5, 9-12.",
+            "Eksport satu PDF gabungan atau fail berasingan setiap halaman.",
+            "Mengekalkan fon vektor, ketajaman asal dan privasi tempatan."
+          ],
+          "subsections": [
+            {
+              "heading": "Nombor bercetak berbanding indeks sebenar PDF",
+              "paragraphs": [
+                "Muka hadapan dan isi kandungan menganjak penomboran: halaman cetak 12 mungkin berada di urutan 16. Sentiasa rujuk pratonton imej kecil supaya tidak tersalah ambil lampiran."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah mudah mengekstrak halaman tertentu",
+          "paragraphs": [
+            "Buka [Ekstrak Halaman PDF](/extract-pdf-pages) pada pelayar anda:"
+          ],
+          "bullets": [
+            "Langkah 1: Muatkan fail PDF secara tempatan ke dalam memori.",
+            "Langkah 2: Klik imej kecil yang dikehendaki atau taip 2, 4-7.",
+            "Langkah 3: Pilih satu PDF gabungan atau fail berasingan.",
+            "Langkah 4: Muat turun PDF baharu tanpa tera air."
+          ]
+        },
+        {
+          "heading": "Contoh amali dan penyelesaian ralat julat",
+          "paragraphs": [
+            "Pasukan undang-undang hanya menghantar halaman bertandatangan bagi mengurangkan pendedahan klausa lain. Pelajar mengasingkan bab penting sebelum membuka [Serlah PDF](/highlight-pdf) atau [PDF ke Nota](/pdf-to-notes). Asingkan halaman tunggal dengan koma dan julat berturutan dengan sengkang. Fail berkunci mesti dibuka dahulu melalui [Buka Kunci PDF](/unlock-pdf) menggunakan kata laluan sah anda. Semak halaman pertama dan terakhir lalu namakan semula fail dengan jelas sebelum menghantar.",
+            "Namakan semula fail yang diekstrak dengan jelas (seperti `Kontrak_Tandatangan.pdf`) supaya anda tidak tersalah melampirkan keseluruhan dokumen sulit semasa membalas e-mel dengan pantas. Semak juga jumlah halaman, margin cetakan dan kejelasan teks pada skrin telefon sebelum dihantar. Jika anda mahu menyatukan petikan daripada beberapa PDF berbeza, gabungkannya terus menggunakan Gabung PDF secara tempatan dalam memori pelayar tanpa muat naik.",
+            "Sebelum menghantar fail baharu, buka sekejap pada komputer dan telefon bagi memastikan semua jadual, fon dan margin kekal kemas serta lengkap."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah mengekstrak halaman menurunkan ketajaman?",
+          "answer": "Tidak. Halaman asal PDF disalin terus tanpa ditukar menjadi imej."
+        },
+        {
+          "question": "Bolehkah saya ambil halaman 2, 5 dan 10-12 serentak?",
+          "answer": "Ya. Taip julat atau klik imej kecil untuk eksport dalam satu PDF bersih."
+        },
+        {
+          "question": "Adakah fail PDF asal akan berubah?",
+          "answer": "Tidak pernah. Dokumen asal kekal utuh pada peranti anda."
+        }
+      ],
+      "conclusion": [
+        "Tarik hanya halaman penting dengan ketajaman asal dan privasi penuh. Buka [Ekstrak Halaman PDF](/extract-pdf-pages) sekarang."
+      ],
+      "readTime": "4 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "cs",
+      "slug": "extrahovat-stranky-pdf-ulozit-vybrane-zdarma",
+      "title": "Extrahovat stránky PDF: Uložte jen potřebné listy beze ztráty kvality",
+      "shortTitle": "Extrahovat stránky PDF",
+      "category": "Průvodce organizací",
+      "tags": [
+        "Extrahovat stránky PDF",
+        "Uložit stránky",
+        "Rozsah PDF",
+        "Bezztrátově"
+      ],
+      "seoTitle": "Extrahovat stránky PDF zdarma — Přesný výběr",
+      "seoDescription": "Vyberte konkrétní stránky PDF podle náhledů nebo rozsahů jako 2, 4-7 a exportujte je bezztrátově jako jeden soubor nebo jednotlivá PDF v prohlížeči.",
+      "keywords": [
+        "extrahovat stránky PDF",
+        "uložit vybrané stránky PDF",
+        "vytáhnout listy z PDF",
+        "rozsah stránek PDF"
+      ],
+      "featuredImageAlt": "Vizuální výběr náhledů pro extrakci stránek 2 a 4-7 z dokumentu PDF",
+      "visualGuideAlt": "Vizuální návod Extrahovat stránky PDF s příklady rozsahů",
+      "visualGuideCaption": "Kopíruje originální stránky bezztrátově místo Tisku do PDF s nechtěnými okraji.",
+      "excerpt": "Vytáhněte pouze podpisový list nebo stránky 4-7 z dlouhého PDF beze ztráty ostrosti a bez nahrávání.",
+      "intro": [
+        "Často nepotřebujete rozdělovat celou 80stránkovou smlouvu, ale jen vyjmout podepsaný list, jednu fakturu nebo stránky 4 až 7 k odeslání e-mailem.",
+        "Tisk do PDF často přidává bílé okraje a maže odkazy. S nástrojem [Extrahovat stránky PDF](/extract-pdf-pages) zkopírujete původní listy bezztrátově lokálně v prohlížeči."
+      ],
+      "sections": [
+        {
+          "heading": "Rozdíl mezi Extrahovat, Rozdělit a Smazat stránky",
+          "paragraphs": [
+            "Použijte Extrahovat, pokud chcete zachovat malý výběr (např. 3 z 50 stran) beze změny originálu. Pro úplné rozdělení zvolte [Rozdělit PDF](/blog/how-to-split-pdf-pages), pro odstranění pár listů [Smazat stránky PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Klikatelné náhledy nebo vlastní rozsahy jako 1, 5, 9-12.",
+            "Export do jednoho spojeného PDF nebo jednotlivých souborů.",
+            "Zachovává vektorová písma, ostrost i lokální soukromí."
+          ],
+          "subsections": [
+            {
+              "heading": "Tištěné číslo stránky oproti skutečnému pořadí PDF",
+              "paragraphs": [
+                "Obálky a obsahy posouvají číslování: tištěná strana 12 může být v souboru jako 16. list. Vždy se řiďte vizuálními náhledy, ať nevyberete špatnou přílohu."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: uložení přesných stránek PDF",
+          "paragraphs": [
+            "Otevřete [Extrahovat stránky PDF](/extract-pdf-pages) v prohlížeči:"
+          ],
+          "bullets": [
+            "Krok 1: Načtěte PDF lokálně do paměti zařízení.",
+            "Krok 2: Klikněte na potřebné náhledy nebo napište 2, 4-7.",
+            "Krok 3: Zvolte jeden spojený soubor nebo jednotlivé stránky.",
+            "Krok 4: Stáhněte nové PDF bez vodoznaku."
+          ]
+        },
+        {
+          "heading": "Praktické příklady a oprava chyb rozsahu",
+          "paragraphs": [
+            "Právní týmy posílají pouze podpisovou stranu, čímž omezují sdílení dalších klauzulí. Studenti si vyjmou konkrétní kapitolu před prací v [Zvýraznit PDF](/highlight-pdf) nebo [PDF na poznámky](/pdf-to-notes). Jednotlivé stránky oddělujte čárkou a úseky spojovníkem. Zaheslované soubory nejprve otevřete svým platným heslem přes [Odemknout PDF](/unlock-pdf). Po stažení ověřte první i poslední stranu a soubor jasně pojmenujte.",
+            "Vyjmutý soubor ihned pojmenujte srozumitelně (například `Smlouva_Podpis.pdf`), abyste ve spěchu omylem nepřiložili celý důvěrný originál. Před odesláním navíc zkontrolujte celkový počet stran, okraje a čitelnost na displeji telefonu. Potřebujete-li spojit výňatky z několika různých PDF souborů dohromady, sloučíte je hned potom nástrojem Sloučit PDF přímo lokálně v paměti prohlížeče bez odesílání dat do cloudu.",
+            "Před odesláním otevřete nový soubor na počítači i telefonu a ověřte, že tabulky, písma, okraje i číslování zůstaly zcela neporušené.",
+            "Po stažení otevřete nový PDF soubor na jiné kartě prohlížeče a rychle zkontrolujte první i poslední stránku, abyste ověřili správné pořadí, ostrou čitelnost textu a úplnost výběru před odesláním."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Snižuje extrakce ostrost textu nebo obrázků?",
+          "answer": "Ne. Originální datové proudy PDF se kopírují bezztrátově bez převodu na obrázky."
+        },
+        {
+          "question": "Mohu vybrat nenavazující stránky jako 2, 5 a 10-12?",
+          "answer": "Ano. Napište rozsah nebo označte náhledy a uložte je dohromady v jednom PDF."
+        },
+        {
+          "question": "Změní se můj původní soubor PDF?",
+          "answer": "Nikdy. Originál zůstane nedotčený na vašem zařízení."
+        }
+      ],
+      "conclusion": [
+        "Získejte jen důležité listy v plné kvalitě a soukromí bez cloudového nahrávání. Otevřete [Extrahovat stránky PDF](/extract-pdf-pages) nyní."
+      ],
+      "readTime": "4 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-27",
+      "sourceSlug": "extract-pdf-pages-save-selected-guide",
+      "locale": "ur",
+      "slug": "pdf-se-selected-pages-kaise-nikalen",
+      "title": "PDF صفحات نکالیں: صرف ضروری صفحے بغیر کوالٹی کھوئے محفوظ کریں",
+      "shortTitle": "PDF صفحات نکالیں",
+      "category": "ترتیب گائیڈز",
+      "tags": [
+        "PDF صفحات نکالیں",
+        "منتخب صفحے",
+        "صفحہ رینج",
+        "صاف رزلٹ"
+      ],
+      "seoTitle": "PDF سے منتخب صفحات مفت نکالیں — آسان طریقہ",
+      "seoDescription": "تصویری تھمب نیل یا 2, 4-7 جیسی رینج سے صرف ضروری PDF صفحات چنیں اور بغیر کوالٹی کھوئے ایک یا الگ فائلوں میں لوکل براؤزر میں محفوظ کریں۔",
+      "keywords": [
+        "pdf se selected pages kaise nikalen",
+        "extract pdf pages Urdu",
+        "pdf page range tarika",
+        "save selected PDF pages"
+      ],
+      "featuredImageAlt": "تھمب نیل سلیکٹر سے PDF کے صفحہ 2 اور 4-7 نکالنے کا طریقہ",
+      "visualGuideAlt": "رینج مثالوں کے ساتھ PDF صفحات نکالنے کی بصری رہنمائی",
+      "visualGuideCaption": "Print-to-PDF کے مارجن مسائل کے بغیر اصل صفحات کو لوکل کاپی کرنے کا asaan tarika.",
+      "excerpt": "80 صفحات کی فائل سے صرف دستخط والا صفحہ یا صفحہ 4-7 بغیر دھندلے پن اور بغیر اپ لوڈ نکالیں۔",
+      "intro": [
+        "اکثر ہمیں پورا 80 صفحات کا معاہدہ تقسیم کرنے کے بجائے صرف دستخط والا صفحہ، ایک بل یا صفحہ 4 تا 7 نکال کر ای میل کرنا ہوتا ہے۔",
+        "Print-to-PDF سے مارجن بڑھ جاتے ہیں اور لنکس ہٹ جاتے ہیں۔ [PDF صفحات نکالیں](/extract-pdf-pages) کے ذریعے اصل صفحات براؤزر میں صاف کاپی ہوتے ہیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "Extract، Split اور Delete میں فرق",
+          "paragraphs": [
+            "جب اصل فائل محفوظ رکھتے ہوئے صرف چند صفحات (مثلاً 50 میں سے 3) نکالنے ہوں تو Extract بہترین ہے۔ پوری فائل بانٹنے کے لیے [Split PDF](/blog/how-to-split-pdf-pages) اور چند صفحے ہٹانے کے لیے [Delete PDF Pages](/delete-pdf-pages) چنیں۔"
+          ],
+          "bullets": [
+            "تھمب نیل پر کلک کریں یا 1, 5, 9-12 جیسی رینج لکھیں۔",
+            "ایک مشترکہ PDF یا الگ الگ صفحہ فائلیں بنائیں۔",
+            "ویکٹر فونٹس، وضاحت اور لوکل پرائیویسی محفوظ رہتی ہے۔"
+          ],
+          "subsections": [
+            {
+              "heading": "پرنٹ نمبر اور اصل PDF ترتیب کا فرق",
+              "paragraphs": [
+                "کور پیج اور فہرست کی وجہ سے چھپا ہوا صفحہ 12 اصل فائل میں 16 نمبر پر ہو سکتا ہے۔ ہمیشہ تھمب نیل دیکھ کر درست صفحہ چنیں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "آسان طریقہ: PDF سے خاص صفحات نکالیں",
+          "paragraphs": [
+            "براؤزر میں [PDF صفحات نکالیں](/extract-pdf-pages) کھولیں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: اپنی PDF فائل لوکل میموری میں لوڈ کریں۔",
+            "مرحلہ 2: مطلوبہ تھمب نیل چنیں یا 2, 4-7 لکھیں۔",
+            "مرحلہ 3: ایک فائل یا الگ الگ صفحات کا انتخاب کریں۔",
+            "مرحلہ 4: بغیر واٹر مارک نئی PDF ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "عملی مثالیں اور غلطیوں سے بچاؤ",
+          "paragraphs": [
+            "دفاتر صرف دستخط والا صفحہ بھیج کر اضافی معلومات محفوظ رکھتے ہیں۔ طلبہ ضروری باب نکال کر [Highlight PDF](/highlight-pdf) یا [PDF to Notes](/pdf-to-notes) استعمال کرتے ہیں۔ الگ نمبرز کو کاما اور لگاتار صفحات کو ڈیش سے جوڑیں۔ پاسورڈ والی فائل کو پہلے جائز پاسورڈ کے ساتھ [Unlock PDF](/unlock-pdf) سے کھول لیں۔",
+            "نکالی گئی نئی فائل کو فوراً واضح نام جیسے `Contract_Signature.pdf` سے محفوظ کریں تاکہ جلدی میں پوری خفیہ فائل غلطی سے ای میل نہ ہو جائے۔ بھیجنے سے پہلے کل صفحات اور موبائل اسکرین پر وضاحت ضرور چیک کر لیں۔ اگر مختلف PDF سے نکالے گئے صفحات ایک جگہ جوڑنے ہوں تو فوراً Merge PDF استعمال کریں — مکمل کام لوکل براؤزر میں بغیر اپ لوڈ ہوتا ہے۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا صفحات نکالنے سے کوالٹی کم ہوتی ہے؟",
+          "answer": "نہیں، اصل PDF ڈیٹا بغیر تصویر بنائے صاف کاپی ہوتا ہے۔"
+        },
+        {
+          "question": "کیا 2، 5 اور 10-12 جیسے صفحات ایک ساتھ نکلیں گے؟",
+          "answer": "جی ہاں، رینج لکھ کر یا تھمب نیل چن کر ایک PDF میں محفوظ کریں۔"
+        },
+        {
+          "question": "کیا اصل PDF فائل بدل جائے گی؟",
+          "answer": "ہرگز نہیں، اصل فائل آپ کے ڈیوائس پر محفوظ رہتی ہے۔"
+        }
+      ],
+      "conclusion": [
+        "صرف ضروری صفحات اصلی کوالٹی اور مکمل پرائیویسی کے ساتھ نکالیں۔ ابھی [PDF صفحات نکالیں](/extract-pdf-pages) کھولیں۔"
+      ],
+      "readTime": "4 منٹ مطالعہ"
+    }
+  }
+}

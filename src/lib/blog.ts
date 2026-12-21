@@ -3,6 +3,10 @@ import { CORE_ARTICLES_6_TO_10 } from "./blog-articles-2";
 import { CORE_ARTICLES_11_TO_15 } from "./blog-articles-3";
 import { CORE_ARTICLES_16_TO_20 } from "./blog-articles-4";
 import { NEW_CLUSTER_ARTICLES_21_TO_23 } from "./blog-articles-5";
+import { EXPANSION_ARTICLES_24_TO_28 } from "./blog-articles-6";
+import { EXPANSION_ARTICLES_29_TO_33 } from "./blog-articles-7";
+import { EXPANSION_ARTICLES_34_TO_38 } from "./blog-articles-8";
+import { EXPANSION_ARTICLES_39_TO_43 } from "./blog-articles-9";
 import { EDITORIAL_AUTHORS, LEGACY_EXTRA_POSTS } from "./blog-legacy";
 import type { BlogPost, BlogQualityReport } from "./blog-types";
 
@@ -19,6 +23,10 @@ export const CORE_SEO_ARTICLES: BlogPost[] = [
 export const BLOG_POSTS: BlogPost[] = [
   ...CORE_SEO_ARTICLES,
   ...NEW_CLUSTER_ARTICLES_21_TO_23,
+  ...EXPANSION_ARTICLES_24_TO_28,
+  ...EXPANSION_ARTICLES_29_TO_33,
+  ...EXPANSION_ARTICLES_34_TO_38,
+  ...EXPANSION_ARTICLES_39_TO_43,
   ...LEGACY_EXTRA_POSTS,
 ];
 

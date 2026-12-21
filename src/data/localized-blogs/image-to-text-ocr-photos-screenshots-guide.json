@@ -1,0 +1,2275 @@
+{
+  "sourceId": "art-42",
+  "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "es",
+      "slug": "imagen-a-texto-ocr-fotos-capturas",
+      "title": "Imagen a Texto (OCR): Extrae texto editable de fotos y capturas",
+      "shortTitle": "Imagen a Texto OCR",
+      "category": "Guías de IA y OCR",
+      "tags": [
+        "Imagen a texto",
+        "OCR fotos",
+        "Capturas a texto",
+        "Tesseract"
+      ],
+      "seoTitle": "Imagen a texto gratis — OCR de fotos y capturas",
+      "seoDescription": "Extrae texto editable de imágenes JPG, PNG, WebP y BMP, recibos, libros y capturas de pantalla en privado dentro del navegador con Tesseract OCR.",
+      "keywords": [
+        "imagen a texto gratis",
+        "extraer texto de imagen online",
+        "ocr captura de pantalla",
+        "copiar texto de foto privado"
+      ],
+      "featuredImageAlt": "Extracción de texto editable desde capturas JPG, PNG, WebP y BMP usando OCR Tesseract local",
+      "visualGuideAlt": "Flujo de OCR local Tesseract WebAssembly leyendo fotos y capturas en varios formatos",
+      "visualGuideCaption": "Extrae texto impreso editable desde capturas, recibos y páginas de libro en memoria local.",
+      "excerpt": "¿Cansado de transcribir errores, recibos o citas de libros a mano? Obtén texto editable desde JPG, PNG, WebP y BMP en tu navegador.",
+      "intro": [
+        "A diario encontramos texto atrapado en imágenes: un aviso de error en una captura, un recibo en papel, una diapositiva o la página de un libro. Copiarlo carácter por carácter lleva tiempo y provoca erratas en códigos o cifras.",
+        "Con [Imagen a Texto](/image-to-text) ejecutas Tesseract WebAssembly OCR dentro del navegador sobre JPG, PNG, WebP y BMP, copiando al instante o descargando un `.txt` UTF-8 sin subir tus fotos."
+      ],
+      "sections": [
+        {
+          "heading": "Formatos admitidos y casos prácticos",
+          "paragraphs": [
+            "Suelta cualquier imagen estándar directamente sin convertirla antes:"
+          ],
+          "bullets": [
+            "Capturas de pantalla (.png, .webp): recupera fragmentos de código, errores técnicos o diapositivas.",
+            "Fotos de cámara (.jpg, .bmp): extrae teléfonos de tarjetas, notas de folletos o totales de recibos.",
+            "Extractos de libros: guarda citas limpias en tus apuntes sin transcribir párrafos.",
+            "Privacidad total: recibos, documentos personales y capturas privadas no salen de tu dispositivo."
+          ],
+          "subsections": [
+            {
+              "heading": "Cinco hábitos rápidos para un OCR casi perfecto",
+              "paragraphs": [
+                "Mantén la cámara paralela al papel, ilumina sombras con luz natural, recorta fondos recargados, coloca el texto derecho y evita reflejos de flash sobre recibos brillantes."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cómo extraer texto de cualquier imagen paso a paso",
+          "paragraphs": [
+            "Convierte píxeles en texto copiable en segundos:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Imagen a Texto](/image-to-text) y suelta un archivo JPG, PNG, WebP o BMP.",
+            "Paso 2: Selecciona el idioma correcto del texto para reconocer tildes y símbolos.",
+            "Paso 3: Inicia el OCR — la primera vez descarga y guarda en caché el modelo de idioma en tu navegador.",
+            "Paso 4: Revisa dígitos dudosos (0 vs O, 1 vs l), copia al portapapeles o descarga el `.txt`."
+          ]
+        },
+        {
+          "heading": "Cuándo pasar a OCR PDF y límites honestos",
+          "paragraphs": [
+            "Para una sola foto o captura, Imagen a Texto es la vía más rápida. Si tienes diez páginas escaneadas en un PDF y quieres conservar el diseño buscable, usa [OCR PDF](/ocr-pdf); para reunir varios recibos en un dossier primero usa [JPG a PDF](/jpg-to-pdf) o [PNG a PDF](/png-to-pdf). Ten presente que la letra cursiva difícil, miniaturas comprimidas o logos decorativos pueden generar errores puntuales: repasa siempre contraseñas, correos, URLs y totales antes de compartirlos."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Qué formatos de imagen admite Imagen a Texto?",
+          "answer": "Admite JPG, PNG, WebP y BMP estándar, incluyendo capturas, escaneos y fotos."
+        },
+        {
+          "question": "¿Se sube mi foto o captura a un servidor?",
+          "answer": "No. El reconocimiento usa Tesseract WebAssembly local en la memoria del navegador sin subir imágenes."
+        },
+        {
+          "question": "¿Qué hago si tengo una foto .heic de iPhone?",
+          "answer": "Conviértela primero con HEIC a PDF (o exporta JPG en Fotos) y luego ejecuta OCR PDF o Imagen a Texto."
+        }
+      ],
+      "conclusion": [
+        "El OCR local libera texto atrapado en capturas y recibos en segundos manteniendo tu privacidad. Abre [Imagen a Texto](/image-to-text) ahora."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "fr",
+      "slug": "image-vers-texte-ocr-photos-captures",
+      "title": "Image vers Texte (OCR) : Extraire du texte éditable de photos et captures",
+      "shortTitle": "Image vers Texte OCR",
+      "category": "Guides IA et OCR",
+      "tags": [
+        "Image vers texte",
+        "OCR photo",
+        "Capture en texte",
+        "Tesseract"
+      ],
+      "seoTitle": "Image vers texte gratuit — OCR photos et captures",
+      "seoDescription": "Extrayez du texte éditable depuis JPG, PNG, WebP et BMP (reçus, livres, captures) en privé dans votre navigateur grâce à Tesseract WebAssembly OCR.",
+      "keywords": [
+        "image vers texte gratuit",
+        "extraire texte image en ligne",
+        "ocr capture écran",
+        "copier texte photo privé"
+      ],
+      "featuredImageAlt": "Extraction de texte éditable depuis des captures JPG, PNG, WebP et BMP via Tesseract OCR local",
+      "visualGuideAlt": "Flux OCR local Tesseract WebAssembly lisant photos et captures en plusieurs formats",
+      "visualGuideCaption": "Récupérez du texte imprimé éditable depuis captures, reçus et livres dans la RAM locale.",
+      "excerpt": "Marre de recopier à la main des messages d’erreur, reçus ou citations ? Extrayez le texte de JPG, PNG, WebP et BMP dans le navigateur.",
+      "intro": [
+        "Chaque jour du texte reste bloqué dans des images : erreur logicielle, reçu papier, diapositive ou page de livre. Tout ressaisir fait perdre du temps et multiplie les fautes de frappe.",
+        "Avec [Image vers Texte](/image-to-text), Tesseract WebAssembly OCR lit JPG, PNG, WebP et BMP localement pour copier ou enregistrer un `.txt` UTF-8 sans envoyer vos photos."
+      ],
+      "sections": [
+        {
+          "heading": "Formats acceptés et usages concrets",
+          "paragraphs": [
+            "Déposez directement une image courante sans conversion préalable :"
+          ],
+          "bullets": [
+            "Captures d’écran (.png, .webp) : récupérez du code, des erreurs système ou des diapositives.",
+            "Photos (.jpg, .bmp) : extrayez des cartes de visite, affiches ou montants de reçus.",
+            "Extraits de livres : intégrez des citations dans vos notes sans tout retaper.",
+            "Confidentialité totale : reçus, pièces et captures privées restent sur votre appareil."
+          ],
+          "subsections": [
+            {
+              "heading": "Cinq réflexes pour un OCR presque parfait",
+              "paragraphs": [
+                "Tenez l’appareil parallèle à la page, éclairez uniformément, recadrez l’arrière-plan, gardez le texte droit et évitez les reflets de flash sur le papier brillant."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour extraire le texte d’une image",
+          "paragraphs": [
+            "Transformez vos pixels en texte copiable en quelques secondes :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Image vers Texte](/image-to-text) et déposez un fichier JPG, PNG, WebP ou BMP.",
+            "Étape 2 : Choisissez la bonne langue afin de reconnaître accents et caractères spéciaux.",
+            "Étape 3 : Lancez l’OCR — le modèle de langue est mis en cache localement dès le premier essai.",
+            "Étape 4 : Relisez les chiffres proches (0/O, 1/l), copiez ou exportez en `.txt`."
+          ]
+        },
+        {
+          "heading": "Passer à OCR PDF et limites réalistes",
+          "paragraphs": [
+            "Pour une image unique, Image vers Texte est la voie la plus rapide. Pour dix pages scannées regroupées dans un PDF recherchable, utilisez [OCR PDF](/ocr-pdf), ou assemblez d’abord vos reçus avec [JPG vers PDF](/jpg-to-pdf) ou [PNG vers PDF](/png-to-pdf). L’écriture cursive complexe, les vignettes compressées ou les polices décoratives peuvent générer quelques erreurs : vérifiez toujours mots de passe, adresses e-mail, URL et montants."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quels formats d’image sont pris en charge ?",
+          "answer": "Les fichiers JPG, PNG, WebP et BMP standards, incluant captures, scans et photos."
+        },
+        {
+          "question": "Ma photo est-elle envoyée vers un serveur ?",
+          "answer": "Non. Tesseract WebAssembly traite l’image localement dans le navigateur sans aucun envoi."
+        },
+        {
+          "question": "Que faire avec une photo iPhone .heic ?",
+          "answer": "Convertissez-la d’abord avec HEIC vers PDF (ou exportez JPG) avant de lancer l’OCR."
+        }
+      ],
+      "conclusion": [
+        "L’OCR local transforme vos captures et reçus en texte éditable en gardant vos images privées. Ouvrez [Image vers Texte](/image-to-text).",
+        "Relisez toujours brièvement les chiffres, adresses e-mail et sigles reconnus à partir de photos inclinées ou peu éclairées avant de partager le texte final."
+      ],
+      "readTime": "5 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "de",
+      "slug": "bild-zu-text-ocr-fotos-screenshots",
+      "title": "Bild zu Text (OCR): Bearbeitbaren Text aus Fotos & Screenshots auslesen",
+      "shortTitle": "Bild zu Text OCR",
+      "category": "KI- & OCR-Ratgeber",
+      "tags": [
+        "Bild zu Text",
+        "Foto OCR",
+        "Screenshot Text",
+        "Tesseract"
+      ],
+      "seoTitle": "Bild zu Text gratis — OCR für Fotos & Screenshots",
+      "seoDescription": "Lies bearbeitbaren Text aus JPG-, PNG-, WebP- und BMP-Fotos, Quittungen, Büchern und Screenshots privat im Browser via Tesseract WebAssembly OCR aus.",
+      "keywords": [
+        "bild zu text kostenlos",
+        "text aus bild erkennen online",
+        "screenshot zu text ocr",
+        "text aus foto kopieren privat"
+      ],
+      "featuredImageAlt": "Extraktion von bearbeitbarem Text aus JPG, PNG, WebP und BMP per lokalem Tesseract OCR",
+      "visualGuideAlt": "Lokaler Tesseract-WebAssembly-OCR-Prozess für Fotos und Screenshots in mehreren Formaten",
+      "visualGuideCaption": "Gewinne gedruckten Text aus Screenshots, Belegen und Buchseiten vollständig im Browser-Speicher.",
+      "excerpt": "Keine Lust, Fehlermeldungen, Quittungen oder Buchzitate abzutippen? Ziehe bearbeitbaren Text aus JPG, PNG, WebP und BMP im Browser.",
+      "intro": [
+        "Täglich steckt nützlicher Text in Bildern fest: eine Fehlermeldung im Screenshot, ein Kassenbon, eine Vortragsfolie oder eine Buchseite. Abtippen kostet Zeit und erzeugt Zahlendreher.",
+        "Mit [Bild zu Text](/image-to-text) läuft Tesseract WebAssembly OCR direkt im Browser für JPG, PNG, WebP und BMP — zum direkten Kopieren oder `.txt`-Export ohne Foto-Upload."
+      ],
+      "sections": [
+        {
+          "heading": "Unterstützte Formate und typische Anwendungsfälle",
+          "paragraphs": [
+            "Lege gängige Bildformate ohne vorherige Konvertierung direkt ab:"
+          ],
+          "bullets": [
+            "Screenshots (.png, .webp): kopiere Code-Blöcke, Fehlermeldungen oder Folientexte.",
+            "Kamerafotos (.jpg, .bmp): übernimm Visitenkarten, Notizen von Flyern oder Quittungssummen.",
+            "Buchauszüge: übertrage Zitate sauber in Lernnotizen ohne mühsames Tippen.",
+            "Voller Datenschutz: Belege, Ausweise und private Screenshots verlassen dein Gerät nie."
+          ],
+          "subsections": [
+            {
+              "heading": "Fünf schnelle Tipps für nahezu fehlerfreies Foto-OCR",
+              "paragraphs": [
+                "Kamera parallel über das Blatt halten, Schatten mit Tageslicht aufhellen, unruhige Hintergründe zuschneiden, Text gerade ausrichten und Blitzreflexionen auf glänzenden Belegen vermeiden."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: Text aus jedem Bild extrahieren",
+          "paragraphs": [
+            "Verwandle Pixel in Sekunden in bearbeitbaren Text:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [Bild zu Text](/image-to-text) und wähle eine JPG-, PNG-, WebP- oder BMP-Datei.",
+            "Schritt 2: Stelle die passende Dokumentsprache für Umlaute und Sonderzeichen ein.",
+            "Schritt 3: Starte OCR — beim ersten Aufruf wird das Sprachmodell lokal im Browser zwischengespeichert.",
+            "Schritt 4: Kontrolliere verwechselbare Zeichen (0/O, 1/l), kopiere oder lade die `.txt`-Datei."
+          ]
+        },
+        {
+          "heading": "Wann OCR PDF nutzen und ehrliche Grenzen",
+          "paragraphs": [
+            "Für ein einzelnes Foto oder einen Screenshot ist Bild zu Text am schnellsten. Bei zehn gescannten PDF-Seiten mit gewünschter Suchfunktion nutze [OCR PDF](/ocr-pdf); bündle lose Belege zuvor mit [JPG zu PDF](/jpg-to-pdf) oder [PNG zu PDF](/png-to-pdf). Handschrift, stark komprimierte Chat-Vorschaubilder oder verschnörkelte Logos können Fehler erzeugen — prüfe Codes, E-Mails, URLs und Beträge immer kurz gegen."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welche Bildformate akzeptiert Bild zu Text?",
+          "answer": "Standard-JPG, PNG, WebP und BMP inklusive Screenshots, Scans und Kamerafotos."
+        },
+        {
+          "question": "Wird mein Foto auf einen Server hochgeladen?",
+          "answer": "Nein. Die Erkennung erfolgt lokal mit Tesseract WebAssembly im Browser ohne Upload."
+        },
+        {
+          "question": "Was tun bei einem iPhone-.heic-Foto?",
+          "answer": "Konvertiere es zuerst über HEIC zu PDF (oder exportiere JPG) und starte dann OCR."
+        }
+      ],
+      "conclusion": [
+        "Lokales OCR macht Text in Screenshots und Belegen sofort nutzbar, ohne private Fotos hochzuladen. Öffne [Bild zu Text](/image-to-text).",
+        "Achten Sie beim Abfotografieren gedruckter Seiten auf gleichmäßiges Tageslicht ohne harte Schatten und halten Sie die Kamera möglichst parallel zum Blatt. Scharfe Aufnahmen verringern Verwechslungen zwischen ähnlichen Zeichen wie Null und großem O oder Eins und kleinem L erheblich. Lesen Sie wichtige Zahlen, E-Mail-Adressen und Fachbegriffe im kopierten Text trotzdem kurz gegen, bevor Sie ihn weiterverwenden.",
+        "Bewahren Sie die ursprüngliche Bilddatei zusammen mit dem erkannten Text auf, damit unklare Wörter bei Bedarf später leicht nachgesehen werden können."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "it",
+      "slug": "immagine-in-testo-ocr-foto-screenshot",
+      "title": "Immagine in Testo (OCR): Estrai testo modificabile da foto e screenshot",
+      "shortTitle": "Immagine in Testo OCR",
+      "category": "Guide IA e OCR",
+      "tags": [
+        "Immagine in testo",
+        "OCR foto",
+        "Screenshot in testo",
+        "Tesseract"
+      ],
+      "seoTitle": "Immagine in testo gratis — OCR foto e screenshot",
+      "seoDescription": "Estrai testo modificabile da JPG, PNG, WebP e BMP, scontrini, libri e screenshot in privato nel browser usando Tesseract WebAssembly OCR.",
+      "keywords": [
+        "immagine in testo gratis",
+        "estrarre testo da immagine online",
+        "ocr screenshot",
+        "copiare testo da foto privato"
+      ],
+      "featuredImageAlt": "Estrazione di testo modificabile da screenshot JPG, PNG, WebP e BMP con Tesseract OCR locale",
+      "visualGuideAlt": "Flusso OCR locale Tesseract WebAssembly per foto e screenshot in più formati",
+      "visualGuideCaption": "Recupera testo stampato modificabile da screenshot, ricevute e pagine di libro in RAM locale.",
+      "excerpt": "Stanco di ricopiare errori, scontrini o citazioni? Estrai testo pulito da JPG, PNG, WebP e BMP nel tuo browser.",
+      "intro": [
+        "Ogni giorno capita di trovare testo bloccato in un’immagine: un messaggio d’errore, uno scontrino, una slide o una pagina di libro. Ricopiarlo richiede tempo e genera refusi.",
+        "Con [Immagine in Testo](/image-to-text) Tesseract WebAssembly OCR legge JPG, PNG, WebP e BMP localmente per copiare o scaricare un `.txt` UTF-8 senza inviare foto."
+      ],
+      "sections": [
+        {
+          "heading": "Formati supportati e casi pratici",
+          "paragraphs": [
+            "Trascina qualsiasi immagine standard senza convertirla prima:"
+          ],
+          "bullets": [
+            "Screenshot (.png, .webp): copia blocchi di codice, errori software o slide testuali.",
+            "Foto (.jpg, .bmp): ricava biglietti da visita, appunti da volantini o totali di ricevute.",
+            "Pagine di libri: salva citazioni negli appunti senza digitare paragrafi interi.",
+            "Privacy totale: ricevute, documenti e screenshot restano sul tuo dispositivo."
+          ],
+          "subsections": [
+            {
+              "heading": "Cinque abitudini per un OCR quasi perfetto",
+              "paragraphs": [
+                "Tieni la fotocamera parallela al foglio, illumina bene le ombre, ritaglia sfondi disordinati, raddrizza il testo ed evita riflessi di flash sulla carta lucida."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come estrarre testo da un’immagine passo dopo passo",
+          "paragraphs": [
+            "Trasforma i pixel in testo copiabile in pochi secondi:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Immagine in Testo](/image-to-text) e carica un file JPG, PNG, WebP o BMP.",
+            "Passo 2: Imposta la lingua corrispondente per riconoscere accenti e simboli.",
+            "Passo 3: Avvia l’OCR — al primo utilizzo il modello viene salvato nella cache locale del browser.",
+            "Passo 4: Rileggi caratteri simili (0/O, 1/l), copia negli appunti o scarica il `.txt`."
+          ]
+        },
+        {
+          "heading": "Quando passare a OCR PDF e limiti realistici",
+          "paragraphs": [
+            "Per un singolo screenshot o ricevuta Immagine in Testo è la scelta più rapida. Per dieci pagine scansionate dentro un PDF ricercabile passa a [OCR PDF](/ocr-pdf), oppure raccoglile prima con [JPG in PDF](/jpg-to-pdf) o [PNG in PDF](/png-to-pdf). Scrittura corsiva fitta, miniature compresse o loghi decorativi possono causare errori: controlla sempre codici, email, URL e importi."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quali formati accetta Immagine in Testo?",
+          "answer": "Supporta JPG, PNG, WebP e BMP standard, inclusi screenshot, scansioni e foto."
+        },
+        {
+          "question": "La foto viene caricata su un server?",
+          "answer": "No. Tesseract WebAssembly lavora interamente in locale nella memoria del browser."
+        },
+        {
+          "question": "Cosa fare con una foto iPhone .heic?",
+          "answer": "Convertila prima con HEIC in PDF (o esporta JPG) e poi esegui OCR."
+        }
+      ],
+      "conclusion": [
+        "L’OCR locale sblocca testo intrappolato in screenshot e scontrini mantenendo private le tue immagini. Apri [Immagine in Testo](/image-to-text).",
+        "Quando fotografi documenti cartacei, cerca luce uniforme senza riflessi e tieni la fotocamera parallela al foglio. Anche con immagini nitide conviene rileggere rapidamente numeri, indirizzi e sigle prima di inviare il testo estratto.",
+        "Conserva sempre l’immagine originale insieme al testo estratto così da poter verificare in ogni momento sigle o cifre poco leggibili."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "pt",
+      "slug": "imagem-para-texto-ocr-fotos-prints",
+      "title": "Imagem para Texto (OCR): Extraia texto editável de fotos e capturas",
+      "shortTitle": "Imagem para Texto OCR",
+      "category": "Guias de IA e OCR",
+      "tags": [
+        "Imagem para texto",
+        "OCR fotos",
+        "Print para texto",
+        "Tesseract"
+      ],
+      "seoTitle": "Imagem para texto grátis — OCR de fotos e prints",
+      "seoDescription": "Extraia texto editável de JPG, PNG, WebP e BMP, recibos, livros e capturas de tela em privado no navegador usando Tesseract WebAssembly OCR.",
+      "keywords": [
+        "imagem para texto gratis",
+        "extrair texto de imagem online",
+        "ocr print de tela",
+        "copiar texto de foto privado"
+      ],
+      "featuredImageAlt": "Extração de texto editável de capturas JPG, PNG, WebP e BMP com Tesseract OCR local",
+      "visualGuideAlt": "Fluxo OCR local Tesseract WebAssembly lendo fotos e capturas em vários formatos",
+      "visualGuideCaption": "Obtenha texto impresso editável de prints, recibos e livros direto na memória local.",
+      "excerpt": "Cansado de digitar mensagens de erro, recibos ou citações? Extraia texto editável de JPG, PNG, WebP e BMP no navegador.",
+      "intro": [
+        "Todo dia encontramos texto preso em imagens: um erro na tela, um recibo de papel, um slide ou uma página de livro. Digitar letra por letra toma tempo e gera enganos.",
+        "Com [Imagem para Texto](/image-to-text), o Tesseract WebAssembly OCR lê JPG, PNG, WebP e BMP localmente para copiar ou baixar `.txt` UTF-8 sem enviar suas fotos."
+      ],
+      "sections": [
+        {
+          "heading": "Formatos suportados e usos práticos",
+          "paragraphs": [
+            "Solte qualquer imagem comum diretamente sem converter antes:"
+          ],
+          "bullets": [
+            "Capturas de tela (.png, .webp): copie códigos, erros técnicos ou slides.",
+            "Fotos de câmera (.jpg, .bmp): extraia cartões de visita, avisos ou valores de recibos.",
+            "Trechos de livros: leve citações para suas anotações sem digitar tudo.",
+            "Privacidade total: recibos, documentos e prints pessoais não saem do aparelho."
+          ],
+          "subsections": [
+            {
+              "heading": "Cinco hábitos rápidos para um OCR quase perfeito",
+              "paragraphs": [
+                "Segure a câmera paralela ao papel, ilumine sombras com luz natural, recorte fundos poluídos, mantenha o texto em pé e evite reflexo de flash."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: Extrair texto de qualquer imagem",
+          "paragraphs": [
+            "Transforme pixels em texto copiável em segundos:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Imagem para Texto](/image-to-text) e adicione JPG, PNG, WebP ou BMP.",
+            "Passo 2: Selecione o idioma correspondente para reconhecer acentos e símbolos.",
+            "Passo 3: Execute o OCR — o modelo de idioma fica em cache local no navegador.",
+            "Passo 4: Revise caracteres parecidos (0/O, 1/l), copie ou baixe o arquivo `.txt`."
+          ]
+        },
+        {
+          "heading": "Quando usar OCR PDF e limites reais",
+          "paragraphs": [
+            "Para um print ou recibo isolado, Imagem para Texto é mais rápido. Para dez páginas escaneadas num PDF pesquisável use [OCR PDF](/ocr-pdf), ou junte os recibos antes em [JPG para PDF](/jpg-to-pdf) ou [PNG para PDF](/png-to-pdf). Letra cursiva, miniaturas comprimidas ou logos estilizados podem gerar falhas: sempre revise códigos, e-mails, URLs e valores."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quais formatos de imagem são aceitos?",
+          "answer": "Suporta JPG, PNG, WebP e BMP padrão, incluindo prints, scans e fotos."
+        },
+        {
+          "question": "Minha foto é enviada para um servidor?",
+          "answer": "Não. O reconhecimento roda localmente via Tesseract WebAssembly na memória do navegador."
+        },
+        {
+          "question": "E se eu tiver foto .heic do iPhone?",
+          "answer": "Converta antes com HEIC para PDF (ou exporte JPG) e depois rode o OCR."
+        }
+      ],
+      "conclusion": [
+        "O OCR local libera texto de prints e recibos mantendo suas imagens privadas. Abra [Imagem para Texto](/image-to-text) agora.",
+        "Ao fotografar recibos ou páginas impressas, prefira iluminação uniforme sem reflexos e mantenha o celular paralelo ao papel. Depois de copiar o texto reconhecido, revise rapidamente códigos, datas e e-mails antes de compartilhar.",
+        "Guarde sempre a imagem original junto do texto extraído para consultar rapidamente qualquer trecho duvidoso no futuro."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "nl",
+      "slug": "afbeelding-naar-tekst-ocr-fotos-screenshots",
+      "title": "Afbeelding naar Tekst (OCR): Bewerkbare tekst uit foto’s en screenshots",
+      "shortTitle": "Afbeelding naar Tekst OCR",
+      "category": "AI- & OCR-gidsen",
+      "tags": [
+        "Afbeelding naar tekst",
+        "Foto OCR",
+        "Screenshot tekst",
+        "Tesseract"
+      ],
+      "seoTitle": "Afbeelding naar tekst gratis — OCR foto’s & prints",
+      "seoDescription": "Haal bewerkbare tekst uit JPG, PNG, WebP en BMP (bonnen, boeken en screenshots) privé in je browser met Tesseract WebAssembly OCR.",
+      "keywords": [
+        "afbeelding naar tekst gratis",
+        "tekst uit afbeelding halen online",
+        "screenshot naar tekst ocr",
+        "tekst uit foto kopiëren"
+      ],
+      "featuredImageAlt": "Extraheren van bewerkbare tekst uit JPG, PNG, WebP en BMP screenshots met lokale Tesseract OCR",
+      "visualGuideAlt": "Lokale Tesseract WebAssembly OCR-workflow voor foto’s en screenshots in meerdere formaten",
+      "visualGuideCaption": "Haal gedrukte tekst uit screenshots, bonnen en boekpagina’s direct in je browsergeheugen.",
+      "excerpt": "Geen zin om foutmeldingen, bonnen of citaten over te typen? Haal bewerkbare tekst uit JPG, PNG, WebP en BMP in je browser.",
+      "intro": [
+        "Elke dag staat tekst vast in afbeeldingen: een foutmelding op je scherm, een kassabon, een dia of een boekpagina. Overtypen kost tijd en veroorzaakt tikfouten.",
+        "Met [Afbeelding naar Tekst](/image-to-text) leest Tesseract WebAssembly OCR lokaal JPG, PNG, WebP en BMP zodat je direct kopieert of als UTF-8 `.txt` opslaat zonder uploads."
+      ],
+      "sections": [
+        {
+          "heading": "Ondersteunde formaten en praktische toepassingen",
+          "paragraphs": [
+            "Sleep elk gangbaar beeldformaat direct in het scherm zonder eerst te converteren:"
+          ],
+          "bullets": [
+            "Screenshots (.png, .webp): kopieer codeblokken, foutvensters of presentatieteksten.",
+            "Camerafoto’s (.jpg, .bmp): haal visitekaartjes, flyers of bonbedragen binnen.",
+            "Boekfragmenten: zet citaten netjes in je notities zonder hele alinea’s te typen.",
+            "Volledige privacy: bonnen, passen en privéschermafbeeldingen blijven op jouw apparaat."
+          ],
+          "subsections": [
+            {
+              "heading": "Vijf snelle tips voor bijna perfect foto-OCR",
+              "paragraphs": [
+                "Houd je camera recht boven het blad, verlicht schaduwen met daglicht, snijd drukke achtergronden weg, draai tekst rechtop en vermijd flitsreflecties."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: Tekst uit elke afbeelding halen",
+          "paragraphs": [
+            "Zet pixels in seconden om in kopieerbare tekst:"
+          ],
+          "bullets": [
+            "Stap 1: Open [Afbeelding naar Tekst](/image-to-text) en drop een JPG, PNG, WebP of BMP.",
+            "Stap 2: Kies de juiste documenttaal zodat accenten en tekens kloppen.",
+            "Stap 3: Start OCR — het taalmodel wordt bij de eerste keer lokaal gecachet.",
+            "Stap 4: Controleer verwarrende tekens (0/O, 1/l), kopieer of download het `.txt`-bestand."
+          ]
+        },
+        {
+          "heading": "Wanneer OCR PDF kiezen en eerlijke grenzen",
+          "paragraphs": [
+            "Voor één losse foto of screenshot is Afbeelding naar Tekst het snelst. Voor tien gescande pagina’s in een doorzoekbare PDF gebruik je [OCR PDF](/ocr-pdf); bundel losse bonnen eventueel eerst met [JPG naar PDF](/jpg-to-pdf) of [PNG naar PDF](/png-to-pdf). Handschrift, sterk gecomprimeerde thumbnails of sierletters kunnen foutjes geven — controleer wachtwoorden, e-mails, URL’s en bedragen altijd even."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welke afbeeldingsformaten werken?",
+          "answer": "Standaard JPG, PNG, WebP en BMP, inclusief screenshots, scans en foto’s."
+        },
+        {
+          "question": "Wordt mijn foto naar een server gestuurd?",
+          "answer": "Nee. Tesseract WebAssembly draait volledig lokaal in je browsergeheugen."
+        },
+        {
+          "question": "Wat bij een iPhone .heic-foto?",
+          "answer": "Zet hem eerst om met HEIC naar PDF (of exporteer JPG) en start daarna OCR."
+        }
+      ],
+      "conclusion": [
+        "Lokaal OCR haalt tekst snel uit screenshots en bonnen terwijl privéfoto’s op je apparaat blijven. Open [Afbeelding naar Tekst](/image-to-text).",
+        "Fotografeer papieren documenten bij voorkeur bij egaal daglicht zonder glanzende schittering en houd de lens recht boven het vel. Scherpe contrastrijke opnamen voorkomen dat OCR tekens zoals een nul en hoofdletter O verwisselt. Loop belangrijke bedragen, telefoonnummers, data en webadressen na de herkenning toch even kort na voordat u de tekst in een e-mail, rapport of archiefmap plakt.",
+        "Bewaar het originele fotobestand naast de tekst zodat u onduidelijke cijfers later altijd snel kunt nakijken."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "ru",
+      "slug": "izobrazhenie-v-tekst-ocr-foto-skrinshoty",
+      "title": "Изображение в текст (OCR): извлекайте редактируемый текст с фото и скриншотов",
+      "shortTitle": "Изображение в текст OCR",
+      "category": "Руководства по ИИ и OCR",
+      "tags": [
+        "Изображение в текст",
+        "OCR фото",
+        "Текст со скриншота",
+        "Tesseract"
+      ],
+      "seoTitle": "Изображение в текст бесплатно — OCR фото и скриншотов",
+      "seoDescription": "Извлекайте редактируемый текст из JPG, PNG, WebP и BMP, чеков, книг и скриншотов приватно в браузере с помощью Tesseract WebAssembly OCR.",
+      "keywords": [
+        "изображение в текст бесплатно",
+        "распознать текст с картинки онлайн",
+        "скриншот в текст ocr",
+        "скопировать текст с фото"
+      ],
+      "featuredImageAlt": "Извлечение редактируемого текста со скриншотов JPG, PNG, WebP и BMP через локальный Tesseract OCR",
+      "visualGuideAlt": "Схема локального OCR Tesseract WebAssembly для фотографий и скриншотов",
+      "visualGuideCaption": "Распознавайте печатный текст со скриншотов, чеков и книг прямо в локальной памяти браузера.",
+      "excerpt": "Надоело перепечатывать ошибки, чеки и цитаты вручную? Извлекайте текст из JPG, PNG, WebP и BMP прямо в браузере.",
+      "intro": [
+        "Каждый день встречается текст внутри картинок: ошибка на скриншоте, бумажный чек, слайд или страница книги. Набирать всё вручную долго и легко ошибиться в кодах.",
+        "В [Изображение в текст](/image-to-text) Tesseract WebAssembly OCR локально читает JPG, PNG, WebP и BMP для копирования или сохранения UTF-8 `.txt` без загрузки фото."
+      ],
+      "sections": [
+        {
+          "heading": "Поддерживаемые форматы и практические задачи",
+          "paragraphs": [
+            "Перетаскивайте стандартные изображения без предварительного преобразования:"
+          ],
+          "bullets": [
+            "Скриншоты (.png, .webp): копируйте фрагменты кода, окна ошибок и слайды.",
+            "Фотографии (.jpg, .bmp): извлекайте контакты с визиток, заметки с листовок и суммы чеков.",
+            "Цитаты из книг: переносите абзацы в конспекты без ручного набора.",
+            "Полная приватность: чеки, документы и личные скриншоты не покидают устройство."
+          ],
+          "subsections": [
+            {
+              "heading": "Пять быстрых правил для точного фото-OCR",
+              "paragraphs": [
+                "Держите камеру параллельно листу, убирайте тени дневным светом, обрезайте лишний фон, держите текст прямо и избегайте бликов вспышки."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговое извлечение текста с изображения",
+          "paragraphs": [
+            "Превратите пиксели в копируемый текст за секунды:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Изображение в текст](/image-to-text) и загрузите JPG, PNG, WebP или BMP.",
+            "Шаг 2: Выберите язык документа для точного распознавания букв и символов.",
+            "Шаг 3: Запустите OCR — при первом выборе языковая модель кэшируется локально.",
+            "Шаг 4: Проверьте похожие знаки (0/O, 1/l), скопируйте или скачайте `.txt`."
+          ]
+        },
+        {
+          "heading": "Когда перейти к OCR PDF и честные ограничения",
+          "paragraphs": [
+            "Для одного фото или скриншота Изображение в текст — самый быстрый способ. Для десяти отсканированных страниц в одном PDF используйте [OCR PDF](/ocr-pdf), а чеки удобно собрать через [JPG в PDF](/jpg-to-pdf) или [PNG в PDF](/png-to-pdf). Сложный почерк, сжатые превью и декоративные шрифты могут дать опечатки — всегда проверяйте пароли, почту, ссылки и суммы."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Какие форматы картинок поддерживаются?",
+          "answer": "Стандартные JPG, PNG, WebP и BMP, включая скриншоты, сканы и фото."
+        },
+        {
+          "question": "Загружается ли фото на сервер?",
+          "answer": "Нет. Tesseract WebAssembly работает локально в памяти браузера без загрузки."
+        },
+        {
+          "question": "Что делать с фото iPhone .heic?",
+          "answer": "Сначала конвертируйте через HEIC в PDF (или сохраните JPG) и запустите OCR."
+        }
+      ],
+      "conclusion": [
+        "Локальный OCR достаёт текст со скриншотов и чеков за секунды, оставляя личные снимки на вашем устройстве. Откройте [Изображение в текст](/image-to-text).",
+        "При съёмке квитанций, учебников и договоров выбирайте ровное рассеянное освещение без бликов и держите камеру параллельно листу бумаги. Чёткий контрастный снимок заметно снижает ошибки между похожими символами вроде цифры 0 и буквы О или 1 и I. После распознавания обязательно быстро проверьте суммы, даты, электронные адреса и фамилии перед вставкой текста в рабочий документ или переписку.",
+        "При обработке пачки квитанций или страниц лучше сразу давать выходным файлам понятные имена с датой и сохранять оригинальные снимки рядом. Так вы сможете быстро вернуться к любому спорному числу или подписи и легко наведёте порядок в цифровом архиве."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "ar",
+      "slug": "tahweel-soora-ila-nass-ocr",
+      "title": "تحويل الصورة إلى نص (OCR): استخراج نص قابل للتحرير من الصور واللقطات",
+      "shortTitle": "صورة إلى نص OCR",
+      "category": "أدلة الذكاء وOCR",
+      "tags": [
+        "صورة إلى نص",
+        "OCR صور",
+        "لقطة شاشة لنص",
+        "Tesseract"
+      ],
+      "seoTitle": "تحويل الصورة إلى نص مجاناً — OCR للصور واللقطات",
+      "seoDescription": "استخرج نصاً قابلاً للتحرير من JPG وPNG وWebP وBMP والإيصالات والكتب ولقطات الشاشة بخصوصية داخل المتصفح عبر Tesseract WebAssembly OCR.",
+      "keywords": [
+        "تحويل الصورة إلى نص مجانا",
+        "استخراج نص من صورة اونلاين",
+        "ocr لقطة شاشة",
+        "نسخ نص من صورة بخصوصية"
+      ],
+      "featuredImageAlt": "استخراج نص قابل للتحرير من لقطات JPG وPNG وWebP وBMP باستخدام Tesseract OCR محلي",
+      "visualGuideAlt": "مسار Tesseract WebAssembly OCR المحلي لقراءة الصور واللقطات بعدة صيغ",
+      "visualGuideCaption": "استخرج النص المطبوع من اللقطات والإيصالات وصفحات الكتب داخل ذاكرة المتصفح المحلية.",
+      "excerpt": "هل سئمت إعادة كتابة الأخطاء والإيصالات والاقتباسات يدوياً؟ استخرج نصاً نظيفاً من JPG وPNG وWebP وBMP في متصفحك.",
+      "intro": [
+        "نصادف يومياً نصوصاً عالقة داخل صور: رسالة خطأ في لقطة شاشة أو إيصال ورقي أو صفحة كتاب. إعادة كتابتها تضيع الوقت وتكثر فيها الأخطاء.",
+        "عبر [صورة إلى نص](/image-to-text) يقرأ محرك Tesseract WebAssembly OCR ملفات JPG وPNG وWebP وBMP محلياً للنسخ أو حفظ `.txt` بترميز UTF-8 دون رفع صورك."
+      ],
+      "sections": [
+        {
+          "heading": "الصيغ المدعومة وأبرز الاستخدامات",
+          "paragraphs": [
+            "أسقط أي صورة شائعة مباشرة دون تحويل مسبق:"
+          ],
+          "bullets": [
+            "لقطات الشاشة (.png، .webp): انسخ الشيفرات البرمجية ورسائل الخطأ وشرائح العرض.",
+            "صور الكاميرا (.jpg، .bmp): التقط بيانات بطاقات العمل والإيصالات والنشرات.",
+            "مقتطفات الكتب: انقل الاقتباسات إلى ملاحظاتك دون كتابة فقرات كاملة.",
+            "خصوصية كاملة: الإيصالات واللقطات الخاصة لا تغادر جهازك مطلقاً."
+          ],
+          "subsections": [
+            {
+              "heading": "خمس عادات سريعة لدقة OCR ممتازة",
+              "paragraphs": [
+                "اجعل الكاميرا موازية للصفحة، وأضئ الظلال بضوء طبيعي، واقتطع الخلفية المزدحمة، واجعل النص مستقيماً، وتجنّب لمعان الفلاش."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات استخراج النص من أي صورة",
+          "paragraphs": [
+            "حوّل البكسلات إلى نص قابل للنسخ في ثوانٍ:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [صورة إلى نص](/image-to-text) وحمّل صورة JPG أو PNG أو WebP أو BMP.",
+            "الخطوة 2: اختر لغة المستند بدقة للتعرف على التشكيل والرموز.",
+            "الخطوة 3: شغّل OCR — يُخزّن نموذج اللغة محلياً في المتصفح من أول مرة.",
+            "الخطوة 4: راجع الحروف المتشابهة (0/O، 1/l) ثم انسخ أو نزّل ملف `.txt`."
+          ]
+        },
+        {
+          "heading": "متى تنتقل إلى OCR PDF والحدود الواقعية",
+          "paragraphs": [
+            "لصورة واحدة فإن صورة إلى نص هو الأسرع. وإن كانت لديك عشر صفحات ممسوحة في ملف PDF قابل للبحث فاستخدم [OCR PDF](/ocr-pdf)، أو اجمع الإيصالات أولاً عبر [JPG إلى PDF](/jpg-to-pdf) أو [PNG إلى PDF](/png-to-pdf). قد ينتج عن الخط اليدوي المتصل أو الصور المصغّرة المضغوطة أخطاء طفيفة، لذا راجع الرموز والروابط والإيميلات والمبالغ دائماً."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ما صيغ الصور التي تدعمها الأداة؟",
+          "answer": "تدعم JPG وPNG وWebP وBMP القياسية بما فيها اللقطات والمسح والصور."
+        },
+        {
+          "question": "هل تُرفع صورتي إلى خادم خارجي؟",
+          "answer": "لا. يعمل Tesseract WebAssembly محلياً في ذاكرة متصفحك دون رفع الصور."
+        },
+        {
+          "question": "ماذا عن صور iPhone بصيغة .heic؟",
+          "answer": "حوّلها أولاً عبر HEIC إلى PDF (أو صدّر JPG) ثم شغّل OCR."
+        }
+      ],
+      "conclusion": [
+        "محرك OCR المحلي يحرر النص من الصور والإيصالات في ثوانٍ مع بقاء صورك خاصة. افتح [صورة إلى نص](/image-to-text) الآن.",
+        "عند تصوير الفواتير أو الصفحات المطبوعة، اختر إضاءة متساوية دون لمعان وثبّت الهاتف موازيًا لسطح الورقة لتفادي ميل السطور. الصور الواضحة عالية التباين تقلّل كثيرًا من الخلط بين الحروف والأرقام المتشابهة مثل الرقم صفر وحرف O أو الأرقام العربية الدقيقة. وبعد استخراج النص، راجع سريعًا المبالغ والتواريخ وعناوين البريد الإلكتروني وأسماء الأشخاص قبل لصقها في ملفات العمل أو الرسائل.",
+        "عند استخراج النص من مجموعة صور أو فواتير دفعة واحدة، احرص على تسمية الملفات الناتجة بتاريخ واضح وحفظ الصور الأصلية معها حتى تتمكن من الرجوع سريعًا إلى أي رقم غير واضح وتنظيم أرشيفك الرقمي بسهولة."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "zh",
+      "slug": "tupian-zhuan-wenzi-ocr-jietu-zhaopian",
+      "title": "图片转文字 (OCR)：从照片与截图中私密提取可编辑文本",
+      "shortTitle": "图片转文字 OCR",
+      "category": "AI 与 OCR 指南",
+      "tags": [
+        "图片转文字",
+        "照片 OCR",
+        "截图识字",
+        "Tesseract"
+      ],
+      "seoTitle": "免费图片转文字 — 照片与截图本地 OCR",
+      "seoDescription": "在浏览器本地使用 Tesseract WebAssembly OCR 从 JPG、PNG、WebP、BMP 照片、收据、书页与截图中提取可编辑文字，零上传保障隐私安全。",
+      "keywords": [
+        "图片转文字免费",
+        "在线提取图片文字",
+        "截图转文字 ocr",
+        "照片复制文字隐私"
+      ],
+      "featuredImageAlt": "使用本地 Tesseract OCR 从 JPG、PNG、WebP 和 BMP 截图提取可编辑文字",
+      "visualGuideAlt": "多格式照片与截图的本地 Tesseract WebAssembly OCR 流程说明",
+      "visualGuideCaption": "直接在浏览器内存中提取截图、收据与书页的印刷文字，无需上传原图。",
+      "excerpt": "不想手动重打报错信息、收据或书摘？直接在浏览器中从 JPG、PNG、WebP 与 BMP 提取可编辑文本。",
+      "intro": [
+        "截图报错、纸质收据和书籍段落里的文字往往无法直接复制，手动敲打费时又容易看错字符。",
+        "[图片转文字](/image-to-text) 在本地浏览器运行 Tesseract WebAssembly OCR，直接复制或下载 UTF-8 `.txt` 且不上传图片。"
+      ],
+      "sections": [
+        {
+          "heading": "支持格式与常见场景",
+          "paragraphs": [
+            "无需事先转换即可直接拖入常见图片："
+          ],
+          "bullets": [
+            "屏幕截图（.png、.webp）：提取代码、报错框和幻灯片文字。",
+            "手机照片（.jpg、.bmp）：读取名片联系方式、传单与小票金额。",
+            "书摘引用：快速整理进学习笔记。",
+            "完全私密：私人截图与单据永不离开设备。"
+          ],
+          "subsections": [
+            {
+              "heading": "提升识别率的五个小习惯",
+              "paragraphs": [
+                "镜头与纸面平行、利用自然光减少阴影、裁掉杂乱背景、保持文字摆正、避开反光闪光。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步从任意图片提取文字",
+          "paragraphs": [
+            "几秒钟把像素变为可复制文本："
+          ],
+          "bullets": [
+            "步骤 1：打开 [图片转文字](/image-to-text) 拖入 JPG/PNG/WebP/BMP。",
+            "步骤 2：选择对应文档语言以确保准确识别。",
+            "步骤 3：运行 OCR（首次会在浏览器缓存语言模型）。",
+            "步骤 4：核对易混字符（0/O、1/l），复制或下载 `.txt`。"
+          ]
+        },
+        {
+          "heading": "何时改用 OCR PDF 与识别边界",
+          "paragraphs": [
+            "多页扫描件请用 [OCR PDF](/ocr-pdf) 生成可搜索 PDF；先整理收据可借助 [JPG 转 PDF](/jpg-to-pdf) 或 [PNG 转 PDF](/png-to-pdf)。潦草手写或压缩缩略图可能有误识，请复查网址、邮箱和金额。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "支持哪些图片格式？",
+          "answer": "支持 JPG、PNG、WebP 与 BMP 常见格式。"
+        },
+        {
+          "question": "照片会上传到服务器吗？",
+          "answer": "不会，Tesseract WebAssembly 全程本地运行。"
+        },
+        {
+          "question": "iPhone 的 .heic 怎么办？",
+          "answer": "先经 HEIC 转 PDF 或导出 JPG 再执行 OCR。"
+        }
+      ],
+      "conclusion": [
+        "本地 OCR 让截图与收据中的文字几秒即可编辑且保护隐私。立即打开 [图片转文字](/image-to-text)。",
+        "拍摄纸质单据、书页或白板内容时，尽量选择柔和均匀的自然光并避免反光阴影，让手机镜头与纸面保持平行且完整框入页边距。清晰高对比度的原图可以大幅降低数字 0 与字母 O、数字 1 与字母 l 等相似字符的误识率。提取出可编辑文本后，仍建议针对金额、日期、邮箱地址、证件号和专有名词快速校对一遍，再粘贴到报告、表格或笔记软件中长期保存。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "ja",
+      "slug": "gazo-moji-okoshi-ocr-screenshot",
+      "title": "画像から文字起こし(OCR)：写真・スクショの編集可能テキスト抽出",
+      "shortTitle": "画像からテキスト OCR",
+      "category": "AI・OCRガイド",
+      "tags": [
+        "画像からテキスト",
+        "写真OCR",
+        "スクショ文字起こし",
+        "Tesseract"
+      ],
+      "seoTitle": "画像から文字起こし無料 — 写真・スクショOCR",
+      "seoDescription": "ブラウザ内でTesseract WebAssembly OCRを実行し、JPG・PNG・WebP・BMPの領収書・書籍・スクショから送信不要で安全に編集可能なテキストを抽出できます。",
+      "keywords": [
+        "画像 文字起こし 無料",
+        "スクショ テキスト 抽出",
+        "写真 ocr ブラウザ",
+        "画像 コピー プライベート"
+      ],
+      "featuredImageAlt": "JPG・PNG・WebP・BMPスクショからローカルTesseract OCRで文字を抽出する図",
+      "visualGuideAlt": "複数形式の写真やスクショを読み取るローカルTesseract WebAssembly OCR図解",
+      "visualGuideCaption": "ブラウザメモリ内でスクショ・レシート・書籍写真から印刷文字を安全に取り出します。",
+      "excerpt": "エラー画面やレシート、本の引用を手打ちしていませんか？ブラウザでJPG・PNG・WebP・BMPから文字抽出できます。",
+      "intro": [
+        "スクショのエラー文や紙のレシート文字を手入力すると時間がかかり打ち間違いも増えます。",
+        "[画像からテキスト](/image-to-text)はTesseract WebAssemblyでローカルOCRを実行し、送信なしでコピーや`.txt`保存が可能です。"
+      ],
+      "sections": [
+        {
+          "heading": "対応形式と実用シーン",
+          "paragraphs": [
+            "標準画像形式を変換せずそのまま投入できます："
+          ],
+          "bullets": [
+            "スクショ(.png, .webp)：コードやエラー文・スライドを抽出。",
+            "カメラ写真(.jpg, .bmp)：名刺やチラシ・レシート金額を取得。",
+            "書籍抜粋：長い引用を打たずにメモへ保存。",
+            "完全ローカル処理でプライベート写真も外部送信なし。"
+          ],
+          "subsections": [
+            {
+              "heading": "精度を上げる5つの撮影コツ",
+              "paragraphs": [
+                "紙と平行に撮影し、自然光で影を減らし、背景を切り抜き、文字を正立させ、フラッシュ反射を避けましょう。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "画像から文字を取り出す手順",
+          "paragraphs": [
+            "数秒でコピー可能なテキストへ変換："
+          ],
+          "bullets": [
+            "手順1：[画像からテキスト](/image-to-text)を開き画像を追加。",
+            "手順2：正しい認識言語を選択。",
+            "手順3：OCRを実行（初回のみ言語モデルをキャッシュ）。",
+            "手順4：0/Oや1/lを確認してコピーまたは`.txt`保存。"
+          ]
+        },
+        {
+          "heading": "OCR PDFとの使い分けと限界",
+          "paragraphs": [
+            "複数ページのスキャン文書は[OCR PDF](/ocr-pdf)を使い、領収書のまとめには[JPGからPDF](/jpg-to-pdf)や[PNGからPDF](/png-to-pdf)が便利です。手書きや低画質サムネイルは誤読が出るため金額やURLは必ず確認してください。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "対応画像形式は？",
+          "answer": "JPG・PNG・WebP・BMPに対応します。"
+        },
+        {
+          "question": "写真はサーバー送信されますか？",
+          "answer": "いいえ、ブラウザ内のローカル処理で完結します。"
+        },
+        {
+          "question": "iPhoneの.heic写真は？",
+          "answer": "HEIC→PDFで変換（またはJPG出力）後にOCRを実行してください。"
+        }
+      ],
+      "conclusion": [
+        "ローカルOCRならスクショやレシートを送信せず数秒で文字起こしできます。[画像からテキスト](/image-to-text)をお試しください。",
+        "紙の資料やレシート、書籍を撮影するときは、照明の反射や影が入らない均一な明るさの場所で、カメラを紙面と平行に構えるのがコツです。ピントとコントラストがはっきりした画像ほど、数字の0と英字Oや1とlなどの見間違いを大きく減らせます。テキストを抽出した後は、金額・日付・メールアドレス・固有名詞を中心に軽く目視チェックしてから、報告書やメモへ貼り付けると安心です。"
+      ],
+      "readTime": "5分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "ko",
+      "slug": "imiji-tekseuteu-byeonhwan-ocr-sajin",
+      "title": "이미지 텍스트 추출(OCR): 사진·스크린샷에서 편집 가능한 글자 뽑기",
+      "shortTitle": "이미지 텍스트 추출 OCR",
+      "category": "AI 및 OCR 가이드",
+      "tags": [
+        "이미지 텍스트 변환",
+        "사진 OCR",
+        "스크린샷 글자 추출",
+        "Tesseract"
+      ],
+      "seoTitle": "이미지 텍스트 추출 무료 — 사진·캡처 OCR",
+      "seoDescription": "브라우저에서 Tesseract WebAssembly OCR을 이용해 JPG, PNG, WebP, BMP 영수증·책 사진·스크린샷에서 업로드 없이 편집 가능한 텍스트를 뽑으세요.",
+      "keywords": [
+        "이미지 텍스트 추출 무료",
+        "사진 글자 추출 온라인",
+        "스크린샷 ocr",
+        "이미지 문자 변환 비공개"
+      ],
+      "featuredImageAlt": "로컬 Tesseract OCR로 JPG, PNG, WebP, BMP 캡처에서 텍스트를 추출하는 화면",
+      "visualGuideAlt": "여러 형식의 사진과 캡처를 읽는 로컬 Tesseract WebAssembly OCR 가이드",
+      "visualGuideCaption": "브라우저 메모리에서 영수증과 책 사진, 캡처 화면의 인쇄 글자를 안전하게 꺼냅니다.",
+      "excerpt": "오류 창, 영수증, 책 문구를 매번 손으로 타이핑하시나요? 브라우저에서 JPG·PNG·WebP·BMP 글자를 바로 추출하세요.",
+      "intro": [
+        "오류 팝업 스크린샷, 종이 영수증, 강의 슬라이드, 책 페이지처럼 이미지 속에 갇힌 글자는 일일이 옮겨 적기 번거롭고 오타가 나기 쉽습니다.",
+        "[이미지에서 텍스트 추출](/image-to-text)은 Tesseract WebAssembly OCR을 로컬에서 실행해 사진을 업로드하지 않고 UTF-8 `.txt` 저장과 복사를 지원합니다."
+      ],
+      "sections": [
+        {
+          "heading": "지원 형식과 실전 활용 사례",
+          "paragraphs": [
+            "별도 변환 없이 흔한 이미지 파일을 바로 올리면 됩니다:"
+          ],
+          "bullets": [
+            "스크린샷(.png, .webp): 코드 블록, 오류 메시지, 발표 슬라이드 문구를 정확히 복사.",
+            "카메라 사진(.jpg, .bmp): 명함 연락처, 전단지 안내, 영수증 합계를 빠르게 추출.",
+            "도서 발췌: 책 문장을 손으로 치지 않고 노트에 깔끔히 옮겨 담기.",
+            "완벽한 개인정보 보호: 영수증과 개인 캡처가 기기 밖으로 나가지 않음."
+          ],
+          "subsections": [
+            {
+              "heading": "거의 완벽한 사진 OCR을 위한 다섯 가지 습관",
+              "paragraphs": [
+                "카메라를 종이와 평행하게 두고 자연광으로 그림자를 밝히며, 복잡한 배경을 잘라 내고 글자가 바로 서도록 찍으며 플래시 반사를 피하세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "이미지에서 텍스트를 추출하는 단계",
+          "paragraphs": [
+            "몇 초 만에 픽셀을 복사 가능한 글자로 바꾸세요:"
+          ],
+          "bullets": [
+            "1단계: [이미지에서 텍스트 추출](/image-to-text)을 열고 JPG·PNG·WebP·BMP를 넣습니다.",
+            "2단계: 문서 언어에 맞는 언어 팩을 정확히 선택합니다.",
+            "3단계: OCR 실행 — 첫 실행 시 언어 모델이 브라우저에 캐시되어 다음부터 더 빨라집니다.",
+            "4단계: 혼동되는 숫자(0/O, 1/l)를 확인한 뒤 복사하거나 `.txt`로 저장합니다."
+          ]
+        },
+        {
+          "heading": "OCR PDF로 넘어가야 할 때와 현실적 한계",
+          "paragraphs": [
+            "단일 캡처나 영수증에는 이 도구가 가장 빠릅니다. 열 장짜리 스캔 PDF를 검색 가능한 문서로 만들려면 [OCR PDF](/ocr-pdf)를 쓰고, 여러 영수증을 묶어 보관하려면 먼저 [JPG → PDF](/jpg-to-pdf) 또는 [PNG → PDF](/png-to-pdf)를 이용하세요. 흘려 쓴 손글씨나 압축 썸네일은 오인식이 생길 수 있으므로 코드·이메일·URL·금액은 항상 한 번 더 검토하세요."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "어떤 이미지 형식을 지원하나요?",
+          "answer": "JPG, PNG, WebP, BMP 일반 이미지와 스크린샷·스캔 사진을 모두 지원합니다."
+        },
+        {
+          "question": "사진이 서버로 업로드되나요?",
+          "answer": "아니요. Tesseract WebAssembly가 브라우저 메모리 안에서 로컬로만 처리합니다."
+        },
+        {
+          "question": "아이폰 .heic 사진은 어떻게 하나요?",
+          "answer": "HEIC → PDF로 먼저 변환하거나 JPG로 내보낸 뒤 OCR을 실행하세요."
+        }
+      ],
+      "conclusion": [
+        "로컬 OCR은 개인 사진을 외부로 보내지 않고 캡처와 영수증 글자를 몇 초 만에 꺼내 줍니다. 지금 [이미지에서 텍스트 추출](/image-to-text)을 열어 보세요.",
+        "영수증이나 책 페이지, 인쇄물을 촬영할 때는 반사광이나 강한 그림자가 없는 고른 조명 아래에서 카메라를 종이와 수평으로 맞춰 찍어 보세요. 글자 대비가 선명한 원본 이미지일수록 숫자 0과 영문 O, 숫자 1과 소문자 l 같은 혼동 오류가 크게 줄어듭니다. 텍스트 변환이 끝난 뒤에도 금액, 날짜, 이메일 주소, 전화번호, 고유명사는 원본 사진과 한 번 빠르게 대조한 다음 문서나 메모 앱에 옮겨 쓰는 것이 안전합니다.",
+        "여러 장의 영수증이나 책 페이지를 한꺼번에 변환할 때는 날짜와 주제가 드러나는 파일 이름으로 저장하고 원본 사진도 같은 폴더에 함께 보관하세요. 이렇게 하면 나중에 흐릿하게 찍혔던 숫자나 고유명사를 다시 확인해야 할 때 훨씬 빠르며, 개인 서류 정리나 업무 증빙 보관에도 매우 깔끔합니다. 특히 여러 언어가 섞인 화면 캡처는 해당 언어를 정확히 지정하면 인식 품질이 한층 더 높아집니다."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "hi",
+      "slug": "image-se-text-nikalen-ocr-photo-screenshot",
+      "title": "इमेज से टेक्स्ट (OCR): फ़ोटो और स्क्रीनशॉट से संपादन योग्य टेक्स्ट निकालें",
+      "shortTitle": "इमेज से टेक्स्ट OCR",
+      "category": "AI और OCR गाइड",
+      "tags": [
+        "इमेज से टेक्स्ट",
+        "फ़ोटो OCR",
+        "स्क्रीनशॉट टेक्स्ट",
+        "Tesseract"
+      ],
+      "seoTitle": "मुफ़्त इमेज से टेक्स्ट — फ़ोटो व स्क्रीनशॉट OCR",
+      "seoDescription": "ब्राउज़र में Tesseract WebAssembly OCR से JPG, PNG, WebP और BMP फ़ोटो, रसीदों, किताबों और स्क्रीनशॉट से बिना अपलोड साफ़ टेक्स्ट निकालें।",
+      "keywords": [
+        "इमेज से टेक्स्ट मुफ़्त",
+        "फ़ोटो से टेक्स्ट कैसे निकालें",
+        "स्क्रीनशॉट टू टेक्स्ट ocr",
+        "निजी इमेज ocr"
+      ],
+      "featuredImageAlt": "लोकल Tesseract OCR से JPG, PNG, WebP और BMP स्क्रीनशॉट से टेक्स्ट निकालने का दृश्य",
+      "visualGuideAlt": "कई फ़ॉर्मेट की फ़ोटो और स्क्रीनशॉट पढ़ने वाली लोकल Tesseract OCR गाइड",
+      "visualGuideCaption": "रसीदों, किताब के पन्नों और स्क्रीनशॉट से छपा टेक्स्ट लोकल ब्राउज़र रैम में सुरक्षित निकालें।",
+      "excerpt": "एरर मैसेज, रसीद या किताब की लाइनें टाइप करते-करते थक गए? ब्राउज़र में JPG, PNG, WebP और BMP से टेक्स्ट निकालें।",
+      "intro": [
+        "रोज़ाना स्क्रीनशॉट, कागज़ी रसीद, स्लाइड और किताबों के भीतर टेक्स्ट फ़ोटो में कैद रहता है। उसे हाथ से टाइप करने में समय और गलतियाँ दोनों बढ़ती हैं।",
+        "[इमेज से टेक्स्ट](/image-to-text) लोकल Tesseract WebAssembly OCR से JPG, PNG, WebP और BMP पढ़कर बिना अपलोड कॉपी या `.txt` डाउनलोड देता है।"
+      ],
+      "sections": [
+        {
+          "heading": "समर्थित फ़ॉर्मेट और व्यावहारिक उपयोग",
+          "paragraphs": [
+            "बिना पहले बदले कोई भी सामान्य तस्वीर सीधे छोड़ दें:"
+          ],
+          "bullets": [
+            "स्क्रीनशॉट (.png, .webp): कोड, एरर डायलॉग और प्रेज़ेंटेशन स्लाइड टेक्स्ट निकालें।",
+            "कैमरा फ़ोटो (.jpg, .bmp): विज़िटिंग कार्ड, फ़्लायर और रसीद की कुल रकम निकालें।",
+            "किताब अंश: बिना पूरा टाइप किए उद्धरण सीधे नोट्स में जोड़ें।",
+            "पूर्ण गोपनीयता: रसीद और निजी स्क्रीनशॉट आपके डिवाइस से बाहर नहीं जाते।"
+          ],
+          "subsections": [
+            {
+              "heading": "लगभग सटीक फ़ोटो OCR की पाँच आदतें",
+              "paragraphs": [
+                "कैमरा पन्ने के समानांतर रखें, प्राकृतिक रोशनी से छाया कम करें, पृष्ठभूमि काट दें, टेक्स्ट सीधा रखें और चमकदार रसीद पर फ्लैश से बचें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "किसी भी इमेज से टेक्स्ट निकालने के चरण",
+          "paragraphs": [
+            "सेकंडों में पिक्सल को कॉपी योग्य टेक्स्ट बनाएं:"
+          ],
+          "bullets": [
+            "चरण 1: [इमेज से टेक्स्ट](/image-to-text) खोलें और JPG, PNG, WebP या BMP चुनें।",
+            "चरण 2: सही दस्तावेज़ भाषा चुनें ताकि मात्राएँ और चिह्न ठीक से पहचाने जाएं।",
+            "चरण 3: OCR चलाएं — पहली बार भाषा मॉडल ब्राउज़र में कैश हो जाता है।",
+            "चरण 4: मिलते-जुलते अक्षर (0/O, 1/l) जाँचकर कॉपी करें या `.txt` सेव करें।"
+          ]
+        },
+        {
+          "heading": "कब OCR PDF अपनाएं और ईमानदार सीमाएँ",
+          "paragraphs": [
+            "एक फ़ोटो या स्क्रीनशॉट के लिए इमेज से टेक्स्ट सबसे तेज़ है। दस स्कैन पेजों वाली PDF को खोज योग्य बनाने हेतु [OCR PDF](/ocr-pdf) चलाएं और रसीदें जोड़ने हेतु पहले [JPG से PDF](/jpg-to-pdf) या [PNG से PDF](/png-to-pdf) उपयोग करें। कठिन लिखावट या धुंधले थंबनेल में त्रुटि संभव है — कोड, ईमेल, URL और रकम हमेशा जांच लें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "कौन-से इमेज फ़ॉर्मेट चलते हैं?",
+          "answer": "JPG, PNG, WebP और BMP समेत स्क्रीनशॉट, स्कैन व फ़ोटो समर्थित हैं।"
+        },
+        {
+          "question": "क्या मेरी तस्वीर सर्वर पर जाती है?",
+          "answer": "नहीं। Tesseract WebAssembly लोकल ब्राउज़र मेमोरी में बिना अपलोड काम करता है।"
+        },
+        {
+          "question": "iPhone की .heic फ़ोटो हो तो?",
+          "answer": "उसे पहले HEIC से PDF या JPG में बदलकर फिर OCR चलाएं।"
+        }
+      ],
+      "conclusion": [
+        "लोकल OCR आपकी निजी तस्वीरें भेजे बिना स्क्रीनशॉट व रसीदों से तुरंत टेक्स्ट निकालता है। अभी [इमेज से टेक्स्ट](/image-to-text) खोलें।",
+        "कागज़ी दस्तावेज़ की फ़ोटो लेते समय समान रोशनी रखें और कैमरे को पन्ने के सीधा समानांतर रखें ताकि अक्षर साफ़ दिखें। टेक्स्ट निकालने के बाद रकम, तारीख, ईमेल और नामों को एक बार मूल तस्वीर से मिला लेना बेहतर रहता है।"
+      ],
+      "readTime": "5 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "tr",
+      "slug": "gorselden-metne-ocr-foto-ekran-goruntusu",
+      "title": "Görselden Metne (OCR): Fotoğraf ve Ekran Görüntüsünden Metin Çıkarma",
+      "shortTitle": "Görselden Metne OCR",
+      "category": "AI ve OCR Rehberleri",
+      "tags": [
+        "Görselden metne",
+        "Fotoğraf OCR",
+        "Ekran görüntüsü metin",
+        "Tesseract"
+      ],
+      "seoTitle": "Görselden Metne Ücretsiz — Fotoğraf & Ekran OCR",
+      "seoDescription": "Tarayıcıda Tesseract WebAssembly OCR ile JPG, PNG, WebP ve BMP fiş, kitap ve ekran görüntülerinden yüklemeden düzenlenebilir metin çıkarın.",
+      "keywords": [
+        "görselden metne ücretsiz",
+        "resimden yazı çıkarma online",
+        "ekran görüntüsü ocr",
+        "fotoğraftan metin kopyala"
+      ],
+      "featuredImageAlt": "Yerel Tesseract OCR ile JPG, PNG, WebP ve BMP ekran görüntülerinden metin çıkarma",
+      "visualGuideAlt": "Çoklu format fotoğraf ve ekran görüntülerini okuyan yerel Tesseract OCR rehberi",
+      "visualGuideCaption": "Fiş, ekran görüntüsü ve kitap sayfalarından basılı metni yerel tarayıcı belleğinde çıkarın.",
+      "excerpt": "Hata mesajlarını, fişleri veya kitap alıntılarını elle yazmaktan yoruldunuz mu? Tarayıcıda JPG, PNG, WebP ve BMP’den metin alın.",
+      "intro": [
+        "Her gün resim içine hapsolmuş metinlerle karşılaşırız: ekran görüntüsündeki hata penceresi, kâğıt fiş veya kitap sayfası. Tek tek yazmak zaman alır.",
+        "[Görselden Metne](/image-to-text) Tesseract WebAssembly OCR ile JPG, PNG, WebP ve BMP dosyalarını yüklemeden okuyup kopyalamanızı veya `.txt` indirmenizi sağlar."
+      ],
+      "sections": [
+        {
+          "heading": "Desteklenen Biçimler ve Pratik Kullanımlar",
+          "paragraphs": [
+            "Yaygın görselleri dönüştürmeden doğrudan çalışma alanına bırakın:"
+          ],
+          "bullets": [
+            "Ekran görüntüleri (.png, .webp): kod blokları, hata mesajları ve slayt metinlerini alın.",
+            "Kamera fotoğrafları (.jpg, .bmp): kartvizit, afiş ve fiş tutarlarını çekin.",
+            "Kitap alıntıları: paragrafları tek tek yazmadan notlarınıza ekleyin.",
+            "Tam gizlilik: fişler ve kişisel ekran görüntüleri cihazınızdan çıkmaz."
+          ],
+          "subsections": [
+            {
+              "heading": "Kusursuza Yakın Fotoğraf OCR İçin Beş Alışkanlık",
+              "paragraphs": [
+                "Kamerayı sayfaya paralel tutun, doğal ışıkla gölgeleri açın, kalabalık arka planı kırpın, metni dik tutun ve parlak fişlerde flaş yansımasından kaçının."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım Herhangi Bir Görselden Metin Çıkarma",
+          "paragraphs": [
+            "Pikselleri saniyeler içinde kopyalanabilir metne çevirin:"
+          ],
+          "bullets": [
+            "Adım 1: [Görselden Metne](/image-to-text) açıp JPG, PNG, WebP veya BMP bırakın.",
+            "Adım 2: Aksan ve karakterlerin doğru tanınması için belge dilini seçin.",
+            "Adım 3: OCR çalıştırın — dil modeli ilk kullanımda tarayıcıda önbelleğe alınır.",
+            "Adım 4: Benzer karakterleri (0/O, 1/l) gözden geçirip kopyalayın veya `.txt` indirin."
+          ]
+        },
+        {
+          "heading": "Ne Zaman OCR PDF Seçmeli ve Sınırlar",
+          "paragraphs": [
+            "Tek ekran görüntüsü veya fiş için Görselden Metne en hızlı yoldur. On sayfalık taranmış PDF’yi aranabilir yapmak için [OCR PDF](/ocr-pdf), fişleri derlemek için önce [JPG’den PDF’ye](/jpg-to-pdf) veya [PNG’den PDF’ye](/png-to-pdf) kullanın. El yazısı veya aşırı sıkıştırılmış görsellerde küçük hatalar olabilir; kodları, e-postaları, URL’leri ve tutarları mutlaka kontrol edin."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Hangi görsel biçimleri kabul ediliyor?",
+          "answer": "JPG, PNG, WebP ve BMP dâhil standart ekran görüntüleri, taramalar ve fotoğraflar."
+        },
+        {
+          "question": "Fotoğrafım bir sunucuya yükleniyor mu?",
+          "answer": "Hayır. Tesseract WebAssembly tamamen yerel tarayıcı belleğinde çalışır."
+        },
+        {
+          "question": "iPhone .heic fotoğrafım varsa ne yapayım?",
+          "answer": "Önce HEIC’den PDF’ye ile dönüştürüp (veya JPG dışa aktarıp) OCR çalıştırın."
+        }
+      ],
+      "conclusion": [
+        "Yerel OCR özel fotoğrafları yüklemeden ekran görüntüsü ve fişlerdeki yazıyı saniyeler içinde çözer. [Görselden Metne](/image-to-text) açın.",
+        "Basılı belgeleri veya fişleri fotoğraflarken parlama ve gölge oluşturmayan dengeli bir ışık seçin, kamerayı da kâğıda paralel tutarak düz çekim yapın. Yüksek kontrastlı net görüntüler, sıfır ile O harfi ya da 1 ile küçük l arasındaki benzer karakter hatalarını ciddi ölçüde azaltır. Metni kopyaladıktan sonra tutar, tarih, e-posta adresi ve özel isimleri hızlıca gözden geçirip iş belgelerinize veya notlarınıza güvenle ekleyin.",
+        "Birden fazla fiş veya kitap sayfasını aynı anda dönüştürürken çıktı metinlerine tarihli açıklayıcı adlar verip orijinal görselleri aynı klasörde saklayın. Bu düzenli yapı sayesinde sonradan tereddüt ettiğiniz bir sayıyı ya da imzayı saniyeler içinde kontrol edebilir, çok dilli belgelerde ise doğru OCR dilini seçerek doğruluğu belirgin biçimde artırabilirsiniz."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "pl",
+      "slug": "obraz-na-tekst-ocr-zdjecia-zrzuty",
+      "title": "Obraz na tekst (OCR): Wyodrębnij edytowalny tekst ze zdjęć i zrzutów",
+      "shortTitle": "Obraz na tekst OCR",
+      "category": "Poradniki AI i OCR",
+      "tags": [
+        "Obraz na tekst",
+        "OCR zdjęć",
+        "Tekst ze zrzutu",
+        "Tesseract"
+      ],
+      "seoTitle": "Obraz na tekst za darmo — OCR zdjęć i zrzutów",
+      "seoDescription": "Wyodrębniaj edytowalny tekst z plików JPG, PNG, WebP i BMP, paragonów, książek oraz zrzutów ekranu prywatnie w przeglądarce przez Tesseract OCR.",
+      "keywords": [
+        "obraz na tekst za darmo",
+        "wyodrębnij tekst ze zdjęcia",
+        "zrzut ekranu na tekst ocr",
+        "kopiuj tekst z obrazka"
+      ],
+      "featuredImageAlt": "Wyodrębnianie edytowalnego tekstu ze zrzutów JPG, PNG, WebP i BMP za pomocą lokalnego Tesseract OCR",
+      "visualGuideAlt": "Lokalny przepływ OCR Tesseract WebAssembly dla zdjęć i zrzutów ekranu w wielu formatach",
+      "visualGuideCaption": "Wyciągaj drukowany tekst ze zrzutów, paragonów i stron książek w pamięci lokalnej.",
+      "excerpt": "Masz dość przepisywania komunikatów błędów, paragonów czy cytatów? Pobierz tekst z JPG, PNG, WebP i BMP w przeglądarce.",
+      "intro": [
+        "Codziennie trafiamy na tekst zamknięty w obrazach: błąd na zrzucie ekranu, paragon, slajd lub strona książki. Przepisywanie ręczne marnuje czas i generuje literówki.",
+        "[Obraz na tekst](/image-to-text) uruchamia Tesseract WebAssembly OCR lokalnie na JPG, PNG, WebP i BMP z szybkim kopiowaniem lub eksportem UTF-8 `.txt`."
+      ],
+      "sections": [
+        {
+          "heading": "Obsługiwane formaty i praktyczne przykłady",
+          "paragraphs": [
+            "Upuść popularny plik graficzny bez wcześniejszej konwersji:"
+          ],
+          "bullets": [
+            "Zrzuty ekranu (.png, .webp): kopiuj fragmenty kodu, błędy i teksty ze slajdów.",
+            "Zdjęcia (.jpg, .bmp): pobieraj dane z wizytówek, ulotek i sumy z paragonów.",
+            "Fragmenty książek: przenoś cytaty do notatek bez ręcznego przepisywania.",
+            "Pełna prywatność: paragony, dokumenty i zrzuty nie opuszczają urządzenia."
+          ],
+          "subsections": [
+            {
+              "heading": "Pięć nawyków dla świetnego OCR ze zdjęć",
+              "paragraphs": [
+                "Trzymaj aparat równolegle do kartki, doświetl cienie światłem dziennym, wykadruj tło, wyprostuj tekst i unikaj odbić lampy błyskowej."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak wyciągnąć tekst z obrazu krok po kroku",
+          "paragraphs": [
+            "Zamień piksele w edytowalny tekst w kilka sekund:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Obraz na tekst](/image-to-text) i wrzuć JPG, PNG, WebP albo BMP.",
+            "Krok 2: Dobierz właściwy język dokumentu, by zachować polskie znaki.",
+            "Krok 3: Uruchom OCR — model językowy zapisze się lokalnie w pamięci podręcznej.",
+            "Krok 4: Sprawdź znaki podobne (0/O, 1/l), skopiuj lub zapisz plik `.txt`."
+          ]
+        },
+        {
+          "heading": "Kiedy wybrać OCR PDF i uczciwe ograniczenia",
+          "paragraphs": [
+            "Dla pojedynczego zdjęcia najszybszy jest Obraz na tekst. Przy dziesięciu skanach w jednym przeszukiwalnym PDF użyj [OCR PDF](/ocr-pdf); paragony zbierzesz najpierw przez [JPG do PDF](/jpg-to-pdf) lub [PNG do PDF](/png-to-pdf). Pismo odręczne czy małe miniatury mogą dawać błędy — zawsze sprawdź kody, maile, adresy URL i kwoty."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jakie formaty obsługuje Obraz na tekst?",
+          "answer": "Standardowe JPG, PNG, WebP i BMP, w tym zrzuty, skany i zdjęcia."
+        },
+        {
+          "question": "Czy moje zdjęcie jest wysyłane na serwer?",
+          "answer": "Nie. Tesseract WebAssembly działa całkowicie lokalnie w pamięci przeglądarki."
+        },
+        {
+          "question": "Co zrobić ze zdjęciem iPhone .heic?",
+          "answer": "Przekonwertuj najpierw przez HEIC do PDF (lub JPG) i następnie uruchom OCR."
+        }
+      ],
+      "conclusion": [
+        "Lokalny OCR uwalnia tekst ze zrzutów i paragonów bez wysyłania prywatnych zdjęć. Otwórz [Obraz na tekst](/image-to-text) teraz.",
+        "Robiąc zdjęcie paragonu, notatki lub strony z książki, zadbaj o równomierne światło bez odblasków i trzymaj aparat równolegle do kartki. Wyraźny, kontrastowy obraz znacząco ogranicza pomyłki między podobnymi znakami, takimi jak zero i litera O albo jedynka i małe l. Po odczytaniu tekstu szybko sprawdź kwoty, daty, adresy e-mail oraz nazwiska przed wklejeniem ich do pisma lub arkusza kalkulacyjnego.",
+        "Gdy przetwarzasz wiele paragonów lub stron książki naraz, zapisuj gotowy tekst pod czytelnymi nazwami z datą i zachowuj oryginalne zdjęcia w tym samym folderze."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "id",
+      "slug": "gambar-ke-teks-ocr-foto-screenshot",
+      "title": "Gambar ke Teks (OCR): Ekstrak Teks Edit dari Foto & Tangkapan Layar",
+      "shortTitle": "Gambar ke Teks OCR",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "Gambar ke teks",
+        "OCR foto",
+        "Screenshot ke teks",
+        "Tesseract"
+      ],
+      "seoTitle": "Gambar ke Teks Gratis — OCR Foto & Screenshot",
+      "seoDescription": "Ekstrak teks yang dapat diedit dari JPG, PNG, WebP, dan BMP (struk, buku, screenshot) secara privat di browser dengan Tesseract WebAssembly OCR.",
+      "keywords": [
+        "gambar ke teks gratis",
+        "ekstrak teks dari gambar online",
+        "screenshot ke teks ocr",
+        "salin teks dari foto"
+      ],
+      "featuredImageAlt": "Ekstraksi teks dari tangkapan layar JPG, PNG, WebP, dan BMP menggunakan Tesseract OCR lokal",
+      "visualGuideAlt": "Alur Tesseract WebAssembly OCR lokal untuk membaca foto dan screenshot multi-format",
+      "visualGuideCaption": "Ambil teks cetak dari screenshot, struk, dan buku langsung di memori lokal browser.",
+      "excerpt": "Lelah mengetik ulang pesan error, struk belanja, atau kutipan buku? Ekstrak teks dari JPG, PNG, WebP, dan BMP di browser.",
+      "intro": [
+        "Setiap hari kita menjumpai teks terjebak di gambar: dialog error di tangkapan layar, struk kertas, slide, atau halaman buku. Mengetik ulang rawan salah.",
+        "[Gambar ke Teks](/image-to-text) menjalankan Tesseract WebAssembly OCR lokal untuk JPG, PNG, WebP, dan BMP agar bisa disalin atau diunduh `.txt` UTF-8 tanpa unggah."
+      ],
+      "sections": [
+        {
+          "heading": "Format yang Didukung dan Contoh Penggunaan",
+          "paragraphs": [
+            "Seret file gambar umum langsung tanpa perlu konversi awal:"
+          ],
+          "bullets": [
+            "Tangkapan layar (.png, .webp): salin potongan kode, pesan error, atau slide webinar.",
+            "Foto kamera (.jpg, .bmp): ambil nomor kartu nama, brosur, atau total struk.",
+            "Kutipan buku: pindahkan ke catatan tanpa mengetik seluruh paragraf.",
+            "Privasi penuh: struk, kartu, dan screenshot pribadi tidak keluar dari perangkat."
+          ],
+          "subsections": [
+            {
+              "heading": "Lima Kebiasaan Cepat untuk OCR Foto Akurat",
+              "paragraphs": [
+                "Pegang kamera sejajar kertas, terangi bayangan dengan cahaya alami, potong latar belakang ramai, pastikan teks tegak, dan hindari pantulan kilat."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Mengekstrak Teks dari Gambar",
+          "paragraphs": [
+            "Ubah piksel menjadi teks yang bisa disalin dalam hitungan detik:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Gambar ke Teks](/image-to-text) dan masukkan JPG, PNG, WebP, atau BMP.",
+            "Langkah 2: Pilih bahasa dokumen agar aksen dan simbol dikenali tepat.",
+            "Langkah 3: Jalankan OCR — model bahasa di-cache lokal saat pemakaian pertama.",
+            "Langkah 4: Cek karakter mirip (0/O, 1/l), salin atau unduh file `.txt`."
+          ]
+        },
+        {
+          "heading": "Kapan Beralih ke OCR PDF dan Batas Nyata",
+          "paragraphs": [
+            "Untuk satu gambar, Gambar ke Teks paling cepat. Untuk sepuluh halaman scan dalam PDF yang dapat dicari pakai [OCR PDF](/ocr-pdf), atau susun struk dulu memakai [JPG ke PDF](/jpg-to-pdf) atau [PNG ke PDF](/png-to-pdf). Tulisan tangan sambung atau thumbnail terkompresi dapat keliru — selalu cek ulang kode, email, URL, dan nominal."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Format gambar apa yang didukung?",
+          "answer": "JPG, PNG, WebP, dan BMP standar termasuk screenshot, scan, dan foto."
+        },
+        {
+          "question": "Apakah foto saya diunggah ke server?",
+          "answer": "Tidak. Tesseract WebAssembly bekerja sepenuhnya lokal di RAM browser."
+        },
+        {
+          "question": "Bagaimana dengan foto iPhone .heic?",
+          "answer": "Ubah dahulu memakai HEIC ke PDF (atau ekspor JPG) lalu jalankan OCR."
+        }
+      ],
+      "conclusion": [
+        "OCR lokal membebaskan teks dari screenshot dan struk dalam hitungan detik tanpa mengunggah foto pribadi. Buka [Gambar ke Teks](/image-to-text).",
+        "Saat memotret struk, halaman buku, atau surat tercetak, cari pencahayaan merata tanpa pantulan lampu dan posisikan kamera sejajar bidang kertas. Gambar yang tajam dan kontras tinggi sangat menekan kekeliruan antara angka nol dan huruf O maupun 1 dan l. Sebelum teks ditempelkan ke laporan atau email, sempatkan memeriksa angka penting, tanggal, nomor telepon, serta alamat surel dari foto aslinya.",
+        "Saat mengubah banyak foto struk atau halaman sekaligus, beri nama berkas yang rapi disertai tanggal agar mudah dicari kembali bersama gambar aslinya."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "th",
+      "slug": "rup-pen-khokhwam-ocr-screenshot",
+      "title": "แปลงรูปภาพเป็นข้อความ (OCR): ดึงข้อความจากภาพถ่ายและสกรีนช็อต",
+      "shortTitle": "รูปภาพเป็นข้อความ OCR",
+      "category": "คู่มือ AI และ OCR",
+      "tags": [
+        "รูปภาพเป็นข้อความ",
+        "OCR รูปถ่าย",
+        "สกรีนช็อตเป็นข้อความ",
+        "Tesseract"
+      ],
+      "seoTitle": "แปลงรูปเป็นข้อความฟรี — OCR รูปถ่ายและสกรีนช็อต",
+      "seoDescription": "ดึงข้อความที่แก้ไขได้จากภาพ JPG, PNG, WebP และ BMP ทั้งใบเสร็จ หนังสือ และสกรีนช็อตอย่างส่วนตัวในเบราว์เซอร์ด้วย Tesseract WebAssembly OCR",
+      "keywords": [
+        "แปลงรูปเป็นข้อความ ฟรี",
+        "ดึงข้อความจากรูป ออนไลน์",
+        "ocr สกรีนช็อต",
+        "คัดลอกข้อความจากรูปถ่าย"
+      ],
+      "featuredImageAlt": "การดึงข้อความที่แก้ไขได้จากภาพ JPG, PNG, WebP และ BMP ด้วย Tesseract OCR ในเครื่อง",
+      "visualGuideAlt": "แผนภาพ Tesseract WebAssembly OCR ในเครื่องสำหรับภาพถ่ายและสกรีนช็อต",
+      "visualGuideCaption": "ดึงตัวอักษรพิมพ์จากสกรีนช็อต ใบเสร็จ และหนังสือได้ในหน่วยความจำเบราว์เซอร์",
+      "excerpt": "เบื่อการพิมพ์ซ้ำข้อความข้อผิดพลาดหรือใบเสร็จไหม ดึงข้อความจาก JPG, PNG, WebP และ BMP ได้ทันทีในเบราว์เซอร์",
+      "intro": [
+        "บ่อยครั้งที่เราพบข้อความในรูปภาพ เช่น หน้าจอแจ้งเตือน ใบเสร็จ หรือหน้าหนังสือ การพิมพ์ทีละตัวเสียเวลามาก",
+        "[รูปภาพเป็นข้อความ](/image-to-text) ใช้ Tesseract WebAssembly OCR อ่าน JPG, PNG, WebP และ BMP ในเครื่องโดยไม่อัปโหลดรูป"
+      ],
+      "sections": [
+        {
+          "heading": "รูปแบบที่รองรับและการใช้งานจริง",
+          "paragraphs": [
+            "ลากภาพมาตรฐานลงได้ทันทีไม่ต้องแปลงไฟล์ก่อน:"
+          ],
+          "bullets": [
+            "สกรีนช็อต (.png, .webp): คัดลอกโค้ด ข้อผิดพลาด และสไลด์",
+            "ภาพถ่าย (.jpg, .bmp): ดึงนามบัตร ใบปลิว และยอดเงินในใบเสร็จ",
+            "ข้อความจากหนังสือ: เก็บลงโน้ตไม่ต้องพิมพ์เอง",
+            "เป็นส่วนตัวเต็มที่ รูปภาพไม่ออกจากอุปกรณ์"
+          ],
+          "subsections": [
+            {
+              "heading": "ห้านิสัยถ่ายรูปเพื่อให้ OCR แม่นยำ",
+              "paragraphs": [
+                "ถือกล้องขนานกับหน้ากระดาษ ใช้แสงธรรมชาติ ครอบพื้นหลังรก วางตัวอักษรตั้งตรง และเลี่ยงแสงแฟลชสะท้อน"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการดึงข้อความจากรูปภาพ",
+          "paragraphs": [
+            "เปลี่ยนพิกเซลเป็นข้อความที่คัดลอกได้ในไม่กี่วินาที:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [รูปภาพเป็นข้อความ](/image-to-text) แล้วเลือก JPG, PNG, WebP หรือ BMP",
+            "ขั้นที่ 2: เลือกภาษาเอกสารให้ตรงเพื่อความแม่นยำ",
+            "ขั้นที่ 3: เริ่ม OCR (ครั้งแรกจะแคชโมเดลภาษาไว้ในเบราว์เซอร์)",
+            "ขั้นที่ 4: ตรวจอักษรคล้ายกัน (0/O, 1/l) แล้วคัดลอกหรือบันทึก `.txt`"
+          ]
+        },
+        {
+          "heading": "เมื่อใดควรใช้ OCR PDF",
+          "paragraphs": [
+            "สำหรับ PDF สแกนหลายหน้าให้ใช้ [OCR PDF](/ocr-pdf) หรือรวมใบเสร็จก่อนด้วย [JPG เป็น PDF](/jpg-to-pdf) และ [PNG เป็น PDF](/png-to-pdf) ลายมือเขียนหวัดอาจเพี้ยนได้ ควรตรวจตัวเลขและลิงก์ทุกครั้ง"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "รองรับไฟล์ภาพชนิดใดบ้าง?",
+          "answer": "รองรับ JPG, PNG, WebP และ BMP มาตรฐาน"
+        },
+        {
+          "question": "รูปถ่ายถูกอัปโหลดไปเซิร์ฟเวอร์ไหม?",
+          "answer": "ไม่ Tesseract WebAssembly ทำงานในเครื่องเท่านั้น"
+        },
+        {
+          "question": "ถ้ามีไฟล์ .heic จาก iPhone ล่ะ?",
+          "answer": "แปลงด้วย HEIC เป็น PDF หรือ JPG ก่อนแล้วจึงใช้ OCR"
+        }
+      ],
+      "conclusion": [
+        "OCR ในเครื่องดึงข้อความจากรูปและใบเสร็จได้ไวพร้อมเก็บความเป็นส่วนตัว เปิด [รูปภาพเป็นข้อความ](/image-to-text) ได้เลย",
+        "เมื่อถ่ายภาพเอกสารกระดาษ ใบเสร็จ หรือหน้าหนังสือ ควรใช้แสงสม่ำเสมอที่ไม่มีเงาหรือแสงสะท้อน และถือกล้องขนานกับหน้ากระดาษเพื่อให้ตัวอักษรไม่เอียง ภาพที่คมชัดและมีคอนทราสต์สูงช่วยลดความสับสนระหว่างเลข 0 กับตัว O หรือเลข 1 กับตัว l ได้มาก หลังแปลงเป็นข้อความแล้วควรตรวจทานตัวเลข วันที่ อีเมล และชื่อเฉพาะเทียบกับภาพต้นฉบับก่อนนำไปใช้งานจริงเสมอ"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "vi",
+      "slug": "anh-thanh-van-ban-ocr-chup-man-hinh",
+      "title": "Ảnh thành Văn bản (OCR): Trích xuất chữ chỉnh sửa từ ảnh và chụp màn hình",
+      "shortTitle": "Ảnh thành Văn bản OCR",
+      "category": "Hướng dẫn AI & OCR",
+      "tags": [
+        "Ảnh thành văn bản",
+        "OCR ảnh",
+        "Chụp màn hình ra chữ",
+        "Tesseract"
+      ],
+      "seoTitle": "Ảnh thành văn bản miễn phí — OCR ảnh & chụp màn hình",
+      "seoDescription": "Trích xuất chữ chỉnh sửa từ JPG, PNG, WebP, BMP, hóa đơn, sách và ảnh chụp màn hình riêng tư ngay trong trình duyệt bằng Tesseract WebAssembly OCR.",
+      "keywords": [
+        "ảnh thành văn bản miễn phí",
+        "lấy chữ từ ảnh online",
+        "ocr ảnh chụp màn hình",
+        "copy chữ từ ảnh riêng tư"
+      ],
+      "featuredImageAlt": "Trích xuất chữ từ ảnh chụp JPG, PNG, WebP và BMP bằng Tesseract OCR cục bộ",
+      "visualGuideAlt": "Sơ đồ Tesseract WebAssembly OCR cục bộ đọc ảnh và chụp màn hình nhiều định dạng",
+      "visualGuideCaption": "Lấy chữ in từ ảnh chụp, hóa đơn và sách ngay trong bộ nhớ trình duyệt.",
+      "excerpt": "Mệt mỏi khi gõ lại thông báo lỗi, hóa đơn hay đoạn sách? Tách chữ từ JPG, PNG, WebP và BMP ngay trên trình duyệt.",
+      "intro": [
+        "Chữ nằm trong ảnh chụp, hóa đơn hay trang sách không copy được và rất mất công gõ lại.",
+        "[Ảnh thành Văn bản](/image-to-text) chạy Tesseract WebAssembly OCR cục bộ để sao chép hoặc tải `.txt` UTF-8 không tải ảnh lên."
+      ],
+      "sections": [
+        {
+          "heading": "Định dạng hỗ trợ và ứng dụng thực tế",
+          "paragraphs": [
+            "Thả trực tiếp các tệp ảnh phổ biến:"
+          ],
+          "bullets": [
+            "Ảnh chụp màn hình (.png, .webp): lấy mã code, hộp lỗi và slide.",
+            "Ảnh camera (.jpg, .bmp): tách danh thiếp, tờ rơi và tổng tiền hóa đơn.",
+            "Trích dẫn sách: lưu nhanh vào ghi chú học tập.",
+            "Riêng tư tuyệt đối: hóa đơn và ảnh cá nhân không rời thiết bị."
+          ],
+          "subsections": [
+            {
+              "heading": "Năm thói quen chụp giúp OCR chính xác hơn",
+              "paragraphs": [
+                "Giữ máy song song mặt giấy, dùng ánh sáng tự nhiên, cắt bỏ nền rối, để chữ đứng thẳng và tránh lóa đèn flash."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước trích xuất chữ từ ảnh",
+          "paragraphs": [
+            "Biến điểm ảnh thành chữ trong vài giây:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Ảnh thành Văn bản](/image-to-text) và nạp JPG, PNG, WebP hoặc BMP.",
+            "Bước 2: Chọn đúng ngôn ngữ để nhận dấu chuẩn xác.",
+            "Bước 3: Chạy OCR — mô hình được lưu tạm ngay trong trình duyệt.",
+            "Bước 4: Rà ký tự giống nhau (0/O, 1/l), copy hoặc lưu `.txt`."
+          ]
+        },
+        {
+          "heading": "Khi nào chuyển sang OCR PDF",
+          "paragraphs": [
+            "Nếu có nhiều trang PDF quét hãy dùng [OCR PDF](/ocr-pdf) hoặc gộp hóa đơn trước bằng [JPG sang PDF](/jpg-to-pdf) hay [PNG sang PDF](/png-to-pdf). Chữ viết tay hay ảnh mờ dễ nhầm nên luôn kiểm tra email, URL và số tiền."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Hỗ trợ định dạng ảnh nào?",
+          "answer": "Hỗ trợ chuẩn JPG, PNG, WebP và BMP."
+        },
+        {
+          "question": "Ảnh có tải lên máy chủ không?",
+          "answer": "Không, Tesseract WebAssembly chạy hoàn toàn cục bộ."
+        },
+        {
+          "question": "Ảnh iPhone .heic thì sao?",
+          "answer": "Đổi trước qua HEIC sang PDF hoặc JPG rồi mới chạy OCR."
+        }
+      ],
+      "conclusion": [
+        "OCR cục bộ giải phóng chữ từ ảnh chụp và hóa đơn nhanh chóng mà vẫn bảo mật. Mở [Ảnh thành Văn bản](/image-to-text) ngay.",
+        "Khi chụp ảnh hóa đơn, trang sách hoặc giấy tờ in sẵn, hãy chọn nơi ánh sáng đều không bị lóa và giữ máy ảnh song song mặt giấy để hạn chế chữ bị nghiêng méo. Ảnh rõ nét, độ tương phản cao sẽ giảm đáng kể lỗi nhầm giữa số 0 với chữ O hoặc số 1 với chữ l. Sau khi trích xuất văn bản, bạn vẫn nên đọc lướt lại số tiền, ngày tháng, email và tên riêng trước khi dán vào báo cáo."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "sv",
+      "slug": "bild-till-text-ocr-foton-skarmdumpar",
+      "title": "Bild till Text (OCR): Extrahera redigerbar text från foton och skärmdumpar",
+      "shortTitle": "Bild till Text OCR",
+      "category": "AI- och OCR-guider",
+      "tags": [
+        "Bild till text",
+        "Foto OCR",
+        "Skärmdump text",
+        "Tesseract"
+      ],
+      "seoTitle": "Bild till text gratis — OCR foton & skärmdumpar",
+      "seoDescription": "Extrahera redigerbar text ur JPG, PNG, WebP och BMP (kvitton, böcker och skärmdumpar) privat i webbläsaren med Tesseract WebAssembly OCR.",
+      "keywords": [
+        "bild till text gratis",
+        "hämta text ur bild online",
+        "skärmdump till text ocr",
+        "kopiera text från foto"
+      ],
+      "featuredImageAlt": "Extraktion av redigerbar text ur JPG, PNG, WebP och BMP skärmdumpar med lokal Tesseract OCR",
+      "visualGuideAlt": "Lokal Tesseract WebAssembly OCR-process för foton och skärmdumpar i flera format",
+      "visualGuideCaption": "Hämta tryckt text från skärmdumpar, kvitton och böcker helt i lokalt webbläsarminne.",
+      "excerpt": "Trött på att skriva av felmeddelanden, kvitton eller citat? Hämta redigerbar text ur JPG, PNG, WebP och BMP i webbläsaren.",
+      "intro": [
+        "Varje dag dyker text upp fast i bilder: ett felmeddelande, ett papperskvitto, en presentationsbild eller en boksida. Att skriva av manuellt tar tid och ger skrivfel.",
+        "Med [Bild till Text](/image-to-text) läser Tesseract WebAssembly OCR lokalt JPG, PNG, WebP och BMP för snabb kopiering eller UTF-8 `.txt` utan uppladdning."
+      ],
+      "sections": [
+        {
+          "heading": "Format som stöds och praktiska användningsområden",
+          "paragraphs": [
+            "Släpp vanliga bildfiler direkt utan att konvertera först:"
+          ],
+          "bullets": [
+            "Skärmdumpar (.png, .webp): kopiera kod, felrutor och bildtexter.",
+            "Kamerafoton (.jpg, .bmp): hämta visitkort, flygblad eller kvittobelopp.",
+            "Bokutdrag: spara citat rakt i anteckningarna utan att skriva om.",
+            "Full integritet: kvitton och privata skärmdumpar lämnar aldrig enheten."
+          ],
+          "subsections": [
+            {
+              "heading": "Fem snabba vanor för nästan perfekt foto-OCR",
+              "paragraphs": [
+                "Håll kameran parallellt över sidan, lätta upp skuggor med dagsljus, beskär röriga bakgrunder, vänd texten upprätt och undvik blixtblänk."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Extrahera text ur valfri bild",
+          "paragraphs": [
+            "Gör pixlar till kopierbar text på några sekunder:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Bild till Text](/image-to-text) och lägg in JPG, PNG, WebP eller BMP.",
+            "Steg 2: Välj rätt dokumentspråk för att känna igen å, ä, ö och specialtecken.",
+            "Steg 3: Kör OCR — språkmodellen cachas lokalt i webbläsaren första gången.",
+            "Steg 4: Kontrollera lika tecken (0/O, 1/l), kopiera eller hämta `.txt`-filen."
+          ]
+        },
+        {
+          "heading": "När du bör välja OCR PDF och ärliga gränser",
+          "paragraphs": [
+            "För en enskild bild är Bild till Text snabbast. Har du tio skannade sidor i en sökbar PDF använder du [OCR PDF](/ocr-pdf); samla kvitton först med [JPG till PDF](/jpg-to-pdf) eller [PNG till PDF](/png-to-pdf). Handstil och kraftigt komprimerade miniatyrer kan ge fel — dubbelkolla alltid koder, mejl, länkar och belopp."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Vilka bildformat stöds?",
+          "answer": "Standard JPG, PNG, WebP och BMP inklusive skärmdumpar, skanningar och foton."
+        },
+        {
+          "question": "Laddas mitt foto upp till en server?",
+          "answer": "Nej. Tesseract WebAssembly körs helt lokalt i webbläsarens minne."
+        },
+        {
+          "question": "Vad gäller för iPhone .heic-foton?",
+          "answer": "Konvertera först via HEIC till PDF (eller exportera JPG) och kör sedan OCR."
+        }
+      ],
+      "conclusion": [
+        "Lokal OCR frigör text i skärmdumpar och kvitton på sekunder utan att ladda upp privata bilder. Öppna [Bild till Text](/image-to-text).",
+        "Fotografera pappersdokument i jämnt dagsljus utan blänk eller skarpa skuggor och håll kameran parallellt med bladet. Skarpa bilder med god kontrast minskar risken för förväxlingar mellan tecken som nolla och bokstaven O eller etta och litet l. Gå ändå snabbt igenom belopp, datum, e-postadresser och egennamn mot originalbilden innan du klistrar in texten i rapporter, mejl eller egna anteckningar.",
+        "När du omvandlar flera kvitton eller boksidor samtidigt lönar det sig att spara texterna med tydliga datum i filnamnen tillsammans med originalbilderna i samma mapp."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "ca",
+      "slug": "imatge-a-text-ocr-fotos-captures",
+      "title": "Imatge a Text (OCR): Extreu text editable de fotos i captures",
+      "shortTitle": "Imatge a Text OCR",
+      "category": "Guies d’IA i OCR",
+      "tags": [
+        "Imatge a text",
+        "OCR fotos",
+        "Captura a text",
+        "Tesseract"
+      ],
+      "seoTitle": "Imatge a text gratis — OCR fotos i captures",
+      "seoDescription": "Extreu text editable de JPG, PNG, WebP i BMP, rebuts, llibres i captures de pantalla en privat al navegador amb Tesseract WebAssembly OCR.",
+      "keywords": [
+        "imatge a text gratis",
+        "extreure text d imatge online",
+        "ocr captura pantalla",
+        "copiar text de foto"
+      ],
+      "featuredImageAlt": "Extracció de text editable de captures JPG, PNG, WebP i BMP amb Tesseract OCR local",
+      "visualGuideAlt": "Flux OCR local Tesseract WebAssembly llegint fotos i captures en diversos formats",
+      "visualGuideCaption": "Recupera text imprès editable des de captures, tiquets i llibres en memòria local.",
+      "excerpt": "Cansat de copiar a mà missatges d’error, tiquets o cites? Extreu text editable de JPG, PNG, WebP i BMP al navegador.",
+      "intro": [
+        "Cada dia ens trobem text atrapat dins imatges: un avís d’error, un rebut en paper o una pàgina de llibre. Transcriure-ho fa perdre temps i genera errades.",
+        "Amb [Imatge a Text](/image-to-text) Tesseract WebAssembly OCR llegeix JPG, PNG, WebP i BMP localment per copiar o desar `.txt` UTF-8 sense pujar fotos."
+      ],
+      "sections": [
+        {
+          "heading": "Formats admesos i usos pràctics",
+          "paragraphs": [
+            "Arrossega qualsevol imatge estàndard sense convertir-la abans:"
+          ],
+          "bullets": [
+            "Captures (.png, .webp): recupera blocs de codi, errors o diapositives.",
+            "Fotos (.jpg, .bmp): extreu targetes de visita, cartells o totals de rebuts.",
+            "Fragments de llibres: guarda cites als apunts sense teclejar paràgrafs.",
+            "Privadesa total: tiquets i captures privades no surten del dispositiu."
+          ],
+          "subsections": [
+            {
+              "heading": "Cinc hàbits per a un OCR quasi perfecte",
+              "paragraphs": [
+                "Mantén la càmera paral·lela al paper, il·lumina ombres amb llum natural, retalla fons carregats, deixa el text dret i evita reflexos de flaix."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per extreure text d’una imatge",
+          "paragraphs": [
+            "Converteix píxels en text copiable en segons:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Imatge a Text](/image-to-text) i afegeix JPG, PNG, WebP o BMP.",
+            "Pas 2: Tria l’idioma adequat per reconèixer accents i símbols.",
+            "Pas 3: Executa l’OCR — el model s’emmagatzema localment la primera vegada.",
+            "Pas 4: Revisa caràcters dubtosos (0/O, 1/l), copia o baixa el `.txt`."
+          ]
+        },
+        {
+          "heading": "Quan passar a OCR PDF i límits honestos",
+          "paragraphs": [
+            "Per a una foto única, Imatge a Text és la via més ràpida. Per a deu pàgines escanejades en un PDF cercable fes servir [OCR PDF](/ocr-pdf) o agrupa rebuts primer amb [JPG a PDF](/jpg-to-pdf) o [PNG a PDF](/png-to-pdf). L’escriptura cursiva o miniatures comprimides poden tenir errors: repassa codis, correus, URL i imports."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quins formats d’imatge admet?",
+          "answer": "JPG, PNG, WebP i BMP estàndard, incloent captures, escaneigs i fotos."
+        },
+        {
+          "question": "La foto es puja a un servidor?",
+          "answer": "No. Tesseract WebAssembly funciona localment dins la memòria del navegador."
+        },
+        {
+          "question": "I si tinc una foto .heic d’iPhone?",
+          "answer": "Converteix-la abans amb HEIC a PDF (o JPG) i després fes OCR."
+        }
+      ],
+      "conclusion": [
+        "L’OCR local allibera text de captures i rebuts mantenint les imatges privades. Obre [Imatge a Text](/image-to-text) ara.",
+        "Quan fotografiïs documents, busca llum uniforme sense reflexos i mantén la càmera paral·lela al paper. Revisa sempre números, dates i correus abans d'enviar el text.",
+        "Quan converteixis diverses fotos o rebuts seguits, desa el text amb un nom clar i la data al costat de la imatge original. Així podràs revisar qualsevol xifra dubtosa en segons i mantenir tot el teu arxiu digital ben ordenat sense repetir escanejos innecessaris."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "bg",
+      "slug": "izobrazhenie-kam-tekst-ocr-snimki",
+      "title": "Изображение към текст (OCR): извличане на текст от снимки и скрийншоти",
+      "shortTitle": "Изображение към текст",
+      "category": "Ръководства за ИИ и OCR",
+      "tags": [
+        "Изображение към текст",
+        "OCR снимки",
+        "Текст от скрийншот",
+        "Tesseract"
+      ],
+      "seoTitle": "Изображение към текст безплатно — OCR снимки",
+      "seoDescription": "Извличайте редактируем текст от JPG, PNG, WebP и BMP, касови бележки, книги и скрийншоти поверително в браузъра с Tesseract WebAssembly OCR.",
+      "keywords": [
+        "изображение към текст безплатно",
+        "извличане текст от снимка",
+        "ocr скрийншот",
+        "копирай текст от изображение"
+      ],
+      "featuredImageAlt": "Извличане на редактируем текст от скрийншоти JPG, PNG, WebP и BMP с локален Tesseract OCR",
+      "visualGuideAlt": "Локален Tesseract WebAssembly OCR процес за снимки и скрийншоти",
+      "visualGuideCaption": "Извадете печатен текст от скрийншоти, бележки и книги директно в паметта на браузъра.",
+      "excerpt": "Омръзна ви да преписвате грешки, бележки или цитати? Извлечете текст от JPG, PNG, WebP и BMP в браузъра.",
+      "intro": [
+        "Всеки ден срещаме текст, затворен в картинка: съобщение за грешка, хартиен бон или страница от книга. Преписването на ръка бави и води до грешки.",
+        "С [Изображение към текст](/image-to-text) Tesseract WebAssembly OCR чете локално JPG, PNG, WebP и BMP за копиране или UTF-8 `.txt` без качване."
+      ],
+      "sections": [
+        {
+          "heading": "Поддържани формати и практически приложения",
+          "paragraphs": [
+            "Пуснете стандартните изображения директно без предварително конвертиране:"
+          ],
+          "bullets": [
+            "Скрийншоти (.png, .webp): копирайте код, грешки и слайдове.",
+            "Снимки (.jpg, .bmp): извличайте визитки, листовки и суми от бележки.",
+            "Откъси от книги: добавяйте цитати в бележките без преписване.",
+            "Пълна поверителност: бележките и личните снимки не напускат устройството."
+          ],
+          "subsections": [
+            {
+              "heading": "Пет навика за почти перфектно фото-OCR",
+              "paragraphs": [
+                "Дръжте камерата успоредно на листа, осветявайте с дневна светлина, изрежете фона, дръжте текста прав и избягвайте отблясъци от светкавица."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпки за извличане на текст от изображение",
+          "paragraphs": [
+            "Превърнете пикселите в копируем текст за секунди:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Изображение към текст](/image-to-text) и качете JPG, PNG, WebP или BMP.",
+            "Стъпка 2: Изберете правилния език за точно разпознаване на буквите.",
+            "Стъпка 3: Стартирайте OCR — езиковият модел се кешира локално при първи опит.",
+            "Стъпка 4: Проверете сходни знаци (0/O, 1/l), копирайте или запазете `.txt`."
+          ]
+        },
+        {
+          "heading": "Кога да преминете към OCR PDF и ограничения",
+          "paragraphs": [
+            "За единична снимка Изображение към текст е най-бърз. За десет сканирани страници в търсим PDF ползвайте [OCR PDF](/ocr-pdf) или обединете бележките с [JPG към PDF](/jpg-to-pdf) или [PNG към PDF](/png-to-pdf). Ръкописен текст или силно компресирани миниатюри може да дадат грешки — проверявайте кодове, имейли, линкове и суми."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Кои формати се поддържат?",
+          "answer": "Стандартни JPG, PNG, WebP и BMP, включително скрийншоти, сканове и снимки."
+        },
+        {
+          "question": "Качва ли се снимката на сървър?",
+          "answer": "Не. Tesseract WebAssembly работи локално в паметта на браузъра."
+        },
+        {
+          "question": "Какво при iPhone .heic снимка?",
+          "answer": "Конвертирайте първо с HEIC към PDF (или JPG) и после пуснете OCR."
+        }
+      ],
+      "conclusion": [
+        "Локалното OCR освобождава текст от снимки и бележки без качване на лични файлове. Отворете [Изображение към текст](/image-to-text).",
+        "Когато снимате касови бележки, страници от книги или печатни документи, използвайте равномерна светлина без отблясъци и дръжте камерата успоредно на листа. Ясното контрастно изображение значително намалява грешките между сходни символи като нула и буквата О или 1 и I. След разпознаването набързо проверете суми, дати, имейли и собствени имена спрямо оригиналната снимка преди да поставите текста в документ.",
+        "Когато обработвате поредица от снимки или касови бележки, именувайте текстовите файлове с дата и запазвайте оригиналните изображения до тях. Това улеснява бързата проверка на неясни числа и прави дигиталния ви архив подреден и удобен за търсене по-късно."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "el",
+      "slug": "eikona-se-keimeno-ocr-fotografies",
+      "title": "Εικόνα σε Κείμενο (OCR): Εξαγωγή κειμένου από φωτογραφίες και screenshots",
+      "shortTitle": "Εικόνα σε Κείμενο OCR",
+      "category": "Οδηγοί AI και OCR",
+      "tags": [
+        "Εικόνα σε κείμενο",
+        "OCR φωτογραφίας",
+        "Screenshot σε κείμενο",
+        "Tesseract"
+      ],
+      "seoTitle": "Εικόνα σε κείμενο δωρεάν — OCR φωτογραφιών",
+      "seoDescription": "Εξάγετε επεξεργάσιμο κείμενο από JPG, PNG, WebP και BMP, αποδείξεις, βιβλία και screenshots ιδιωτικά στον browser με Tesseract WebAssembly OCR.",
+      "keywords": [
+        "εικόνα σε κείμενο δωρεάν",
+        "εξαγωγή κειμένου από εικόνα",
+        "ocr στιγμιότυπο οθόνης",
+        "αντιγραφή κειμένου από φωτογραφία"
+      ],
+      "featuredImageAlt": "Εξαγωγή επεξεργάσιμου κειμένου από screenshots JPG, PNG, WebP και BMP με τοπικό Tesseract OCR",
+      "visualGuideAlt": "Τοπική ροή Tesseract WebAssembly OCR για φωτογραφίες και screenshots",
+      "visualGuideCaption": "Ανακτήστε έντυπο κείμενο από screenshots, αποδείξεις και βιβλία στη μνήμη του browser.",
+      "excerpt": "Κουραστήκατε να αντιγράφετε σφάλματα, αποδείξεις ή αποσπάσματα; Εξάγετε κείμενο από JPG, PNG, WebP και BMP στον browser.",
+      "intro": [
+        "Καθημερινά βλέπουμε κείμενο παγιδευμένο σε εικόνες: μηνύματα σφάλματος, αποδείξεις ή σελίδες βιβλίων. Η πληκτρολόγηση χάνει χρόνο και φέρνει λάθη.",
+        "Το [Εικόνα σε Κείμενο](/image-to-text) τρέχει τοπικά Tesseract WebAssembly OCR σε JPG, PNG, WebP και BMP για αντιγραφή ή εξαγωγή UTF-8 `.txt` χωρίς αποστολή."
+      ],
+      "sections": [
+        {
+          "heading": "Υποστηριζόμενες μορφές και χρήσεις",
+          "paragraphs": [
+            "Ρίξτε συνηθισμένες εικόνες απευθείας χωρίς προηγούμενη μετατροπή:"
+          ],
+          "bullets": [
+            "Screenshots (.png, .webp): πάρτε κώδικα, σφάλματα και διαφάνειες.",
+            "Φωτογραφίες (.jpg, .bmp): εξάγετε επαγγελματικές κάρτες, φυλλάδια και ποσά αποδείξεων.",
+            "Αποσπάσματα βιβλίων: σώστε παραθέσεις χωρίς πληκτρολόγηση.",
+            "Πλήρες απόρρητο: αποδείξεις και προσωπικές λήψεις δεν φεύγουν από τη συσκευή."
+          ],
+          "subsections": [
+            {
+              "heading": "Πέντε συνήθειες για άριστο OCR φωτογραφιών",
+              "paragraphs": [
+                "Κρατήστε την κάμερα παράλληλα με τη σελίδα, χρησιμοποιήστε φυσικό φως, περικόψτε το φόντο, ισιώστε το κείμενο και αποφύγετε αντανακλάσεις φλας."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα εξαγωγής κειμένου από εικόνα",
+          "paragraphs": [
+            "Μετατρέψτε pixel σε αντιγράψιμο κείμενο σε δευτερόλεπτα:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το [Εικόνα σε Κείμενο](/image-to-text) και βάλτε JPG, PNG, WebP ή BMP.",
+            "Βήμα 2: Επιλέξτε τη σωστή γλώσσα για τόνους και σύμβολα.",
+            "Βήμα 3: Τρέξτε το OCR — το μοντέλο γλώσσας αποθηκεύεται τοπικά την πρώτη φορά.",
+            "Βήμα 4: Ελέγξτε όμοια ψηφία (0/O, 1/l), αντιγράψτε ή κατεβάστε `.txt`."
+          ]
+        },
+        {
+          "heading": "Πότε να επιλέξετε OCR PDF και όρια",
+          "paragraphs": [
+            "Για μία εικόνα το Εικόνα σε Κείμενο είναι ταχύτερο. Για δέκα σαρωμένες σελίδες σε αναζητήσιμο PDF χρησιμοποιήστε [OCR PDF](/ocr-pdf) ή ενώστε αποδείξεις με [JPG σε PDF](/jpg-to-pdf) ή [PNG σε PDF](/png-to-pdf). Χειρόγραφα ή θολές μικρογραφίες μπορεί να δώσουν λάθη — ελέγχετε πάντα κωδικούς, email, URL και ποσά."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ποιες μορφές εικόνων υποστηρίζονται;",
+          "answer": "Τυπικά JPG, PNG, WebP και BMP, συμπεριλαμβανομένων screenshots και φωτογραφιών."
+        },
+        {
+          "question": "Ανεβαίνει η φωτογραφία μου σε διακομιστή;",
+          "answer": "Όχι. Το Tesseract WebAssembly εκτελείται τοπικά στη μνήμη του browser."
+        },
+        {
+          "question": "Τι γίνεται με iPhone .heic;",
+          "answer": "Μετατρέψτε πρώτα με HEIC σε PDF (ή JPG) και μετά τρέξτε OCR."
+        }
+      ],
+      "conclusion": [
+        "Το τοπικό OCR απελευθερώνει κείμενο από εικόνες και αποδείξεις με πλήρες απόρρητο. Ανοίξτε το [Εικόνα σε Κείμενο](/image-to-text).",
+        "Όταν φωτογραφίζετε αποδείξεις, σελίδες βιβλίων ή έντυπα έγγραφα, προτιμήστε ομοιόμορφο φωτισμό χωρίς αντανακλάσεις και κρατήστε την κάμερα παράλληλα με το χαρτί. Οι καθαρές εικόνες υψηλής αντίθεσης περιορίζουν σημαντικά τα λάθη ανάμεσα σε όμοιους χαρακτήρες όπως το μηδέν και το O. Μετά την εξαγωγή κειμένου, ελέγξτε σύντομα ποσά, ημερομηνίες, διευθύνσεις email και ονόματα πριν την τελική χρήση.",
+        "Όταν μετατρέπετε πολλές φωτογραφίες αποδείξεων ή σελίδων μαζί, αποθηκεύετε τα κείμενα με σαφή ονόματα και ημερομηνία δίπλα στις αρχικές εικόνες. Έτσι ελέγχετε άμεσα κάθε δυσδιάκριτο ψηφίο και κρατάτε τακτοποιημένο το ψηφιακό αρχείο σας χωρίς νέες σαρώσεις.",
+        "Επιλέγοντας σωστή γλώσσα πριν την αναγνώριση πετυχαίνετε ακόμα πιο καθαρό κείμενο και λιγότερες χειροκίνητες διορθώσεις."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "uk",
+      "slug": "zobrazhennya-v-tekst-ocr-foto-skrinshoty",
+      "title": "Зображення в текст (OCR): витягуйте редагований текст із фото та скріншотів",
+      "shortTitle": "Зображення в текст OCR",
+      "category": "Посібники з ШІ та OCR",
+      "tags": [
+        "Зображення в текст",
+        "OCR фото",
+        "Текст зі скріншота",
+        "Tesseract"
+      ],
+      "seoTitle": "Зображення в текст безкоштовно — OCR фото та скріншотів",
+      "seoDescription": "Витягуйте редагований текст із JPG, PNG, WebP і BMP, чеків, книг і скріншотів приватно в браузері через Tesseract WebAssembly OCR.",
+      "keywords": [
+        "зображення в текст безкоштовно",
+        "розпізнати текст із фото",
+        "скріншот у текст ocr",
+        "скопіювати текст із картинки"
+      ],
+      "featuredImageAlt": "Вилучення редагованого тексту зі скріншотів JPG, PNG, WebP і BMP локальним Tesseract OCR",
+      "visualGuideAlt": "Локальний потік Tesseract WebAssembly OCR для фото та скріншотів",
+      "visualGuideCaption": "Отримуйте друкований текст зі скріншотів, чеків і книжок прямо в пам’яті браузера.",
+      "excerpt": "Набридло передруковувати помилки, чеки й цитати вручну? Витягніть текст із JPG, PNG, WebP і BMP у браузері.",
+      "intro": [
+        "Щодня зустрічаємо текст усередині картинок: вікно помилки, паперовий чек або сторінка книги. Набирати все вручну довго й ризиковано.",
+        "[Зображення в текст](/image-to-text) локально запускає Tesseract WebAssembly OCR для JPG, PNG, WebP і BMP з копіюванням або UTF-8 `.txt` без вивантаження."
+      ],
+      "sections": [
+        {
+          "heading": "Підтримувані формати й практичні приклади",
+          "paragraphs": [
+            "Перетягуйте стандартні файли зображень без попереднього перетворення:"
+          ],
+          "bullets": [
+            "Скріншоти (.png, .webp): копіюйте код, повідомлення помилок і слайди.",
+            "Фотографії (.jpg, .bmp): витягуйте візитки, листівки та суми з чеків.",
+            "Уривки книжок: додавайте цитати в нотатки без ручного набору.",
+            "Повна приватність: чеки, документи та скріншоти не залишають пристрій."
+          ],
+          "subsections": [
+            {
+              "heading": "П’ять звичок для точного фото-OCR",
+              "paragraphs": [
+                "Тримайте камеру паралельно аркушу, прибирайте тіні денним світлом, обрізайте зайвий фон, ставте текст рівно та уникайте відблисків спалаху."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокове вилучення тексту із зображення",
+          "paragraphs": [
+            "Перетворіть пікселі на редагований текст за секунди:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Зображення в текст](/image-to-text) і додайте JPG, PNG, WebP або BMP.",
+            "Крок 2: Оберіть мову документа для правильного розпізнавання літер.",
+            "Крок 3: Запустіть OCR — мовна модель кешується локально після першого разу.",
+            "Крок 4: Перевірте схожі символи (0/O, 1/l), скопіюйте або скачайте `.txt`."
+          ]
+        },
+        {
+          "heading": "Коли перейти до OCR PDF і чесні обмеження",
+          "paragraphs": [
+            "Для одного фото найшвидшим є Зображення в текст. Для десяти сканів в одному пошуковому PDF відкрийте [OCR PDF](/ocr-pdf) чи зберіть чеки у [JPG у PDF](/jpg-to-pdf) або [PNG у PDF](/png-to-pdf). Рукопис або стиснені мініатюри можуть давати помилки — перевіряйте коди, пошту, посилання й суми."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Які формати картинок підтримуються?",
+          "answer": "Стандартні JPG, PNG, WebP і BMP, включно зі скріншотами, сканами й фото."
+        },
+        {
+          "question": "Чи надсилається фото на сервер?",
+          "answer": "Ні. Tesseract WebAssembly працює локально в пам’яті браузера."
+        },
+        {
+          "question": "Що робити з фото iPhone .heic?",
+          "answer": "Спершу перетворіть через HEIC у PDF (або JPG) і тоді запускайте OCR."
+        }
+      ],
+      "conclusion": [
+        "Локальний OCR дістає текст зі скріншотів і чеків за секунди без вивантаження особистих фото. Відкрийте [Зображення в текст](/image-to-text).",
+        "Під час фотографування чеків, сторінок книг чи друкованих документів обирайте рівномірне світло без відблисків і тримайте камеру паралельно аркушу. Чіткий контрастний знімок значно зменшує плутанину між схожими знаками на зразок нуля та літери О чи одиниці й маленької l. Після розпізнавання швидко звірте суми, дати, адреси електронної пошти та власні назви з фотографією, перш ніж вставляти текст у робочі файли.",
+        "Коли ви розпізнаєте одразу кілька квитанцій чи сторінок підручника, давайте текстовим файлам зрозумілі назви з датою та зберігайте поруч вихідні фото. Це дозволяє миттєво звірити сумнівну цифру або прізвище, а вибір точної мови OCR для змішаних документів помітно підвищує якість розпізнавання тексту.",
+        "Правильний вибір мови розпізнавання помітно зменшує кількість дрібних правок у підсумковому тексті."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "ms",
+      "slug": "imej-ke-teks-ocr-foto-tangkapan-skrin",
+      "title": "Imej ke Teks (OCR): Ekstrak Teks Boleh Sunting daripada Foto & Skrin",
+      "shortTitle": "Imej ke Teks OCR",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "Imej ke teks",
+        "OCR foto",
+        "Skrin ke teks",
+        "Tesseract"
+      ],
+      "seoTitle": "Imej ke Teks Percuma — OCR Foto & Tangkapan Skrin",
+      "seoDescription": "Ekstrak teks boleh sunting daripada JPG, PNG, WebP dan BMP (resit, buku dan tangkapan skrin) secara peribadi dalam pelayar dengan Tesseract OCR.",
+      "keywords": [
+        "imej ke teks percuma",
+        "ekstrak teks dari gambar online",
+        "ocr tangkapan skrin",
+        "salin teks dari foto"
+      ],
+      "featuredImageAlt": "Pengekstrakan teks daripada tangkapan skrin JPG, PNG, WebP dan BMP melalui Tesseract OCR tempatan",
+      "visualGuideAlt": "Aliran Tesseract WebAssembly OCR tempatan membaca foto dan tangkapan skrin pelbagai format",
+      "visualGuideCaption": "Ambil teks bercetak daripada tangkapan skrin, resit dan buku terus dalam memori pelayar.",
+      "excerpt": "Penat menaip semula mesej ralat, resit atau petikan buku? Ekstrak teks daripada JPG, PNG, WebP dan BMP dalam pelayar.",
+      "intro": [
+        "Setiap hari kita bertemu teks yang terperangkap dalam imej: amaran ralat skrin, resit kertas atau halaman buku. Menaip semula memakan masa dan mudah silap.",
+        "[Imej ke Teks](/image-to-text) menjalankan Tesseract WebAssembly OCR tempatan untuk JPG, PNG, WebP dan BMP supaya boleh disalin atau disimpan `.txt` UTF-8 tanpa muat naik."
+      ],
+      "sections": [
+        {
+          "heading": "Format Disokong dan Kegunaan Praktikal",
+          "paragraphs": [
+            "Lepaskan fail imej biasa terus tanpa perlu menukar format dahulu:"
+          ],
+          "bullets": [
+            "Tangkapan skrin (.png, .webp): salin blok kod, kotak ralat dan slaid.",
+            "Foto kamera (.jpg, .bmp): ekstrak kad nama, risalah atau jumlah resit.",
+            "Petikan buku: simpan ke nota tanpa menaip satu perenggan penuh.",
+            "Privasi penuh: resit dan tangkapan skrin peribadi tidak keluar dari peranti."
+          ],
+          "subsections": [
+            {
+              "heading": "Lima Tabiat Pantas untuk OCR Foto Tepat",
+              "paragraphs": [
+                "Pegang kamera selari dengan kertas, gunakan cahaya semula jadi, potong latar belakang serabut, pastikan teks tegak dan elak silau kilat."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Mengekstrak Teks daripada Imej",
+          "paragraphs": [
+            "Tukar piksel menjadi teks boleh salin dalam beberapa saat:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Imej ke Teks](/image-to-text) dan masukkan JPG, PNG, WebP atau BMP.",
+            "Langkah 2: Pilih bahasa dokumen agar aksen dan simbol dikenal pasti tepat.",
+            "Langkah 3: Jalankan OCR — model bahasa di-cache secara tempatan pada kali pertama.",
+            "Langkah 4: Semak aksara hampir sama (0/O, 1/l), salin atau muat turun `.txt`."
+          ]
+        },
+        {
+          "heading": "Bila Beralih ke OCR PDF dan Had Sebenar",
+          "paragraphs": [
+            "Untuk satu gambar, Imej ke Teks paling pantas. Bagi sepuluh halaman imbasan dalam PDF boleh cari guna [OCR PDF](/ocr-pdf), atau susun resit dahulu dengan [JPG ke PDF](/jpg-to-pdf) atau [PNG ke PDF](/png-to-pdf). Tulisan tangan berangkai atau imej mampat rendah mungkin silap — sentiasa semak kod, e-mel, URL dan amaun."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Format imej manakah disokong?",
+          "answer": "JPG, PNG, WebP dan BMP standard termasuk tangkapan skrin, imbasan dan foto."
+        },
+        {
+          "question": "Adakah foto saya dimuat naik ke pelayan?",
+          "answer": "Tidak. Tesseract WebAssembly bekerja sepenuhnya secara tempatan dalam pelayar."
+        },
+        {
+          "question": "Bagaimana dengan foto iPhone .heic?",
+          "answer": "Tukar dahulu menggunakan HEIC ke PDF (atau JPG) kemudian jalankan OCR."
+        }
+      ],
+      "conclusion": [
+        "OCR tempatan membebaskan teks daripada skrin dan resit dalam beberapa saat tanpa memuat naik foto peribadi. Buka [Imej ke Teks](/image-to-text).",
+        "Ketika mengambil foto resit, halaman buku atau dokumen bercetak, gunakan pencahayaan sekata tanpa silau dan pegang kamera selari dengan kertas. Gambar yang tajam serta berkontras tinggi mengurangkan kesilapan antara angka sifar dengan huruf O atau nombor 1 dengan l. Selepas teks berjaya diekstrak, semak ringkas nilai wang, tarikh, e-mel dan nama khas berbanding foto asal sebelum berkongsi.",
+        "Apabila menukar beberapa foto resit atau halaman buku serentak, namakan fail teks dengan tarikh yang jelas dan simpan gambar asal di folder sama supaya senang disemak semula."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "cs",
+      "slug": "obrazek-na-text-ocr-fotky-screenshoty",
+      "title": "Obrázek na text (OCR): Získejte upravitelný text z fotek a screenshotů",
+      "shortTitle": "Obrázek na text OCR",
+      "category": "Průvodce AI a OCR",
+      "tags": [
+        "Obrázek na text",
+        "OCR fotek",
+        "Screenshot na text",
+        "Tesseract"
+      ],
+      "seoTitle": "Obrázek na text zdarma — OCR fotek a screenshotů",
+      "seoDescription": "Získejte upravitelný text z JPG, PNG, WebP a BMP, účtenek, knih i snímků obrazovky soukromě v prohlížeči pomocí Tesseract WebAssembly OCR.",
+      "keywords": [
+        "obrázek na text zdarma",
+        "vytažení textu z obrázku",
+        "screenshot na text ocr",
+        "kopírovat text z fotky"
+      ],
+      "featuredImageAlt": "Extrakce upravitelného textu ze snímků JPG, PNG, WebP a BMP lokálním Tesseract OCR",
+      "visualGuideAlt": "Lokální postup Tesseract WebAssembly OCR pro fotky a snímky obrazovky",
+      "visualGuideCaption": "Vytáhněte tištěný text ze screenshotů, účtenek a knih přímo v paměti prohlížeče.",
+      "excerpt": "Nebaví vás ručně přepisovat chyby, účtenky nebo citáty z knih? Získejte text z JPG, PNG, WebP a BMP přímo v prohlížeči.",
+      "intro": [
+        "Denně narážíme na text uvězněný v obrázku: chybová hláška, účtenka nebo stránka knihy. Přepisování po znacích bere čas a vyrábí překlepy.",
+        "[Obrázek na text](/image-to-text) spouští lokálně Tesseract WebAssembly OCR pro JPG, PNG, WebP a BMP ke kopírování či uložení UTF-8 `.txt` bez nahrávání."
+      ],
+      "sections": [
+        {
+          "heading": "Podporované formáty a praktické příklady",
+          "paragraphs": [
+            "Přetáhněte běžné obrázky rovnou bez předchozího převodu:"
+          ],
+          "bullets": [
+            "Screenshoty (.png, .webp): zkopírujte kód, chyby a texty ze slidů.",
+            "Fotky (.jpg, .bmp): získejte vizitky, letáky nebo částky z účtenek.",
+            "Úryvky knih: ukládejte citáty bez dlouhého opisování.",
+            "Úplné soukromí: účtenky a soukromé snímky neopustí zařízení."
+          ],
+          "subsections": [
+            {
+              "heading": "Pět návyků pro téměř bezchybné OCR fotek",
+              "paragraphs": [
+                "Držte fotoaparát rovnoběžně se stránkou, přisviťte stíny denním světlem, ořízněte rušivé pozadí, srovnejte text a vyvarujte se odlesků blesku."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak vytáhnout text z obrázku krok za krokem",
+          "paragraphs": [
+            "Proměňte pixely v kopírovatelný text během sekund:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Obrázek na text](/image-to-text) a vložte JPG, PNG, WebP nebo BMP.",
+            "Krok 2: Zvolte správný jazyk dokumentu kvůli české diakritice.",
+            "Krok 3: Spusťte OCR — jazykový model se poprvé uloží do lokální mezipaměti.",
+            "Krok 4: Zkontrolujte podobné znaky (0/O, 1/l), zkopírujte nebo stáhněte `.txt`."
+          ]
+        },
+        {
+          "heading": "Kdy přejít na OCR PDF a poctivé limity",
+          "paragraphs": [
+            "Pro jedinou fotku je Obrázek na text nejrychlejší. Pro deset naskenovaných stran do prohledávatelného PDF zvolte [OCR PDF](/ocr-pdf) nebo účtenky nejprve spojte přes [JPG do PDF](/jpg-to-pdf) či [PNG do PDF](/png-to-pdf). Psací písmo nebo miniatury mohou chybovat — vždy ověřte kódy, e-maily, URL a částky."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jaké formáty obrázků podporuje?",
+          "answer": "Standardní JPG, PNG, WebP a BMP včetně screenshotů, skenů i fotografií."
+        },
+        {
+          "question": "Odesílá se fotka na server?",
+          "answer": "Ne. Tesseract WebAssembly běží zcela lokálně v paměti prohlížeče."
+        },
+        {
+          "question": "Co s fotkou iPhone .heic?",
+          "answer": "Nejprve ji převeďte pomocí HEIC do PDF (nebo JPG) a poté spusťte OCR."
+        }
+      ],
+      "conclusion": [
+        "Lokální OCR uvolní text ze screenshotů a účtenek bez nahrávání soukromých fotek. Otevřete [Obrázek na text](/image-to-text).",
+        "Při focení účtenek, stránek z knih nebo tištěných formulářů zvolte rovnoměrné světlo bez odlesků a držte telefon rovnoběžně s listem. Ostrý snímek s dobrým kontrastem výrazně snižuje záměny podobných znaků jako nuly s písmenem O nebo jedničky s malým l. Po převodu vždy rychle ověřte částky, data, e-maily a vlastní jména oproti původní fotografii před dalším použitím textu.",
+        "Při zpracování většího počtu účtenek či stránek ukládejte rozpoznané texty pod přehlednými názvy s datem a uchovávejte původní fotografie vedle nich. Snadno tak později ověříte nejasnou číslici a výběrem správného jazyka OCR dále zvýšíte přesnost u vícejazyčných snímků.",
+        "Správně zvolený jazyk rozpoznávání navíc znatelně snižuje počet ručních úprav v hotovém textu."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-42",
+      "sourceSlug": "image-to-text-ocr-photos-screenshots-guide",
+      "locale": "ur",
+      "slug": "image-to-text-ocr-photo-urdu",
+      "title": "تصویر سے تحریر (OCR): فوٹو اور اسکرین شاٹ سے ایڈیٹیبل ٹیکسٹ نکالیں",
+      "shortTitle": "Image to Text OCR گائیڈ",
+      "category": "AI اور OCR گائیڈز",
+      "tags": [
+        "Image to Text",
+        "فوٹو OCR",
+        "اسکرین شاٹ ٹیکسٹ",
+        "Tesseract"
+      ],
+      "seoTitle": "مفت Image to Text — فوٹو اور اسکرین شاٹ OCR",
+      "seoDescription": "براؤزر میں Tesseract WebAssembly OCR سے JPG، PNG، WebP اور BMP تصاویر، رسیدوں، کتابوں اور اسکرین شاٹس سے بغیر اپ لوڈ صاف متن نکالیں۔",
+      "keywords": [
+        "image se text kaise nikalen",
+        "image to text urdu",
+        "screenshot ocr free",
+        "photo se text copy karne ka tarika"
+      ],
+      "featuredImageAlt": "لوکل Tesseract OCR کے ساتھ JPG، PNG، WebP اور BMP اسکرین شاٹس سے متن نکالنے کا منظر",
+      "visualGuideAlt": "مختلف فارمیٹ تصاویر پڑھنے والی لوکل Tesseract WebAssembly OCR گائیڈ",
+      "visualGuideCaption": "اسکرین شاٹس، رسیدوں اور کتابی صفحات سے چھپی ہوئی تحریر لوکل براؤزر میموری میں نکالیں۔",
+      "excerpt": "ایرر میسج، رسید یا کتابی اقتباس ہاتھ سے لکھتے لکھتے تھک گئے؟ براؤزر میں JPG، PNG، WebP اور BMP سے ٹیکسٹ نکالیں۔",
+      "intro": [
+        "روزانہ اسکرین شاٹس، کاغذی رسیدوں اور کتاب کے صفحات کے اندر تحریر تصویر میں قید ملتی ہے جسے ٹائپ کرنا وقت لیتا ہے۔ (Photo se text nikalne ka asaan tarika.)",
+        "[Image to Text](/image-to-text) لوکل Tesseract WebAssembly OCR سے JPG، PNG، WebP اور BMP پڑھ کر بغیر اپ لوڈ کاپی یا `.txt` ڈاؤن لوڈ دیتا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "سپورٹڈ فارمیٹس اور عملی استعمال",
+          "paragraphs": [
+            "عام تصویری فائلیں بغیر پہلے بدلے سیدھا شامل کریں:"
+          ],
+          "bullets": [
+            "اسکرین شاٹس (.png، .webp): کوڈ، ایرر پیغام اور سلائیڈز کی تحریر نکالیں۔",
+            "کیمرہ فوٹو (.jpg، .bmp): بزنس کارڈ، پمفلٹ اور رسید کی رقم حاصل کریں۔",
+            "کتابی اقتباسات: پورا پیراگراف ٹائپ کیے بغیر نوٹس میں محفوظ کریں۔",
+            "مکمل پرائیویسی: رسیدیں اور نجی تصاویر ڈیوائس سے باہر نہیں جاتیں۔"
+          ],
+          "subsections": [
+            {
+              "heading": "بہترین OCR رزلٹ کی پانچ عادتیں",
+              "paragraphs": [
+                "کیمرہ صفحے کے متوازی رکھیں، قدرتی روشنی استعمال کریں، فالتو پس منظر کاٹ دیں، تحریر سیدھی رکھیں اور فلیش چمک سے بچیں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "کسی بھی تصویر سے ٹیکسٹ نکالنے کے مراحل",
+          "paragraphs": [
+            "چند سیکنڈ میں پکسلز کو کاپی ہونے والی تحریر میں بدلیں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [Image to Text](/image-to-text) کھولیں اور JPG، PNG، WebP یا BMP ڈالیں۔",
+            "مرحلہ 2: درست زبان منتخب کریں تاکہ حروف صحیح پہچانے جائیں۔",
+            "مرحلہ 3: OCR چلائیں — پہلی بار زبان ماڈل براؤزر میں کیش ہو جاتا ہے۔",
+            "مرحلہ 4: ملتے جلتے ہندسے (0/O، 1/l) چیک کر کے کاپی یا `.txt` ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "OCR PDF کب استعمال کریں اور حدود",
+          "paragraphs": [
+            "ایک تصویر کے لیے Image to Text تیز ترین ہے۔ دس اسکین شدہ صفحات والی PDF کے لیے [OCR PDF](/ocr-pdf) چلائیں اور رسیدیں جوڑنے کے لیے پہلے [JPG to PDF](/jpg-to-pdf) یا [PNG to PDF](/png-to-pdf) استعمال کریں۔ مشکل لکھائی پر غلطی ممکن ہے اس لیے کوڈ، ای میل اور رقم ضرور چیک کریں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کون سے امیج فارمیٹس سپورٹ ہیں؟",
+          "answer": "معیاری JPG، PNG، WebP اور BMP اسکرین شاٹس و تصاویر سب سپورٹ ہیں۔"
+        },
+        {
+          "question": "کیا میری تصویر سرور پر اپ لوڈ ہوتی ہے؟",
+          "answer": "نہیں، Tesseract WebAssembly لوکل براؤزر میں بغیر اپ لوڈ کام کرتا ہے۔"
+        },
+        {
+          "question": "iPhone کی .heic تصویر کا کیا کریں؟",
+          "answer": "پہلے HEIC to PDF یا JPG میں بدل کر پھر OCR چلائیں۔"
+        }
+      ],
+      "conclusion": [
+        "لوکل OCR نجی تصاویر بھیجے بغیر اسکرین شاٹس اور رسیدوں سے فوری متن نکالتا ہے۔ ابھی [Image to Text](/image-to-text) کھولیں۔",
+        "رسیدوں، کتابی صفحات یا پرنٹ شدہ کاغذات کی تصویر لیتے وقت یکساں روشنی منتخب کریں جہاں چمک یا گہرا سایہ نہ ہو، اور کیمرے کو صفحے کے بالکل متوازی رکھیں۔ صاف اور واضح تصویر حروف و اعداد کی مشابہت سے پیدا ہونے والی غلطیوں کو کافی کم کر دیتی ہے۔ متن نکل آنے کے بعد رقم، تاریخ، ای میل اور خاص ناموں کو ایک بار اصل تصویر سے ضرور ملا لیں۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}

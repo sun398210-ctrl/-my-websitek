@@ -1,0 +1,2261 @@
+{
+  "sourceId": "art-33",
+  "sourceSlug": "annotate-pdf-comments-markups-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "es",
+      "slug": "anotar-pdf-comentarios-marcas-online",
+      "title": "Anotar PDF online: Añade comentarios, resaltados, flechas y notas de revisión",
+      "shortTitle": "Anotar PDF online",
+      "category": "Guías de edición",
+      "tags": [
+        "Anotar PDF",
+        "Comentarios PDF",
+        "Revisión visual",
+        "Marcado local"
+      ],
+      "seoTitle": "Anotar PDF online gratis — Notas, flechas y resaltado",
+      "seoDescription": "Revisa contratos, trabajos y maquetas en el navegador con resaltados translúcidos, notas adhesivas, flechas, formas y lápiz libre sin subir archivos.",
+      "keywords": [
+        "anotar pdf online gratis",
+        "agregar comentarios en pdf",
+        "marcar pdf en navegador",
+        "herramienta revisión pdf"
+      ],
+      "featuredImageAlt": "Anotación visual de documentos PDF con bandas de resaltado, notas de comentario, formas y trazos libres",
+      "visualGuideAlt": "Guía visual de estudio de anotación PDF con leyenda de colores para resaltados, notas adhesivas y formas",
+      "visualGuideCaption": "Combina resaltados translúcidos, notas de revisión, formas y lápiz libre en un espacio privado del navegador.",
+      "excerpt": "Deja de describir cambios en correos largos. Marca directamente párrafos, gráficos y cláusulas en el PDF desde tu navegador.",
+      "intro": [
+        "Revisar un informe o contrato escribiendo correos del tipo «cambia la línea tres del gráfico de la página siete» hace perder tiempo a todos y genera errores.",
+        "Con [Anotar PDF](/annotate-pdf) señalas exactamente qué corregir mediante resaltados, notas adhesivas, flechas y trazos libres en la memoria local de tu navegador, sin registros ni marcas de agua."
+      ],
+      "sections": [
+        {
+          "heading": "Cuándo elegir Anotar PDF frente a Resaltar o Editar PDF",
+          "paragraphs": [
+            "Cada herramienta cubre una fase distinta del proceso de revisión documental:"
+          ],
+          "bullets": [
+            "Anotar PDF: ideal para revisar borradores ajenos mezclando resaltados, notas adhesivas, formas y lápiz.",
+            "Resaltar PDF: perfecto para estudiar apuntes solo con bandas de color limpias.",
+            "Editar PDF Online: útil para colocar texto fijo definitivo, parches blancos o imágenes.",
+            "Dibujar en PDF: pensado para esquemas rápidos o correcciones con lápiz óptico."
+          ],
+          "subsections": [
+            {
+              "heading": "Código de colores sencillo para revisiones en equipo",
+              "paragraphs": [
+                "Acordar cuatro colores evita correos interminables: amarillo para ajustes leves, verde para secciones aprobadas, rosa para errores urgentes y azul para preguntas pendientes."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cómo anotar un PDF paso a paso en tu navegador",
+          "paragraphs": [
+            "Realiza revisiones claras desde ordenador o móvil:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Anotar PDF](/annotate-pdf) y carga tu borrador PDF localmente.",
+            "Paso 2: Marca frases clave con bandas de resaltado translúcidas.",
+            "Paso 3: Añade notas adhesivas, etiquetas cortas, flechas o recuadros junto a cada cláusula.",
+            "Paso 4: Traza correcciones rápidas a mano alzada y descarga el PDF anotado sin marcas externas."
+          ]
+        },
+        {
+          "heading": "Revisión clara, archivos confidenciales y verificación final",
+          "paragraphs": [
+            "Coloca las notas adhesivas en los márgenes blancos en lugar de tapar cifras o totales que el autor necesite comparar. Usa iniciales y fecha en el nombre del archivo cuando varios equipos revisen un mismo folleto para conservar orden en las versiones. Abre el PDF descargado en otra pestaña antes de enviarlo para comprobar legibilidad en móvil; si supera el límite del correo redúcelo con [Comprimir PDF](/compress-pdf). Recuerda nunca usar trazos oscuros para ocultar datos privados: la eliminación real se realiza en [Censurar PDF](/redact-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Qué herramientas incluye Anotar PDF?",
+          "answer": "Reúne resaltados translúcidos, notas adhesivas, lápiz libre, formas y notas de texto en un solo espacio."
+        },
+        {
+          "question": "¿Se suben mis borradores a un servidor?",
+          "answer": "No. Todo el renderizado y la exportación ocurren localmente en la memoria del navegador."
+        },
+        {
+          "question": "¿Anotar PDF sustituye la censura permanente?",
+          "answer": "No. Las marcas son visuales; usa Censurar PDF para destruir texto confidencial de forma irreversible."
+        }
+      ],
+      "conclusion": [
+        "Las anotaciones visuales ahorran horas de idas y vueltas por correo y mantienen el archivo privado. Abre [Anotar PDF](/annotate-pdf) o salta a [Resaltar PDF](/highlight-pdf) para lecturas rápidas."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "fr",
+      "slug": "annoter-pdf-commentaires-marques-en-ligne",
+      "title": "Annoter un PDF en ligne : Commentaires, surlignages, flèches et notes",
+      "shortTitle": "Annoter PDF en ligne",
+      "category": "Guides d’édition",
+      "tags": [
+        "Annoter PDF",
+        "Commentaires PDF",
+        "Relecture visuelle",
+        "Local"
+      ],
+      "seoTitle": "Annoter un PDF en ligne gratuit — Notes et surlignage",
+      "seoDescription": "Relisez contrats, mémoires et maquettes dans le navigateur avec surlignages translucides, post-it, flèches, formes et stylo libre sans téléversement.",
+      "keywords": [
+        "annoter pdf en ligne gratuit",
+        "ajouter commentaires pdf",
+        "relecture pdf navigateur",
+        "marquer pdf sans logiciel"
+      ],
+      "featuredImageAlt": "Annotation visuelle de documents PDF avec bandes de surlignage, notes, formes et tracés libres",
+      "visualGuideAlt": "Guide visuel de l’atelier d’annotation PDF avec légende couleur pour surlignages et notes",
+      "visualGuideCaption": "Associez surlignages translucides, notes, formes et stylo libre dans un espace local privé.",
+      "excerpt": "Fini les longs e-mails pour localiser une correction. Commentez directement chaque paragraphe ou graphique PDF depuis le navigateur.",
+      "intro": [
+        "Corriger un rapport en écrivant « changez la troisième ligne sous le tableau page 7 » fait perdre un temps précieux aux équipes.",
+        "Avec [Annoter PDF](/annotate-pdf), vous pointez précisément chaque révision via surlignages, notes, flèches et stylo libre dans la RAM du navigateur, sans compte ni filigrane."
+      ],
+      "sections": [
+        {
+          "heading": "Choisir entre Annoter, Surligner et Modifier un PDF",
+          "paragraphs": [
+            "Chaque studio répond à un besoin précis de relecture ou de mise en page :"
+          ],
+          "bullets": [
+            "Annoter PDF : idéal pour relire un brouillon en combinant surlignages, post-it, formes et stylo.",
+            "Surligner PDF : pensé pour la lecture d’étude avec de simples bandes colorées.",
+            "Modifier PDF : adapté pour placer du texte définitif, des correcteurs ou des images.",
+            "Dessiner sur PDF : conçu pour croquis rapides et corrections au stylet."
+          ],
+          "subsections": [
+            {
+              "heading": "Une légende de couleurs simple pour l’équipe",
+              "paragraphs": [
+                "Quatre couleurs suffisent : jaune pour retouches mineures, vert pour passages validés, rose pour erreurs urgentes et bleu pour questions à confirmer."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour annoter un PDF dans le navigateur",
+          "paragraphs": [
+            "Menez une relecture claire sur ordinateur ou tablette :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Annoter PDF](/annotate-pdf) et chargez votre brouillon PDF local.",
+            "Étape 2 : Surlignez les phrases à modifier ou valider en bandes translucides.",
+            "Étape 3 : Ajoutez des notes, étiquettes courtes, flèches ou cadres près des clauses ciblées.",
+            "Étape 4 : Complétez à main levée puis téléchargez sans marque de plateforme."
+          ]
+        },
+        {
+          "heading": "Bonnes pratiques de relecture et contrôle final",
+          "paragraphs": [
+            "Placez toujours les notes dans les marges blanches plutôt que par-dessus des chiffres que l’auteur doit relire. Ajoutez vos initiales et la date au nom du fichier lors de relectures multiples pour éviter toute confusion de version. Ouvrez ensuite le PDF exporté dans un autre onglet afin de vérifier le rendu mobile ; si le fichier dépasse le quota d’e-mail, passez-le dans [Compresser PDF](/compress-pdf). N’utilisez jamais un marqueur sombre pour masquer des secrets : la suppression définitive passe par [Caviarder PDF](/redact-pdf).",
+            "Pensez également à vérifier que chaque flèche et chaque note restent bien visibles sur papier en niveaux de gris avant de diffuser la version relue."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quels outils sont inclus dans Annoter PDF ?",
+          "answer": "Surlignage translucide, notes adhésives, stylo libre, formes et zones de texte réunies."
+        },
+        {
+          "question": "Mes brouillons restent-ils confidentiels ?",
+          "answer": "Oui. Le rendu et l’export s’exécutent intégralement dans la mémoire locale du navigateur."
+        },
+        {
+          "question": "L’annotation remplace-t-elle le caviardage permanent ?",
+          "answer": "Non. Seul Caviarder PDF détruit définitivement le texte sous-jacent."
+        }
+      ],
+      "conclusion": [
+        "Des annotations visuelles accélèrent chaque validation tout en gardant vos documents privés. Ouvrez [Annoter PDF](/annotate-pdf) ou [Surligner PDF](/highlight-pdf) dès maintenant."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "de": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "de",
+      "slug": "pdf-kommentieren-markieren-anmerkungen-online",
+      "title": "PDF online kommentieren: Notizen, Markierungen, Pfeile und Review-Hinweise",
+      "shortTitle": "PDF kommentieren online",
+      "category": "Bearbeitungs-Ratgeber",
+      "tags": [
+        "PDF kommentieren",
+        "Anmerkungen PDF",
+        "Review-Feedback",
+        "Lokal"
+      ],
+      "seoTitle": "PDF online kommentieren gratis — Notizen & Markierung",
+      "seoDescription": "Prüfe Verträge, Essays und Entwürfe privat im Browser mit transparenten Textmarkern, Haftnotizen, Pfeilen, Formen und Freihandstift ohne Upload.",
+      "keywords": [
+        "pdf online kommentieren kostenlos",
+        "notizen in pdf einfügen",
+        "pdf korrekturlesen browser",
+        "pdf anmerkungen tool"
+      ],
+      "featuredImageAlt": "Visuelle Kommentierung von PDF-Dokumenten mit Textmarkern, Haftnotizen, Formen und Freihandlinien",
+      "visualGuideAlt": "Visuelle Anleitung für das PDF-Kommentarstudio mit Farblegende für Markierungen und Notizen",
+      "visualGuideCaption": "Vereine Textmarker, Kommentare, Formen und Freihandstift in einem lokalen Browser-Arbeitsbereich.",
+      "excerpt": "Schluss mit langen Korrektur-E-Mails. Markiere Sätze, Grafiken und Klauseln direkt auf der PDF-Seite in deinem Browser.",
+      "intro": [
+        "Wer ein zwanzigseitiges Dokument per E-Mail mit Hinweisen wie „auf Seite sieben unten etwas ändern“ korrigiert, kostet alle Beteiligten unnötig Zeit.",
+        "Mit [PDF kommentieren](/annotate-pdf) setzt du präzise Textmarker, Haftnotizen, Pfeile und Freihandstriche direkt im Browser-Arbeitsspeicher — ohne Anmeldung und ohne fremde Wasserzeichen."
+      ],
+      "sections": [
+        {
+          "heading": "Wann Kommentieren, Textmarker oder PDF bearbeiten wählen?",
+          "paragraphs": [
+            "Je nach Arbeitsphase liefert ein anderer Fokus-Arbeitsbereich das sauberste Ergebnis:"
+          ],
+          "bullets": [
+            "PDF kommentieren: ideal für fremde Entwürfe mit Textmarkern, Notizen, Formen und Stift zusammen.",
+            "PDF hervorheben: perfekt fürs konzentrierte Lesen mit reinen Farbbändern.",
+            "PDF online bearbeiten: sinnvoll für feste Textänderungen, Weißkorrekturen oder Bilder.",
+            "Auf PDF zeichnen: optimiert für schnelle Skizzen und Stiftanmerkungen."
+          ],
+          "subsections": [
+            {
+              "heading": "Klare Farblegende für Team-Reviews",
+              "paragraphs": [
+                "Vier feste Farben sparen Rückfragen: Gelb für kleine Textänderungen, Grün für freigegebene Abschnitte, Pink für dringende Fehler und Blau für offene Rückfragen."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: PDF im Browser mit Feedback versehen",
+          "paragraphs": [
+            "Strukturiere deine Korrekturen sauber auf Desktop oder Tablet:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [PDF kommentieren](/annotate-pdf) und lade deinen PDF-Entwurf lokal.",
+            "Schritt 2: Markiere relevante Stellen mit halbtransparenten Farbbändern.",
+            "Schritt 3: Setze kurze Haftnotizen, Pfeile oder Rahmen direkt neben die betroffene Passage.",
+            "Schritt 4: Ergänze schnelle Stiftmarkierungen und lade das kommentierte PDF sauber herunter."
+          ]
+        },
+        {
+          "heading": "Saubere Review-Regeln, Datenschutz und Endkontrolle",
+          "paragraphs": [
+            "Platziere Kommentarfelder möglichst in den freien weißen Seitenrändern statt direkt über Zahlen oder Summen, die der Autor noch vergleichen muss. Bei mehreren Prüfern hilft ein Dateiname mit Initialen und Datum, damit alle Rückmeldungen klar getrennt bleiben. Öffne die gespeicherte Datei vor dem Weiterleiten kurz in einem neuen Tab, um Darstellung und mobile Lesbarkeit zu prüfen. Wird das kommentierte Dokument für den E-Mail-Versand zu groß, verkleinere es sanft mit [PDF komprimieren](/compress-pdf). Verwende dunkle Markierungsstifte niemals zum Verbergen vertraulicher Daten — dauerhaft unlesbar machst du geheime Angaben ausschließlich über [PDF schwärzen](/redact-pdf).",
+            "Prüfe nach dem Speichern kurz jede Seite auf abgeschnittene Notizränder und klare Lesbarkeit auf kleineren Smartphone-Displays. Bewahre die unkommentierte Originaldatei stets getrennt auf, damit nach der Freigabe jederzeit eine saubere Endversion ohne Review-Spuren weitergegeben werden kann. So bleibt der gesamte Abstimmungsprozess zwischen Autoren, Grafikern und Rechtsabteilung übersichtlich und datenschutzkonform direkt in deinem eigenen Browser."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welche Werkzeuge stecken in PDF kommentieren?",
+          "answer": "Textmarker, Haftnotizen, Freihandstift, Formen und kurze Textanmerkungen in einer Ansicht."
+        },
+        {
+          "question": "Werden meine Entwürfe auf einen Server hochgeladen?",
+          "answer": "Nein. Anzeige und Export erfolgen komplett lokal im Arbeitsspeicher deines Browsers."
+        },
+        {
+          "question": "Ersetzt Kommentieren eine echte Schwärzung?",
+          "answer": "Nein. Anmerkungen liegen nur visuell obenauf; geheime Daten löscht erst PDF schwärzen dauerhaft."
+        }
+      ],
+      "conclusion": [
+        "Präzise visuelle Kommentare verkürzen Abstimmungsschleifen erheblich und halten Entwürfe privat. Starte [PDF kommentieren](/annotate-pdf) oder nutze [PDF hervorheben](/highlight-pdf) für schnelles Markieren."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "it",
+      "slug": "annotare-pdf-commenti-note-online",
+      "title": "Annotare PDF online: Aggiungi commenti, evidenziazioni, frecce e note",
+      "shortTitle": "Annotare PDF online",
+      "category": "Guide di modifica",
+      "tags": [
+        "Annotare PDF",
+        "Commenti PDF",
+        "Revisione visiva",
+        "Locale"
+      ],
+      "seoTitle": "Annotare PDF online gratis — Commenti e note",
+      "seoDescription": "Rivedi contratti, tesi e bozze nel browser con evidenziatori traslucidi, note adesive, frecce, forme e penna libera senza caricare file.",
+      "keywords": [
+        "annotare pdf online gratis",
+        "aggiungere commenti pdf",
+        "revisione pdf browser",
+        "segnare pdf gratis"
+      ],
+      "featuredImageAlt": "Annotazione visiva di PDF con evidenziatori, note di commento, forme e tratti a mano libera",
+      "visualGuideAlt": "Guida visiva dello studio di annotazione PDF con legenda colori per note e evidenziazioni",
+      "visualGuideCaption": "Unisci evidenziatori, note, forme e penna libera in uno spazio privato del browser.",
+      "excerpt": "Basta lunghe email per indicare una modifica. Segnala frasi, tabelle e clausole direttamente sul PDF nel browser.",
+      "intro": [
+        "Spiegare correzioni scrivendo email come «sistema la riga tre sotto il grafico a pagina sette» fa perdere tempo a tutti e genera facilmente equivoci.",
+        "Con [Annota PDF](/annotate-pdf) posizioni evidenziatori, note adesive, frecce e schizzi liberi direttamente nella memoria del browser, senza account né filigrane."
+      ],
+      "sections": [
+        {
+          "heading": "Quando usare Annota PDF, Evidenzia PDF o Modifica PDF",
+          "paragraphs": [
+            "Scegliere lo strumento mirato rende ogni sessione di revisione molto più rapida:"
+          ],
+          "bullets": [
+            "Annota PDF: perfetto per rivedere bozze altrui combinando evidenziatore, note, forme e penna.",
+            "Evidenzia PDF: ideale per studiare dispense con sole bande colorate pulite.",
+            "Modifica PDF Online: indicato per testi definitivi, correttore bianco o immagini.",
+            "Disegna su PDF: pensato per schemi veloci e appunti con pennino."
+          ],
+          "subsections": [
+            {
+              "heading": "Legenda colori semplice per le revisioni di gruppo",
+              "paragraphs": [
+                "Quattro colori azzerano i dubbi: giallo per rifiniture lievi, verde per sezioni approvate, rosa per errori urgenti e blu per domande aperte."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come annotare un PDF passo dopo passo nel browser",
+          "paragraphs": [
+            "Organizza un feedback chiaro su desktop o tablet:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Annota PDF](/annotate-pdf) e carica la bozza PDF localmente.",
+            "Passo 2: Evidenzia i passaggi da cambiare con bande colorate traslucide.",
+            "Passo 3: Inserisci note brevi, frecce o riquadri accanto alle clausole interessate.",
+            "Passo 4: Aggiungi ritocchi a mano libera e scarica il PDF senza marchi esterni."
+          ]
+        },
+        {
+          "heading": "Buone abitudini di revisione e verifica finale",
+          "paragraphs": [
+            "Colloca sempre le note nei margini bianchi laterali invece di coprire importi o tabelle che l’autore deve controllare. Aggiungere iniziali e data al nome del file aiuta a distinguere i contributi quando più colleghi commentano la stessa bozza. Prima dell’invio apri il PDF scaricato in una nuova scheda per verificare la leggibilità anche su smartphone; se risulta troppo pesante riducilo con [Comprimi PDF](/compress-pdf). Non usare mai marker scuri per nascondere dati privati: l’eliminazione irreversibile richiede [Oscura PDF](/redact-pdf).",
+            "Prima di inviare il PDF rivisto, controlla rapidamente tutte le pagine per assicurarti che nessun tratto di prova sia rimasto fuori posto e conserva sempre la copia originale pulita per l’esportazione finale approvata dal team. Su tablet e smartphone verifica inoltre che i commenti non vengano tagliati lungo i bordi laterali."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quali strumenti offre Annota PDF?",
+          "answer": "Evidenziatore traslucido, note adesive, penna libera, forme e brevi etichette di testo."
+        },
+        {
+          "question": "Le mie bozze vengono caricate online?",
+          "answer": "No. Visualizzazione e salvataggio avvengono esclusivamente nella memoria locale del browser."
+        },
+        {
+          "question": "Annota PDF sostituisce l’oscuramento definitivo?",
+          "answer": "No. Le annotazioni restano visive; usa Oscura PDF per rimuovere dati sensibili per sempre."
+        }
+      ],
+      "conclusion": [
+        "Feedback visivi precisi tagliano ore di email ripetitive e proteggono le bozze. Apri [Annota PDF](/annotate-pdf) o usa [Evidenzia PDF](/highlight-pdf) per letture rapide."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "pt",
+      "slug": "anotar-pdf-comentarios-notas-online",
+      "title": "Anotar PDF online: Adicione comentários, destaques, setas e notas",
+      "shortTitle": "Anotar PDF online",
+      "category": "Guias de edição",
+      "tags": [
+        "Anotar PDF",
+        "Comentários PDF",
+        "Revisão visual",
+        "Local"
+      ],
+      "seoTitle": "Anotar PDF online grátis — Notas, setas e destaque",
+      "seoDescription": "Revise contratos, artigos e provas de design no navegador com marca-texto translúcido, notas adesivas, setas, formas e caneta livre sem upload.",
+      "keywords": [
+        "anotar pdf online gratis",
+        "adicionar comentários pdf",
+        "marcar pdf no navegador",
+        "revisar pdf grátis"
+      ],
+      "featuredImageAlt": "Anotação visual de documentos PDF com faixas de destaque, notas de comentário, formas e traços livres",
+      "visualGuideAlt": "Guia visual do estúdio de anotação PDF com legenda de cores para destaques e comentários",
+      "visualGuideCaption": "Reúna marca-texto translúcido, notas, formas e caneta livre em um espaço privado no navegador.",
+      "excerpt": "Abandone longos e-mails descrevendo onde corrigir. Marque frases, gráficos e cláusulas direto no PDF pelo navegador.",
+      "intro": [
+        "Revisar um contrato escrevendo e-mails como «ajuste a terceira linha perto do gráfico da página sete» consome tempo de toda a equipe e facilita mal-entendidos.",
+        "Com [Anotar PDF](/annotate-pdf), você aponta cada revisão com destaques, notas adesivas, setas e caneta livre dentro da memória local do navegador, sem cadastro nem marcas d’água."
+      ],
+      "sections": [
+        {
+          "heading": "Quando usar Anotar PDF, Destacar PDF ou Editar PDF",
+          "paragraphs": [
+            "Escolher o espaço adequado acelera cada etapa da revisão documental:"
+          ],
+          "bullets": [
+            "Anotar PDF: ótimo para revisar rascunhos combinando destaques, notas, formas e caneta.",
+            "Destacar PDF: perfeito para leitura de estudo apenas com faixas coloridas.",
+            "Editar PDF Online: ideal para textos fixos finais, corretivo branco ou imagens.",
+            "Desenhar no PDF: pensado para rabiscos rápidos e anotações com caneta digital."
+          ],
+          "subsections": [
+            {
+              "heading": "Legenda simples de cores para revisões em equipe",
+              "paragraphs": [
+                "Quatro cores evitam dúvidas: amarelo para pequenos ajustes, verde para trechos aprovados, rosa para erros urgentes e azul para perguntas em aberto."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para anotar um PDF no navegador",
+          "paragraphs": [
+            "Faça revisões claras tanto no computador quanto no tablet:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Anotar PDF](/annotate-pdf) e carregue o rascunho PDF localmente.",
+            "Passo 2: Marque frases importantes com faixas translúcidas de destaque.",
+            "Passo 3: Insira notas adesivas, setas ou caixas ao lado de cada cláusula.",
+            "Passo 4: Faça ajustes rápidos à mão livre e baixe sem carimbos externos."
+          ]
+        },
+        {
+          "heading": "Cuidados práticos na revisão e checagem antes de enviar",
+          "paragraphs": [
+            "Posicione os balões de comentário nas margens brancas para não encobrir números ou tabelas que o autor precisa conferir. Ao trabalhar com vários revisores, acrescente iniciais e data no nome do arquivo para manter histórico organizado de cada rodada. Abra o PDF salvo em outra aba antes de compartilhar para validar a leitura no celular; se ficar pesado para e-mail, reduza em [Comprimir PDF](/compress-pdf). Nunca cubra dados secretos com caneta escura: a remoção permanente deve ser feita em [Redigir PDF](/redact-pdf).",
+            "Antes de enviar o PDF revisado, percorra todas as páginas rapidamente para garantir que nenhum risco acidental permaneça sobre o texto e mantenha sempre o arquivo original limpo guardado para a entrega final após a aprovação da equipe. Em telas menores, confirme também que cada nota continua fácil de ler."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quais recursos estão disponíveis em Anotar PDF?",
+          "answer": "Marca-texto translúcido, notas adesivas, caneta livre, formas geométricas e notas de texto."
+        },
+        {
+          "question": "Meus rascunhos são enviados para a nuvem?",
+          "answer": "Não. Renderização e exportação acontecem totalmente na memória local do navegador."
+        },
+        {
+          "question": "Anotar PDF substitui a redação permanente?",
+          "answer": "Não. Marcas são apenas visuais; use Redigir PDF para apagar texto sigiloso definitivamente."
+        }
+      ],
+      "conclusion": [
+        "Comentários visuais diretos economizam horas de troca de e-mails e mantêm tudo privado. Abra [Anotar PDF](/annotate-pdf) ou [Destacar PDF](/highlight-pdf) agora."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "nl",
+      "slug": "pdf-annoteren-opmerkingen-notities-online",
+      "title": "PDF online annoteren: Voeg opmerkingen, markeringen, pijlen en notities toe",
+      "shortTitle": "PDF annoteren online",
+      "category": "Bewerkingsgidsen",
+      "tags": [
+        "PDF annoteren",
+        "Opmerkingen PDF",
+        "Visuele feedback",
+        "Lokaal"
+      ],
+      "seoTitle": "PDF online annoteren gratis — Notities & markeren",
+      "seoDescription": "Beoordeel contracten, essays en ontwerpproeven privé in je browser met doorschijnende markeerstiften, plaknotities, pijlen, vormen en pen zonder upload.",
+      "keywords": [
+        "pdf online annoteren gratis",
+        "opmerkingen toevoegen pdf",
+        "pdf revisie browser",
+        "notities plaatsen in pdf"
+      ],
+      "featuredImageAlt": "Visueel annoteren van PDF-documenten met markeerstiften, notities, vormen en losse lijnen",
+      "visualGuideAlt": "Visuele gids voor de PDF-annotatiestudio met kleurlegenda voor markeringen en opmerkingen",
+      "visualGuideCaption": "Combineer markeringen, notities, vormen en tekenpen in één privé werkruimte in je browser.",
+      "excerpt": "Geen eindeloze e-mails meer over waar een fout staat. Wijs zinnen, grafieken en clausules rechtstreeks aan in de PDF.",
+      "intro": [
+        "Feedback sturen via e-mails als «pas regel drie onder de tabel op pagina zeven aan» kost iedereen veel tijd en leidt makkelijk tot misverstanden.",
+        "Met [PDF annoteren](/annotate-pdf) plaats je markeringen, plaknotities, pijlen en vrije penstreken rechtstreeks in het browsergeheugen, zonder account of watermerk."
+      ],
+      "sections": [
+        {
+          "heading": "Wanneer kiezen voor Annoteren, Markeren of PDF bewerken?",
+          "paragraphs": [
+            "De juiste werkruimte zorgt voor een snelle en overzichtelijke beoordelingsronde:"
+          ],
+          "bullets": [
+            "PDF annoteren: ideaal om concepten te beoordelen met markeerstift, notities, vormen en pen.",
+            "PDF markeren: perfect om leerstof te lezen met alleen gekleurde banden.",
+            "PDF online bewerken: geschikt voor definitieve tekstaanpassingen of afbeeldingen.",
+            "Tekenen op PDF: bedoeld voor snelle schetsen en opmerkingen met stylus."
+          ],
+          "subsections": [
+            {
+              "heading": "Eenvoudige kleurlegenda voor teambeoordelingen",
+              "paragraphs": [
+                "Vier kleuren voorkomen onduidelijkheid: geel voor kleine aanpassingen, groen voor akkoord, roze voor dringende fouten en blauw voor vragen aan de auteur."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: Een PDF annoteren in je browser",
+          "paragraphs": [
+            "Geef duidelijke feedback op laptop of tablet:"
+          ],
+          "bullets": [
+            "Stap 1: Open [PDF annoteren](/annotate-pdf) en laad je PDF-concept lokaal.",
+            "Stap 2: Markeer belangrijke zinnen met halftransparante kleurbanden.",
+            "Stap 3: Voeg plaknotities, pijlen of kaders toe naast de relevante passages.",
+            "Stap 4: Schets snelle correcties en download het geannoteerde PDF zonder vreemd stempel."
+          ]
+        },
+        {
+          "heading": "Praktische reviewtips en eindcontrole vóór verzending",
+          "paragraphs": [
+            "Zet opmerkingen bij voorkeur in de witte zijmarges zodat bedragen en tabellen zichtbaar blijven tijdens vergelijkingen. Wanneer meerdere collega’s meekijken, helpen initialen en datum in de bestandsnaam om ieders ronde netjes gescheiden te houden. Open het opgeslagen bestand altijd nog even in een nieuw tabblad om mobiele leesbaarheid te controleren; is de bijlage te zwaar voor e-mail, verklein deze dan via [PDF comprimeren](/compress-pdf). Gebruik donkere stiften nooit om gevoelige nummers te verbergen — definitief verwijderen gebeurt uitsluitend in [PDF redigeren](/redact-pdf).",
+            "Loop vóór verzending snel alle pagina’s door om te zien of er geen losse teststreep is blijven staan en bewaar het originele ongemarkeerde bestand altijd afzonderlijk voor de schone eindversie. Controleer op kleinere schermen meteen of notities in de zijmarge niet worden afgekapt en druk eventueel één pagina in grijstinten af om het contrast te beoordelen."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welke tools zitten in PDF annoteren?",
+          "answer": "Doorschijnende markeerstift, plaknotities, tekenpen, vormen en korte tekstnotities in één scherm."
+        },
+        {
+          "question": "Worden mijn concepten ergens geüpload?",
+          "answer": "Nee. Weergave en export verlopen volledig lokaal in het geheugen van je browser."
+        },
+        {
+          "question": "Vervangt annoteren echte redactie?",
+          "answer": "Nee. Markeringen liggen alleen bovenop; gebruik PDF redigeren om geheime tekst blijvend te wissen."
+        }
+      ],
+      "conclusion": [
+        "Visuele feedback bespaart uren e-mailverkeer en houdt vertrouwelijke concepten privé. Open [PDF annoteren](/annotate-pdf) of [PDF markeren](/highlight-pdf) meteen."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "ru",
+      "slug": "annotirovat-pdf-kommentarii-zametki-onlajn",
+      "title": "Аннотирование PDF онлайн: комментарии, выделения, стрелки и пометки",
+      "shortTitle": "Аннотировать PDF онлайн",
+      "category": "Руководства по редактированию",
+      "tags": [
+        "Аннотации PDF",
+        "Комментарии PDF",
+        "Правки в PDF",
+        "Локально"
+      ],
+      "seoTitle": "Аннотировать PDF онлайн бесплатно — заметки и пометки",
+      "seoDescription": "Проверяйте договоры, работы и макеты в браузере с помощью полупрозрачного выделения, стикеров, стрелок, фигур и свободной ручки без загрузки файлов.",
+      "keywords": [
+        "аннотировать pdf онлайн бесплатно",
+        "добавить комментарии в pdf",
+        "рецензирование pdf в браузере",
+        "пометки на pdf"
+      ],
+      "featuredImageAlt": "Визуальное аннотирование PDF-документов с выделением строк, заметками, фигурами и ручными пометками",
+      "visualGuideAlt": "Наглядная схема студии аннотирования PDF с цветовой легендой для выделений и комментариев",
+      "visualGuideCaption": "Объединяйте выделения, стикеры, фигуры и перо в приватном рабочем окне браузера.",
+      "excerpt": "Хватит объяснять правки в длинных письмах. Отмечайте абзацы, графики и пункты прямо на страницах PDF.",
+      "intro": [
+        "Описание замечаний в переписке вроде «исправьте третью строчку под графиком на седьмой странице» отнимает время у всей команды и часто приводит к ошибкам.",
+        "В [Аннотировании PDF](/annotate-pdf) вы добавляете выделения, стикеры, стрелки и линии от руки прямо в оперативной памяти браузера без регистрации и чужих водяных знаков."
+      ],
+      "sections": [
+        {
+          "heading": "Когда выбрать Аннотации, Выделение или Редактирование PDF",
+          "paragraphs": [
+            "Подходящий инструмент заметно ускоряет проверку документов:"
+          ],
+          "bullets": [
+            "Аннотировать PDF: оптимально для рецензирования чужих черновиков с набором всех пометок.",
+            "Выделить PDF: удобно при чтении учебников, когда нужны лишь цветные маркеры.",
+            "Редактировать PDF: подходит для итоговой замены текста, корректора и картинок.",
+            "Рисовать в PDF: рассчитано на быстрые наброски и заметки стилусом."
+          ],
+          "subsections": [
+            {
+              "heading": "Простая цветовая легенда для командной проверки",
+              "paragraphs": [
+                "Четыре цвета снимают лишние вопросы: жёлтый для мелких правок, зелёный для согласованного, розовый для срочных ошибок и синий для вопросов к автору."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговое добавление комментариев в PDF",
+          "paragraphs": [
+            "Оформляйте понятные замечания на компьютере или планшете:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Аннотировать PDF](/annotate-pdf) и загрузите черновик локально.",
+            "Шаг 2: Отметьте нужные фразы полупрозрачными цветными полосами.",
+            "Шаг 3: Разместите стикеры, стрелки или рамки рядом с конкретными пунктами.",
+            "Шаг 4: Дорисуйте быстрые правки пером и скачайте файл без посторонних штампов."
+          ]
+        },
+        {
+          "heading": "Советы по рецензированию и проверка перед отправкой",
+          "paragraphs": [
+            "Размещайте заметки на белых полях рядом с текстом, чтобы не перекрывать суммы и таблицы, нужные автору для сверки. Если документ проверяют несколько специалистов, добавляйте инициалы и дату в имя файла — так раунды правок не перепутаются. Перед отправкой откройте готовый PDF в новой вкладке и оцените читаемость на телефоне; если размер велик для почты, сожмите копию через [Сжать PDF](/compress-pdf). Никогда не закрашивайте секретные данные маркером: окончательно скрыть текст можно только через [Скрытие/цензуру PDF](/redact-pdf).",
+            "Перед отправкой готовой версии быстро пролистайте все страницы, чтобы убедиться, что не осталось случайных штрихов, а комментарии не перекрывают важные цифры и заголовки. Всегда храните чистый исходный документ отдельно, чтобы после утверждения правок можно было разослать аккуратную финальную копию без следов проверки. На экранах смартфонов дополнительно убедитесь, что короткие заметки на полях не обрезаются краями страницы и удобно читаются без лишнего масштабирования.",
+            "При необходимости добавьте защиту паролем перед внешней рассылкой, чтобы посторонние не открыли черновик."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Какие инструменты есть в Аннотировать PDF?",
+          "answer": "Полупрозрачное выделение, стикеры-комментарии, перо, фигуры и короткие текстовые заметки."
+        },
+        {
+          "question": "Отправляются ли черновики на сервер?",
+          "answer": "Нет. Отображение и сохранение выполняются строго локально в памяти браузера."
+        },
+        {
+          "question": "Заменяют ли пометки необратимую цензуру?",
+          "answer": "Нет. Пометки лежат поверх текста; для безопасного удаления используйте инструмент цензуры PDF."
+        }
+      ],
+      "conclusion": [
+        "Наглядные правки экономят часы переписки и берегут конфиденциальность. Откройте [Аннотировать PDF](/annotate-pdf) или [Выделить PDF](/highlight-pdf) прямо сейчас."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "ar",
+      "slug": "idafat-mulaahazat-wa-taaleeqat-pdf",
+      "title": "إضافة التعليقات والملاحظات على PDF أونلاين: تظليل وأسهم ومراجعات",
+      "shortTitle": "إضافة ملاحظات PDF",
+      "category": "أدلة التحرير",
+      "tags": [
+        "تعليقات PDF",
+        "ملاحظات PDF",
+        "مراجعة مرئية",
+        "محلي"
+      ],
+      "seoTitle": "إضافة تعليقات وملاحظات PDF مجاناً — تظليل وأسهم",
+      "seoDescription": "راجع العقود والأبحاث والتصاميم خصوصياً في المتصفح باستخدام التظليل الشفاف والملاحظات اللاصقة والأسهم والأشكال والقلم الحر دون رفع الملفات.",
+      "keywords": [
+        "إضافة ملاحظات على pdf مجانا",
+        "التعليق على pdf اونلاين",
+        "مراجعة ملف pdf في المتصفح",
+        "أداة تعليقات pdf"
+      ],
+      "featuredImageAlt": "إضافة تعليقات وملاحظات مرئية على ملف PDF مع تظليل وأسهم وأشكال ورسم حر",
+      "visualGuideAlt": "دليل مرئي لاستوديو التعليقات على PDF يوضح دلالات الألوان للمراجعة والتظليل",
+      "visualGuideCaption": "اجمع التظليل الشفاف والملاحظات اللاصقة والأشكال والقلم الحر داخل مساحة خاصة في متصفحك.",
+      "excerpt": "توقف عن كتابة رسائل بريد طويلة لشرح التعديلات. ضع ملاحظاتك وأسهمك مباشرة فوق السطر المطلوب داخل ملف PDF.",
+      "intro": [
+        "مراجعة تقرير أو عقد عبر البريد بكتابة «عدّل السطر الثالث أسفل الرسم في الصفحة السابعة» تضيع وقت الجميع وتسبب التباساً متكرراً.",
+        "عبر أداة [التعليق على PDF](/annotate-pdf) تضع التظليل والملاحظات اللاصقة والأسهم والرسم الحر مباشرة في ذاكرة المتصفح دون تسجيل حساب أو علامات مائية."
+      ],
+      "sections": [
+        {
+          "heading": "الفرق بين التعليق والتظليل وتحرير PDF",
+          "paragraphs": [
+            "اختيار الأداة المناسبة يسرّع كل مرحلة من مراحل المراجعة:"
+          ],
+          "bullets": [
+            "التعليق على PDF: مثالي لمراجعة المسودات بجمع التظليل والملاحظات والأشكال والقلم معاً.",
+            "تظليل PDF: أنسب للقراءة الدراسية بأشرطة ملونة بسيطة فقط.",
+            "تحرير PDF أونلاين: ملائم للنصوص الدائمة والتصحيح الأبيض والصور.",
+            "الرسم على PDF: مخصص للرسومات السريعة والملاحظات بالقلم الرقمي."
+          ],
+          "subsections": [
+            {
+              "heading": "دليل ألوان بسيط لمراجعات الفريق",
+              "paragraphs": [
+                "أربعة ألوان تمنع التخمين: الأصفر لتعديلات بسيطة، والأخضر للمعتمد، والوردي للأخطاء العاجلة، والأزرق للأسئلة المفتوحة."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات إضافة تعليقات وملاحظات على PDF",
+          "paragraphs": [
+            "نفّذ مراجعة منظمة على الحاسوب أو الجهاز اللوحي:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [التعليق على PDF](/annotate-pdf) وحمّل المسودة محلياً.",
+            "الخطوة 2: ظلّل العبارات المطلوبة بأشرطة شفافة مريحة للقراءة.",
+            "الخطوة 3: أضف ملاحظات قصيرة أو أسهماً أو مربعات بجوار البنود المعنية.",
+            "الخطوة 4: أضف تعديلات سريعة بالقلم ثم نزّل الملف دون أي شعارات خارجية."
+          ]
+        },
+        {
+          "heading": "نصائح المراجعة الواضحة والفحص قبل الإرسال",
+          "paragraphs": [
+            "احرص على وضع الملاحظات اللاصقة في الهوامش البيضاء الجانبية بدلاً من تغطية الأرقام والجداول التي يحتاج الكاتب إلى مقارنتها. وعندما يراجع أكثر من زميل نفس المستند، أضف الأحرف الأولى والتاريخ إلى اسم الملف لفصل الجولات بوضوح. افتح الملف النهائي في تبويب جديد قبل إرساله للتأكد من وضوحه على الهاتف، وإن كان حجمه كبيراً للبريد فصغّره عبر [ضغط PDF](/compress-pdf). وتذكّر ألا تستخدم الألوان الداكنة لإخفاء البيانات السرية، بل استعن دائماً بأداة [تنقيح PDF](/redact-pdf) للحذف الدائم.",
+            "قبل إرسال النسخة المراجعة، تصفّح جميع الصفحات بسرعة للتأكد من عدم بقاء أي خطوط تجريبية عرضية ومن وضوح كل سهم وملاحظة على الشاشات الصغيرة. احتفظ دائماً بالملف الأصلي النظيف منفصلاً حتى تتمكن من مشاركة النسخة النهائية المعتمدة بعد تطبيق التعديلات دون أي علامات مراجعة. وعند طباعة الملف بالأبيض والأسود تحقق من وضوح تباين الألوان المختارة بجانب النصوص الأساسية والهوامش.",
+            "يمكنك أيضاً إضافة كلمة مرور قبل إرسال المسودات الحساسة خارج فريقك لمزيد من الأمان."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ما الأدوات المتوفرة داخل أداة التعليق على PDF؟",
+          "answer": "التظليل الشفاف والملاحظات اللاصقة والقلم الحر والأشكال ومربعات الملاحظات النصية."
+        },
+        {
+          "question": "هل تُرفع مسوداتي إلى أي خادم خارجي؟",
+          "answer": "لا. تجري المعالجة والتصدير بالكامل داخل ذاكرة متصفحك المحلية."
+        },
+        {
+          "question": "هل تغني التعليقات عن التنقيح الأمني الدائم؟",
+          "answer": "لا. التعليقات طبقات مرئية فقط؛ الحذف الحقيقي يتم عبر أداة تنقيح PDF."
+        }
+      ],
+      "conclusion": [
+        "الملاحظات المرئية المباشرة تختصر ساعات من رسائل البريد وتحفظ خصوصية ملفاتك. افتح [التعليق على PDF](/annotate-pdf) أو [تظليل PDF](/highlight-pdf) الآن."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "zh",
+      "slug": "pdf-pizhu-zhushi-biaoji-zaixian",
+      "title": "在线 PDF 批注指南：添加评论便签、高亮、箭头与审阅标记",
+      "shortTitle": "PDF 批注指南",
+      "category": "编辑指南",
+      "tags": [
+        "PDF 批注",
+        "评论便签",
+        "视觉审阅",
+        "本地处理"
+      ],
+      "seoTitle": "免费在线 PDF 批注 — 便签、高亮与审阅标记",
+      "seoDescription": "在浏览器本地使用半透明高亮、评论便签、箭头、形状和手写笔审阅合同、论文与设计稿，全程无需注册账号或上传文档，保护草稿隐私且导出的文件无平台水印。",
+      "keywords": [
+        "在线 pdf 批注免费",
+        "给 pdf 添加评论",
+        "pdf 审阅标记工具",
+        "本地批注 pdf"
+      ],
+      "featuredImageAlt": "使用高亮色带、评论便签、图形和手写笔对 PDF 进行可视化批注",
+      "visualGuideAlt": "PDF 批注工作区图解，展示高亮、便签和图形的颜色图例",
+      "visualGuideCaption": "在私密的浏览器工作区内结合使用半透明高亮、评论便签、形状与手写笔。",
+      "excerpt": "别再发长邮件描述修改位置了。直接在浏览器里用高亮、便签和箭头标注 PDF 的每一处修改。",
+      "intro": [
+        "审阅报告时在邮件里写“把第七页图表下第三行改掉”既低效又容易看错位置。",
+        "使用 [PDF 批注](/annotate-pdf) 可直接在浏览器内存中加上高亮、便签、箭头和手写笔标记，无需注册且无水印。"
+      ],
+      "sections": [
+        {
+          "heading": "批注、高亮与编辑 PDF 如何选用",
+          "paragraphs": [
+            "选对工具能让不同阶段的审阅更清晰高效："
+          ],
+          "bullets": [
+            "PDF 批注：适合审阅他人稿件，组合使用高亮、便签、形状和画笔。",
+            "PDF 高亮：适合安静阅读教材，仅用清爽色带。",
+            "在线编辑 PDF：适合放置正式文字替换、涂白修补或图片。",
+            "PDF 绘图：适合快速草图与触控笔批改。"
+          ],
+          "subsections": [
+            {
+              "heading": "团队审阅的四色图例",
+              "paragraphs": [
+                "黄色标微调，绿色标通过，粉色标紧急错误，蓝色标待确认问题，减少反复沟通。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步在浏览器中批注 PDF",
+          "paragraphs": [
+            "在电脑或平板上快速完成清晰标注："
+          ],
+          "bullets": [
+            "步骤 1：打开 [PDF 批注](/annotate-pdf) 并加载本地草稿。",
+            "步骤 2：用半透明高亮标出需要调整的词句。",
+            "步骤 3：在条款旁放置便签、箭头或方框。",
+            "步骤 4：补充手写修正并下载无平台水印的文件。"
+          ]
+        },
+        {
+          "heading": "清晰审阅与发送前检查",
+          "paragraphs": [
+            "尽量把便签放在白色页边，避免挡住数字。多人审阅时在文件名中加入姓名缩写与日期方便追溯，导出后在新标签页复查手机阅读效果；过大时可用 [压缩 PDF](/compress-pdf) 优化。切勿用深色笔涂盖秘密信息，彻底销毁需使用 [密文涂黑 PDF](/redact-pdf)。",
+            "发送前请快速翻阅每一页，确认没有误留多余笔触，且便签文字在手机屏幕上清晰可读。另外请务必单独保存一份未批注的原稿，待所有修改定稿后再导出干净的正式版对外发布，避免把内部审阅过程一并发给客户。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF 批注包含哪些工具？",
+          "answer": "包含半透明高亮、评论便签、手写笔、几何形状与文字注释。"
+        },
+        {
+          "question": "草稿会上传到服务器吗？",
+          "answer": "不会。渲染与导出全部在浏览器本地内存完成。"
+        },
+        {
+          "question": "批注能代替永久密文涂黑吗？",
+          "answer": "不能。批注只是视觉层，彻底删除秘密文本须使用密文涂黑。"
+        }
+      ],
+      "conclusion": [
+        "可视化批注显著节省往返沟通时间并守护草稿隐私。立即打开 [PDF 批注](/annotate-pdf) 或 [PDF 高亮](/highlight-pdf)。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "ja",
+      "slug": "pdf-chushaku-komento-yajirushi-tsuika",
+      "title": "PDFに注釈・コメントを入れる方法：蛍光ペン・付箋・矢印で校正",
+      "shortTitle": "PDF注釈ガイド",
+      "category": "編集ガイド",
+      "tags": [
+        "PDF注釈",
+        "コメント追加",
+        "校正レビュー",
+        "ローカル処理"
+      ],
+      "seoTitle": "PDF注釈・コメント無料 — 付箋・蛍光ペン・矢印",
+      "seoDescription": "ブラウザ上で契約書や論文、デザイン校正に半透明ハイライト、付箋コメント、矢印、図形、手書きペンを追加できます。アカウント登録やファイル送信なしで安全に保存できます。",
+      "keywords": [
+        "pdf 注釈 無料",
+        "pdf コメント 追加 ブラウザ",
+        "pdf 校正 ツール",
+        "pdf 付箋 矢印"
+      ],
+      "featuredImageAlt": "ハイライト帯、コメント付箋、図形、手書き線でPDFを視覚的に注釈するイメージ",
+      "visualGuideAlt": "蛍光ペン・付箋・図形の色凡例を示したPDF注釈スタジオの図解",
+      "visualGuideCaption": "半透明ハイライト・付箋・図形・手書きペンをブラウザ内の安全な領域で併用できます。",
+      "excerpt": "長いメールで修正箇所を説明する必要はありません。PDF上の該当箇所へ直接コメントや矢印を書き込みましょう。",
+      "intro": [
+        "「7ページの図の下の3行目を直してください」とメールでやり取りすると、探す手間と伝達ミスが増えがちです。",
+        "[PDF注釈](/annotate-pdf)ならブラウザメモリ内でハイライト・付箋・矢印・手書き線を直接入れられ、登録も透かしも不要です。"
+      ],
+      "sections": [
+        {
+          "heading": "注釈・ハイライト・編集の使い分け",
+          "paragraphs": [
+            "目的に合ったワークスペースを選ぶと校正がスムーズになります："
+          ],
+          "bullets": [
+            "PDF注釈：他者の原稿にハイライト・付箋・図形・ペンをまとめて使う校正向け。",
+            "PDFハイライト：教科書や論文を色帯だけで集中して読む用途。",
+            "PDF編集：確定テキストの配置、白塗り修正、画像挿入向け。",
+            "PDF描画：手書きメモや図解の素早い書き込み向け。"
+          ],
+          "subsections": [
+            {
+              "heading": "チームで使えるシンプルな色凡例",
+              "paragraphs": [
+                "黄＝軽微な修正、緑＝承認済み、ピンク＝至急修正、青＝確認事項と決めておくと認識が揃います。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ブラウザでPDFに注釈を入れる手順",
+          "paragraphs": [
+            "PCでもタブレットでも見やすい校正ができます："
+          ],
+          "bullets": [
+            "手順1：[PDF注釈](/annotate-pdf)を開き、原稿PDFをローカルで読み込みます。",
+            "手順2：確認したい語句を半透明ハイライトでマークします。",
+            "手順3：条項の横に付箋コメントや矢印、枠線を配置します。",
+            "手順4：必要に応じて手書き補正し、透かしなしで保存します。"
+          ]
+        },
+        {
+          "heading": "見やすい校正のコツと送信前チェック",
+          "paragraphs": [
+            "付箋は数字の上を避けて余白へ置くと比較しやすくなります。複数人で確認する場合はファイル名にイニシャルと日付を添えて整理しましょう。送付前に別タブでスマホ表示も確認し、容量が重ければ[PDF圧縮](/compress-pdf)を使ってください。機密情報の隠蔽に濃いペンは使わず、必ず[PDF墨消し](/redact-pdf)で完全消去しましょう。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF注釈にはどんなツールがありますか？",
+          "answer": "半透明ハイライト、付箋コメント、手書きペン、図形、テキストメモが揃っています。"
+        },
+        {
+          "question": "原稿はサーバーに送信されますか？",
+          "answer": "いいえ。表示も書き出しもブラウザのローカルメモリで完結します。"
+        },
+        {
+          "question": "注釈は墨消しの代わりになりますか？",
+          "answer": "なりません。機密文字の完全消去にはPDF墨消しをご利用ください。"
+        }
+      ],
+      "conclusion": [
+        "視覚的な注釈なら校正の往復時間を大幅に減らせます。今すぐ[PDF注釈](/annotate-pdf)または[PDFハイライト](/highlight-pdf)を試しましょう。"
+      ],
+      "readTime": "5分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "ko",
+      "slug": "pdf-juseok-daetgeul-memo-chuga",
+      "title": "PDF 주석 달기: 댓글 메모, 형광펜, 화살표 및 교정 표시 넣기",
+      "shortTitle": "PDF 주석 달기",
+      "category": "편집 가이드",
+      "tags": [
+        "PDF 주석",
+        "PDF 댓글",
+        "시각 교정",
+        "로컬 편집"
+      ],
+      "seoTitle": "PDF 주석 달기 무료 — 메모·화살표·형광펜 교정",
+      "seoDescription": "브라우저에서 계약서, 논문, 디자인 시안에 반투명 형광펜, 스티커 메모, 화살표, 도형, 자유 필기를 업로드 없이 비공개로 추가하세요.",
+      "keywords": [
+        "pdf 주석 달기 무료",
+        "pdf 메모 추가 온라인",
+        "pdf 교정 표시 도구",
+        "브라우저 pdf 주석"
+      ],
+      "featuredImageAlt": "형광펜 띠, 스티커 메모, 도형 및 자유 펜으로 PDF를 시각적으로 주석 처리하는 모습",
+      "visualGuideAlt": "형광펜과 메모, 도형의 색상 범례를 안내하는 PDF 주석 작업 공간 가이드",
+      "visualGuideCaption": "반투명 형광펜, 댓글 메모, 도형, 자유 펜을 비공개 브라우저 공간에서 함께 사용하세요.",
+      "excerpt": "긴 이메일로 수정 위치를 설명하지 마세요. 브라우저에서 PDF 문장과 도표에 바로 메모와 화살표를 남길 수 있습니다.",
+      "intro": [
+        "이메일로 “7페이지 표 아래 셋째 줄을 고쳐 주세요”라고 적는 교정 방식은 모두가 시간을 허비하고 수정 위치를 헷갈리기 쉽습니다.",
+        "[PDF 주석](/annotate-pdf)은 형광펜, 스티커 메모, 화살표, 자유 펜을 브라우저 메모리에서 바로 추가해 주며 가입이나 워터마크가 전혀 없습니다."
+      ],
+      "sections": [
+        {
+          "heading": "주석, 형광펜, PDF 편집 중 언제 무엇을 쓸까요?",
+          "paragraphs": [
+            "검토 목적에 맞는 작업 공간을 고르면 피드백 속도가 확 달라집니다:"
+          ],
+          "bullets": [
+            "PDF 주석: 다른 사람의 초안을 형광펜·메모·도형·펜으로 종합 교정할 때 적합합니다.",
+            "PDF 형광펜: 전공 서적이나 논문을 깔끔한 색 띠로만 표시할 때 편합니다.",
+            "PDF 온라인 편집: 확정된 문구 수정, 흰색 가림, 이미지 배치에 알맞습니다.",
+            "PDF 그리기: 빠른 스케치나 스타일러스 첨삭에 최적화되어 있습니다."
+          ],
+          "subsections": [
+            {
+              "heading": "팀 협업을 위한 간단한 색상 규칙",
+              "paragraphs": [
+                "노랑은 가벼운 문구 수정, 초록은 승인 완료, 분홍은 시급한 오류, 파랑은 작성자 확인 질문으로 통일하면 소통이 빨라집니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "브라우저에서 PDF 주석을 남기는 단계",
+          "paragraphs": [
+            "데스크톱과 태블릿 모두에서 명확한 교정을 완성하세요:"
+          ],
+          "bullets": [
+            "1단계: [PDF 주석](/annotate-pdf)을 열고 로컬 PDF 초안을 불러옵니다.",
+            "2단계: 수정이 필요한 구절을 반투명 형광펜으로 표시합니다.",
+            "3단계: 조항 옆 여백에 메모, 화살표, 사각형을 붙여 구체적으로 지시합니다.",
+            "4단계: 필요한 자유 필기를 더한 뒤 플랫폼 표시 없이 내려받습니다."
+          ]
+        },
+        {
+          "heading": "깔끔한 교정 습관과 전송 전 확인 사항",
+          "paragraphs": [
+            "스티커 메모는 작성자가 대조해야 할 숫자나 표 위를 덮지 말고 흰 여백 쪽에 배치하세요. 여러 담당자가 검토한다면 파일 이름에 이니셜과 날짜를 적어 라운드별 기록을 깔끔하게 나누는 것이 좋습니다. 내보낸 파일은 전송 전에 새 탭에서 모바일 가독성까지 확인하고, 이메일 용량을 넘으면 [PDF 압축](/compress-pdf)으로 가볍게 줄이세요. 개인정보를 어두운 펜으로 덧칠해 숨기려 해서는 안 되며, 영구 삭제는 반드시 [PDF 민감정보 가리기](/redact-pdf)를 사용해야 합니다.",
+            "전송하기 전에 모든 페이지를 빠르게 훑어보며 실수로 남은 펜 자국이나 숫자를 가리는 메모가 없는지 확인하세요. 여러 팀원이 돌아가며 검토한 뒤 최종본을 배포할 때는 반드시 주석이 없는 원본을 따로 보관해 두어야 깔끔한 완성본을 다시 내보낼 수 있습니다. 스마트폰 화면에서도 여백에 적은 짧은 메모가 잘리지 않고 한눈에 읽히는지 점검하고, 필요하다면 흑백 인쇄 미리 보기로 색 대비까지 확인해 두면 한결 안정적입니다.",
+            "민감한 계약 초안이라면 외부 전송 전 비밀번호 보호까지 더해 두면 안심할 수 있으며, 팀 내부에서 공유할 때도 수정본과 최종본을 파일 이름으로 명확히 구분해 관리하세요."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF 주석에 어떤 도구가 들어 있나요?",
+          "answer": "반투명 형광펜, 스티커 메모, 자유 펜, 도형, 짧은 텍스트 주석이 함께 제공됩니다."
+        },
+        {
+          "question": "초안 파일이 서버에 저장되나요?",
+          "answer": "아니요. 화면 표시와 저장은 전적으로 로컬 브라우저 메모리에서 처리됩니다."
+        },
+        {
+          "question": "주석으로 기밀정보를 완전히 가릴 수 있나요?",
+          "answer": "아니요. 주석은 시각 표시뿐이며 영구 삭제는 민감정보 가리기에서만 가능합니다."
+        }
+      ],
+      "conclusion": [
+        "직관적인 시각 주석은 이메일 왕복 시간을 크게 줄이면서 문서를 비공개로 지켜 줍니다. 지금 [PDF 주석](/annotate-pdf)이나 [PDF 형광펜](/highlight-pdf)을 열어 보세요.",
+        "팀에 수정본을 보내기 전에 모든 주석과 메모의 위치가 읽기 쉽고 겹치지 않는지 마지막으로 확인하고, 원본 PDF를 별도로 보관해 이전 피드백과 언제든 비교할 수 있도록 관리하세요."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "hi",
+      "slug": "pdf-me-comment-note-annotate-karen",
+      "title": "PDF ऑनलाइन एनोटेट करें: कमेंट, हाइलाइट, तीर और समीक्षा नोट्स जोड़ें",
+      "shortTitle": "PDF एनोटेट गाइड",
+      "category": "संपादन गाइड",
+      "tags": [
+        "PDF एनोटेशन",
+        "कमेंट जोड़ें",
+        "विज़ुअल रिव्यू",
+        "लोकल"
+      ],
+      "seoTitle": "PDF ऑनलाइन मुफ़्त एनोटेट करें — नोट्स और हाइलाइट",
+      "seoDescription": "अपने ब्राउज़र में बिना अपलोड किए पारदर्शी हाइलाइटर, स्टिकी नोट्स, तीर, आकार और फ्रीहैंड पेन से अनुबंध, निबंध और डिज़ाइन प्रूफ़ की समीक्षा करें।",
+      "keywords": [
+        "pdf ऑनलाइन एनोटेट करें",
+        "pdf में कमेंट कैसे जोड़ें",
+        "pdf रिव्यू टूल मुफ़्त",
+        "ब्राउज़र में pdf मार्कअप"
+      ],
+      "featuredImageAlt": "हाइलाइटर, स्टिकी कमेंट, आकार और पेन की मदद से PDF का विज़ुअल एनोटेशन",
+      "visualGuideAlt": "हाइलाइट, नोट्स और आकार के रंग संकेत दिखाने वाली PDF एनोटेशन स्टूडियो गाइड",
+      "visualGuideCaption": "ब्राउज़र के निजी वर्कस्पेस में हाइलाइटर, नोट्स, आकार और फ्रीहैंड पेन एक साथ उपयोग करें।",
+      "excerpt": "लंबे ईमेल में सुधार की जगह बताने से छुटकारा पाएं। ब्राउज़र में ही सीधे PDF पंक्तियों और चार्ट पर टिप्पणी जोड़ें।",
+      "intro": [
+        "ईमेल में यह लिखना कि «पेज सात के चार्ट के नीचे तीसरी लाइन बदल दें» सबका समय बर्बाद करता है और भ्रम पैदा करता है।",
+        "[PDF एनोटेट करें](/annotate-pdf) से आप ब्राउज़र की लोकल मेमोरी में बिना लॉगिन या वॉटरमार्क सीधे हाइलाइट, नोट्स, तीर और पेन मार्क जोड़ सकते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "एनोटेट, हाइलाइट या एडिट PDF में क्या चुनें",
+          "paragraphs": [
+            "सही कार्यस्थान चुनने से समीक्षा अधिक साफ़ और तेज़ होती है:"
+          ],
+          "bullets": [
+            "PDF एनोटेट करें: दूसरों के ड्राफ्ट पर हाइलाइट, नोट्स, आकार और पेन एक साथ लगाने के लिए।",
+            "PDF हाइलाइट करें: केवल साफ़ रंगीन पट्टियों से अध्ययन और पठन के लिए।",
+            "PDF ऑनलाइन संपादित करें: स्थायी टेक्स्ट बदलाव, वाइटआउट या छवियों के लिए।",
+            "PDF पर ड्राइंग: त्वरित रेखाचित्र और स्टाइलस टिप्पणियों के लिए।"
+          ],
+          "subsections": [
+            {
+              "heading": "टीम समीक्षा के लिए आसान रंग प्रणाली",
+              "paragraphs": [
+                "चार रंग भ्रम खत्म करते हैं: पीला हल्के सुधार के लिए, हरा स्वीकृत भाग, गुलाबी ज़रूरी त्रुटि और नीला खुले प्रश्नों के लिए।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ब्राउज़र में PDF एनोटेट करने के आसान चरण",
+          "paragraphs": [
+            "डेस्कटॉप या टैबलेट पर साफ़ फ़ीडबैक तैयार करें:"
+          ],
+          "bullets": [
+            "चरण 1: [PDF एनोटेट करें](/annotate-pdf) खोलें और अपना लोकल ड्राफ्ट लोड करें।",
+            "चरण 2: ज़रूरी वाक्यों को पारदर्शी हाइलाइटर से चिह्नित करें।",
+            "चरण 3: संबंधित धारा के पास संक्षिप्त स्टिकी नोट्स, तीर या बॉक्स लगाएं।",
+            "चरण 4: पेन से त्वरित निशान लगाएं और बिना अतिरिक्त वॉटरमार्क डाउनलोड करें।"
+          ]
+        },
+        {
+          "heading": "सटीक समीक्षा के नियम और भेजने से पहले जाँच",
+          "paragraphs": [
+            "कमेंट नोट्स हमेशा सफ़ेद हाशिए में रखें ताकि लेखक जिन अंकों या तालिकाओं को देख रहा है वे ढकें नहीं। जब कई सहकर्मी एक ही ड्राफ्ट देखें तो फ़ाइलनाम में नाम के शुरुआती अक्षर और तारीख जोड़कर रिकॉर्ड साफ़ रखें। भेजने से पहले डाउनलोड फ़ाइल को नए टैब में खोलकर मोबाइल पर भी पठनीयता परखें; यदि ईमेल सीमा पार हो तो [PDF कंप्रेस](/compress-pdf) करें। गोपनीय डेटा छिपाने के लिए कभी गहरे पेन का उपयोग न करें — स्थायी रूप से मिटाने हेतु केवल [PDF रिडैक्ट](/redact-pdf) चुनें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF एनोटेट टूल में क्या-क्या शामिल है?",
+          "answer": "पारदर्शी हाइलाइटर, स्टिकी कमेंट नोट्स, फ्रीहैंड पेन, आकार और छोटे टेक्स्ट नोट्स।"
+        },
+        {
+          "question": "क्या मेरे ड्राफ्ट सर्वर पर अपलोड होते हैं?",
+          "answer": "नहीं। पूरी रेंडरिंग और सेविंग आपके ब्राउज़र की लोकल मेमोरी में होती है।"
+        },
+        {
+          "question": "क्या एनोटेशन स्थायी रिडक्शन का विकल्प है?",
+          "answer": "नहीं। एनोटेशन केवल विज़ुअल परत है; गोपनीय टेक्स्ट केवल PDF रिडैक्ट से स्थायी रूप से मिटता है।"
+        }
+      ],
+      "conclusion": [
+        "स्पष्ट विज़ुअल एनोटेशन ईमेल का समय बचाते हैं और ड्राफ्ट निजी रखते हैं। अभी [PDF एनोटेट करें](/annotate-pdf) या [PDF हाइलाइट](/highlight-pdf) खोलें।"
+      ],
+      "readTime": "5 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "tr",
+      "slug": "pdf-aciklama-yorum-isaretleme-online",
+      "title": "PDF Üzerine Not ve Yorum Ekleme: Vurgulama, Oklar ve İnceleme İşaretleri",
+      "shortTitle": "PDF Yorum ve İşaretleme",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF Not Ekle",
+        "PDF Yorum",
+        "Görsel İnceleme",
+        "Yerel"
+      ],
+      "seoTitle": "PDF Üzerine Not Ekleme Ücretsiz — Yorum ve İşaretleme",
+      "seoDescription": "Sözleşme, tez ve tasarım provalarını dosya yüklemeden tarayıcıda yarı saydam vurgu, yapışkan not, ok, şekil ve serbest kalemle inceleyin.",
+      "keywords": [
+        "pdf not ekleme ücretsiz",
+        "pdf yorum yapma online",
+        "pdf işaretleme aracı",
+        "tarayıcıda pdf düzeltme"
+      ],
+      "featuredImageAlt": "Yarı saydam vurgulayıcı, yapışkan notlar, şekiller ve serbest kalemle PDF üzerinde görsel işaretleme",
+      "visualGuideAlt": "Vurgu, not ve şekiller için renk anahtarını gösteren PDF yorumlama stüdyosu rehberi",
+      "visualGuideCaption": "Yarı saydam vurguları, notları, şekilleri ve serbest kalemi tek yerel tarayıcı alanında birleştirin.",
+      "excerpt": "Uzun e-postalarla düzeltme yeri tarif etmeyi bırakın. PDF üzerindeki cümle ve grafiklere tarayıcıdan doğrudan not ekleyin.",
+      "intro": [
+        "Bir raporu «yedinci sayfadaki grafiğin altındaki üçüncü satırı düzeltin» gibi e-postalarla incelemek herkese vakit kaybettirir ve hata riskini artırır.",
+        "[PDF Not ve Yorum](/annotate-pdf) aracıyla vurgu, yapışkan not, ok ve serbest çizimleri hesap açmadan ve filigransız biçimde tarayıcı belleğinde ekleyebilirsiniz."
+      ],
+      "sections": [
+        {
+          "heading": "Not Ekleme, Vurgulama ve PDF Düzenleme Farkları",
+          "paragraphs": [
+            "Amaca en uygun alanı seçmek inceleme süresini belirgin şekilde kısaltır:"
+          ],
+          "bullets": [
+            "PDF Not ve Yorum: Taslaklarda vurgu, not, şekil ve kalemi birlikte kullanmak için idealdir.",
+            "PDF Vurgula: Ders notu veya makale okurken sade renk şeritleri için uygundur.",
+            "PDF Düzenle: Kalıcı metin ekleme, beyaz düzeltme veya görsel yerleşimi içindir.",
+            "PDF Çiz: Hızlı şemalar ve dijital kalem düzeltmeleri için tasarlanmıştır."
+          ],
+          "subsections": [
+            {
+              "heading": "Ekip İncelemeleri İçin Pratik Renk Anahtarı",
+              "paragraphs": [
+                "Dört renk kafa karışıklığını bitirir: sarı küçük düzeltmeler, yeşil onaylanan bölümler, pembe acil hatalar ve mavi açık sorular içindir."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım Tarayıcıda PDF Yorumlama",
+          "paragraphs": [
+            "Bilgisayar veya tablette düzenli geri bildirim oluşturun:"
+          ],
+          "bullets": [
+            "Adım 1: [PDF Not ve Yorum](/annotate-pdf) sayfasını açıp yerel PDF taslağınızı yükleyin.",
+            "Adım 2: İlgili ifadeleri yarı saydam renk şeritleriyle vurgulayın.",
+            "Adım 3: Maddelerin yanına kısa notlar, oklar veya çerçeveler yerleştirin.",
+            "Adım 4: Hızlı kalem düzeltmelerini ekleyip araç logosu olmadan indirin."
+          ]
+        },
+        {
+          "heading": "Etkili İnceleme Alışkanlıkları ve Son Kontrol",
+          "paragraphs": [
+            "Not kutularını yazarın karşılaştırması gereken rakam veya tabloların üstüne değil beyaz kenar boşluklarına konumlandırın. Birden çok kişi aynı belgeyi gözden geçiriyorsa dosya adına baş harf ve tarih eklemek sürümleri düzenli tutar. Göndermeden önce indirilen PDF’yi yeni sekmede açarak mobil okunaklılığı doğrulayın; dosya e-posta sınırını aşarsa [PDF Sıkıştırma](/compress-pdf) ile hafifletin. Gizli bilgileri kapatmak için koyu kalem kullanmayın; kalıcı silme yalnızca [PDF Karart](/redact-pdf) aracıyla yapılır.",
+            "Revize edilmiş dosyayı göndermeden önce tüm sayfaları hızla gözden geçirip kazara kalmış çizgi veya sayıları örten not olmadığını doğrulayın. Onay tamamlandığında temiz son sürümü dağıtabilmek için işaretsiz orijinal kopyayı her zaman ayrı bir klasörde saklayın. Ayrıca küçük telefon ekranlarında kenar boşluklarına eklenen yorumların kesilmeden okunabildiğini ve gri tonlamalı baskıda yeterince belirgin durduğunu kontrol etmeniz ekip içi iletişimi çok kolaylaştırır.",
+            "Gizli taslakları kurum dışına göndermeden önce parola koruması eklemek ekstra güvenlik sağlar."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF Not ve Yorum hangi araçları içerir?",
+          "answer": "Yarı saydam vurgu, yapışkan yorum notları, serbest kalem, şekiller ve metin etiketleri bir aradadır."
+        },
+        {
+          "question": "Taslak belgelerim sunucuya yükleniyor mu?",
+          "answer": "Hayır. Tüm görüntüleme ve dışa aktarma işlemleri yerel tarayıcı belleğinde gerçekleşir."
+        },
+        {
+          "question": "İşaretleme kalıcı karartmanın yerini tutar mı?",
+          "answer": "Hayır. Notlar yalnızca görsel katmandır; gizli veriyi yok etmek için PDF Karart gerekir."
+        }
+      ],
+      "conclusion": [
+        "Açık görsel notlar e-posta trafiğini kısaltır ve taslaklarınızı gizli tutar. Hemen [PDF Not ve Yorum](/annotate-pdf) veya [PDF Vurgula](/highlight-pdf) aracını açın."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "pl",
+      "slug": "adnotacje-komentarze-w-pdf-online",
+      "title": "Adnotacje w PDF online: Dodawaj komentarze, zaznaczenia, strzałki i uwagi",
+      "shortTitle": "Adnotacje w PDF",
+      "category": "Poradniki edycji",
+      "tags": [
+        "Adnotacje PDF",
+        "Komentarze PDF",
+        "Korekta wizualna",
+        "Lokalnie"
+      ],
+      "seoTitle": "Adnotacje i komentarze w PDF za darmo online",
+      "seoDescription": "Sprawdzaj umowy, prace i projekty prywatnie w przeglądarce przy użyciu zakreślacza, karteczek z komentarzem, strzałek, kształtów i pióra bez wysyłania plików.",
+      "keywords": [
+        "adnotacje w pdf za darmo",
+        "dodaj komentarze pdf online",
+        "korekta pdf w przeglądarce",
+        "uwagi na dokumencie pdf"
+      ],
+      "featuredImageAlt": "Wizualne nanoszenie adnotacji w PDF z użyciem zakreślacza, komentarzy, kształtów i pióra",
+      "visualGuideAlt": "Wizualny schemat studia adnotacji PDF z legendą kolorów dla komentarzy i zaznaczeń",
+      "visualGuideCaption": "Łącz półprzezroczyste zakreślenia, notatki, kształty i pióro w lokalnym oknie przeglądarki.",
+      "excerpt": "Koniec z długimi mailami opisującymi poprawki. Zaznaczaj zdania, wykresy i paragrafy wprost na stronie PDF w przeglądarce.",
+      "intro": [
+        "Poprawianie raportu mailami w rodzaju «zmień trzeci wiersz pod wykresem na siódmej stronie» zabiera każdemu czas i łatwo prowadzi do pomyłek.",
+        "Dzięki [Adnotacje w PDF](/annotate-pdf) dodajesz zakreślenia, notatki, strzałki i odręczne kreski bezpośrednio w pamięci przeglądarki bez logowania i znaków wodnych."
+      ],
+      "sections": [
+        {
+          "heading": "Kiedy wybrać Adnotacje, Zakreślanie czy Edycję PDF?",
+          "paragraphs": [
+            "Właściwy tryb wyraźnie przyspiesza każdy etap recenzji dokumentu:"
+          ],
+          "bullets": [
+            "Adnotacje w PDF: najlepsze do recenzowania cudzych szkiców z kompletem narzędzi naraz.",
+            "Zakreśl PDF: wygodne podczas nauki, gdy wystarczą czyste kolorowe paski.",
+            "Edytuj PDF online: idealne do trwałej wymiany tekstu, korektora lub obrazów.",
+            "Rysuj po PDF: stworzone do szybkich szkiców i notatek rysikiem."
+          ],
+          "subsections": [
+            {
+              "heading": "Prosta legenda kolorów dla zespołu",
+              "paragraphs": [
+                "Cztery barwy porządkują poprawki: żółty oznacza drobne korekty, zielony zatwierdzone fragmenty, różowy pilne błędy, a niebieski pytania do autora."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak dodać komentarze w PDF krok po kroku",
+          "paragraphs": [
+            "Przygotuj czytelne uwagi na komputerze albo tablecie:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Adnotacje w PDF](/annotate-pdf) i wczytaj lokalny szkic PDF.",
+            "Krok 2: Zaznacz istotne fragmenty półprzezroczystym zakreślaczem.",
+            "Krok 3: Dodaj krótkie karteczki, strzałki lub ramki tuż obok wybranych punktów.",
+            "Krok 4: Nanieś szybkie odręczne uwagi i pobierz plik bez cudzych oznaczeń."
+          ]
+        },
+        {
+          "heading": "Przejrzyste recenzje i kontrola przed wysyłką",
+          "paragraphs": [
+            "Umieszczaj notatki na białych marginesach zamiast zasłaniać liczby lub tabele potrzebne autorowi do porównania. Gdy ten sam plik ocenia kilka osób, dopisanie inicjałów i daty do nazwy pomaga utrzymać porządek między rundami poprawek. Przed wysłaniem otwórz pobrany PDF w nowej karcie, sprawdzając czytelność na telefonie; jeśli załącznik przekroczy limit poczty, użyj [Kompresuj PDF](/compress-pdf). Nigdy nie zakrywaj poufnych numerów ciemnym pisakiem — trwałe usunięcie danych wykonasz wyłącznie w [Cenzura PDF](/redact-pdf).",
+            "Przed odesłaniem przejrzyj szybko wszystkie strony, aby upewnić się, że nie zostały przypadkowe kreski ani notatki zasłaniające nagłówki czy kwoty. Zawsze przechowuj czysty plik źródłowy w osobnym folderze, dzięki czemu po akceptacji poprawek udostępnisz przejrzystą wersję końcową bez śladów recenzji. Na ekranach telefonów sprawdź dodatkowo, czy krótkie uwagi umieszczone na marginesach nie są przycinane i pozostają wygodne do odczytu także po wydruku w odcieniach szarości."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jakie narzędzia zawiera funkcja Adnotacje w PDF?",
+          "answer": "Zakreślacz, notatki komentarzy, swobodne pióro, kształty oraz krótkie dopiski tekstowe."
+        },
+        {
+          "question": "Czy moje szkice trafiają na serwer?",
+          "answer": "Nie. Wyświetlanie i eksport odbywają się całkowicie lokalnie w pamięci przeglądarki."
+        },
+        {
+          "question": "Czy adnotacje zastępują trwałą cenzurę?",
+          "answer": "Nie. Zaznaczenia są tylko wizualne; poufne dane usuwa dopiero narzędzie do cenzury PDF."
+        }
+      ],
+      "conclusion": [
+        "Przejrzyste adnotacje skracają wymianę maili i chronią poufność szkiców. Otwórz [Adnotacje w PDF](/annotate-pdf) albo [Zakreśl PDF](/highlight-pdf) od razu."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "id",
+      "slug": "anotasi-komentar-catatan-pdf-online",
+      "title": "Anotasi PDF Online: Tambah Komentar, Sorotan, Panah, dan Catatan Revisi",
+      "shortTitle": "Anotasi PDF Online",
+      "category": "Panduan Edit",
+      "tags": [
+        "Anotasi PDF",
+        "Komentar PDF",
+        "Tinjauan visual",
+        "Lokal"
+      ],
+      "seoTitle": "Anotasi PDF Online Gratis — Komentar & Catatan",
+      "seoDescription": "Tinjau kontrak, esai, dan draf desain secara privat di browser dengan stabilo transparan, catatan tempel, panah, bentuk, dan pena bebas tanpa unggah file.",
+      "keywords": [
+        "anotasi pdf online gratis",
+        "tambah komentar di pdf",
+        "tandai revisi pdf browser",
+        "alat review pdf"
+      ],
+      "featuredImageAlt": "Anotasi visual dokumen PDF dengan pita stabilo, catatan komentar, bentuk, dan coretan bebas",
+      "visualGuideAlt": "Panduan visual studio anotasi PDF dengan legenda warna untuk sorotan dan catatan",
+      "visualGuideCaption": "Gabungkan stabilo transparan, catatan tempel, bentuk, dan pena bebas dalam satu ruang kerja privat.",
+      "excerpt": "Berhenti menjelaskan lokasi revisi lewat email panjang. Tandai kalimat, grafik, dan klausul langsung di halaman PDF.",
+      "intro": [
+        "Meninjau laporan lewat email seperti «ubah baris ketiga di bawah grafik halaman tujuh» menyita waktu semua orang dan rawan salah paham.",
+        "Melalui [Anotasi PDF](/annotate-pdf), Anda menambahkan sorotan, catatan tempel, panah, dan coretan pena langsung di memori browser tanpa daftar akun maupun watermark."
+      ],
+      "sections": [
+        {
+          "heading": "Memilih Anotasi PDF, Sorot PDF, atau Edit PDF",
+          "paragraphs": [
+            "Menyesuaikan ruang kerja membuat setiap putaran revisi jauh lebih ringkas:"
+          ],
+          "bullets": [
+            "Anotasi PDF: paling pas untuk meninjau draf dengan gabungan sorotan, catatan, bentuk, dan pena.",
+            "Sorot PDF: ideal saat membaca modul hanya dengan pita warna bersih.",
+            "Edit PDF Online: tepat untuk mengganti teks permanen, tip-ex, atau menyisipkan gambar.",
+            "Gambar di PDF: dirancang untuk sketsa cepat memakai stylus atau sentuhan."
+          ],
+          "subsections": [
+            {
+              "heading": "Legenda Warna Sederhana untuk Tim",
+              "paragraphs": [
+                "Empat warna mencegah kebingungan: kuning untuk perbaikan ringan, hijau untuk bagian disetujui, merah muda untuk kesalahan mendesak, dan biru untuk pertanyaan terbuka."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Memberi Catatan dan Komentar di PDF",
+          "paragraphs": [
+            "Susun umpan balik rapi dari laptop maupun tablet:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Anotasi PDF](/annotate-pdf) dan muat draf PDF lokal Anda.",
+            "Langkah 2: Tandai kalimat penting memakai pita stabilo semi-transparan.",
+            "Langkah 3: Tempel catatan singkat, panah, atau kotak tepat di sisi klausul terkait.",
+            "Langkah 4: Tambahkan koreksi pena ringan lalu unduh PDF bersih tanpa cap platform."
+          ]
+        },
+        {
+          "heading": "Kebiasaan Tinjauan Rapi dan Pemeriksaan Akhir",
+          "paragraphs": [
+            "Letakkan catatan tempel di margin putih samping agar angka maupun tabel yang harus dicocokkan penulis tidak tertutup. Saat beberapa anggota tim meninjau file yang sama, tambahkan inisial dan tanggal di nama file supaya setiap putaran tersusun rapi. Sebelum mengirim, buka kembali PDF hasil simpanan di tab baru untuk memastikan tampilannya nyaman di ponsel; bila ukuran terlalu besar gunakan [Kompres PDF](/compress-pdf). Jangan pernah memakai coretan gelap untuk menyembunyikan data rahasia — penghapusan permanen wajib lewat [Redaksi PDF](/redact-pdf).",
+            "Sebelum mengirimkan PDF hasil tinjauan, geser cepat seluruh halaman guna memastikan tidak ada goresan uji coba yang tertinggal atau catatan yang menutupi angka penting. Simpan selalu salinan asli tanpa anotasi di folder terpisah agar setelah revisi disetujui Anda dapat membagikan versi akhir yang bersih kepada klien. Di layar ponsel, pastikan catatan singkat di margin samping tidak terpotong serta tetap terbaca jelas saat dicetak hitam-putih."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Alat apa saja yang ada di Anotasi PDF?",
+          "answer": "Stabilo transparan, catatan komentar tempel, pena bebas, bentuk, dan label teks singkat."
+        },
+        {
+          "question": "Apakah draf saya diunggah ke server?",
+          "answer": "Tidak. Seluruh tampilan dan ekspor berjalan lokal sepenuhnya di memori browser."
+        },
+        {
+          "question": "Apakah anotasi menggantikan redaksi permanen?",
+          "answer": "Tidak. Tanda bersifat visual; gunakan Redaksi PDF untuk memusnahkan teks rahasia."
+        }
+      ],
+      "conclusion": [
+        "Umpan balik visual menghemat banyak waktu diskusi email dan menjaga kerahasiaan draf. Buka [Anotasi PDF](/annotate-pdf) atau [Sorot PDF](/highlight-pdf) sekarang."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "th",
+      "slug": "khian-maai-het-comment-pdf-online",
+      "title": "วิธีเพิ่มคำอธิบายประกอบ PDF: คอมเมนต์ ไฮไลต์ ลูกศร และหมายเหตุตรวจแก้",
+      "shortTitle": "คำอธิบายประกอบ PDF",
+      "category": "คู่มือการแก้ไข",
+      "tags": [
+        "คำอธิบายประกอบ PDF",
+        "คอมเมนต์ PDF",
+        "ตรวจแก้เอกสาร",
+        "ทำงานในเครื่อง"
+      ],
+      "seoTitle": "เพิ่มคำอธิบายประกอบ PDF ฟรี — โน้ต ลูกศร ไฮไลต์",
+      "seoDescription": "ตรวจแก้สัญญา รายงาน และงานออกแบบอย่างเป็นส่วนตัวในเบราว์เซอร์ด้วยไฮไลต์โปร่งแสง โน้ตคอมเมนต์ ลูกศร รูปร่าง และปากกาอิสระโดยไม่อัปโหลด",
+      "keywords": [
+        "เพิ่มคอมเมนต์ pdf ฟรี",
+        "ใส่โน้ตใน pdf ออนไลน์",
+        "ตรวจแก้ pdf ในเบราว์เซอร์",
+        "เครื่องมือทำเครื่องหมาย pdf"
+      ],
+      "featuredImageAlt": "การเพิ่มคำอธิบายประกอบภาพใน PDF ด้วยแถบไฮไลต์ โน้ตคอมเมนต์ รูปร่าง และปากกา",
+      "visualGuideAlt": "คู่มือสตูดิโอคำอธิบายประกอบ PDF พร้อมคำอธิบายสีสำหรับไฮไลต์และโน้ต",
+      "visualGuideCaption": "รวมไฮไลต์โปร่งแสง โน้ตคอมเมนต์ รูปร่าง และปากกาไว้ในพื้นที่ทำงานส่วนตัว",
+      "excerpt": "เลิกอธิบายจุดแก้ไขผ่านอีเมลยาวๆ มาวางโน้ต ลูกศร และไฮไลต์ลงบนหน้า PDF โดยตรงผ่านเบราว์เซอร์",
+      "intro": [
+        "การตรวจเอกสารผ่านอีเมลว่า «แก้บรรทัดสามใต้กราฟหน้าเจ็ด» ทำให้เสียเวลาและเข้าใจคลาดเคลื่อนได้ง่าย",
+        "ด้วย [เพิ่มคำอธิบายประกอบ PDF](/annotate-pdf) คุณวางไฮไลต์ โน้ต ลูกศร และลายเส้นได้ในหน่วยความจำเบราว์เซอร์โดยไม่ต้องสมัครและไร้ลายน้ำ"
+      ],
+      "sections": [
+        {
+          "heading": "เลือกใช้คำอธิบายประกอบ ไฮไลต์ หรือแก้ไข PDF เมื่อใด",
+          "paragraphs": [
+            "การเลือกเครื่องมือให้เหมาะช่วยเร่งรอบตรวจงานให้เร็วขึ้น:"
+          ],
+          "bullets": [
+            "คำอธิบายประกอบ PDF: เหมาะสำหรับตรวจร่างโดยใช้ไฮไลต์ โน้ต รูปร่าง และปากการ่วมกัน",
+            "ไฮไลต์ PDF: เหมาะกับอ่านบทเรียนด้วยแถบสีสะอาดตาอย่างเดียว",
+            "แก้ไข PDF ออนไลน์: ใช้เมื่อวางข้อความถาวร ป้ายลบคำ หรือรูปภาพ",
+            "วาดบน PDF: เหมาะกับสเก็ตช์เร็วและลายเส้นด้วยปากกาสไตลัส"
+          ],
+          "subsections": [
+            {
+              "heading": "รหัสสีง่ายๆ สำหรับการตรวจงานเป็นทีม",
+              "paragraphs": [
+                "สีเหลืองคือปรับคำเล็กน้อย สีเขียวคือผ่านแล้ว สีชมพูคือข้อผิดพลาดด่วน และสีน้ำเงินคือคำถามที่รอคำตอบ"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการใส่คำอธิบายประกอบ PDF ในเบราว์เซอร์",
+          "paragraphs": [
+            "สร้างข้อเสนอแนะชัดเจนได้ทั้งคอมพิวเตอร์และแท็บเล็ต:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [เพิ่มคำอธิบายประกอบ PDF](/annotate-pdf) แล้วโหลดไฟล์ร่างในเครื่อง",
+            "ขั้นที่ 2: ไฮไลต์ประโยคที่ต้องแก้ด้วยแถบสีโปร่งแสง",
+            "ขั้นที่ 3: วางโน้ตคอมเมนต์ ลูกศร หรือกรอบข้างข้อความที่เกี่ยวข้อง",
+            "ขั้นที่ 4: วาดแก้ไขเพิ่มเติมเล็กน้อยแล้วดาวน์โหลดโดยไร้ลายน้ำ"
+          ]
+        },
+        {
+          "heading": "ข้อแนะนำในการตรวจแก้และตรวจก่อนส่ง",
+          "paragraphs": [
+            "วางโน้ตไว้บริเวณขอบขาวข้างหน้าเพื่อไม่ให้บังตัวเลขสำคัญ หากมีหลายคนตรวจควรใส่ชื่อย่อและวันที่ในชื่อไฟล์ เปิดไฟล์ที่บันทึกในแท็บใหม่ตรวจความคมชัดบนมือถือก่อนส่ง หากขนาดใหญ่ให้ใช้ [บีบอัด PDF](/compress-pdf) และอย่าใช้ปากกาสีเข้มปิดข้อมูลลับ ให้ใช้ [ปิดบังข้อมูล PDF](/redact-pdf) เท่านั้น"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "มีเครื่องมืออะไรบ้างในหน้าคำอธิบายประกอบ PDF?",
+          "answer": "มีทั้งไฮไลต์โปร่งแสง โน้ตคอมเมนต์ ปากกาอิสระ รูปร่าง และบันทึกข้อความสั้น"
+        },
+        {
+          "question": "เอกสารร่างถูกอัปโหลดหรือไม่?",
+          "answer": "ไม่ การแสดงผลและการบันทึกทั้งหมดทำในหน่วยความจำเบราว์เซอร์ของคุณ"
+        },
+        {
+          "question": "ใช้แทนการปิดบังข้อมูลถาวรได้ไหม?",
+          "answer": "ไม่ได้ เครื่องหมายเป็นเพียงชั้นภาพ การลบถาวรต้องใช้เครื่องมือปิดบังข้อมูล"
+        }
+      ],
+      "conclusion": [
+        "หมายเหตุแบบเห็นภาพช่วยลดเวลารับส่งอีเมลและเก็บงานร่างเป็นส่วนตัว ลอง [เพิ่มคำอธิบายประกอบ PDF](/annotate-pdf) หรือ [ไฮไลต์ PDF](/highlight-pdf) ได้เลย"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "vi",
+      "slug": "chu-thich-binh-luan-pdf-online",
+      "title": "Chú thích PDF online: Thêm bình luận, đánh dấu, mũi tên và ghi chú",
+      "shortTitle": "Chú thích PDF online",
+      "category": "Hướng dẫn chỉnh sửa",
+      "tags": [
+        "Chú thích PDF",
+        "Bình luận PDF",
+        "Góp ý trực quan",
+        "Cục bộ"
+      ],
+      "seoTitle": "Chú thích PDF online miễn phí — Ghi chú & mũi tên",
+      "seoDescription": "Rà soát hợp đồng, bài luận và bản thiết kế ngay trong trình duyệt bằng bút nhớ dòng, giấy ghi chú, mũi tên, hình khối và nét vẽ tay không tải lên.",
+      "keywords": [
+        "chú thích pdf online miễn phí",
+        "thêm bình luận vào pdf",
+        "đánh dấu sửa pdf trình duyệt",
+        "ghi chú trên pdf"
+      ],
+      "featuredImageAlt": "Chú thích trực quan tài liệu PDF bằng dải tô sáng, ghi chú bình luận, hình khối và bút vẽ",
+      "visualGuideAlt": "Hướng dẫn bảng chú thích PDF kèm quy ước màu cho đánh dấu và ghi chú",
+      "visualGuideCaption": "Kết hợp tô sáng mờ, ghi chú dán, hình khối và bút vẽ tay trong trình duyệt riêng tư.",
+      "excerpt": "Ngừng viết email dài dòng mô tả chỗ cần sửa. Đặt ghi chú và mũi tên ngay trên trang PDF của bạn.",
+      "intro": [
+        "Mô tả sửa lỗi qua email như «sửa dòng ba dưới biểu đồ trang bảy» rất tốn thời gian và dễ hiểu nhầm.",
+        "Với [Chú thích PDF](/annotate-pdf), bạn thêm tô sáng, ghi chú, mũi tên và nét vẽ trực tiếp trong RAM trình duyệt mà không cần đăng ký."
+      ],
+      "sections": [
+        {
+          "heading": "Khi nào dùng Chú thích, Tô sáng hay Chỉnh sửa PDF?",
+          "paragraphs": [
+            "Chọn đúng công cụ giúp vòng góp ý nhanh và rõ ràng:"
+          ],
+          "bullets": [
+            "Chú thích PDF: hợp để góp ý bản nháp với đủ tô sáng, ghi chú, hình và bút.",
+            "Tô sáng PDF: gọn nhẹ khi đọc tài liệu chỉ cần vệt màu.",
+            "Chỉnh sửa PDF: dành cho văn bản cố định, che trắng hoặc ảnh.",
+            "Vẽ trên PDF: thích hợp phác thảo nhanh bằng bút cảm ứng."
+          ],
+          "subsections": [
+            {
+              "heading": "Quy ước màu đơn giản cho nhóm",
+              "paragraphs": [
+                "Vàng cho chỉnh nhẹ, xanh lá cho phần đạt, hồng cho lỗi gấp và xanh dương cho câu hỏi cần làm rõ."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước chú thích PDF trên trình duyệt",
+          "paragraphs": [
+            "Góp ý trực quan rõ ràng trên máy tính hoặc máy tính bảng:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Chú thích PDF](/annotate-pdf) và nạp bản nháp cục bộ.",
+            "Bước 2: Tô sáng cụm từ cần xem bằng dải màu mờ.",
+            "Bước 3: Đặt ghi chú ngắn, mũi tên hoặc khung cạnh điều khoản.",
+            "Bước 4: Phác chỉnh tay rồi tải xuống không dấu mờ nền tảng."
+          ]
+        },
+        {
+          "heading": "Mẹo rà soát gọn gàng và kiểm tra trước khi gửi",
+          "paragraphs": [
+            "Đặt ghi chú ở lề trắng để không che số liệu. Khi nhiều người góp ý, thêm tên viết tắt và ngày vào tên tệp để dễ phân biệt. Mở lại tệp mới lưu kiểm tra trên điện thoại; nếu quá nặng thì dùng [Nén PDF](/compress-pdf). Không bao giờ dùng bút tối che dữ liệu mật — hãy dùng [Che/Xóa nhạy cảm](/redact-pdf) để xóa vĩnh viễn."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Chú thích PDF gồm những công cụ nào?",
+          "answer": "Gồm tô sáng mờ, ghi chú bình luận, bút vẽ, hình khối và nhãn chữ."
+        },
+        {
+          "question": "Bản nháp có tải lên máy chủ không?",
+          "answer": "Không, toàn bộ hiển thị và lưu diễn ra cục bộ trong trình duyệt."
+        },
+        {
+          "question": "Chú thích có thay thế xóa mật vĩnh viễn?",
+          "answer": "Không, chú thích chỉ là lớp hiển thị; cần dùng công cụ xóa vĩnh viễn."
+        }
+      ],
+      "conclusion": [
+        "Góp ý trực quan giúp rút ngắn hàng giờ email và giữ kín bản thảo. Mở [Chú thích PDF](/annotate-pdf) hoặc [Tô sáng PDF](/highlight-pdf) ngay."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "sv",
+      "slug": "kommentera-pdf-anteckningar-markeringar-online",
+      "title": "Kommentera PDF online: Lägg till anteckningar, överstrykningar, pilar och feedback",
+      "shortTitle": "Kommentera PDF online",
+      "category": "Redigeringsguider",
+      "tags": [
+        "Kommentera PDF",
+        "Anteckningar PDF",
+        "Visuell granskning",
+        "Lokalt"
+      ],
+      "seoTitle": "Kommentera PDF online gratis — Anteckningar & pilar",
+      "seoDescription": "Granska avtal, uppsatser och korrektur privat i webbläsaren med genomskinlig överstrykning, klisterlappar, pilar, former och penna utan uppladdning.",
+      "keywords": [
+        "kommentera pdf online gratis",
+        "lägga till anteckningar pdf",
+        "granska pdf webbläsare",
+        "markera ändringar pdf"
+      ],
+      "featuredImageAlt": "Visuell annotering av PDF-dokument med överstrykningar, kommentarer, former och frihandspenna",
+      "visualGuideAlt": "Visuell guide för PDF-kommentarstudion med färgnyckel för överstrykningar och notiser",
+      "visualGuideCaption": "Kombinera genomskinliga överstrykningar, anteckningar, former och frihandspenna lokalt i webbläsaren.",
+      "excerpt": "Slipp långa mejl som beskriver var något ska ändras. Peka ut meningar, diagram och klausuler direkt i PDF-filen.",
+      "intro": [
+        "Att granska en rapport via mejl med rader som «ändra tredje raden under diagrammet på sidan sju» slösar tid och leder lätt till fel.",
+        "Med [Kommentera PDF](/annotate-pdf) lägger du överstrykningar, klisterlappar, pilar och frihandslinjer direkt i webbläsarens minne utan konto eller vattenstämpel."
+      ],
+      "sections": [
+        {
+          "heading": "När ska du välja Kommentera, Markera eller Redigera PDF?",
+          "paragraphs": [
+            "Rätt verktyg gör varje granskningsrunda märkbart smidigare:"
+          ],
+          "bullets": [
+            "Kommentera PDF: bäst för att granska andras utkast med alla markeringsverktyg ihop.",
+            "Markera PDF: perfekt för kurslitteratur när bara rena färgband behövs.",
+            "Redigera PDF online: lämpligt för permanenta textändringar, vitkorrigering eller bilder.",
+            "Rita på PDF: byggt för snabba skisser och pennmarkeringar."
+          ],
+          "subsections": [
+            {
+              "heading": "Enkel färgnyckel för teamgranskning",
+              "paragraphs": [
+                "Fyra färger eliminerar gissningar: gult för små ändringar, grönt för godkända delar, rosa för akuta fel och blått för frågor till författaren."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Kommentera en PDF i webbläsaren",
+          "paragraphs": [
+            "Ge tydlig återkoppling på dator eller surfplatta:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Kommentera PDF](/annotate-pdf) och ladda utkastet lokalt.",
+            "Steg 2: Stryk över relevanta fraser med halvtransparenta färgband.",
+            "Steg 3: Lägg korta notislappar, pilar eller ramar bredvid berörda stycken.",
+            "Steg 4: Gör snabba penntillägg och hämta PDF:en utan plattformslogotyp."
+          ]
+        },
+        {
+          "heading": "Goda granskningsvanor och kontroll före utskick",
+          "paragraphs": [
+            "Placera kommentarsrutor i de vita sidmarginalerna så att siffror och tabeller fortfarande syns tydligt vid jämförelse. När flera personer granskar samma dokument hjälper initialer och datum i filnamnet till att hålla isär varje runda. Öppna den sparade filen i en ny flik före utskick för att kontrollera mobilläsligheten; blir bilagan för tung för e-post kan du köra [Komprimera PDF](/compress-pdf). Använd aldrig mörka pennor för att dölja känsliga uppgifter — permanent radering sker enbart i [Maskera PDF](/redact-pdf).",
+            "Bläddra snabbt igenom alla sidor före utskick så att inga oavsiktliga teststreck ligger kvar eller täcker rubriker och tabellsiffror. Spara alltid ett rent originaldokument separat så att du kan skicka ut en prydlig slutversion när alla ändringar godkänts. På mobilskärmar bör du också kontrollera att korta marginalkommentarer inte klipps bort och att färgerna behåller tydlig kontrast vid utskrift i gråskala.",
+            "Vid känsliga utkast kan du dessutom lägga till lösenordsskydd innan du skickar filen vidare externt."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Vilka verktyg ingår i Kommentera PDF?",
+          "answer": "Överstrykning, klisterlappar, frihandspenna, former och korta textnotiser i samma vy."
+        },
+        {
+          "question": "Laddas mina utkast upp på en server?",
+          "answer": "Nej. Rendering och export körs helt lokalt i webbläsarens minne."
+        },
+        {
+          "question": "Ersätter kommentarer riktig maskering?",
+          "answer": "Nej. Markeringar är enbart visuella; hemliga data raderas först i Maskera PDF."
+        }
+      ],
+      "conclusion": [
+        "Visuella kommentarer sparar timmar av mejlande och skyddar utkastens sekretess. Öppna [Kommentera PDF](/annotate-pdf) eller [Markera PDF](/highlight-pdf) nu."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "ca",
+      "slug": "anotar-pdf-comentaris-notes-online",
+      "title": "Anotar PDF online: Afegeix comentaris, ressaltats, fletxes i notes",
+      "shortTitle": "Anotar PDF online",
+      "category": "Guies d’edició",
+      "tags": [
+        "Anotar PDF",
+        "Comentaris PDF",
+        "Revisió visual",
+        "Local"
+      ],
+      "seoTitle": "Anotar PDF online gratis — Notes, fletxes i ressaltat",
+      "seoDescription": "Revisa contractes, treballs i proves de disseny al navegador amb ressaltats translúcids, notes adhesives, fletxes, formes i llapis lliure sense pujar fitxers.",
+      "keywords": [
+        "anotar pdf online gratis",
+        "afegir comentaris pdf",
+        "revisió pdf navegador",
+        "marcar pdf gratis"
+      ],
+      "featuredImageAlt": "Anotació visual de documents PDF amb bandes de ressaltat, notes de comentari, formes i traços lliures",
+      "visualGuideAlt": "Guia visual de l’estudi d’anotació PDF amb llegenda de colors per a ressaltats i comentaris",
+      "visualGuideCaption": "Combina ressaltats translúcids, notes, formes i llapis lliure en un espai privat al navegador.",
+      "excerpt": "Deixa de descriure canvis en correus interminables. Marca frases, gràfics i clàusules directament al PDF des del navegador.",
+      "intro": [
+        "Revisar un informe escrivint correus com «canvia la tercera línia sota el gràfic de la pàgina set» fa perdre temps a tothom i facilita errors.",
+        "Amb [Anotar PDF](/annotate-pdf) assenyales cada revisió amb ressaltats, notes adhesives, fletxes i traços lliures a la memòria local del navegador, sense registre ni marques d’aigua."
+      ],
+      "sections": [
+        {
+          "heading": "Quan triar Anotar, Ressaltar o Editar PDF",
+          "paragraphs": [
+            "L’espai adequat agilita cada etapa de la revisió:"
+          ],
+          "bullets": [
+            "Anotar PDF: ideal per revisar esborranys aliens combinant ressaltats, notes, formes i llapis.",
+            "Ressaltar PDF: perfecte per estudiar apunts només amb bandes de color.",
+            "Editar PDF online: adequat per a text fix definitiu, corrector blanc o imatges.",
+            "Dibuixar en PDF: pensat per a esquemes ràpids i correccions amb llapis digital."
+          ],
+          "subsections": [
+            {
+              "heading": "Llegenda de colors senzilla per a equips",
+              "paragraphs": [
+                "Quatre colors eviten dubtes: groc per a retocs lleus, verd per a seccions aprovades, rosa per a errors urgents i blau per a preguntes pendents."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per anotar un PDF al navegador",
+          "paragraphs": [
+            "Prepara revisions clares tant a l’ordinador com a la tauleta:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Anotar PDF](/annotate-pdf) i carrega l’esborrany PDF localment.",
+            "Pas 2: Marca frases clau amb bandes de ressaltat translúcides.",
+            "Pas 3: Afegeix notes adhesives, fletxes o quadres prop de cada clàusula.",
+            "Pas 4: Traça retocs ràpids a mà alçada i descarrega sense marques externes."
+          ]
+        },
+        {
+          "heading": "Consells de revisió i comprovació final",
+          "paragraphs": [
+            "Col·loca les notes als marges blancs laterals per no tapar xifres o taules que l’autor ha de contrastar. Si diversos revisors treballen sobre el mateix document, afegir inicials i data al nom del fitxer manté l’ordre de cada ronda. Obre el PDF descarregat en una pestanya nova abans d’enviar-lo per comprovar la lectura en mòbil; si pesa massa redueix-lo amb [Comprimir PDF](/compress-pdf). No facis servir mai retoladors foscos per amagar secrets: l’esborrat permanent es fa a [Censurar PDF](/redact-pdf).",
+            "Abans d’enviar el PDF revisat, fes una ullada ràpida a totes les pàgines per assegurar que no quedi cap traç accidental ni cap nota tapant dades rellevants. Desa sempre una còpia original neta apart per poder distribuir la versió final un cop aprovades les correccions, i comprova al mòbil que les notes marginals no quedin retallades."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quines eines inclou Anotar PDF?",
+          "answer": "Ressaltats translúcids, notes adhesives, llapis lliure, formes i etiquetes curtes de text."
+        },
+        {
+          "question": "Els meus esborranys s’envien a cap servidor?",
+          "answer": "No. Tot el renderitzat i l’exportació es fan localment a la memòria del navegador."
+        },
+        {
+          "question": "Substitueix la censura permanent?",
+          "answer": "No. Les marques són visuals; utilitza Censurar PDF per destruir text confidencial."
+        }
+      ],
+      "conclusion": [
+        "Les anotacions visuals estalvien hores de correus i protegeixen la privadesa dels esborranys. Obre [Anotar PDF](/annotate-pdf) o [Ressaltar PDF](/highlight-pdf) ara."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "bg",
+      "slug": "anotacii-komentari-v-pdf-online",
+      "title": "Анотиране на PDF онлайн: коментари, маркиране, стрелки и бележки",
+      "shortTitle": "Анотиране на PDF",
+      "category": "Ръководства за редакция",
+      "tags": [
+        "Анотации PDF",
+        "Коментари PDF",
+        "Визуален преглед",
+        "Локално"
+      ],
+      "seoTitle": "Анотиране на PDF онлайн безплатно — бележки и стрелки",
+      "seoDescription": "Преглеждайте договори, текстове и макети в браузъра с полупрозрачен маркер, лепящи се бележки, стрелки, форми и свободна писалка без качване.",
+      "keywords": [
+        "анотиране на pdf безплатно",
+        "добави коментари pdf онлайн",
+        "маркиране pdf браузър",
+        "бележки върху pdf"
+      ],
+      "featuredImageAlt": "Визуално анотиране на PDF документи с маркер, бележки с коментари, форми и линии",
+      "visualGuideAlt": "Визуално ръководство за студиото за анотации с цветна легенда за маркери и бележки",
+      "visualGuideCaption": "Съчетайте маркери, бележки, форми и свободна писалка в поверителното поле на браузъра.",
+      "excerpt": "Спрете да описвате корекции в дълги имейли. Посочвайте изречения, графики и клаузи директно върху PDF.",
+      "intro": [
+        "Рецензирането на документ с имейли като «промени третия ред под диаграмата на седма страница» губи време и води до грешки.",
+        "С [Анотиране на PDF](/annotate-pdf) добавяте маркери, бележки, стрелки и линии в паметта на браузъра без регистрация и без водни знаци."
+      ],
+      "sections": [
+        {
+          "heading": "Кога да изберете Анотиране, Маркиране или Редактиране на PDF",
+          "paragraphs": [
+            "Правилният режим ускорява значително всяко рецензиране:"
+          ],
+          "bullets": [
+            "Анотиране на PDF: подходящо за преглед на чернови с всички инструменти заедно.",
+            "Маркиране на PDF: удобно за учене само с чисти цветни ленти.",
+            "Редактиране на PDF онлайн: за трайни текстови промени, коректор или изображения.",
+            "Рисуване върху PDF: за бързи скици и бележки със стилус."
+          ],
+          "subsections": [
+            {
+              "heading": "Ясна цветна легенда за екипни прегледи",
+              "paragraphs": [
+                "Четири цвята спестяват въпроси: жълто за дребни поправки, зелено за одобрени части, розово за спешни грешки и синьо за въпроси към автора."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпки за анотиране на PDF в браузъра",
+          "paragraphs": [
+            "Подготвяйте ясна обратна връзка на компютър или таблет:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Анотиране на PDF](/annotate-pdf) и заредете локалната чернова.",
+            "Стъпка 2: Подчертайте ключовите фрази с полупрозрачни цветни ленти.",
+            "Стъпка 3: Поставете кратки бележки, стрелки или рамки до съответните точки.",
+            "Стъпка 4: Добавете бързи линии с писалка и изтеглете без външни логотипи."
+          ]
+        },
+        {
+          "heading": "Добри практики за преглед и крайна проверка",
+          "paragraphs": [
+            "Поставяйте коментарите в белите странични полета, за да не закривате числа или таблици, нужни за сверка. Когато няколко души преглеждат един и същ документ, инициали и дата в името на файла поддържат реда между отделните кръгове. Отворете запазения PDF в нов раздел преди изпращане, за да проверите четимостта на телефон; ако е твърде голям, използвайте [Компресирай PDF](/compress-pdf). Никога не крийте тайни данни с тъмен маркер — трайното заличаване става само чрез [Цензурирай PDF](/redact-pdf).",
+            "Преди да изпратите рецензирания файл, прегледайте бързо всички страници, за да няма случайни линии или бележки върху важни суми и заглавия. Винаги пазете чистия оригинален документ отделно, за да разпространите спретната крайна версия след одобрение на поправките. На малки телефонни екрани проверете дали кратките коментари в полетата не се отрязват и дали цветовете запазват добър контраст при черно-бял печат."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Какви инструменти съдържа Анотиране на PDF?",
+          "answer": "Полупрозрачен маркер, лепящи се бележки, свободна писалка, форми и кратки текстови бележки."
+        },
+        {
+          "question": "Качват ли се черновите ми на сървър?",
+          "answer": "Не. Цялата визуализация и експортът се извършват локално в браузъра."
+        },
+        {
+          "question": "Заместват ли анотациите трайната цензура?",
+          "answer": "Не. Пометките са само визуални; тайният текст се унищожава единствено чрез цензуриране на PDF."
+        }
+      ],
+      "conclusion": [
+        "Визуалните бележки пестят часове имейл кореспонденция и пазят черновите лични. Отворете [Анотиране на PDF](/annotate-pdf) или [Маркиране на PDF](/highlight-pdf)."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "el",
+      "slug": "scholiasmos-simioseis-pdf-online",
+      "title": "Σχολιασμός PDF online: Προσθέστε σημειώσεις, επισημάνσεις και βέλη",
+      "shortTitle": "Σχολιασμός PDF online",
+      "category": "Οδηγοί επεξεργασίας",
+      "tags": [
+        "Σχολιασμός PDF",
+        "Σημειώσεις PDF",
+        "Οπτικός έλεγχος",
+        "Τοπικά"
+      ],
+      "seoTitle": "Σχολιασμός PDF online δωρεάν — Σημειώσεις & βέλη",
+      "seoDescription": "Ελέγξτε συμβόλαια, εργασίες και μακέτες στον browser με ημιδιαφανή επισήμανση, αυτοκόλλητες σημειώσεις, βέλη, σχήματα και πένα χωρίς μεταφόρτωση.",
+      "keywords": [
+        "σχολιασμός pdf δωρεάν",
+        "προσθήκη σημειώσεων pdf",
+        "διόρθωση pdf στον browser",
+        "εργαλείο σχολιασμού pdf"
+      ],
+      "featuredImageAlt": "Οπτικός σχολιασμός εγγράφων PDF με επισήμανση, σημειώσεις, σχήματα και ελεύθερες γραμμές",
+      "visualGuideAlt": "Οπτικός οδηγός στούντιο σχολιασμού PDF με υπόμνημα χρωμάτων για σημειώσεις και επισημάνσεις",
+      "visualGuideCaption": "Συνδυάστε ημιδιαφανείς επισημάνσεις, σημειώσεις, σχήματα και πένα τοπικά στον browser.",
+      "excerpt": "Τέλος στα μακροσκελή email που περιγράφουν διορθώσεις. Σημειώστε προτάσεις και διαγράμματα απευθείας στο PDF.",
+      "intro": [
+        "Η διόρθωση μιας αναφοράς με email τύπου «άλλαξε την τρίτη γραμμή κάτω από το γράφημα στη σελίδα επτά» σπαταλά χρόνο και προκαλεί λάθη.",
+        "Με τον [Σχολιασμό PDF](/annotate-pdf) προσθέτετε επισημάνσεις, σημειώσεις, βέλη και ελεύθερο σχέδιο στη μνήμη του browser χωρίς εγγραφή και υδατογραφήματα."
+      ],
+      "sections": [
+        {
+          "heading": "Πότε να επιλέξετε Σχολιασμό, Επισήμανση ή Επεξεργασία PDF",
+          "paragraphs": [
+            "Η σωστή επιλογή κάνει κάθε γύρο ελέγχου πολύ πιο γρήγορο:"
+          ],
+          "bullets": [
+            "Σχολιασμός PDF: ιδανικός για έλεγχο προσχεδίων με συνδυασμό όλων των εργαλείων.",
+            "Επισήμανση PDF: κατάλληλη για μελέτη μόνο με καθαρές έγχρωμες ταινίες.",
+            "Επεξεργασία PDF online: για μόνιμη αλλαγή κειμένου, διόρθωση ή εικόνες.",
+            "Σχεδίαση σε PDF: φτιαγμένη για γρήγορα σκίτσα και σημειώσεις με γραφίδα."
+          ],
+          "subsections": [
+            {
+              "heading": "Απλός κώδικας χρωμάτων για ομάδες",
+              "paragraphs": [
+                "Τέσσερα χρώματα διώχνουν τη σύγχυση: κίτρινο για μικρές αλλαγές, πράσινο για εγκεκριμένα, ροζ για επείγοντα λάθη και μπλε για ερωτήσεις."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα για σχολιασμό PDF στον browser",
+          "paragraphs": [
+            "Δώστε καθαρό feedback από υπολογιστή ή tablet:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε τον [Σχολιασμό PDF](/annotate-pdf) και φορτώστε το προσχέδιο τοπικά.",
+            "Βήμα 2: Επισημάνετε βασικές φράσεις με ημιδιαφανείς ταινίες χρώματος.",
+            "Βήμα 3: Τοποθετήστε σύντομες σημειώσεις, βέλη ή πλαίσια δίπλα στις παραγράφους.",
+            "Βήμα 4: Προσθέστε γρήγορες διορθώσεις με πένα και κατεβάστε καθαρό αρχείο."
+          ]
+        },
+        {
+          "heading": "Καλές πρακτικές ελέγχου πριν από την αποστολή",
+          "paragraphs": [
+            "Βάζετε τις σημειώσεις στα λευκά περιθώρια ώστε να μην καλύπτονται αριθμοί ή πίνακες που πρέπει να ελεγχθούν. Όταν ελέγχουν πολλά άτομα το ίδιο έγγραφο, αρχικά και ημερομηνία στο όνομα αρχείου κρατούν καθαρή τη σειρά. Ανοίξτε το αποθηκευμένο PDF σε νέα καρτέλα πριν το στείλετε για να ελέγξετε την ανάγνωση στο κινητό· αν είναι βαρύ χρησιμοποιήστε [Συμπίεση PDF](/compress-pdf). Μην κρύβετε μυστικά με σκούρο μαρκαδόρο, καθώς η μόνιμη διαγραφή γίνεται μόνο με [Απόκρυψη/Διαγραφή PDF](/redact-pdf).",
+            "Πριν στείλετε το αναθεωρημένο αρχείο, περάστε γρήγορα όλες τις σελίδες για να βεβαιωθείτε ότι δεν έμειναν τυχαίες γραμμές ή σημειώσεις πάνω σε αριθμούς και τίτλους. Κρατάτε πάντα το καθαρό πρωτότυπο ξεχωριστά ώστε μετά την έγκριση να μοιραστείτε την τελική έκδοση χωρίς ίχνη ελέγχου. Σε κινητές συσκευές ελέγξτε επίσης ότι οι σύντομες σημειώσεις στα περιθώρια δεν κόβονται και διακρίνονται καθαρά στην ασπρόμαυρη εκτύπωση."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ποια εργαλεία περιλαμβάνει ο Σχολιασμός PDF;",
+          "answer": "Ημιδιαφανή επισήμανση, αυτοκόλλητες σημειώσεις, πένα, σχήματα και σύντομα κείμενα."
+        },
+        {
+          "question": "Ανεβαίνουν τα προσχέδιά μου σε διακομιστή;",
+          "answer": "Όχι. Η προβολή και η εξαγωγή εκτελούνται αποκλειστικά τοπικά στον browser."
+        },
+        {
+          "question": "Αντικαθιστά ο σχολιασμός τη μόνιμη απόκρυψη;",
+          "answer": "Όχι. Οι σημειώσεις είναι μόνο οπτικές· τα μυστικά σβήνονται μόνιμα μόνο με απόκρυψη PDF."
+        }
+      ],
+      "conclusion": [
+        "Οι οπτικές σημειώσεις γλιτώνουν ώρες ανταλλαγής email και κρατούν τα προσχέδια ιδιωτικά. Ανοίξτε τον [Σχολιασμό PDF](/annotate-pdf) ή την [Επισήμανση PDF](/highlight-pdf)."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "uk",
+      "slug": "anotaciyi-komentari-v-pdf-online",
+      "title": "Анотування PDF онлайн: коментарі, виділення, стрілки та нотатки",
+      "shortTitle": "Анотувати PDF онлайн",
+      "category": "Посібники з редагування",
+      "tags": [
+        "Анотації PDF",
+        "Коментарі PDF",
+        "Візуальна перевірка",
+        "Локально"
+      ],
+      "seoTitle": "Анотувати PDF онлайн безкоштовно — нотатки та стрілки",
+      "seoDescription": "Перевіряйте договори, роботи та макети приватно в браузері з напівпрозорим виділенням, стікерами, стрілками, фігурами та пером без вивантаження.",
+      "keywords": [
+        "анотувати pdf онлайн безкоштовно",
+        "додати коментарі pdf",
+        "рецензування pdf у браузері",
+        "позначки на pdf"
+      ],
+      "featuredImageAlt": "Візуальне анотування PDF-документів за допомогою виділення, нотаток, фігур і вільних ліній",
+      "visualGuideAlt": "Наочна схема студії анотування PDF із колірною легендою для виділень і коментарів",
+      "visualGuideCaption": "Поєднуйте виділення, стікери, фігури та перо в приватному вікні браузера.",
+      "excerpt": "Досить описувати правки в довгих листах. Ставте нотатки та стрілки прямо на потрібних рядках PDF.",
+      "intro": [
+        "Перевірка звіту листами на кшталт «змініть третій рядок під графіком на сьомій сторінці» марнує час команди й спричиняє плутанину.",
+        "У [Анотуванні PDF](/annotate-pdf) ви додаєте виділення, стікери, стрілки та ручні лінії безпосередньо в пам’яті браузера без реєстрації та водяних знаків."
+      ],
+      "sections": [
+        {
+          "heading": "Коли обрати Анотації, Виділення чи Редагування PDF",
+          "paragraphs": [
+            "Вдалий вибір інструмента помітно прискорює перевірку документів:"
+          ],
+          "bullets": [
+            "Анотувати PDF: найкраще для рецензування чужих чернеток усім набором позначок.",
+            "Виділити PDF: зручно під час навчання лише з кольоровими смугами.",
+            "Редагувати PDF онлайн: для сталої заміни тексту, коректора чи зображень.",
+            "Малювати в PDF: для швидких схем і нотаток стилусом."
+          ],
+          "subsections": [
+            {
+              "heading": "Проста колірна легенда для команди",
+              "paragraphs": [
+                "Чотири кольори знімають зайві запитання: жовтий — дрібні правки, зелений — погоджено, рожевий — термінові помилки, синій — уточнення до автора."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокове додавання коментарів у PDF",
+          "paragraphs": [
+            "Оформлюйте зрозумілі зауваження на комп’ютері або планшеті:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Анотувати PDF](/annotate-pdf) і завантажте чернетку локально.",
+            "Крок 2: Позначте важливі фрази напівпрозорими кольоровими смугами.",
+            "Крок 3: Додайте короткі стікери, стрілки або рамки поруч із пунктами.",
+            "Крок 4: Зробіть швидкі штрихи пером і скачайте файл без чужих позначок."
+          ]
+        },
+        {
+          "heading": "Практичні правила перевірки перед надсиланням",
+          "paragraphs": [
+            "Розміщуйте нотатки на білих полях збоку, щоб не перекривати цифри й таблиці, потрібні автору для звірки. Коли файл дивляться кілька рецензентів, додайте ініціали й дату до назви, аби не сплутати раунди правок. Перед відправленням відкрийте готовий PDF у новій вкладці й перевірте читабельність на смартфоні; за великого розміру стисніть копію у [Стиснути PDF](/compress-pdf). Ніколи не приховуйте секретні дані темним маркером — повне видалення виконується лише через [Цензуру PDF](/redact-pdf).",
+            "Перед надсиланням готового PDF швидко перегорніть усі сторінки, щоб переконатися у відсутності випадкових штрихів чи нотаток, які перекривають важливі суми й заголовки. Завжди зберігайте чистий початковий документ окремо, аби після погодження правок надіслати охайну фінальну версію без слідів рецензування. На екранах смартфонів додатково перевірте, що короткі примітки на полях не обрізаються, а обрані кольори зберігають чіткий контраст навіть під час чорно-білого друку в офісі.",
+            "За потреби додайте захист паролем перед зовнішнім надсиланням, щоб сторонні не відкрили конфіденційну чернетку чи комерційну пропозицію."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Які інструменти входять до Анотувати PDF?",
+          "answer": "Напівпрозоре виділення, стікери, перо, фігури та короткі текстові примітки."
+        },
+        {
+          "question": "Чи завантажуються чернетки на сервер?",
+          "answer": "Ні. Відображення та збереження проходять цілком локально в пам’яті браузера."
+        },
+        {
+          "question": "Чи замінюють позначки незворотну цензуру?",
+          "answer": "Ні. Це лише візуальні шари; секретні дані видаляє тільки цензурування PDF."
+        }
+      ],
+      "conclusion": [
+        "Наочні коментарі економлять години листування і зберігають приватність документів. Відкрийте [Анотувати PDF](/annotate-pdf) або [Виділити PDF](/highlight-pdf).",
+        "Перед надсиланням готового файла колегам перевірте, чи не перекривають примітки основний текст, і збережіть копію оригінального PDF, щоб у будь-який момент швидко порівняти всі внесені зауваження."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "ms",
+      "slug": "anotasi-komen-nota-pdf-online",
+      "title": "Anotasi PDF Online: Tambah Komen, Serlahan, Anak Panah dan Nota Semakan",
+      "shortTitle": "Anotasi PDF Online",
+      "category": "Panduan Suntingan",
+      "tags": [
+        "Anotasi PDF",
+        "Komen PDF",
+        "Semakan visual",
+        "Tempatan"
+      ],
+      "seoTitle": "Anotasi PDF Online Percuma — Nota & Anak Panah",
+      "seoDescription": "Semak kontrak, esei dan draf reka bentuk secara peribadi dalam pelayar dengan penyerlah lutsinar, nota lekat, anak panah, bentuk dan pen bebas tanpa muat naik.",
+      "keywords": [
+        "anotasi pdf online percuma",
+        "tambah komen dalam pdf",
+        "semakan pdf pelayar",
+        "nota atas pdf"
+      ],
+      "featuredImageAlt": "Anotasi visual dokumen PDF dengan jalur penyerlah, nota komen, bentuk dan garisan bebas",
+      "visualGuideAlt": "Panduan visual studio anotasi PDF dengan petunjuk warna bagi serlahan dan komen",
+      "visualGuideCaption": "Gabungkan penyerlah lutsinar, nota lekat, bentuk dan pen bebas dalam satu ruang peribadi.",
+      "excerpt": "Hentikan e-mel panjang yang menerangkan lokasi pembetulan. Tandakan ayat, carta dan klausa terus pada PDF.",
+      "intro": [
+        "Menyemak laporan melalui e-mel seperti «tukar baris ketiga di bawah carta halaman tujuh» membuang masa semua pihak dan mudah mengelirukan.",
+        "Dengan [Anotasi PDF](/annotate-pdf), anda menambah serlahan, nota lekat, anak panah dan garisan pen terus dalam memori pelayar tanpa pendaftaran atau tera air."
+      ],
+      "sections": [
+        {
+          "heading": "Memilih Anotasi PDF, Serlah PDF atau Sunting PDF",
+          "paragraphs": [
+            "Memilih ruang kerja tepat mempercepatkan setiap pusingan semakan dokumen:"
+          ],
+          "bullets": [
+            "Anotasi PDF: paling sesuai menyemak draf dengan gabungan serlahan, nota, bentuk dan pen.",
+            "Serlah PDF: ringkas untuk membaca nota kuliah dengan jalur warna sahaja.",
+            "Sunting PDF Online: tepat bagi penggantian teks kekal, pemadam putih atau imej.",
+            "Lukis pada PDF: direka untuk lakaran pantas menggunakan stylus atau sentuhan."
+          ],
+          "subsections": [
+            {
+              "heading": "Petunjuk Warna Mudah untuk Pasukan",
+              "paragraphs": [
+                "Empat warna mengelakkan tekaan: kuning untuk suntingan kecil, hijau untuk bahagian lulus, merah jambu untuk ralat segera dan biru untuk soalan terbuka."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Memberi Komen dan Nota dalam PDF",
+          "paragraphs": [
+            "Bina maklum balas yang jelas pada komputer atau tablet:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Anotasi PDF](/annotate-pdf) dan muatkan draf PDF tempatan.",
+            "Langkah 2: Tandakan frasa penting menggunakan jalur penyerlah separa lutsinar.",
+            "Langkah 3: Tambah nota ringkas, anak panah atau kotak di sisi klausa berkenaan.",
+            "Langkah 4: Lukis pembetulan ringan lalu muat turun tanpa cap platform."
+          ]
+        },
+        {
+          "heading": "Amalan Semakan Kemas dan Semakan Akhir",
+          "paragraphs": [
+            "Letakkan nota lekat pada jidar putih tepi supaya angka dan jadual yang perlu dibandingkan tidak tertutup. Apabila beberapa penyemak menilai fail sama, tambah huruf awal dan tarikh pada nama fail bagi mengekalkan rekod tersusun. Sebelum menghantar, buka semula PDF yang disimpan pada tab baharu untuk memastikan keterbacaan di telefon; jika saiz terlalu besar kecilkan melalui [Mampat PDF](/compress-pdf). Jangan sesekali menutup data rahsia dengan pen gelap — pemadaman kekal wajib menggunakan [Redaksi PDF](/redact-pdf).",
+            "Sebelum menghantar PDF yang telah disemak, imbas semua halaman secara ringkas untuk memastikan tiada garisan ujian tersesat atau nota yang menutup angka penting. Simpan sentiasa salinan asal tanpa anotasi di folder berasingan supaya versi akhir yang bersih mudah diedarkan selepas semakan diluluskan. Pada skrin telefon pintar, pastikan juga nota ringkas di jidar tepi tidak terpotong serta kekal jelas apabila dicetak dalam mod hitam putih."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah alat dalam Anotasi PDF?",
+          "answer": "Penyerlah lutsinar, nota komen lekat, pen bebas, bentuk dan nota teks ringkas."
+        },
+        {
+          "question": "Adakah draf saya dimuat naik ke pelayan?",
+          "answer": "Tidak. Semua paparan dan eksport berlangsung sepenuhnya dalam memori pelayar tempatan."
+        },
+        {
+          "question": "Adakah anotasi menggantikan redaksi kekal?",
+          "answer": "Tidak. Tanda hanya bersifat visual; guna Redaksi PDF untuk memusnahkan teks sulit."
+        }
+      ],
+      "conclusion": [
+        "Nota visual menjimatkan berjam-jam e-mel berulang dan menjaga privasi draf anda. Buka [Anotasi PDF](/annotate-pdf) atau [Serlah PDF](/highlight-pdf) sekarang."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "cs",
+      "slug": "anotace-komentare-v-pdf-online",
+      "title": "Anotace v PDF online: Přidejte komentáře, zvýraznění, šipky a poznámky",
+      "shortTitle": "Anotace v PDF",
+      "category": "Průvodce úpravami",
+      "tags": [
+        "Anotace PDF",
+        "Komentáře PDF",
+        "Vizuální korektura",
+        "Lokálně"
+      ],
+      "seoTitle": "Anotace a komentáře v PDF zdarma online",
+      "seoDescription": "Kontrolujte smlouvy, práce a návrhy soukromě v prohlížeči pomocí zvýrazňovače, lístečků s poznámkou, šipek, tvarů a pera bez nahrávání souborů.",
+      "keywords": [
+        "anotace pdf zdarma",
+        "přidat komentáře do pdf",
+        "korektura pdf v prohlížeči",
+        "poznámky na pdf"
+      ],
+      "featuredImageAlt": "Vizuální anotace PDF dokumentů pomocí zvýrazňovače, komentářů, tvarů a volného pera",
+      "visualGuideAlt": "Vizuální průvodce studiem anotací PDF s barevnou legendou pro zvýraznění a poznámky",
+      "visualGuideCaption": "Kombinujte průhledná zvýraznění, poznámky, tvary a pero v soukromém okně prohlížeče.",
+      "excerpt": "Konec dlouhých e-mailů popisujících, co změnit. Označujte věty, grafy i odstavce přímo na stránce PDF.",
+      "intro": [
+        "Revize zprávy e-maily typu «uprav třetí řádek pod grafem na sedmé straně» zdržuje všechny a snadno vede k omylům.",
+        "S nástrojem [Anotace v PDF](/annotate-pdf) přidáte zvýraznění, poznámky, šipky i ruční tahy přímo v paměti prohlížeče bez účtu a vodoznaků."
+      ],
+      "sections": [
+        {
+          "heading": "Kdy zvolit Anotace, Zvýraznění nebo Úpravy PDF",
+          "paragraphs": [
+            "Správné prostředí výrazně zrychlí každé kolo připomínkování:"
+          ],
+          "bullets": [
+            "Anotace v PDF: ideální pro kontrolu cizích návrhů se všemi značkami dohromady.",
+            "Zvýraznit PDF: skvělé pro studium pouze s čistými barevnými pásy.",
+            "Upravit PDF online: vhodné pro trvalé změny textu, bělení či obrázky.",
+            "Kreslit do PDF: navrženo pro rychlé náčrtky a poznámky stylusem."
+          ],
+          "subsections": [
+            {
+              "heading": "Jednoduchá barevná legenda pro týmy",
+              "paragraphs": [
+                "Čtyři barvy šetří dotazy: žlutá pro drobné úpravy, zelená pro schválené části, růžová pro naléhavé chyby a modrá pro otázky autorovi."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak přidat komentáře do PDF krok za krokem",
+          "paragraphs": [
+            "Vytvořte přehlednou zpětnou vazbu na počítači nebo tabletu:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Anotace v PDF](/annotate-pdf) a načtěte lokální návrh PDF.",
+            "Krok 2: Označte důležitá místa poloprůhledným zvýrazňovačem.",
+            "Krok 3: Přidejte krátké poznámky, šipky nebo rámečky vedle dotčených pasáží.",
+            "Krok 4: Doplňte tahy perem a stáhněte soubor bez cizích log."
+          ]
+        },
+        {
+          "heading": "Přehledná kontrola a ověření před odesláním",
+          "paragraphs": [
+            "Umisťujte komentáře do bílých okrajů, abyste nezakryli čísla nebo tabulky nutné k porovnání. Kontroluje-li návrh více kolegů, přidání iniciál a data do názvu souboru udrží jednotlivá kola oddělená. Před odesláním otevřete stažené PDF na nové kartě pro kontrolu mobilní čitelnosti; je-li soubor velký, použijte [Komprimovat PDF](/compress-pdf). Nikdy nezakrývejte citlivé údaje tmavým perem — trvalé odstranění provádí pouze [Začernit PDF](/redact-pdf).",
+            "Před odesláním rychle projděte všechny stránky, abyste ověřili, že nikde nezůstaly náhodné tahy perem ani poznámky zakrývající důležité částky či nadpisy. Čistý původní dokument vždy ukládejte zvlášť, aby bylo možné po schválení oprav rozeslat úhlednou finální verzi bez stop po korektuře. Na menších displejích telefonů navíc zkontrolujte, že se krátké komentáře na okrajích neořezávají a při černobílém tisku si zachovávají dostatečný kontrast.",
+            "U citlivých návrhů můžete před odesláním mimo tým přidat také ochranu heslem pro vyšší bezpečnost."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jaké nástroje nabízí Anotace v PDF?",
+          "answer": "Zvýrazňovač, nalepovací komentáře, volné pero, tvary a krátké textové poznámky."
+        },
+        {
+          "question": "Nahrávají se mé návrhy na server?",
+          "answer": "Ne. Zobrazení i export probíhají zcela lokálně v paměti prohlížeče."
+        },
+        {
+          "question": "Nahrazují anotace trvalé začernění?",
+          "answer": "Ne. Značky jsou jen vizuální; citlivá data maže až nástroj pro začernění PDF."
+        }
+      ],
+      "conclusion": [
+        "Přehledné vizuální poznámky šetří hodiny e-mailů a chrání soukromí návrhů. Otevřete [Anotace v PDF](/annotate-pdf) nebo [Zvýraznit PDF](/highlight-pdf).",
+        "Před odesláním opraveného dokumentu kolegům ještě zkontrolujte čitelnost všech poznámek na menším displeji a uchovejte si původní PDF pro rychlé pozdější porovnání připomínek."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-33",
+      "sourceSlug": "annotate-pdf-comments-markups-guide",
+      "locale": "ur",
+      "slug": "pdf-par-comments-notes-kaise-likhen",
+      "title": "PDF پر کمنٹس اور نوٹس لکھیں: ہائی لائٹ، تیر اور ریویو مارک اپ",
+      "shortTitle": "PDF اینوٹیشن گائیڈ",
+      "category": "ایڈیٹنگ گائیڈز",
+      "tags": [
+        "PDF کمنٹس",
+        "PDF نوٹس",
+        "ویژول ریویو",
+        "لوکل ایڈیٹنگ"
+      ],
+      "seoTitle": "PDF پر مفت کمنٹس اور نوٹس لکھیں — تیر اور ہائی لائٹ",
+      "seoDescription": "اپنے براؤزر میں بغیر اپ لوڈ کیے ہلکے ہائی لائٹر، اسٹکی نوٹس، تیر، شکلوں اور پین کے ساتھ معاہدوں اور ڈرافٹس کا جائزہ لیں۔",
+      "keywords": [
+        "pdf par comments kaise likhen",
+        "annotate pdf online urdu",
+        "pdf review notes free",
+        "pdf mein nishan lagane ka tarika"
+      ],
+      "featuredImageAlt": "ہائی لائٹر، اسٹکی کمنٹس، شکلوں اور فری ہینڈ پین کے ساتھ PDF پر بصری ریویو کا منظر",
+      "visualGuideAlt": "ہائی لائٹ اور نوٹس کے رنگ کوڈ دکھانے والی PDF اینوٹیشن اسٹوڈیو گائیڈ",
+      "visualGuideCaption": "براؤزر کی نجی جگہ میں ہائی لائٹ، نوٹس، شکلیں اور پین ایک ساتھ استعمال کریں۔",
+      "excerpt": "لمبی ای میل میں تبدیلی کی جگہ بتانا چھوڑیں۔ براؤزر میں ہی سیدھا PDF لائنوں اور گراف پر نوٹ لگائیں۔",
+      "intro": [
+        "ای میل میں یہ لکھنا کہ «صفحہ سات کے چارٹ کے نیچے تیسری لائن بدلیں» وقت ضائع کرتا ہے اور غلطی بڑھاتا ہے۔ (PDF mein comment aur notes likhne ka asaan tarika.)",
+        "[PDF اینوٹیشن](/annotate-pdf) میں آپ بغیر لاگ ان یا واٹر مارک براؤزر میموری میں ہی ہائی لائٹ، نوٹس، تیر اور پین نشان لگاتے ہیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "اینوٹیشن، ہائی لائٹ یا ایڈٹ PDF کب منتخب کریں؟",
+          "paragraphs": [
+            "درست ٹول انتخاب کرنے سے ہر ریویو تیز اور صاف رہتا ہے:"
+          ],
+          "bullets": [
+            "Annotate PDF: دوسروں کے ڈرافٹ پر ہائی لائٹ، نوٹس، شکلیں اور پین اکٹھا لگانے کے لیے۔",
+            "Highlight PDF: کتاب یا مقالہ پڑھتے وقت صرف رنگین پٹیوں کے لیے۔",
+            "Edit PDF Online: مستقل متن، وائٹ آؤٹ یا تصاویر رکھنے کے لیے۔",
+            "Draw on PDF: اسٹائلس یا ہاتھ سے تیز خاکے بنانے کے لیے۔"
+          ],
+          "subsections": [
+            {
+              "heading": "ٹیم ریویو کے لیے سادہ کلر کوڈ",
+              "paragraphs": [
+                "چار رنگ الجھن ختم کرتے ہیں: پیلا معمولی ترمیم، سبز منظور شدہ حصہ، گلابی فوری غلطی اور نیلا وضاحتی سوال کے لیے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "براؤزر میں PDF پر کمنٹس لگانے کا طریقہ",
+          "paragraphs": [
+            "کمپیوٹر یا ٹیبلٹ پر واضح فیڈبیک تیار کریں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [PDF اینوٹیشن](/annotate-pdf) کھولیں اور لوکل ڈرافٹ لوڈ کریں۔",
+            "مرحلہ 2: اہم جملوں کو شفاف ہائی لائٹ سے نشان زد کریں۔",
+            "مرحلہ 3: متعلقہ شق کے برابر مختصر نوٹ، تیر یا باکس لگائیں۔",
+            "مرحلہ 4: پین سے چھوٹے اشارے شامل کر کے بغیر اضافی نشان ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "صاف ریویو اور بھیجنے سے پہلے آخری چیک",
+          "paragraphs": [
+            "نوٹس ہمیشہ سفید کناروں میں لگائیں تاکہ نمبر اور جدول چھپ نہ جائیں۔ اگر کئی افراد ریویو کریں تو فائل نام میں نام کے ابتدائی حروف اور تاریخ رکھیں۔ ڈاؤن لوڈ کے بعد نئے ٹیب میں موبائل پر پڑھنے کی صفائی چیک کریں اور بھاری فائل [Compress PDF](/compress-pdf) سے ہلکی کریں۔ خفیہ نمبر چھپانے کے لیے گہرے مارکر ہرگز نہ لگائیں بلکہ مستقل خاتمے کے لیے [Redact PDF](/redact-pdf) استعمال کریں۔",
+            "بھیجنے سے پہلے تمام صفحات پر ایک نظر ڈالیں تاکہ کوئی غیر ضروری نشان باقی نہ رہے اور اصل صاف فائل ہمیشہ الگ محفوظ رکھیں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Annotate PDF میں کون سے ٹولز ملتے ہیں؟",
+          "answer": "شفاف ہائی لائٹر، اسٹکی نوٹس، پین، شکلیں اور مختصر ٹیکسٹ نوٹس شامل ہیں۔"
+        },
+        {
+          "question": "کیا میرا ڈرافٹ سرور پر اپ لوڈ ہوتا ہے؟",
+          "answer": "نہیں، تمام ڈسپلے اور سیونگ مکمل طور پر براؤزر میموری میں ہوتی ہے۔"
+        },
+        {
+          "question": "کیا نوٹس مستقل ریڈکشن کا متبادل ہیں؟",
+          "answer": "نہیں، نوٹس صرف ظاہری تہہ ہیں جبکہ مستقل حذف صرف Redact PDF کرتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "بصری کمنٹس ای میل کا وقت بچاتے ہیں اور ڈرافٹ نجی رکھتے ہیں۔ ابھی [PDF اینوٹیشن](/annotate-pdf) یا [Highlight PDF](/highlight-pdf) کھولیں۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}

@@ -1,0 +1,2284 @@
+{
+  "sourceId": "art-39",
+  "sourceSlug": "chat-with-pdf-page-citations-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "es",
+      "slug": "chatear-con-pdf-citas-de-pagina",
+      "title": "Chatear con PDF: Haz preguntas y obtén respuestas con citas de página",
+      "shortTitle": "Chatear con PDF",
+      "category": "Guías de IA y OCR",
+      "tags": [
+        "Chatear con PDF",
+        "Preguntas PDF",
+        "Citas de página",
+        "Búsqueda local"
+      ],
+      "seoTitle": "Chatear con PDF gratis — Respuestas con citas de página",
+      "seoDescription": "Indexa páginas PDF localmente en tu navegador para hacer preguntas y recibir respuestas verificables con citas de página, más IA en la nube opcional con permiso.",
+      "keywords": [
+        "chatear con pdf online gratis",
+        "hacer preguntas a un pdf",
+        "preguntas y respuestas pdf citas",
+        "hablar con pdf privado"
+      ],
+      "featuredImageAlt": "Realizando preguntas en lenguaje natural sobre un PDF de varias páginas con respuestas citadas",
+      "visualGuideAlt": "Diagrama de recuperación local BM25 en Chatear con PDF con citas exactas de página",
+      "visualGuideCaption": "La indexación local por página responde preguntas con citas verificables e informa honestamente si falta el dato.",
+      "excerpt": "¿Buscas una cláusula concreta en un manual de 90 páginas? Pregunta con tus propias palabras y salta directo a la página exacta.",
+      "intro": [
+        "Ctrl+F funciona cuando conoces la palabra exacta impresa en el PDF, pero falla si el contrato dice «plazo de preaviso» y tú buscas «cancelar». Leer ochenta páginas línea por línea consume tiempo.",
+        "Con [Chatear con PDF](/chat-with-pdf) indexas cada página localmente en tu navegador para obtener respuestas con citas exactas, activando síntesis IA en la nube únicamente si tú lo autorizas."
+      ],
+      "sections": [
+        {
+          "heading": "Cómo funciona el indexado local y por qué importan las citas",
+          "paragraphs": [
+            "Al cargar un archivo, el navegador extrae el texto por página y divide los documentos largos en fragmentos con número de página. Al preguntar, la búsqueda local BM25 localiza los pasajes más relevantes directamente en tu archivo."
+          ],
+          "bullets": [
+            "Indexa PDF largos localmente en la memoria RAM del navegador.",
+            "Incluye el número exacto de página para verificar cada respuesta.",
+            "Informa con honestidad cuando el documento no contiene la información pedida.",
+            "Exige consentimiento explícito antes de enviar texto a una IA en la nube."
+          ],
+          "subsections": [
+            {
+              "heading": "Cómo redactar mejores preguntas",
+              "paragraphs": [
+                "Las preguntas concretas devuelven citas más limpias: en lugar de pedir «dime todo sobre el contrato», pregunta «¿cuál es el plazo para cancelar la renovación?» o «¿qué gastos quedan excluidos?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pasos para hacer preguntas sobre cualquier PDF",
+          "paragraphs": [
+            "Encuentra respuestas verificables dentro de manuales, contratos y libros de texto:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Chatear con PDF](/chat-with-pdf) y carga tu archivo localmente.",
+            "Paso 2: Espera un instante mientras se indexan las páginas con referencias.",
+            "Paso 3: Escribe preguntas claras y concretas sobre cláusulas, fechas o requisitos.",
+            "Paso 4: Revisa el extracto junto a su página citada y usa IA en la nube solo si lo autorizas."
+          ]
+        },
+        {
+          "heading": "Casos prácticos, OCR previo y verificación",
+          "paragraphs": [
+            "Técnicos de soporte encuentran códigos de error en manuales de cien páginas al instante, y estudiantes repasan fechas o definiciones antes de un examen sin inventos externos. Si un PDF escaneado no devuelve texto indexado, pásalo primero por [OCR PDF](/ocr-pdf) o compruébalo en [Análisis de documentos PDF](/pdf-document-analysis).",
+            "Para una visión general antes de preguntar al detalle, empieza con [Resumidor PDF con IA](/ai-pdf-summarizer) y guarda esquemas de repaso mediante [PDF a Notas](/pdf-to-notes). Recuerda comprobar siempre fechas y cifras legales directamente en la página citada."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Muestra en qué página aparece cada respuesta?",
+          "answer": "Sí. El índice etiqueta cada fragmento con su página exacta para que puedas contrastar el texto original."
+        },
+        {
+          "question": "¿Se sube mi PDF automáticamente a una IA externa?",
+          "answer": "No. El análisis y la búsqueda BM25 son locales; la nube solo se usa si tú lo autorizas expresamente."
+        },
+        {
+          "question": "¿Qué ocurre si el dato no está en el PDF?",
+          "answer": "El sistema evita inventar respuestas y te avisa claramente cuando no encuentra evidencia en el documento."
+        }
+      ],
+      "conclusion": [
+        "Las respuestas con citas convierten la búsqueda manual en una consulta rápida y verificable. Abre [Chatear con PDF](/chat-with-pdf) para explorar tu próximo documento en privado."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "fr",
+      "slug": "discuter-avec-pdf-citations-page",
+      "title": "Discuter avec un PDF : Posez des questions avec citations de page",
+      "shortTitle": "Discuter avec PDF",
+      "category": "Guides IA et OCR",
+      "tags": [
+        "Discuter avec PDF",
+        "Questions PDF",
+        "Citations page",
+        "Recherche locale"
+      ],
+      "seoTitle": "Discuter avec un PDF gratuit — Réponses citées",
+      "seoDescription": "Indexez vos pages PDF localement dans le navigateur pour poser des questions avec citations exactes, plus IA cloud optionnelle sur accord explicite.",
+      "keywords": [
+        "discuter avec pdf gratuit",
+        "poser des questions à un pdf",
+        "q&r pdf avec citations",
+        "parler à un pdf privé"
+      ],
+      "featuredImageAlt": "Questions en langage naturel posées à un PDF multi-pages avec réponses citées par page",
+      "visualGuideAlt": "Diagramme de recherche locale BM25 avec citations exactes des pages PDF",
+      "visualGuideCaption": "L’indexation locale par page répond avec preuves vérifiables et signale honnêtement toute information absente.",
+      "excerpt": "Vous cherchez une clause précise dans un manuel de 90 pages ? Interrogez le fichier avec vos mots et accédez à la page exacte.",
+      "intro": [
+        "Ctrl+F suffit quand vous connaissez le mot exact, mais échoue si le contrat dit « préavis » alors que vous tapez « résilier ». Parcourir quatre-vingts pages à l’œil fait perdre beaucoup de temps.",
+        "Avec [Discuter avec un PDF](/chat-with-pdf), chaque page est indexée dans votre navigateur pour des réponses citées, l’IA cloud n’étant activée qu’avec votre accord."
+      ],
+      "sections": [
+        {
+          "heading": "Comment marche l’indexation locale et pourquoi citer les pages",
+          "paragraphs": [
+            "Le navigateur extrait le texte par page et découpe les longs fichiers en segments reliés au numéro de page exact. Le classement local BM25 repère aussitôt les passages pertinents."
+          ],
+          "bullets": [
+            "Indexe les longs PDF localement dans la mémoire RAM du navigateur.",
+            "Affiche les numéros de page exacts pour vérifier chaque réponse.",
+            "Signale honnêtement lorsqu’aucune preuve ne figure dans le document.",
+            "Exige un accord explicite avant tout envoi vers une IA cloud."
+          ],
+          "subsections": [
+            {
+              "heading": "Formuler de meilleures questions",
+              "paragraphs": [
+                "Les questions ciblées produisent les meilleurs extraits : au lieu de « résume tout », demandez « quel est le délai de résiliation ? » ou « quels frais sont exclus ? »."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour interroger n’importe quel PDF",
+          "paragraphs": [
+            "Trouvez des réponses vérifiables dans vos manuels, contrats et cours :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Discuter avec un PDF](/chat-with-pdf) et chargez votre fichier local.",
+            "Étape 2 : Patientez un instant pendant l’indexation par page.",
+            "Étape 3 : Saisissez des questions précises sur une clause, date ou règle.",
+            "Étape 4 : Lisez la réponse avec sa page citée ; n’activez le cloud que si vous y consentez."
+          ]
+        },
+        {
+          "heading": "Cas d’usage, OCR préalable et vérification",
+          "paragraphs": [
+            "Les techniciens trouvent un code d’erreur en secondes dans des notices épaisses, et les étudiants vérifient dates et définitions sans inventer de faits extérieurs. Si un fichier scanné renvoie zéro texte, passez-le dans [OCR PDF](/ocr-pdf) ou contrôlez-le via [Analyse de document PDF](/pdf-document-analysis).",
+            "Pour une vue d’ensemble préalable utilisez [Résumeur PDF IA](/ai-pdf-summarizer), et pour vos fiches d’étude choisissez [PDF vers Notes](/pdf-to-notes). Vérifiez toujours chiffres et obligations directement sur la page citée."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Les numéros de page sont-ils indiqués ?",
+          "answer": "Oui. Chaque extrait est rattaché à sa page exacte pour un contrôle immédiat."
+        },
+        {
+          "question": "Mon PDF part-il automatiquement vers un LLM externe ?",
+          "answer": "Non. Lecture et recherche BM25 restent locales ; le cloud demande une approbation explicite."
+        },
+        {
+          "question": "Que se passe-t-il si la réponse n’est pas dans le fichier ?",
+          "answer": "La recherche évite d’inventer et indique clairement l’absence de passage correspondant."
+        }
+      ],
+      "conclusion": [
+        "Les réponses citées remplacent le défilement manuel par une recherche fiable et privée. Ouvrez [Discuter avec un PDF](/chat-with-pdf) dès maintenant."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "de": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "de",
+      "slug": "mit-pdf-chatten-seitenzitate",
+      "title": "Mit PDF chatten: Fragen stellen und Antworten mit Seitenzitaten erhalten",
+      "shortTitle": "Mit PDF chatten",
+      "category": "KI- & OCR-Ratgeber",
+      "tags": [
+        "Mit PDF chatten",
+        "PDF Q&A",
+        "Seitenzitate",
+        "Lokale Suche"
+      ],
+      "seoTitle": "Mit PDF chatten gratis — Antworten mit Seitenzitat",
+      "seoDescription": "Indiziere PDF-Seiten lokal im Browser für sofortige Fragen mit exakten Seitenzitaten sowie optionaler Cloud-KI nur nach ausdrücklicher Zustimmung.",
+      "keywords": [
+        "mit pdf chatten kostenlos",
+        "fragen an pdf stellen",
+        "pdf q&a mit seitenzahlen",
+        "privat mit pdf sprechen"
+      ],
+      "featuredImageAlt": "Natürliche Fragen an ein mehrseitiges PDF stellen und Antworten mit Seitenzitaten erhalten",
+      "visualGuideAlt": "Diagramm zur lokalen BM25-Suche in Mit PDF chatten mit exakten Seitennachweisen",
+      "visualGuideCaption": "Lokale Seitenindexierung liefert nachprüfbare Zitate und meldet ehrlich fehlende Informationen.",
+      "excerpt": "Eine bestimmte Klausel in einem 90-seitigen Handbuch finden? Stelle einfach Fragen in Alltagssprache und springe direkt zur zitierten Seite.",
+      "intro": [
+        "Strg+F hilft nur bei exakten Begriffen, versagt aber, wenn im Vertrag „Kündigungsfrist“ steht und du nach „beenden“ suchst. Achtzig Seiten einzeln durchzugehen kostet unnötig Fokus.",
+        "Mit [Mit PDF chatten](/chat-with-pdf) wird jede Seite lokal in deinem Browser indexiert, sodass du präzise Seitenzitate bekommst — Cloud-KI läuft nur auf ausdrücklichen Wunsch."
+      ],
+      "sections": [
+        {
+          "heading": "So funktioniert lokale Indexierung mit Seitenzitaten",
+          "paragraphs": [
+            "Beim Laden liest der Browser Text seitenweise aus und teilt lange Dokumente in Chunks mit Seitenzahl. Lokales BM25-Ranking findet die treffendsten Textstellen unmittelbar in deiner Datei."
+          ],
+          "bullets": [
+            "Indexiert lange PDFs lokal im Arbeitsspeicher des Browsers.",
+            "Zeigt exakte Seitenzahlen für schnelles Nachprüfen jeder Aussage.",
+            "Meldet ehrlich, wenn das Dokument die gewünschte Angabe nicht enthält.",
+            "Verlangt ausdrückliche Zustimmung vor jedem Cloud-KI-Transfer."
+          ],
+          "subsections": [
+            {
+              "heading": "Präzisere Fragen liefern bessere Zitate",
+              "paragraphs": [
+                "Konkrete Einzelfragen wirken deutlich besser: statt „erkläre alles im Vertrag“ frage gezielt „welche Kündigungsfrist gilt vor Verlängerung?“ oder „welche Kosten sind ausgeschlossen?“."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: Fragen an ein PDF stellen",
+          "paragraphs": [
+            "Finde verlässliche Antworten in Handbüchern, Verträgen und Skripten:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [Mit PDF chatten](/chat-with-pdf) und lade deine Datei lokal.",
+            "Schritt 2: Warte kurz, bis alle Seiten mit Referenznummern indexiert sind.",
+            "Schritt 3: Tippe klare, fokussierte Fragen zu Klauseln, Fristen oder Regeln ein.",
+            "Schritt 4: Lies die Antwort samt Seitenzitat — Cloud-Synthese nutzt du nur bei Zustimmung."
+          ]
+        },
+        {
+          "heading": "Praxisbeispiele, OCR vorab und Prüfung",
+          "paragraphs": [
+            "Servicetechniker schlagen Fehlercodes in dicken Gerätehandbüchern in Sekunden nach, und Studierende prüfen Fakten ohne fremde Halluzinationen. Meldet ein Scan keinen Text, nutze zuvor [OCR PDF](/ocr-pdf) oder prüfe es mit [PDF-Dokumentanalyse](/pdf-document-analysis).",
+            "Für den groben Überblick vor Detailfragen hilft [KI-PDF-Zusammenfasser](/ai-pdf-summarizer); Lernkarten erstellst du mit [PDF zu Notizen](/pdf-to-notes). Kontrolliere wichtige Zahlen stets direkt auf der zitierten Seite."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Zeigt das Tool die genaue Seite jeder Antwort an?",
+          "answer": "Ja. Alle Textabschnitte tragen ihre exakte Seitenzahl zur direkten Gegenkontrolle."
+        },
+        {
+          "question": "Wird mein PDF automatisch an eine Cloud-KI gesendet?",
+          "answer": "Nein. Parsing und BM25-Suche bleiben lokal; Cloud-Synthese erfordert deine Zustimmung."
+        },
+        {
+          "question": "Was passiert, wenn die Antwort fehlt?",
+          "answer": "Die Suche erfindet nichts, sondern teilt ehrlich mit, dass kein Beleg gefunden wurde."
+        }
+      ],
+      "conclusion": [
+        "Antworten mit Seitenzitaten machen langes Scrollen überflüssig und wahren deine Privatsphäre. Öffne [Mit PDF chatten](/chat-with-pdf) für dein nächstes Dokument.",
+        "Nutzen Sie für präzise Antworten möglichst konkrete Suchbegriffe aus dem jeweiligen Fachgebiet und lassen Sie sich bei längeren Verträgen zuerst die passenden Abschnittsnummern auflisten. So können Sie jede zitierte Passage unmittelbar auf der genannten PDF-Seite gegenprüfen, bevor Sie Entscheidungen auf Basis des Dokuments treffen oder Zitate in eigene Berichte übernehmen. Auch bei mehrspaltigen Studien hilft die lokale Suche dabei, Quellen sauber getrennt von Annahmen zu dokumentieren."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "it",
+      "slug": "chattare-con-pdf-citazioni-pagina",
+      "title": "Chattare con PDF: Fai domande e ottieni risposte con citazione di pagina",
+      "shortTitle": "Chatta con PDF",
+      "category": "Guide IA e OCR",
+      "tags": [
+        "Chatta con PDF",
+        "Domande PDF",
+        "Citazioni pagina",
+        "Ricerca locale"
+      ],
+      "seoTitle": "Chattare con PDF gratis — Risposte con pagina citata",
+      "seoDescription": "Indicizza le pagine PDF localmente nel browser per fare domande e ottenere risposte verificabili con numero di pagina, più IA cloud solo su consenso.",
+      "keywords": [
+        "chattare con pdf gratis",
+        "fare domande a un pdf",
+        "q&a pdf con citazioni",
+        "parlare con pdf privato"
+      ],
+      "featuredImageAlt": "Domande in linguaggio naturale a un PDF multipagina con risposte accompagnate da citazione di pagina",
+      "visualGuideAlt": "Diagramma del recupero locale BM25 con citazioni esatte delle pagine nel PDF",
+      "visualGuideCaption": "L’indicizzazione locale per pagina risponde con fonti verificabili e segnala quando il dato manca.",
+      "excerpt": "Cerchi una clausola precisa in un manuale di 90 pagine? Fai domande normali e salta direttamente alla pagina citata.",
+      "intro": [
+        "Ctrl+F funziona solo se conosci la parola esatta, ma fallisce se il contratto usa «preavviso» mentre cerchi «disdetta». Scorrere ottanta pagine a mano costa tempo prezioso.",
+        "Con [Chatta con PDF](/chat-with-pdf) ogni pagina viene indicizzata nel browser per citazioni immediate; la sintesi cloud si attiva solo se acconsenti."
+      ],
+      "sections": [
+        {
+          "heading": "Come funziona l’indicizzazione locale con citazioni",
+          "paragraphs": [
+            "Durante l’apertura il browser estrae il testo pagina per pagina e divide i documenti lunghi in blocchi con numero di pagina. Il ranking locale BM25 individua subito i brani più pertinenti."
+          ],
+          "bullets": [
+            "Indicizza PDF estesi localmente nella RAM del browser.",
+            "Riporta i numeri di pagina esatti per controllare ogni risposta.",
+            "Segnala onestamente se il documento non contiene l’informazione.",
+            "Richiede consenso esplicito prima di inviare testo all’IA cloud."
+          ],
+          "subsections": [
+            {
+              "heading": "Scrivere domande più efficaci",
+              "paragraphs": [
+                "Quesiti precisi restituiscono estratti migliori: invece di «dimmi tutto sul contratto», chiedi «qual è il preavviso di recesso?» oppure «quali spese sono escluse?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passaggi per fare domande a qualsiasi PDF",
+          "paragraphs": [
+            "Trova risposte verificabili dentro manuali, contratti e dispense:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Chatta con PDF](/chat-with-pdf) e carica il file localmente.",
+            "Passo 2: Attendi un momento l’indicizzazione per pagina.",
+            "Passo 3: Scrivi domande mirate su clausole, scadenze o requisiti.",
+            "Passo 4: Leggi la risposta con pagina citata; usa il cloud solo se lo autorizzi."
+          ]
+        },
+        {
+          "heading": "Casi d’uso, OCR preliminare e verifica",
+          "paragraphs": [
+            "I tecnici trovano codici di errore in manuali lunghi in pochi secondi e gli studenti verificano date e definizioni senza informazioni inventate. Se un PDF scansionato non contiene testo, passalo prima in [OCR PDF](/ocr-pdf) o controllalo in [Analisi documenti PDF](/pdf-document-analysis).",
+            "Per uno sguardo d’insieme iniziale parti da [Riassuntore PDF IA](/ai-pdf-summarizer), e per schemi di studio usa [PDF in Note](/pdf-to-notes). Verifica sempre numeri e clausole sulla pagina originale."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mostra la pagina esatta di ogni risposta?",
+          "answer": "Sì. Ogni estratto include il numero di pagina così puoi verificarlo subito nell’originale."
+        },
+        {
+          "question": "Il mio PDF viene caricato automaticamente nel cloud?",
+          "answer": "No. Parsing e ricerca BM25 sono locali; il cloud richiede approvazione esplicita."
+        },
+        {
+          "question": "Cosa succede se la risposta non è nel PDF?",
+          "answer": "Il sistema evita di inventare dati e indica chiaramente che non ci sono riscontri nel file."
+        }
+      ],
+      "conclusion": [
+        "Le risposte citate eliminano lo scorrimento manuale mantenendo riservati i documenti. Apri [Chatta con PDF](/chat-with-pdf) per il prossimo file.",
+        "Quando interroghi manuali o contratti lunghi, formula domande brevi con i termini esatti presenti nel testo e verifica sempre la pagina citata nel documento originale prima di condividere una risposta con colleghi o clienti."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "pt",
+      "slug": "conversar-com-pdf-citacoes-pagina",
+      "title": "Conversar com PDF: Faça perguntas e receba respostas com citação de página",
+      "shortTitle": "Conversar com PDF",
+      "category": "Guias de IA e OCR",
+      "tags": [
+        "Conversar com PDF",
+        "Perguntas PDF",
+        "Citações página",
+        "Busca local"
+      ],
+      "seoTitle": "Conversar com PDF grátis — Respostas com página citada",
+      "seoDescription": "Indexe páginas PDF localmente no navegador para fazer perguntas com citações exatas de página, mais IA na nuvem opcional apenas com consentimento.",
+      "keywords": [
+        "conversar com pdf online gratis",
+        "fazer perguntas ao pdf",
+        "q&a pdf com citações",
+        "falar com pdf privado"
+      ],
+      "featuredImageAlt": "Perguntas em linguagem natural sobre um PDF multipágina com respostas citadas por página",
+      "visualGuideAlt": "Diagrama da busca local BM25 com citações exatas de página em PDF",
+      "visualGuideCaption": "A indexação local por página entrega citações verificáveis e avisa honestamente quando não há resposta.",
+      "excerpt": "Procurando uma cláusula específica em um manual de 90 páginas? Pergunte com suas palavras e vá direto à página exata.",
+      "intro": [
+        "Ctrl+F funciona quando você sabe a palavra exata, mas falha se o contrato diz «rescisão» e você busca «cancelar». Ler oitenta páginas linha por linha toma tempo.",
+        "No [Conversar com PDF](/chat-with-pdf), cada página é indexada no navegador para respostas citadas; a IA na nuvem só entra com sua permissão."
+      ],
+      "sections": [
+        {
+          "heading": "Como funciona a indexação local e por que citar páginas",
+          "paragraphs": [
+            "Ao carregar o arquivo, o navegador extrai o texto por página e divide PDFs longos em blocos com número de página. O ranking local BM25 localiza rapidamente os trechos mais relevantes."
+          ],
+          "bullets": [
+            "Indexa PDFs extensos localmente na memória RAM do navegador.",
+            "Exibe números exatos de página para conferir cada afirmação.",
+            "Avisa honestamente quando o documento não traz a informação pedida.",
+            "Exige consentimento explícito antes de enviar texto para IA na nuvem."
+          ],
+          "subsections": [
+            {
+              "heading": "Escrevendo perguntas mais eficientes",
+              "paragraphs": [
+                "Perguntas objetivas geram citações mais precisas: em vez de «resuma tudo», pergunte «qual o prazo para cancelar a renovação?» ou «quais despesas são excluídas?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para fazer perguntas a um PDF",
+          "paragraphs": [
+            "Encontre respostas comprováveis em manuais, contratos e apostilas:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Conversar com PDF](/chat-with-pdf) e carregue o arquivo localmente.",
+            "Passo 2: Aguarde a indexação das páginas com suas referências.",
+            "Passo 3: Digite perguntas diretas sobre cláusulas, prazos ou regras.",
+            "Passo 4: Confira a resposta na página citada; ative nuvem apenas se concordar."
+          ]
+        },
+        {
+          "heading": "Exemplos práticos, OCR prévio e checagem",
+          "paragraphs": [
+            "Técnicos encontram códigos de falha em manuais extensos em segundos e estudantes confirmam datas sem dados inventados. Se um PDF escaneado não indexar texto, passe-o primeiro em [OCR PDF](/ocr-pdf) ou confira em [Análise de documentos PDF](/pdf-document-analysis).",
+            "Para uma visão ampla antes de perguntar detalhes, use [Resumidor PDF com IA](/ai-pdf-summarizer) e monte revisões em [PDF para Notas](/pdf-to-notes). Sempre valide valores e prazos diretamente na página citada."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mostra em qual página cada resposta está?",
+          "answer": "Sim. Cada trecho traz o número exato da página para conferência rápida no original."
+        },
+        {
+          "question": "Meu PDF é enviado automaticamente para nuvem?",
+          "answer": "Não. Leitura e busca BM25 são locais; a nuvem exige sua aprovação explícita."
+        },
+        {
+          "question": "E se a resposta não existir no documento?",
+          "answer": "A busca evita inventar informações e avisa claramente quando não encontra evidência."
+        }
+      ],
+      "conclusion": [
+        "Respostas com citações trocam a rolagem manual por consultas rápidas e verificáveis. Abra [Conversar com PDF](/chat-with-pdf) agora.",
+        "Ao consultar relatórios extensos ou contratos, faça perguntas objetivas usando palavras-chave reais do arquivo e confira sempre o número da página citada antes de copiar qualquer conclusão para e-mails ou apresentações."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "nl",
+      "slug": "chatten-met-pdf-paginaverwijzingen",
+      "title": "Chatten met PDF: Stel vragen en krijg antwoorden met paginaverwijzing",
+      "shortTitle": "Chat met PDF",
+      "category": "AI- & OCR-gidsen",
+      "tags": [
+        "Chat met PDF",
+        "PDF vragen",
+        "Paginaverwijzing",
+        "Lokale zoekfunctie"
+      ],
+      "seoTitle": "Chatten met PDF gratis — Antwoorden met paginacitaat",
+      "seoDescription": "Indexeer PDF-pagina’s lokaal in je browser voor directe vragen met exacte paginaverwijzingen en optionele cloud-AI alleen na toestemming.",
+      "keywords": [
+        "chatten met pdf gratis",
+        "vragen stellen aan pdf",
+        "pdf q&a met paginanummers",
+        "prive met pdf chatten"
+      ],
+      "featuredImageAlt": "Natuurlijke vragen stellen over een meerpaginig PDF-document met antwoorden en paginaverwijzing",
+      "visualGuideAlt": "Diagram van lokale BM25-zoekindex in Chat met PDF met exacte paginaverwijzingen",
+      "visualGuideCaption": "Lokale pagina-indexering geeft controleerbare citaten en meldt eerlijk als een gegeven ontbreekt.",
+      "excerpt": "Op zoek naar één specifieke clausule in een handleiding van 90 pagina’s? Stel een gewone vraag en spring naar de exacte pagina.",
+      "intro": [
+        "Ctrl+F werkt alleen als je het exacte woord kent, maar faalt als er «opzegtermijn» staat terwijl jij «annuleren» intypt. Tachtig pagina’s aflezen kost kostbare tijd.",
+        "Met [Chat met PDF](/chat-with-pdf) wordt elke pagina lokaal in je browser geïndexeerd voor directe paginacitaten; cloud-AI schakel je alleen na toestemming in."
+      ],
+      "sections": [
+        {
+          "heading": "Hoe lokale indexering met paginacitaten werkt",
+          "paragraphs": [
+            "Bij het laden leest de browser tekst per pagina uit en splitst dikke bestanden in stukken met paginanummer. Lokale BM25-ranking vindt razendsnel de best passende passages."
+          ],
+          "bullets": [
+            "Indexeert lange PDF’s lokaal in het RAM-geheugen van je browser.",
+            "Toont exacte paginanummers zodat je elk feit kunt controleren.",
+            "Meldt eerlijk wanneer het document geen antwoord bevat.",
+            "Vereist expliciete toestemming vóór verzending naar cloud-AI."
+          ],
+          "subsections": [
+            {
+              "heading": "Betere vragen stellen voor scherpere citaten",
+              "paragraphs": [
+                "Gerichte vragen leveren betere fragmenten op: in plaats van «vertel alles» vraag je liever «welke opzegtermijn geldt voor verlenging?» of «welke kosten vallen buiten de vergoeding?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: Vragen stellen aan elk PDF-document",
+          "paragraphs": [
+            "Vind controleerbare antwoorden in handleidingen, contracten en studiestof:"
+          ],
+          "bullets": [
+            "Stap 1: Open [Chat met PDF](/chat-with-pdf) en laad je PDF lokaal.",
+            "Stap 2: Wacht kort terwijl alle pagina’s worden geïndexeerd.",
+            "Stap 3: Typ gerichte vragen over voorwaarden, data of regels.",
+            "Stap 4: Lees het antwoord bij het paginacitaat; cloud gebruik je alleen met jouw akkoord."
+          ]
+        },
+        {
+          "heading": "Praktijkgevallen, OCR vooraf en controle",
+          "paragraphs": [
+            "Monteurs vinden foutcodes in dikke handleidingen binnen seconden en studenten controleren feiten zonder verzonnen antwoorden. Vindt een scan geen tekst, haal hem dan eerst door [OCR PDF](/ocr-pdf) of check met [PDF-documentanalyse](/pdf-document-analysis).",
+            "Voor een snel totaaloverzicht begin je bij [AI PDF-samenvatter](/ai-pdf-summarizer) en studieoverzichten maak je met [PDF naar Notities](/pdf-to-notes). Controleer belangrijke cijfers altijd op de geciteerde bronpagina."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Laat het zien op welke pagina elk antwoord staat?",
+          "answer": "Ja. Elk fragment draagt zijn exacte paginanummer voor directe controle."
+        },
+        {
+          "question": "Wordt mijn PDF automatisch naar de cloud gestuurd?",
+          "answer": "Nee. Parsing en BM25-zoekopdrachten blijven lokaal; cloud-AI vereist expliciete goedkeuring."
+        },
+        {
+          "question": "Wat als mijn vraag niet in de PDF staat?",
+          "answer": "Het systeem verzint niets en geeft duidelijk aan dat er geen passend bewijs gevonden is."
+        }
+      ],
+      "conclusion": [
+        "Geciteerde antwoorden vervangen traag scrollen door snelle, controleerbare antwoorden in eigen browser. Open [Chat met PDF](/chat-with-pdf) nu.",
+        "Stel bij omvangrijke PDF-rapporten of contracten bij voorkeur gerichte vragen met concrete begrippen uit het bestand. Controleer elk paginacijfer vervolgens direct in het origineel voordat u een antwoord overneemt in eigen aantekeningen, e-mails of vergaderstukken, zodat foutieve interpretaties tijdig worden voorkomen.",
+        "Bewaar veelgestelde vragen en gevonden paginaverwijzingen in een kort overzicht naast het bestand, zodat collega’s de antwoorden zonder dubbel werk kunnen terugvinden."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "ru",
+      "slug": "chat-s-pdf-ssylki-na-stranicy",
+      "title": "Чат с PDF: задавайте вопросы и получайте ответы со ссылками на страницы",
+      "shortTitle": "Чат с PDF",
+      "category": "Руководства по ИИ и OCR",
+      "tags": [
+        "Чат с PDF",
+        "Вопросы к PDF",
+        "Цитаты страниц",
+        "Локальный поиск"
+      ],
+      "seoTitle": "Чат с PDF бесплатно — ответы со ссылками на страницы",
+      "seoDescription": "Индексируйте страницы PDF локально в браузере для ответов со ссылками на страницы и опционального облачного ИИ строго с вашего согласия.",
+      "keywords": [
+        "чат с pdf бесплатно",
+        "задать вопрос по pdf",
+        "ответы по pdf со страницами",
+        "поговорить с pdf приватно"
+      ],
+      "featuredImageAlt": "Вопросы на естественном языке к многостраничному PDF с ответами и ссылками на страницы",
+      "visualGuideAlt": "Схема локального поиска BM25 в Чате с PDF с точными ссылками на страницы",
+      "visualGuideCaption": "Локальная индексация отвечает с проверяемыми ссылками и честно сообщает, если данных нет.",
+      "excerpt": "Ищете конкретный пункт в руководстве на 90 страниц? Задайте обычный вопрос и сразу перейдите к нужной странице.",
+      "intro": [
+        "Ctrl+F помогает, когда известно точное слово, но подводит, если в договоре написано «срок уведомления», а вы ищете «отмена». Листать восемьдесят страниц вручную долго.",
+        "В [Чат с PDF](/chat-with-pdf) страницы индексируются локально в браузере с точными цитатами; облачный ИИ подключается лишь по вашему явному согласию."
+      ],
+      "sections": [
+        {
+          "heading": "Как работает локальная индексация со ссылками",
+          "paragraphs": [
+            "Браузер извлекает текст построчно по страницам и делит длинный файл на фрагменты с номерами страниц. Локальный алгоритм BM25 мгновенно находит наиболее точные совпадения."
+          ],
+          "bullets": [
+            "Индексирует объёмные PDF локально в оперативной памяти браузера.",
+            "Показывает точные номера страниц для быстрой сверки фактов.",
+            "Честно предупреждает, если ответа в документе нет.",
+            "Требует явного согласия перед отправкой текста в облачный ИИ."
+          ],
+          "subsections": [
+            {
+              "heading": "Как формулировать точные вопросы",
+              "paragraphs": [
+                "Конкретные вопросы дают лучшие цитаты: вместо «расскажи всё о договоре» спрашивайте «какой срок уведомления о расторжении?» или «какие расходы не возмещаются?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговый поиск ответов внутри любого PDF",
+          "paragraphs": [
+            "Получайте проверяемые ответы по инструкциям, договорам и учебникам:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Чат с PDF](/chat-with-pdf) и загрузите файл локально.",
+            "Шаг 2: Подождите секунду, пока страницы проиндексируются.",
+            "Шаг 3: Введите чёткие вопросы о пунктах, сроках или условиях.",
+            "Шаг 4: Проверьте ответ по указанной странице; облачный синтез включайте только по согласию."
+          ]
+        },
+        {
+          "heading": "Примеры использования, предварительный OCR и проверка",
+          "paragraphs": [
+            "Инженеры находят коды ошибок в толстых инструкциях за секунды, а студенты сверяют определения без выдуманных сведений. Если скан не содержит текста, прогоните его через [OCR PDF](/ocr-pdf) или проверьте в [Анализ PDF](/pdf-document-analysis).",
+            "Для общего обзора сначала откройте [ИИ-суммаризатор PDF](/ai-pdf-summarizer), а конспекты сохраняйте через [PDF в заметки](/pdf-to-notes). Обязательно перепроверяйте суммы и сроки прямо на указанной странице."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Показывается ли страница для каждого ответа?",
+          "answer": "Да. Каждый фрагмент связан с точным номером страницы для мгновенной проверки."
+        },
+        {
+          "question": "Отправляется ли PDF в облачный ИИ автоматически?",
+          "answer": "Нет. Разбор и поиск BM25 локальны; облако включается только по вашему разрешению."
+        },
+        {
+          "question": "Что если в документе нет нужной информации?",
+          "answer": "Система не выдумывает факты и прямо сообщает об отсутствии совпадений."
+        }
+      ],
+      "conclusion": [
+        "Ответы со ссылками на страницы заменяют долгое пролистывание быстрой и проверяемой работой. Откройте [Чат с PDF](/chat-with-pdf) прямо сейчас.",
+        "Для наиболее точных ответов формулируйте короткие конкретные вопросы с терминами из самого документа и проверяйте каждый указанный номер страницы по оригинальному PDF. При работе с длинными договорами, учебниками или техническими регламентами такой порядок позволяет быстро собрать проверяемую подборку фактов, отделить прямые цитаты от допущений и уверенно передавать выводы коллегам, не тратя время на ручной перебор десятков однотипных страниц.",
+        "Сохраняйте список заданных вопросов вместе с проверенными номерами страниц рядом с файлом, чтобы команда могла быстро перепроверить ключевые положения договора или отчёта без повторного поиска."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "ar",
+      "slug": "aldardasha-maa-pdf-istishhad-safahat",
+      "title": "الدردشة مع PDF: اطرح الأسئلة واحصل على إجابات موثقة بأرقام الصفحات",
+      "shortTitle": "الدردشة مع PDF",
+      "category": "أدلة الذكاء وOCR",
+      "tags": [
+        "الدردشة مع PDF",
+        "أسئلة PDF",
+        "توثيق الصفحات",
+        "بحث محلي"
+      ],
+      "seoTitle": "الدردشة مع PDF مجاناً — إجابات بأرقام الصفحات",
+      "seoDescription": "فهرس صفحات PDF محلياً في المتصفح للإجابة عن أسئلتك مع استشهادات دقيقة بأرقام الصفحات وذكاء اصطناعي سحابي اختياري بموافقتك الصريحة.",
+      "keywords": [
+        "الدردشة مع pdf مجانا",
+        "طرح أسئلة على pdf",
+        "إجابات pdf بأرقام الصفحات",
+        "التحدث مع pdf بخصوصية"
+      ],
+      "featuredImageAlt": "طرح أسئلة بلغة طبيعية على ملف PDF متعدد الصفحات والحصول على إجابات موثقة",
+      "visualGuideAlt": "مخطط البحث المحلي BM25 داخل أداة الدردشة مع PDF مع أرقام الصفحات الدقيقة",
+      "visualGuideCaption": "تقدم الفهرسة المحلية إجابات موثقة بأرقام الصفحات وتوضح بأمانة عند غياب المعلومة.",
+      "excerpt": "تبحث عن بند محدد في دليل من 90 صفحة؟ اسأل بأسلوبك الطبيعي وانتقل فوراً إلى الصفحة الموثقة.",
+      "intro": [
+        "ينجح البحث عبر Ctrl+F عند معرفة الكلمة حرفياً، لكنه يعجز إن ورد «مهلة الإشعار» وأنت تبحث عن «إلغاء». قراءة ثمانين صفحة يدوياً تضيع وقتاً كبيراً.",
+        "في [الدردشة مع PDF](/chat-with-pdf) تُفهرس كل صفحة محلياً في متصفحك لتقديم استشهادات دقيقة، بينما يعمل الذكاء السحابي فقط بموافقتك."
+      ],
+      "sections": [
+        {
+          "heading": "كيف تعمل الفهرسة المحلية ولماذا تهم الاستشهادات",
+          "paragraphs": [
+            "يستخرج المتصفح النص لكل صفحة ويقسّم الملفات الطويلة إلى مقاطع مرتبطة برقم الصفحة. يلتقط الترتيب المحلي BM25 أكثر الفقرات صلةً فوراً."
+          ],
+          "bullets": [
+            "يفهرس ملفات PDF الطويلة محلياً داخل ذاكرة المتصفح.",
+            "يعرض رقم الصفحة الدقيق لتتحقق من كل معلومة بسرعة.",
+            "يوضح بأمانة عندما لا يحتوي المستند على الإجابة المطلوبة.",
+            "يتطلب موافقة صريحة قبل إرسال أي نص إلى الذكاء السحابي."
+          ],
+          "subsections": [
+            {
+              "heading": "كيف تصوغ أسئلة تعطي نتائج أدق",
+              "paragraphs": [
+                "الأسئلة المحددة تجلب اقتباسات أفضل: بدلاً من «أخبرني بكل شيء»، اسأل «ما مهلة إلغاء التجديد؟» أو «ما المصروفات المستثناة؟»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات طرح الأسئلة على أي ملف PDF",
+          "paragraphs": [
+            "اعثر على إجابات موثقة داخل الأدلة والعقود والمذكرات:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [الدردشة مع PDF](/chat-with-pdf) وحمّل الملف محلياً.",
+            "الخطوة 2: انتظر لحظة أثناء فهرسة الصفحات ومراجعها.",
+            "الخطوة 3: اكتب أسئلة واضحة ومحددة حول البنود أو المواعيد.",
+            "الخطوة 4: راجع الإجابة مع رقم الصفحة؛ ولا تفعّل السحابة إلا بموافقتك."
+          ]
+        },
+        {
+          "heading": "استخدامات عملية وOCR المسبق والتحقق",
+          "paragraphs": [
+            "يعثر الفنيون على رموز الأعطال في الأدلة الضخمة في ثوانٍ ويتأكد الطلاب من التواريخ دون معلومات مختلقة. وإن لم يظهر نص في ملف ممسوح ضوئياً فمرّره عبر [OCR PDF](/ocr-pdf) أو افحصه بـ [تحليل مستندات PDF](/pdf-document-analysis).",
+            "ولنظرة عامة سريعة ابدأ بـ [ملخص PDF بالذكاء الاصطناعي](/ai-pdf-summarizer) واحفظ المخططات عبر [PDF إلى ملاحظات](/pdf-to-notes). تحقق دائماً من الأرقام والتواريخ في الصفحة المذكورة."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يظهر رقم الصفحة لكل إجابة؟",
+          "answer": "نعم. يرتبط كل مقطع برقم صفحته الدقيقة لمراجعته فوراً."
+        },
+        {
+          "question": "هل يُرفع ملفي تلقائياً إلى الذكاء السحابي؟",
+          "answer": "لا. الفهرسة وبحث BM25 محليان تماماً؛ والسحابة تتطلب موافقة صريحة."
+        },
+        {
+          "question": "ماذا يحدث إن لم تكن المعلومة موجودة في PDF؟",
+          "answer": "يتجنب النظام اختلاق إجابات ويخبرك بوضوح عند عدم وجود دليل."
+        }
+      ],
+      "conclusion": [
+        "الإجابات الموثقة بأرقام الصفحات تغنيك عن التصفح البطيء مع حفظ الخصوصية. افتح [الدردشة مع PDF](/chat-with-pdf) لمستندك التالي.",
+        "للحصول على أدق الإجابات، اطرح أسئلة محددة باستخدام المصطلحات الفعلية الواردة داخل الملف، ثم راجع كل رقم صفحة مستشهد به مباشرة في نسخة PDF الأصلية. عند التعامل مع العقود الطويلة أو الكتب الدراسية أو التقارير الفنية، تساعدك هذه الطريقة على بناء ملاحظات موثقة تفصل بين الحقائق المباشرة والتقديرات، وتمنحك ثقة أكبر قبل مشاركة أي معلومة مع الزملاء أو العملاء.",
+        "يساعدك الاحتفاظ بقائمة الأسئلة المتكررة وأرقام الصفحات الموثقة بجانب المستند نفسه على مشاركة الملخص مع زملائك بسرعة وتمكينهم من الرجوع فورًا إلى كل فقرة أصلية عند الحاجة."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "zh",
+      "slug": "yu-pdf-duihua-yema-yinyong",
+      "title": "与 PDF 对话：提问并获取带页码引用的可靠答案",
+      "shortTitle": "与 PDF 对话",
+      "category": "AI 与 OCR 指南",
+      "tags": [
+        "与 PDF 对话",
+        "PDF 问答",
+        "页码引用",
+        "本地检索"
+      ],
+      "seoTitle": "免费与 PDF 对话 — 带页码引用的私密问答",
+      "seoDescription": "在浏览器本地按页建立 PDF 索引，快速提问并获得可核查的页码引用答案；仅在用户明确授权时才调用云端 AI 润色并全程保护文档隐私与准确度。",
+      "keywords": [
+        "与 pdf 对话免费",
+        "向 pdf 提问",
+        "带页码引用 pdf 问答",
+        "私密 pdf 聊天"
+      ],
+      "featuredImageAlt": "对多页 PDF 提出自然语言问题并获得带页码引用的回答",
+      "visualGuideAlt": "与 PDF 对话的本地 BM25 检索与精确页码引用流程图",
+      "visualGuideCaption": "本地按页建立索引提供可核查来源，文档未提及内容时诚实提示。",
+      "excerpt": "想在 90 页手册中找某条规定？直接用自然语言提问，立即跳转到准确页码。",
+      "intro": [
+        "Ctrl+F 只能搜原词，一旦合同写“通知期限”而你搜“取消”就找不到了。",
+        "[与 PDF 对话](/chat-with-pdf) 在浏览器本地按页建立检索索引，仅在你明确同意时才会使用云端 AI 润色。"
+      ],
+      "sections": [
+        {
+          "heading": "本地检索索引如何工作与引用的价值",
+          "paragraphs": [
+            "加载文件时浏览器按页提取文本并切分为带页码片段，BM25 算法迅速匹配最相关段落："
+          ],
+          "bullets": [
+            "在浏览器本地内存中索引长篇 PDF。",
+            "附上精确页码方便随时对照原文。",
+            "文档无相关证据时如实提示不瞎编。",
+            "发送云端 AI 前必须获得明确授权。"
+          ],
+          "subsections": [
+            {
+              "heading": "如何写出更有效的提问",
+              "paragraphs": [
+                "尽量问单一具体问题，例如“续约前需提前多久通知取消？”效果远好于“介绍整份合同”。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步向任意 PDF 提问",
+          "paragraphs": [
+            "快速查清手册、合同与教材中的关键信息："
+          ],
+          "bullets": [
+            "步骤 1：打开 [与 PDF 对话](/chat-with-pdf) 并本地加载文件。",
+            "步骤 2：稍候完成按页文本索引。",
+            "步骤 3：输入针对条款、日期或规则的提问。",
+            "步骤 4：对照引用页码核实答案，按需再授权云端模式。"
+          ]
+        },
+        {
+          "heading": "常见场景与 OCR 配合",
+          "paragraphs": [
+            "技术支持可秒查故障代码，学生可核对考点日期。若是纯图片扫描件，先用 [OCR PDF](/ocr-pdf) 或 [PDF 文档分析](/pdf-document-analysis) 检测；整体概览可先用 [AI PDF 总结工具](/ai-pdf-summarizer)，学习提纲用 [PDF 转笔记](/pdf-to-notes)。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "会显示每个答案来自哪一页吗？",
+          "answer": "会，每个片段都标记了精确页码方便核查。"
+        },
+        {
+          "question": "PDF 会自动上传到云端大模型吗？",
+          "answer": "不会，本地 BM25 检索不上传，云端需明确同意。"
+        },
+        {
+          "question": "问题不在文档里怎么办？",
+          "answer": "系统会诚实说明未找到匹配证据，不编造答案。"
+        }
+      ],
+      "conclusion": [
+        "带页码引用的问答告别低效翻页并保护隐私。立即打开 [与 PDF 对话](/chat-with-pdf)。",
+        "在查阅篇幅较长的合同、研究报告或课程讲义时，建议先围绕核心条款编号、时间节点和关键数据提出简短明确的问题，再逐条点击核对工具返回的原始页码引用。将本地检索结果与原页面上下文并排对照，既能有效避免脱离语境的误读，也能把可验证的事实依据整理进会议纪要、论文脚注或项目评审文档之中，同时最大限度保护敏感文件的隐私安全。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "ja",
+      "slug": "pdf-to-chat-peji-inyo-shitsumon",
+      "title": "PDFとチャット：ページ番号付きで正確に質問・検索する方法",
+      "shortTitle": "PDFとチャット",
+      "category": "AI・OCRガイド",
+      "tags": [
+        "PDFとチャット",
+        "PDF質問",
+        "ページ引用",
+        "ローカル検索"
+      ],
+      "seoTitle": "PDFとチャット無料 — ページ引用付きで質問検索",
+      "seoDescription": "ブラウザ内でPDFをページ単位にインデックス化し、根拠となるページ番号付きで質問に回答できます。クラウドAIは明示的な同意がある場合のみ利用します。",
+      "keywords": [
+        "pdf と チャット 無料",
+        "pdf に 質問 する",
+        "ページ引用 pdf 検索",
+        "プライベート pdf q&a"
+      ],
+      "featuredImageAlt": "複数ページのPDFに自然言語で質問しページ番号付き回答を受け取るイメージ",
+      "visualGuideAlt": "ローカルBM25検索と正確なページ引用の流れを示す図解",
+      "visualGuideCaption": "ページ単位のローカル索引で根拠を検証でき、未記載の情報も正直に案内します。",
+      "excerpt": "90ページのマニュアルから特定条項を探していますか？普段の言葉で質問して該当ページへ直行できます。",
+      "intro": [
+        "Ctrl+Fは語句が完全一致しないと見つかりませんが、意味の合う箇所を質問で探せば大幅に時短できます。",
+        "[PDFとチャット](/chat-with-pdf)はブラウザ内でローカル索引を作り、クラウドAIは同意時のみ有効化されます。"
+      ],
+      "sections": [
+        {
+          "heading": "ローカル索引とページ引用の仕組み",
+          "paragraphs": [
+            "ページごとに抽出したテキストをBM25でランキングし関連箇所を素早く提示します："
+          ],
+          "bullets": [
+            "長文PDFをブラウザメモリ内でローカル索引化。",
+            "根拠ページ番号を表示してすぐ原文確認が可能。",
+            "記載がない質問には無理に創作せず回答。",
+            "クラウドAI送信には明示的な同意が必須。"
+          ],
+          "subsections": [
+            {
+              "heading": "精度を高める質問のコツ",
+              "paragraphs": [
+                "「全部教えて」ではなく「更新を解約する通知期限は？」のように具体的に尋ねると明確な引用が出ます。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDFに質問する手順",
+          "paragraphs": [
+            "マニュアルや契約書を4ステップで検索："
+          ],
+          "bullets": [
+            "手順1：[PDFとチャット](/chat-with-pdf)を開きPDFを読込。",
+            "手順2：ページ索引の作成完了を待ちます。",
+            "手順3：条項や期限について質問を入力。",
+            "手順4：引用ページを確認し必要時のみクラウドに同意。"
+          ]
+        },
+        {
+          "heading": "OCRや要約ツールとの併用",
+          "paragraphs": [
+            "スキャンPDFは先に[OCR PDF](/ocr-pdf)で文字化し、[PDF文書解析](/pdf-document-analysis)でも確認できます。全体像は[AI PDF要約](/ai-pdf-summarizer)、整理は[PDFをノート化](/pdf-to-notes)が便利です。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "出典ページ番号は表示されますか？",
+          "answer": "はい。各回答に正確なページ番号が付きます。"
+        },
+        {
+          "question": "PDFは自動でクラウド送信されますか？",
+          "answer": "いいえ。ローカル検索は送信せずクラウドは同意時のみです。"
+        },
+        {
+          "question": "PDFにない質問はどうなりますか？",
+          "answer": "根拠がない旨を正直に返答し作り話をしません。"
+        }
+      ],
+      "conclusion": [
+        "ページ引用付きQ&Aで長い確認作業を安全かつ高速にこなしましょう。[PDFとチャット](/chat-with-pdf)を開いてみてください。",
+        "長い契約書や論文、仕様書を確認する際は、いきなり広い質問を投げるよりも、条項番号や専門用語を含めた具体的な質問に分けて確認するのが効果的です。表示されたページ番号をクリックして元のPDF箇所と直接照合し、抜粋された事実と推測を明確に切り分けておくことで、社内共有や資料作成の精度が大きく高まります。"
+      ],
+      "readTime": "5分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "ko",
+      "slug": "pdf-chat-peiji-inyong-jilmun",
+      "title": "PDF와 채팅: 페이지 인용이 포함된 정확한 문서 질의응답 활용법",
+      "shortTitle": "PDF와 채팅",
+      "category": "AI 및 OCR 가이드",
+      "tags": [
+        "PDF와 채팅",
+        "PDF 질문",
+        "페이지 인용",
+        "로컬 검색"
+      ],
+      "seoTitle": "PDF와 채팅 무료 — 페이지 인용 기반 비공개 Q&A",
+      "seoDescription": "브라우저에서 PDF 페이지를 로컬 인덱싱해 정확한 페이지 인용과 함께 질문에 답을 얻고 클라우드 AI는 동의 시에만 선택 사용하세요.",
+      "keywords": [
+        "pdf와 채팅 무료",
+        "pdf에 질문하기",
+        "페이지 인용 pdf q&a",
+        "비공개 pdf 대화"
+      ],
+      "featuredImageAlt": "여러 페이지 PDF에 자연어로 질문하고 페이지 인용이 달린 답변을 받는 모습",
+      "visualGuideAlt": "정확한 페이지 번호 인용을 제공하는 로컬 BM25 검색 흐름 가이드",
+      "visualGuideCaption": "로컬 페이지 인덱싱은 검증 가능한 근거를 제시하며 없는 정보는 솔직히 알립니다.",
+      "excerpt": "90쪽 매뉴얼에서 조항 하나를 찾고 있나요? 자연스러운 질문으로 해당 페이지 인용까지 바로 이동하세요.",
+      "intro": [
+        "Ctrl+F는 단어가 정확히 같을 때만 작동해 계약서에 ‘해지 통보’라고 적혀 있으면 ‘취소’ 검색에 걸리지 않습니다. 여든 페이지를 일일이 읽으면 집중력이 금방 떨어집니다.",
+        "[PDF와 채팅](/chat-with-pdf)은 브라우저에서 각 페이지를 로컬 인덱싱해 정확한 인용을 보여 주며 클라우드 AI는 명시적 동의 시에만 연결됩니다."
+      ],
+      "sections": [
+        {
+          "heading": "로컬 인덱싱 원리와 페이지 인용이 중요한 이유",
+          "paragraphs": [
+            "파일을 열면 브라우저가 페이지별로 글자를 추출하고 긴 문서를 페이지 번호가 붙은 청크로 나눕니다. 로컬 BM25 순위 알고리즘이 가장 잘 맞는 구간을 빠르게 찾아 줍니다."
+          ],
+          "bullets": [
+            "긴 PDF도 브라우저 로컬 메모리 안에서 빠르게 색인.",
+            "정확한 출처 페이지 번호를 표시해 즉시 원문 대조 가능.",
+            "문서에 근거가 없을 때 억지로 지어내지 않고 솔직히 안내.",
+            "외부 클라우드 AI 전송 전에는 반드시 명시적 동의 필요."
+          ],
+          "subsections": [
+            {
+              "heading": "더 선명한 인용을 얻는 질문법",
+              "paragraphs": [
+                "막연하게 “계약서 전체를 설명해 줘”라고 묻기보다 “갱신을 취소하려면 며칠 전 통보해야 하나요?”나 “환급 제외 비용은 무엇인가요?”처럼 구체적으로 질문하세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF에 질문하는 단계별 방법",
+          "paragraphs": [
+            "매뉴얼, 규정집, 강의 자료에서 검증 가능한 답을 바로 찾으세요:"
+          ],
+          "bullets": [
+            "1단계: [PDF와 채팅](/chat-with-pdf)을 열고 PDF 파일을 로컬로 불러옵니다.",
+            "2단계: 페이지 참조 색인이 완성될 때까지 잠시 기다립니다.",
+            "3단계: 조항, 마감일, 조건에 관해 구체적인 질문을 입력합니다.",
+            "4단계: 인용된 페이지와 함께 답을 확인하고 필요할 때만 클라우드 합성에 동의하세요."
+          ]
+        },
+        {
+          "heading": "활용 사례, 사전 OCR 및 원문 확인",
+          "paragraphs": [
+            "기술 지원 담당자는 두꺼운 장비 매뉴얼에서 오류 코드를 즉시 찾고 학생들은 시험 직전 날짜와 정의를 환각 없이 점검할 수 있습니다. 스캔본이라 색인되는 글자가 없다면 먼저 [OCR PDF](/ocr-pdf)를 거치거나 [PDF 문서 분석](/pdf-document-analysis)으로 확인하세요.",
+            "큰 흐름부터 잡고 싶다면 [AI PDF 요약](/ai-pdf-summarizer)으로 시작하고 학습 정리는 [PDF 노트 변환](/pdf-to-notes)을 이어서 쓰세요. 법적·재무적 수치는 반드시 인용 페이지 원문에서 다시 검증하세요."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "답변이 몇 페이지에서 나왔는지 표시되나요?",
+          "answer": "네. 모든 추출 문장에 정확한 페이지 번호가 달려 즉시 확인할 수 있습니다."
+        },
+        {
+          "question": "PDF가 클라우드 LLM으로 자동 전송되나요?",
+          "answer": "아니요. 파싱과 BM25 검색은 로컬이며 클라우드는 명시적 동의가 필요합니다."
+        },
+        {
+          "question": "PDF에 없는 내용을 물으면 어떻게 되나요?",
+          "answer": "허위 답변을 만들지 않고 문서 내 근거를 찾지 못했다고 솔직히 알려 줍니다."
+        }
+      ],
+      "conclusion": [
+        "페이지 인용 Q&A는 번거로운 스크롤을 빠르고 신뢰할 수 있는 검색으로 바꿔 줍니다. 지금 [PDF와 채팅](/chat-with-pdf)을 열어 보세요.",
+        "긴 계약서나 논문, 기술 문서를 검토할 때는 포괄적인 질문보다 조항 번호나 실제 문서에 쓰인 핵심 용어를 넣어 구체적으로 질문하는 것이 훨씬 정확합니다. 답변과 함께 표시된 페이지 인용을 원본 PDF에서 직접 눌러 앞뒤 문맥까지 확인한 뒤 회의록이나 보고서에 옮기면, 근거가 분명한 사실만 남길 수 있고 잘못된 해석을 사전에 막을 수 있습니다. 민감한 파일은 브라우저 로컬 색인을 우선 활용하면 외부 전송 걱정 없이 안전하게 검토를 마칠 수 있습니다.",
+        "자주 확인하는 핵심 질문과 검증된 페이지 번호를 간단한 메모로 정리해 파일과 함께 보관해 두세요. 동료나 팀원이 나중에 같은 문서를 열더라도 처음부터 다시 검색할 필요 없이 정확한 근거 문단으로 바로 이동할 수 있어 협업 속도와 문서 신뢰도가 함께 높아집니다."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "hi",
+      "slug": "pdf-se-chat-page-citation-guide",
+      "title": "PDF से चैट करें: सवाल पूछें और पेज संदर्भ के साथ सटीक जवाब पाएं",
+      "shortTitle": "PDF से चैट",
+      "category": "AI और OCR गाइड",
+      "tags": [
+        "PDF से चैट",
+        "PDF प्रश्नोत्तर",
+        "पेज उद्धरण",
+        "लोकल सर्च"
+      ],
+      "seoTitle": "मुफ़्त PDF से चैट — पेज संदर्भ सहित निजी जवाब",
+      "seoDescription": "ब्राउज़र में PDF पन्नों को लोकल इंडेक्स कर सटीक पेज संदर्भ सहित सवाल पूछें और क्लाउड AI का उपयोग केवल अपनी स्पष्ट सहमति से करें।",
+      "keywords": [
+        "pdf से चैट मुफ़्त",
+        "pdf से सवाल कैसे पूछें",
+        "पेज रेफरेंस pdf उत्तर",
+        "निजी pdf प्रश्नोत्तर"
+      ],
+      "featuredImageAlt": "बहु-पृष्ठ PDF से स्वाभाविक भाषा में सवाल पूछकर पेज संदर्भ सहित उत्तर पाने का दृश्य",
+      "visualGuideAlt": "सटीक पेज उद्धरण देने वाली लोकल BM25 खोज प्रक्रिया का आरेख",
+      "visualGuideCaption": "लोकल पेज इंडेक्सिंग सत्यापन योग्य संदर्भ देती है और जानकारी न होने पर ईमानदारी से बताती है।",
+      "excerpt": "90 पन्नों के मैनुअल में कोई खास धारा खोज रहे हैं? सरल भाषा में सवाल पूछें और सीधे सही पेज पर पहुंचें।",
+      "intro": [
+        "Ctrl+F तभी काम आता है जब सटीक शब्द पता हो, पर यदि अनुबंध में «सूचना अवधि» लिखा हो और आप «रद्द» खोजें तो वह चूक जाता है।",
+        "[PDF से चैट](/chat-with-pdf) हर पेज को ब्राउज़र में लोकल इंडेक्स करता है और पेज संदर्भ देता है, जबकि क्लाउड AI केवल आपकी सहमति पर चलता है।"
+      ],
+      "sections": [
+        {
+          "heading": "लोकल इंडेक्सिंग और पेज संदर्भ क्यों ज़रूरी हैं",
+          "paragraphs": [
+            "फ़ाइल लोड करते ही ब्राउज़र प्रत्येक पेज से टेक्स्ट निकालकर पेज नंबर सहित छोटे भाग बनाता है। लोकल BM25 रैंकिंग सबसे सटीक अंश तुरंत खोज लेती है।"
+          ],
+          "bullets": [
+            "बड़ी PDF फ़ाइलों को ब्राउज़र की लोकल रैम में इंडेक्स करता है।",
+            "हर उत्तर के साथ सही पेज संख्या दिखाकर तुरंत जाँच आसान बनाता है।",
+            "दस्तावेज़ में तथ्य न होने पर मनगढ़ंत बात नहीं बनाता।",
+            "क्लाउड AI पर टेक्स्ट भेजने से पहले स्पष्ट सहमति अनिवार्य रखता है।"
+          ],
+          "subsections": [
+            {
+              "heading": "बेहतर उत्तर के लिए सटीक प्रश्न लिखें",
+              "paragraphs": [
+                "सामान्य प्रश्न के बजाय लक्षित सवाल पूछें: «इस अनुबंध में सब बताएं» की जगह पूछें «नवीनीकरण रद्द करने के लिए कितने दिन पहले सूचना देनी होगी?»।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "किसी भी PDF से सवाल पूछने के चरण",
+          "paragraphs": [
+            "मैनुअल, नीति और किताबों में तुरंत भरोसेमंद जवाब खोजें:"
+          ],
+          "bullets": [
+            "चरण 1: [PDF से चैट](/chat-with-pdf) खोलें और अपनी फ़ाइल लोकल लोड करें।",
+            "चरण 2: पेज संदर्भ इंडेक्स तैयार होने तक एक क्षण प्रतीक्षा करें।",
+            "चरण 3: धाराओं, तारीखों या नियमों से जुड़े स्पष्ट सवाल लिखें।",
+            "चरण 4: पेज संदर्भ सहित जवाब पढ़ें और सहमति हो तभी क्लाउड विकल्प चुनें।"
+          ]
+        },
+        {
+          "heading": "व्यावहारिक उपयोग, पहले OCR और सत्यापन",
+          "paragraphs": [
+            "टेक्निशियन मोटे मैनुअल में त्रुटि कोड सेकंडों में खोजते हैं और विद्यार्थी बिना गढ़े गए उत्तरों के तारीखें दोहराते हैं। यदि स्कैन PDF में टेक्स्ट न हो तो पहले [OCR PDF](/ocr-pdf) चलाएं या [PDF डॉक्यूमेंट विश्लेषण](/pdf-document-analysis) में जाँचें।",
+            "बड़ा सार पाने हेतु पहले [AI PDF समराइज़र](/ai-pdf-summarizer) और नोट्स बनाने के लिए [PDF से नोट्स](/pdf-to-notes) अपनाएं। महत्वपूर्ण आँकड़े हमेशा संदर्भित मूल पेज पर दोबारा देख लें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या हर जवाब के साथ पेज नंबर दिखता है?",
+          "answer": "हाँ। हर अंश अपनी सही पेज संख्या से जुड़ा होता है ताकि आप मूल पाठ तुरंत देख सकें।"
+        },
+        {
+          "question": "क्या PDF अपने-आप क्लाउड AI पर जाती है?",
+          "answer": "नहीं। पार्सिंग और BM25 खोज लोकल होती है; क्लाउड के लिए स्पष्ट अनुमति आवश्यक है।"
+        },
+        {
+          "question": "अगर जवाब PDF में मौजूद न हो तो?",
+          "answer": "यह सिस्टम अनुमान लगाने के बजाय स्पष्ट रूप से बताता है कि दस्तावेज़ में जानकारी नहीं मिली।"
+        }
+      ],
+      "conclusion": [
+        "पेज संदर्भ सहित प्रश्नोत्तर लंबी स्क्रॉलिंग को तेज़ और विश्वसनीय खोज में बदल देता है। अभी [PDF से चैट](/chat-with-pdf) खोलें।"
+      ],
+      "readTime": "5 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "tr",
+      "slug": "pdf-ile-sohbet-sayfa-kaynakli-yanit",
+      "title": "PDF ile Sohbet: Doğal Sorular Sorun ve Sayfa Kaynaklı Yanıtlar Alın",
+      "shortTitle": "PDF ile Sohbet",
+      "category": "AI ve OCR Rehberleri",
+      "tags": [
+        "PDF ile Sohbet",
+        "PDF Soru Cevap",
+        "Sayfa Alıntısı",
+        "Yerel Arama"
+      ],
+      "seoTitle": "PDF ile Sohbet Ücretsiz — Sayfa Kaynaklı Yanıtlar",
+      "seoDescription": "PDF sayfalarını tarayıcıda yerel indeksleyerek sayfa kaynaklı yanıtlar alın; bulut AI sentezini ise yalnızca açık onay verdiğinizde kullanın.",
+      "keywords": [
+        "pdf ile sohbet ücretsiz",
+        "pdf soru sorma",
+        "sayfa kaynaklı pdf yanıt",
+        "gizli pdf sohbet"
+      ],
+      "featuredImageAlt": "Çok sayfalı bir PDF üzerinde doğal sorular sorup sayfa kaynaklı yanıtlar alma görünümü",
+      "visualGuideAlt": "Kesin sayfa kaynaklarıyla çalışan yerel BM25 arama akışı rehberi",
+      "visualGuideCaption": "Yerel sayfa indeksleme doğrulanabilir alıntılar sunar ve eksik bilgileri dürüstçe bildirir.",
+      "excerpt": "90 sayfalık bir kılavuzda tek bir madde mi arıyorsunuz? Kendi sözlerinizle sorun ve doğrudan kaynak sayfaya gidin.",
+      "intro": [
+        "Ctrl+F yalnızca birebir kelimeyi bilir; sözleşmede «bildirim süresi» yazıyorken siz «iptal» ararsanız boşa döner. Seksen sayfayı tek tek okumak ciddi zaman alır.",
+        "[PDF ile Sohbet](/chat-with-pdf) her sayfayı tarayıcınızda yerel indeksler ve kaynaklı yanıt sunar; bulut AI yalnızca onayınızla devreye girer."
+      ],
+      "sections": [
+        {
+          "heading": "Yerel İndeksleme ve Sayfa Kaynakları Neden Önemlidir?",
+          "paragraphs": [
+            "Dosya açıldığında tarayıcı metni sayfa bazlı çıkarır ve uzun belgeleri sayfa numaralı parçalara böler. Yerel BM25 sıralaması en ilgili satırları anında yakalar."
+          ],
+          "bullets": [
+            "Uzun PDF’leri yerel tarayıcı RAM belleğinde hızlıca indeksler.",
+            "Her iddiayı kontrol edebilmeniz için kesin sayfa numarası gösterir.",
+            "Belgede bilgi yoksa uydurmadan dürüstçe eşleşme olmadığını bildirir.",
+            "Bulut AI’ye metin göndermeden önce açık onay şartı arar."
+          ],
+          "subsections": [
+            {
+              "heading": "Daha Net Alıntılar İçin Doğru Soru Yazma",
+              "paragraphs": [
+                "Genel yerine hedefli sorular çok daha keskin yanıt getirir: «her şeyi anlat» yerine «yenilemeyi iptal etmek için kaç gün önceden bildirmeliyim?» şeklinde sorun."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım Herhangi Bir PDF’ye Soru Sorma",
+          "paragraphs": [
+            "Kılavuz, sözleşme ve ders kitaplarında doğrulanabilir yanıtlara hızla ulaşın:"
+          ],
+          "bullets": [
+            "Adım 1: [PDF ile Sohbet](/chat-with-pdf) sayfasını açıp dosyayı yerel yükleyin.",
+            "Adım 2: Sayfa referansları dizinlenirken kısa süre bekleyin.",
+            "Adım 3: Maddeler, tarihler veya şartlarla ilgili açık sorular yazın.",
+            "Adım 4: Kaynak sayfayla birlikte yanıtı inceleyin; bulutu sadece onaylarsanız açın."
+          ]
+        },
+        {
+          "heading": "Gerçek Kullanım Alanları, Ön OCR ve Kontrol",
+          "paragraphs": [
+            "Destek ekipleri kalın cihaz kılavuzlarında hata kodlarını saniyeler içinde bulur; öğrenciler de uydurma bilgi riski olmadan tanımları kontrol eder. Taranmış dosyada metin çıkmazsa önce [OCR PDF](/ocr-pdf) çalıştırın veya [PDF Belge Analizi](/pdf-document-analysis) ile denetleyin.",
+            "Genel özet için [AI PDF Özetleyici](/ai-pdf-summarizer), çalışma taslakları içinse [PDF’den Notlara](/pdf-to-notes) kullanabilirsiniz. Kritik tarihleri ve tutarları daima kaynak sayfada yeniden doğrulayın."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Her yanıtın hangi sayfadan geldiği gösteriliyor mu?",
+          "answer": "Evet. Her alıntı doğrudan doğrulayabilmeniz için kesin sayfa numarasıyla etiketlenir."
+        },
+        {
+          "question": "PDF’m otomatik olarak bulut AI’ye gidiyor mu?",
+          "answer": "Hayır. Ayrıştırma ve BM25 arama yereldir; bulut yalnızca açık onayınızla çalışır."
+        },
+        {
+          "question": "Sorduğum bilgi PDF içinde yoksa ne olur?",
+          "answer": "Sistem veri uydurmaktan kaçınır ve belgede eşleşme bulunmadığını açıkça söyler."
+        }
+      ],
+      "conclusion": [
+        "Sayfa kaynaklı yanıtlar yorucu kaydırmayı hızlı ve güvenli araştırmaya dönüştürür. Hemen [PDF ile Sohbet](/chat-with-pdf) aracını açın.",
+        "Uzun sözleşmeleri, teknik raporları veya ders notlarını sorgularken genel ifadeler yerine doğrudan belgede geçen terimlerle kısa ve odaklı sorular sormak daha güvenilir sonuç verir. Yanıtla birlikte sunulan sayfa atıflarını mutlaka orijinal PDF sayfasında açıp çevre paragraflarla birlikte doğrulayın. Böylece rapora veya ekip e-postasına yalnızca kanıtlı bilgileri aktarır, yanlış yorumlama riskini azaltır ve hassas belgeleri gereksiz yere dış hizmetlere göndermeden hızlıca inceleyebilirsiniz.",
+        "Sık sorduğunuz soruları ve doğruladığınız sayfa numaralarını dosyanın yanında kısa bir liste olarak tutmak, ekip arkadaşlarınızın aynı bilgileri tekrar aramadan hızla kontrol etmesini sağlar."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "pl",
+      "slug": "czat-z-pdf-cytaty-stron",
+      "title": "Czat z PDF: Zadawaj pytania i otrzymuj odpowiedzi z cytowaniem stron",
+      "shortTitle": "Czat z PDF",
+      "category": "Poradniki AI i OCR",
+      "tags": [
+        "Czat z PDF",
+        "Pytania do PDF",
+        "Cytaty stron",
+        "Lokalne wyszukiwanie"
+      ],
+      "seoTitle": "Czat z PDF za darmo — Odpowiedzi z numerem strony",
+      "seoDescription": "Indeksuj strony PDF lokalnie w przeglądarce, zadawaj pytania z dokładnymi cytatami stron i włączaj AI w chmurze wyłącznie za swoją zgodą.",
+      "keywords": [
+        "czat z pdf za darmo",
+        "zadaj pytanie do pdf",
+        "q&a pdf cytowanie stron",
+        "prywatna rozmowa z pdf"
+      ],
+      "featuredImageAlt": "Zadawanie naturalnych pytań do wielostronicowego PDF z odpowiedziami cytującymi strony",
+      "visualGuideAlt": "Schemat lokalnego wyszukiwania BM25 z dokładnymi numerami stron w Czat z PDF",
+      "visualGuideCaption": "Lokalne indeksowanie stron podaje weryfikowalne cytaty i uczciwie sygnalizuje brak danych.",
+      "excerpt": "Szukasz jednej klauzuli w 90-stronicowym podręczniku? Zapytaj własnymi słowami i przejdź prosto do właściwej strony.",
+      "intro": [
+        "Ctrl+F działa, gdy znasz dokładne słowo, lecz zawodzi, gdy w umowie widnieje «okres wypowiedzenia», a Ty wpisujesz «anuluj». Przeglądanie osiemdziesięciu stron ręcznie zabiera dużo czasu.",
+        "Dzięki [Czat z PDF](/chat-with-pdf) każda strona jest indeksowana lokalnie w przeglądarce z cytatami, a chmura AI działa tylko za wyraźną zgodą."
+      ],
+      "sections": [
+        {
+          "heading": "Jak działa lokalne indeksowanie i dlaczego cytaty są ważne",
+          "paragraphs": [
+            "Po wczytaniu przeglądarka pobiera tekst strona po stronie i dzieli długie pliki na fragmenty z numerem strony. Lokalny algorytm BM25 od razu wskazuje najtrafniejsze akapity."
+          ],
+          "bullets": [
+            "Indeksuje długie pliki PDF lokalnie w pamięci RAM przeglądarki.",
+            "Pokazuje dokładne numery stron ułatwiające szybką weryfikację faktów.",
+            "Uczciwie informuje, gdy dokument nie zawiera poszukiwanej informacji.",
+            "Wymaga wyraźnej zgody przed wysłaniem tekstu do AI w chmurze."
+          ],
+          "subsections": [
+            {
+              "heading": "Jak pisać lepsze pytania",
+              "paragraphs": [
+                "Konkretne pytania dają czystsze cytaty: zamiast «opowiedz wszystko» zapytaj «jaki jest termin rezygnacji przed odnowieniem?» lub «jakie koszty są wykluczone?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak zadawać pytania dowolnemu plikowi PDF",
+          "paragraphs": [
+            "Znajduj sprawdzalne odpowiedzi w instrukcjach, umowach i skryptach:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Czat z PDF](/chat-with-pdf) i wczytaj plik lokalnie.",
+            "Krok 2: Poczekaj chwilę na zakończenie indeksowania stron.",
+            "Krok 3: Wpisz precyzyjne pytania dotyczące zapisów, dat lub wymagań.",
+            "Krok 4: Przejrzyj odpowiedź obok wskazanej strony; chmurę włączaj tylko za zgodą."
+          ]
+        },
+        {
+          "heading": "Przykłady użycia, wcześniejszy OCR i kontrola",
+          "paragraphs": [
+            "Technicy błyskawicznie odnajdują kody błędów w grubych instrukcjach, a studenci sprawdzają definicje bez zmyślonych informacji. Gdy skan nie zwraca tekstu, przepuść go przez [OCR PDF](/ocr-pdf) lub sprawdź w [Analiza dokumentu PDF](/pdf-document-analysis).",
+            "Do szybkiego zarysu użyj najpierw [Streszczacz PDF AI](/ai-pdf-summarizer), a notatki do nauki przygotuj w [PDF do notatek](/pdf-to-notes). Kluczowe kwoty i terminy zawsze weryfikuj na cytowanej stronie."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy narzędzie pokazuje stronę pochodzenia każdej odpowiedzi?",
+          "answer": "Tak. Każdy fragment ma przypisany dokładny numer strony do natychmiastowej kontroli."
+        },
+        {
+          "question": "Czy PDF jest automatycznie wysyłany do chmury?",
+          "answer": "Nie. Parsowanie i wyszukiwanie BM25 są lokalne; chmura wymaga jawnego zezwolenia."
+        },
+        {
+          "question": "Co jeśli w dokumencie brak odpowiedzi?",
+          "answer": "System nie zmyśla odpowiedzi i wyraźnie informuje o braku dowodów w pliku."
+        }
+      ],
+      "conclusion": [
+        "Odpowiedzi z cytowaniem stron zastępują żmudne przewijanie szybkim i bezpiecznym wyszukiwaniem. Otwórz [Czat z PDF](/chat-with-pdf) już teraz.",
+        "Pracując z obszernymi raportami, umowami lub materiałami naukowymi, dziel złożone zagadnienia na krótsze pytania zawierające konkretne pojęcia z dokumentu. Każdy podany numer strony sprawdź od razu w oryginalnym pliku PDF, aby ocenić pełny kontekst akapitu przed przeniesieniem cytatu do własnej notatki, oferty lub pracy badawczej. Dzięki lokalnemu indeksowaniu przeglądarkowemu szybciej oddzielasz fakty od domysłów i zachowujesz lepszą kontrolę nad poufnymi danymi.",
+        "Zapisuj najważniejsze pytania wraz ze sprawdzonymi numerami stron w krótkiej notatce obok pliku PDF, aby pozostali członkowie zespołu szybko dotarli do właściwego fragmentu."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "id",
+      "slug": "chat-dengan-pdf-kutipan-halaman",
+      "title": "Chat dengan PDF: Ajukan Pertanyaan & Dapatkan Jawaban Bersumber Halaman",
+      "shortTitle": "Chat dengan PDF",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "Chat dengan PDF",
+        "Tanya jawab PDF",
+        "Kutipan halaman",
+        "Pencarian lokal"
+      ],
+      "seoTitle": "Chat dengan PDF Gratis — Jawaban Kutipan Halaman",
+      "seoDescription": "Indeks halaman PDF secara lokal di browser untuk tanya jawab dengan kutipan nomor halaman akurat, plus AI cloud opsional hanya atas izin Anda.",
+      "keywords": [
+        "chat dengan pdf online gratis",
+        "ajukan pertanyaan ke pdf",
+        "tanya jawab pdf kutipan halaman",
+        "obrolan pdf privat"
+      ],
+      "featuredImageAlt": "Mengajukan pertanyaan bahasa sehari-hari pada PDF banyak halaman dengan jawaban berkutipan",
+      "visualGuideAlt": "Diagram pencarian lokal BM25 pada Chat dengan PDF beserta kutipan halaman akurat",
+      "visualGuideCaption": "Pengindeksan lokal per halaman memberi bukti yang bisa dicek dan jujur melapor jika info tidak ada.",
+      "excerpt": "Mencari satu pasal khusus di manual 90 halaman? Bertanyalah dengan bahasa alami dan langsung lompat ke halaman yang dikutip.",
+      "intro": [
+        "Ctrl+F hanya bekerja bila kata kuncinya persis sama, tetapi gagal jika kontrak menulis «masa pemberitahuan» sementara Anda mencari «batal». Membaca delapan puluh halaman secara manual sangat melelahkan.",
+        "Di [Chat dengan PDF](/chat-with-pdf), tiap halaman diindeks lokal di browser agar Anda memperoleh kutipan pasti; AI cloud hanya aktif atas persetujuan."
+      ],
+      "sections": [
+        {
+          "heading": "Cara Kerja Indeks Lokal dan Pentingnya Kutipan Halaman",
+          "paragraphs": [
+            "Saat file dimuat, browser membaca teks per halaman dan memotong dokumen panjang menjadi bagian bernomor halaman. Pemeringkatan BM25 lokal langsung menampilkan kutipan paling relevan."
+          ],
+          "bullets": [
+            "Mengindeks PDF tebal secara lokal di memori RAM browser.",
+            "Menampilkan nomor halaman tepat agar tiap jawaban mudah diperiksa.",
+            "Memberi tahu jujur bila dokumen tidak memuat informasi yang diminta.",
+            "Wajib meminta izin eksplisit sebelum mengirim teks ke AI cloud."
+          ],
+          "subsections": [
+            {
+              "heading": "Menulis Pertanyaan agar Kutipan Lebih Akurat",
+              "paragraphs": [
+                "Pertanyaan fokus menghasilkan bukti yang jauh lebih bersih: ketimbang «ceritakan semuanya», tanyakan «berapa batas waktu pembatalan perpanjangan?» atau «biaya apa saja yang dikecualikan?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Bertanya pada Dokumen PDF Apa Pun",
+          "paragraphs": [
+            "Temukan jawaban terverifikasi di dalam panduan, kontrak, dan buku ajar:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Chat dengan PDF](/chat-with-pdf) dan muat file secara lokal.",
+            "Langkah 2: Tunggu sejenak selagi halaman diindeks beserta referensinya.",
+            "Langkah 3: Ketik pertanyaan jelas tentang pasal, tenggat, atau aturan.",
+            "Langkah 4: Baca jawaban di samping halaman kutipan; aktifkan cloud hanya jika setuju."
+          ]
+        },
+        {
+          "heading": "Contoh Praktis, OCR Awal, dan Pemeriksaan",
+          "paragraphs": [
+            "Teknisi dukungan menemukan kode galat di buku manual tebal dalam hitungan detik, sementara mahasiswa meninjau fakta tanpa informasi karangan. Jika file pindaian tidak memiliki teks, jalankan [OCR PDF](/ocr-pdf) lebih dulu atau periksa memakai [Analisis Dokumen PDF](/pdf-document-analysis).",
+            "Untuk gambaran menyeluruh mulai dari [Peringkas PDF AI](/ai-pdf-summarizer) dan buat catatan belajar di [PDF ke Catatan](/pdf-to-notes). Pastikan selalu memverifikasi angka penting langsung di halaman sumber."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah tampil nomor halaman sumber tiap jawaban?",
+          "answer": "Ya. Setiap kutipan diberi nomor halaman akurat agar mudah dicocokkan langsung."
+        },
+        {
+          "question": "Apakah PDF saya otomatis diunggah ke cloud?",
+          "answer": "Tidak. Parsing dan pencarian BM25 berjalan lokal; cloud butuh izin eksplisit Anda."
+        },
+        {
+          "question": "Bagaimana jika jawabannya tidak ada di PDF?",
+          "answer": "Sistem menghindari jawaban karangan dan memberi tahu secara jelas saat tidak ada bukti."
+        }
+      ],
+      "conclusion": [
+        "Jawaban berkutipan halaman menggantikan gulir manual yang lambat menjadi pencarian cepat dan aman. Buka [Chat dengan PDF](/chat-with-pdf) sekarang.",
+        "Saat meninjau kontrak panjang, laporan tahunan, atau jurnal ilmiah, ajukan pertanyaan spesifik yang memakai istilah asli di dalam dokumen agar pencocokan halaman lebih tajam. Setelah jawaban muncul, buka nomor halaman yang dikutip untuk memeriksa konteks paragraf secara utuh sebelum menyalinnya ke laporan tim atau catatan belajar."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "th",
+      "slug": "chat-kap-pdf-ang-ing-naa",
+      "title": "แชตกับ PDF: ถามคำถามและรับคำตอบพร้อมอ้างอิงเลขหน้าแบบส่วนตัว",
+      "shortTitle": "แชตกับ PDF",
+      "category": "คู่มือ AI และ OCR",
+      "tags": [
+        "แชตกับ PDF",
+        "ถามตอบ PDF",
+        "อ้างอิงหน้า",
+        "ค้นหาในเครื่อง"
+      ],
+      "seoTitle": "แชตกับ PDF ฟรี — ตอบคำถามพร้อมอ้างอิงเลขหน้า",
+      "seoDescription": "ทำดัชนีหน้า PDF ในเครื่องบนเบราว์เซอร์เพื่อถามคำถามพร้อมเลขหน้าอ้างอิงที่ตรวจสอบได้ และใช้คลาวด์ AI เฉพาะเมื่อคุณอนุญาตเท่านั้น",
+      "keywords": [
+        "แชตกับ pdf ฟรี",
+        "ถามคำถาม pdf",
+        "ถามตอบ pdf อ้างอิงหน้า",
+        "คุยกับ pdf ส่วนตัว"
+      ],
+      "featuredImageAlt": "การถามคำถามภาษาธรรมชาติกับไฟล์ PDF หลายหน้าและรับคำตอบพร้อมเลขหน้าอ้างอิง",
+      "visualGuideAlt": "แผนภาพการค้นหา BM25 ในเครื่องพร้อมเลขหน้าอ้างอิงแม่นยำ",
+      "visualGuideCaption": "การทำดัชนีในเครื่องให้คำตอบพร้อมเลขหน้าตรวจสอบได้และแจ้งตามตรงหากไม่มีข้อมูล",
+      "excerpt": "กำลังหาข้อกำหนดเดียวในคู่มือ 90 หน้าอยู่ใช่ไหม ถามด้วยภาษาปกติแล้วกระโดดไปยังหน้าอ้างอิงได้ทันที",
+      "intro": [
+        "Ctrl+F ใช้ได้ดีเมื่อรู้คำตรงตัว แต่พลาดได้หากเอกสารใช้คำอื่น การเลื่อนอ่านแปดสิบหน้าทีละบรรทัดเสียเวลามาก",
+        "[แชตกับ PDF](/chat-with-pdf) ทำดัชนีในเบราว์เซอร์เพื่อให้เลขหน้าอ้างอิงชัดเจน โดยคลาวด์ AI จะทำงานเฉพาะเมื่อคุณยินยอม"
+      ],
+      "sections": [
+        {
+          "heading": "หลักการทำดัชนีในเครื่องและเหตุผลที่ต้องอ้างอิงหน้า",
+          "paragraphs": [
+            "เบราว์เซอร์ดึงข้อความแยกตามหน้าและแบ่งเอกสารยาวเป็นส่วนพร้อมเลขหน้า จากนั้นใช้ BM25 ค้นข้อความที่ตรงที่สุดทันที:"
+          ],
+          "bullets": [
+            "ทำดัชนี PDF ยาวได้ภายใน RAM เบราว์เซอร์",
+            "แสดงเลขหน้าจริงเพื่อตรวจสอบย้อนกลับได้ง่าย",
+            "แจ้งตรงไปตรงมาเมื่อไม่พบคำตอบในเอกสาร",
+            "ต้องได้รับคำยินยอมก่อนส่งข้อความไปคลาวด์ AI"
+          ],
+          "subsections": [
+            {
+              "heading": "วิธีตั้งคำถามให้ได้คำตอบแม่นยำขึ้น",
+              "paragraphs": [
+                "ควรถามเจาะจงทีละประเด็น เช่น “ต้องแจ้งยกเลิกก่อนต่ออายุกี่วัน” แทนคำถามกว้างเกินไป"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการถามคำถามกับไฟล์ PDF",
+          "paragraphs": [
+            "ค้นหาคำตอบที่ตรวจได้จริงจากคู่มือ สัญญา และตำราเรียน:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [แชตกับ PDF](/chat-with-pdf) และโหลดไฟล์ในเครื่อง",
+            "ขั้นที่ 2: รอสักครู่ขณะระบบทำดัชนีตามเลขหน้า",
+            "ขั้นที่ 3: พิมพ์คำถามชัดเจนเกี่ยวกับเงื่อนไขหรือวันที่",
+            "ขั้นที่ 4: ตรวจคำตอบเทียบกับหน้าที่อ้างอิง"
+          ]
+        },
+        {
+          "heading": "ตัวอย่างการใช้งานและ OCR เบื้องต้น",
+          "paragraphs": [
+            "ช่างเทคนิคค้นรหัสผิดพลาดได้ทันใจและนักเรียนเช็กข้อมูลสำคัญได้แบบไม่แต่งเติม หากเป็นไฟล์สแกนให้ใช้ [OCR PDF](/ocr-pdf) หรือตรวจด้วย [วิเคราะห์เอกสาร PDF](/pdf-document-analysis) ก่อน ดูภาพรวมที่ [สรุป PDF ด้วย AI](/ai-pdf-summarizer) และจัดโน้ตที่ [PDF เป็นโน้ต](/pdf-to-notes)"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "แสดงเลขหน้าของแต่ละคำตอบไหม?",
+          "answer": "แสดง ทุกข้อความที่ดึงมาจะมีเลขหน้าชัดเจนให้ตรวจสอบ"
+        },
+        {
+          "question": "ไฟล์ PDF ถูกส่งไปคลาวด์อัตโนมัติไหม?",
+          "answer": "ไม่ การค้นหา BM25 ทำงานในเครื่องและคลาวด์ต้องขออนุญาตก่อน"
+        },
+        {
+          "question": "ถ้าคำตอบไม่อยู่ใน PDF ล่ะ?",
+          "answer": "ระบบไม่เดาคำตอบและจะแจ้งชัดว่าไม่พบข้อมูลในไฟล์"
+        }
+      ],
+      "conclusion": [
+        "คำตอบพร้อมอ้างอิงหน้าช่วยให้ค้นหาได้เร็วและเชื่อถือได้ เปิด [แชตกับ PDF](/chat-with-pdf) ได้ทันที",
+        "เมื่อค้นหาข้อมูลจากสัญญาฉบับยาว รายงานวิจัย หรือคู่มือทางเทคนิค ควรตั้งคำถามสั้นและเจาะจงโดยใช้คำสำคัญที่ปรากฏจริงในเอกสาร หลังจากได้รับคำตอบพร้อมเลขหน้าอ้างอิงแล้ว ให้เปิดดูหน้านั้นในไฟล์ PDF ต้นฉบับเพื่อตรวจบริบทโดยรอบก่อนนำไปใช้ในรายงาน"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "vi",
+      "slug": "tro-chuyen-voi-pdf-trich-dan-trang",
+      "title": "Trò chuyện với PDF: Đặt câu hỏi và nhận trích dẫn số trang chính xác",
+      "shortTitle": "Trò chuyện với PDF",
+      "category": "Hướng dẫn AI & OCR",
+      "tags": [
+        "Trò chuyện với PDF",
+        "Hỏi đáp PDF",
+        "Trích dẫn trang",
+        "Tìm cục bộ"
+      ],
+      "seoTitle": "Trò chuyện với PDF miễn phí — Có trích dẫn số trang",
+      "seoDescription": "Lập chỉ mục trang PDF cục bộ trong trình duyệt để hỏi đáp kèm số trang chính xác; chỉ gọi AI đám mây khi bạn đồng ý rõ ràng.",
+      "keywords": [
+        "trò chuyện với pdf miễn phí",
+        "hỏi đáp tài liệu pdf",
+        "pdf có trích dẫn số trang",
+        "chat với pdf riêng tư"
+      ],
+      "featuredImageAlt": "Đặt câu hỏi tự nhiên trên PDF nhiều trang và nhận câu trả lời kèm số trang trích dẫn",
+      "visualGuideAlt": "Sơ đồ tìm kiếm cục bộ BM25 kèm trích dẫn trang chính xác trong PDF",
+      "visualGuideCaption": "Chỉ mục trang cục bộ đưa ra trích dẫn kiểm chứng được và báo trung thực nếu thiếu dữ liệu.",
+      "excerpt": "Cần tìm một điều khoản trong sổ tay 90 trang? Hỏi bằng câu tự nhiên và nhảy thẳng tới đúng trang trích dẫn.",
+      "intro": [
+        "Ctrl+F chỉ tìm đúng từ khóa trùng khớp, dễ bỏ sót khi tài liệu dùng từ khác.",
+        "[Trò chuyện với PDF](/chat-with-pdf) lập chỉ mục ngay trong trình duyệt để trả về số trang chính xác; AI đám mây chỉ bật khi bạn cho phép."
+      ],
+      "sections": [
+        {
+          "heading": "Cách chỉ mục cục bộ và trích dẫn trang hoạt động",
+          "paragraphs": [
+            "Trình duyệt tách văn bản theo từng trang và xếp hạng BM25 cục bộ:"
+          ],
+          "bullets": [
+            "Lập chỉ mục PDF dài ngay trong RAM trình duyệt.",
+            "Ghi rõ số trang giúp đối chiếu tức thì.",
+            "Báo trung thực khi tài liệu không có thông tin.",
+            "Chỉ gửi văn bản lên đám mây khi được bạn đồng ý."
+          ],
+          "subsections": [
+            {
+              "heading": "Đặt câu hỏi ngắn gọn rõ ý",
+              "paragraphs": [
+                "Câu hỏi cụ thể như «thời hạn báo hủy gia hạn là bao lâu?» cho trích dẫn sát hơn câu hỏi quá chung chung."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước hỏi đáp với mọi tệp PDF",
+          "paragraphs": [
+            "Thực hiện nhanh trong 4 bước:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Trò chuyện với PDF](/chat-with-pdf) và nạp tệp cục bộ.",
+            "Bước 2: Đợi hệ thống lập chỉ mục theo trang.",
+            "Bước 3: Gõ câu hỏi rõ ràng về điều khoản hay thời hạn.",
+            "Bước 4: Kiểm tra trích dẫn cạnh số trang tương ứng."
+          ]
+        },
+        {
+          "heading": "Kết hợp OCR và công cụ tóm tắt",
+          "paragraphs": [
+            "Nếu là bản quét ảnh, hãy chạy [OCR PDF](/ocr-pdf) hoặc xem trong [Phân tích PDF](/pdf-document-analysis) trước. Tổng quan nhanh dùng [Tóm tắt PDF AI](/ai-pdf-summarizer), lập dàn ý dùng [PDF sang ghi chú](/pdf-to-notes)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có hiển thị số trang nguồn không?",
+          "answer": "Có, mỗi trích dẫn đều kèm số trang chính xác."
+        },
+        {
+          "question": "Tệp có tự tải lên đám mây không?",
+          "answer": "Không, tìm kiếm BM25 cục bộ và đám mây cần đồng ý rõ."
+        },
+        {
+          "question": "Nếu PDF không chứa câu trả lời thì sao?",
+          "answer": "Hệ thống báo rõ không tìm thấy thay vì tự bịa thông tin."
+        }
+      ],
+      "conclusion": [
+        "Hỏi đáp kèm trích dẫn giúp tra cứu nhanh và đáng tin cậy. Mở [Trò chuyện với PDF](/chat-with-pdf) ngay.",
+        "Khi làm việc với hợp đồng dài, báo cáo kỹ thuật hoặc giáo trình nhiều chương, hãy chia câu hỏi thành từng ý cụ thể có chứa thuật ngữ gốc xuất hiện trong tệp. Mỗi khi nhận được trích dẫn số trang, bạn nên mở lại đúng trang PDF đó để đối chiếu toàn bộ ngữ cảnh trước khi đưa dữ liệu vào biên bản họp, bài nghiên cứu hay email gửi khách hàng nhằm bảo đảm tính chính xác và minh bạch."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "sv",
+      "slug": "chatta-med-pdf-sidhanvisningar",
+      "title": "Chatta med PDF: Ställ frågor och få svar med tydliga sidhänvisningar",
+      "shortTitle": "Chatta med PDF",
+      "category": "AI- och OCR-guider",
+      "tags": [
+        "Chatta med PDF",
+        "PDF-frågor",
+        "Sidhänvisning",
+        "Lokal sökning"
+      ],
+      "seoTitle": "Chatta med PDF gratis — Svar med sidhänvisningar",
+      "seoDescription": "Indexera PDF-sidor lokalt i webbläsaren för snabba frågor med exakta sidhänvisningar, plus valfri moln-AI enbart efter ditt samtycke.",
+      "keywords": [
+        "chatta med pdf gratis",
+        "ställa frågor till pdf",
+        "pdf q&a med sidnummer",
+        "privat pdf chatt"
+      ],
+      "featuredImageAlt": "Naturliga frågor till en flersidig PDF med svar som visar exakta sidhänvisningar",
+      "visualGuideAlt": "Diagram över lokal BM25-sökning i Chatta med PDF med sidnummer",
+      "visualGuideCaption": "Lokal sidindexering ger kontrollerbara citat och säger ärligt till när uppgift saknas.",
+      "excerpt": "Letar du efter en särskild klausul i en 90-sidig manual? Fråga med egna ord och hoppa direkt till rätt sida.",
+      "intro": [
+        "Ctrl+F fungerar bara när du kan det exakta ordet, men missar om avtalet skriver «uppsägningstid» medan du söker «avbryta». Att bläddra genom åttio sidor tar onödig tid.",
+        "Med [Chatta med PDF](/chat-with-pdf) indexeras varje sida lokalt i webbläsaren för säkra sidcitat; moln-AI aktiveras bara med ditt uttryckliga samtycke."
+      ],
+      "sections": [
+        {
+          "heading": "Hur lokal indexering med sidhänvisningar fungerar",
+          "paragraphs": [
+            "När filen läses in hämtar webbläsaren text sida för sida och delar långa dokument i stycken märkta med sidnummer. Lokal BM25-rankning hittar genast de mest träffsäkra passagerna."
+          ],
+          "bullets": [
+            "Indexerar långa PDF:er lokalt i webbläsarens RAM-minne.",
+            "Visar exakta sidnummer så att varje påstående snabbt kan granskas.",
+            "Meddelar ärligt när dokumentet saknar begärd information.",
+            "Kräver uttryckligt samtycke före all textöverföring till moln-AI."
+          ],
+          "subsections": [
+            {
+              "heading": "Så formulerar du skarpare frågor",
+              "paragraphs": [
+                "Specifika frågor ger renare citat: i stället för «berätta allt» kan du fråga «vilken uppsägningstid gäller före förlängning?» eller «vilka kostnader är undantagna?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Ställ frågor till valfri PDF",
+          "paragraphs": [
+            "Hitta verifierbara svar i manualer, avtal och kursmaterial:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Chatta med PDF](/chat-with-pdf) och ladda filen lokalt.",
+            "Steg 2: Vänta ett ögonblick medan sidorna indexeras med referenser.",
+            "Steg 3: Skriv tydliga frågor om klausuler, datum eller villkor.",
+            "Steg 4: Läs svaret ihop med sidhänvisningen; använd moln endast vid samtycke."
+          ]
+        },
+        {
+          "heading": "Praktisk nytta, OCR i förväg och kontroll",
+          "paragraphs": [
+            "Supporttekniker hittar felkoder i tjocka manualer på sekunder och studenter stämmer av datum utan påhittad fakta. Om en skanning inte ger någon text kör du först [OCR PDF](/ocr-pdf) eller kontrollerar via [PDF-dokumentanalys](/pdf-document-analysis).",
+            "För en snabb överblick börjar du med [AI PDF-sammanfattare](/ai-pdf-summarizer) och skapar studieöversikter i [PDF till Anteckningar](/pdf-to-notes). Kontrollera alltid belopp och tidsfrister direkt på källsidan."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Visas vilken sida varje svar kommer ifrån?",
+          "answer": "Ja. Varje textutdrag kopplas till exakt sidnummer för omedelbar kontroll."
+        },
+        {
+          "question": "Skickas PDF:en automatiskt till molnet?",
+          "answer": "Nej. Inläsning och BM25-sökning är lokala; moln kräver uttryckligt godkännande."
+        },
+        {
+          "question": "Vad händer om svaret inte finns i PDF:en?",
+          "answer": "Systemet undviker att gissa och talar tydligt om när underlag saknas."
+        }
+      ],
+      "conclusion": [
+        "Sidhänvisade svar ersätter långsam skrollning med snabb och kontrollerbar sökning. Öppna [Chatta med PDF](/chat-with-pdf) direkt.",
+        "När du analyserar långa avtal, tekniska manualer eller forskningsrapporter lönar det sig att ställa korta, konkreta frågor med termer som faktisk förekommer i texten. Öppna sedan varje angiven sida i originaldokumentet för att granska hela styckets sammanhang innan du citerar uppgiften i ett beslutsunderlag, mötesprotokoll eller e-postmeddelande, så att inga viktiga reservationer eller undantag missas längs vägen.",
+        "Spara gärna dina viktigaste frågor och verifierade sidhänvisningar i en kort lista intill PDF-filen så att kollegor snabbt hittar tillbaka till rätt källa senare."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "ca",
+      "slug": "xatejar-amb-pdf-cites-pagina",
+      "title": "Xatejar amb PDF: Fes preguntes i rep respostes amb cites de pàgina",
+      "shortTitle": "Xateja amb PDF",
+      "category": "Guies d’IA i OCR",
+      "tags": [
+        "Xatejar amb PDF",
+        "Preguntes PDF",
+        "Cites pàgina",
+        "Cerca local"
+      ],
+      "seoTitle": "Xatejar amb PDF gratis — Respostes amb cita de pàgina",
+      "seoDescription": "Indexa pàgines PDF localment al navegador per fer preguntes amb cites exactes de pàgina i IA al núvol opcional només amb el teu permís.",
+      "keywords": [
+        "xatejar amb pdf gratis",
+        "fer preguntes a un pdf",
+        "q&a pdf amb cites",
+        "parlar amb pdf privat"
+      ],
+      "featuredImageAlt": "Preguntes en llenguatge natural sobre un PDF multipàgina amb respostes citades",
+      "visualGuideAlt": "Diagrama de cerca local BM25 amb cites exactes de pàgina dins Xatejar amb PDF",
+      "visualGuideCaption": "La indexació local per pàgina ofereix fonts verificables i avisa honestament si manca el resultat.",
+      "excerpt": "Busques una clàusula concreta en un manual de 90 pàgines? Pregunta amb les teves paraules i ves directe a la pàgina citada.",
+      "intro": [
+        "Ctrl+F serveix quan saps la paraula exacta, però falla si el contracte diu «preavís» i cerques «cancel·lar». Llegir vuitanta pàgines a mà costa massa temps.",
+        "Amb [Xateja amb PDF](/chat-with-pdf) cada pàgina s’indexa localment al navegador per a cites fiables; la IA al núvol només actua amb permís explícit."
+      ],
+      "sections": [
+        {
+          "heading": "Com funciona la indexació local i per què citar pàgines",
+          "paragraphs": [
+            "En obrir el fitxer el navegador extreu el text per pàgina i divideix documents extensos en fragments amb número de pàgina. El rànquing local BM25 troba de seguida els passatges rellevants."
+          ],
+          "bullets": [
+            "Indexa PDF llargs localment dins la RAM del navegador.",
+            "Mostra el número de pàgina exacte per verificar cada afirmació.",
+            "Informa honestament quan el document no conté la dada buscada.",
+            "Exigeix consentiment explícit abans d’enviar text a una IA al núvol."
+          ],
+          "subsections": [
+            {
+              "heading": "Redactar preguntes més precises",
+              "paragraphs": [
+                "Les preguntes concretes generen cites més netes: en lloc de «explica-ho tot», pregunta «quin termini hi ha per cancel·lar la renovació?» o «quines despeses queden excloses?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per preguntar a qualsevol PDF",
+          "paragraphs": [
+            "Troba respostes verificables dins manuals, contractes i apunts:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Xateja amb PDF](/chat-with-pdf) i carrega el fitxer localment.",
+            "Pas 2: Espera un moment mentre s’indexen les pàgines amb referències.",
+            "Pas 3: Escriu preguntes clares sobre clàusules, terminis o normes.",
+            "Pas 4: Revisa la resposta amb la pàgina citada i activa el núvol només si hi consents."
+          ]
+        },
+        {
+          "heading": "Exemples pràctics, OCR previ i comprovació",
+          "paragraphs": [
+            "Els tècnics troben codis d’error en manuals gruixuts en segons i els estudiants comproven dates sense invents externs. Si un escaneig no retorna text, passa’l abans per [OCR PDF](/ocr-pdf) o mira’l a [Anàlisi de documents PDF](/pdf-document-analysis).",
+            "Per a una visió general inicial prova [Resumidor PDF IA](/ai-pdf-summarizer) i crea apunts a [PDF a Notes](/pdf-to-notes). Contrasta sempre imports i dates directament a la pàgina citada."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mostra la pàgina d’on surt cada resposta?",
+          "answer": "Sí. Cada fragment porta el número exacte de pàgina per a una comprovació ràpida."
+        },
+        {
+          "question": "El PDF es puja automàticament al núvol?",
+          "answer": "No. Lectura i cerca BM25 són locals; el núvol exigeix consentiment explícit."
+        },
+        {
+          "question": "Què passa si la resposta no és dins el PDF?",
+          "answer": "El sistema no inventa dades i indica clarament que no hi ha coincidències."
+        }
+      ],
+      "conclusion": [
+        "Les respostes citades substitueixen el desplaçament lent per una cerca àgil i privada. Obre [Xateja amb PDF](/chat-with-pdf) ara mateix.",
+        "Quan consultis contractes llargs o informes extensos, formula preguntes breus amb termes exactes del document i comprova sempre la pàgina citada abans de compartir conclusions."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "bg",
+      "slug": "chat-s-pdf-citati-stranici",
+      "title": "Чат с PDF: задавайте въпроси и получавайте отговори с номера на страници",
+      "shortTitle": "Чат с PDF",
+      "category": "Ръководства за ИИ и OCR",
+      "tags": [
+        "Чат с PDF",
+        "Въпроси към PDF",
+        "Цитати страници",
+        "Локално търсене"
+      ],
+      "seoTitle": "Чат с PDF безплатно — отговори с номер на страница",
+      "seoDescription": "Индексирайте PDF страници локално в браузъра за въпроси с точни цитати и опционален облачен ИИ само след изрично съгласие.",
+      "keywords": [
+        "чат с pdf безплатно",
+        "задай въпрос към pdf",
+        "отговори pdf с номера страници",
+        "поверителен чат pdf"
+      ],
+      "featuredImageAlt": "Въпроси на естествен език към многостраничен PDF с отговори и посочени страници",
+      "visualGuideAlt": "Схема на локално BM25 търсене с точни номера на страници в Чат с PDF",
+      "visualGuideCaption": "Локалната индексация по страници дава проверими цитати и честно съобщава при липса на данни.",
+      "excerpt": "Търсите конкретна клауза в ръководство от 90 страници? Попитайте със свои думи и отидете право на точната страница.",
+      "intro": [
+        "Ctrl+F помага само при точна дума, но пропуска, когато договорът казва «предизвестие», а вие търсите «отказ». Четенето на осемдесет страници ръчно отнема време.",
+        "В [Чат с PDF](/chat-with-pdf) страниците се индексират локално в браузъра за ясни цитати, а облачният ИИ се включва само по ваше съгласие."
+      ],
+      "sections": [
+        {
+          "heading": "Как работи локалното индексиране с цитати",
+          "paragraphs": [
+            "При зареждане браузърът извлича текста по страници и дели дългите файлове на части с номер на страница. Локалният BM25 алгоритъм мигновено намира най-точните пасажи."
+          ],
+          "bullets": [
+            "Индексира дълги PDF файлове локално в паметта на браузъра.",
+            "Показва точни номера на страници за лесна проверка на всеки факт.",
+            "Честно съобщава, когато документът не съдържа търсената информация.",
+            "Изисква изрично съгласие преди изпращане към облачен ИИ."
+          ],
+          "subsections": [
+            {
+              "heading": "Как да задавате по-точни въпроси",
+              "paragraphs": [
+                "Конкретните въпроси носят по-чисти цитати: вместо «разкажи всичко», попитайте «какъв е срокът за прекратяване преди подновяване?» или «кои разходи са изключени?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпки за задаване на въпроси към всеки PDF",
+          "paragraphs": [
+            "Откривайте проверими отговори в наръчници, договори и учебници:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Чат с PDF](/chat-with-pdf) и заредете файла локално.",
+            "Стъпка 2: Изчакайте миг, докато страниците се индексират.",
+            "Стъпка 3: Въведете ясни въпроси относно клаузи, срокове или условия.",
+            "Стъпка 4: Сверете отговора с посочената страница; облака пускайте само по съгласие."
+          ]
+        },
+        {
+          "heading": "Практически примери, предварителен OCR и проверка",
+          "paragraphs": [
+            "Техниците намират кодове за грешки в дебели ръководства за секунди, а студентите проверяват дати без измислени данни. Ако сканът не дава текст, минете през [OCR PDF](/ocr-pdf) или проверете в [Анализ на PDF документи](/pdf-document-analysis).",
+            "За обща картина започнете с [ИИ обобщаване на PDF](/ai-pdf-summarizer), а за конспекти ползвайте [PDF към бележки](/pdf-to-notes). Винаги сверявайте сумите и сроковете на посочената страница."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Показва ли се страницата за всеки отговор?",
+          "answer": "Да. Всеки откъс носи точния си номер на страница за моментална проверка."
+        },
+        {
+          "question": "Качва ли се PDF автоматично в облака?",
+          "answer": "Не. Извличането и BM25 търсенето са локални; облакът изисква изрично разрешение."
+        },
+        {
+          "question": "Какво става, ако отговорът липсва в PDF?",
+          "answer": "Системата не измисля отговори и ясно уведомява, че няма намерено съвпадение."
+        }
+      ],
+      "conclusion": [
+        "Отговорите с цитиране на страници заменят бавното прелистване с бърза и надеждна проверка. Отворете [Чат с PDF](/chat-with-pdf) сега.",
+        "Когато преглеждате дълги договори, технически наръчници или научни доклади, разделяйте запитванията на конкретни въпроси с реални термини от самия документ. След всеки отговор отваряйте посочения номер на страница в оригиналния PDF, за да проверите целия контекст на абзаца преди да цитирате данни в служебен отчет, презентация или бележка. Така по-лесно разграничавате преките факти от предположенията и пазите поверителните файлове под собствен контрол."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "el",
+      "slug": "synomilia-me-pdf-parapompes-selidon",
+      "title": "Συνομιλία με PDF: Κάντε ερωτήσεις με ακριβείς παραπομπές σελίδων",
+      "shortTitle": "Συνομιλία με PDF",
+      "category": "Οδηγοί AI και OCR",
+      "tags": [
+        "Συνομιλία με PDF",
+        "Ερωτήσεις PDF",
+        "Παραπομπές σελίδων",
+        "Τοπική αναζήτηση"
+      ],
+      "seoTitle": "Συνομιλία με PDF δωρεάν — Απαντήσεις με σελίδες",
+      "seoDescription": "Ευρετηριάστε σελίδες PDF τοπικά στον browser για ερωτήσεις με ακριβείς παραπομπές σελίδων και προαιρετικό cloud AI μόνο με συγκατάθεσή σας.",
+      "keywords": [
+        "συνομιλία με pdf δωρεάν",
+        "ερωτήσεις σε pdf",
+        "απαντήσεις pdf με σελίδες",
+        "ιδιωτικό chat pdf"
+      ],
+      "featuredImageAlt": "Ερωτήσεις φυσικής γλώσσας σε πολυσέλιδο PDF με απαντήσεις και παραπομπές σελίδων",
+      "visualGuideAlt": "Διάγραμμα τοπικής αναζήτησης BM25 με ακριβείς αριθμούς σελίδων",
+      "visualGuideCaption": "Η τοπική ευρετηρίαση ανά σελίδα δίνει επαληθεύσιμες παραπομπές και ειδοποιεί ειλικρινά αν λείπουν δεδομένα.",
+      "excerpt": "Ψάχνετε έναν συγκεκριμένο όρο σε εγχειρίδιο 90 σελίδων; Ρωτήστε με δικά σας λόγια και πηγαίνετε στην ακριβή σελίδα.",
+      "intro": [
+        "Το Ctrl+F βρίσκει μόνο την ακριβή λέξη, αλλά χάνει αν η σύμβαση λέει «προειδοποίηση» ενώ ψάχνετε «ακύρωση». Το διάβασμα ογδόντα σελίδων κοστίζει χρόνο.",
+        "Στη [Συνομιλία με PDF](/chat-with-pdf) κάθε σελίδα ευρετηριάζεται τοπικά στον browser για αξιόπιστες παραπομπές· το cloud AI λειτουργεί μόνο με άδειά σας."
+      ],
+      "sections": [
+        {
+          "heading": "Πώς λειτουργεί η τοπική ευρετηρίαση με παραπομπές",
+          "paragraphs": [
+            "Κατά το άνοιγμα ο browser εξάγει κείμενο ανά σελίδα και χωρίζει μεγάλα έγγραφα σε τμήματα με αριθμό σελίδας. Το τοπικό BM25 βρίσκει αμέσως τα πιο σχετικά αποσπάσματα."
+          ],
+          "bullets": [
+            "Ευρετηριάζει μεγάλα PDF τοπικά στη μνήμη RAM του browser.",
+            "Εμφανίζει ακριβείς αριθμούς σελίδων για γρήγορο έλεγχο κάθε στοιχείου.",
+            "Ενημερώνει ειλικρινά όταν το έγγραφο δεν περιέχει τη ζητούμενη πληροφορία.",
+            "Απαιτεί ρητή συγκατάθεση πριν στείλει κείμενο στο cloud AI."
+          ],
+          "subsections": [
+            {
+              "heading": "Διατυπώστε καλύτερες ερωτήσεις",
+              "paragraphs": [
+                "Συγκεκριμένες ερωτήσεις φέρνουν καθαρότερες παραπομπές: αντί για «πες μου τα πάντα», ρωτήστε «ποια είναι η προθεσμία ακύρωσης ανανέωσης;»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα για ερωτήσεις σε οποιοδήποτε PDF",
+          "paragraphs": [
+            "Βρείτε επαληθεύσιμες απαντήσεις σε εγχειρίδια, συμβάσεις και σημειώσεις:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε τη [Συνομιλία με PDF](/chat-with-pdf) και φορτώστε το αρχείο τοπικά.",
+            "Βήμα 2: Περιμένετε λίγο όσο ευρετηριάζονται οι σελίδες.",
+            "Βήμα 3: Γράψτε σαφείς ερωτήσεις για όρους, ημερομηνίες ή κανόνες.",
+            "Βήμα 4: Ελέγξτε την απάντηση δίπλα στη σελίδα· επιλέξτε cloud μόνο αν συμφωνείτε."
+          ]
+        },
+        {
+          "heading": "Χρήσεις, προηγούμενο OCR και επαλήθευση",
+          "paragraphs": [
+            "Οι τεχνικοί εντοπίζουν κωδικούς βλάβης σε μεγάλα εγχειρίδια μέσα σε δευτερόλεπτα και οι φοιτητές επιβεβαιώνουν ημερομηνίες χωρίς επινοήσεις. Αν ένα σάρωμα δεν έχει κείμενο, περάστε το από το [OCR PDF](/ocr-pdf) ή δείτε το στην [Ανάλυση εγγράφου PDF](/pdf-document-analysis).",
+            "Για γενική εικόνα ξεκινήστε με το [AI PDF Summarizer](/ai-pdf-summarizer) και φτιάξτε σημειώσεις με το [PDF σε Σημειώσεις](/pdf-to-notes). Επαληθεύετε πάντα ποσά και προθεσμίες στην αρχική σελίδα."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Φαίνεται από ποια σελίδα προήλθε κάθε απάντηση;",
+          "answer": "Ναι. Κάθε απόσπασμα έχει ακριβή αριθμό σελίδας για άμεση επιβεβαίωση."
+        },
+        {
+          "question": "Ανεβαίνει το PDF αυτόματα στο cloud;",
+          "answer": "Όχι. Ανάγνωση και αναζήτηση BM25 είναι τοπικές· το cloud ζητά ρητή έγκριση."
+        },
+        {
+          "question": "Τι γίνεται αν η απάντηση δεν υπάρχει στο PDF;",
+          "answer": "Το σύστημα αποφεύγει επινοήσεις και δηλώνει ξεκάθαρα ότι δεν βρέθηκε τεκμηρίωση."
+        }
+      ],
+      "conclusion": [
+        "Οι απαντήσεις με παραπομπές σελίδων αντικαθιστούν την αργή κύλιση με γρήγορο, ιδιωτικό έλεγχο. Ανοίξτε τη [Συνομιλία με PDF](/chat-with-pdf).",
+        "Όταν εξετάζετε εκτενή συμβόλαια, τεχνικές προδιαγραφές ή ερευνητικές εργασίες, διατυπώνετε σύντομες ερωτήσεις με όρους που υπάρχουν αυτούσιοι στο αρχείο. Κάθε φορά που εμφανίζεται παραπομπή σελίδας, ανοίξτε το αντίστοιχο σημείο στο αρχικό PDF για να ελέγξετε το πλήρες πλαίσιο της παραγράφου πριν μεταφέρετε συμπεράσματα σε αναφορές ή σημειώσεις, ώστε να διασφαλίζετε ακρίβεια και να αποφεύγετε παρερμηνείες.",
+        "Κρατήστε μια σύντομη λίστα με τις βασικές ερωτήσεις και τις επιβεβαιωμένες σελίδες δίπλα στο αρχείο ώστε οι συνεργάτες σας να βρίσκουν αμέσως το σωστό σημείο χωρίς νέα αναζήτηση."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "uk",
+      "slug": "chat-z-pdf-posylannya-na-storinky",
+      "title": "Чат з PDF: ставте запитання й отримуйте відповіді з посиланням на сторінки",
+      "shortTitle": "Чат з PDF",
+      "category": "Посібники з ШІ та OCR",
+      "tags": [
+        "Чат з PDF",
+        "Питання до PDF",
+        "Цитати сторінок",
+        "Локальний пошук"
+      ],
+      "seoTitle": "Чат з PDF безкоштовно — відповіді з номерами сторінок",
+      "seoDescription": "Індексуйте сторінки PDF локально в браузері для відповідей із точними цитатами сторінок та опціонального хмарного ШІ лише за згодою.",
+      "keywords": [
+        "чат з pdf безкоштовно",
+        "поставити питання pdf",
+        "відповіді pdf зі сторінками",
+        "приватний чат pdf"
+      ],
+      "featuredImageAlt": "Запитання природною мовою до багатосторінкового PDF із відповідями та посиланнями на сторінки",
+      "visualGuideAlt": "Схема локального пошуку BM25 із точними номерами сторінок у Чат з PDF",
+      "visualGuideCaption": "Локальна індексація дає перевірні цитати й чесно повідомляє, якщо інформації немає.",
+      "excerpt": "Шукаєте конкретний пункт у посібнику на 90 сторінок? Запитайте власними словами та одразу перейдіть на потрібну сторінку.",
+      "intro": [
+        "Ctrl+F працює лише за точним збігом слова, але пропускає, коли в договорі «термін повідомлення», а ви шукаєте «скасування». Гортати вісімдесят сторінок вручну довго.",
+        "У [Чат з PDF](/chat-with-pdf) сторінки індексуються локально в браузері для точних цитат; хмарний ШІ вмикається лише за вашою згодою."
+      ],
+      "sections": [
+        {
+          "heading": "Як працює локальна індексація з посиланнями",
+          "paragraphs": [
+            "Браузер витягує текст посторінково й ділить довгий документ на фрагменти з номером сторінки. Локальний алгоритм BM25 миттєво знаходить найточніші уривки."
+          ],
+          "bullets": [
+            "Індексує довгі PDF локально в оперативній пам’яті браузера.",
+            "Показує точні номери сторінок для швидкої перевірки фактів.",
+            "Чесно попереджає, якщо потрібної інформації у файлі немає.",
+            "Вимагає явної згоди перед надсиланням тексту у хмарний ШІ."
+          ],
+          "subsections": [
+            {
+              "heading": "Як формулювати кращі запитання",
+              "paragraphs": [
+                "Конкретні запитання дають чистіші цитати: замість «розкажи все» питайте «який строк попередження про скасування?» або «які витрати виключено?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покроковий пошук відповідей у будь-якому PDF",
+          "paragraphs": [
+            "Знаходьте перевірні відповіді в інструкціях, договорах і підручниках:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Чат з PDF](/chat-with-pdf) і завантажте файл локально.",
+            "Крок 2: Зачекайте мить, доки сторінки проіндексуються.",
+            "Крок 3: Введіть чіткі запитання про умови, дати чи правила.",
+            "Крок 4: Перевірте відповідь за вказаною сторінкою; хмару вмикайте лише за згодою."
+          ]
+        },
+        {
+          "heading": "Приклади, попередній OCR і перевірка",
+          "paragraphs": [
+            "Фахівці знаходять коди помилок у товстих посібниках за секунди, а студенти звіряють визначення без вигадок. Якщо скан не містить тексту, пропустіть його через [OCR PDF](/ocr-pdf) чи перевірте в [Аналіз документів PDF](/pdf-document-analysis).",
+            "Для загального огляду спершу запустіть [ШІ-сумаризатор PDF](/ai-pdf-summarizer), а конспекти робіть у [PDF у нотатки](/pdf-to-notes). Обов’язково звіряйте суми й дати на вказаній сторінці."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи показується сторінка для кожної відповіді?",
+          "answer": "Так. Кожен фрагмент пов’язаний із точним номером сторінки для миттєвої звірки."
+        },
+        {
+          "question": "Чи надсилається PDF автоматично у хмару?",
+          "answer": "Ні. Парсинг і пошук BM25 локальні; хмара потребує вашого явного дозволу."
+        },
+        {
+          "question": "Що коли потрібної інформації немає в PDF?",
+          "answer": "Система не вигадує факти та прямо повідомляє про відсутність збігів."
+        }
+      ],
+      "conclusion": [
+        "Відповіді з посиланнями на сторінки замінюють довге гортання швидкою перевіркою. Відкрийте [Чат з PDF](/chat-with-pdf) просто зараз.",
+        "Під час роботи з великими договорами, науковими статтями чи технічними специфікаціями ставте короткі конкретні запитання з термінами, які реально вживаються в тексті. Обов’язково відкривайте кожну зазначену сторінку оригінального PDF для перевірки повного контексту абзацу, перш ніж копіювати висновок до звіту, навчальних нотаток або робочого листа. Така звичка допомагає чітко відділяти підтверджені факти від припущень і зберігати контроль над конфіденційними файлами прямо в браузері.",
+        "Зберігайте найважливіші запитання разом із перевіреними номерами сторінок поруч із самим файлом, щоб колеги могли миттєво знайти точну цитату в документі без повторного перечитування всього розділу."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "ms",
+      "slug": "sembang-dengan-pdf-rujukan-halaman",
+      "title": "Sembang dengan PDF: Tanya Soalan & Dapatkan Jawapan Berserta Halaman",
+      "shortTitle": "Sembang dengan PDF",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "Sembang dengan PDF",
+        "Soalan PDF",
+        "Rujukan halaman",
+        "Carian tempatan"
+      ],
+      "seoTitle": "Sembang dengan PDF Percuma — Jawapan Rujukan Halaman",
+      "seoDescription": "Indeks halaman PDF secara tempatan dalam pelayar untuk soalan dengan rujukan halaman tepat dan AI awan pilihan hanya atas persetujuan anda.",
+      "keywords": [
+        "sembang dengan pdf percuma",
+        "tanya soalan pada pdf",
+        "soal jawab pdf rujukan halaman",
+        "chat pdf peribadi"
+      ],
+      "featuredImageAlt": "Mengajukan soalan bahasa semula jadi pada PDF pelbagai halaman dengan jawapan berujukan",
+      "visualGuideAlt": "Rajah carian tempatan BM25 dengan rujukan halaman tepat dalam Sembang dengan PDF",
+      "visualGuideCaption": "Pengindeksan tempatan memberi petikan boleh semak dan memaklumkan secara jujur jika maklumat tiada.",
+      "excerpt": "Mencari satu klausa khusus dalam manual 90 halaman? Tanya dengan bahasa biasa dan terus pergi ke halaman dirujuk.",
+      "intro": [
+        "Ctrl+F hanya berfungsi bila perkataan sepadan tepat, tetapi terlepas jika kontrak menulis «tempoh notis» sedangkan anda menaip «batal». Membaca lapan puluh halaman secara manual memakan masa.",
+        "Di [Sembang dengan PDF](/chat-with-pdf), setiap halaman diindeks secara tempatan dalam pelayar dengan petikan tepat; AI awan hanya aktif atas persetujuan anda."
+      ],
+      "sections": [
+        {
+          "heading": "Cara Pengindeksan Tempatan & Kepentingan Rujukan Halaman",
+          "paragraphs": [
+            "Apabila fail dibuka, pelayar mengekstrak teks mengikut halaman dan membahagikan dokumen panjang kepada bahagian bernombor halaman. Pemeringkatan BM25 tempatan menemui petikan paling tepat serta-merta."
+          ],
+          "bullets": [
+            "Mengindeks PDF panjang secara tempatan dalam memori RAM pelayar.",
+            "Memaparkan nombor halaman tepat supaya setiap fakta mudah disemak.",
+            "Memaklumkan secara jujur apabila dokumen tiada maklumat diminta.",
+            "Wajib meminta persetujuan jelas sebelum menghantar teks ke AI awan."
+          ],
+          "subsections": [
+            {
+              "heading": "Menulis Soalan Lebih Jelas",
+              "paragraphs": [
+                "Soalan khusus memberikan petikan lebih kemas: selain «ceritakan semua», tanyakan «berapa tempoh notis pembatalan pembaharuan?» atau «kos manakah dikecualikan?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Bertanya pada Sebarang PDF",
+          "paragraphs": [
+            "Dapatkan jawapan yang boleh disahkan dalam manual, kontrak dan nota:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Sembang dengan PDF](/chat-with-pdf) dan muatkan fail secara tempatan.",
+            "Langkah 2: Tunggu sebentar sementara halaman diindeks dengan rujukan.",
+            "Langkah 3: Taip soalan jelas tentang klausa, tarikh atau peraturan.",
+            "Langkah 4: Baca jawapan bersama halaman dirujuk; gunakan awan hanya jika setuju."
+          ]
+        },
+        {
+          "heading": "Contoh Kegunaan, OCR Awal dan Semakan",
+          "paragraphs": [
+            "Juruteknik menemui kod ralat dalam manual tebal dalam beberapa saat dan pelajar menyemak fakta tanpa rekaan luar. Jika fail imbasan tiada teks, jalankan [OCR PDF](/ocr-pdf) dahulu atau semak di [Analisis Dokumen PDF](/pdf-document-analysis).",
+            "Untuk gambaran menyeluruh mulakan di [Peringkas PDF AI](/ai-pdf-summarizer) dan buat nota ulang kaji di [PDF ke Nota](/pdf-to-notes). Sentiasa sahkan angka penting terus pada halaman sumber."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah dipaparkan halaman sumber setiap jawapan?",
+          "answer": "Ya. Setiap petikan disertakan nombor halaman tepat untuk rujukan segera."
+        },
+        {
+          "question": "Adakah PDF dimuat naik automatik ke awan?",
+          "answer": "Tidak. Penghuraian dan carian BM25 berjalan tempatan; awan memerlukan izin jelas anda."
+        },
+        {
+          "question": "Bagaimana jika jawapan tiada dalam PDF?",
+          "answer": "Sistem mengelak rekaan dan memaklumkan dengan jelas apabila tiada bukti ditemui."
+        }
+      ],
+      "conclusion": [
+        "Jawapan berujukan halaman menggantikan tatalan perlahan kepada carian pantas dan selamat. Buka [Sembang dengan PDF](/chat-with-pdf) sekarang.",
+        "Apabila menyemak kontrak panjang, laporan tahunan atau kertas penyelidikan, ajukan soalan ringkas yang menggunakan istilah sebenar dalam dokumen supaya carian indeks halaman menjadi lebih tepat. Selepas menerima jawapan bersama nombor halaman rujukan, semak terus halaman PDF asal bagi memastikan konteks ayat tidak terlepas sebelum berkongsi maklumat dalam laporan, minit mesyuarat atau pembentangan pasukan.",
+        "Simpan senarai soalan penting bersama nombor halaman yang telah disahkan di sebelah fail PDF agar rakan sekerja dapat menyemak semula rujukan asal dengan cepat pada masa hadapan."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "cs",
+      "slug": "chat-s-pdf-citace-stranek",
+      "title": "Chat s PDF: Ptejte se a získejte odpovědi s citací přesných stránek",
+      "shortTitle": "Chat s PDF",
+      "category": "Průvodce AI a OCR",
+      "tags": [
+        "Chat s PDF",
+        "Otázky k PDF",
+        "Citace stránek",
+        "Lokální hledání"
+      ],
+      "seoTitle": "Chat s PDF zdarma — Odpovědi s číslem stránky",
+      "seoDescription": "Indexujte stránky PDF lokálně v prohlížeči pro dotazy s přesnými citacemi stránek a volitelným cloudovým AI jen s vaším souhlasem.",
+      "keywords": [
+        "chat s pdf zdarma",
+        "zeptat se dokumentu pdf",
+        "q&a pdf citace stránek",
+        "soukromý rozhovor s pdf"
+      ],
+      "featuredImageAlt": "Přirozené dotazy k vícestránkovému PDF s odpověďmi doplněnými o citace stránek",
+      "visualGuideAlt": "Schéma lokálního vyhledávání BM25 s přesnými čísly stránek v Chat s PDF",
+      "visualGuideCaption": "Lokální indexace stránek poskytuje ověřitelné citace a poctivě upozorní na chybějící údaje.",
+      "excerpt": "Hledáte konkrétní ujednání v 90stránkovém manuálu? Zeptejte se běžnou větou a skočte rovnou na citovanou stránku.",
+      "intro": [
+        "Ctrl+F funguje, jen když znáte přesné slovo, ale selže, pokud smlouva uvádí «výpovědní lhůta» a vy hledáte «zrušení». Pročítat osmdesát stran ručně zabírá čas.",
+        "S nástrojem [Chat s PDF](/chat-with-pdf) se každá stránka indexuje lokálně v prohlížeči pro přesné citace; cloudové AI se aktivuje jen po vašem souhlasu."
+      ],
+      "sections": [
+        {
+          "heading": "Jak funguje lokální indexování a proč citovat stránky",
+          "paragraphs": [
+            "Po načtení prohlížeč vytáhne text po stránkách a rozdělí dlouhý soubor na bloky s číslem stránky. Lokální hodnocení BM25 okamžitě najde nejpřesnější pasáže."
+          ],
+          "bullets": [
+            "Indexuje dlouhá PDF lokálně v paměti RAM prohlížeče.",
+            "Zobrazuje přesná čísla stránek pro rychlou kontrolu každého faktu.",
+            "Poctivě oznámí, když dokument požadovaný údaj neobsahuje.",
+            "Vyžaduje výslovný souhlas před odesláním textu do cloudového AI."
+          ],
+          "subsections": [
+            {
+              "heading": "Jak psát lepší otázky",
+              "paragraphs": [
+                "Konkrétní dotazy vracejí čistší citace: místo «řekni všechno» se ptejte «jaká je lhůta pro zrušení obnovy?» nebo «které náklady jsou vyloučeny?»."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak se ptát libovolného PDF krok za krokem",
+          "paragraphs": [
+            "Najděte ověřitelné odpovědi v návodech, smlouvách a skriptech:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Chat s PDF](/chat-with-pdf) a načtěte soubor lokálně.",
+            "Krok 2: Počkejte chvilku, až se stránky zaindexují.",
+            "Krok 3: Napište jasné otázky k podmínkám, termínům nebo pravidlům.",
+            "Krok 4: Zkontrolujte odpověď u citované stránky; cloud zapínejte jen se souhlasem."
+          ]
+        },
+        {
+          "heading": "Praktické příklady, předchozí OCR a kontrola",
+          "paragraphs": [
+            "Technici okamžitě nacházejí kódy chyb v tlustých příručkách a studenti ověřují definice bez smyšlenek. Pokud sken nevrátí žádný text, projeďte ho přes [OCR PDF](/ocr-pdf) nebo prověřte v [Analýza dokumentu PDF](/pdf-document-analysis).",
+            "Pro rychlý přehled začněte u [AI shrnutí PDF](/ai-pdf-summarizer) a osnovy vytvořte v [PDF do poznámek](/pdf-to-notes). Důležité částky a data vždy kontrolujte přímo na zdrojové stránce."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ukazuje nástroj přesnou stránku každé odpovědi?",
+          "answer": "Ano. Každý úryvek nese přesné číslo stránky pro okamžité ověření."
+        },
+        {
+          "question": "Odesílá se PDF automaticky do cloudu?",
+          "answer": "Ne. Zpracování i vyhledávání BM25 jsou lokální; cloud vyžaduje výslovný souhlas."
+        },
+        {
+          "question": "Co když odpověď v PDF vůbec není?",
+          "answer": "Systém si nevymýšlí a jasně upozorní, že v dokumentu nebyl nalezen důkaz."
+        }
+      ],
+      "conclusion": [
+        "Odpovědi s citací stránek nahrazují pomalé rolování rychlou a bezpečnou kontrolou. Otevřete [Chat s PDF](/chat-with-pdf) hned.",
+        "U rozsáhlých smluv, výročních zpráv nebo odborných textů rozdělte hledání na krátké otázky s konkrétními pojmy přímo z dokumentu. Každou citovanou stránku následně otevřete v původním PDF, abyste ověřili celý kontext odstavce před vložením informace do zápisu, zprávy nebo seminární práce. Díky tomu snadno oddělíte ověřená fakta od domněnek a udržíte citlivé soubory pod kontrolou bez zbytečného odesílání.",
+        "Ukládejte si klíčové otázky spolu s ověřenými čísly stránek do krátké poznámky vedle souboru PDF, aby se kolegové mohli kdykoli snadno dostat přímo k původnímu zdroji."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-39",
+      "sourceSlug": "chat-with-pdf-page-citations-guide",
+      "locale": "ur",
+      "slug": "chat-with-pdf-page-reference-urdu",
+      "title": "Chat With PDF: سوالات پوچھیں اور صفحہ حوالوں کے ساتھ جوابات پائیں",
+      "shortTitle": "Chat With PDF گائیڈ",
+      "category": "AI اور OCR گائیڈز",
+      "tags": [
+        "Chat With PDF",
+        "PDF سوال جواب",
+        "صفحہ حوالہ",
+        "لوکل سرچ"
+      ],
+      "seoTitle": "مفت Chat With PDF — صفحہ حوالہ کے ساتھ جوابات",
+      "seoDescription": "براؤزر میں PDF صفحات کو لوکل انڈیکس کر کے صفحہ نمبر حوالوں کے ساتھ جواب حاصل کریں اور کلاؤڈ AI صرف واضح اجازت سے استعمال کریں۔",
+      "keywords": [
+        "pdf se chat kaise karen",
+        "chat with pdf urdu",
+        "pdf qa page citation free",
+        "ask pdf questions private"
+      ],
+      "featuredImageAlt": "کثیر صفحاتی PDF سے عام زبان میں سوال پوچھ کر صفحہ حوالہ سمیت جواب پانے کا منظر",
+      "visualGuideAlt": "صحیح صفحہ نمبر حوالوں کے ساتھ لوکل BM25 سرچ کا بصری خاکہ",
+      "visualGuideCaption": "لوکل انڈیکسنگ تصدیق کے قابل حوالے دیتی ہے اور معلومات نہ ملنے پر صاف بتا دیتی ہے۔",
+      "excerpt": "نوے صفحات کے مینوئل میں ایک خاص شق ڈھونڈ رہے ہیں؟ عام سوال لکھیں اور سیدھا متعلقہ صفحے پر جائیں۔",
+      "intro": [
+        "Ctrl+F صرف لفظ ہو بہو ملنے پر کام کرتا ہے لیکن اگر معاہدے میں الگ الفاظ ہوں تو چوک جاتا ہے۔ (PDF mein sawal jawab karne ka asaan tarika.)",
+        "[Chat With PDF](/chat-with-pdf) براؤزر میں صفحات لوکل انڈیکس کرتا ہے اور صفحہ نمبر دکھاتا ہے جبکہ کلاؤڈ AI صرف آپ کی اجازت سے چلتا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "لوکل انڈیکسنگ اور صفحہ حوالوں کی اہمیت",
+          "paragraphs": [
+            "فائل کھلنے پر براؤزر ہر صفحے کا متن نکال کر BM25 رینکنگ سے فوراً متعلقہ حصہ تلاش کرتا ہے:"
+          ],
+          "bullets": [
+            "لمبی PDF فائلیں براؤزر کی لوکل ریم میں انڈیکس ہوتی ہیں۔",
+            "ہر جواب کے ساتھ صحیح صفحہ نمبر تاکہ فوراً تصدیق ہو۔",
+            "اگر معلومات نہ ہوں تو فرضی دعویٰ نہیں بلکہ صاف اطلاع۔",
+            "کلاؤڈ AI پر متن بھیجنے سے پہلے واضح اجازت لازم۔"
+          ],
+          "subsections": [
+            {
+              "heading": "بہتر جواب کے لیے واضح سوال پوچھیں",
+              "paragraphs": [
+                "عام سوال کے بجائے مخصوص سوال لکھیں، مثلاً: منسوخی کی اطلاع کتنے دن پہلے دینا ضروری ہے؟"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "کسی بھی PDF سے سوال پوچھنے کے مراحل",
+          "paragraphs": [
+            "مینوئل، معاہدوں اور کتابوں میں تیز اور مصدقہ جواب حاصل کریں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [Chat With PDF](/chat-with-pdf) کھولیں اور لوکل فائل لوڈ کریں۔",
+            "مرحلہ 2: صفحات کے حوالہ جاتی انڈیکس تک ایک لمحہ انتظار کریں۔",
+            "مرحلہ 3: شقوں، تاریخوں یا شرائط پر واضح سوال لکھیں۔",
+            "مرحلہ 4: دیے گئے صفحہ نمبر کے ساتھ جواب دیکھیں اور اجازت ہو تب ہی کلاؤڈ چلائیں۔"
+          ]
+        },
+        {
+          "heading": "عملی استعمال اور پہلے OCR کا مشورہ",
+          "paragraphs": [
+            "اسکین شدہ PDF سے متن نہ ملے تو پہلے [OCR PDF](/ocr-pdf) چلائیں یا [PDF Document Analysis](/pdf-document-analysis) میں چیک کریں۔ مجموعی خاکے کے لیے [AI PDF Summarizer](/ai-pdf-summarizer) اور نوٹس کے لیے [PDF to Notes](/pdf-to-notes) ساتھ استعمال کریں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا ہر جواب کے ساتھ صفحہ نمبر دکھتا ہے؟",
+          "answer": "جی ہاں، ہر اقتباس کے ساتھ درست صفحہ نمبر موجود ہوتا ہے۔"
+        },
+        {
+          "question": "کیا PDF خود بخود کلاؤڈ AI پر جاتی ہے؟",
+          "answer": "نہیں، پارسنگ اور BM25 سرچ لوکل ہے اور کلاؤڈ کے لیے واضح اجازت درکار ہے۔"
+        },
+        {
+          "question": "اگر جواب PDF میں نہ ہو تو کیا ہوگا؟",
+          "answer": "سسٹم بات نہیں بناتا اور صاف بتا دیتا ہے کہ معلومات نہیں ملیں۔"
+        }
+      ],
+      "conclusion": [
+        "صفحہ حوالوں والے جوابات لمبی تلاش کو آسان اور محفوظ بناتے ہیں۔ ابھی [Chat With PDF](/chat-with-pdf) کھولیں۔",
+        "جب آپ لمبے معاہدوں، تحقیقی رپورٹس یا تعلیمی کتابوں میں سے جواب تلاش کر رہے ہوں تو عمومی سوال پوچھنے کے بجائے اصل دستاویز میں موجود مخصوص الفاظ استعمال کریں۔ جواب کے ساتھ ملنے والا ہر صفحہ نمبر اصلی پی ڈی ایف فائل میں کھول کر پورے پیراگراف کا سیاق و سباق ضرور چیک کریں تاکہ رپورٹ یا میٹنگ نوٹس میں صرف تصدیق شدہ معلومات ہی شامل ہوں۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}

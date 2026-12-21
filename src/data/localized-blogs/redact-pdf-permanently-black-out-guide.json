@@ -1,0 +1,2286 @@
+{
+  "sourceId": "art-37",
+  "sourceSlug": "redact-pdf-permanently-black-out-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "es",
+      "slug": "censurar-pdf-permanentemente-borrar-texto",
+      "title": "Censurar PDF permanentemente: Destruye datos sensibles (no solo corrector)",
+      "shortTitle": "Censurar PDF de verdad",
+      "category": "Guías de seguridad",
+      "tags": [
+        "Censurar PDF",
+        "Redacción permanente",
+        "Privacidad PDF",
+        "Datos sensibles"
+      ],
+      "seoTitle": "Censurar PDF permanentemente gratis — Borrado real",
+      "seoDescription": "Tacha de forma irreversible números bancarios, DNI, direcciones y texto confidencial. Las páginas censuradas se aplanan para impedir copiar o buscar los datos.",
+      "keywords": [
+        "censurar pdf permanentemente",
+        "tachar texto confidencial pdf",
+        "ocultar datos sensibles pdf",
+        "redacción real pdf"
+      ],
+      "featuredImageAlt": "Comparativa entre un rectángulo blanco inseguro y la censura rasterizada irreversible en PDF",
+      "visualGuideAlt": "Comparación de seguridad entre corrector visual inseguro y censura permanente quemada en imagen",
+      "visualGuideCaption": "La censura real aplana las páginas marcadas para que el texto oculto no pueda copiarse ni buscarse con Ctrl+F.",
+      "excerpt": "Dibujar un rectángulo negro en un editor básico NO oculta secretos: cualquiera pulsa Ctrl+A y copia el texto debajo. Aprende cómo destruir datos de verdad.",
+      "intro": [
+        "Cada año se filtran extractos bancarios, nóminas y demandas judiciales porque alguien creyó censurar un PDF dibujando una simple caja negra o corrector blanco encima de las palabras.",
+        "Esas capas visuales dejan intacto el texto secreto debajo: cualquiera abre el archivo, pulsa Ctrl+A, copia o borra el rectángulo y lee cada cifra supuestamente oculta.",
+        "Con [Censurar información sensible](/redact-pdf) dibujas bloques negros y cada página afectada se aplana permanentemente en tu navegador, destruyendo los caracteres ocultos sin subir el documento original."
+      ],
+      "sections": [
+        {
+          "heading": "Corrector visual frente a censura permanente real",
+          "paragraphs": [
+            "Comprender esta diferencia evita fugas accidentales de datos personales antes de enviar cualquier documento."
+          ],
+          "bullets": [
+            "Corrector o caja negra visual (NO seguro): solo coloca un rectángulo encima; el texto oculto sigue siendo copiable y buscable con Ctrl+F.",
+            "Censura permanente quemada en imagen: aplica máscaras opacas y aplana la página en píxeles nuevos, destruyendo los operadores de texto originales.",
+            "Revisión de alcance: comprueba siempre encabezados, pies de página y metadatos antes de difundir el archivo.",
+            "Procesamiento en RAM: el original sin censurar nunca sale de tu ordenador o móvil."
+          ],
+          "subsections": [
+            {
+              "heading": "Ejecuta siempre la prueba de verificación de 30 segundos",
+              "paragraphs": [
+                "Abre el PDF censurado en otra pestaña: pulsa Ctrl+F y busca el dato eliminado (debe devolver 0 resultados), arrastra el cursor sobre la barra negra y pulsa Ctrl+C en el Bloc de notas (no debe pegarse nada), y revisa los metadatos con [Análisis de documentos PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pasos para censurar información confidencial en PDF",
+          "paragraphs": [
+            "Elimina datos sensibles localmente sin exponer el documento sin censurar a servidores externos:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Censurar información sensible](/redact-pdf) y carga tu archivo PDF confidencial en memoria local.",
+            "Paso 2: Dibuja rectángulos negros ajustados sobre cada DNI, cuenta bancaria, dirección, teléfono o cifra reservada.",
+            "Paso 3: Revisa todas las páginas sin olvidar cabeceras, pies ni firmas repetidas en los anexos.",
+            "Paso 4: Aplica la censura permanente para aplanar las páginas y guarda con un nombre distinto como Extracto_CENSURADO.pdf."
+          ]
+        },
+        {
+          "heading": "Errores frecuentes que provocan filtraciones reales",
+          "paragraphs": [
+            "Revisa también márgenes, tablas resumen, enlaces de correo, códigos QR y los metadatos Title y Author. Guarda el original aparte, añade contraseña en [Proteger PDF](/protect-pdf) si procede y optimiza el peso con [Comprimir PDF](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Alguien puede copiar o buscar texto bajo la censura?",
+          "answer": "No. Las páginas censuradas se queman y aplanan para que el texto original deje de existir y no aparezca con Ctrl+F."
+        },
+        {
+          "question": "¿En qué se diferencia del corrector blanco de Editar PDF?",
+          "answer": "El corrector blanco solo cubre errores tipográficos de borrador; Censurar PDF destruye los datos por seguridad."
+        },
+        {
+          "question": "¿Se sube el PDF sin censurar a algún servidor?",
+          "answer": "Nunca. Tanto las cajas como el aplanado permanente ocurren íntegramente dentro de la memoria local del navegador."
+        }
+      ],
+      "conclusion": [
+        "La censura auténtica destruye los datos sensibles en lugar de taparlos. Usa [Censurar información sensible](/redact-pdf) y verifica siempre con Ctrl+F y metadatos antes de compartir."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "fr",
+      "slug": "caviarder-pdf-definitivement-supprimer-texte",
+      "title": "Caviarder un PDF définitivement : Détruire les données sensibles pour de bon",
+      "shortTitle": "Caviarder PDF en sécurité",
+      "category": "Guides de sécurité",
+      "tags": [
+        "Caviarder PDF",
+        "Suppression définitive",
+        "Confidentialité PDF",
+        "Données sensibles"
+      ],
+      "seoTitle": "Caviarder un PDF gratuitement — Suppression réelle",
+      "seoDescription": "Masquez définitivement numéros bancaires, adresses et données confidentielles. Les pages caviardées sont aplaties pour empêcher toute copie ou recherche.",
+      "keywords": [
+        "caviarder pdf définitivement",
+        "noircir texte confidentiel pdf",
+        "masquer données sensibles pdf",
+        "vrai caviardage pdf"
+      ],
+      "featuredImageAlt": "Comparaison entre un cache blanc visuel peu sûr et un caviardage raster irréversible dans un PDF",
+      "visualGuideAlt": "Comparaison de sécurité entre correcteur visuel et caviardage définitif brûlé dans l’image",
+      "visualGuideCaption": "Le vrai caviardage aplatit les pages masquées afin qu’aucun texte caché ne soit copiable ni trouvable via Ctrl+F.",
+      "excerpt": "Tracer un rectangle noir dans un éditeur basique ne cache RIEN : un simple Ctrl+A copie tout le texte dessous. Apprenez le vrai caviardage.",
+      "intro": [
+        "Chaque année, des relevés bancaires, fiches de paie et dossiers judiciaires exposent des secrets parce qu’un utilisateur a simplement posé une boîte noire par-dessus les mots.",
+        "Ces calques visuels laissent les caractères intacts en dessous : il suffit d’appuyer sur Ctrl+A, de copier ou de supprimer le rectangle pour lire chaque chiffre caché.",
+        "Avec [Caviarder les informations sensibles](/redact-pdf), chaque page masquée est définitivement brûlée et aplatie dans votre navigateur, détruisant le texte sous-jacent sans téléversement."
+      ],
+      "sections": [
+        {
+          "heading": "Correcteur visuel contre vrai caviardage permanent",
+          "paragraphs": [
+            "Comprendre cette distinction évite les fuites involontaires de données personnelles avant tout envoi."
+          ],
+          "bullets": [
+            "Correcteur ou boîte noire (NON sûr) : simple rectangle posé dessus ; le texte reste copiable et trouvable par Ctrl+F.",
+            "Caviardage permanent aplati : peint des masques opaques puis convertit la page en nouveaux pixels, détruisant le flux texte.",
+            "Contrôle global : vérifiez toujours en-têtes, pieds de page et métadonnées avant diffusion.",
+            "Traitement en RAM : le fichier original non caviardé ne quitte jamais votre appareil."
+          ],
+          "subsections": [
+            {
+              "heading": "Faites toujours le test de vérification de 30 secondes",
+              "paragraphs": [
+                "Ouvrez le PDF caviardé dans un nouvel onglet : cherchez le mot masqué avec Ctrl+F (0 résultat attendu), glissez la souris sur la barre noire puis collez dans un éditeur vide, et inspectez les métadonnées via [Analyse de document PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour caviarder un PDF confidentiel en local",
+          "paragraphs": [
+            "Effacez durablement vos informations sensibles sans confier l’original à un serveur distant :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Caviarder les informations sensibles](/redact-pdf) et chargez votre PDF en mémoire locale.",
+            "Étape 2 : Tracez des rectangles noirs serrés sur chaque IBAN, numéro fiscal, adresse, e-mail ou montant secret.",
+            "Étape 3 : Passez chaque page en revue, y compris en-têtes, pieds de page et signatures répétées.",
+            "Étape 4 : Appliquez le caviardage permanent et enregistrez sous un nom distinct comme Releve_CAVIARDE.pdf."
+          ]
+        },
+        {
+          "heading": "Oublis courants à l’origine de fuites de données",
+          "paragraphs": [
+            "Contrôlez aussi marges, tableaux récapitulatifs, liens e-mail, codes QR et métadonnées Title/Author. Conservez l’original à part, protégez au besoin via [Protéger PDF](/protect-pdf) et allégez le fichier avec [Compresser PDF](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Peut-on copier ou rechercher le texte sous le caviardage ?",
+          "answer": "Non. Chaque page caviardée est aplatie en image afin que le texte original n’existe plus ni pour la copie ni pour Ctrl+F."
+        },
+        {
+          "question": "Quelle différence avec le correcteur blanc de Modifier PDF ?",
+          "answer": "Le correcteur sert uniquement aux retouches de brouillon. Seul Caviarder PDF détruit réellement la donnée."
+        },
+        {
+          "question": "Le PDF non caviardé est-il envoyé en ligne ?",
+          "answer": "Jamais. Les zones noires et l’aplatissement permanent s’exécutent uniquement dans votre navigateur."
+        }
+      ],
+      "conclusion": [
+        "Un vrai caviardage détruit les secrets au lieu de les recouvrir. Utilisez [Caviarder les informations sensibles](/redact-pdf) puis vérifiez systématiquement par Ctrl+F et contrôle des métadonnées."
+      ],
+      "readTime": "5 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "de",
+      "slug": "pdf-dauerhaft-schwaerzen-daten-loeschen",
+      "title": "PDF dauerhaft schwärzen: Sensible Daten wirklich löschen (nicht nur übermalen)",
+      "shortTitle": "PDF sicher schwärzen",
+      "category": "Sicherheits-Ratgeber",
+      "tags": [
+        "PDF schwärzen",
+        "Dauerhafte Schwärzung",
+        "PDF Datenschutz",
+        "Sensible Daten"
+      ],
+      "seoTitle": "PDF dauerhaft schwärzen gratis — Echte Löschung",
+      "seoDescription": "Schwärze IBAN, Ausweisnummern, Adressen und vertrauliche Texte unwiderruflich. Geschwärzte Seiten werden abgeflacht, sodass nichts kopierbar oder suchbar bleibt.",
+      "keywords": [
+        "pdf dauerhaft schwärzen kostenlos",
+        "text in pdf sicher schwärzen",
+        "sensible daten aus pdf entfernen",
+        "echte schwärzung statt balken"
+      ],
+      "featuredImageAlt": "Vergleich zwischen unsicherem weißen Rechteck und unwiderruflicher rasterisierter PDF-Schwärzung",
+      "visualGuideAlt": "Sicherheitsvergleich zwischen optischem Übermalen und echtem eingebranntem Schwärzen in PDF",
+      "visualGuideCaption": "Echte Schwärzung flacht markierte Seiten ab, damit verdeckte Daten weder kopiert noch per Strg+F gefunden werden.",
+      "excerpt": "Ein schwarzes Rechteck in einem einfachen Editor versteckt NICHTS — jeder kopiert den Text darunter mit Strg+A. So löschst du Daten wirklich.",
+      "intro": [
+        "Jedes Jahr leaken Kontoauszüge, Gehaltsabrechnungen und Gerichtsakten, weil jemand eine PDF-Stelle bloß mit einem schwarzen Balken oder weißem Korrektor überdeckt hat.",
+        "Solche visuellen Ebenen lassen den Geheimtext darunter komplett unberührt: Empfänger drücken Strg+A, kopieren oder löschen das Rechteck und lesen sofort jede Zahl.",
+        "Mit [Sensible Informationen schwärzen](/redact-pdf) wird jede geschwärzte Seite dauerhaft abgeflacht und lokal im Browser eingebrannt — ohne Upload der ungeschwärzten Originaldatei."
+      ],
+      "sections": [
+        {
+          "heading": "Optisches Übermalen versus echte dauerhafte Schwärzung",
+          "paragraphs": [
+            "Dieser Unterschied schützt dich zuverlässig vor versehentlichen Datenpannen vor jedem Versand."
+          ],
+          "bullets": [
+            "Weißkorrektur / schwarzes Rechteck (NICHT sicher): liegt nur obenauf; Text bleibt kopierbar und per Strg+F auffindbar.",
+            "Eingebrannte Schwärzung (echt): brennt deckende Masken fest in neue Pixel ein und zerstört den darunterliegenden Textstrom.",
+            "Gesamtprüfung nötig: Kopfzeilen, Fußzeilen und Metadaten müssen ebenfalls kontrolliert werden.",
+            "Lokal im RAM: Die ungeschwärzte Quelle verlässt deinen Computer oder dein Smartphone nie."
+          ],
+          "subsections": [
+            {
+              "heading": "Immer den 30-Sekunden-Sicherheitstest durchführen",
+              "paragraphs": [
+                "Öffne das gespeicherte PDF in einem neuen Tab: Suche mit Strg+F nach dem geschwärzten Begriff (0 Treffer nötig), ziehe mit der Maus über den Balken und füge in einen Editor ein (leer!) und prüfe Metadaten per [PDF-Dokumentanalyse](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: Vertrauliche Angaben dauerhaft schwärzen",
+          "paragraphs": [
+            "Entferne sensible Daten sicher lokal ohne Cloud-Risiko:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [Sensible Informationen schwärzen](/redact-pdf) und lade dein vertrauliches PDF lokal.",
+            "Schritt 2: Ziehe deckende schwarze Rahmen eng über jede IBAN, Steuernummer, Adresse, E-Mail oder Summe.",
+            "Schritt 3: Kontrolliere jede einzelne Seite inklusive Kopf-, Fußzeilen und wiederholter Unterschriften.",
+            "Schritt 4: Wende die Schwärzung an und speichere unter einem neuen Namen wie Auszug_GESCHWAERZT.pdf."
+          ]
+        },
+        {
+          "heading": "Typische Schwärzungsfehler, die zu Datenlecks führen",
+          "paragraphs": [
+            "Auch bei echter Schwärzung schleichen sich Fehler ein, wenn sensible Infos an unerwarteten Stellen wiederholt werden: Kontonummern senkrecht am Rand, Summen in späteren Übersichtstabellen, E-Mail-Adressen hinter anklickbaren Links oder Kundennamen in den Metadaten Title und Author.",
+            "Prüfe das gesamte Dokument in Ruhe vom Deckblatt bis zum Anhang, schwärze auch persönliche QR-Codes und Barcodes vollständig und lasse keine Ziffern unter dem Balken hervorblitzen. Verwende für die Weiterleitung bei Bedarf zusätzlich ein Passwort über [PDF schützen](/protect-pdf) und optimiere die Dateigröße nach dem Abflachen mit [PDF komprimieren](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kann jemand Text unter der Schwärzung kopieren oder suchen?",
+          "answer": "Nein. Jede geschwärzte Seite wird dauerhaft abgeflacht, sodass der maskierte Text nicht mehr existiert."
+        },
+        {
+          "question": "Was unterscheidet dies vom Weißkorrektor in PDF bearbeiten?",
+          "answer": "Der Weißkorrektor dient nur optischen Entwurfskorrekturen. Nur PDF schwärzen zerstört Daten dauerhaft."
+        },
+        {
+          "question": "Wird mein ungeschwärztes PDF hochgeladen?",
+          "answer": "Niemals. Maskierung und permanentes Abflachen passieren ausschließlich lokal im Browser."
+        }
+      ],
+      "conclusion": [
+        "Echte Schwärzung vernichtet Daten statt sie zu übermalen. Nutze [Sensible Informationen schwärzen](/redact-pdf) und prüfe vor jeder Weitergabe mit Strg+F und Metadatencheck."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "it",
+      "slug": "oscurare-pdf-definitivamente-eliminare-dati",
+      "title": "Oscurare PDF definitivamente: Distruggi i dati sensibili (non solo bianchetto)",
+      "shortTitle": "Oscura PDF in sicurezza",
+      "category": "Guide di sicurezza",
+      "tags": [
+        "Oscurare PDF",
+        "Redazione permanente",
+        "Privacy PDF",
+        "Dati sensibili"
+      ],
+      "seoTitle": "Oscurare PDF definitivamente gratis — Rimozione reale",
+      "seoDescription": "Oscura in modo irreversibile IBAN, codici fiscali, indirizzi e testo riservato. Le pagine oscurate vengono appiattite impedendo copia e ricerca.",
+      "keywords": [
+        "oscurare pdf definitivamente",
+        "cancellare testo sensibile pdf",
+        "nascondere dati riservati pdf",
+        "redazione reale pdf"
+      ],
+      "featuredImageAlt": "Confronto tra rettangolo bianco insicuro e oscuramento raster permanente in un documento PDF",
+      "visualGuideAlt": "Confronto di sicurezza tra bianchetto visivo e oscuramento irreversibile incorporato nell’immagine",
+      "visualGuideCaption": "La vera redazione appiattisce le pagine oscurate rendendo i dati nascosti impossibili da copiare o cercare con Ctrl+F.",
+      "excerpt": "Disegnare un rettangolo nero non nasconde NULLA: chiunque preme Ctrl+A e copia il testo sotto. Scopri come eliminare dati per davvero.",
+      "intro": [
+        "Ogni anno estratti conto, buste paga e atti giudiziari finiscono esposti perché qualcuno ha coperto le parole con una semplice casella nera o bianca.",
+        "Quegli strati visivi lasciano intatto il testo sottostante: basta premere Ctrl+A, copiare o rimuovere il rettangolo per leggere ogni numero.",
+        "Con [Oscura informazioni sensibili](/redact-pdf) ogni pagina oscurata viene permanentemente appiattita nel browser, distruggendo i caratteri sottostanti senza caricare il file originale."
+      ],
+      "sections": [
+        {
+          "heading": "Bianchetto visivo contro oscuramento permanente reale",
+          "paragraphs": [
+            "Conoscere la differenza previene fughe accidentali di dati personali prima di inviare qualsiasi documento."
+          ],
+          "bullets": [
+            "Rettangolo nero o bianco (NON sicuro): copre solo visivamente; il testo resta copiabile e ricercabile con Ctrl+F.",
+            "Oscuramento permanente appiattito: imprime maschere opache in nuovi pixel distruggendo i dati originali.",
+            "Controllo completo: verifica sempre intestazioni, piè di pagina e metadati prima di condividere.",
+            "Solo in RAM locale: l’originale riservato non esce mai dal tuo dispositivo."
+          ],
+          "subsections": [
+            {
+              "heading": "Esegui sempre il test di verifica di 30 secondi",
+              "paragraphs": [
+                "Apri il PDF oscurato in un’altra scheda: cerca il dato con Ctrl+F (0 risultati attesi), seleziona sopra la barra nera e incolla in Blocco note (vuoto!) e controlla i metadati con [Analisi documenti PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come oscurare permanentemente dati riservati nel PDF",
+          "paragraphs": [
+            "Rimuovi definitivamente le informazioni sensibili senza esporre l’originale a server esterni:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Oscura informazioni sensibili](/redact-pdf) e carica il PDF riservato in locale.",
+            "Passo 2: Disegna rettangoli neri precisi su IBAN, codici fiscali, indirizzi, email o importi.",
+            "Passo 3: Controlla ogni singola pagina senza dimenticare testate, piè di pagina e firme ripetute.",
+            "Passo 4: Applica l’oscuramento permanente e salva con nome distinto come Estratto_OSCURATO.pdf."
+          ]
+        },
+        {
+          "heading": "Dimenticanze frequenti che causano fughe di dati",
+          "paragraphs": [
+            "Anche usando la redazione permanente sulle righe principali, molti PDF ripetono dati sensibili altrove: numeri di conto stampati verticalmente sul margine, totali ripresi in tabelle riepilogative, email nascoste nei collegamenti ipertestuali o nomi cliente nei metadati Title e Author.",
+            "Dedica due minuti a scorrere il file dalla copertina all’allegato, copri interamente QR code o codici a barre personali e non lasciare sporgere mezze cifre dai bordi. Archivia l’originale separatamente, aggiungi eventualmente una password tramite [Proteggi PDF](/protect-pdf) e riduci il peso del file appiattito con [Comprimi PDF](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Si può copiare o cercare testo sotto la barra nera?",
+          "answer": "No. Le pagine oscurate vengono appiattite così il testo mascherato non esiste più per copia né Ctrl+F."
+        },
+        {
+          "question": "In cosa differisce dal bianchetto di Modifica PDF?",
+          "answer": "Il bianchetto è solo per correzioni grafiche. Solo Oscura PDF distrugge i dati per sicurezza."
+        },
+        {
+          "question": "Il documento originale viene inviato online?",
+          "answer": "Mai. Mascheratura e appiattimento avvengono interamente nella memoria locale del browser."
+        }
+      ],
+      "conclusion": [
+        "La vera redazione distrugge i dati sensibili invece di coprirli. Usa [Oscura informazioni sensibili](/redact-pdf) e verifica sempre con Ctrl+F e metadati."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "pt",
+      "slug": "ocultar-redigir-pdf-permanentemente-seguro",
+      "title": "Redigir PDF permanentemente: Destrua dados sensíveis (não apenas tarja)",
+      "shortTitle": "Redigir PDF com segurança",
+      "category": "Guias de segurança",
+      "tags": [
+        "Redigir PDF",
+        "Ocultação permanente",
+        "Privacidade PDF",
+        "Dados sensíveis"
+      ],
+      "seoTitle": "Redigir PDF permanentemente grátis — Tarja real",
+      "seoDescription": "Oculte de forma irreversível CPF, contas bancárias, endereços e dados sigilosos. Páginas redigidas são achatadas para impedir cópia e busca.",
+      "keywords": [
+        "ocultar dados pdf permanentemente",
+        "tarjar pdf com segurança",
+        "redigir informações sensíveis pdf",
+        "apagar texto sigiloso pdf"
+      ],
+      "featuredImageAlt": "Comparação entre retângulo branco inseguro e redação rasterizada irreversível em PDF",
+      "visualGuideAlt": "Comparativo de segurança entre corretivo visual e tarja permanente gravada em imagem no PDF",
+      "visualGuideCaption": "A redação verdadeira achata as páginas para que dados ocultos não possam ser copiados nem achados via Ctrl+F.",
+      "excerpt": "Desenhar um retângulo preto NÃO esconde segredos: qualquer pessoa aperta Ctrl+A e copia o texto por baixo. Veja como destruir dados de verdade.",
+      "intro": [
+        "Todos os anos extratos bancários, contracheques e processos judiciais vazam porque alguém apenas colocou uma caixa preta ou faixa branca por cima do texto.",
+        "Essas camadas visuais preservam os caracteres intactos embaixo: basta apertar Ctrl+A, copiar ou remover o retângulo para ler cada número.",
+        "Com [Redigir informações sensíveis](/redact-pdf), cada página tarjada é permanentemente achatada no navegador, destruindo o texto oculto sem enviar o original para a nuvem."
+      ],
+      "sections": [
+        {
+          "heading": "Corretivo visual versus redação permanente real",
+          "paragraphs": [
+            "Entender essa diferença evita vazamentos acidentais de dados pessoais antes de compartilhar documentos."
+          ],
+          "bullets": [
+            "Caixa preta ou corretivo (NÃO seguro): fica apenas por cima; o texto segue copiável e localizável via Ctrl+F.",
+            "Redação permanente achatada: grava máscaras opacas em novos pixels, eliminando o fluxo de texto original.",
+            "Checagem ampla: revise cabeçalhos, rodapés e metadados antes de publicar ou enviar.",
+            "Processamento em RAM: o PDF original nunca sai do seu computador ou celular."
+          ],
+          "subsections": [
+            {
+              "heading": "Faça sempre o teste rápido de verificação de 30 segundos",
+              "paragraphs": [
+                "Abra o PDF salvo em outra aba: pesquise o dado com Ctrl+F (deve retornar 0 resultados), selecione sobre a tarja preta e cole no Bloco de Notas (vazio!) e cheque os metadados em [Análise de documentos PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para tarjar dados confidenciais no PDF",
+          "paragraphs": [
+            "Apague informações sigilosas localmente sem arriscar o arquivo original em servidores externos:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Redigir informações sensíveis](/redact-pdf) e carregue seu PDF confidencial localmente.",
+            "Passo 2: Desenhe retângulos pretos firmes sobre cada CPF, conta, endereço, telefone ou valor.",
+            "Passo 3: Revise todas as páginas sem pular cabeçalhos, rodapés e assinaturas repetidas.",
+            "Passo 4: Aplique a redação permanente e salve com nome diferente como Extrato_REDIGIDO.pdf."
+          ]
+        },
+        {
+          "heading": "Deslizes comuns que causam vazamentos reais",
+          "paragraphs": [
+            "Mesmo aplicando redação real nas linhas principais, muitos documentos repetem dados privados em locais inesperados: contas impressas na margem vertical, totais exibidos em resumos páginas adiante, e-mails dentro de links clicáveis ou nomes de clientes nos metadados Title e Author.",
+            "Reserve dois minutos para folhear o arquivo inteiro, cubra QR codes e códigos de barras pessoais e confira se nenhum dígito escapa da borda preta. Guarde o original em pasta separada, adicione senha se necessário com [Proteger PDF](/protect-pdf) e otimize o tamanho pós-achatamento via [Comprimir PDF](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Alguém consegue copiar ou buscar o texto sob a tarja?",
+          "answer": "Não. As páginas redigidas são achatadas para que o texto oculto deixe de existir no Ctrl+F e na cópia."
+        },
+        {
+          "question": "Qual a diferença para o corretivo de Editar PDF?",
+          "answer": "O corretivo serve apenas para ajustes visuais de rascunho. Somente Redigir PDF destrói dados com segurança."
+        },
+        {
+          "question": "Meu PDF original é enviado a algum servidor?",
+          "answer": "Nunca. Tarjas e achatamento permanente acontecem 100 % localmente no navegador."
+        }
+      ],
+      "conclusion": [
+        "Redação de verdade destrói dados em vez de apenas cobri-los. Use [Redigir informações sensíveis](/redact-pdf) e confira sempre com Ctrl+F e metadados."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "nl",
+      "slug": "pdf-permanent-zwart-maken-gegevens-wissen",
+      "title": "PDF permanent redigeren: Gevoelige tekst écht wissen (niet alleen afdekken)",
+      "shortTitle": "PDF veilig zwart maken",
+      "category": "Beveiligingsgidsen",
+      "tags": [
+        "PDF redigeren",
+        "Permanent zwart maken",
+        "PDF privacy",
+        "Gevoelige data"
+      ],
+      "seoTitle": "PDF permanent zwart maken gratis — Echte redactie",
+      "seoDescription": "Maak rekeningnummers, BSN, adressen en geheime tekst onomkeerbaar zwart. Geredigeerde pagina’s worden afgevlakt tegen kopiëren en zoeken.",
+      "keywords": [
+        "pdf permanent zwart maken",
+        "gevoelige gegevens wissen pdf",
+        "pdf tekst echt weglakken",
+        "redactie pdf gratis"
+      ],
+      "featuredImageAlt": "Vergelijking tussen onveilige witte deklaag en blijvende rasterredactie in een PDF",
+      "visualGuideAlt": "Veiligheidsvergelijking tussen visuele correctie en blijvend ingebrande PDF-redactie",
+      "visualGuideCaption": "Echte redactie vlakt gemaskeerde pagina’s af zodat verborgen tekst niet via kopiëren of Ctrl+F te herstellen is.",
+      "excerpt": "Een zwart blokje in een basis-editor verbergt NIETS: iedereen drukt Ctrl+A en kopieert de tekst eronder. Zo wis je gegevens definitief.",
+      "intro": [
+        "Elk jaar lekken bankafschriften, loonstroken en juridische stukken omdat iemand geheime tekst slechts met een zwart blok of witte balk afdekte.",
+        "Zulke visuele lagen laten de oorspronkelijke letters ongemoeid: met Ctrl+A of het verwijderen van het blok leest de ontvanger alsnog elk cijfer.",
+        "Met [Gevoelige informatie redigeren](/redact-pdf) wordt elke gemarkeerde pagina lokaal in je browser blijvend afgevlakt zodat verborgen tekst volledig verdwijnt."
+      ],
+      "sections": [
+        {
+          "heading": "Visuele deklaag versus echte permanente redactie",
+          "paragraphs": [
+            "Dit onderscheid voorkomt pijnlijke datalekken nog vóórdat je een bestand verstuurt."
+          ],
+          "bullets": [
+            "Witte deklaag of zwart vak (NIET veilig): ligt alleen bovenop; tekst blijft kopieerbaar en vindbaar via Ctrl+F.",
+            "Blijvend ingebrande redactie: brandt dekkende maskers vast in nieuwe pixels en wist de onderliggende tekststroom.",
+            "Volledige check: controleer kopteksten, voetteksten en metadata altijd mee.",
+            "Alleen lokaal RAM: het onbewerkte origineel verlaat jouw apparaat nooit."
+          ],
+          "subsections": [
+            {
+              "heading": "Voer altijd de verificatietest van 30 seconden uit",
+              "paragraphs": [
+                "Open de opgeslagen PDF in een nieuw tabblad: zoek met Ctrl+F op het verborgen gegeven (0 treffers), sleep over het zwarte blok en plak in Kladblok (leeg!) en controleer metadata via [PDF-documentanalyse](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: Vertrouwelijke gegevens permanent zwart maken",
+          "paragraphs": [
+            "Vernietig gevoelige details lokaal zonder het origineel naar een cloudserver te sturen:"
+          ],
+          "bullets": [
+            "Stap 1: Open [Gevoelige informatie redigeren](/redact-pdf) en laad je vertrouwelijke PDF lokaal.",
+            "Stap 2: Teken strakke zwarte rechthoeken over elk rekeningnummer, adres, e-mailadres of bedrag.",
+            "Stap 3: Loop elke pagina na, inclusief kop-, voetteksten en herhaalde handtekeningen.",
+            "Stap 4: Pas de redactie toe en bewaar onder een duidelijke naam zoals Afschrift_GEREDIGEERD.pdf."
+          ]
+        },
+        {
+          "heading": "Veelvoorkomende missers die echte lekken veroorzaken",
+          "paragraphs": [
+            "Zelfs bij echte redactie duiken geheime gegevens vaak opnieuw op: rekeningnummers verticaal in de zijmarge, totalen in een overzichtstabel verderop, e-mailadressen achter aanklikbare links of klantnamen in de metadata Title en Author.",
+            "Neem twee minuten om elke pagina van kaft tot bijlage te controleren, bedek persoonlijke QR-codes of streepjescodes volledig en laat geen halve cijfers uitsteken. Bewaar het origineel apart, beveilig eventueel met een wachtwoord via [PDF beveiligen](/protect-pdf) en verklein afgevlakte pagina’s met [PDF comprimeren](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan iemand tekst onder de zwarte balk kopiëren of zoeken?",
+          "answer": "Nee. Geredigeerde pagina’s worden afgevlakt zodat het gemaskeerde deel verdwijnt voor kopiëren én Ctrl+F."
+        },
+        {
+          "question": "Wat is het verschil met de tip-ex in PDF bewerken?",
+          "answer": "Tip-ex is uitsluitend voor typfouten in concepten. Alleen PDF redigeren wist gegevens veilig en definitief."
+        },
+        {
+          "question": "Wordt mijn originele PDF geüpload?",
+          "answer": "Nooit. Alle kaders en het blijvend afvlakken draaien volledig in je lokale browsergeheugen."
+        }
+      ],
+      "conclusion": [
+        "Echte redactie vernietigt gegevens in plaats van ze te bedekken. Gebruik [Gevoelige informatie redigeren](/redact-pdf) en test altijd met Ctrl+F en metadata."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "ru",
+      "slug": "skryt-dannye-pdf-navsegda-cenzura",
+      "title": "Скрыть данные в PDF навсегда: реальная цензура (а не просто чёрный квадрат)",
+      "shortTitle": "Цензура PDF навсегда",
+      "category": "Руководства по безопасности",
+      "tags": [
+        "Цензура PDF",
+        "Скрыть текст PDF",
+        "Приватность PDF",
+        "Личные данные"
+      ],
+      "seoTitle": "Скрыть данные в PDF навсегда бесплатно — цензура",
+      "seoDescription": "Безвозвратно закрашивайте номера счетов, адреса и конфиденциальный текст. Страницы сплющиваются, чтобы скрытые данные нельзя было скопировать или найти.",
+      "keywords": [
+        "скрыть данные в pdf навсегда",
+        "закрасить текст в pdf безопасно",
+        "удалить конфиденциальную информацию pdf",
+        "реальная цензура pdf"
+      ],
+      "featuredImageAlt": "Сравнение небезопасного белого прямоугольника с необратимым растрированным скрытием данных в PDF",
+      "visualGuideAlt": "Сравнение безопасности между визуальным корректором и настоящим необратимым скрытием в PDF",
+      "visualGuideCaption": "Настоящая цензура сплющивает отмеченные страницы, поэтому скрытый текст не копируется и не ищется через Ctrl+F.",
+      "excerpt": "Чёрный прямоугольник в обычном редакторе НЕ прячет секреты: любой нажмёт Ctrl+A и скопирует текст под ним. Узнайте, как удалять данные по-настоящему.",
+      "intro": [
+        "Каждый год в сеть утекают банковские выписки, справки и иски, потому что автор просто нарисовал чёрный квадрат или белую полосу поверх секретных цифр.",
+        "Такие наложения оставляют исходный текст целым: достаточно нажать Ctrl+A, скопировать или удалить фигуру, чтобы прочитать каждое слово.",
+        "Инструмент [Скрытие конфиденциальной информации](/redact-pdf) впекает чёрные маски и навсегда сплющивает затронутые страницы прямо в браузере, не отправляя оригинал на сервер."
+      ],
+      "sections": [
+        {
+          "heading": "Визуальная замазка против настоящей необратимой цензуры",
+          "paragraphs": [
+            "Понимание этой разницы надёжно защищает от случайных утечек личных данных."
+          ],
+          "bullets": [
+            "Корректор или чёрная коробка (НЕ безопасно): лежит сверху; текст по-прежнему копируется и ищется через Ctrl+F.",
+            "Необратимая цензура со сплющиванием: переводит страницу в новые пиксели и уничтожает скрытые текстовые операторы.",
+            "Проверка целиком: всегда просматривайте колонтитулы и метаданные перед отправкой.",
+            "Локальная память: необработанный файл никогда не покидает ваше устройство."
+          ],
+          "subsections": [
+            {
+              "heading": "Обязательно проведите 30-секундную проверку",
+              "paragraphs": [
+                "Откройте готовый PDF в новой вкладке: выполните поиск скрытого слова через Ctrl+F (должно быть 0 совпадений), выделите область чёрной полосы и вставьте в Блокнот (пусто!), затем проверьте метаданные через [Анализ PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговое безвозвратное скрытие данных в PDF",
+          "paragraphs": [
+            "Удалите секретную информацию локально, не загружая оригинал на сторонние серверы:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Скрытие конфиденциальной информации](/redact-pdf) и загрузите файл локально.",
+            "Шаг 2: Нарисуйте плотные чёрные прямоугольники поверх счетов, паспортов, адресов и телефонов.",
+            "Шаг 3: Просмотрите все страницы, включая верхние/нижние колонтитулы и повторяющиеся подписи.",
+            "Шаг 4: Примените цензуру и сохраните под новым именем, например Выписка_СКРЫТО.pdf."
+          ]
+        },
+        {
+          "heading": "Частые промахи, приводящие к утечкам",
+          "paragraphs": [
+            "Даже при настоящей цензуре данные нередко повторяются в неожиданных местах: номера счетов вертикально на полях, суммы в итоговых таблицах, адреса почты внутри ссылок или имена клиентов в метаданных Title и Author.",
+            "Уделите две минуты проверке всех листов, закрасьте личные QR-коды и штрихкоды и не оставляйте торчащие края цифр. Храните оригинал отдельно, при необходимости добавьте пароль через [Защитить PDF](/protect-pdf) и уменьшите вес сплющенного файла в [Сжать PDF](/compress-pdf).",
+            "Храните необработанные оригиналы отдельно от версий с цензурой, чтобы никогда не перепутать файлы при отправке клиенту."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Можно ли скопировать или найти текст под чёрной полосой?",
+          "answer": "Нет. Страницы сплющиваются, и скрытый текст полностью исчезает для копирования и Ctrl+F."
+        },
+        {
+          "question": "Чем это отличается от корректора в Редактировать PDF?",
+          "answer": "Корректор подходит лишь для оформления черновиков. Только инструмент цензуры надёжно уничтожает данные."
+        },
+        {
+          "question": "Загружается ли исходный файл в интернет?",
+          "answer": "Никогда. Всё выделение и необратимое сплющивание проходят исключительно в локальной памяти браузера."
+        }
+      ],
+      "conclusion": [
+        "Настоящая цензура уничтожает данные, а не прячет их сверху. Используйте [Скрытие конфиденциальной информации](/redact-pdf) и всегда проверяйте результат через Ctrl+F и метаданные.",
+        "Всегда сохраняйте отредактированную копию под новым именем файла и выполняйте финальный поиск по скрытым словам перед отправкой третьим лицам."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "ar",
+      "slug": "tanqeeh-wa-tashfeer-pdf-nihaiyan",
+      "title": "تنقيح PDF نهائياً: إتلاف البيانات الحساسة (وليس مجرد إخفاء شكلي)",
+      "shortTitle": "تنقيح PDF بأمان",
+      "category": "أدلة الأمان",
+      "tags": [
+        "تنقيح PDF",
+        "إخفاء دائم",
+        "خصوصية PDF",
+        "بيانات حساسة"
+      ],
+      "seoTitle": "تنقيح PDF نهائياً مجاناً — حجب حقيقي دائم",
+      "seoDescription": "احجب أرقام الحسابات والهوية والعناوين والنصوص السرية بلا رجعة. تُسطّح الصفحات المنقحة لمنع نسخ البيانات أو البحث عنها عبر Ctrl+F.",
+      "keywords": [
+        "تنقيح pdf نهائيا",
+        "إخفاء نص حساس pdf بأمان",
+        "تعتيم معلومات سرية pdf",
+        "حجب بيانات pdf دائم"
+      ],
+      "featuredImageAlt": "مقارنة بين مربع أبيض غير آمن وتنقيح نقطي نهائي لا رجعة فيه داخل ملف PDF",
+      "visualGuideAlt": "مقارنة أمنية بين الطمس الشكلي والتنقيح الدائم المدمج في الصورة داخل PDF",
+      "visualGuideCaption": "التنقيح الحقيقي يسطّح الصفحات المحجوبة بحيث لا يمكن نسخ النص المخفي أو إيجاده عبر Ctrl+F.",
+      "excerpt": "رسم مستطيل أسود في محرر بسيط لا يُخفي الأسرار: أي شخص يضغط Ctrl+A وينسخ النص أسفله. تعلّم الإتلاف الحقيقي للبيانات.",
+      "intro": [
+        "تتسرب سنوياً كشوف حسابات ورواتب ومستندات قانونية لأن أحدهم ظنّ أنه أخفى المعلومات برسم صندوق أسود أو شريط أبيض فوق الكلمات.",
+        "هذه الطبقات المرئية تُبقي النص السري سليماً أسفلها: يكفي الضغط على Ctrl+A والنسخ أو حذف الصندوق لقراءة كل رقم.",
+        "مع أداة [تنقيح المعلومات الحساسة](/redact-pdf) تُدمج المربعات السوداء وتُسطّح كل صفحة منقحة نهائياً داخل المتصفح دون رفع الملف الأصلي."
+      ],
+      "sections": [
+        {
+          "heading": "الطمس الشكلي مقابل التنقيح الدائم الحقيقي",
+          "paragraphs": [
+            "فهم هذا الفارق يحميك من تسريب البيانات الشخصية قبل إرسال أي مستند."
+          ],
+          "bullets": [
+            "المصحح الأبيض أو المربع الأسود (غير آمن): يغطي ظاهرياً فقط ويبقى النص قابلاً للنسخ والبحث عبر Ctrl+F.",
+            "التنقيح الدائم المسطّح: يثبّت الأقنعة في بكسلات جديدة ويدمر النص الأصلي تحتها.",
+            "مراجعة شاملة: تفقد الترويسات والتذييلات والبيانات الوصفية قبل المشاركة.",
+            "ذاكرة محلية فقط: المستند الأصلي غير المنقح لا يغادر جهازك أبداً."
+          ],
+          "subsections": [
+            {
+              "heading": "طبّق دائماً اختبار التحقق خلال 30 ثانية",
+              "paragraphs": [
+                "افتح الملف المنقح في تبويب جديد: ابحث عبر Ctrl+F عن الرقم المخفي (يجب ظهور 0 نتائج)، واسحب المؤشر فوق الشريط الأسود والصق في مفكرة فارغة، ثم راجع البيانات الوصفية عبر [تحليل مستندات PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات تنقيح المعلومات السرية داخل PDF",
+          "paragraphs": [
+            "احذف بياناتك الحساسة محلياً دون تعريض النسخة الأصلية لخوادم خارجية:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [تنقيح المعلومات الحساسة](/redact-pdf) وحمّل الملف السري محلياً.",
+            "الخطوة 2: ارسم مستطيلات سوداء محكمة فوق كل رقم حساب أو هوية أو عنوان أو مبلغ.",
+            "الخطوة 3: راجع كل صفحة دون نسيان الترويسات والتذييلات والتواقيع المكررة.",
+            "الخطوة 4: طبّق التنقيح الدائم واحفظ الملف باسم مختلف مثل كشف_منقح.pdf."
+          ]
+        },
+        {
+          "heading": "أخطاء شائعة تتسبب في تسريبات حقيقية",
+          "paragraphs": [
+            "حتى مع التنقيح الحقيقي، قد تتكرر المعلومة السرية في مواضع غير متوقعة مثل أرقام الحسابات على الهامش العمودي أو المجاميع في جداول لاحقة أو الإيميلات داخل الروابط أو اسم العميل في البيانات الوصفية Title وAuthor.",
+            "خصّص دقيقتين لمراجعة كل صفحة من الغلاف للمرفقات، واغطِّ رموز QR والباركود الشخصية تماماً، ولا تترك نصف رقم بارزاً. احتفظ بالأصل في مجلد منفصل وأضف كلمة مرور عند الحاجة عبر [حماية PDF](/protect-pdf) وصغّر الحجم بـ [ضغط PDF](/compress-pdf).",
+            "احتفظ بالنسخة الأصلية منفصلة لتفادي إرسالها بالخطأ."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يمكن نسخ النص أو البحث عنه تحت التنقيح؟",
+          "answer": "لا. تُسطّح الصفحات المنقحة نهائياً حتى يختفي النص المخفي من النسخ والبحث عبر Ctrl+F."
+        },
+        {
+          "question": "ما الفرق عن المصحح الأبيض في تحرير PDF؟",
+          "answer": "المصحح الأبيض لتعديل المسودات شكلياً فقط، أما تنقيح PDF فيتلف البيانات أمنياً."
+        },
+        {
+          "question": "هل يُرفع ملفي الأصلي إلى أي خادم؟",
+          "answer": "أبداً. رسم المربعات والتسطيح الدائم يجريان حصرياً في ذاكرة متصفحك المحلية."
+        }
+      ],
+      "conclusion": [
+        "التنقيح الحقيقي يتلف البيانات بدلاً من تغطيتها فقط. استخدم [تنقيح المعلومات الحساسة](/redact-pdf) وتحقق دائماً عبر Ctrl+F والبيانات الوصفية."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "zh",
+      "slug": "pdf-yongjiu-tuhei-miwen-shanchu",
+      "title": "PDF 永久涂黑密文：真正销毁敏感信息（而非简单白色遮挡）",
+      "shortTitle": "PDF 永久涂黑指南",
+      "category": "安全指南",
+      "tags": [
+        "PDF 涂黑",
+        "永久密文",
+        "PDF 隐私",
+        "敏感数据"
+      ],
+      "seoTitle": "免费永久涂黑 PDF — 真正销毁敏感文本无法恢复",
+      "seoDescription": "在浏览器本地永久涂黑身份证号、银行卡号、地址与机密文字。涂黑页面会被不可逆扁平化，确保隐藏内容无法复制、选中或被 Ctrl+F 搜出，零上传更安心。",
+      "keywords": [
+        "pdf 永久涂黑免费",
+        "彻底删除 pdf 敏感信息",
+        "pdf 涂黑防止复制",
+        "真密文涂黑 vs 白块"
+      ],
+      "featuredImageAlt": "对比不安全的白色遮挡矩形与不可逆的 PDF 光栅永久涂黑烧录",
+      "visualGuideAlt": "视觉白块与不可逆图像扁平化永久涂黑的安全性对比图解",
+      "visualGuideCaption": "真正的密文涂黑会扁平化受影响页面，令被遮盖文字彻底消失且无法通过 Ctrl+F 搜出。",
+      "excerpt": "用普通编辑器画个黑框并不能藏住秘密：任何人都能 Ctrl+A 复制底层文字。学习如何在本地彻底销毁敏感信息。",
+      "intro": [
+        "每年都有大量银行流水与合同泄密，原因只是有人误把画黑框或白块当成了保密涂黑。",
+        "普通叠加矩形完全不会删除底层文字，接收者只需复制或移开色块就能读出所有数字。",
+        "使用 [永久涂黑敏感信息](/redact-pdf) 会将涂黑页永久扁平化为新图像，在浏览器本地彻底消除原始文本且不上传原件。"
+      ],
+      "sections": [
+        {
+          "heading": "视觉遮挡与真正永久涂黑的区别",
+          "paragraphs": [
+            "弄清二者差异能避免发送前发生意外泄密："
+          ],
+          "bullets": [
+            "白块或黑框叠加（不安全）：文字仍在底层，可被复制与 Ctrl+F 搜出。",
+            "永久烧录涂黑（真安全）：将遮罩烧录进新像素并销毁原文本指令。",
+            "范围检查：页眉、页脚与元数据也需一并复核。",
+            "纯本地 RAM：未脱敏原件永不离开设备。"
+          ],
+          "subsections": [
+            {
+              "heading": "务必完成 30 秒验证测试",
+              "paragraphs": [
+                "在新标签页打开成品：用 Ctrl+F 搜已涂黑数字（应为 0），拖动黑条复制粘贴检查为空，并用 [PDF 文档分析](/pdf-document-analysis) 复查元数据。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步永久涂黑 PDF 机密信息",
+          "paragraphs": [
+            "无需把原文件上传云端即可安全脱敏："
+          ],
+          "bullets": [
+            "步骤 1：打开 [永久涂黑敏感信息](/redact-pdf) 并本地加载机密 PDF。",
+            "步骤 2：用黑色矩形严密覆盖卡号、证件号、住址或金额。",
+            "步骤 3：逐页检查页眉、页脚及附录中的重复签名。",
+            "步骤 4：应用涂黑并另存为新文件名（如 流水_已涂黑.pdf）。"
+          ]
+        },
+        {
+          "heading": "常见疏漏与发送前保护",
+          "paragraphs": [
+            "除了正文敏感行，也要留意页边竖排账号、汇总表、超链接邮箱、个人二维码以及元数据中的作者字段。原件单独保存，必要时再用 [保护 PDF](/protect-pdf) 加密并用 [压缩 PDF](/compress-pdf) 减重。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "别人还能复制或搜出黑条下的文字吗？",
+          "answer": "不能。涂黑页已扁平化，原始文字不再存在。"
+        },
+        {
+          "question": "和编辑 PDF 的涂白有什么不同？",
+          "answer": "涂白仅用于改稿遮瑕，只有永久涂黑才销毁底层数据。"
+        },
+        {
+          "question": "未涂黑原件会上传吗？",
+          "answer": "绝不会，全程仅在本地浏览器内存中运行。"
+        }
+      ],
+      "conclusion": [
+        "真正的密文涂黑是销毁而非遮盖。立即使用 [永久涂黑敏感信息](/redact-pdf) 并在发送前复测。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "ja",
+      "slug": "pdf-sumikeshi-kanzen-sakujo-guide",
+      "title": "PDF墨消し完全ガイド：機密文字を確実に消去する方法",
+      "shortTitle": "PDF墨消しガイド",
+      "category": "セキュリティガイド",
+      "tags": [
+        "PDF墨消し",
+        "完全消去",
+        "プライバシー保護",
+        "機密情報"
+      ],
+      "seoTitle": "PDF墨消し無料 — コピー・検索不可の完全消去",
+      "seoDescription": "口座番号・住所・機密文字をブラウザ上で不可逆的に墨消しできます。該当ページを画像化してフラット化するため、コピーやCtrl+F検索で復元される心配がありません。",
+      "keywords": [
+        "pdf 墨消し 無料",
+        "pdf 機密文字 完全削除",
+        "pdf 黒塗り 復元不可",
+        "白塗り 墨消し 違い"
+      ],
+      "featuredImageAlt": "安全でない白い四角の上書きと不可逆なPDFラスター墨消しの比較",
+      "visualGuideAlt": "見た目だけの修正と画像焼き込みによる完全墨消しの安全性比較図解",
+      "visualGuideCaption": "本物の墨消しはページをフラット化するため、下の文字はコピーもCtrl+F検索もできません。",
+      "excerpt": "黒い四角を重ねただけでは秘密は守れません。ブラウザ内で機密文字を完全に消去する方法を解説します。",
+      "intro": [
+        "単なる黒い図形で隠しただけのPDFはCtrl+Aやコピーで下の文字をそのまま読めてしまいます。",
+        "[機密情報の墨消し](/redact-pdf)なら指定領域を焼き込んでページをフラット化し、原本を送信せずに完全消去できます。"
+      ],
+      "sections": [
+        {
+          "heading": "見た目だけの白塗りと本物の墨消しの違い",
+          "paragraphs": [
+            "この違いを知っておけば情報漏えいを防げます："
+          ],
+          "bullets": [
+            "白塗り・黒枠（危険）：上に乗るだけでコピー・検索が可能。",
+            "焼き込み墨消し（安全）：新ピクセルへ統合し元の文字情報を消去。",
+            "全体確認：ヘッダー・フッター・メタデータも忘れず点検。",
+            "ローカルRAM処理：原本は端末から送信されません。"
+          ],
+          "subsections": [
+            {
+              "heading": "30秒チェックテストを必ず実施",
+              "paragraphs": [
+                "保存後に別タブで開き、Ctrl+Fで0件・黒帯コピーが空・[PDF文書解析](/pdf-document-analysis)でメタデータも確認してください。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDFの機密情報を完全に墨消しする手順",
+          "paragraphs": [
+            "外部サーバーへ上げずローカルで処理します："
+          ],
+          "bullets": [
+            "手順1：[機密情報の墨消し](/redact-pdf)を開きPDFを読み込みます。",
+            "手順2：口座番号や住所などを黒枠できっちり覆います。",
+            "手順3：全ページのヘッダー・フッター・繰り返し署名を確認します。",
+            "手順4：墨消しを適用し別名で保存します。"
+          ]
+        },
+        {
+          "heading": "見落としやすい漏えいポイント",
+          "paragraphs": [
+            "余白の番号、集計表、リンク先のメール、QRコード、メタデータの作成者情報も見逃さないでください。仕上げに[PDF保護](/protect-pdf)や[PDF圧縮](/compress-pdf)も併用できます。",
+            "原本と墨消し済みファイルは別フォルダで管理し、誤送信を防いでください。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "黒帯の下の文字はコピーできますか？",
+          "answer": "できません。ページごとフラット化され文字情報自体が消去されます。"
+        },
+        {
+          "question": "PDF編集の白塗りとの違いは？",
+          "answer": "白塗りは下書き修正用で、安全消去は墨消しツールのみです。"
+        },
+        {
+          "question": "原本はアップロードされますか？",
+          "answer": "いいえ。ブラウザ内だけで完結します。"
+        }
+      ],
+      "conclusion": [
+        "本物の墨消しは隠すのではなく消去します。[機密情報の墨消し](/redact-pdf)で安全に処理し、Ctrl+Fで最終確認しましょう。"
+      ],
+      "readTime": "5分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "ko",
+      "slug": "pdf-mingamjeongbo-yeonggu-garigi",
+      "title": "PDF 민감정보 영구 가리기: 단순 흰색 덮기가 아닌 진짜 삭제 방법",
+      "shortTitle": "PDF 영구 가리기",
+      "category": "보안 가이드",
+      "tags": [
+        "PDF 가리기",
+        "영구 삭제",
+        "PDF 보안",
+        "개인정보 보호"
+      ],
+      "seoTitle": "PDF 민감정보 영구 가리기 무료 — 완전 삭제",
+      "seoDescription": "계좌번호, 주민번호, 주소, 기밀 문구를 되돌릴 수 없게 지웁니다. 가린 페이지는 평탄화되어 복사하거나 Ctrl+F로 검색할 수 없습니다.",
+      "keywords": [
+        "pdf 민감정보 가리기 무료",
+        "pdf 검은박스 완전 삭제",
+        "pdf 개인정보 영구 제거",
+        "pdf 화이트아웃 차이"
+      ],
+      "featuredImageAlt": "안전하지 않은 흰색 사각형 덮기와 영구 래스터 PDF 가리기 비교",
+      "visualGuideAlt": "단순 가림 사각형과 영구 이미지 평탄화 가리기를 비교한 보안 가이드",
+      "visualGuideCaption": "진짜 영구 가리기는 페이지를 평탄화해 가려진 문구를 복사하거나 Ctrl+F로 찾을 수 없게 만듭니다.",
+      "excerpt": "기본 편집기에서 검은 네모를 그리는 것은 비밀을 숨기지 못합니다. 누구든 Ctrl+A로 복사할 수 있습니다. 진짜 삭제법을 확인하세요.",
+      "intro": [
+        "매년 통장 사본과 급여 명세서가 유출되는 흔한 이유 중 하나는 검은 박스나 흰색 수정 테이프로 숫자만 덮어 가렸다고 착각하기 때문입니다.",
+        "단순 시각 덮개는 아래 원문 글자를 그대로 남겨 두므로 복사해 붙여 넣거나 사각형을 지우면 모든 숫자가 즉시 드러납니다.",
+        "[민감정보 영구 가리기](/redact-pdf)는 가려진 페이지를 브라우저 안에서 영구적으로 평탄화해 원문 텍스트 자체를 제거하며 원본을 서버로 보내지 않습니다."
+      ],
+      "sections": [
+        {
+          "heading": "단순 시각 덮개와 영구 가리기 비교",
+          "paragraphs": [
+            "이 차이를 이해하면 파일을 보내기 전에 돌이킬 수 없는 정보 유출을 막을 수 있습니다."
+          ],
+          "bullets": [
+            "흰색 덮개·검은 네모(위험): 글자 위에만 올려져 복사 및 Ctrl+F 검색이 그대로 됩니다.",
+            "영구 평탄화 가리기(안전): 가린 마스크를 새 픽셀로 구워 아래 텍스트 데이터를 파괴합니다.",
+            "전체 확인 필수: 머리글·바닥글과 메타데이터에 남은 정보도 꼭 검토하세요.",
+            "로컬 메모리 처리: 가리기 전 원본 PDF는 기기 밖으로 전송되지 않습니다."
+          ],
+          "subsections": [
+            {
+              "heading": "항상 30초 검증 테스트를 진행하세요",
+              "paragraphs": [
+                "저장한 파일을 새 탭에서 열어 Ctrl+F로 지운 단어를 검색(0건 확인)하고 검은 띠 위를 드래그해 메모장에 붙여 넣어 비어 있는지 점검하며, [PDF 문서 분석](/pdf-document-analysis)으로 메타데이터까지 확인하세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF 기밀정보를 영구적으로 가리는 단계",
+          "paragraphs": [
+            "원본을 외부 클라우드에 맡기지 않고 기기 안에서 안전하게 처리하세요:"
+          ],
+          "bullets": [
+            "1단계: [민감정보 영구 가리기](/redact-pdf)를 열고 기밀 PDF를 로컬로 불러옵니다.",
+            "2단계: 주민번호, 계좌번호, 주소, 이메일, 금액 위에 검은 사각형을 꼭 맞게 그립니다.",
+            "3단계: 머리글·바닥글·반복 서명을 포함해 모든 페이지를 빠짐없이 확인합니다.",
+            "4단계: 영구 가리기를 적용하고 명세서_가림완료.pdf처럼 다른 이름으로 저장합니다."
+          ]
+        },
+        {
+          "heading": "실제 유출로 이어지는 흔한 실수들",
+          "paragraphs": [
+            "본문을 제대로 가려도 문서의 다른 위치에 같은 정보가 반복되는 경우가 많습니다. 여백의 세로 계좌번호, 뒤쪽 요약표의 합계, 클릭 가능한 이메일 하이퍼링크, 메타데이터 Title과 Author 항목의 고객명까지 꼭 확인해야 합니다.",
+            "표지부터 부록까지 차분히 한 번 훑어보고 개인 QR 코드나 바코드도 빈틈없이 가려 두세요. 원본은 별도 폴더에 보관하고, 필요하면 [PDF 보호](/protect-pdf)로 암호를 걸거나 평탄화로 커진 용량을 [PDF 압축](/compress-pdf)으로 줄이면 더욱 안전합니다.",
+            "가리기 전 원본과 완료된 파일은 반드시 다른 폴더에 나누어 저장하세요. 파일명에 ‘가림완료’ 같은 표시를 붙여 두면 이메일 첨부 시 실수로 원본을 보내는 사고를 예방할 수 있습니다. 외부 공유 전 마지막으로 한 번 더 열어 눈으로 확인하면 완벽합니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "검은 띠 아래 글자를 복사하거나 찾을 수 있나요?",
+          "answer": "아니요. 가려진 페이지가 영구 평탄화되어 복사와 Ctrl+F 검색 모두에서 사라집니다."
+        },
+        {
+          "question": "PDF 편집의 화이트아웃과 무엇이 다른가요?",
+          "answer": "화이트아웃은 초안 수정용 덮개일 뿐이며, 보안 삭제는 영구 가리기만 지원합니다."
+        },
+        {
+          "question": "원본 파일이 서버로 업로드되나요?",
+          "answer": "절대 그렇지 않습니다. 모든 가리기와 평탄화는 로컬 브라우저 메모리에서만 이루어집니다."
+        }
+      ],
+      "conclusion": [
+        "진짜 가리기는 덮는 것이 아니라 지우는 것입니다. [민감정보 영구 가리기](/redact-pdf)를 쓰고 전송 전 항상 Ctrl+F와 메타데이터를 확인하세요.",
+        "배포하기 전 반드시 새 파일 이름으로 편집본을 저장한 다음, PDF 뷰어의 텍스트 검색과 복사 기능을 이용해 민감한 단어가 실제로 남아 있지 않은지 이중으로 점검하는 습관을 들이세요."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "hi",
+      "slug": "pdf-permanently-redact-sensitive-data-hataye",
+      "title": "PDF स्थायी रूप से रिडैक्ट करें: संवेदनशील डेटा पक्का मिटाएं",
+      "shortTitle": "PDF स्थायी रिडक्शन",
+      "category": "सुरक्षा गाइड",
+      "tags": [
+        "PDF रिडैक्ट",
+        "स्थायी ब्लैकआउट",
+        "PDF गोपनीयता",
+        "संवेदनशील डेटा"
+      ],
+      "seoTitle": "PDF स्थायी रूप से रिडैक्ट करें — पक्का सुरक्षित मिटाव",
+      "seoDescription": "बैंक खाता, आधार, पता और गोपनीय टेक्स्ट को अपरिवर्तनीय रूप से मिटाएं। रिडैक्ट पेज फ्लैट हो जाते हैं ताकि डेटा कॉपी या Ctrl+F से न मिले।",
+      "keywords": [
+        "pdf स्थायी रिडैक्ट करें",
+        "pdf से संवेदनशील जानकारी हटाएं",
+        "pdf ब्लैकआउट सुरक्षा",
+        "वाइटआउट और रिडक्शन में अंतर"
+      ],
+      "featuredImageAlt": "असुरक्षित सफ़ेद आयत बनाम स्थायी रास्टर PDF रिडक्शन की तुलना",
+      "visualGuideAlt": "विज़ुअल वाइटआउट और अपरिवर्तनीय बर्न-इन PDF रिडक्शन की सुरक्षा तुलना गाइड",
+      "visualGuideCaption": "असली रिडक्शन छिपाए गए पेज को फ्लैट कर देता है ताकि डेटा कॉपी या Ctrl+F में बिल्कुल न दिखे।",
+      "excerpt": "साधारण एडिटर में काला बॉक्स खींचने से राज़ नहीं छिपते — कोई भी Ctrl+A से नीचे का टेक्स्ट कॉपी कर सकता है। असली रिडक्शन सीखें।",
+      "intro": [
+        "हर साल बैंक स्टेटमेंट और कानूनी दस्तावेज़ लीक हो जाते हैं क्योंकि लोग बस काले बॉक्स या वाइटआउट से नाम और नंबर ढक देते हैं।",
+        "ऐसे ऊपरी आकार मूल अक्षरों को सुरक्षित रखते हैं — प्राप्तकर्ता Ctrl+A दबाकर या बॉक्स हटाकर हर अंक पढ़ लेता है।",
+        "[संवेदनशील जानकारी रिडैक्ट करें](/redact-pdf) प्रभावित पन्नों को ब्राउज़र में ही स्थायी रूप से फ्लैट कर देता है ताकि मूल टेक्स्ट हमेशा के लिए खत्म हो जाए।"
+      ],
+      "sections": [
+        {
+          "heading": "विज़ुअल वाइटआउट बनाम स्थायी रिडक्शन",
+          "paragraphs": [
+            "यह फ़र्क समझने से किसी भी फ़ाइल को भेजने से पहले डेटा लीक का ख़तरा टल जाता है।"
+          ],
+          "bullets": [
+            "वाइटआउट या काला बॉक्स (असुरक्षित): सिर्फ़ ऊपर दिखता है, नीचे का टेक्स्ट कॉपी और Ctrl+F से मिल जाता है।",
+            "स्थायी बर्न-इन रिडक्शन: काले मास्क को नए पिक्सल में जलाकर मूल टेक्स्ट ऑपरेटर नष्ट करता है।",
+            "पूरा दायरा जांचें: हेडर, फ़ुटर और मेटाडेटा की जांच भी ज़रूरी है।",
+            "लोकल रैम प्रोसेसिंग: बिना रिडैक्ट की गई मूल फ़ाइल डिवाइस से बाहर नहीं जाती।"
+          ],
+          "subsections": [
+            {
+              "heading": "हमेशा 30-सेकंड सत्यापन टेस्ट करें",
+              "paragraphs": [
+                "रिडैक्ट PDF नए टैब में खोलें: Ctrl+F से छिपा नंबर खोजें (0 मिलान होना चाहिए), काली पट्टी पर ड्रैग कर नोटपैड में पेस्ट करें (खाली!), और [PDF डॉक्यूमेंट विश्लेषण](/pdf-document-analysis) से मेटाडेटा देख लें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF से गोपनीय जानकारी स्थायी मिटाने के चरण",
+          "paragraphs": [
+            "मूल दस्तावेज़ को बाहरी सर्वर पर अपलोड किए बिना लोकल ही सुरक्षित रिडैक्ट करें:"
+          ],
+          "bullets": [
+            "चरण 1: [संवेदनशील जानकारी रिडैक्ट करें](/redact-pdf) खोलें और अपनी गोपनीय PDF लोड करें।",
+            "चरण 2: खाता नंबर, पहचान संख्या, पता, फ़ोन या राशि पर ठोस काले बॉक्स खींचें।",
+            "चरण 3: हर पेज, हेडर, फ़ुटर और दोहराए गए हस्ताक्षर ध्यान से देखें।",
+            "चरण 4: रिडक्शन लागू करें और नए नाम जैसे Statement_REDACTED.pdf से सेव करें।"
+          ]
+        },
+        {
+          "heading": "आम गलतियाँ जिनसे वास्तविक डेटा लीक होता है",
+          "paragraphs": [
+            "मुख्य लाइनें मिटाने के बाद भी कई PDF में निजी विवरण अन्य स्थानों पर दोहराए जाते हैं — जैसे किनारे पर खड़ी खाता संख्या, आगे के सारणी योग, क्लिकेबल ईमेल लिंक या मेटाडेटा Title व Author में ग्राहक का नाम।",
+            "हर पन्ने को ध्यान से जांचें, निजी QR कोड व बारकोड पूरी तरह ढकें और कोई आधा अंक बाहर न छूटने दें। मूल प्रति अलग सुरक्षित रखें, ज़रूरत होने पर [PDF सुरक्षित करें](/protect-pdf) से पासवर्ड लगाएं और [PDF कंप्रेस](/compress-pdf) से आकार घटा लें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या काली पट्टी के नीचे का टेक्स्ट कॉपी या खोजा जा सकता है?",
+          "answer": "नहीं। रिडैक्ट पेज स्थायी रूप से फ्लैट हो जाते हैं और मूल टेक्स्ट कॉपी या Ctrl+F से नहीं मिलता।"
+        },
+        {
+          "question": "एडिट PDF के वाइटआउट से यह कैसे अलग है?",
+          "answer": "वाइटआउट केवल ड्राफ्ट सुधार के लिए है। सुरक्षा के लिए असली मिटाव सिर्फ़ रिडैक्ट PDF करता है।"
+        },
+        {
+          "question": "क्या मूल फ़ाइल सर्वर पर भेजी जाती है?",
+          "answer": "बिल्कुल नहीं। पूरी प्रक्रिया केवल आपके स्थानीय ब्राउज़र मेमोरी में चलती है।"
+        }
+      ],
+      "conclusion": [
+        "असली रिडक्शन डेटा को ढकता नहीं बल्कि खत्म करता है। [संवेदनशील जानकारी रिडैक्ट करें](/redact-pdf) का उपयोग करें और भेजने से पहले हमेशा Ctrl+F जाँच करें।"
+      ],
+      "readTime": "5 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "tr",
+      "slug": "pdf-kalici-karartma-hassas-veri-silme",
+      "title": "PDF Kalıcı Karartma: Hassas Verileri Gerçekten Yok Edin (Sadece Kutu Değil)",
+      "shortTitle": "PDF Güvenli Karartma",
+      "category": "Güvenlik Rehberleri",
+      "tags": [
+        "PDF Karartma",
+        "Kalıcı sansür",
+        "PDF gizlilik",
+        "Hassas veri"
+      ],
+      "seoTitle": "PDF Kalıcı Karartma Ücretsiz — Gerçek Veri Silme",
+      "seoDescription": "IBAN, kimlik numarası, adres ve gizli metinleri geri döndürülemez biçimde karartın. İşlenen sayfalar düzleştirilerek kopyalama ve Ctrl+F araması engellenir.",
+      "keywords": [
+        "pdf kalıcı karartma ücretsiz",
+        "pdf hassas bilgi silme",
+        "pdf siyah bant güvenli silme",
+        "gerçek pdf sansür"
+      ],
+      "featuredImageAlt": "Güvensiz beyaz dikdörtgen ile geri döndürülemez raster PDF karartmanın karşılaştırması",
+      "visualGuideAlt": "Görsel düzeltme ile görüntüye işlenmiş kalıcı PDF karartmanın güvenlik karşılaştırması",
+      "visualGuideCaption": "Gerçek karartma maskelenen sayfaları düzleştirir; gizlenen metin kopyalanamaz veya Ctrl+F ile bulunamaz.",
+      "excerpt": "Basit bir düzenleyicide siyah kutu çizmek sırları GİZLEMEZ: herkes Ctrl+A ile alttaki metni kopyalar. Verileri kalıcı silmeyi öğrenin.",
+      "intro": [
+        "Her yıl banka dökümleri ve resmi belgeler, birileri gizli sayıların üzerine sadece siyah kutu ya da beyaz şerit çizdiği için sızdırılıyor.",
+        "Bu görsel katmanlar alttaki metni tamamen sağlam bırakır: Ctrl+A yapıp kopyalayan veya kutuyu silen herkes her rakamı okuyabilir.",
+        "[Hassas Bilgileri Karart](/redact-pdf) aracıyla karartılan her sayfa tarayıcınızda kalıcı olarak düzleştirilir ve orijinal dosya hiçbir sunucuya gönderilmeden alt metin yok edilir."
+      ],
+      "sections": [
+        {
+          "heading": "Görsel Düzeltme ve Gerçek Kalıcı Karartma Farkı",
+          "paragraphs": [
+            "Bu ayrım, belge göndermeden önce istenmeyen veri sızıntılarını önler."
+          ],
+          "bullets": [
+            "Beyaz şerit / siyah kutu (GÜVENSİZ): sadece üstte durur; metin kopyalanır ve Ctrl+F ile bulunur.",
+            "Kalıcı düzleştirilmiş karartma: opak maskeleri yeni piksellere işler ve alt metin akışını yok eder.",
+            "Kapsam kontrolü: üstbilgi, altbilgi ve meta veriler de mutlaka incelenmelidir.",
+            "Yalnızca yerel RAM: karartılmamış orijinal belge cihazınızdan asla çıkmaz."
+          ],
+          "subsections": [
+            {
+              "heading": "Her Zaman 30 Saniyelik Doğrulama Testini Yapın",
+              "paragraphs": [
+                "Kaydedilen PDF’yi yeni sekmede açın: gizlenen bilgiyi Ctrl+F ile arayın (0 sonuç çıkmalı), siyah şeridin üstünü seçip Not Defterine yapıştırın (boş!) ve [PDF Belge Analizi](/pdf-document-analysis) ile meta verileri denetleyin."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım PDF’deki Gizli Bilgileri Kalıcı Karartma",
+          "paragraphs": [
+            "Orijinal belgenizi dış sunuculara riske atmadan yerel olarak temizleyin:"
+          ],
+          "bullets": [
+            "Adım 1: [Hassas Bilgileri Karart](/redact-pdf) sayfasını açıp gizli PDF’nizi yerel yükleyin.",
+            "Adım 2: Her IBAN, kimlik no, adres, e-posta veya tutar üzerine sıkı siyah dikdörtgenler çizin.",
+            "Adım 3: Üstbilgi, altbilgi ve tekrarlanan imzalar dâhil tüm sayfaları gözden geçirin.",
+            "Adım 4: Karartmayı uygulayın ve Dokum_KARARTILMIS.pdf gibi farklı bir adla kaydedin."
+          ]
+        },
+        {
+          "heading": "Veri Sızıntısına Yol Açan Yaygın Dikkatsizlikler",
+          "paragraphs": [
+            "Ana satırlarda gerçek karartma kullanılsa bile hassas veriler çoğu kez beklenmedik yerlerde tekrarlanır: kenar boşluğundaki dikey hesap numaraları, sonraki özet tablolarındaki toplamlar, tıklanabilir e-posta bağlantıları veya Title ve Author meta verilerindeki müşteri adları.",
+            "Kapaktan eklere kadar tüm sayfaları iki dakika sakince inceleyin, kişisel QR kodları ve barkodları tamamen kapatın ve kenardan tek rakam taşmasına izin vermeyin. Orijinali ayrı saklayın, gerekirse [PDF Koru](/protect-pdf) ile parola ekleyin ve boyutu [PDF Sıkıştırma](/compress-pdf) ile dengeleyin.",
+            "Orijinal belgeyle karartılmış kopyayı ayrı klasörlerde tutarak yanlış dosya gönderme riskini tamamen ortadan kaldırın."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Siyah şeridin altındaki metin kopyalanır veya aranır mı?",
+          "answer": "Hayır. Karartılan sayfalar düzleştirildiği için gizli metin kopyalamadan ve Ctrl+F aramasından tamamen silinir."
+        },
+        {
+          "question": "PDF Düzenle’deki beyaz kapatıcıdan farkı nedir?",
+          "answer": "Beyaz kapatıcı yalnızca taslak görsel düzeltmesi içindir. Güvenlik için gerçek yok etmeyi yalnız PDF Karart yapar."
+        },
+        {
+          "question": "Orijinal dosyam sunucuya yükleniyor mu?",
+          "answer": "Asla. Kutu çizimi ve kalıcı düzleştirme tamamen yerel tarayıcı belleğinde çalışır."
+        }
+      ],
+      "conclusion": [
+        "Gerçek karartma veriyi örtmez, yok eder. [Hassas Bilgileri Karart](/redact-pdf) aracını kullanıp paylaşmadan önce Ctrl+F ve meta veri kontrolü yapın."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "pl",
+      "slug": "trwala-cenzura-pdf-usuwanie-danych",
+      "title": "Trwała cenzura PDF: Bezpiecznie usuń wrażliwe dane (nie sam korektor)",
+      "shortTitle": "Bezpieczna cenzura PDF",
+      "category": "Poradniki bezpieczeństwa",
+      "tags": [
+        "Cenzura PDF",
+        "Trwałe zaczernianie",
+        "Prywatność PDF",
+        "Dane wrażliwe"
+      ],
+      "seoTitle": "Trwała cenzura PDF za darmo — Prawdziwe usuwanie",
+      "seoDescription": "Nieodwracalnie zaczerniaj numery kont, PESEL, adresy i poufny tekst. Spłaszczone strony uniemożliwiają kopiowanie i wyszukiwanie ukrytych danych.",
+      "keywords": [
+        "trwała cenzura pdf za darmo",
+        "bezpieczne zaczernianie pdf",
+        "usuń dane wrażliwe z pdf",
+        "prawdziwa redakcja pdf"
+      ],
+      "featuredImageAlt": "Porównanie niebezpiecznego białego prostokąta z nieodwracalną rastrową cenzurą PDF",
+      "visualGuideAlt": "Porównanie bezpieczeństwa między wizualnym korektorem a trwałym wypaleniem cenzury w obraz",
+      "visualGuideCaption": "Prawdziwa cenzura spłaszcza zasłonięte strony, więc ukryty tekst znika z kopiowania i Ctrl+F.",
+      "excerpt": "Narysowanie czarnego prostokąta NIE ukrywa tajnych danych — każdy wciśnie Ctrl+A i skopiuje tekst spod spodu. Poznaj prawdziwe usuwanie.",
+      "intro": [
+        "Co roku wyciekają wyciągi bankowe i dokumenty sądowe, bo ktoś przykrył wrażliwe cyfry wyłącznie czarną ramką lub białym korektorem.",
+        "Takie warstwy wizualne zostawiają tekst nietknięty pod spodem: wystarczy Ctrl+A, kopiowanie lub usunięcie prostokąta, aby odczytać każdą liczbę.",
+        "Z narzędziem [Cenzura poufnych informacji](/redact-pdf) każda zaczerniona strona zostaje trwale spłaszczona lokalnie w przeglądarce bez wysyłania oryginału na serwer."
+      ],
+      "sections": [
+        {
+          "heading": "Korektor wizualny a prawdziwa trwała cenzura",
+          "paragraphs": [
+            "Ta różnica chroni przed przypadkowym ujawnieniem danych osobowych jeszcze przed wysłaniem pliku."
+          ],
+          "bullets": [
+            "Biały korektor / czarny box (NIEbezpieczne): leży tylko na wierzchu; tekst nadal da się skopiować i znaleźć przez Ctrl+F.",
+            "Trwała cenzura ze spłaszczeniem: wypala kryjące maski w nowe piksele i niszczy strumień tekstu.",
+            "Pełna kontrola: zawsze sprawdzaj nagłówki, stopki oraz metadane przed udostępnieniem.",
+            "Lokalna pamięć RAM: nieocenzurowany oryginał nigdy nie opuszcza Twojego urządzenia."
+          ],
+          "subsections": [
+            {
+              "heading": "Zawsze wykonaj 30-sekundowy test weryfikacyjny",
+              "paragraphs": [
+                "Otwórz gotowy plik w nowej karcie: wyszukaj usuniętą frazę przez Ctrl+F (wymagane 0 wyników), zaznacz czarny pasek i wklej do Notatnika (pusto!), oraz sprawdź metadane w [Analiza dokumentu PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak trwale zaczernić wrażliwe informacje w PDF",
+          "paragraphs": [
+            "Usuń poufne dane lokalnie bez ryzyka przesyłania oryginału do chmury:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Cenzura poufnych informacji](/redact-pdf) i wczytaj poufny PDF lokalnie.",
+            "Krok 2: Narysuj dokładne czarne prostokąty nad numerami kont, PESEL-em, adresami czy kwotami.",
+            "Krok 3: Przejrzyj każdą stronę razem z nagłówkami, stopkami i powtórzonymi podpisami.",
+            "Krok 4: Zastosuj trwałą cenzurę i zapisz pod nową nazwą, np. Wyciag_OCENZUROWANY.pdf."
+          ]
+        },
+        {
+          "heading": "Typowe przeoczenia prowadzące do wycieku danych",
+          "paragraphs": [
+            "Nawet przy prawidłowym spłaszczeniu wrażliwe dane często powtarzają się w nieoczekiwanych miejscach: numery rachunków w pionowym marginesie, sumy w tabelach zbiorczych kilka stron dalej, adresy e-mail w klikalnych linkach lub nazwy klientów w metadanych Title i Author.",
+            "Poświęć dwie minuty na spokojny przegląd całego dokumentu, zakryj w całości prywatne kody QR i kreskowe oraz pilnuj, by żadna cyfra nie wystawała poza krawędź. Oryginał trzymaj osobno, w razie potrzeby zaszyfruj plik przez [Zabezpiecz PDF](/protect-pdf) i zmniejsz wagę w [Kompresuj PDF](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy można skopiować lub znaleźć tekst pod czarnym paskiem?",
+          "answer": "Nie. Ocenzurowane strony są spłaszczane, więc zamaskowany tekst znika z kopiowania i Ctrl+F."
+        },
+        {
+          "question": "Czym to się różni od białego korektora w Edytuj PDF?",
+          "answer": "Korektor służy wyłącznie poprawkom roboczym. Bezpieczne niszczenie danych wykonuje tylko Cenzura PDF."
+        },
+        {
+          "question": "Czy mój oryginalny plik trafia na serwer?",
+          "answer": "Nigdy. Zaczernianie i trwałe spłaszczanie przebiegają w całości lokalnie w przeglądarce."
+        }
+      ],
+      "conclusion": [
+        "Prawdziwa cenzura niszczy dane zamiast je przykrywać. Użyj [Cenzura poufnych informacji](/redact-pdf) i zawsze testuj Ctrl+F oraz metadane."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "id",
+      "slug": "redaksi-sensor-pdf-permanen-aman",
+      "title": "Redaksi PDF Permanen: Hancurkan Data Sensitif (Bukan Sekadar Tip-Ex)",
+      "shortTitle": "Sensor PDF Permanen",
+      "category": "Panduan Keamanan",
+      "tags": [
+        "Redaksi PDF",
+        "Sensor permanen",
+        "Privasi PDF",
+        "Data sensitif"
+      ],
+      "seoTitle": "Redaksi PDF Permanen Gratis — Sensor Aman Sejati",
+      "seoDescription": "Hitamkan nomor rekening, KTP, alamat, dan teks rahasia secara permanen. Halaman teredaksi diratakan agar data tidak dapat disalin atau dicari Ctrl+F.",
+      "keywords": [
+        "redaksi pdf permanen gratis",
+        "sensor data sensitif pdf",
+        "hitamkan teks rahasia pdf",
+        "hapus permanen info pdf"
+      ],
+      "featuredImageAlt": "Perbandingan kotak putih tidak aman dengan redaksi raster permanen pada dokumen PDF",
+      "visualGuideAlt": "Perbandingan keamanan antara tip-ex visual dan sensor permanen yang dibakar ke gambar PDF",
+      "visualGuideCaption": "Redaksi sejati meratakan halaman tersensor sehingga teks rahasia tidak dapat disalin maupun dicari.",
+      "excerpt": "Menggambar kotak hitam di editor biasa TIDAK menyembunyikan rahasia: siapa pun bisa Ctrl+A dan menyalin teks di bawahnya. Pelajari cara menghapus permanen.",
+      "intro": [
+        "Setiap tahun rekening koran, slip gaji, dan dokumen hukum bocor karena seseorang hanya menutupi teks sensitif memakai kotak hitam atau putih.",
+        "Lapisan visual itu membiarkan huruf asli utuh di bawahnya — penerima cukup menekan Ctrl+A, menyalin, atau menghapus kotak untuk membaca semuanya.",
+        "Dengan [Redaksi Informasi Sensitif](/redact-pdf), setiap halaman yang disensor diratakan secara permanen di browser sehingga teks tersembunyi musnah tanpa mengunggah file asli."
+      ],
+      "sections": [
+        {
+          "heading": "Tip-Ex Visual versus Redaksi Permanen Sejati",
+          "paragraphs": [
+            "Memahami beda keduanya mencegah kebocoran data pribadi sebelum dokumen dikirim."
+          ],
+          "bullets": [
+            "Tip-ex atau kotak hitam (TIDAK aman): hanya berada di atas; teks tetap bisa disalin dan dicari lewat Ctrl+F.",
+            "Redaksi permanen diratakan: membakar masker hitam menjadi piksel baru dan memusnahkan teks di bawahnya.",
+            "Pemeriksaan menyeluruh: cek selalu header, footer, dan metadata sebelum dibagikan.",
+            "Murni di RAM lokal: file asli tanpa sensor tidak pernah keluar dari perangkat Anda."
+          ],
+          "subsections": [
+            {
+              "heading": "Selalu Lakukan Tes Verifikasi 30 Detik",
+              "paragraphs": [
+                "Buka PDF hasil redaksi di tab baru: cari kata tersensor via Ctrl+F (harus 0 hasil), seret kursor di atas blok hitam lalu tempel ke Notepad (kosong!), dan periksa metadata melalui [Analisis Dokumen PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Menyensor Informasi Rahasia di PDF",
+          "paragraphs": [
+            "Hapus informasi sensitif secara lokal tanpa menyerahkan dokumen asli ke server luar:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Redaksi Informasi Sensitif](/redact-pdf) dan muat PDF rahasia secara lokal.",
+            "Langkah 2: Gambar kotak hitam rapat di atas nomor rekening, NIK, alamat, email, atau nominal.",
+            "Langkah 3: Periksa setiap halaman termasuk header, footer, dan tanda tangan berulang.",
+            "Langkah 4: Terapkan redaksi permanen dan simpan dengan nama baru seperti Rekening_SENSOR.pdf."
+          ]
+        },
+        {
+          "heading": "Kelalaian Umum yang Memicu Kebocoran Data",
+          "paragraphs": [
+            "Bahkan setelah sensor sejati pada baris utama, data rahasia sering berulang di tempat tak terduga: nomor rekening vertikal di margin, total pada tabel ringkasan halaman lain, email di tautan aktif, atau nama klien di metadata Title dan Author.",
+            "Luangkan dua menit memeriksa semua halaman dari sampul sampai lampiran, tutupi kode QR serta barcode pribadi sepenuhnya, dan pastikan tak ada angka menyembul. Simpan file asli terpisah, tambahkan kata sandi via [Lindungi PDF](/protect-pdf) bila perlu, dan kecilkan ukuran file di [Kompres PDF](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah teks di balik kotak hitam masih bisa disalin atau dicari?",
+          "answer": "Tidak. Halaman yang disensor diratakan sehingga teks tersembunyi musnah dari salin-tempel maupun Ctrl+F."
+        },
+        {
+          "question": "Apa bedanya dengan alat tip-ex di Edit PDF?",
+          "answer": "Tip-ex hanya untuk merapikan draf visual. Penghapusan aman permanen hanya dilakukan Redaksi PDF."
+        },
+        {
+          "question": "Apakah file asli saya diunggah ke server?",
+          "answer": "Tidak pernah. Kotak sensor dan perataan permanen berlangsung 100 persen lokal di browser."
+        }
+      ],
+      "conclusion": [
+        "Redaksi sejati memusnahkan data alih-alih sekadar menutupinya. Gunakan [Redaksi Informasi Sensitif](/redact-pdf) lalu selalu verifikasi dengan Ctrl+F dan metadata."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "th",
+      "slug": "pit-bang-khomun-pdf-thavon-safe",
+      "title": "ปิดบังข้อมูล PDF ถาวร: ทำลายข้อความสำคัญจริง (ไม่ใช่แค่กล่องสีดำ)",
+      "shortTitle": "ปิดบังข้อมูล PDF ถาวร",
+      "category": "คู่มือความปลอดภัย",
+      "tags": [
+        "ปิดบังข้อมูล PDF",
+        "ลบข้อมูลถาวร",
+        "ความเป็นส่วนตัว PDF",
+        "ข้อมูลลับ"
+      ],
+      "seoTitle": "ปิดบังข้อมูล PDF ถาวรฟรี — ลบจริงคัดลอกไม่ได้",
+      "seoDescription": "ถมดำเลขบัญชี ที่อยู่ และข้อความลับแบบถาวร หน้าที่ปิดบังจะถูกผสานเป็นภาพเพื่อป้องกันการคัดลอกหรือค้นหาด้วย Ctrl+F ในเบราว์เซอร์",
+      "keywords": [
+        "ปิดบังข้อมูล pdf ถาวร",
+        "ลบข้อความลับ pdf",
+        "ถมดำ pdf ปลอดภัย",
+        "เซ็นเซอร์เอกสาร pdf"
+      ],
+      "featuredImageAlt": "เปรียบเทียบระหว่างกล่องสีขาวที่ไม่ปลอดภัยกับการปิดบังข้อมูลถาวรแบบแรสเตอร์ใน PDF",
+      "visualGuideAlt": "แผนภาพความปลอดภัยเทียบการลบทับเชิงภาพกับการปิดบังถาวรฝังภาพใน PDF",
+      "visualGuideCaption": "การปิดบังแท้จริงจะผสานหน้าเอกสารเป็นภาพใหม่ทำให้ไม่สามารถคัดลอกหรือค้นหาคำที่ปิดได้",
+      "excerpt": "การวาดกล่องดำทับในโปรแกรมทั่วไปไม่ได้ซ่อนความลับ ใครก็กด Ctrl+A คัดลอกข้อความข้างใต้ได้ มาดูวิธีทำลายข้อมูลอย่างถาวร",
+      "intro": [
+        "ทุกปีมีข้อมูลบัญชีและเอกสารกฎหมายรั่วไหลเพราะผู้ใช้คิดเพียงว่าวางกล่องดำทับตัวอักษรก็ปลอดภัยแล้ว",
+        "แต่ข้อความจริงยังซ่อนอยู่ใต้กล่องนั้น ผู้รับเพียงกด Ctrl+A คัดลอกหรือเลื่อนกล่องออกก็อ่านได้ทั้งหมด",
+        "[ปิดบังข้อมูลสำคัญ](/redact-pdf) จะผสานแถบดำลงในหน้าเอกสารแบบถาวรในเบราว์เซอร์เพื่อทำลายข้อความจริงโดยไม่อัปโหลดต้นฉบับ"
+      ],
+      "sections": [
+        {
+          "heading": "ความต่างระหว่างการป้ายทับกับปิดบังถาวรจริง",
+          "paragraphs": [
+            "เข้าใจหลักนี้เพื่อป้องกันข้อมูลส่วนบุคคลรั่วไหลก่อนส่งไฟล์:"
+          ],
+          "bullets": [
+            "ป้ายขาว/กล่องดำ (ไม่ปลอดภัย): แค่บังสายตา ข้อความยังคัดลอกและค้นด้วย Ctrl+F ได้",
+            "ปิดบังถาวรแบบผสานภาพ: ฝังแถบดำเป็นพิกเซลใหม่และลบข้อมูลตัวอักษรต้นฉบับ",
+            "ตรวจรอบด้าน: อย่าลืมเช็กส่วนหัว ท้ายกระดาษ และเมทาดาทา",
+            "ทำงานใน RAM เครื่อง: ไฟล์ต้นฉบับไม่เคยออกจากอุปกรณ์ของคุณ"
+          ],
+          "subsections": [
+            {
+              "heading": "ทดสอบยืนยัน 30 วินาทีทุกครั้ง",
+              "paragraphs": [
+                "เปิดไฟล์ใหม่ในแท็บแยก ค้นคำที่ลบด้วย Ctrl+F (ต้องได้ 0) ลากคัดลอกบนแถบดำลง Notepad และตรวจเมทาดาทาผ่าน [วิเคราะห์เอกสาร PDF](/pdf-document-analysis)"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการปิดบังข้อมูลลับใน PDF",
+          "paragraphs": [
+            "ลบข้อมูลสำคัญแบบส่วนตัวโดยไม่ส่งต้นฉบับออกนอกเครื่อง:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [ปิดบังข้อมูลสำคัญ](/redact-pdf) และโหลด PDF ในเครื่อง",
+            "ขั้นที่ 2: วาดกล่องดำทับเลขบัญชี เลขบัตร ที่อยู่ อีเมล หรือยอดเงิน",
+            "ขั้นที่ 3: ตรวจครบทุกหน้า รวมถึงส่วนหัว ท้าย และลายเซ็นซ้ำ",
+            "ขั้นที่ 4: ยืนยันปิดบังถาวรและบันทึกชื่อไฟล์ใหม่"
+          ]
+        },
+        {
+          "heading": "จุดพลาดที่มักทำให้ข้อมูลรั่วไหล",
+          "paragraphs": [
+            "ระวังข้อมูลซ้ำตรงขอบกระดาษ ตารางสรุป ลิงก์อีเมล คิวอาร์โค้ด และชื่อผู้แต่งในเมทาดาทา เก็บต้นฉบับแยกไว้เสมอ ใช้ [ป้องกัน PDF](/protect-pdf) ตั้งรหัสเสริมและ [บีบอัด PDF](/compress-pdf) หากไฟล์ใหญ่ขึ้น"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "มีใครคัดลอกหรือค้นหาข้อความใต้แถบดำได้ไหม?",
+          "answer": "ไม่ได้ หน้าที่ปิดบังถูกผสานถาวรจนไม่มีข้อความเดิมหลงเหลือ"
+        },
+        {
+          "question": "ต่างจากการลบสีขาวในแก้ไข PDF อย่างไร?",
+          "answer": "สีขาวใช้แก้ร่างชั่วคราวเท่านั้น ความปลอดภัยจริงต้องใช้เครื่องมือปิดบังถาวร"
+        },
+        {
+          "question": "ไฟล์ต้นฉบับถูกอัปโหลดหรือไม่?",
+          "answer": "ไม่เลย ทุกอย่างทำงานในหน่วยความจำเบราว์เซอร์ของคุณเท่านั้น"
+        }
+      ],
+      "conclusion": [
+        "การปิดบังที่แท้จริงคือการทำลายข้อมูลไม่ใช่แค่บังไว้ ใช้ [ปิดบังข้อมูลสำคัญ](/redact-pdf) แล้วตรวจด้วย Ctrl+F ทุกครั้งก่อนส่ง"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "vi",
+      "slug": "che-xoa-vinh-vien-thong-tin-pdf",
+      "title": "Che xóa vĩnh viễn PDF: Tiêu hủy thông tin mật thật sự",
+      "shortTitle": "Che xóa vĩnh viễn PDF",
+      "category": "Hướng dẫn bảo mật",
+      "tags": [
+        "Xóa thông tin mật PDF",
+        "Che mờ vĩnh viễn",
+        "Riêng tư PDF",
+        "Bảo mật"
+      ],
+      "seoTitle": "Che xóa thông tin PDF vĩnh viễn miễn phí",
+      "seoDescription": "Che đen vĩnh viễn số tài khoản, CCCD, địa chỉ và văn bản mật. Trang được làm phẳng để không thể sao chép hay tìm bằng Ctrl+F ngay trong trình duyệt.",
+      "keywords": [
+        "che xóa pdf vĩnh viễn",
+        "ẩn thông tin nhạy cảm pdf",
+        "xóa chữ bí mật trong pdf",
+        "làm phẳng che đen pdf"
+      ],
+      "featuredImageAlt": "So sánh hình chữ nhật trắng không an toàn với che đen vĩnh viễn dạng ảnh trên PDF",
+      "visualGuideAlt": "So sánh bảo mật giữa xóa trắng tạm thời và đốt phẳng che đen vĩnh viễn PDF",
+      "visualGuideCaption": "Che xóa thật sự làm phẳng trang đã che khiến dữ liệu không thể sao chép hay tìm bằng Ctrl+F.",
+      "excerpt": "Vẽ hộp đen trong trình sửa cơ bản KHÔNG giấu được bí mật: ai cũng bấm Ctrl+A sao chép được chữ bên dưới.",
+      "intro": [
+        "Nhiều tệp sao kê và hồ sơ rò rỉ chỉ vì người gửi đặt hộp đen lên trên chữ mật.",
+        "Lớp phủ hình học vẫn giữ nguyên văn bản bên dưới, dễ dàng bị sao chép hoặc xóa mất.",
+        "[Che thông tin nhạy cảm](/redact-pdf) làm phẳng vĩnh viễn từng trang ngay trong trình duyệt mà không tải bản gốc lên mạng."
+      ],
+      "sections": [
+        {
+          "heading": "Che trắng tạm thời và xóa vĩnh viễn thật sự",
+          "paragraphs": [
+            "Hiểu rõ khác biệt giúp ngăn rò rỉ dữ liệu cá nhân:"
+          ],
+          "bullets": [
+            "Hộp trắng/đen (KHÔNG an toàn): chỉ phủ bên ngoài, vẫn sao chép và tìm Ctrl+F được.",
+            "Che đen làm phẳng (an toàn): ghi cứng thành điểm ảnh mới và xóa sạch văn bản gốc.",
+            "Kiểm tra toàn diện: rà lại tiêu đề, chân trang và siêu dữ liệu.",
+            "Chỉ chạy RAM cục bộ: bản gốc không rời khỏi thiết bị."
+          ],
+          "subsections": [
+            {
+              "heading": "Luôn kiểm chứng trong 30 giây",
+              "paragraphs": [
+                "Mở tệp mới bằng tab khác, tìm Ctrl+F ra 0 kết quả, kéo copy trên vạch đen xem trống và kiểm tra metadata bằng [Phân tích PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước che xóa thông tin mật trong PDF",
+          "paragraphs": [
+            "Thực hiện an toàn ngay trên trình duyệt:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Che thông tin nhạy cảm](/redact-pdf) và nạp PDF cục bộ.",
+            "Bước 2: Kéo hộp đen kín lên số tài khoản, địa chỉ, CCCD hay email.",
+            "Bước 3: Soát mọi trang kể cả đầu, chân trang và chữ ký lặp lại.",
+            "Bước 4: Áp dụng che vĩnh viễn và lưu tên tệp mới."
+          ]
+        },
+        {
+          "heading": "Những sơ suất dễ gây lộ dữ liệu",
+          "paragraphs": [
+            "Kiểm tra thêm mã QR, liên kết email ẩn, tổng cộng ở trang sau và trường Author. Kết hợp [Bảo vệ PDF](/protect-pdf) hoặc [Nén PDF](/compress-pdf) nếu cần.",
+            "Hãy lưu riêng tệp gốc và tệp đã che xóa để tránh gửi nhầm bản chưa xử lý cho người nhận."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có sao chép hay tìm chữ dưới vạch đen được không?",
+          "answer": "Không, trang đã bị làm phẳng nên dữ liệu biến mất khỏi copy và Ctrl+F."
+        },
+        {
+          "question": "Khác gì công cụ xóa trắng khi sửa PDF?",
+          "answer": "Xóa trắng chỉ sửa lỗi bố cục tạm thời; bảo mật cần dùng Redact PDF."
+        },
+        {
+          "question": "Tệp gốc có bị tải lên máy chủ?",
+          "answer": "Không bao giờ, mọi bước chạy hoàn toàn cục bộ."
+        }
+      ],
+      "conclusion": [
+        "Che xóa đúng cách tiêu hủy dữ liệu thay vì đậy lên. Dùng [Che thông tin nhạy cảm](/redact-pdf) và luôn kiểm tra Ctrl+F trước khi gửi."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "sv",
+      "slug": "maskera-pdf-permanent-ta-bort-data",
+      "title": "Maskera PDF permanent: Radera känsliga uppgifter på riktigt",
+      "shortTitle": "Maskera PDF säkert",
+      "category": "Säkerhetsguider",
+      "tags": [
+        "Maskera PDF",
+        "Permanent radering",
+        "PDF-integritet",
+        "Känslig data"
+      ],
+      "seoTitle": "Maskera PDF permanent gratis — Äkta borttagning",
+      "seoDescription": "Svarta ner kontonummer, personnummer, adresser och hemlig text oåterkalleligt. Maskerade sidor plattas till så inget kan kopieras eller hittas med Ctrl+F.",
+      "keywords": [
+        "maskera pdf permanent",
+        "ta bort känslig text pdf",
+        "stryka över uppgifter pdf säkert",
+        "äkta redigering pdf"
+      ],
+      "featuredImageAlt": "Jämförelse mellan osäker vit täckruta och oåterkallelig rastermaskering i PDF",
+      "visualGuideAlt": "Säkerhetsjämförelse mellan visuell övertäckning och permanent inbränd PDF-maskering",
+      "visualGuideCaption": "Äkta maskering plattar till markerade sidor så dold text inte kan kopieras eller sökas via Ctrl+F.",
+      "excerpt": "En svart ruta i en enkel redigerare gömmer INGENTING — vem som helst trycker Ctrl+A och kopierar texten under. Så raderar du data på riktigt.",
+      "intro": [
+        "Varje år läcker kontoutdrag, lönespecifikationer och domstolshandlingar eftersom någon bara lagt en svart rektangel eller vit korrigeringsruta ovanpå texten.",
+        "Sådana visuella lager lämnar originaltexten intakt: mottagaren trycker Ctrl+A, kopierar eller raderar rutan och läser varje siffra.",
+        "Med [Maskera känslig information](/redact-pdf) bränns maskeringen in och varje berörd sida plattas till permanent i webbläsaren utan att originalet laddas upp."
+      ],
+      "sections": [
+        {
+          "heading": "Visuell övertäckning jämfört med äkta permanent maskering",
+          "paragraphs": [
+            "Att förstå skillnaden skyddar effektivt mot oavsiktliga dataläckor före utskick."
+          ],
+          "bullets": [
+            "Vit ruta / svart rektangel (OSÄKER): ligger bara ovanpå; texten kan kopieras och hittas med Ctrl+F.",
+            "Permanent tillplattad maskering: bränner maskerna in i nya pixlar och förstör textströmmen under.",
+            "Helhetskontroll: granska alltid sidhuvud, sidfot och metadata före delning.",
+            "Endast lokalt RAM: omaskerade original lämnar aldrig din enhet."
+          ],
+          "subsections": [
+            {
+              "heading": "Gör alltid 30-sekunders kontrolltestet",
+              "paragraphs": [
+                "Öppna den sparade PDF:en i en ny flik: sök efter det dolda ordet med Ctrl+F (ska ge 0 träffar), markera över det svarta fältet och klistra in i Anteckningar (tomt!) och granska metadata med [PDF-dokumentanalys](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Maskera konfidentiell information i PDF",
+          "paragraphs": [
+            "Radera känsliga uppgifter lokalt utan att exponera originalet på externa servrar:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Maskera känslig information](/redact-pdf) och ladda din hemliga PDF lokalt.",
+            "Steg 2: Rita täckande svarta rektanglar över kontonummer, personnummer, adresser och belopp.",
+            "Steg 3: Gå igenom varje sida inklusive sidhuvud, sidfot och upprepade signaturer.",
+            "Steg 4: Tillämpa permanent maskering och spara under nytt namn som Utdrag_MASKERAD.pdf."
+          ]
+        },
+        {
+          "heading": "Vanliga missar som leder till verkliga läckor",
+          "paragraphs": [
+            "Även vid äkta maskering upprepas känsliga uppgifter ofta oväntat: kontonummer vertikalt i marginalen, summor i sammanfattande tabeller längre fram, e-postadresser i klickbara länkar eller kundnamn i metadata som Title och Author.",
+            "Ägna två minuter åt att bläddra igenom hela filen, täck personliga QR-koder och streckkoder helt och låt inga siffror sticka fram. Spara originalet separat, lägg vid behov lösenord med [Skydda PDF](/protect-pdf) och minska filstorleken via [Komprimera PDF](/compress-pdf).",
+            "Förvara alltid originalfilen i en separat mapp så att du aldrig råkar skicka omaskerade uppgifter av misstag."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan någon kopiera eller söka text under det svarta fältet?",
+          "answer": "Nej. Maskerade sidor plattas till så texten försvinner för både kopiering och Ctrl+F."
+        },
+        {
+          "question": "Hur skiljer det sig från vitkorrigeringen i Redigera PDF?",
+          "answer": "Vitkorrigering är endast för visuella utkaständringar. Säker radering görs bara i Maskera PDF."
+        },
+        {
+          "question": "Laddas originalfilen upp till någon server?",
+          "answer": "Aldrig. Maskering och tillplattning körs helt lokalt i webbläsarens minne."
+        }
+      ],
+      "conclusion": [
+        "Äkta maskering raderar data i stället för att täcka dem. Använd [Maskera känslig information](/redact-pdf) och verifiera alltid med Ctrl+F och metadata."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "ca",
+      "slug": "censurar-pdf-permanentment-esborrar-dades",
+      "title": "Censurar PDF permanentment: Destrueix dades sensibles (no només tapa)",
+      "shortTitle": "Censurar PDF amb seguretat",
+      "category": "Guies de seguretat",
+      "tags": [
+        "Censurar PDF",
+        "Redacció permanent",
+        "Privadesa PDF",
+        "Dades sensibles"
+      ],
+      "seoTitle": "Censurar PDF permanentment gratis — Esborrat real",
+      "seoDescription": "Tatxa de manera irreversible comptes bancaris, DNI, adreces i text confidencial. Les pàgines s’aplanen impedint copiar o cercar les dades.",
+      "keywords": [
+        "censurar pdf permanentment",
+        "esborrar text confidencial pdf",
+        "ocultar dades sensibles pdf",
+        "redacció real pdf"
+      ],
+      "featuredImageAlt": "Comparació entre un rectangle blanc insegur i la censura rasteritzada irreversible en PDF",
+      "visualGuideAlt": "Comparativa de seguretat entre corrector visual i censura permanent gravada en imatge",
+      "visualGuideCaption": "La censura real aplana les pàgines marcades perquè el text ocult no es pugui copiar ni cercar amb Ctrl+F.",
+      "excerpt": "Dibuixar un rectangle negre NO amaga secrets: qualsevol prem Ctrl+A i copia el text de sota. Aprèn a destruir dades de debò.",
+      "intro": [
+        "Cada any es filtren extractes bancaris, nòmines i escrits judicials perquè algú només va posar una caixa negra o blanca damunt les paraules.",
+        "Aquestes capes visuals deixen el text intacte a sota: n’hi ha prou amb prémer Ctrl+A, copiar o treure el rectangle per llegir-ho tot.",
+        "Amb [Censurar informació sensible](/redact-pdf) cada pàgina afectada s’aplana permanentment al navegador, destruint el text ocult sense pujar l’original."
+      ],
+      "sections": [
+        {
+          "heading": "Corrector visual enfront de censura permanent real",
+          "paragraphs": [
+            "Entendre aquesta diferència evita filtracions accidentals de dades personals abans d’enviar fitxers."
+          ],
+          "bullets": [
+            "Corrector o caixa negra (NO segur): només cobreix per sobre; el text continua copiable i cercable amb Ctrl+F.",
+            "Censura permanent aplanada: grava màscares opaques en píxels nous i destrueix el flux de text original.",
+            "Revisió completa: comprova sempre capçaleres, peus de pàgina i metadades.",
+            "Només RAM local: l’original sense censurar no surt mai del teu dispositiu."
+          ],
+          "subsections": [
+            {
+              "heading": "Fes sempre la prova de verificació de 30 segons",
+              "paragraphs": [
+                "Obre el PDF desat en una altra pestanya: cerca la dada amb Ctrl+F (0 resultats), arrossega sobre la barra negra i enganxa al Bloc de notes (buit!) i revisa les metadades a [Anàlisi de documents PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per censurar informació confidencial al PDF",
+          "paragraphs": [
+            "Elimina dades sensibles localment sense exposar l’original a servidors externs:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Censurar informació sensible](/redact-pdf) i carrega el PDF confidencial localment.",
+            "Pas 2: Dibuixa rectangles negres ajustats sobre cada compte, DNI, adreça, correu o import.",
+            "Pas 3: Revisa totes les pàgines sense oblidar capçaleres, peus i signatures repetides.",
+            "Pas 4: Aplica la censura permanent i desa amb un nom diferent com Extracte_CENSURAT.pdf."
+          ]
+        },
+        {
+          "heading": "Descuit freqüents que provoquen filtracions reals",
+          "paragraphs": [
+            "Fins i tot amb censura real, molts PDF repeteixen dades privades en llocs inesperats: números de compte al marge vertical, totals en taules resum, correus dins enllaços clicables o noms de client a les metadades Title i Author.",
+            "Dedica dos minuts a repassar tot el fitxer, tapa codis QR o codis de barres personals i no deixis sortir mig dígit. Desa l’original apart, afegeix contrasenya amb [Protegir PDF](/protect-pdf) si cal i redueix la mida amb [Comprimir PDF](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Es pot copiar o cercar text sota la censura?",
+          "answer": "No. Les pàgines censurades s’aplanen perquè el text ocult deixi d’existir per copiar o Ctrl+F."
+        },
+        {
+          "question": "En què es diferencia del corrector d’Editar PDF?",
+          "answer": "El corrector només serveix per retocs de disseny. La destrucció segura la fa Censurar PDF."
+        },
+        {
+          "question": "El PDF original s’envia a cap servidor?",
+          "answer": "Mai. Tot el procés i l’aplanat passen íntegrament dins la memòria local del navegador."
+        }
+      ],
+      "conclusion": [
+        "La censura autèntica destrueix dades en lloc de tapar-les. Fes servir [Censurar informació sensible](/redact-pdf) i verifica sempre amb Ctrl+F i metadades."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "bg",
+      "slug": "cenzurirane-pdf-zavinagi-iztrivane-danni",
+      "title": "Трайно цензуриране на PDF: унищожете чувствителните данни завинаги",
+      "shortTitle": "Безопасна цензура PDF",
+      "category": "Ръководства за сигурност",
+      "tags": [
+        "Цензура PDF",
+        "Трайно заличаване",
+        "Поверителност PDF",
+        "Лични данни"
+      ],
+      "seoTitle": "Трайно цензуриране на PDF безплатно — истинско триене",
+      "seoDescription": "Заличавайте необратимо банкови сметки, ЕГН, адреси и поверителен текст. Страниците се изравняват, за да не може текстът да се копира или търси.",
+      "keywords": [
+        "трайно цензуриране на pdf",
+        "изтрий чувствителни данни pdf",
+        "черно заличаване pdf безопасно",
+        "истинска редакция pdf"
+      ],
+      "featuredImageAlt": "Сравнение между несигурен бял правоъгълник и необратима растерна цензура в PDF",
+      "visualGuideAlt": "Сравнение на сигурността между визуално покритие и трайно вградена PDF цензура",
+      "visualGuideCaption": "Истинската цензура изравнява страниците, така че скритият текст да не се копира или намира с Ctrl+F.",
+      "excerpt": "Черната кутия в обикновен редактор НЕ крие тайни: всеки натиска Ctrl+A и копира текста отдолу. Научете как да триете данни истински.",
+      "intro": [
+        "Всяка година изтичат банкови извлечения и съдебни книжа, понеже някой просто е нарисувал черен квадрат или бяла лента върху чувствителните цифри.",
+        "Тези визуални слоеве оставят оригиналния текст непокътнат: с Ctrl+A и копиране или махане на кутията всичко се чете веднага.",
+        "С [Цензуриране на чувствителна информация](/redact-pdf) всяка засегната страница се изравнява трайно в браузъра, унищожавайки скрития текст без качване на оригинала."
+      ],
+      "sections": [
+        {
+          "heading": "Визуален коректор срещу трайна истинска цензура",
+          "paragraphs": [
+            "Разбирането на тази разлика пази от случайни течове на лични данни преди изпращане."
+          ],
+          "bullets": [
+            "Бял коректор / черен правоъгълник (НЕбезопасно): стои само отгоре; текстът се копира и намира с Ctrl+F.",
+            "Трайна изравнена цензура: вгражда плътни маски в нови пиксели и унищожава текстовия поток.",
+            "Цялостна проверка: проверявайте горни/долни колонтитули и метаданни.",
+            "Само локална памет: нецензурираният оригинал никога не напуска устройството."
+          ],
+          "subsections": [
+            {
+              "heading": "Винаги правете 30-секундния тест за проверка",
+              "paragraphs": [
+                "Отворете готовия PDF в нов раздел: потърсете скритите данни с Ctrl+F (0 резултата), маркирайте върху черната лента и поставете в празен текстов файл, и проверете метаданните с [Анализ на PDF документи](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпки за трайно заличаване на тайни данни в PDF",
+          "paragraphs": [
+            "Премахвайте поверителна информация локално без риск на външни сървъри:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Цензуриране на чувствителна информация](/redact-pdf) и заредете локално файла.",
+            "Стъпка 2: Начертайте плътни черни правоъгълници върху сметки, ЕГН, адреси или суми.",
+            "Стъпка 3: Прегледайте всяка страница, включително колонтитули и повтарящи се подписи.",
+            "Стъпка 4: Приложете трайна цензура и запазете с ново име като Izvlechenie_CENZURIRANO.pdf."
+          ]
+        },
+        {
+          "heading": "Чести пропуски, водещи до реални течове",
+          "paragraphs": [
+            "Дори при истинска цензура данните често се повтарят на неочаквани места: номера на сметки по страничния ръб, суми в обобщаващи таблици, имейли в активни връзки или имена на клиенти в метаданните Title и Author.",
+            "Отделете две минути за спокоен преглед от корицата до приложенията, покрийте изцяло лични QR кодове и баркодове и не оставяйте половин цифра извън рамката. Пазете оригинала отделно, добавете парола чрез [Защити PDF](/protect-pdf) и оптимизирайте размера с [Компресирай PDF](/compress-pdf).",
+            "Пазете оригинала в отделна папка, за да избегнете случайно изпращане на нецензурираната версия."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Може ли някой да копира или търси текст под черната лента?",
+          "answer": "Не. Цензурираните страници са изравнени и текстът изчезва напълно за копиране и Ctrl+F."
+        },
+        {
+          "question": "Каква е разликата с белия коректор в Редактирай PDF?",
+          "answer": "Белият коректор е само за визуални корекции. Сигурното триене извършва единствено Цензурирай PDF."
+        },
+        {
+          "question": "Качва ли се оригиналният PDF на сървър?",
+          "answer": "Никога. Цялото маскиране и изравняване става локално в паметта на браузъра."
+        }
+      ],
+      "conclusion": [
+        "Истинската цензура унищожава данните вместо да ги покрива. Ползвайте [Цензуриране на чувствителна информация](/redact-pdf) и проверявайте с Ctrl+F и метаданни."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "el",
+      "slug": "monimi-apokrypsi-dedomenon-pdf-asfaleia",
+      "title": "Μόνιμη απόκρυψη PDF: Καταστρέψτε ευαίσθητα δεδομένα (όχι απλή κάλυψη)",
+      "shortTitle": "Ασφαλής απόκρυψη PDF",
+      "category": "Οδηγοί ασφάλειας",
+      "tags": [
+        "Απόκρυψη PDF",
+        "Μόνιμη διαγραφή",
+        "Απόρρητο PDF",
+        "Ευαίσθητα δεδομένα"
+      ],
+      "seoTitle": "Μόνιμη απόκρυψη PDF δωρεάν — Πραγματική διαγραφή",
+      "seoDescription": "Μαυρίστε αμετάκλητα IBAN, ΑΦΜ, διευθύνσεις και εμπιστευτικό κείμενο. Οι σελίδες επιπεδώνονται ώστε να μην αντιγράφεται ή αναζητείται το κείμενο.",
+      "keywords": [
+        "μόνιμη απόκρυψη pdf δωρεάν",
+        "ασφαλής διαγραφή στοιχείων pdf",
+        "μαύρισμα κειμένου pdf",
+        "πραγματική επεξεργασία απορρήτου pdf"
+      ],
+      "featuredImageAlt": "Σύγκριση ανασφαλούς λευκού ορθογωνίου με αμετάκλητη raster απόκρυψη σε PDF",
+      "visualGuideAlt": "Σύγκριση ασφάλειας ανάμεσα σε οπτική κάλυψη και μόνιμη ενσωματωμένη απόκρυψη PDF",
+      "visualGuideCaption": "Η αληθινή απόκρυψη επιπεδώνει τις σελίδες ώστε το κρυμμένο κείμενο να μην αντιγράφεται ούτε να βρίσκεται με Ctrl+F.",
+      "excerpt": "Ένα μαύρο πλαίσιο σε απλό πρόγραμμα ΔΕΝ κρύβει μυστικά: όλοι πατούν Ctrl+A και αντιγράφουν το κείμενο. Μάθετε την πραγματική διαγραφή.",
+      "intro": [
+        "Κάθε χρόνο διαρρέουν κινήσεις λογαριασμών και νομικά έγγραφα επειδή κάποιος κάλυψε αριθμούς μόνο με ένα μαύρο πλαίσιο ή λευκό διορθωτικό.",
+        "Αυτά τα οπτικά στρώματα αφήνουν το κείμενο ανέπαφο από κάτω: αρκεί Ctrl+A, αντιγραφή ή αφαίρεση του πλαισίου για να διαβαστούν όλα.",
+        "Με την [Απόκρυψη ευαίσθητων πληροφοριών](/redact-pdf) κάθε σελίδα επιπεδώνεται μόνιμα στον browser, καταστρέφοντας τα υποκείμενα δεδομένα χωρίς μεταφόρτωση."
+      ],
+      "sections": [
+        {
+          "heading": "Οπτική κάλυψη έναντι μόνιμης αληθινής απόκρυψης",
+          "paragraphs": [
+            "Η διάκριση αυτή αποτρέπει τυχαίες διαρροές προσωπικών στοιχείων πριν από κάθε αποστολή."
+          ],
+          "bullets": [
+            "Λευκό διορθωτικό / μαύρο κουτί (ΑΝΑΣΦΑΛΕΣ): καλύπτει μόνο οπτικά· το κείμενο αντιγράφεται και βρίσκεται με Ctrl+F.",
+            "Μόνιμη επιπεδωμένη απόκρυψη: ενσωματώνει αδιαφανείς μάσκες σε νέα pixel καταστρέφοντας τη ροή κειμένου.",
+            "Πλήρης έλεγχος: ελέγχετε πάντα κεφαλίδες, υποσέλιδα και μεταδεδομένα.",
+            "Μόνο τοπική RAM: το αρχικό αρχείο δεν φεύγει ποτέ από τη συσκευή σας."
+          ],
+          "subsections": [
+            {
+              "heading": "Κάνετε πάντα το τεστ επαλήθευσης 30 δευτερολέπτων",
+              "paragraphs": [
+                "Ανοίξτε το αποθηκευμένο PDF σε νέα καρτέλα: αναζητήστε με Ctrl+F το κρυμμένο στοιχείο (0 αποτελέσματα), επιλέξτε πάνω από τη μαύρη μπάρα και κάντε επικόλληση στο Σημειωματάριο (κενό!) και ελέγξτε μεταδεδομένα με την [Ανάλυση εγγράφου PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα για μόνιμη απόκρυψη εμπιστευτικών στοιχείων",
+          "paragraphs": [
+            "Διαγράψτε ευαίσθητες πληροφορίες τοπικά χωρίς έκθεση του πρωτοτύπου σε εξωτερικούς διακομιστές:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε την [Απόκρυψη ευαίσθητων πληροφοριών](/redact-pdf) και φορτώστε το τοπικό αρχείο.",
+            "Βήμα 2: Σχεδιάστε συμπαγή μαύρα ορθογώνια πάνω από IBAN, ΑΦΜ, διευθύνσεις ή ποσά.",
+            "Βήμα 3: Ελέγξτε κάθε σελίδα συμπεριλαμβανομένων κεφαλίδων, υποσέλιδων και επαναλαμβανόμενων υπογραφών.",
+            "Βήμα 4: Εφαρμόστε μόνιμη απόκρυψη και σώστε με νέο όνομα όπως Kinisi_APOKRYMMENO.pdf."
+          ]
+        },
+        {
+          "heading": "Συχνές παραλείψεις που προκαλούν διαρροές",
+          "paragraphs": [
+            "Ακόμη και με πραγματική απόκρυψη, τα στοιχεία συχνά επαναλαμβάνονται απρόβλεπτα: αριθμοί λογαριασμών στο κάθετο περιθώριο, σύνολα σε συγκεντρωτικούς πίνακες, email σε ενεργούς συνδέσμους ή ονόματα πελατών στα μεταδεδομένα Title και Author.",
+            "Αφιερώστε δύο λεπτά σε κάθε σελίδα, καλύψτε πλήρως προσωπικά QR και barcode και μην αφήσετε μισό ψηφίο έξω από το πλαίσιο. Κρατήστε το πρωτότυπο χωριστά, βάλτε κωδικό αν χρειαστεί με [Προστασία PDF](/protect-pdf) και μειώστε το μέγεθος με [Συμπίεση PDF](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Μπορεί κάποιος να αντιγράψει ή να βρει κείμενο κάτω από τη μαύρη μπάρα;",
+          "answer": "Όχι. Οι σελίδες επιπεδώνονται οριστικά ώστε το κείμενο να εξαφανίζεται από αντιγραφή και Ctrl+F."
+        },
+        {
+          "question": "Πώς διαφέρει από το λευκό διορθωτικό στην Επεξεργασία PDF;",
+          "answer": "Το λευκό διορθωτικό είναι μόνο για πρόχειρες οπτικές διορθώσεις. Ασφαλή διαγραφή κάνει μόνο η Απόκρυψη PDF."
+        },
+        {
+          "question": "Ανεβαίνει το αρχικό PDF σε διακομιστή;",
+          "answer": "Ποτέ. Η κάλυψη και η μόνιμη επιπέδωση γίνονται αποκλειστικά τοπικά στον browser."
+        }
+      ],
+      "conclusion": [
+        "Η πραγματική απόκρυψη καταστρέφει δεδομένα αντί να τα σκεπάζει. Χρησιμοποιήστε την [Απόκρυψη ευαίσθητων πληροφοριών](/redact-pdf) και ελέγχετε πάντα με Ctrl+F."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "uk",
+      "slug": "cenzura-pdf-nazavzhdy-vydalyty-dani",
+      "title": "Цензура PDF назавжди: знищення конфіденційних даних (не просто коректор)",
+      "shortTitle": "Безпечна цензура PDF",
+      "category": "Посібники з безпеки",
+      "tags": [
+        "Цензура PDF",
+        "Незворотне видалення",
+        "Приватність PDF",
+        "Чутливі дані"
+      ],
+      "seoTitle": "Цензура PDF назавжди безкоштовно — повне видалення",
+      "seoDescription": "Незворотно зафарбовуйте номери рахунків, паспорти, адреси й таємний текст. Сторінки зводяться, щоб дані не можна було скопіювати чи знайти через Ctrl+F.",
+      "keywords": [
+        "цензура pdf назавжди",
+        "видалити конфіденційні дані pdf",
+        "чорне зафарбування pdf безпечно",
+        "реальна редакція pdf"
+      ],
+      "featuredImageAlt": "Порівняння небезпечного білого прямокутника з незворотною растровою цензурою PDF",
+      "visualGuideAlt": "Порівняння безпеки між візуальним коректором і незворотно впеченою цензурою в PDF",
+      "visualGuideCaption": "Справжня цензура зводить позначені сторінки, тож прихований текст неможливо скопіювати або знайти через Ctrl+F.",
+      "excerpt": "Чорний прямокутник у простому редакторі НЕ ховає таємниць: будь-хто натискає Ctrl+A і копіює текст знизу. Дізнайтесь, як видаляти дані по-справжньому.",
+      "intro": [
+        "Щороку в мережу потрапляють банківські виписки та юридичні документи, бо хтось лише прикрив цифри чорним квадратом чи білою смужкою.",
+        "Такі візуальні шари залишають вихідний текст цілим: достатньо Ctrl+A, копіювання чи видалення фігури, щоб прочитати все.",
+        "У [Цензурування конфіденційної інформації](/redact-pdf) кожна позначена сторінка назавжди зводиться в браузері, знищуючи прихований текст без вивантаження оригіналу."
+      ],
+      "sections": [
+        {
+          "heading": "Візуальний коректор проти справжньої незворотної цензури",
+          "paragraphs": [
+            "Ця різниця надійно захищає від випадкових витоків персональних даних перед надсиланням."
+          ],
+          "bullets": [
+            "Білий коректор / чорний блок (НЕбезпечно): лежить лише зверху; текст копіюється й шукається через Ctrl+F.",
+            "Незворотна зведена цензура: впікає щільні маски у нові пікселі й знищує текстовий потік.",
+            "Повна перевірка: завжди оглядайте колонтитули та метадані перед публікацією.",
+            "Тільки локальна RAM: оригінал ніколи не залишає ваш пристрій."
+          ],
+          "subsections": [
+            {
+              "heading": "Завжди виконуйте 30-секундну перевірку",
+              "paragraphs": [
+                "Відкрийте готовий PDF у новій вкладці: шукайте приховані дані через Ctrl+F (має бути 0 збігів), виділіть чорну смугу та вставте в Блокнот (порожньо!) і перевірте метадані в [Аналіз документів PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокове незворотне видалення секретів у PDF",
+          "paragraphs": [
+            "Знищуйте чутливі дані локально без ризику вивантаження оригіналу на сервери:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Цензурування конфіденційної інформації](/redact-pdf) і завантажте файл локально.",
+            "Крок 2: Намалюйте щільні чорні прямокутники над рахунками, паспортами, адресами чи сумами.",
+            "Крок 3: Перевірте всі сторінки разом із колонтитулами та повторюваними підписами.",
+            "Крок 4: Застосуйте цензуру та збережіть під новою назвою, наприклад Vypyska_CENZURA.pdf."
+          ]
+        },
+        {
+          "heading": "Поширені помилки, що спричиняють витоки",
+          "paragraphs": [
+            "Навіть зі справжньою цензурою дані часто повторюються у неочікуваних місцях: номери рахунків вертикально на полях, підсумки у таблицях далі, пошта у посиланнях чи імена клієнтів у метаданих Title та Author.",
+            "Приділіть дві хвилини повному перегляду від обкладинки до додатків, повністю закрийте особисті QR-коди та штрихкоди. Оригінал тримайте окремо, за потреби встановіть пароль у [Захистити PDF](/protect-pdf) і зменште вагу через [Стиснути PDF](/compress-pdf).",
+            "Обов’язково зберігайте невідредагований оригінал в окремій папці, а додавання слова «ЦЕНЗУРА» до назви нової копії захистить від випадкового надсилання конфіденційних файлів клієнтам або колегам."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи можна скопіювати або знайти текст під чорною смугою?",
+          "answer": "Ні. Цензуровані сторінки зводяться, тож прихований текст повністю зникає з копіювання і Ctrl+F."
+        },
+        {
+          "question": "Чим це відрізняється від коректора в Редагувати PDF?",
+          "answer": "Коректор призначений лише для чернеток. Безпечне знищення виконує тільки Цензура PDF."
+        },
+        {
+          "question": "Чи завантажується мій оригінал у мережу?",
+          "answer": "Ніколи. Усі дії та зведення відбуваються виключно в локальній пам’яті браузера."
+        }
+      ],
+      "conclusion": [
+        "Справжня цензура знищує дані, а не прикриває їх. Користуйтеся [Цензурування конфіденційної інформації](/redact-pdf) і перевіряйте результат через Ctrl+F.",
+        "Завжди зберігайте очищену копію під окремим іменем файла та перевіряйте її пошуком і копіюванням тексту у звичайному переглядачі, щоб упевнитися в повному видаленні конфіденційних даних."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "ms",
+      "slug": "redaksi-pdf-kekal-padam-data-sulit",
+      "title": "Redaksi PDF Kekal: Musnahkan Data Sensitif (Bukan Sekadar Tutup)",
+      "shortTitle": "Redaksi PDF Selamat",
+      "category": "Panduan Keselamatan",
+      "tags": [
+        "Redaksi PDF",
+        "Padam kekal",
+        "Privasi PDF",
+        "Data sensitif"
+      ],
+      "seoTitle": "Redaksi PDF Kekal Percuma — Padaman Sebenar",
+      "seoDescription": "Hitamkan nombor akaun, kad pengenalan, alamat dan teks rahsia secara kekal. Halaman diratakan agar data tidak boleh disalin atau dicari Ctrl+F.",
+      "keywords": [
+        "redaksi pdf kekal percuma",
+        "padam maklumat sensitif pdf",
+        "hitamkan teks rahsia pdf",
+        "sensor pdf selamat"
+      ],
+      "featuredImageAlt": "Perbandingan kotak putih tidak selamat dengan redaksi raster kekal pada dokumen PDF",
+      "visualGuideAlt": "Perbandingan keselamatan antara penutup visual dan redaksi kekal terbakar ke imej PDF",
+      "visualGuideCaption": "Redaksi sebenar meratakan halaman bertutup supaya teks rahsia tidak boleh disalin atau dicari.",
+      "excerpt": "Melukis kotak hitam dalam penyunting biasa TIDAK menyembunyikan rahsia: sesiapa pun boleh Ctrl+A dan salin teks di bawahnya. Fahami cara sebenar.",
+      "intro": [
+        "Setiap tahun penyata bank, slip gaji dan dokumen guaman bocor kerana seseorang sekadar meletakkan kotak hitam atau jalur putih di atas angka rahsia.",
+        "Lapisan visual itu mengekalkan huruf asal di bawah: penerima hanya perlu tekan Ctrl+A, salin atau buang kotak untuk membaca segalanya.",
+        "Dengan [Redaksi Maklumat Sensitif](/redact-pdf), setiap halaman yang disensor diratakan secara kekal dalam pelayar supaya teks tersembunyi lenyap tanpa memuat naik fail asal."
+      ],
+      "sections": [
+        {
+          "heading": "Penutup Visual berbanding Redaksi Kekal Sebenar",
+          "paragraphs": [
+            "Memahami perbezaan ini mengelakkan kebocoran data peribadi sebelum menghantar fail."
+          ],
+          "bullets": [
+            "Pemadam putih / kotak hitam (TIDAK selamat): sekadar menutupi; teks masih boleh disalin dan dicari Ctrl+F.",
+            "Redaksi kekal diratakan: membakar topeng hitam menjadi piksel baharu dan memusnahkan teks asal.",
+            "Semakan menyeluruh: periksa pengepala, pengaki dan metadata sebelum berkongsi.",
+            "RAM tempatan sahaja: fail asal tanpa sensor tidak pernah meninggalkan peranti anda."
+          ],
+          "subsections": [
+            {
+              "heading": "Sentiasa Lakukan Ujian Pengesahan 30 Saat",
+              "paragraphs": [
+                "Buka PDF hasil redaksi di tab baharu: cari data tersorok guna Ctrl+F (mesti 0 hasil), seret di atas bar hitam dan tampal ke Notepad (kosong!) serta semak metadata melalui [Analisis Dokumen PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Menyensor Maklumat Rahsia dalam PDF",
+          "paragraphs": [
+            "Padam maklumat sensitif secara tempatan tanpa mendedahkan fail asal kepada pelayan luar:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Redaksi Maklumat Sensitif](/redact-pdf) dan muatkan PDF rahsia secara tempatan.",
+            "Langkah 2: Lukis kotak hitam kemas di atas nombor akaun, kad pengenalan, alamat atau amaun.",
+            "Langkah 3: Semak semua halaman termasuk pengepala, pengaki dan tandatangan berulang.",
+            "Langkah 4: Gunakan redaksi kekal dan simpan dengan nama baharu seperti Penyata_REDAKSI.pdf."
+          ]
+        },
+        {
+          "heading": "Kelekaan Biasa yang Menyebabkan Kebocoran Data",
+          "paragraphs": [
+            "Walaupun menggunakan redaksi kekal pada baris utama, data rahsia kerap berulang di tempat lain seperti nombor akaun menegak pada jidar, jumlah dalam jadual ringkasan, e-mel dalam pautan aktif atau nama pelanggan pada metadata Title dan Author.",
+            "Luangkan dua minit menyemak dari kulit hingga lampiran, tutup kod QR dan kod bar peribadi sepenuhnya serta pastikan tiada angka terjulur. Simpan fail asal berasingan, tambah kata laluan menerusi [Lindungi PDF](/protect-pdf) jika perlu dan kecilkan saiz di [Mampat PDF](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bolehkah teks di bawah bar hitam disalin atau dicari?",
+          "answer": "Tidak. Halaman yang disensor diratakan supaya teks tersembunyi musnah daripada salinan dan Ctrl+F."
+        },
+        {
+          "question": "Apa bezanya dengan pemadam putih dalam Sunting PDF?",
+          "answer": "Pemadam putih hanya untuk membetulkan draf visual. Pemadaman selamat kekal hanya dilakukan Redaksi PDF."
+        },
+        {
+          "question": "Adakah fail asal saya dimuat naik ke pelayan?",
+          "answer": "Tidak pernah. Kotak sensor dan perataan kekal berlaku 100 peratus tempatan dalam pelayar."
+        }
+      ],
+      "conclusion": [
+        "Redaksi sebenar memusnahkan data bukan sekadar menutupnya. Guna [Redaksi Maklumat Sensitif](/redact-pdf) dan sentiasa sahkan dengan Ctrl+F serta metadata."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "cs",
+      "slug": "trvale-zacerneni-pdf-smazani-udaju",
+      "title": "Trvalé začernění PDF: Skutečné zničení citlivých údajů (ne jen překrytí)",
+      "shortTitle": "Bezpečné začernění PDF",
+      "category": "Bezpečnostní průvodce",
+      "tags": [
+        "Začernění PDF",
+        "Trvalá redakce",
+        "Soukromí PDF",
+        "Citlivé údaje"
+      ],
+      "seoTitle": "Trvalé začernění PDF zdarma — Skutečné smazání",
+      "seoDescription": "Nevratně začerňte čísla účtů, rodná čísla, adresy i tajný text. Stránky se zploští, takže data nelze zkopírovat ani najít přes Ctrl+F.",
+      "keywords": [
+        "trvalé začernění pdf zdarma",
+        "bezpečně smazat citlivé údaje pdf",
+        "černý pruh pdf bez obnovy",
+        "skutečná redakce pdf"
+      ],
+      "featuredImageAlt": "Porovnání nebezpečného bílého obdélníku s nevratným rastrovým začerněním PDF",
+      "visualGuideAlt": "Srovnání bezpečnosti vizuálního překrytí a trvalého vypálení začernění do obrazu",
+      "visualGuideCaption": "Skutečné začernění zploští zakryté stránky, takže skrytý text nelze zkopírovat ani najít pomocí Ctrl+F.",
+      "excerpt": "Černý obdélník v běžném editoru NIC neskryje — kdokoli stiskne Ctrl+A a zkopíruje text pod ním. Naučte se data ničit doopravdy.",
+      "intro": [
+        "Každý rok unikají bankovní výpisy a soudní listiny jen proto, že někdo citlivé údaje překryl pouhým černým boxem nebo bílým pruhem.",
+        "Takové vizuální vrstvy nechávají původní text nedotčený: stačí Ctrl+A, zkopírovat nebo smazat obdélník a všechna čísla jsou vidět.",
+        "Nástroj [Začernění citlivých údajů](/redact-pdf) každou začerněnou stránku trvale zploští přímo v prohlížeči bez odesílání originálu na server."
+      ],
+      "sections": [
+        {
+          "heading": "Vizuální korektor oproti skutečnému trvalému začernění",
+          "paragraphs": [
+            "Toto rozlišení spolehlivě brání nechtěnému úniku osobních údajů před odesláním."
+          ],
+          "bullets": [
+            "Bílý korektor / černý box (NEbezpečné): leží jen navrchu; text jde kopírovat i najít přes Ctrl+F.",
+            "Trvalé zploštěné začernění: vypálí krycí masky do nových pixelů a zničí podkladový text.",
+            "Celková revize: vždy zkontrolujte záhlaví, zápatí i metadata před sdílením.",
+            "Pouze lokální RAM: nezačerněný originál nikdy neopustí vaše zařízení."
+          ],
+          "subsections": [
+            {
+              "heading": "Vždy proveďte 30sekundový test ověření",
+              "paragraphs": [
+                "Otevřete uložené PDF na nové kartě: hledejte smazaný údaj přes Ctrl+F (musí být 0 výsledků), táhněte myší přes černý pruh a vložte do Poznámkového bloku (prázdno!) a zkontrolujte metadata v [Analýza dokumentu PDF](/pdf-document-analysis)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak trvale začernit důvěrné údaje v PDF",
+          "paragraphs": [
+            "Odstraňte citlivé údaje lokálně bez rizika nahrávání originálu do cloudu:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Začernění citlivých údajů](/redact-pdf) a načtěte důvěrné PDF lokálně.",
+            "Krok 2: Nakreslete těsné černé obdélníky přes čísla účtů, adresy, e-maily i částky.",
+            "Krok 3: Projděte každou stránku včetně záhlaví, zápatí a opakovaných podpisů.",
+            "Krok 4: Použijte trvalé začernění a uložte pod novým názvem jako Vypis_ZACERNENY.pdf."
+          ]
+        },
+        {
+          "heading": "Časté přehlédnuté chyby způsobující úniky",
+          "paragraphs": [
+            "I při skutečném začernění se citlivé údaje často opakují jinde: svislá čísla účtů na okraji, součty v tabulkách o pár stran dál, e-maily v odkazech nebo jména klientů v metadatech Title a Author.",
+            "Věnujte dvě minuty kontrole celého souboru, zcela zakryjte osobní QR a čárové kódy a nenechte vyčnívat ani půl číslice. Originál uložte zvlášť, případně přidejte heslo přes [Zabezpečit PDF](/protect-pdf) a zmenšete velikost v [Komprimovat PDF](/compress-pdf).",
+            "Originál uchovávejte odděleně, aby se při odesílání nikdy omylem nedostal ven místo začerněné verze."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Lze kopírovat nebo hledat text pod černým pruhem?",
+          "answer": "Ne. Začerněné stránky jsou zploštěny a skrytý text zcela mizí z kopírování i Ctrl+F."
+        },
+        {
+          "question": "Jak se to liší od bílého korektoru v Upravit PDF?",
+          "answer": "Korektor slouží jen pro opravy návrhů. Bezpečné zničení dat provádí jedině Začernit PDF."
+        },
+        {
+          "question": "Nahrává se můj originál na server?",
+          "answer": "Nikdy. Maskování i trvalé zploštění běží výhradně v lokální paměti prohlížeče."
+        }
+      ],
+      "conclusion": [
+        "Skutečné začernění data ničí místo toho, aby je jen překrývalo. Použijte [Začernění citlivých údajů](/redact-pdf) a vždy ověřte Ctrl+F i metadata."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-37",
+      "sourceSlug": "redact-pdf-permanently-black-out-guide",
+      "locale": "ur",
+      "slug": "pdf-permanently-redact-karen-data-chhupayen",
+      "title": "PDF مستقل طور پر ریڈیکٹ کریں: خفیہ ڈیٹا جڑ سے مٹائیں (صرف کالا ڈبہ نہیں)",
+      "shortTitle": "محفوظ PDF ریڈکشن گائیڈ",
+      "category": "سیکیورٹی گائیڈز",
+      "tags": [
+        "PDF ریڈیکٹ",
+        "مستقل بلیک آؤٹ",
+        "PDF پرائیویسی",
+        "خفیہ ڈیٹا"
+      ],
+      "seoTitle": "PDF مستقل ریڈیکٹ کریں مفت — اصل محفوظ حذف",
+      "seoDescription": "بینک نمبر، شناختی کارڈ، پتہ اور خفیہ عبارت کو مستقل مٹائیں۔ ریڈیکٹ شدہ صفحات فلیٹن ہو جاتے ہیں تاکہ ڈیٹا کاپی یا Ctrl+F سے نہ مل سکے۔",
+      "keywords": [
+        "pdf redact kaise karen",
+        "hide sensitive info pdf urdu",
+        "permanent blackout pdf free",
+        "pdf whiteout aur redaction farq"
+      ],
+      "featuredImageAlt": "غیر محفوظ سفید ڈبے اور مستقل راسٹر PDF ریڈکشن کا واضح موازنہ",
+      "visualGuideAlt": "ظاہری وائٹ آؤٹ اور مستقل امیج فلیٹن ریڈکشن کا حفاظتی موازنہ",
+      "visualGuideCaption": "اصلی ریڈکشن صفحات کو فلیٹن کر دیتا ہے تاکہ چھپایا گیا متن کاپی یا Ctrl+F سے بالکل نہ ملے۔",
+      "excerpt": "عام ایڈیٹر میں کالا ڈبہ کھینچنے سے راز نہیں چھپتے — کوئی بھی Ctrl+A کر کے نیچے کا متن کاپی کر سکتا ہے۔ اصل محفوظ طریقہ سیکھیں۔",
+      "intro": [
+        "ہر سال بینک اسٹیٹمنٹ اور قانونی کاغذات اس لیے لیک ہو جاتے ہیں کیونکہ لوگ صرف کالا باکس یا سفید پٹی لگا کر مطمئن ہو جاتے ہیں۔ (PDF ko safe tareeqay se redact kaise karen.)",
+        "یہ ظاہری تہیں اصل متن کو سلامت رکھتی ہیں، اس لیے کوئی بھی Ctrl+A دبا کر یا باکس ہٹا کر سب کچھ پڑھ سکتا ہے۔",
+        "[خفیہ معلومات ریڈیکٹ کریں](/redact-pdf) براؤزر میں ہی ہر متاثرہ صفحے کو مستقل فلیٹن کر دیتا ہے تاکہ اصل فائل سرور پر گئے بغیر خفیہ ڈیٹا ختم ہو جائے۔"
+      ],
+      "sections": [
+        {
+          "heading": "ظاہری وائٹ آؤٹ بمقابلہ مستقل حقیقی ریڈکشن",
+          "paragraphs": [
+            "یہ فرق سمجھنے سے کوئی بھی فائل بھیجنے سے پہلے ڈیٹا لیک کا خطرہ ختم ہو جاتا ہے۔"
+          ],
+          "bullets": [
+            "وائٹ آؤٹ یا کالا باکس (غیر محفوظ): صرف اوپر دکھائی دیتا ہے، نیچے کا متن کاپی اور Ctrl+F سے مل جاتا ہے۔",
+            "مستقل فلیٹن ریڈکشن: سیاہ ماسک نئے پکسلز میں جلا کر اصل ٹیکسٹ کو ختم کرتا ہے۔",
+            "مکمل جائزہ: ہیڈر، فوٹر اور میٹا ڈیٹا بھی ضرور چیک کریں۔",
+            "صرف لوکل ریم: اصل غیر ریڈیکٹ شدہ فائل ڈیوائس سے باہر نہیں جاتی۔"
+          ],
+          "subsections": [
+            {
+              "heading": "ہمیشہ 30 سیکنڈ کا تصدیقی ٹیسٹ کریں",
+              "paragraphs": [
+                "محفوظ PDF نئے ٹیب میں کھولیں: Ctrl+F سے مٹایا نمبر ڈھونڈیں (0 نتیجہ)، کالی پٹی پر کاپی کر کے نوٹ پیڈ میں پیسٹ کریں (خالی!) اور [PDF Document Analysis](/pdf-document-analysis) سے میٹا ڈیٹا دیکھیں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF سے خفیہ معلومات مستقل مٹانے کے مراحل",
+          "paragraphs": [
+            "اصل فائل کسی باہر کے سرور پر بھیجے بغیر لوکل ہی صاف کریں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [خفیہ معلومات ریڈیکٹ کریں](/redact-pdf) کھولیں اور اپنی PDF لوڈ کریں۔",
+            "مرحلہ 2: ہر اکاؤنٹ نمبر، شناختی کارڈ، پتہ اور رقم پر مضبوط سیاہ باکس کھینچیں۔",
+            "مرحلہ 3: ہیڈر، فوٹر اور بار بار آنے والے دستخط سمیت ہر صفحہ دیکھیں۔",
+            "مرحلہ 4: ریڈکشن لاگو کریں اور الگ نام سے جیسے Statement_REDACTED.pdf سیو کریں۔"
+          ]
+        },
+        {
+          "heading": "وہ عام غلطیاں جن سے ڈیٹا لیک ہو جاتا ہے",
+          "paragraphs": [
+            "اکثر خفیہ نمبر کنارے کے حاشیے، اگلے جدول، ای میل لنکس، QR کوڈ یا میٹا ڈیٹا کے Author میں بھی چھپے رہتے ہیں۔ بھیجنے سے پہلے پورا صفحہ دھیان سے چیک کریں، اصل کاپی الگ رکھیں اور ضرورت ہو تو [Protect PDF](/protect-pdf) سے پاس ورڈ اور [Compress PDF](/compress-pdf) سے سائز متوازن کریں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا کالی پٹی کے نیچے کا متن کاپی یا سرچ ہو سکتا ہے؟",
+          "answer": "نہیں، ریڈیکٹ صفحات فلیٹن ہو جاتے ہیں اور اصل متن کاپی یا Ctrl+F سے ختم ہو جاتا ہے۔"
+        },
+        {
+          "question": "Edit PDF کے وائٹ آؤٹ سے یہ کیسے الگ ہے؟",
+          "answer": "وائٹ آؤٹ صرف ظاہری ڈرافٹ درستگی کے لیے ہے۔ محفوظ حذف صرف Redact PDF کرتا ہے۔"
+        },
+        {
+          "question": "کیا اصل فائل سرور پر اپ لوڈ ہوتی ہے؟",
+          "answer": "ہرگز نہیں، تمام عمل آپ کے لوکل براؤزر میں ہوتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "اصلی ریڈکشن ڈیٹا کو ڈھکتا نہیں بلکہ ختم کرتا ہے۔ [خفیہ معلومات ریڈیکٹ کریں](/redact-pdf) استعمال کریں اور بھیجنے سے پہلے Ctrl+F سے تصدیق کریں۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}

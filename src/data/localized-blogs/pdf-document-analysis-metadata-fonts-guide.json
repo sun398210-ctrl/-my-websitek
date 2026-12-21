@@ -1,0 +1,2277 @@
+{
+  "sourceId": "art-43",
+  "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "es",
+      "slug": "analisis-documentos-pdf-metadatos-fuentes",
+      "title": "Análisis de documentos PDF: Revisa metadatos, fuentes, tamaños y seguridad",
+      "shortTitle": "Análisis de PDF",
+      "category": "Guías de IA y OCR",
+      "tags": [
+        "Análisis PDF",
+        "Metadatos PDF",
+        "Fuentes incrustadas",
+        "Auditoría PDF"
+      ],
+      "seoTitle": "Análisis de PDF gratis — Metadatos, fuentes y tamaños",
+      "seoDescription": "Audita cualquier PDF localmente en el navegador: revisa metadatos, fuentes, dimensiones de página, formularios, imágenes, palabras y exporta JSON o Markdown.",
+      "keywords": [
+        "herramienta análisis pdf",
+        "visor metadatos pdf online",
+        "comprobar fuentes incrustadas pdf",
+        "contador palabras y tamaño pdf"
+      ],
+      "featuredImageAlt": "Panel técnico de auditoría PDF que inspecciona metadatos, fuentes incrustadas, dimensiones, conteo de palabras y seguridad",
+      "visualGuideAlt": "Guía de auditoría técnica de PDF cubriendo metadatos, fuentes, tamaños mixtos A4/Carta y conteo de palabras",
+      "visualGuideCaption": "Inspecciona metadatos, fuentes, páginas A4/Carta mixtas, formularios y palabras en local con exportación JSON o Markdown.",
+      "excerpt": "¿Necesitas verificar tamaños de página antes de imprimir, metadatos ocultos antes de compartir o fuentes y palabras? Audita tu PDF en local.",
+      "intro": [
+        "Más allá del texto visible, cada PDF almacena metadatos (Author, Creator, Producer), fuentes incrustadas, tamaños exactos de hoja (A4 frente a Carta), formularios e indicadores de seguridad.",
+        "Antes de publicar un comunicado, entregar una tesis o enviar un dossier censurado, [Análisis de documentos PDF](/pdf-document-analysis) te da una auditoría técnica local exportable a JSON o Markdown sin subir archivos."
+      ],
+      "sections": [
+        {
+          "heading": "Qué inspecciona Análisis de documentos PDF",
+          "paragraphs": [
+            "Suelta cualquier PDF legible para comprobar propiedades técnicas y métricas de contenido juntas:"
+          ],
+          "bullets": [
+            "Metadatos: Title, Author, Subject, Keywords, Creator, Producer y fechas.",
+            "Inventario de fuentes: confirma qué familias utiliza el documento antes de imprimir o convertir.",
+            "Dimensiones y conteo de páginas: detecta mezclas A4/Carta dentro de archivos unidos.",
+            "Formularios, imágenes y conteo: detecta campos AcroForm, imágenes, palabras, tiempo de lectura y términos clave."
+          ],
+          "subsections": [
+            {
+              "heading": "Detectar metadatos ocultos tras censurar o editar",
+              "paragraphs": [
+                "Incluso después de aplicar [Censurar información sensible](/redact-pdf), campos antiguos como Title o Author pueden conservar nombres de empresa o proyecto. Auditar el archivo antes de publicarlo evita sorpresas."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cómo auditar un PDF paso a paso antes de imprimir",
+          "paragraphs": [
+            "Revisa la integridad técnica sin instalar Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Análisis de documentos PDF](/pdf-document-analysis) y suelta tu PDF en memoria local.",
+            "Paso 2: Revisa los paneles de metadatos, dimensiones, fuentes, formularios/imágenes y seguridad.",
+            "Paso 3: Verifica el conteo de palabras y tiempo de lectura (cero palabras delata un escaneo sin OCR).",
+            "Paso 4: Exporta el informe completo en JSON o Markdown para archivo o control de calidad."
+          ]
+        },
+        {
+          "heading": "Señales de alerta y flujos recomendados",
+          "paragraphs": [
+            "Cero palabras junto a un peso elevado confirma una imagen escaneada que necesita [OCR PDF](/ocr-pdf) antes de usar [Chatear con PDF](/chat-with-pdf). Si un folleto corto pesa 18 MB por muchas imágenes, optimízalo con [Comprimir PDF](/compress-pdf); si aparecen campos AcroForm activos usa [Rellenar formularios PDF](/fill-pdf-forms); y tras unir archivos con [Unir PDF](/merge-pdf) confirma que todas las páginas comparten tamaño uniforme."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Muestra el número de palabras y tiempo de lectura?",
+          "answer": "Sí. Calcula el total de palabras legibles, tiempo estimado y términos frecuentes, o avisa con cero si es escaneo plano."
+        },
+        {
+          "question": "¿Permite comprobar fuentes y tamaños mixtos?",
+          "answer": "Sí. Inspecciona la lista de fuentes y las dimensiones por página para validar A4, Carta o tamaños personalizados."
+        },
+        {
+          "question": "¿Se sube mi archivo para leer sus metadatos?",
+          "answer": "No. Todo el análisis se ejecuta 100 % localmente dentro de la memoria de tu navegador."
+        }
+      ],
+      "conclusion": [
+        "Una auditoría local rápida detecta metadatos ocultos, tamaños mixtos y escaneos sin texto antes de imprimir o publicar. Abre [Análisis de documentos PDF](/pdf-document-analysis)."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "fr",
+      "slug": "analyse-document-pdf-metadonnees-polices",
+      "title": "Analyse de document PDF : Inspecter métadonnées, polices, formats et sécurité",
+      "shortTitle": "Analyse PDF",
+      "category": "Guides IA et OCR",
+      "tags": [
+        "Analyse PDF",
+        "Métadonnées PDF",
+        "Polices intégrées",
+        "Audit PDF"
+      ],
+      "seoTitle": "Analyse PDF gratuite — Métadonnées, polices et formats",
+      "seoDescription": "Auditez tout PDF localement dans le navigateur : métadonnées, polices, formats de page, formulaires, images, mots et export JSON ou Markdown.",
+      "keywords": [
+        "outil analyse pdf",
+        "visionneuse métadonnées pdf",
+        "vérifier polices intégrées pdf",
+        "compter mots et taille pdf"
+      ],
+      "featuredImageAlt": "Tableau technique d’audit PDF inspectant métadonnées, polices, dimensions, nombre de mots et sécurité",
+      "visualGuideAlt": "Guide d’audit technique PDF couvrant métadonnées, polices, pages mixtes A4/Lettre et mots",
+      "visualGuideCaption": "Inspectez métadonnées, polices, formats A4/Lettre mixtes, formulaires et mots en local avec export JSON/MD.",
+      "excerpt": "Besoin de vérifier les formats avant impression, les métadonnées cachées ou les polices ? Lancez un audit PDF local complet.",
+      "intro": [
+        "Au-delà du texte visible, chaque PDF contient des métadonnées (Author, Creator, Producer), des polices, des dimensions exactes (A4 vs Lettre), des formulaires et des drapeaux de sécurité.",
+        "Avant de diffuser un communiqué, une thèse ou un dossier caviardé, [Analyse de document PDF](/pdf-document-analysis) réalise un contrôle technique local exportable en JSON ou Markdown sans téléversement."
+      ],
+      "sections": [
+        {
+          "heading": "Ce qu’inspecte Analyse de document PDF",
+          "paragraphs": [
+            "Déposez un PDF lisible pour examiner ensemble ses propriétés techniques et son contenu :"
+          ],
+          "bullets": [
+            "Métadonnées : Title, Author, Subject, Keywords, Creator, Producer et dates.",
+            "Inventaire des polices : vérifiez quelles familles sont référencées avant impression ou export.",
+            "Dimensions et pages : détectez les mélanges A4/Lettre dans des dossiers fusionnés.",
+            "Formulaires, images et texte : repérez AcroForm, images, mots, temps de lecture et termes fréquents."
+          ],
+          "subsections": [
+            {
+              "heading": "Repérer les métadonnées cachées après caviardage",
+              "paragraphs": [
+                "Même après [Caviarder les informations sensibles](/redact-pdf), d’anciens champs Title ou Author peuvent révéler un client ou un projet. Un contrôle final évite toute mauvaise surprise."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour auditer un PDF avant impression ou publication",
+          "paragraphs": [
+            "Contrôlez l’intégrité technique sans installer Adobe Acrobat Pro :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Analyse de document PDF](/pdf-document-analysis) et chargez votre PDF localement.",
+            "Étape 2 : Parcourez les panneaux métadonnées, dimensions, polices, formulaires/images et sécurité.",
+            "Étape 3 : Vérifiez le nombre de mots (zéro mot signale un scan nécessitant OCR).",
+            "Étape 4 : Exportez le rapport complet en JSON ou Markdown pour vos archives QA."
+          ]
+        },
+        {
+          "heading": "Signaux d’alerte et outils associés",
+          "paragraphs": [
+            "Zéro mot pour un fichier lourd indique un scan image qui demande [OCR PDF](/ocr-pdf) avant [Discuter avec un PDF](/chat-with-pdf). Un court livret de 18 Mo trahit souvent de grosses images à réduire avec [Compresser PDF](/compress-pdf) ; des champs AcroForm pointent vers [Remplir des formulaires PDF](/fill-pdf-forms) ; enfin contrôlez l’uniformité après [Fusionner PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Affiche-t-il le nombre de mots et le temps de lecture ?",
+          "answer": "Oui. Il calcule les mots lisibles, le temps estimé et les termes majeurs, ou zéro pour un scan plat."
+        },
+        {
+          "question": "Peut-on vérifier polices et formats mixtes ?",
+          "answer": "Oui. Inspectez la liste des polices et les dimensions par page (A4, Lettre ou personnalisé)."
+        },
+        {
+          "question": "Mon fichier est-il envoyé pour lire ses métadonnées ?",
+          "answer": "Non. L’analyse tourne à 100 % localement dans la mémoire du navigateur."
+        }
+      ],
+      "conclusion": [
+        "Un audit local rapide repère métadonnées oubliées, formats mixtes et scans non recherchables avant publication. Ouvrez [Analyse de document PDF](/pdf-document-analysis).",
+        "Pensez à exporter le rapport d’audit technique avant chaque diffusion externe pour conserver une trace claire des polices, dimensions et métadonnées vérifiées."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "de": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "de",
+      "slug": "pdf-dokumentanalyse-metadaten-schriften",
+      "title": "PDF-Dokumentanalyse: Metadaten, Schriften, Seitengrößen & Sicherheit prüfen",
+      "shortTitle": "PDF-Analyse",
+      "category": "KI- & OCR-Ratgeber",
+      "tags": [
+        "PDF-Analyse",
+        "PDF-Metadaten",
+        "Eingebettete Schriften",
+        "PDF-Prüfung"
+      ],
+      "seoTitle": "PDF-Analyse gratis — Metadaten, Schriften & Formate",
+      "seoDescription": "Prüfe jedes PDF lokal im Browser: Metadaten, Schriften, Seitenmaße, Formulare, Bilder, Wortanzahl, Lesezeit und Export als JSON oder Markdown.",
+      "keywords": [
+        "pdf dokumentanalyse tool",
+        "pdf metadaten anzeigen online",
+        "schriften in pdf prüfen",
+        "pdf wortanzahl und seitenformat"
+      ],
+      "featuredImageAlt": "Technisches PDF-Prüfpanel für Metadaten, eingebettete Schriften, Seitenmaße, Wortzahl und Sicherheit",
+      "visualGuideAlt": "Technischer PDF-Audit-Leitfaden zu Metadaten, Schriften, gemischten A4/Letter-Seiten und Wortanzahl",
+      "visualGuideCaption": "Untersuche Metadaten, Schriften, A4/Letter-Mix, Formulare und Wortzahlen lokal mit JSON- oder Markdown-Export.",
+      "excerpt": "Seitenformate vor dem Druck prüfen, versteckte Autorennamen aufspüren oder Schriften und Wörter zählen? Starte eine lokale PDF-Analyse.",
+      "intro": [
+        "Hinter dem sichtbaren Text speichert jedes PDF Metadaten (Author, Creator, Producer), Schriftenlisten, exakte Seitengrößen (A4 vs. US Letter), Formulare und Sicherheitsflags.",
+        "Vor Pressemeldungen, Abschlussarbeiten oder geschwärzten Akten liefert [PDF-Dokumentanalyse](/pdf-document-analysis) eine lokale Prüfung mit JSON- oder Markdown-Export ohne Upload."
+      ],
+      "sections": [
+        {
+          "heading": "Was PDF-Dokumentanalyse alles überprüft",
+          "paragraphs": [
+            "Lade ein lesbares PDF hinein, um technische Eigenschaften und Textkennzahlen nebeneinander zu sehen:"
+          ],
+          "bullets": [
+            "Metadaten: Title, Author, Subject, Keywords, Creator, Producer und Zeitstempel.",
+            "Schriftenliste: zeigt referenzierte Schriftfamilien für Druck- und Konvertierungssicherheit.",
+            "Seitenmaße & Anzahl: entdeckt gemischte A4/Letter-Seiten nach dem Zusammenfügen.",
+            "Formulare, Bilder & Wörter: zählt AcroForms, Bilder, Wörter, Lesezeit und häufige Begriffe."
+          ],
+          "subsections": [
+            {
+              "heading": "Versteckte Metadaten nach dem Schwärzen finden",
+              "paragraphs": [
+                "Selbst nach [Sensible Informationen schwärzen](/redact-pdf) können Title oder Author noch verräterische Projekt- oder Firmennamen enthalten. Ein kurzer Check beugt Überraschungen vor."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: PDF vor Druck oder Versand auditieren",
+          "paragraphs": [
+            "Prüfe die technische Qualität ohne Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [PDF-Dokumentanalyse](/pdf-document-analysis) und lege dein PDF lokal ab.",
+            "Schritt 2: Kontrolliere Metadaten, Seitenmaße, Schriften, Formulare/Bilder und Sicherheit.",
+            "Schritt 3: Achte auf Wortzahl und Lesezeit (null Wörter zeigt einen reinen Bildscan an).",
+            "Schritt 4: Lade den Bericht als JSON oder Markdown für Checklisten und Archivierung herunter."
+          ]
+        },
+        {
+          "heading": "Wichtige Warnsignale und passende Folgetools",
+          "paragraphs": [
+            "Null Wörter bei großer Dateigröße belegt einen Scan — führe vor [Mit PDF chatten](/chat-with-pdf) erst [OCR PDF](/ocr-pdf) aus. Viele große Bilder verkleinerst du mit [PDF komprimieren](/compress-pdf); erkannte AcroForm-Felder bearbeitest du in [PDF-Formulare ausfüllen](/fill-pdf-forms); und nach [PDF zusammenfügen](/merge-pdf) prüfst du einheitliche Blattgrößen."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Zeigt die Analyse Wortanzahl und Lesezeit?",
+          "answer": "Ja. Sie berechnet alle lesbaren Wörter, Lesezeit und häufige Begriffe — oder null bei Bildscans."
+        },
+        {
+          "question": "Kann ich Schriften und gemischte Seitengrößen sehen?",
+          "answer": "Ja. Prüfe Schriftenliste und exakte Maße je Seite für A4, Letter oder Sonderformate."
+        },
+        {
+          "question": "Wird mein PDF zum Auslesen hochgeladen?",
+          "answer": "Nein. Die Analyse läuft vollständig lokal im Browser-Arbeitsspeicher."
+        }
+      ],
+      "conclusion": [
+        "Ein kurzer lokaler Check deckt versteckte Metadaten, gemischte Seitenmaße und fehlenden Text frühzeitig auf. Öffne [PDF-Dokumentanalyse](/pdf-document-analysis).",
+        "Lassen Sie diese technische Kurzprüfung besonders vor Druckabgaben, Behörden-Uploads oder öffentlichen Web-Downloads fest in Ihren Ablauf einfließen. So entdecken Sie nicht eingebettete Schriften, abweichende Seitenformate, vergessene Autorendaten oder unerwartete Sicherheitseinstellungen innerhalb von Sekunden statt erst nach einer Rückmeldung des Empfängers. Ein gespeicherter Prüfbericht dokumentiert zudem sauber den Zustand jeder freigegebenen Dateiversion für Ihr Team.",
+        "Besonders in Teams mit mehreren Autoren spart dieser kurze Check wiederkehrende Rückfragen zu Dateigröße, Auflösung und Druckeignung. Vergleichen Sie den Bericht nach dem Komprimieren oder Konvertieren ein zweites Mal, um sicherzugehen, dass alle Schriften eingebettet geblieben sind, keine unerwarteten Farbabweichungen auftreten und die Seitenanzahl exakt mit der ursprünglichen Vorlage übereinstimmt."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "it",
+      "slug": "analisi-documenti-pdf-metadati-font",
+      "title": "Analisi documenti PDF: Controlla metadati, font, dimensioni e sicurezza",
+      "shortTitle": "Analisi PDF",
+      "category": "Guide IA e OCR",
+      "tags": [
+        "Analisi PDF",
+        "Metadati PDF",
+        "Font incorporati",
+        "Audit PDF"
+      ],
+      "seoTitle": "Analisi PDF gratis — Metadati, font e dimensioni",
+      "seoDescription": "Controlla qualsiasi PDF localmente nel browser: metadati, font, formati pagina, moduli, immagini, parole, tempo di lettura ed export JSON o Markdown.",
+      "keywords": [
+        "strumento analisi pdf",
+        "visualizzatore metadati pdf",
+        "controllare font incorporati pdf",
+        "conteggio parole e formato pdf"
+      ],
+      "featuredImageAlt": "Pannello tecnico di audit PDF per metadati, font incorporati, dimensioni, parole e sicurezza",
+      "visualGuideAlt": "Guida di audit tecnico PDF con metadati, font, formati misti A4/Letter e conteggio parole",
+      "visualGuideCaption": "Esamina metadati, font, pagine A4/Letter miste, moduli e parole in locale con export JSON o Markdown.",
+      "excerpt": "Devi verificare formati di stampa, metadati nascosti o font e conteggio parole? Esegui un audit PDF completo in locale.",
+      "intro": [
+        "Oltre al testo visibile ogni PDF conserva metadati (Author, Creator, Producer), font, dimensioni esatte (A4 vs Letter), moduli e flag di sicurezza.",
+        "Prima di pubblicare un comunicato, una tesi o un file oscurato, [Analisi documenti PDF](/pdf-document-analysis) esegue una verifica locale esportabile in JSON o Markdown senza upload."
+      ],
+      "sections": [
+        {
+          "heading": "Cosa ispeziona Analisi documenti PDF",
+          "paragraphs": [
+            "Trascina un PDF leggibile per controllare subito dettagli tecnici e metriche testuali:"
+          ],
+          "bullets": [
+            "Metadati: Title, Author, Subject, Keywords, Creator, Producer e date.",
+            "Elenco font: scopri quali famiglie usa il documento prima della stampa o conversione.",
+            "Dimensioni e pagine: individua fogli A4/Letter mescolati dopo un’unione.",
+            "Moduli, immagini e parole: rileva AcroForm, immagini, conteggio parole e termini ricorrenti."
+          ],
+          "subsections": [
+            {
+              "heading": "Scovare metadati nascosti dopo l’oscuramento",
+              "paragraphs": [
+                "Anche dopo [Oscura informazioni sensibili](/redact-pdf), campi vecchi come Title o Author possono contenere nomi riservati. Un controllo finale evita spiacevoli sorprese."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come fare un audit PDF passo dopo passo",
+          "paragraphs": [
+            "Verifica l’integrità tecnica senza installare Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Analisi documenti PDF](/pdf-document-analysis) e carica il PDF in locale.",
+            "Passo 2: Controlla pannelli su metadati, dimensioni, font, moduli/immagini e sicurezza.",
+            "Passo 3: Guarda il conteggio parole (zero parole segnala una scansione priva di OCR).",
+            "Passo 4: Esporta il report completo in JSON o Markdown per QA o archivio."
+          ]
+        },
+        {
+          "heading": "Segnali d’allerta e strumenti collegati",
+          "paragraphs": [
+            "Zero parole abbinate a peso elevato confermano una scansione: passa prima da [OCR PDF](/ocr-pdf) prima di [Chatta con PDF](/chat-with-pdf). Tante immagini pesanti si alleggeriscono con [Comprimi PDF](/compress-pdf), eventuali AcroForm si aprono su [Compila moduli PDF](/fill-pdf-forms) e dopo [Unisci PDF](/merge-pdf) conviene controllare che i formati pagina siano uniformi."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mostra conteggio parole e tempo di lettura?",
+          "answer": "Sì. Calcola parole leggibili, tempo stimato e termini principali, oppure zero su scansioni piatte."
+        },
+        {
+          "question": "Permette di verificare font e dimensioni miste?",
+          "answer": "Sì. Controlla inventario font e misure per singola pagina (A4, Letter o personalizzate)."
+        },
+        {
+          "question": "Il file viene inviato online per leggere i metadati?",
+          "answer": "No. L’analisi si esegue al 100 % localmente nella memoria del browser."
+        }
+      ],
+      "conclusion": [
+        "Un rapido audit locale scopre metadati dimenticati, formati misti e scansioni non ricercabili prima dell’invio. Apri [Analisi documenti PDF](/pdf-document-analysis).",
+        "Inserisci questo rapido controllo tecnico prima di inviare PDF in tipografia, caricarli su portali pubblici o condividerli online: individui subito font non incorporati, formati pagina incoerenti, metadati dimenticati o restrizioni impreviste e conservi traccia chiara della versione approvata.",
+        "Confrontare il report prima e dopo una compressione o un’unione ti aiuta a verificare rapidamente che nessuna font sia andata persa e che il conteggio delle pagine resti corretto."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "pt",
+      "slug": "analise-documentos-pdf-metadados-fontes",
+      "title": "Análise de documentos PDF: Verifique metadados, fontes, tamanhos e segurança",
+      "shortTitle": "Análise de PDF",
+      "category": "Guias de IA e OCR",
+      "tags": [
+        "Análise PDF",
+        "Metadados PDF",
+        "Fontes embutidas",
+        "Auditoria PDF"
+      ],
+      "seoTitle": "Análise de PDF grátis — Metadados, fontes e tamanhos",
+      "seoDescription": "Audite qualquer PDF localmente no navegador: inspecione metadados, fontes, tamanhos de página, formulários, imagens, palavras e exporte JSON ou Markdown.",
+      "keywords": [
+        "ferramenta análise pdf",
+        "ver metadados pdf online",
+        "checar fontes embutidas pdf",
+        "contagem palavras e tamanho pdf"
+      ],
+      "featuredImageAlt": "Painel técnico de auditoria PDF inspecionando metadados, fontes, dimensões, palavras e segurança",
+      "visualGuideAlt": "Guia de auditoria técnica PDF cobrindo metadados, fontes, páginas mistas A4/Carta e palavras",
+      "visualGuideCaption": "Inspecione metadados, fontes, páginas A4/Carta mistas, formulários e palavras em local com exportação JSON/MD.",
+      "excerpt": "Precisa confirmar tamanhos antes de imprimir, metadados ocultos ou fontes e palavras? Rode uma auditoria PDF local completa.",
+      "intro": [
+        "Além do texto visível, todo PDF carrega metadados (Author, Creator, Producer), lista de fontes, dimensões exatas (A4 vs Carta), formulários e segurança.",
+        "Antes de publicar uma nota, tese ou arquivo tarjado, [Análise de documentos PDF](/pdf-document-analysis) faz uma inspeção local exportável em JSON ou Markdown sem upload."
+      ],
+      "sections": [
+        {
+          "heading": "O que Análise de documentos PDF inspeciona",
+          "paragraphs": [
+            "Solte um PDF legível para conferir propriedades técnicas e métricas de conteúdo lado a lado:"
+          ],
+          "bullets": [
+            "Metadados: Title, Author, Subject, Keywords, Creator, Producer e datas.",
+            "Inventário de fontes: confira as famílias usadas antes de imprimir ou converter.",
+            "Dimensões e páginas: detecte mistura A4/Carta após juntar arquivos.",
+            "Formulários, imagens e palavras: ache AcroForm, imagens, contagem de palavras e termos principais."
+          ],
+          "subsections": [
+            {
+              "heading": "Achar metadados ocultos após redigir",
+              "paragraphs": [
+                "Mesmo depois de [Redigir informações sensíveis](/redact-pdf), campos antigos como Title ou Author podem revelar nomes internos. Checar antes evita vazamentos."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para auditar um PDF antes de imprimir",
+          "paragraphs": [
+            "Avalie a integridade técnica sem instalar Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Análise de documentos PDF](/pdf-document-analysis) e carregue o PDF localmente.",
+            "Passo 2: Confira painéis de metadados, dimensões, fontes, formulários/imagens e segurança.",
+            "Passo 3: Olhe palavras e tempo de leitura (zero palavras aponta scan sem OCR).",
+            "Passo 4: Exporte o relatório completo em JSON ou Markdown para arquivo ou revisão."
+          ]
+        },
+        {
+          "heading": "Sinais de alerta e ferramentas recomendadas",
+          "paragraphs": [
+            "Zero palavras com arquivo pesado indica scan: use [OCR PDF](/ocr-pdf) antes do [Conversar com PDF](/chat-with-pdf). Muitas imagens grandes reduzem com [Comprimir PDF](/compress-pdf), campos AcroForm vão para [Preencher formulários PDF](/fill-pdf-forms) e após [Juntar PDF](/merge-pdf) vale confirmar tamanhos uniformes."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mostra contagem de palavras e tempo de leitura?",
+          "answer": "Sim. Calcula palavras legíveis, tempo estimado e termos mais frequentes, ou zero para scans."
+        },
+        {
+          "question": "Permite checar fontes e páginas mistas?",
+          "answer": "Sim. Veja o inventário de fontes e medidas exatas por página (A4, Carta ou personalizada)."
+        },
+        {
+          "question": "Meu arquivo é enviado para ler metadados?",
+          "answer": "Não. A inspeção acontece 100 % localmente na memória do navegador."
+        }
+      ],
+      "conclusion": [
+        "Uma auditoria local rápida encontra metadados ocultos, páginas mistas e scans sem texto antes da publicação. Abra [Análise de documentos PDF](/pdf-document-analysis).",
+        "Inclua essa checagem rápida antes de enviar arquivos para gráfica, publicar downloads no site ou protocolar documentos oficiais. Assim você detecta fontes ausentes, tamanhos mistos, metadados pessoais e restrições de senha antes que o destinatário encontre problemas.",
+        "Comparar o relatório técnico antes e depois de comprimir ou juntar arquivos confirma rapidamente que nenhuma fonte foi perdida e que o total de páginas permaneceu exato."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "nl",
+      "slug": "pdf-documentanalyse-metadata-lettertypen",
+      "title": "PDF-documentanalyse: Controleer metadata, lettertypen, formaten en beveiliging",
+      "shortTitle": "PDF-analyse",
+      "category": "AI- & OCR-gidsen",
+      "tags": [
+        "PDF-analyse",
+        "PDF metadata",
+        "Ingebedde lettertypen",
+        "PDF audit"
+      ],
+      "seoTitle": "PDF-analyse gratis — Metadata, lettertypen & formaten",
+      "seoDescription": "Controleer elke PDF lokaal in je browser: metadata, lettertypen, paginaformaten, formulieren, afbeeldingen, woorden en export naar JSON of Markdown.",
+      "keywords": [
+        "pdf documentanalyse tool",
+        "pdf metadata bekijken online",
+        "ingebedde lettertypen pdf checken",
+        "pdf woordentelling en formaat"
+      ],
+      "featuredImageAlt": "Technisch PDF-auditpaneel dat metadata, lettertypen, paginaformaten, woorden en beveiliging inspecteert",
+      "visualGuideAlt": "Technische PDF-auditgids voor metadata, lettertypen, gemengde A4/Letter-pagina’s en woordentelling",
+      "visualGuideCaption": "Inspecteer metadata, lettertypen, A4/Letter-mix, formulieren en woorden lokaal met JSON- of Markdown-export.",
+      "excerpt": "Paginaformaten checken vóór druk, verborgen auteursnamen opsporen of woorden tellen? Voer een lokale PDF-analyse uit.",
+      "intro": [
+        "Achter de zichtbare tekst bewaart elke PDF metadata (Author, Creator, Producer), lettertypen, exacte paginaformaten (A4 vs Letter), formulieren en beveiligingsvlaggen.",
+        "Vóór persberichten, scripties of geredigeerde dossiers geeft [PDF-documentanalyse](/pdf-document-analysis) een lokale audit met JSON- of Markdown-export zonder upload."
+      ],
+      "sections": [
+        {
+          "heading": "Wat PDF-documentanalyse allemaal bekijkt",
+          "paragraphs": [
+            "Drop een leesbaar PDF om technische eigenschappen en tekststatistieken direct naast elkaar te zien:"
+          ],
+          "bullets": [
+            "Metadata: Title, Author, Subject, Keywords, Creator, Producer en datums.",
+            "Lettertypenlijst: bekijk welke families gebruikt worden vóór print of conversie.",
+            "Paginaformaten: ontdek gemengde A4/Letter-bladen in samengevoegde bundels.",
+            "Formulieren, afbeeldingen en tekst: detecteert AcroForms, foto’s, woordentelling, leestijd en kerntermen."
+          ],
+          "subsections": [
+            {
+              "heading": "Verborgen metadata na redactie opsporen",
+              "paragraphs": [
+                "Zelfs na [Gevoelige informatie redigeren](/redact-pdf) kunnen oude velden zoals Title of Author bedrijfsnamen verraden. Een korte check voorkomt verrassingen."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: Een PDF controleren vóór print of publicatie",
+          "paragraphs": [
+            "Check technische kwaliteit zonder Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Stap 1: Open [PDF-documentanalyse](/pdf-document-analysis) en laad het PDF lokaal.",
+            "Stap 2: Bekijk metadata, afmetingen, lettertypen, formulieren/beelden en beveiliging.",
+            "Stap 3: Check het aantal woorden en de leestijd (nul woorden wijst op een scan zonder OCR).",
+            "Stap 4: Exporteer het volledige rapport als JSON of Markdown voor archief of QA."
+          ]
+        },
+        {
+          "heading": "Waarschuwingssignalen en logische vervolgstappen",
+          "paragraphs": [
+            "Nul woorden bij een zwaar bestand betekent een scan — gebruik [OCR PDF](/ocr-pdf) vóór [Chat met PDF](/chat-with-pdf). Zware afbeeldingen verklein je met [PDF comprimeren](/compress-pdf), AcroForm-velden vul je in via [PDF-formulieren invullen](/fill-pdf-forms) en na [PDF samenvoegen](/merge-pdf) check je uniforme bladafmetingen."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Toont de tool woordentelling en leestijd?",
+          "answer": "Ja. Hij berekent leesbare woorden, geschatte leestijd en frequente termen — of nul bij scans."
+        },
+        {
+          "question": "Kan ik lettertypen en gemengde formaten zien?",
+          "answer": "Ja. Inspecteer de lettertypenlijst en exacte afmetingen per pagina (A4, Letter of eigen maat)."
+        },
+        {
+          "question": "Wordt mijn PDF opgestuurd voor metadata-analyse?",
+          "answer": "Nee. Alles draait 100 procent lokaal in het geheugen van je browser."
+        }
+      ],
+      "conclusion": [
+        "Een snelle lokale controle vindt vergeten metadata, gemengde formaten en niet-doorzoekbare scans vóór verzending. Open [PDF-documentanalyse](/pdf-document-analysis).",
+        "Neem deze korte technische controle op als vaste laatste stap vóór drukwerk, online publicatie of formele verzending naar klanten. Binnen enkele seconden ziet u of alle lettertypen zijn ingesloten, of paginaformaten consistent zijn en of oude auteursnamen, opmerkingen of beveiligingsvlaggen nog in de metagegevens staan. Zo voorkomt u vervelende verrassingen bij ontvangers en houdt u een overzichtelijk auditspoor van elke vrijgegeven PDF-versie.",
+        "Vergelijk het inspectierapport bij voorkeur vóór en na het comprimeren of samenvoegen van PDF-bestanden. Zo bevestigt u binnen enkele tellen dat alle vereiste lettertypen ingesloten zijn gebleven, het aantal pagina’s exact klopt en de bestandsgrootte zonder kwaliteitsverlies is afgenomen."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "ru",
+      "slug": "analiz-dokumenta-pdf-metadannye-shrifty",
+      "title": "Анализ документа PDF: проверка метаданных, шрифтов, размеров и защиты",
+      "shortTitle": "Анализ PDF",
+      "category": "Руководства по ИИ и OCR",
+      "tags": [
+        "Анализ PDF",
+        "Метаданные PDF",
+        "Шрифты PDF",
+        "Аудит PDF"
+      ],
+      "seoTitle": "Анализ PDF бесплатно — метаданные, шрифты и размеры",
+      "seoDescription": "Проверяйте любой PDF локально в браузере: метаданные, шрифты, размеры страниц, формы, картинки, количество слов и экспорт в JSON или Markdown.",
+      "keywords": [
+        "анализ pdf документа",
+        "просмотр метаданных pdf",
+        "проверить шрифты в pdf",
+        "количество слов и размер страницы pdf"
+      ],
+      "featuredImageAlt": "Техническая панель аудита PDF: метаданные, шрифты, размеры страниц, слова и безопасность",
+      "visualGuideAlt": "Техническое руководство аудита PDF по метаданным, шрифтам, смешанным A4/Letter и словам",
+      "visualGuideCaption": "Проверяйте метаданные, шрифты, форматы A4/Letter, формы и слова локально с выгрузкой JSON или Markdown.",
+      "excerpt": "Нужно сверить размеры страниц перед печатью, скрытые метаданные или шрифты и число слов? Запустите локальный аудит PDF.",
+      "intro": [
+        "Помимо видимого текста, каждый PDF хранит метаданные (Author, Creator, Producer), список шрифтов, точные размеры листов (A4 или Letter), формы и параметры защиты.",
+        "Перед публикацией пресс-релиза, диплома или скрытого документа [Анализ документов PDF](/pdf-document-analysis) выдаёт локальный отчёт в JSON или Markdown без загрузки."
+      ],
+      "sections": [
+        {
+          "heading": "Что проверяет Анализ документов PDF",
+          "paragraphs": [
+            "Перетащите любой читаемый файл, чтобы увидеть технические параметры и статистику текста:"
+          ],
+          "bullets": [
+            "Метаданные: Title, Author, Subject, Keywords, Creator, Producer и даты.",
+            "Список шрифтов: проверяйте используемые гарнитуры перед печатью или конвертацией.",
+            "Размеры и число страниц: выявляет смесь A4/Letter в объединённых файлах.",
+            "Формы, картинки и слова: находит AcroForm, изображения, слова, время чтения и частые термины."
+          ],
+          "subsections": [
+            {
+              "heading": "Поиск скрытых метаданных после цензуры",
+              "paragraphs": [
+                "Даже после [Скрытие конфиденциальной информации](/redact-pdf) старые поля Title и Author могут содержать названия компаний или проектов. Быстрая проверка убережёт от ошибок."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Как провести аудит PDF перед печатью или публикацией",
+          "paragraphs": [
+            "Проверяйте техническую целостность без установки Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Анализ документов PDF](/pdf-document-analysis) и загрузите файл локально.",
+            "Шаг 2: Изучите панели метаданных, размеров, шрифтов, форм/картинок и защиты.",
+            "Шаг 3: Сверьте число слов и время чтения (ноль слов указывает на скан без OCR).",
+            "Шаг 4: Выгрузите подробный отчёт в JSON или Markdown для архива или проверки."
+          ]
+        },
+        {
+          "heading": "Тревожные сигналы и полезные следующие шаги",
+          "paragraphs": [
+            "Ноль слов при большом весе означает скан — сначала выполните [OCR PDF](/ocr-pdf) перед [Чат с PDF](/chat-with-pdf). Обилие тяжёлых фото уменьшит [Сжать PDF](/compress-pdf), формы AcroForm открывайте в [Заполнение форм PDF](/fill-pdf-forms), а после [Объединить PDF](/merge-pdf) сверьте единый размер страниц."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Показывает ли инструмент число слов и время чтения?",
+          "answer": "Да. Он считает читаемые слова, время чтения и частые термины либо выдаёт ноль для сканов."
+        },
+        {
+          "question": "Можно ли проверить шрифты и разные размеры страниц?",
+          "answer": "Да. Смотрите список шрифтов и точные размеры каждого листа (A4, Letter или свой формат)."
+        },
+        {
+          "question": "Отправляется ли PDF для чтения метаданных?",
+          "answer": "Нет. Весь анализ проходит 100 % локально в памяти браузера."
+        }
+      ],
+      "conclusion": [
+        "Быстрый локальный аудит находит скрытые метаданные, смешанные форматы и нераспознанные сканы до отправки. Откройте [Анализ документов PDF](/pdf-document-analysis).",
+        "Сделайте эту быструю проверку привычным финальным шагом перед отправкой макета в типографию, загрузкой на государственный портал или публикацией PDF на сайте. За несколько секунд вы увидите невстроенные шрифты, смешанные форматы страниц, старые сведения об авторе в метаданных и активные ограничения безопасности. Такой подход избавляет от неожиданных сбоев отображения у получателей и помогает хранить понятный отчёт по каждой выпущенной версии файла.",
+        "Сравнивайте отчёт анализа до и после сжатия или объединения документов: так вы быстро убедитесь, что число страниц не изменилось, шрифты остались встроенными, а вес файла уменьшился без потери чёткости."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "ar",
+      "slug": "tahleel-mustanad-pdf-bayanat-khutut",
+      "title": "تحليل مستندات PDF: فحص البيانات الوصفية والخطوط والأحجام والأمان",
+      "shortTitle": "تحليل مستندات PDF",
+      "category": "أدلة الذكاء وOCR",
+      "tags": [
+        "تحليل PDF",
+        "بيانات وصفية PDF",
+        "الخطوط المدمجة",
+        "فحص PDF"
+      ],
+      "seoTitle": "تحليل PDF مجاناً — البيانات الوصفية والخطوط والأحجام",
+      "seoDescription": "افحص أي ملف PDF محلياً في المتصفح: البيانات الوصفية والخطوط وأبعاد الصفحات والنماذج والصور وعدد الكلمات وتصدير JSON أو Markdown.",
+      "keywords": [
+        "أداة تحليل pdf",
+        "عرض البيانات الوصفية pdf",
+        "فحص الخطوط المدمجة pdf",
+        "حساب كلمات وحجم pdf"
+      ],
+      "featuredImageAlt": "لوحة فحص تقني لملف PDF تعرض البيانات الوصفية والخطوط والأبعاد وعدد الكلمات والأمان",
+      "visualGuideAlt": "دليل فحص تقني لملف PDF يشمل البيانات الوصفية والخطوط والصفحات المختلطة A4/Letter والكلمات",
+      "visualGuideCaption": "افحص البيانات الوصفية والخطوط واختلاف A4/Letter والنماذج والكلمات محلياً مع تصدير JSON أو Markdown.",
+      "excerpt": "تحتاج التحقق من أبعاد الطباعة أو اسم المؤلف المخفي أو الخطوط وعدد الكلمات؟ نفّذ فحصاً تقنياً محلياً لملف PDF.",
+      "intro": [
+        "وراء النص الظاهر يحمل كل ملف PDF بيانات وصفية (Author وCreator وProducer) وقوائم خطوط وأبعاد صفحات دقيقة (A4 مقابل Letter) ونماذج وأعلام أمان.",
+        "قبل نشر بيان صحفي أو رسالة جامعية أو مستند منقح، يمنحك [تحليل مستندات PDF](/pdf-document-analysis) فحصاً محلياً قابلاً للتصدير إلى JSON أو Markdown بلا رفع."
+      ],
+      "sections": [
+        {
+          "heading": "ماذا يفحص تحليل مستندات PDF؟",
+          "paragraphs": [
+            "أسقط أي ملف PDF مقروء لمراجعة خصائصه التقنية وإحصاءات المحتوى معاً:"
+          ],
+          "bullets": [
+            "البيانات الوصفية: Title وAuthor وSubject وKeywords وCreator وProducer والتواريخ.",
+            "قائمة الخطوط: تحقّق من الخطوط المستخدمة قبل الطباعة أو التحويل.",
+            "أبعاد وعدد الصفحات: يكتشف خلط A4 وLetter بعد دمج المستندات.",
+            "النماذج والصور والكلمات: يرصد حقول AcroForm والصور وعدد الكلمات وزمن القراءة وأهم المصطلحات."
+          ],
+          "subsections": [
+            {
+              "heading": "اكتشاف البيانات الوصفية المخفية بعد التنقيح",
+              "paragraphs": [
+                "حتى بعد [تنقيح المعلومات الحساسة](/redact-pdf) قد تحتفظ حقول Title أو Author بأسماء مشاريع قديمة. فحص سريع يمنع المفاجآت قبل النشر."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات فحص PDF قبل الطباعة أو النشر",
+          "paragraphs": [
+            "تحقق من السلامة التقنية دون تثبيت Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [تحليل مستندات PDF](/pdf-document-analysis) وحمّل الملف محلياً.",
+            "الخطوة 2: راجع لوحات البيانات الوصفية والأبعاد والخطوط والنماذج/الصور والأمان.",
+            "الخطوة 3: افحص عدد الكلمات (الصفر يشير إلى مسح ضوئي يحتاج OCR).",
+            "الخطوة 4: صدّر التقرير الكامل بصيغة JSON أو Markdown للأرشفة أو المراجعة."
+          ]
+        },
+        {
+          "heading": "علامات التنبيه والخطوات التالية المناسبة",
+          "paragraphs": [
+            "صفر كلمات مع حجم ملف ضخم يؤكد وجود مسح ضوئي يحتاج [OCR PDF](/ocr-pdf) قبل [الدردشة مع PDF](/chat-with-pdf). الصور الثقيلة تُخفف عبر [ضغط PDF](/compress-pdf)، وحقول AcroForm تُفتح في [تعبئة نماذج PDF](/fill-pdf-forms)، وبعد [دمج PDF](/merge-pdf) تأكد من توحيد مقاسات الصفحات."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يعرض عدد الكلمات وزمن القراءة؟",
+          "answer": "نعم. يحسب الكلمات المقروءة والزمن المتوقع وأبرز المصطلحات أو صفر للمسح الضوئي."
+        },
+        {
+          "question": "هل أستطيع فحص الخطوط وتفاوت الأحجام؟",
+          "answer": "نعم. راجع قائمة الخطوط والأبعاد الدقيقة لكل صفحة سواء A4 أو Letter أو غير ذلك."
+        },
+        {
+          "question": "هل يُرفع الملف لقراءة بياناته الوصفية؟",
+          "answer": "لا. يجري التحليل كاملاً محلياً داخل ذاكرة متصفحك."
+        }
+      ],
+      "conclusion": [
+        "الفحص المحلي السريع يكشف البيانات الوصفية المنسية والمقاسات المختلطة والمسوحات غير القابلة للبحث قبل الإرسال. افتح [تحليل مستندات PDF](/pdf-document-analysis).",
+        "اجعل هذا الفحص الفني السريع خطوة ثابتة قبل إرسال الملفات للمطبعة أو رفعها على البوابات الرسمية أو نشرها للتحميل العام. خلال ثوانٍ ستكتشف الخطوط غير المضمنة، ومقاسات الصفحات غير المتناسقة، وأسماء المؤلفين القديمة المخزنة في البيانات الوصفية، وقيود الحماية الفعّالة. حفظ تقرير التحليل يمنح فريقك مرجعًا موثقًا لحالة كل إصدار معتمد ويجنبك شكاوى المستلمين بعد الإرسال.",
+        "يفيدك أيضًا مقارنة تقرير التحليل قبل ضغط الملف أو دمجه وبعده، إذ يمكنك التأكد خلال لحظات من بقاء عدد الصفحات صحيحًا، وعدم فقدان أي خطوط مضمنة، وتحقق الانخفاض الفعلي في الحجم دون المساس بجودة النصوص والصور."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "zh",
+      "slug": "pdf-wendang-fenxi-yuanshuju-ziti",
+      "title": "PDF 文档分析：检查元数据、字体、页面尺寸与安全状态",
+      "shortTitle": "PDF 文档分析",
+      "category": "AI 与 OCR 指南",
+      "tags": [
+        "PDF 文档分析",
+        "PDF 元数据",
+        "嵌入字体",
+        "PDF 检测"
+      ],
+      "seoTitle": "免费 PDF 文档分析 — 元数据、字体与页面尺寸",
+      "seoDescription": "在浏览器本地审计任何 PDF：检查元数据、嵌入字体、A4/Letter 尺寸、表单、图片、字数、阅读时间并导出 JSON 或 Markdown 报告。",
+      "keywords": [
+        "pdf 文档分析工具",
+        "查看 pdf 元数据",
+        "检查 pdf 嵌入字体",
+        "pdf 字数与尺寸检测"
+      ],
+      "featuredImageAlt": "检查 PDF 元数据、嵌入字体、页面尺寸、字数和安全标志的技术审计面板",
+      "visualGuideAlt": "覆盖元数据、字体、A4/Letter 混排与字数统计的 PDF 技术审计图解",
+      "visualGuideCaption": "在本地检查元数据、字体、A4/Letter 尺寸混排、表单及字数，并导出 JSON 或 Markdown。",
+      "excerpt": "打印前要核对页面尺寸、分享前要查隐藏作者信息或字数？在浏览器本地运行完整 PDF 技术审计。",
+      "intro": [
+        "除了正文之外，每个 PDF 还隐藏着元数据（Author、Creator）、字体列表、页面尺寸（A4 与 Letter）、表单与安全标记。",
+        "发布前用 [PDF 文档分析](/pdf-document-analysis) 本地全面检查并导出 JSON 或 Markdown，全程无需上传。"
+      ],
+      "sections": [
+        {
+          "heading": "PDF 文档分析可以检查什么",
+          "paragraphs": [
+            "拖入可读 PDF 即可同时查看技术属性与内容指标："
+          ],
+          "bullets": [
+            "元数据：Title、Author、Subject、Keywords、Creator、Producer 与时间。",
+            "字体清单：提前确认印刷或转 Word 所需的字体。",
+            "页面尺寸与页数：发现合并后混入的 A4/Letter 页面。",
+            "表单、图片与字数：统计 AcroForm、图片、词数、阅读时长与高频词。"
+          ],
+          "subsections": [
+            {
+              "heading": "涂黑后别忘了查隐藏元数据",
+              "paragraphs": [
+                "即便完成 [永久涂黑敏感信息](/redact-pdf)，Title 或 Author 仍可能暴露项目名称，务必复核一次。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步在打印或发布前审计 PDF",
+          "paragraphs": [
+            "无需安装 Acrobat Pro 即可完成体检："
+          ],
+          "bullets": [
+            "步骤 1：打开 [PDF 文档分析](/pdf-document-analysis) 本地载入文件。",
+            "步骤 2：查看元数据、页面尺寸、字体、表单/图片与安全面板。",
+            "步骤 3：确认字数（零字数说明是纯图片扫描件）。",
+            "步骤 4：导出 JSON 或 Markdown 报告存档。"
+          ]
+        },
+        {
+          "heading": "常见异常信号与后续工具",
+          "paragraphs": [
+            "零字数但体积很大说明需要先跑 [OCR PDF](/ocr-pdf) 再用 [与 PDF 对话](/chat-with-pdf)；图片过多可用 [压缩 PDF](/compress-pdf)；含表单用 [填写 PDF 表单](/fill-pdf-forms)；合并后用本工具检查 [合并 PDF](/merge-pdf) 尺寸是否统一。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "会显示字数和阅读时间吗？",
+          "answer": "会，同时列出高频词；扫描件会提示零字数。"
+        },
+        {
+          "question": "能查字体和混排页面尺寸吗？",
+          "answer": "可以，可核对字体清单与每页 A4/Letter 尺寸。"
+        },
+        {
+          "question": "读取元数据会上传文件吗？",
+          "answer": "不会，100% 在本地浏览器内存执行。"
+        }
+      ],
+      "conclusion": [
+        "发布或送印前快速审计可提前发现隐藏元数据、尺寸混排与扫描页。立即打开 [PDF 文档分析](/pdf-document-analysis)。",
+        "建议把这份快速技术体检纳入对外发稿、送印输出、官网下载发布和正式提交前的固定流程。短短几秒即可查明是否遗漏内嵌字体、是否混杂了异常页面尺寸、文件属性里是否残留内部作者名或修订软件信息，以及加密与打印权限是否符合预期。把分析报告一并存档，不仅能提前避免对方设备出现乱码和错页，也方便团队留存清晰的 PDF 版本核验记录。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "ja",
+      "slug": "pdf-bunsho-kaiseki-metadata-font",
+      "title": "PDF文書解析：メタデータ・フォント・用紙サイズ・セキュリティ確認",
+      "shortTitle": "PDF文書解析",
+      "category": "AI・OCRガイド",
+      "tags": [
+        "PDF解析",
+        "PDFメタデータ",
+        "埋め込みフォント",
+        "PDF監査"
+      ],
+      "seoTitle": "PDF文書解析無料 — メタデータ・フォント・サイズ",
+      "seoDescription": "ブラウザ内でPDFのメタデータ、フォント、A4/Letter混在サイズ、フォーム、画像、語数・読了時間を解析し、JSONやMarkdownで出力できます。",
+      "keywords": [
+        "pdf 文書 解析 ツール",
+        "pdf メタデータ 確認",
+        "pdf フォント チェック",
+        "pdf 語数 用紙サイズ"
+      ],
+      "featuredImageAlt": "メタデータ・フォント・用紙サイズ・語数・セキュリティを点検するPDF解析画面",
+      "visualGuideAlt": "メタデータ・フォント・A4/Letter混在サイズ・語数を確認するPDF監査図解",
+      "visualGuideCaption": "外部送信なしでメタデータ・フォント・混在サイズ・フォーム・語数を解析しJSON/MD出力します。",
+      "excerpt": "印刷前のサイズ確認や共有前の隠し作者情報、語数チェックに。ブラウザ完結のPDF技術監査を実行できます。",
+      "intro": [
+        "PDFの内部には見えないメタデータ（Author・Creator）、フォント一覧、正確な用紙サイズ、フォーム、セキュリティ情報が記録されています。",
+        "[PDF文書解析](/pdf-document-analysis)ならアップロードなしで解析し、JSONやMarkdownレポートとして保存できます。"
+      ],
+      "sections": [
+        {
+          "heading": "PDF文書解析で確認できる項目",
+          "paragraphs": [
+            "ファイルをドロップすると技術情報と文字統計が並べて表示されます："
+          ],
+          "bullets": [
+            "メタデータ：Title・Author・Subject・Creator・日時。",
+            "フォント一覧：印刷や変換前に使用フォントを確認。",
+            "用紙サイズ：結合後のA4/Letter混在を即座に発見。",
+            "フォーム・画像・語数：AcroForm・画像・語数・頻出語を集計。"
+          ],
+          "subsections": [
+            {
+              "heading": "墨消し後の隠しメタデータに注意",
+              "paragraphs": [
+                "[機密情報の墨消し](/redact-pdf)の後でもTitleやAuthorに社名が残ることがあるため最終確認が有効です。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "印刷・公開前のPDF監査手順",
+          "paragraphs": [
+            "Acrobat Pro不要で4ステップ確認："
+          ],
+          "bullets": [
+            "手順1：[PDF文書解析](/pdf-document-analysis)にPDFをローカル読込。",
+            "手順2：メタデータ・サイズ・フォント・安全パネルを確認。",
+            "手順3：語数を確認（0語ならOCR未処理のスキャン）。",
+            "手順4：JSONまたはMarkdownレポートを出力。"
+          ]
+        },
+        {
+          "heading": "要注意サインと連携ツール",
+          "paragraphs": [
+            "0語で大容量なら[PDFとチャット](/chat-with-pdf)の前に[OCR PDF](/ocr-pdf)が必要です。画像が重いときは[PDF圧縮](/compress-pdf)、フォームは[PDFフォーム入力](/fill-pdf-forms)、[PDF結合](/merge-pdf)後のサイズ確認にも活躍します。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "語数と読了時間は分かりますか？",
+          "answer": "はい。頻出語も含め算出しスキャンは0語と分かります。"
+        },
+        {
+          "question": "フォントやサイズ混在は確認できますか？",
+          "answer": "はい。A4・Letter・独自サイズをページ別に点検できます。"
+        },
+        {
+          "question": "メタデータ確認で送信されますか？",
+          "answer": "いいえ。100%ローカルメモリで解析します。"
+        }
+      ],
+      "conclusion": [
+        "送信前のちょっとした監査で隠し情報やサイズ混在を防げます。[PDF文書解析](/pdf-document-analysis)をお試しください。",
+        "印刷所への入稿、公式サイトでの配布、公的手続きへの提出を行う直前の定番チェックとしてこの技術分析を取り入れてみてください。埋め込み漏れのフォント、混在した用紙サイズ、プロパティに残った古い作成者情報、意図しない閲覧・印刷制限を数秒で把握できます。結果レポートを保存しておけば、受け手側での文字化けやレイアウト崩れを未然に防ぎつつ、版ごとの品質確認記録も確実に残せます。"
+      ],
+      "readTime": "5分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "ko",
+      "slug": "pdf-munseo-bunseok-metadata-font",
+      "title": "PDF 문서 분석: 메타데이터·폰트·용지 크기·보안 설정 점검하기",
+      "shortTitle": "PDF 문서 분석",
+      "category": "AI 및 OCR 가이드",
+      "tags": [
+        "PDF 문서 분석",
+        "PDF 메타데이터",
+        "임베디드 폰트",
+        "PDF 점검"
+      ],
+      "seoTitle": "PDF 문서 분석 무료 — 메타데이터·폰트·크기 점검",
+      "seoDescription": "브라우저에서 PDF 메타데이터, 글꼴 목록, A4/Letter 용지 크기, 양식, 이미지, 단어 수, 읽기 시간을 분석하고 JSON·Markdown으로 내보내세요.",
+      "keywords": [
+        "pdf 문서 분석 도구",
+        "pdf 메타데이터 확인",
+        "pdf 포함 폰트 검사",
+        "pdf 단어 수 용지 크기"
+      ],
+      "featuredImageAlt": "메타데이터, 포함 글꼴, 페이지 크기, 단어 수, 보안 플래그를 점검하는 PDF 기술 감사 화면",
+      "visualGuideAlt": "메타데이터, 폰트, 혼합 A4/Letter 크기, 단어 수를 다루는 PDF 기술 감사 가이드",
+      "visualGuideCaption": "외부 업로드 없이 메타데이터, 폰트, 혼합 용지 크기, 양식, 단어 수를 점검하고 JSON·MD로 저장합니다.",
+      "excerpt": "인쇄 전 정확한 용지 크기 확인, 공유 전 숨은 작성자 메타데이터 점검, 폰트·단어 수 검사를 브라우저에서 로컬로 실행하세요.",
+      "intro": [
+        "보이는 문장 외에도 모든 PDF에는 Author·Creator 메타데이터, 글꼴 목록, 정확한 시트 규격(A4 대 Letter), 양식, 보안 플래그가 조용히 들어 있습니다.",
+        "보도자료나 학위 논문, 가림 처리한 문서를 보내기 전 [PDF 문서 분석](/pdf-document-analysis)으로 업로드 없는 로컬 점검을 마치고 JSON·Markdown 보고서를 받으세요."
+      ],
+      "sections": [
+        {
+          "heading": "PDF 문서 분석이 점검하는 항목",
+          "paragraphs": [
+            "읽을 수 있는 PDF를 올리면 기술 속성과 내용 통계를 한눈에 확인할 수 있습니다:"
+          ],
+          "bullets": [
+            "문서 메타데이터: Title, Author, Subject, Keywords, Creator, Producer, 생성·수정 날짜.",
+            "폰트 인벤토리: 인쇄나 Word 변환 전에 어떤 글꼴이 쓰였는지 파악.",
+            "페이지 크기와 개수: 병합 문서 안에 섞인 A4/Letter 페이지를 즉시 탐지.",
+            "양식·이미지·단어 수: AcroForm, 이미지 수, 총 단어, 예상 읽기 시간, 핵심 용어 확인."
+          ],
+          "subsections": [
+            {
+              "heading": "민감정보 가리기 후 숨은 메타데이터 찾기",
+              "paragraphs": [
+                "[민감정보 영구 가리기](/redact-pdf)를 끝내도 Title이나 Author 필드에 회사명이나 프로젝트 코드가 남을 수 있습니다. 배포 전 한 번 점검하면 안전합니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "인쇄·배포 전 PDF 감사 단계",
+          "paragraphs": [
+            "Adobe Acrobat Pro 없이 브라우저만으로 기술 무결성을 검사하세요:"
+          ],
+          "bullets": [
+            "1단계: [PDF 문서 분석](/pdf-document-analysis)을 열고 PDF 파일을 로컬에 떨어뜨립니다.",
+            "2단계: 메타데이터, 페이지 크기, 글꼴, 양식/이미지, 보안 패널을 확인합니다.",
+            "3단계: 단어 수와 읽기 시간을 살핍니다(단어 0개면 OCR이 필요한 이미지 스캔).",
+            "4단계: 전체 보고서를 JSON 또는 Markdown으로 내려받아 보관합니다."
+          ]
+        },
+        {
+          "heading": "주요 경고 신호와 연계 도구",
+          "paragraphs": [
+            "용량은 큰데 단어가 0개라면 스캔본이므로 [PDF와 채팅](/chat-with-pdf) 전에 [OCR PDF](/ocr-pdf)를 먼저 실행하세요. 고화질 사진이 많아 무거우면 [PDF 압축](/compress-pdf)을 쓰고, AcroForm 필드가 보이면 [PDF 양식 작성](/fill-pdf-forms)으로 바로 열며, [PDF 합치기](/merge-pdf) 직후 용지 규격이 균일한지 확인하는 습관이 좋습니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "단어 수와 예상 읽기 시간을 보여 주나요?",
+          "answer": "네. 읽을 수 있는 총 단어, 읽기 시간, 빈도 용어를 계산하며 스캔본은 0으로 알려 줍니다."
+        },
+        {
+          "question": "폰트와 혼합 용지 크기를 확인할 수 있나요?",
+          "answer": "네. 폰트 목록과 페이지별 A4·Letter·사용자 지정 규격을 한눈에 점검합니다."
+        },
+        {
+          "question": "메타데이터를 읽으려고 파일이 업로드되나요?",
+          "answer": "아니요. 100% 로컬 브라우저 메모리에서만 분석합니다."
+        }
+      ],
+      "conclusion": [
+        "짧은 로컬 점검만으로 숨은 메타데이터, 섞인 페이지 크기, 검색 불가 스캔을 미리 잡아낼 수 있습니다. [PDF 문서 분석](/pdf-document-analysis)을 열어 보세요.",
+        "인쇄소 발주, 웹사이트 자료 배포, 공공기관 제출을 앞두고 이 기술 점검을 마지막 필수 절차로 습관화해 보세요. 몇 초 만에 포함되지 않은 글꼴, 뒤섞인 용지 크기, 속성 정보에 남아 있는 예전 작성자 기록, 예상치 못한 인쇄·복사 제한 설정까지 한눈에 파악할 수 있습니다. 분석 리포트를 따로 저장해 두면 수신자 기기에서 글자가 깨지거나 여백이 어긋나는 문제를 미리 막고 팀의 문서 품질 이력도 깔끔하게 관리할 수 있습니다.",
+        "PDF를 압축하거나 여러 파일을 병합하기 전과 후에 각각 분석 리포트를 비교해 보는 것도 훌륭한 습관입니다. 단 몇 초 만에 전체 페이지 수가 그대로 유지되었는지, 꼭 필요한 글꼴이 모두 포함된 채 남아 있는지, 실제 파일 크기가 가독성 저하 없이 줄어들었는지 객관적으로 검증할 수 있습니다. 문서 배포 전 팀 공통 체크리스트에 이 과정을 넣어 두면 반복적인 수정 요청을 크게 줄일 수 있습니다."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "hi",
+      "slug": "pdf-document-analysis-metadata-fonts-hindi",
+      "title": "PDF डॉक्यूमेंट विश्लेषण: मेटाडेटा, फ़ॉन्ट, पेज आकार और सुरक्षा जाँचें",
+      "shortTitle": "PDF विश्लेषण",
+      "category": "AI और OCR गाइड",
+      "tags": [
+        "PDF विश्लेषण",
+        "PDF मेटाडेटा",
+        "एम्बेडेड फ़ॉन्ट",
+        "PDF ऑडिट"
+      ],
+      "seoTitle": "मुफ़्त PDF विश्लेषण — मेटाडेटा, फ़ॉन्ट और आकार",
+      "seoDescription": "ब्राउज़र में किसी भी PDF की लोकल जाँच करें: मेटाडेटा, फ़ॉन्ट, पेज आकार, फ़ॉर्म, इमेज, शब्द संख्या, पढ़ने का समय और JSON/Markdown रिपोर्ट।",
+      "keywords": [
+        "pdf डॉक्यूमेंट विश्लेषण टूल",
+        "pdf मेटाडेटा कैसे देखें",
+        "pdf फ़ॉन्ट चेक ऑनलाइन",
+        "pdf शब्द संख्या और पेज साइज"
+      ],
+      "featuredImageAlt": "मेटाडेटा, फ़ॉन्ट, पेज आकार, शब्द संख्या और सुरक्षा जाँचने वाला तकनीकी PDF ऑडिट पैनल",
+      "visualGuideAlt": "मेटाडेटा, फ़ॉन्ट, मिश्रित A4/Letter आकार और शब्द गिनती दिखाने वाली PDF ऑडिट गाइड",
+      "visualGuideCaption": "बिना अपलोड लोकल ब्राउज़र में मेटाडेटा, फ़ॉन्ट, मिश्रित आकार, फ़ॉर्म और शब्द जाँचें व JSON/MD सेव करें।",
+      "excerpt": "प्रिंट से पहले पेज आकार, शेयरिंग से पहले छिपा Author नाम या फ़ॉन्ट व शब्द संख्या जांचनी है? लोकल PDF ऑडिट चलाएं।",
+      "intro": [
+        "दिखने वाले टेक्स्ट के पीछे हर PDF में मेटाडेटा (Author, Creator), फ़ॉन्ट सूची, सटीक पेज आकार (A4 बनाम Letter), फ़ॉर्म और सुरक्षा जानकारी रहती है।",
+        "प्रेस रिलीज़, थीसिस या रिडैक्ट फ़ाइल भेजने से पहले [PDF डॉक्यूमेंट विश्लेषण](/pdf-document-analysis) बिना अपलोड लोकल ऑडिट व JSON/Markdown एक्सपोर्ट देता है।"
+      ],
+      "sections": [
+        {
+          "heading": "PDF डॉक्यूमेंट विश्लेषण क्या जाँचता है",
+          "paragraphs": [
+            "पढ़ने योग्य PDF ड्रॉप करके तकनीकी गुण और सामग्री आँकड़े एक साथ देखें:"
+          ],
+          "bullets": [
+            "मेटाडेटा: Title, Author, Subject, Keywords, Creator, Producer और तारीखें।",
+            "फ़ॉन्ट सूची: प्रिंटिंग या कन्वर्ज़न से पहले प्रयुक्त फ़ॉन्ट परिवार जानें।",
+            "पेज आकार व संख्या: मर्ज फ़ाइल में मिले-जुले A4/Letter पन्ने पकड़ें।",
+            "फ़ॉर्म, इमेज व शब्द: AcroForm, इमेज, शब्द संख्या, पढ़ने का समय और मुख्य शब्द।"
+          ],
+          "subsections": [
+            {
+              "heading": "रिडक्शन के बाद छिपा मेटाडेटा पकड़ें",
+              "paragraphs": [
+                "[संवेदनशील जानकारी रिडैक्ट करें](/redact-pdf) के बाद भी Title या Author में कंपनी का नाम बचा रह सकता है। पहले जांच लेना सुरक्षित रहता है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "प्रिंट या प्रकाशन से पहले PDF ऑडिट के चरण",
+          "paragraphs": [
+            "Adobe Acrobat Pro के बिना तकनीकी जाँच पूरी करें:"
+          ],
+          "bullets": [
+            "चरण 1: [PDF डॉक्यूमेंट विश्लेषण](/pdf-document-analysis) खोलें और PDF लोकल लोड करें।",
+            "चरण 2: मेटाडेटा, आकार, फ़ॉन्ट, फ़ॉर्म/इमेज और सुरक्षा पैनल देखें।",
+            "चरण 3: शब्द संख्या जाँचें (शून्य शब्द का अर्थ है OCR रहित स्कैन)।",
+            "चरण 4: पूरी रिपोर्ट JSON या Markdown में डाउनलोड कर सुरक्षित रखें।"
+          ]
+        },
+        {
+          "heading": "मुख्य चेतावनी संकेत और अगले उपयोगी टूल",
+          "paragraphs": [
+            "भारी फ़ाइल में शून्य शब्द स्कैन का संकेत है — [PDF से चैट](/chat-with-pdf) से पहले [OCR PDF](/ocr-pdf) चलाएं। ज़्यादा इमेज पर [PDF कंप्रेस](/compress-pdf), AcroForm मिलने पर [PDF फ़ॉर्म भरें](/fill-pdf-forms) और [PDF मर्ज](/merge-pdf) के बाद एकसमान पेज साइज जाँचें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या यह शब्द संख्या और पढ़ने का समय बताता है?",
+          "answer": "हाँ, कुल शब्द, अनुमानित समय और प्रमुख शब्द दिखाता है — स्कैन पर शून्य।"
+        },
+        {
+          "question": "क्या फ़ॉन्ट और मिश्रित पेज आकार दिखते हैं?",
+          "answer": "हाँ, फ़ॉन्ट सूची और प्रति-पेज A4/Letter/कस्टम माप जांचें।"
+        },
+        {
+          "question": "क्या मेटाडेटा पढ़ने हेतु फ़ाइल अपलोड होती है?",
+          "answer": "नहीं, पूरा विश्लेषण 100% आपके लोकल ब्राउज़र में चलता है।"
+        }
+      ],
+      "conclusion": [
+        "तेज़ लोकल ऑडिट भेजने से पहले छिपे मेटाडेटा, मिश्रित आकार और बिना टेक्स्ट के स्कैन पकड़ लेता है। [PDF डॉक्यूमेंट विश्लेषण](/pdf-document-analysis) खोलें।",
+        "प्रिंटिंग, वेबसाइट प्रकाशन या आधिकारिक जमा करने से पहले इस तकनीकी जाँच को अंतिम कदम बना लें। इससे गायब फ़ॉन्ट, मिश्रित पेज साइज़, पुराने लेखक विवरण और सुरक्षा प्रतिबंध कुछ ही सेकंड में पकड़ में आ जाते हैं तथा बाद में दूसरों को फ़ाइल खोलते समय दिक्कत नहीं होती।",
+        "PDF को कंप्रेस या मर्ज करने से पहले और बाद की रिपोर्ट की तुलना करें ताकि तुरंत पक्का हो जाए कि सभी पेज, फ़ॉन्ट और सुरक्षा सेटिंग्स सुरक्षित हैं।"
+      ],
+      "readTime": "5 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "tr",
+      "slug": "pdf-belge-analizi-metadata-yazi-tipleri",
+      "title": "PDF Belge Analizi: Meta Verileri, Yazı Tiplerini, Boyutları ve Güvenliği Denetle",
+      "shortTitle": "PDF Belge Analizi",
+      "category": "AI ve OCR Rehberleri",
+      "tags": [
+        "PDF Analizi",
+        "PDF Meta Verisi",
+        "Gömülü Fontlar",
+        "PDF Denetimi"
+      ],
+      "seoTitle": "PDF Belge Analizi Ücretsiz — Meta Veri & Font Kontrolü",
+      "seoDescription": "Herhangi bir PDF’yi tarayıcıda yerel denetleyin: meta veriler, yazı tipleri, sayfa boyutları, formlar, görseller, sözcük sayısı ve JSON/Markdown çıktısı.",
+      "keywords": [
+        "pdf belge analizi aracı",
+        "pdf meta veri görüntüleyici",
+        "pdf yazı tiplerini kontrol et",
+        "pdf kelime sayısı ve boyut"
+      ],
+      "featuredImageAlt": "Meta verileri, gömülü fontları, sayfa boyutlarını, sözcük sayısını ve güvenliği denetleyen PDF paneli",
+      "visualGuideAlt": "Meta veriler, yazı tipleri, karışık A4/Letter sayfaları ve kelime sayısını gösteren PDF denetim rehberi",
+      "visualGuideCaption": "Meta verileri, fontları, A4/Letter karışımını, formları ve sözcükleri yerelde JSON veya Markdown olarak denetleyin.",
+      "excerpt": "Baskı öncesi sayfa boyutunu, paylaşım öncesi gizli Yazar bilgisini veya font ve kelime sayısını mı görmek istiyorsunuz? Yerel PDF analizi çalıştırın.",
+      "intro": [
+        "Görünür metnin arkasında her PDF; meta veriler (Author, Creator), yazı tipi listesi, tam sayfa boyutları (A4 / Letter), formlar ve güvenlik ayarları taşır.",
+        "Basın bülteni, tez veya karartılmış belge paylaşmadan önce [PDF Belge Analizi](/pdf-document-analysis) yüklemesiz yerel rapor ve JSON/Markdown çıktısı sunar."
+      ],
+      "sections": [
+        {
+          "heading": "PDF Belge Analizi Neleri Denetler?",
+          "paragraphs": [
+            "Okunabilir bir PDF bırakarak teknik özelliklerle içerik ölçümlerini yan yana inceleyin:"
+          ],
+          "bullets": [
+            "Meta veriler: Title, Author, Subject, Keywords, Creator, Producer ve tarihler.",
+            "Font envanteri: baskı veya dönüştürme öncesi kullanılan yazı tiplerini görün.",
+            "Sayfa boyutları: birleştirilmiş dosyalardaki A4/Letter karışımını yakalayın.",
+            "Formlar, görseller ve sözcükler: AcroForm, görsel sayısı, kelime, okuma süresi ve sık terimler."
+          ],
+          "subsections": [
+            {
+              "heading": "Karartma Sonrası Gizli Meta Verileri Yakalama",
+              "paragraphs": [
+                "[Hassas Bilgileri Karart](/redact-pdf) sonrasında bile Title veya Author alanlarında kurum adları kalabilir. Yayınlamadan önce kontrol etmek sürprizleri önler."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım Baskı Öncesi PDF Denetimi",
+          "paragraphs": [
+            "Adobe Acrobat Pro kurmadan teknik bütünlüğü kontrol edin:"
+          ],
+          "bullets": [
+            "Adım 1: [PDF Belge Analizi](/pdf-document-analysis) açıp dosyayı yerel bırakın.",
+            "Adım 2: Meta veri, boyut, font, form/görsel ve güvenlik panellerini inceleyin.",
+            "Adım 3: Sözcük sayısını kontrol edin (sıfır kelime OCR gerektiren taramayı gösterir).",
+            "Adım 4: Raporu arşiv veya kalite kontrol için JSON ya da Markdown indirin."
+          ]
+        },
+        {
+          "heading": "Uyarı İşaretleri ve Önerilen Sonraki Araçlar",
+          "paragraphs": [
+            "Büyük dosyada sıfır sözcük tarama olduğunu kanıtlar — [PDF ile Sohbet](/chat-with-pdf) öncesi [OCR PDF](/ocr-pdf) çalıştırın. Ağır görselleri [PDF Sıkıştırma](/compress-pdf) küçültür, AcroForm alanları [PDF Form Doldurma](/fill-pdf-forms) ile açılır ve [PDF Birleştir](/merge-pdf) sonrasında sayfa ölçülerinin eşitliği doğrulanır."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kelime sayısı ve okuma süresini gösteriyor mu?",
+          "answer": "Evet. Okunabilir sözcükleri, tahmini süreyi ve öne çıkan terimleri hesaplar; taramada sıfır gösterir."
+        },
+        {
+          "question": "Yazı tiplerini ve karışık boyutları görebilir miyim?",
+          "answer": "Evet. Font listesi ve sayfa bazlı A4/Letter/özel ölçüleri kontrol edebilirsiniz."
+        },
+        {
+          "question": "Meta veri okumak için dosya yükleniyor mu?",
+          "answer": "Hayır. Analiz yüzde 100 yerel tarayıcı belleğinde çalışır."
+        }
+      ],
+      "conclusion": [
+        "Kısa bir yerel denetim gizli meta verileri, karışık sayfa boyutlarını ve aranmaz taramaları erkenden yakalar. [PDF Belge Analizi](/pdf-document-analysis) açın.",
+        "Bu hızlı teknik incelemeyi matbaaya gönderim, web sitesinde paylaşım veya resmî portal yüklemesi öncesindeki son adımınız hâline getirin. Gömülmemiş yazı tiplerini, karışık sayfa boyutlarını, meta verilerde unutulan eski yazar bilgilerini ve etkin güvenlik kısıtlamalarını saniyeler içinde tespit edersiniz. Analiz raporunu saklamak hem alıcı tarafındaki görüntüleme sorunlarını önler hem de onaylanan her PDF sürümü için net bir kayıt oluşturur.",
+        "Belgeleri sıkıştırmadan veya birleştirmeden önce ve sonra analiz raporunu karşılaştırmak da çok pratiktir. Böylece sayfa sayısının eksiksiz kaldığını, gerekli yazı tiplerinin gömülü durduğunu ve dosya boyutunun okunabilirlik bozulmadan küçüldüğünü nesnel biçimde teyit edebilirsiniz. Ekip içinde ortak bir yayın öncesi kontrol adımı olarak kullandığınızda gereksiz revizyon trafiği belirgin ölçüde azalır."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "pl",
+      "slug": "analiza-dokumentu-pdf-metadane-czcionki",
+      "title": "Analiza dokumentu PDF: Sprawdź metadane, czcionki, rozmiary i zabezpieczenia",
+      "shortTitle": "Analiza PDF",
+      "category": "Poradniki AI i OCR",
+      "tags": [
+        "Analiza PDF",
+        "Metadane PDF",
+        "Czcionki osadzone",
+        "Audyt PDF"
+      ],
+      "seoTitle": "Analiza PDF za darmo — Metadane, czcionki i formaty",
+      "seoDescription": "Zbadaj dowolny PDF lokalnie w przeglądarce: metadane, czcionki, wymiary stron, formularze, obrazy, liczbę słów i eksport raportu JSON lub Markdown.",
+      "keywords": [
+        "narzędzie analiza pdf",
+        "podgląd metadanych pdf",
+        "sprawdź czcionki w pdf",
+        "liczba słów i rozmiar strony pdf"
+      ],
+      "featuredImageAlt": "Techniczny panel audytu PDF sprawdzający metadane, czcionki, wymiary stron, słowa i zabezpieczenia",
+      "visualGuideAlt": "Techniczny poradnik audytu PDF: metadane, czcionki, mieszane A4/Letter i liczba słów",
+      "visualGuideCaption": "Sprawdzaj metadane, czcionki, mieszane A4/Letter, formularze i słowa lokalnie z eksportem JSON/MD.",
+      "excerpt": "Chcesz potwierdzić formaty przed drukiem, ukrytego autora przed wysyłką lub czcionki i słowa? Uruchom lokalny audyt PDF.",
+      "intro": [
+        "Poza widocznym tekstem każdy PDF kryje metadane (Author, Creator), listę czcionek, dokładne rozmiary (A4 vs Letter), formularze i flagi bezpieczeństwa.",
+        "Przed publikacją pracy, komunikatu czy ocenzurowanych akt [Analiza dokumentu PDF](/pdf-document-analysis) zapewnia lokalną inspekcję z eksportem JSON lub Markdown bez wysyłki."
+      ],
+      "sections": [
+        {
+          "heading": "Co sprawdza Analiza dokumentu PDF",
+          "paragraphs": [
+            "Upuść czytelny PDF, by zestawić dane techniczne ze statystyką tekstu:"
+          ],
+          "bullets": [
+            "Metadane: Title, Author, Subject, Keywords, Creator, Producer i daty.",
+            "Lista czcionek: sprawdź użyte kroje przed drukiem lub konwersją.",
+            "Rozmiary i liczba stron: wykrywa wymieszane A4/Letter po łączeniu plików.",
+            "Formularze, obrazy i słowa: wykrywa AcroForm, obrazy, słowa, czas czytania i częste pojęcia."
+          ],
+          "subsections": [
+            {
+              "heading": "Wykrywanie ukrytych metadanych po cenzurze",
+              "paragraphs": [
+                "Nawet po [Cenzura poufnych informacji](/redact-pdf) stare pola Title czy Author mogą zawierać nazwy firm lub projektów. Szybki test chroni przed wpadką."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak przeprowadzić audyt PDF przed drukiem",
+          "paragraphs": [
+            "Sprawdź poprawność techniczną bez instalacji Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Analiza dokumentu PDF](/pdf-document-analysis) i wczytaj plik lokalnie.",
+            "Krok 2: Przejrzyj panele metadanych, rozmiarów, czcionek, formularzy/obrazów i ochrony.",
+            "Krok 3: Sprawdź liczbę słów (zero słów zdradza skan bez OCR).",
+            "Krok 4: Pobierz pełny raport jako JSON lub Markdown do archiwum QA."
+          ]
+        },
+        {
+          "heading": "Sygnały ostrzegawcze i kolejne narzędzia",
+          "paragraphs": [
+            "Zero słów przy dużym pliku potwierdza skan — uruchom [OCR PDF](/ocr-pdf) przed [Czat z PDF](/chat-with-pdf). Ciężkie zdjęcia zmniejszysz przez [Kompresuj PDF](/compress-pdf), wykryte AcroForm wypełnisz w [Wypełnij formularze PDF](/fill-pdf-forms), a po [Połącz PDF](/merge-pdf) zweryfikujesz jednolite formaty."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy pokazuje liczbę słów i czas czytania?",
+          "answer": "Tak. Liczy czytelne słowa, czas lektury i częste terminy, albo wskazuje zero dla skanu."
+        },
+        {
+          "question": "Czy da się sprawdzić czcionki i mieszane rozmiary?",
+          "answer": "Tak. Podejrzysz listę czcionek oraz wymiary każdej strony (A4, Letter lub własne)."
+        },
+        {
+          "question": "Czy plik jest wysyłany w celu odczytu metadanych?",
+          "answer": "Nie. Cała analiza działa w 100 % lokalnie w pamięci przeglądarki."
+        }
+      ],
+      "conclusion": [
+        "Krótki lokalny audyt wykrywa ukryte metadane, mieszane rozmiary i skany bez tekstu przed wysyłką. Otwórz [Analiza dokumentu PDF](/pdf-document-analysis).",
+        "Włącz to krótkie sprawdzenie techniczne jako stały etap przed wysyłką pliku do drukarni, publikacją na stronie internetowej lub złożeniem w urzędzie. W kilka sekund wykryjesz nieosadzone czcionki, wymieszane formaty stron, stare dane autora w metadanych oraz aktywne ograniczenia bezpieczeństwa. Zapisany raport analizy chroni odbiorców przed błędami wyświetlania i tworzy przejrzystą dokumentację każdej zatwierdzonej wersji PDF.",
+        "Warto porównać raport analizy przed kompresją lub łączeniem plików PDF i tuż po nich. Dzięki temu natychmiast potwierdzisz, że liczba stron się nie zmieniła, kluczowe czcionki pozostały osadzone, a rozmiar pliku rzeczywiście spadł bez utraty czytelności tekstu i grafik."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "id",
+      "slug": "analisis-dokumen-pdf-metadata-font",
+      "title": "Analisis Dokumen PDF: Periksa Metadata, Font, Ukuran Halaman & Keamanan",
+      "shortTitle": "Analisis Dokumen PDF",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "Analisis PDF",
+        "Metadata PDF",
+        "Font tertanam",
+        "Audit PDF"
+      ],
+      "seoTitle": "Analisis PDF Gratis — Metadata, Font & Ukuran",
+      "seoDescription": "Audit PDF apa pun secara lokal di browser: periksa metadata, font, ukuran halaman, formulir, gambar, jumlah kata, serta ekspor JSON atau Markdown.",
+      "keywords": [
+        "alat analisis pdf",
+        "lihat metadata pdf online",
+        "cek font tertanam pdf",
+        "hitung kata dan ukuran pdf"
+      ],
+      "featuredImageAlt": "Dasbor audit teknis PDF yang memeriksa metadata, font, dimensi halaman, jumlah kata, dan keamanan",
+      "visualGuideAlt": "Panduan audit teknis PDF mencakup metadata, font, halaman campuran A4/Letter, dan kata",
+      "visualGuideCaption": "Periksa metadata, font, campuran A4/Letter, formulir, dan kata secara lokal dengan ekspor JSON/MD.",
+      "excerpt": "Perlu memastikan ukuran sebelum cetak, nama penulis tersembunyi, atau daftar font dan kata? Jalankan audit PDF lokal lengkap.",
+      "intro": [
+        "Di balik teks yang terlihat, tiap PDF menyimpan metadata (Author, Creator), daftar font, dimensi pasti (A4 vs Letter), formulir, dan tanda keamanan.",
+        "Sebelum merilis laporan, skripsi, atau file yang disensor, [Analisis Dokumen PDF](/pdf-document-analysis) memberi audit lokal yang dapat diekspor ke JSON atau Markdown tanpa unggah."
+      ],
+      "sections": [
+        {
+          "heading": "Apa Saja yang Diperiksa Analisis Dokumen PDF",
+          "paragraphs": [
+            "Jatuhkan file PDF terbaca untuk memeriksa properti teknis dan metrik konten berdampingan:"
+          ],
+          "bullets": [
+            "Metadata: Title, Author, Subject, Keywords, Creator, Producer, dan tanggal.",
+            "Daftar font: cek jenis huruf yang dipakai sebelum cetak atau konversi.",
+            "Dimensi & jumlah halaman: deteksi campuran A4/Letter setelah penggabungan.",
+            "Formulir, gambar & kata: kenali AcroForm, gambar, jumlah kata, waktu baca, dan istilah utama."
+          ],
+          "subsections": [
+            {
+              "heading": "Menangkap Metadata Tersembunyi Setelah Redaksi",
+              "paragraphs": [
+                "Bahkan sesudah [Redaksi Informasi Sensitif](/redact-pdf), kolom lama seperti Title atau Author bisa menyimpan nama perusahaan atau proyek. Pengecekan awal mencegah kebocoran."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Mengaudit PDF Sebelum Cetak atau Publikasi",
+          "paragraphs": [
+            "Cek kualitas teknis tanpa memasang Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Analisis Dokumen PDF](/pdf-document-analysis) dan muat PDF lokal.",
+            "Langkah 2: Tinjau panel metadata, ukuran, font, formulir/gambar, dan keamanan.",
+            "Langkah 3: Cek jumlah kata dan waktu baca (nol kata menandakan scan tanpa OCR).",
+            "Langkah 4: Ekspor laporan lengkap ke JSON atau Markdown untuk arsip QA."
+          ]
+        },
+        {
+          "heading": "Tanda Peringatan dan Alat Lanjutan",
+          "paragraphs": [
+            "Nol kata dengan ukuran file besar menandakan scan — jalankan [OCR PDF](/ocr-pdf) sebelum [Chat dengan PDF](/chat-with-pdf). Gambar berat diperkecil lewat [Kompres PDF](/compress-pdf), AcroForm dibuka di [Isi Formulir PDF](/fill-pdf-forms), dan setelah [Gabung PDF](/merge-pdf) pastikan ukuran halaman seragam."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah menampilkan jumlah kata dan waktu baca?",
+          "answer": "Ya. Menghitung kata terbaca, estimasi waktu, dan istilah utama, atau nol bila hasil scan."
+        },
+        {
+          "question": "Bisakah mengecek font dan ukuran campuran?",
+          "answer": "Ya. Lihat daftar font dan ukuran tepat per halaman untuk A4, Letter, atau kustom."
+        },
+        {
+          "question": "Apakah file saya diunggah untuk membaca metadata?",
+          "answer": "Tidak. Analisis berjalan 100 persen lokal di memori browser Anda."
+        }
+      ],
+      "conclusion": [
+        "Audit lokal cepat menangkap metadata tersembunyi, ukuran campuran, dan scan tanpa teks sebelum dikirim. Buka [Analisis Dokumen PDF](/pdf-document-analysis).",
+        "Jadikan pemeriksaan teknis singkat ini sebagai langkah akhir sebelum mengirim PDF ke percetakan, mengunggah ke portal resmi, atau mempublikasikannya di situs web. Dalam beberapa detik Anda bisa mendeteksi font yang belum tertanam, ukuran halaman yang bercampur, metadata penulis lama, serta batasan keamanan aktif. Menyimpan laporan analisis membantu mencegah masalah tampilan di perangkat penerima sekaligus mendokumentasikan setiap versi file secara rapi.",
+        "Membandingkan laporan analisis sebelum dan sesudah proses kompresi atau penggabungan juga membantu memastikan jumlah halaman tetap utuh serta semua font penting masih tertanam dengan baik."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "th",
+      "slug": "wikro-ekasan-pdf-metadata-font",
+      "title": "วิเคราะห์เอกสาร PDF: ตรวจเมทาดาทา ฟอนต์ ขนาดหน้า และความปลอดภัย",
+      "shortTitle": "วิเคราะห์เอกสาร PDF",
+      "category": "คู่มือ AI และ OCR",
+      "tags": [
+        "วิเคราะห์ PDF",
+        "เมทาดาทา PDF",
+        "ฟอนต์ฝังตัว",
+        "ตรวจไฟล์ PDF"
+      ],
+      "seoTitle": "วิเคราะห์ PDF ฟรี — เมทาดาทา ฟอนต์ และขนาดหน้า",
+      "seoDescription": "ตรวจไฟล์ PDF ในเบราว์เซอร์แบบส่วนตัว: ดูเมทาดาทา ฟอนต์ ขนาดหน้า ฟอร์ม รูปภาพ จำนวนคำ เวลาอ่าน และส่งออก JSON หรือ Markdown",
+      "keywords": [
+        "เครื่องมือวิเคราะห์ pdf",
+        "ดูเมทาดาทา pdf",
+        "เช็กฟอนต์ใน pdf",
+        "นับคำและขนาดหน้า pdf"
+      ],
+      "featuredImageAlt": "แผงตรวจสอบทางเทคนิค PDF สำหรับเมทาดาทา ฟอนต์ ขนาดหน้า จำนวนคำ และความปลอดภัย",
+      "visualGuideAlt": "คู่มือตรวจไฟล์ PDF ครอบคลุมเมทาดาทา ฟอนต์ หน้าผสม A4/Letter และจำนวนคำ",
+      "visualGuideCaption": "ตรวจเมทาดาทา ฟอนต์ หน้า A4/Letter ปนกัน ฟอร์ม และจำนวนคำในเครื่องแล้วส่งออก JSON/MD",
+      "excerpt": "ต้องการตรวจขนาดกระดาษก่อนพิมพ์ ชื่อผู้แต่งที่ซ่อนอยู่ หรือฟอนต์และจำนวนคำใช่ไหม ตรวจไฟล์ PDF ในเครื่องได้เลย",
+      "intro": [
+        "เบื้องหลังตัวอักษรที่เห็น PDF เก็บทั้งเมทาดาทา ฟอนต์ ขนาดหน้าจริง ฟอร์ม และสถานะความปลอดภัย",
+        "[วิเคราะห์เอกสาร PDF](/pdf-document-analysis) ช่วยตรวจสอบในเครื่องและส่งออกเป็น JSON หรือ Markdown โดยไม่อัปโหลด"
+      ],
+      "sections": [
+        {
+          "heading": "วิเคราะห์เอกสาร PDF ตรวจอะไรได้บ้าง",
+          "paragraphs": [
+            "ลากไฟล์เข้ามาเพื่อดูข้อมูลทางเทคนิคและสถิติข้อความครบถ้วน:"
+          ],
+          "bullets": [
+            "เมทาดาทา: Title, Author, Subject, Creator และวันที่สร้างแก้ไข",
+            "รายการฟอนต์: เช็กฟอนต์ก่อนส่งพิมพ์หรือแปลงเป็น Word",
+            "ขนาดและจำนวนหน้า: จับหน้า A4/Letter ปะปนจากการรวมไฟล์",
+            "ฟอร์ม รูป และจำนวนคำ: นับ AcroForm รูปภาพ คำ และเวลาอ่าน"
+          ],
+          "subsections": [
+            {
+              "heading": "ระวังเมทาดาทาที่เหลือหลังปิดบังข้อมูล",
+              "paragraphs": [
+                "หลังใช้ [ปิดบังข้อมูลสำคัญ](/redact-pdf) ช่อง Author หรือ Title อาจยังหลงเหลือชื่อองค์กรอยู่ ควรเช็กอีกครั้งเสมอ"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการตรวจ PDF ก่อนพิมพ์หรือเผยแพร่",
+          "paragraphs": [
+            "ตรวจความเรียบร้อยได้โดยไม่ต้องลง Acrobat Pro:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [วิเคราะห์เอกสาร PDF](/pdf-document-analysis) และโหลดไฟล์ในเครื่อง",
+            "ขั้นที่ 2: ดูข้อมูลเมทาดาทา ขนาด ฟอนต์ ฟอร์ม และความปลอดภัย",
+            "ขั้นที่ 3: เช็กจำนวนคำ (0 คำแปลว่าเป็นไฟล์สแกน)",
+            "ขั้นที่ 4: ส่งออกรายงานเป็น JSON หรือ Markdown เพื่อเก็บประวัติ"
+          ]
+        },
+        {
+          "heading": "สัญญาณเตือนและเครื่องมือถัดไป",
+          "paragraphs": [
+            "ไฟล์ใหญ่แต่มี 0 คำควรใช้ [OCR PDF](/ocr-pdf) ก่อน [แชตกับ PDF](/chat-with-pdf) ภาพหนักให้ใช้ [บีบอัด PDF](/compress-pdf) มีฟอร์มให้เปิด [กรอกแบบฟอร์ม PDF](/fill-pdf-forms) และตรวจหลัง [รวม PDF](/merge-pdf)"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "แสดงจำนวนคำและเวลาอ่านไหม?",
+          "answer": "แสดง คำนวณคำที่อ่านได้และคำที่พบบ่อย หรือ 0 หากเป็นสแกน"
+        },
+        {
+          "question": "เช็กฟอนต์และขนาดหน้าปนกันได้ไหม?",
+          "answer": "ได้ ตรวจรายชื่อฟอนต์และขนาดจริงแยกตามหน้า"
+        },
+        {
+          "question": "ไฟล์ถูกอัปโหลดเพื่อตรวจเมทาดาทาไหม?",
+          "answer": "ไม่ ทุกอย่างทำงานในเบราว์เซอร์ของคุณเท่านั้น"
+        }
+      ],
+      "conclusion": [
+        "การตรวจในเครื่องช่วยจับเมทาดาทาที่ซ่อนอยู่และขนาดหน้าปนกันก่อนส่งจริง เปิด [วิเคราะห์เอกสาร PDF](/pdf-document-analysis) เลย",
+        "ควรนำการตรวจสอบทางเทคนิคนี้ไปใช้เป็นขั้นตอนสุดท้ายก่อนส่งไฟล์ให้โรงพิมพ์ อัปโหลดขึ้นระบบราชการ หรือเผยแพร่ให้ดาวน์โหลดบนเว็บไซต์ ภายในไม่กี่วินาทีคุณจะพบฟอนต์ที่ไม่ได้ฝัง ขนาดหน้าที่ปะปนกัน ข้อมูลผู้เขียนเก่าในเมทาดาตา และข้อจำกัดด้านความปลอดภัยที่เปิดอยู่ การเก็บรายงานผลวิเคราะห์ไว้ช่วยป้องกันปัญหาการแสดงผลบนอุปกรณ์ปลายทางและสร้างประวัติตรวจสอบที่ชัดเจนให้ทีม"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "vi",
+      "slug": "phan-tich-tai-lieu-pdf-metadata-font",
+      "title": "Phân tích tài liệu PDF: Kiểm tra metadata, phông chữ, kích thước & bảo mật",
+      "shortTitle": "Phân tích PDF",
+      "category": "Hướng dẫn AI & OCR",
+      "tags": [
+        "Phân tích PDF",
+        "Metadata PDF",
+        "Font nhúng",
+        "Kiểm tra PDF"
+      ],
+      "seoTitle": "Phân tích PDF miễn phí — Metadata, font & kích thước",
+      "seoDescription": "Kiểm tra PDF cục bộ trên trình duyệt: metadata, font chữ, khổ trang, biểu mẫu, ảnh, số từ, thời gian đọc và xuất báo cáo JSON hay Markdown.",
+      "keywords": [
+        "công cụ phân tích pdf",
+        "xem metadata pdf online",
+        "kiểm tra font pdf",
+        "đếm từ và khổ giấy pdf"
+      ],
+      "featuredImageAlt": "Bảng kiểm tra kỹ thuật PDF hiển thị metadata, font, kích thước trang, số từ và bảo mật",
+      "visualGuideAlt": "Hướng dẫn kiểm tra kỹ thuật PDF gồm metadata, font, trang lẫn A4/Letter và số từ",
+      "visualGuideCaption": "Soát metadata, font, khổ A4/Letter lẫn nhau, biểu mẫu và số từ cục bộ rồi xuất JSON/MD.",
+      "excerpt": "Cần xem khổ giấy trước khi in, tên tác giả ẩn hay danh sách font và số từ? Kiểm tra PDF cục bộ ngay trong trình duyệt.",
+      "intro": [
+        "Phía sau văn bản nhìn thấy, mỗi tệp PDF lưu metadata, danh sách font, khổ trang (A4/Letter), biểu mẫu và cờ bảo mật.",
+        "[Phân tích tài liệu PDF](/pdf-document-analysis) kiểm tra cục bộ và xuất JSON hoặc Markdown mà không tải tệp lên."
+      ],
+      "sections": [
+        {
+          "heading": "Phân tích tài liệu PDF kiểm tra những gì?",
+          "paragraphs": [
+            "Thả tệp PDF đọc được để xem đồng thời thông số kỹ thuật và nội dung:"
+          ],
+          "bullets": [
+            "Metadata: Title, Author, Subject, Creator và ngày tạo.",
+            "Danh sách font: kiểm tra trước khi in hoặc chuyển Word.",
+            "Kích thước & số trang: phát hiện lẫn trang A4/Letter.",
+            "Biểu mẫu, ảnh và số từ: đếm AcroForm, ảnh, từ và thời gian đọc."
+          ],
+          "subsections": [
+            {
+              "heading": "Phát hiện metadata sót sau khi che mật",
+              "paragraphs": [
+                "Sau khi dùng [Che thông tin nhạy cảm](/redact-pdf), trường Title hay Author vẫn có thể giữ tên nội bộ nên cần rà lại."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước kiểm tra PDF trước khi in hoặc gửi",
+          "paragraphs": [
+            "Không cần cài Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Phân tích tài liệu PDF](/pdf-document-analysis) và nạp PDF cục bộ.",
+            "Bước 2: Xem các bảng metadata, kích thước, font, form và bảo mật.",
+            "Bước 3: Xem số từ (0 từ báo hiệu bản quét chưa OCR).",
+            "Bước 4: Xuất báo cáo JSON hoặc Markdown để lưu hồ sơ."
+          ]
+        },
+        {
+          "heading": "Dấu hiệu cảnh báo và công cụ tiếp theo",
+          "paragraphs": [
+            "Tệp nặng nhưng 0 từ cần [OCR PDF](/ocr-pdf) trước [Trò chuyện với PDF](/chat-with-pdf); nhiều ảnh nặng dùng [Nén PDF](/compress-pdf); có form mở [Điền biểu mẫu PDF](/fill-pdf-forms) và kiểm tra lại sau [Gộp PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có hiển thị số từ và thời gian đọc không?",
+          "answer": "Có, đếm tổng từ đọc được và báo 0 nếu là ảnh quét."
+        },
+        {
+          "question": "Có kiểm tra font và trang lẫn khổ không?",
+          "answer": "Có, xem chi tiết font và kích thước từng trang."
+        },
+        {
+          "question": "Tệp có tải lên máy chủ không?",
+          "answer": "Không, toàn bộ phân tích chạy cục bộ trên trình duyệt."
+        }
+      ],
+      "conclusion": [
+        "Kiểm tra cục bộ nhanh giúp phát hiện metadata ẩn, lẫn khổ trang và bản quét chưa OCR trước khi gửi. Mở [Phân tích tài liệu PDF](/pdf-document-analysis).",
+        "Hãy biến bước kiểm tra kỹ thuật nhanh này thành thói quen cuối cùng trước khi gửi file in ấn, đăng tải lên website hoặc nộp hồ sơ qua cổng trực tuyến. Chỉ trong vài giây bạn sẽ phát hiện phông chữ chưa nhúng, kích thước trang bị lệch chuẩn, thông tin tác giả cũ còn sót trong metadata và các giới hạn bảo mật đang bật. Lưu lại báo cáo phân tích giúp tránh lỗi hiển thị ở phía người nhận và giữ hồ sơ kiểm định rõ ràng."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "sv",
+      "slug": "pdf-dokumentanalys-metadata-typsnitt",
+      "title": "PDF-dokumentanalys: Granska metadata, typsnitt, sidstorlekar och säkerhet",
+      "shortTitle": "PDF-analys",
+      "category": "AI- och OCR-guider",
+      "tags": [
+        "PDF-analys",
+        "PDF-metadata",
+        "Inbäddade typsnitt",
+        "PDF-granskning"
+      ],
+      "seoTitle": "PDF-analys gratis — Metadata, typsnitt & storlekar",
+      "seoDescription": "Granska valfri PDF lokalt i webbläsaren: metadata, typsnitt, sidstorlekar, formulär, bilder, antal ord, lästid och export till JSON eller Markdown.",
+      "keywords": [
+        "pdf dokumentanalys verktyg",
+        "visa pdf metadata online",
+        "kontrollera typsnitt pdf",
+        "antal ord och sidstorlek pdf"
+      ],
+      "featuredImageAlt": "Teknisk PDF-granskningspanel för metadata, typsnitt, sidstorlekar, ord och säkerhet",
+      "visualGuideAlt": "Teknisk PDF-auditguide för metadata, typsnitt, blandade A4/Letter-sidor och ordantal",
+      "visualGuideCaption": "Inspektera metadata, typsnitt, A4/Letter-mix, formulär och ord lokalt med JSON- eller Markdown-export.",
+      "excerpt": "Behöver du bekräfta sidstorlekar före tryck, dolda författarnamn eller typsnitt och ord? Kör en lokal PDF-analys.",
+      "intro": [
+        "Utöver synlig text lagrar varje PDF metadata (Author, Creator), typsnittslista, exakta sidmått (A4 kontra Letter), formulär och säkerhetsflaggor.",
+        "Innan du publicerar ett pressmeddelande, examensarbete eller maskerat underlag ger [PDF-dokumentanalys](/pdf-document-analysis) en lokal granskning i JSON eller Markdown utan uppladdning."
+      ],
+      "sections": [
+        {
+          "heading": "Vad PDF-dokumentanalys granskar",
+          "paragraphs": [
+            "Släpp en läsbar PDF för att se tekniska egenskaper och innehållsstatistik sida vid sida:"
+          ],
+          "bullets": [
+            "Metadata: Title, Author, Subject, Keywords, Creator, Producer och datum.",
+            "Typsnittslista: kontrollera använda familjer före tryck eller konvertering.",
+            "Sidmått & antal: fånga blandade A4/Letter-blad i sammanslagna filer.",
+            "Formulär, bilder & ord: upptäck AcroForms, bilder, ordantal, lästid och nyckeltermer."
+          ],
+          "subsections": [
+            {
+              "heading": "Hitta dold metadata efter maskering",
+              "paragraphs": [
+                "Även efter [Maskera känslig information](/redact-pdf) kan gamla fält som Title eller Author avslöja företagsnamn. En snabb kontroll förebygger misstag."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Granska PDF före tryck eller utskick",
+          "paragraphs": [
+            "Verifiera teknisk kvalitet utan att installera Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [PDF-dokumentanalys](/pdf-document-analysis) och ladda PDF:en lokalt.",
+            "Steg 2: Granska panelerna för metadata, mått, typsnitt, formulär/bilder och säkerhet.",
+            "Steg 3: Kontrollera ordantal och lästid (noll ord visar skanning utan OCR).",
+            "Steg 4: Exportera rapporten som JSON eller Markdown för arkiv och QA."
+          ]
+        },
+        {
+          "heading": "Varningssignaler och lämpliga följdverktyg",
+          "paragraphs": [
+            "Noll ord i en tung fil betyder bildskanning — kör [OCR PDF](/ocr-pdf) före [Chatta med PDF](/chat-with-pdf). Tunga foton krymps via [Komprimera PDF](/compress-pdf), AcroForms öppnas i [Fyll i PDF-formulär](/fill-pdf-forms) och efter [Slå ihop PDF](/merge-pdf) bekräftar du enhetliga sidmått."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Visar verktyget ordantal och lästid?",
+          "answer": "Ja. Det beräknar läsbara ord, uppskattad lästid och vanliga termer — eller noll vid skanningar."
+        },
+        {
+          "question": "Går det att se typsnitt och blandade sidformat?",
+          "answer": "Ja. Granska typsnittslistan och exakta mått per sida (A4, Letter eller eget format)."
+        },
+        {
+          "question": "Skickas PDF:en upp för metadataanalys?",
+          "answer": "Nej. Hela granskningen sker 100 procent lokalt i webbläsarens minne."
+        }
+      ],
+      "conclusion": [
+        "En snabb lokal granskning upptäcker dold metadata, blandade format och osökbara skanningar före publicering. Öppna [PDF-dokumentanalys](/pdf-document-analysis).",
+        "Gör denna snabba tekniska granskning till ett fast sista steg före tryck, webbpublicering eller inlämning till myndigheter. På några sekunder ser du saknade typsnitt, blandade sidformat, gamla författarnamn i metadata och aktiva säkerhetsbegränsningar. Om du sparar analysrapporten slipper mottagarna oväntade visningsfel och teamet får en tydlig kvalitetskontroll dokumenterad för varje godkänd PDF-version.",
+        "Jämför gärna analysrapporten både före och efter att du komprimerar eller slår ihop PDF-filer. Då ser du direkt att sidantalet stämmer, att alla nödvändiga typsnitt fortfarande är inbäddade och att filstorleken minskat utan att skärpa eller läsbarhet gått förlorad. Ett sådant enkelt kontrollsteg minskar onödiga returfrågor i teamet.",
+        "Därmed sparar du både tid och manuellt felsökningsarbete inför varje publicering eller tryckleverans."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "ca",
+      "slug": "analisi-documents-pdf-metadades-fonts",
+      "title": "Anàlisi de documents PDF: Revisa metadades, fonts, mides i seguretat",
+      "shortTitle": "Anàlisi de PDF",
+      "category": "Guies d’IA i OCR",
+      "tags": [
+        "Anàlisi PDF",
+        "Metadades PDF",
+        "Fonts incrustades",
+        "Auditoria PDF"
+      ],
+      "seoTitle": "Anàlisi PDF gratis — Metadades, fonts i mides",
+      "seoDescription": "Audita qualsevol PDF localment al navegador: metadades, fonts, dimensions de pàgina, formularis, imatges, paraules i export JSON o Markdown.",
+      "keywords": [
+        "eina analisi pdf",
+        "visor metadades pdf online",
+        "comprovar fonts incrustades pdf",
+        "comptador paraules i mida pdf"
+      ],
+      "featuredImageAlt": "Panell tècnic d’auditoria PDF que inspecciona metadades, fonts, dimensions, paraules i seguretat",
+      "visualGuideAlt": "Guia d’auditoria tècnica PDF amb metadades, fonts, pàgines mixtes A4/Carta i paraules",
+      "visualGuideCaption": "Inspecciona metadades, fonts, pàgines A4/Carta mixtes, formularis i paraules en local amb export JSON/MD.",
+      "excerpt": "Vols confirmar mides abans d’imprimir, metadades ocultes o fonts i paraules? Executa una auditoria PDF local completa.",
+      "intro": [
+        "Més enllà del text visible, cada PDF desa metadades (Author, Creator), llista de fonts, mides exactes (A4 vs Carta), formularis i seguretat.",
+        "Abans de publicar una nota, tesi o dossier censurat, [Anàlisi de documents PDF](/pdf-document-analysis) fa un control local exportable en JSON o Markdown sense pujar fitxers."
+      ],
+      "sections": [
+        {
+          "heading": "Què inspecciona Anàlisi de documents PDF",
+          "paragraphs": [
+            "Deixa caure un PDF llegible per revisar propietats tècniques i mètriques de contingut juntes:"
+          ],
+          "bullets": [
+            "Metadades: Title, Author, Subject, Keywords, Creator, Producer i dates.",
+            "Llista de fonts: confirma les famílies utilitzades abans d’imprimir o convertir.",
+            "Dimensions i pàgines: detecta barreges A4/Carta després de combinar fitxers.",
+            "Formularis, imatges i paraules: detecta AcroForm, imatges, paraules, lectura i termes clau."
+          ],
+          "subsections": [
+            {
+              "heading": "Trobar metadades ocultes després de censurar",
+              "paragraphs": [
+                "Fins i tot després de [Censurar informació sensible](/redact-pdf), camps antics com Title o Author poden guardar noms interns. Revisar-ho evita sorpreses."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per auditar un PDF abans d’imprimir",
+          "paragraphs": [
+            "Comprova la integritat tècnica sense instal·lar Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Anàlisi de documents PDF](/pdf-document-analysis) i carrega el PDF localment.",
+            "Pas 2: Revisa metadades, dimensions, fonts, formularis/imatges i seguretat.",
+            "Pas 3: Verifica paraules i temps de lectura (zero paraules indica escaneig sense OCR).",
+            "Pas 4: Exporta l’informe complet en JSON o Markdown per a arxiu o QA."
+          ]
+        },
+        {
+          "heading": "Senyals d’alerta i eines relacionades",
+          "paragraphs": [
+            "Zero paraules amb molt pes confirma un escaneig: passa per [OCR PDF](/ocr-pdf) abans de [Xateja amb PDF](/chat-with-pdf). Imatges pesants es redueixen amb [Comprimir PDF](/compress-pdf), camps AcroForm s’obren a [Omplir formularis PDF](/fill-pdf-forms) i després de [Combinar PDF](/merge-pdf) verifica mides uniformes."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mostra el nombre de paraules i temps de lectura?",
+          "answer": "Sí. Calcula paraules llegibles, temps estimat i termes freqüents, o zero en escaneigs."
+        },
+        {
+          "question": "Permet comprovar fonts i mides mixtes?",
+          "answer": "Sí. Revisa la llista de fonts i mides per pàgina (A4, Carta o personalitzades)."
+        },
+        {
+          "question": "El fitxer es puja per llegir metadades?",
+          "answer": "No. Tot l’anàlisi corre 100 % en local dins la memòria del navegador."
+        }
+      ],
+      "conclusion": [
+        "Una auditoria local ràpida detecta metadades oblidades, mides mixtes i escaneigs sense text abans de publicar. Obre [Anàlisi de documents PDF](/pdf-document-analysis).",
+        "Fes aquesta revisió tècnica abans d'enviar a impremta o publicar el PDF per detectar fonts no incrustades, mides de pàgina mixtes i metadades antigues.",
+        "Comparar l'informe abans i després de comprimir o unir fitxers PDF confirma de seguida que totes les pàgines, fonts i metadades importants continuen intactes. Aquesta comprovació evita incidències de visualització i assegura una qualitat constant en cada document enviat."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "bg",
+      "slug": "analiz-na-pdf-dokument-metadanni-shriftove",
+      "title": "Анализ на PDF документи: проверка на метаданни, шрифтове, размери и сигурност",
+      "shortTitle": "Анализ на PDF",
+      "category": "Ръководства за ИИ и OCR",
+      "tags": [
+        "Анализ PDF",
+        "PDF метаданни",
+        "Вградени шрифтове",
+        "PDF одит"
+      ],
+      "seoTitle": "Анализ на PDF безплатно — метаданни, шрифтове, размери",
+      "seoDescription": "Проверявайте всеки PDF локално в браузъра: метаданни, шрифтове, размери на страници, формуляри, изображения, думи и експорт в JSON или Markdown.",
+      "keywords": [
+        "инструмент анализ pdf",
+        "преглед метаданни pdf",
+        "проверка шрифтове в pdf",
+        "брой думи и размер pdf"
+      ],
+      "featuredImageAlt": "Технически панел за PDF одит: метаданни, шрифтове, размери, брой думи и сигурност",
+      "visualGuideAlt": "Ръководство за технически PDF одит с метаданни, шрифтове, смесени A4/Letter и думи",
+      "visualGuideCaption": "Проверете метаданни, шрифтове, смесени A4/Letter, формуляри и думи локално с JSON/MD експорт.",
+      "excerpt": "Трябва да потвърдите размери преди печат, скрити метаданни или шрифтове и думи? Пуснете локален PDF одит.",
+      "intro": [
+        "Отвъд видимия текст всеки PDF съдържа метаданни (Author, Creator), списък шрифтове, точни размери (A4/Letter), формуляри и настройки за сигурност.",
+        "Преди публикуване на дипломна работа или цензуриран файл [Анализ на PDF документи](/pdf-document-analysis) прави локална проверка с JSON/Markdown отчет без качване."
+      ],
+      "sections": [
+        {
+          "heading": "Какво проверява Анализ на PDF документи",
+          "paragraphs": [
+            "Пуснете четим PDF, за да видите технически свойства и текстови показатели заедно:"
+          ],
+          "bullets": [
+            "Метаданни: Title, Author, Subject, Keywords, Creator, Producer и дати.",
+            "Списък шрифтове: потвърдете фамилиите преди печат или конвертиране.",
+            "Размери и страници: хваща смесени A4/Letter листове след обединяване.",
+            "Формуляри, снимки и думи: открива AcroForm, изображения, брой думи и ключови термини."
+          ],
+          "subsections": [
+            {
+              "heading": "Скрити метаданни след цензуриране",
+              "paragraphs": [
+                "Дори след [Цензуриране на чувствителна информация](/redact-pdf) старите полета Title или Author могат да пазят имена. Бързата проверка предотвратява гафове."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпки за одит на PDF преди печат или споделяне",
+          "paragraphs": [
+            "Проверете техническата цялост без Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Анализ на PDF документи](/pdf-document-analysis) и заредете локално.",
+            "Стъпка 2: Прегледайте метаданни, размери, шрифтове, формуляри и сигурност.",
+            "Стъпка 3: Вижте броя думи (нула думи сочи скан без OCR).",
+            "Стъпка 4: Свалете отчета в JSON или Markdown за архив."
+          ]
+        },
+        {
+          "heading": "Предупредителни сигнали и следващи стъпки",
+          "paragraphs": [
+            "Нула думи при голям файл означава скан — минете през [OCR PDF](/ocr-pdf) преди [Чат с PDF](/chat-with-pdf). Тежки снимки намалете с [Компресирай PDF](/compress-pdf), AcroForm отворете в [Попълване на PDF формуляри](/fill-pdf-forms), а след [Обедини PDF](/merge-pdf) потвърдете еднакви размери."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Показва ли брой думи и време за четене?",
+          "answer": "Да. Изчислява думи, време и чести термини или показва нула при сканове."
+        },
+        {
+          "question": "Мога ли да проверя шрифтове и смесени размери?",
+          "answer": "Да. Вижте шрифтовете и точните размери по страници (A4, Letter и др.)."
+        },
+        {
+          "question": "Качва ли се файлът за метаданни?",
+          "answer": "Не. Анализът върви 100 % локално в паметта на браузъра."
+        }
+      ],
+      "conclusion": [
+        "Бързият локален одит лови скрити метаданни, смесени размери и сканове без текст преди изпращане. Отворете [Анализ на PDF документи](/pdf-document-analysis).",
+        "Превърнете тази бърза техническа проверка в постоянна последна стъпка преди печат, качване в официален портал или публикуване в уебсайт. За секунди ще откриете невградени шрифтове, смесени размери на страниците, стари данни за автора в метаданните и активни ограничения за сигурност. Запазеният доклад предпазва получателите от проблеми при отваряне и осигурява ясна следа за всяка одобрена версия.",
+        "Сравнявайте отчета преди и след компресиране или обединяване на PDF файлове. Така незабавно ще потвърдите, че броят страници е запазен, ключовите шрифтове остават вградени, а размерът на файла е намалял без видима загуба на качество и четливост. Включването на тази проверка в работния процес спестява излишни корекции между колегите."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "el",
+      "slug": "analysi-egrafou-pdf-metadedomena-grammatoseires",
+      "title": "Ανάλυση εγγράφου PDF: Έλεγχος μεταδεδομένων, γραμματοσειρών & μεγεθών",
+      "shortTitle": "Ανάλυση PDF",
+      "category": "Οδηγοί AI και OCR",
+      "tags": [
+        "Ανάλυση PDF",
+        "Μεταδεδομένα PDF",
+        "Γραμματοσειρές",
+        "Έλεγχος PDF"
+      ],
+      "seoTitle": "Ανάλυση PDF δωρεάν — Μεταδεδομένα, γραμματοσειρές",
+      "seoDescription": "Ελέγξτε κάθε PDF τοπικά στον browser: μεταδεδομένα, γραμματοσειρές, διαστάσεις σελίδων, φόρμες, εικόνες, λέξεις και εξαγωγή JSON ή Markdown.",
+      "keywords": [
+        "εργαλείο ανάλυσης pdf",
+        "προβολή μεταδεδομένων pdf",
+        "έλεγχος γραμματοσειρών pdf",
+        "μέτρηση λέξεων pdf"
+      ],
+      "featuredImageAlt": "Τεχνικός πίνακας ελέγχου PDF για μεταδεδομένα, γραμματοσειρές, διαστάσεις, λέξεις και ασφάλεια",
+      "visualGuideAlt": "Οδηγός τεχνικού ελέγχου PDF για μεταδεδομένα, γραμματοσειρές, μικτά A4/Letter και λέξεις",
+      "visualGuideCaption": "Ελέγξτε μεταδεδομένα, γραμματοσειρές, A4/Letter, φόρμες και λέξεις τοπικά με εξαγωγή JSON/MD.",
+      "excerpt": "Θέλετε έλεγχο διαστάσεων πριν την εκτύπωση, κρυφά μεταδεδομένα ή γραμματοσειρές και λέξεις; Κάντε τοπικό έλεγχο PDF.",
+      "intro": [
+        "Πίσω από το ορατό κείμενο κάθε PDF περιέχει μεταδεδομένα (Author, Creator), γραμματοσειρές, ακριβείς διαστάσεις (A4/Letter), φόρμες και σημαίες ασφάλειας.",
+        "Πριν δημοσιεύσετε μια εργασία ή αποκαλυπτικό έγγραφο, η [Ανάλυση εγγράφου PDF](/pdf-document-analysis) δίνει τοπική αναφορά JSON ή Markdown χωρίς μεταφόρτωση."
+      ],
+      "sections": [
+        {
+          "heading": "Τι ελέγχει η Ανάλυση εγγράφου PDF",
+          "paragraphs": [
+            "Ρίξτε ένα αναγνώσιμο PDF για να δείτε τεχνικά χαρακτηριστικά και στατιστικές κειμένου μαζί:"
+          ],
+          "bullets": [
+            "Μεταδεδομένα: Title, Author, Subject, Keywords, Creator, Producer και ημερομηνίες.",
+            "Κατάλογος γραμματοσειρών: δείτε τις οικογένειες πριν από εκτύπωση ή μετατροπή.",
+            "Διαστάσεις & σελίδες: εντοπίζει μίξη A4/Letter μετά από συγχώνευση.",
+            "Φόρμες, εικόνες & λέξεις: ανιχνεύει AcroForm, εικόνες, λέξεις, χρόνο ανάγνωσης και όρους."
+          ],
+          "subsections": [
+            {
+              "heading": "Εντοπισμός κρυφών μεταδεδομένων μετά από απόκρυψη",
+              "paragraphs": [
+                "Ακόμα και μετά την [Απόκρυψη ευαίσθητων πληροφοριών](/redact-pdf) τα πεδία Title ή Author μπορεί να κρατούν ονόματα. Ένας γρήγορος έλεγχος αποφεύγει εκπλήξεις."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα ελέγχου PDF πριν την εκτύπωση",
+          "paragraphs": [
+            "Επιβεβαιώστε την τεχνική αρτιότητα χωρίς Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε την [Ανάλυση εγγράφου PDF](/pdf-document-analysis) και φορτώστε το PDF τοπικά.",
+            "Βήμα 2: Δείτε μεταδεδομένα, μεγέθη, γραμματοσειρές, φόρμες και ασφάλεια.",
+            "Βήμα 3: Ελέγξτε τις λέξεις (μηδέν λέξεις σημαίνει σάρωμα χωρίς OCR).",
+            "Βήμα 4: Εξάγετε την αναφορά σε JSON ή Markdown για αρχείο."
+          ]
+        },
+        {
+          "heading": "Προειδοποιητικά σήματα και επόμενα εργαλεία",
+          "paragraphs": [
+            "Μηδέν λέξεις σε βαρύ αρχείο σημαίνει σάρωμα — περάστε από [OCR PDF](/ocr-pdf) πριν τη [Συνομιλία με PDF](/chat-with-pdf). Βαριές εικόνες μικραίνουν με [Συμπίεση PDF](/compress-pdf), AcroForm ανοίγουν στη [Συμπλήρωση φορμών PDF](/fill-pdf-forms) και μετά τη [Συγχώνευση PDF](/merge-pdf) ελέγχετε ομοιομορφία διαστάσεων."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Δείχνει λέξεις και χρόνο ανάγνωσης;",
+          "answer": "Ναι. Υπολογίζει αναγνώσιμες λέξεις, χρόνο και κύριους όρους ή μηδέν σε σαρώματα."
+        },
+        {
+          "question": "Ελέγχει γραμματοσειρές και μικτά μεγέθη;",
+          "answer": "Ναι. Δείτε λίστα γραμματοσειρών και διαστάσεις ανά σελίδα (A4, Letter κ.ά.)."
+        },
+        {
+          "question": "Ανεβαίνει το αρχείο για τα μεταδεδομένα;",
+          "answer": "Όχι. Η ανάλυση τρέχει 100 % τοπικά στη μνήμη του browser."
+        }
+      ],
+      "conclusion": [
+        "Ένας γρήγορος τοπικός έλεγχος εντοπίζει κρυφά μεταδεδομένα, μικτά μεγέθη και σαρώματα χωρίς κείμενο. Ανοίξτε την [Ανάλυση εγγράφου PDF](/pdf-document-analysis).",
+        "Εντάξτε αυτόν τον σύντομο τεχνικό έλεγχο ως σταθερό τελευταίο βήμα πριν από εκτύπωση, δημοσίευση σε ιστότοπο ή υποβολή σε επίσημη πλατφόρμα. Μέσα σε δευτερόλεπτα εντοπίζετε γραμματοσειρές που δεν έχουν ενσωματωθεί, ανάμεικτα μεγέθη σελίδας, παλιά στοιχεία συντάκτη στα μεταδεδομένα και ενεργούς περιορισμούς ασφάλειας. Η αποθήκευση της αναφοράς αποτρέπει προβλήματα εμφάνισης στους παραλήπτες.",
+        "Αξίζει επίσης να συγκρίνετε την αναφορά ανάλυσης πριν και μετά από συμπίεση ή συγχώνευση PDF. Έτσι επιβεβαιώνετε άμεσα ότι ο αριθμός σελίδων παρέμεινε σωστός, οι απαραίτητες γραμματοσειρές παραμένουν ενσωματωμένες και το μέγεθος αρχείου μειώθηκε χωρίς απώλεια ευκρίνειας. Μια τόσο απλή συνήθεια περιορίζει δραστικά τις διορθώσεις πριν την τελική αποστολή.",
+        "Έτσι εξοικονομείτε πολύτιμο χρόνο ελέγχου πριν από κάθε νέα δημοσίευση ή αποστολή αρχείου."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "uk",
+      "slug": "analiz-dokumenta-pdf-metadani-shryfty",
+      "title": "Аналіз документа PDF: перевірка метаданих, шрифтів, розмірів і захисту",
+      "shortTitle": "Аналіз PDF",
+      "category": "Посібники з ШІ та OCR",
+      "tags": [
+        "Аналіз PDF",
+        "Метадані PDF",
+        "Шрифти PDF",
+        "Аудит PDF"
+      ],
+      "seoTitle": "Аналіз PDF безкоштовно — метадані, шрифти і розміри",
+      "seoDescription": "Перевіряйте будь-який PDF локально в браузері: метадані, шрифти, розміри сторінок, форми, зображення, кількість слів і експорт JSON або Markdown.",
+      "keywords": [
+        "інструмент аналізу pdf",
+        "перегляд метаданих pdf",
+        "перевірити шрифти pdf",
+        "кількість слів і розмір pdf"
+      ],
+      "featuredImageAlt": "Технічна панель аудиту PDF для перевірки метаданих, шрифтів, розмірів, слів і захисту",
+      "visualGuideAlt": "Посібник технічного аудиту PDF із метаданими, шрифтами, змішаними A4/Letter і словами",
+      "visualGuideCaption": "Перевіряйте метадані, шрифти, суміш A4/Letter, форми й слова локально з експортом JSON або Markdown.",
+      "excerpt": "Треба перевірити розміри перед друком, приховані метадані чи шрифти й кількість слів? Запустіть локальний аудит PDF.",
+      "intro": [
+        "Крім видимого тексту, кожен PDF зберігає метадані (Author, Creator), список шрифтів, точні розміри (A4/Letter), форми та налаштування безпеки.",
+        "Перед публікацією звіту, диплома чи цензурованого файлу [Аналіз документів PDF](/pdf-document-analysis) надає локальний звіт у JSON або Markdown без вивантаження."
+      ],
+      "sections": [
+        {
+          "heading": "Що перевіряє Аналіз документів PDF",
+          "paragraphs": [
+            "Перетягніть читабельний PDF, аби побачити технічні властивості й статистику тексту поруч:"
+          ],
+          "bullets": [
+            "Метадані: Title, Author, Subject, Keywords, Creator, Producer і дати.",
+            "Перелік шрифтів: перевіряйте гарнітури перед друком чи конвертацією.",
+            "Розміри й кількість сторінок: виявляє суміш A4/Letter після об’єднання.",
+            "Форми, зображення й слова: знаходить AcroForm, картинки, слова, час читання й ключові терміни."
+          ],
+          "subsections": [
+            {
+              "heading": "Приховані метадані після цензури",
+              "paragraphs": [
+                "Навіть після [Цензурування конфіденційної інформації](/redact-pdf) поля Title чи Author можуть зберігати назви компаній або проєктів. Перевірка запобігає витокам."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Кроки аудиту PDF перед друком або публікацією",
+          "paragraphs": [
+            "Перевіряйте технічну цілісність без Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Аналіз документів PDF](/pdf-document-analysis) і завантажте файл локально.",
+            "Крок 2: Огляньте панелі метаданих, розмірів, шрифтів, форм і безпеки.",
+            "Крок 3: Звірте кількість слів (нуль слів вказує на скан без OCR).",
+            "Крок 4: Експортуйте звіт у JSON або Markdown для архіву."
+          ]
+        },
+        {
+          "heading": "Попереджувальні сигнали й подальші кроки",
+          "paragraphs": [
+            "Нуль слів у важкому файлі означає скан — запустіть [OCR PDF](/ocr-pdf) перед [Чат з PDF](/chat-with-pdf). Великі фото стисне [Стиснути PDF](/compress-pdf), AcroForm відкриється у [Заповнення форм PDF](/fill-pdf-forms), а після [Об’єднати PDF](/merge-pdf) звірте однакові розміри сторінок."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи показує кількість слів і час читання?",
+          "answer": "Так. Рахує слова, час і часті терміни або видає нуль для скану."
+        },
+        {
+          "question": "Чи можна перевірити шрифти й різні розміри?",
+          "answer": "Так. Перегляньте шрифти та розміри кожної сторінки (A4, Letter тощо)."
+        },
+        {
+          "question": "Чи завантажується PDF для метаданих?",
+          "answer": "Ні. Увесь аналіз працює 100 % локально в пам’яті браузера."
+        }
+      ],
+      "conclusion": [
+        "Швидкий локальний аудит виявляє приховані метадані, змішані розміри та скани без тексту ще до надсилання. Відкрийте [Аналіз документів PDF](/pdf-document-analysis).",
+        "Зробіть цю швидку технічну перевірку постійним фінальним кроком перед передачею макета до друкарні, публікацією на сайті чи поданням документів онлайн. За лічені секунди ви побачите невбудовані шрифти, змішані формати сторінок, старі дані автора у метаданих і чинні обмеження безпеки. Збережений звіт аналізу запобігає збоям відображення у отримувачів і фіксує перевірений стан кожної версії.",
+        "Корисно порівнювати звіт аналізу до й після стиснення чи об’єднання PDF-файлів. За мить ви підтвердите, що кількість сторінок не змінилася, потрібні шрифти лишилися вбудованими, а розмір документа справді зменшився без помітної втрати чіткості тексту й ілюстрацій. Такий короткий контроль усуває повторні правки в команді перед кожною публікацією.",
+        "Завдяки цьому ви економите чимало часу на перевірках і гарантовано передаєте колегам та друкарням охайний, передбачуваний і повністю готовий до роботи PDF-документ."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "ms",
+      "slug": "analisis-dokumen-pdf-metadata-fon",
+      "title": "Analisis Dokumen PDF: Semak Metadata, Fon, Saiz Halaman & Keselamatan",
+      "shortTitle": "Analisis Dokumen PDF",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "Analisis PDF",
+        "Metadata PDF",
+        "Fon terbenam",
+        "Audit PDF"
+      ],
+      "seoTitle": "Analisis PDF Percuma — Metadata, Fon & Saiz",
+      "seoDescription": "Audit mana-mana PDF secara tempatan dalam pelayar: semak metadata, fon, saiz halaman, borang, imej, bilangan perkataan dan eksport JSON atau Markdown.",
+      "keywords": [
+        "alat analisis pdf",
+        "lihat metadata pdf online",
+        "semak fon terbenam pdf",
+        "kira perkataan dan saiz pdf"
+      ],
+      "featuredImageAlt": "Papan audit teknikal PDF yang menyemak metadata, fon, saiz halaman, perkataan dan keselamatan",
+      "visualGuideAlt": "Panduan audit teknikal PDF merangkumi metadata, fon, halaman campuran A4/Letter dan perkataan",
+      "visualGuideCaption": "Periksa metadata, fon, campuran A4/Letter, borang dan perkataan secara tempatan dengan eksport JSON/MD.",
+      "excerpt": "Perlu sahkan saiz sebelum cetak, nama pengarang tersembunyi atau senarai fon dan perkataan? Jalankan audit PDF tempatan.",
+      "intro": [
+        "Di sebalik teks kelihatan, setiap PDF menyimpan metadata (Author, Creator), senarai fon, saiz tepat (A4 vs Letter), borang dan bendera keselamatan.",
+        "Sebelum menerbitkan laporan, tesis atau fail redaksi, [Analisis Dokumen PDF](/pdf-document-analysis) memberi semakan tempatan dieksport sebagai JSON atau Markdown tanpa muat naik."
+      ],
+      "sections": [
+        {
+          "heading": "Perkara yang Disemak Analisis Dokumen PDF",
+          "paragraphs": [
+            "Lepaskan fail PDF boleh baca bagi melihat ciri teknikal dan statistik kandungan serentak:"
+          ],
+          "bullets": [
+            "Metadata: Title, Author, Subject, Keywords, Creator, Producer dan tarikh.",
+            "Senarai fon: pastikan jenis huruf sebelum cetakan atau penukaran.",
+            "Saiz & bilangan halaman: kesan campuran A4/Letter selepas gabungan.",
+            "Borang, imej & perkataan: kenal pasti AcroForm, imej, kiraan kata, masa baca dan istilah utama."
+          ],
+          "subsections": [
+            {
+              "heading": "Mengesan Metadata Tersembunyi Selepas Redaksi",
+              "paragraphs": [
+                "Walaupun selepas [Redaksi Maklumat Sensitif](/redact-pdf), medan lama seperti Title atau Author boleh menyimpan nama syarikat atau projek. Semakan pantas mengelakkan kejutan."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Mengaudit PDF Sebelum Cetak atau Siar",
+          "paragraphs": [
+            "Sahkan kualiti teknikal tanpa memasang Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Analisis Dokumen PDF](/pdf-document-analysis) dan muatkan PDF tempatan.",
+            "Langkah 2: Semak panel metadata, saiz, fon, borang/imej dan keselamatan.",
+            "Langkah 3: Periksa bilangan perkataan (sifar kata menandakan imbasan tanpa OCR).",
+            "Langkah 4: Eksport laporan penuh sebagai JSON atau Markdown untuk arkib QA."
+          ]
+        },
+        {
+          "heading": "Tanda Amaran dan Alat Seterusnya",
+          "paragraphs": [
+            "Sifar kata dalam fail besar menandakan imbasan — jalankan [OCR PDF](/ocr-pdf) sebelum [Sembang dengan PDF](/chat-with-pdf). Imej berat dikecilkan melalui [Mampat PDF](/compress-pdf), AcroForm dibuka di [Isi Borang PDF](/fill-pdf-forms) dan pastikan saiz seragam selepas [Gabung PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah ia memaparkan jumlah perkataan dan masa baca?",
+          "answer": "Ya. Mengira perkataan boleh baca, masa anggaran dan istilah utama, atau sifar bagi imbasan."
+        },
+        {
+          "question": "Bolehkah menyemak fon dan saiz bercampur?",
+          "answer": "Ya. Lihat senarai fon dan ukuran tepat setiap halaman bagi A4, Letter atau tersuai."
+        },
+        {
+          "question": "Adakah fail dimuat naik untuk membaca metadata?",
+          "answer": "Tidak. Analisis berjalan 100 peratus tempatan dalam memori pelayar anda."
+        }
+      ],
+      "conclusion": [
+        "Audit tempatan pantas menangkap metadata tersembunyi, saiz bercampur dan imbasan tanpa teks sebelum dihantar. Buka [Analisis Dokumen PDF](/pdf-document-analysis).",
+        "Jadikan semakan teknikal ringkas ini sebagai langkah akhir sebelum menghantar PDF ke pencetak, memuat naik ke portal rasmi atau menerbitkannya di laman web. Dalam beberapa saat anda dapat mengesan fon yang tidak dibenamkan, saiz halaman bercampur, metadata penulis lama serta sekatan keselamatan aktif. Menyimpan laporan analisis mengelakkan masalah paparan pada peranti penerima dan merekodkan kualiti setiap versi.",
+        "Membandingkan laporan analisis sebelum dan selepas pemampatan atau penggabungan fail PDF turut memudahkan pengesahan pantas bahawa bilangan halaman kekal tepat, fon penting masih dibenamkan dan saiz fail berkurang tanpa menjejaskan kejelasan paparan dokumen."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "cs",
+      "slug": "analyza-dokumentu-pdf-metadata-pisma",
+      "title": "Analýza dokumentu PDF: Kontrola metadat, písem, velikostí a zabezpečení",
+      "shortTitle": "Analýza PDF",
+      "category": "Průvodce AI a OCR",
+      "tags": [
+        "Analýza PDF",
+        "Metadata PDF",
+        "Vložená písma",
+        "Audit PDF"
+      ],
+      "seoTitle": "Analýza PDF zdarma — Metadata, písma a rozměry",
+      "seoDescription": "Zkontrolujte libovolné PDF lokálně v prohlížeči: metadata, písma, rozměry stránek, formuláře, obrázky, počet slov a export JSON nebo Markdown.",
+      "keywords": [
+        "nástroj analýza pdf",
+        "prohlížeč metadat pdf",
+        "kontrola písem v pdf",
+        "počet slov a velikost pdf"
+      ],
+      "featuredImageAlt": "Technický panel auditu PDF kontrolující metadata, písma, rozměry stránek, slova a zabezpečení",
+      "visualGuideAlt": "Technický průvodce auditem PDF pro metadata, písma, smíšené A4/Letter a počet slov",
+      "visualGuideCaption": "Prověřte metadata, písma, směs A4/Letter, formuláře i slova lokálně s exportem JSON nebo Markdown.",
+      "excerpt": "Potřebujete ověřit formáty před tiskem, skryté jméno autora nebo písma a slova? Spusťte lokální audit PDF.",
+      "intro": [
+        "Za viditelným textem každé PDF skrývá metadata (Author, Creator), seznam písem, přesné rozměry (A4 vs Letter), formuláře a příznaky zabezpečení.",
+        "Před vydáním zprávy, práce nebo začerněného souboru poskytne [Analýza dokumentu PDF](/pdf-document-analysis) lokální kontrolu s exportem JSON či Markdown bez nahrávání."
+      ],
+      "sections": [
+        {
+          "heading": "Co Analýza dokumentu PDF kontroluje",
+          "paragraphs": [
+            "Vložte čitelné PDF a porovnejte technické vlastnosti se statistikou obsahu:"
+          ],
+          "bullets": [
+            "Metadata: Title, Author, Subject, Keywords, Creator, Producer a data.",
+            "Seznam písem: ověřte použité rodiny před tiskem nebo převodem.",
+            "Rozměry & počet stránek: zachytí smíšené A4/Letter po sloučení.",
+            "Formuláře, obrázky & slova: najde AcroForm, obrázky, počet slov, čas čtení a časté pojmy."
+          ],
+          "subsections": [
+            {
+              "heading": "Skrytá metadata po začernění",
+              "paragraphs": [
+                "I po [Začernění citlivých údajů](/redact-pdf) mohou pole Title či Author držet názvy firem nebo projektů. Rychlá kontrola předejde úniku."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak auditovat PDF před tiskem nebo publikací",
+          "paragraphs": [
+            "Ověřte technickou správnost bez instalace Adobe Acrobat Pro:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Analýza dokumentu PDF](/pdf-document-analysis) a načtěte PDF lokálně.",
+            "Krok 2: Prohlédněte panely metadat, rozměrů, písem, formulářů a zabezpečení.",
+            "Krok 3: Zkontrolujte počet slov (nula slov značí sken bez OCR).",
+            "Krok 4: Stáhněte úplnou zprávu jako JSON nebo Markdown pro archiv."
+          ]
+        },
+        {
+          "heading": "Varovné signály a navazující nástroje",
+          "paragraphs": [
+            "Nula slov u velkého souboru znamená sken — spusťte [OCR PDF](/ocr-pdf) před [Chat s PDF](/chat-with-pdf). Velké fotky zmenší [Komprimovat PDF](/compress-pdf), AcroForm otevřete v [Vyplnit formuláře PDF](/fill-pdf-forms) a po [Sloučit PDF](/merge-pdf) zkontrolujte jednotný formát."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Zobrazuje počet slov a dobu čtení?",
+          "answer": "Ano. Počítá čitelná slova, dobu i časté pojmy, případně nulu u skenů."
+        },
+        {
+          "question": "Lze ověřit písma a smíšené velikosti?",
+          "answer": "Ano. Uvidíte seznam písem i rozměry každé stránky (A4, Letter či vlastní)."
+        },
+        {
+          "question": "Odesílá se soubor kvůli metadatům?",
+          "answer": "Ne. Celá analýza probíhá 100 % lokálně v paměti prohlížeče."
+        }
+      ],
+      "conclusion": [
+        "Krátký lokální audit odhalí skrytá metadata, smíšené rozměry i skeny bez textu dříve než soubor odešlete. Otevřete [Analýza dokumentu PDF](/pdf-document-analysis).",
+        "Zařaďte tuto rychlou technickou kontrolu jako pevný závěrečný krok před tiskem, zveřejněním na webu nebo odesláním na úřad. Během několika sekund odhalíte nevložená písma, smíšené formáty stránek, staré údaje o autorovi v metadatech i aktivní omezení zabezpečení. Uložená zpráva chrání příjemce před chybami zobrazení a vytváří přehledný záznam o každé schválené verzi souboru PDF.",
+        "Vyplatí se porovnat zprávu z analýzy před kompresí nebo slučováním PDF i bezprostředně po nich. Během chvíle tak ověříte, že počet stránek zůstal zachován, potřebná písma jsou stále vložená a velikost souboru skutečně klesla bez ztráty čitelnosti textu i obrázků. Toto jednoduché ověření výrazně omezuje dodatečné opravy v týmu.",
+        "Díky tomu ušetříte čas při kontrole a odešlete vždy spolehlivě připravený soubor PDF."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-43",
+      "sourceSlug": "pdf-document-analysis-metadata-fonts-guide",
+      "locale": "ur",
+      "slug": "pdf-document-analysis-metadata-fonts-urdu",
+      "title": "PDF ڈاکومنٹ اینالیسس: میٹا ڈیٹا، فونٹس، سائز اور سیکیورٹی چیک کریں",
+      "shortTitle": "PDF اینالیسس گائیڈ",
+      "category": "AI اور OCR گائیڈز",
+      "tags": [
+        "PDF تجزیہ",
+        "PDF میٹا ڈیٹا",
+        "ایمبیڈڈ فونٹس",
+        "PDF آڈٹ"
+      ],
+      "seoTitle": "مفت PDF اینالیسس — میٹا ڈیٹا، فونٹس اور سائز",
+      "seoDescription": "براؤزر میں کسی بھی PDF کا لوکل آڈٹ کریں: میٹا ڈیٹا، فونٹس، صفحے کا سائز، فارم، تصاویر، الفاظ کی تعداد اور JSON یا Markdown رپورٹ۔",
+      "keywords": [
+        "pdf metadata kaise dekhen",
+        "pdf document analysis urdu",
+        "check pdf fonts free",
+        "pdf word count page size"
+      ],
+      "featuredImageAlt": "PDF کے میٹا ڈیٹا، فونٹس، صفحے کے سائز، الفاظ اور سیکیورٹی کا تکنیکی آڈٹ پینل",
+      "visualGuideAlt": "میٹا ڈیٹا، فونٹس، ملے جلے A4/Letter سائز اور الفاظ کا تکنیکی PDF آڈٹ خاکہ",
+      "visualGuideCaption": "بغیر اپ لوڈ لوکل براؤزر میں میٹا ڈیٹا، فونٹس، A4/Letter، فارم اور الفاظ دیکھ کر JSON یا MD نکالیں۔",
+      "excerpt": "پرنٹ سے پہلے صفحے کا سائز، شیئر کرنے سے پہلے چھپا Author نام یا فونٹس و الفاظ چیک کرنے ہیں؟ لوکل PDF آڈٹ چلائیں۔",
+      "intro": [
+        "نظر آنے والی تحریر کے پیچھے ہر PDF میں میٹا ڈیٹا، فونٹس، صفحے کی پیمائش (A4 یا Letter)، فارمز اور سیکیورٹی تفصیلات موجود ہوتی ہیں۔ (PDF metadata aur fonts check karne ka tarika.)",
+        "[PDF Document Analysis](/pdf-document-analysis) لوکل طور پر مکمل آڈٹ کر کے JSON یا Markdown رپورٹ دیتا ہے اور فائل اپ لوڈ نہیں ہوتی۔"
+      ],
+      "sections": [
+        {
+          "heading": "PDF Document Analysis کیا کیا چیک کرتا ہے؟",
+          "paragraphs": [
+            "کوئی بھی PDF فائل ڈال کر تکنیکی معلومات اور تحریری اعداد ساتھ دیکھیں:"
+          ],
+          "bullets": [
+            "میٹا ڈیٹا: Title، Author، Subject، Creator، Producer اور تاریخیں۔",
+            "فونٹس کی فہرست: پرنٹ یا کنورٹ سے پہلے استعمال شدہ فونٹس جانیں۔",
+            "صفحہ سائز اور تعداد: مرج فائل میں ملے جلے A4/Letter صفحات پکڑیں۔",
+            "فارم، تصاویر اور الفاظ: AcroForm، تصاویر، کل الفاظ اور پڑھنے کا وقت۔"
+          ],
+          "subsections": [
+            {
+              "heading": "ریڈکشن کے بعد چھپا میٹا ڈیٹا دیکھیں",
+              "paragraphs": [
+                "[Redact Sensitive Information](/redact-pdf) کے بعد بھی Title یا Author میں کمپنی کا نام باقی رہ سکتا ہے۔ پہلے چیک کر لینا محفوظ ہے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "پرنٹ یا شیئرنگ سے پہلے PDF آڈٹ کے مراحل",
+          "paragraphs": [
+            "Adobe Acrobat Pro کے بغیر تکنیکی جانچ مکمل کریں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [PDF Document Analysis](/pdf-document-analysis) کھولیں اور لوکل PDF ڈالیں۔",
+            "مرحلہ 2: میٹا ڈیٹا، سائز، فونٹس، فارمز اور سیکیورٹی پینل دیکھیں۔",
+            "مرحلہ 3: الفاظ کی تعداد چیک کریں (صفر لفظ مطلب OCR کے بغیر اسکین)۔",
+            "مرحلہ 4: پوری رپورٹ JSON یا Markdown میں ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "اہم اشارے اور اگلے مددگار ٹولز",
+          "paragraphs": [
+            "بھاری فائل میں صفر الفاظ کا مطلب اسکین ہے — [Chat With PDF](/chat-with-pdf) سے پہلے [OCR PDF](/ocr-pdf) چلائیں۔ زیادہ تصاویر پر [Compress PDF](/compress-pdf)، فارم پر [Fill PDF Forms](/fill-pdf-forms) اور [Merge PDF](/merge-pdf) کے بعد ایک جیسا سائز چیک کریں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا یہ الفاظ کی تعداد اور پڑھنے کا وقت دکھاتا ہے؟",
+          "answer": "جی ہاں، الفاظ، وقت اور اہم اصطلاحات بتاتا ہے — اور اسکین پر صفر۔"
+        },
+        {
+          "question": "کیا فونٹس اور ملے جلے سائز دیکھے جا سکتے ہیں؟",
+          "answer": "جی ہاں، فونٹ لسٹ اور ہر صفحے کی درست A4/Letter پیمائش دکھتی ہے۔"
+        },
+        {
+          "question": "کیا میٹا ڈیٹا پڑھنے کے لیے فائل اپ لوڈ ہوتی ہے؟",
+          "answer": "نہیں، مکمل تجزیہ 100 فیصد لوکل براؤزر میں ہوتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "مختصر لوکل آڈٹ بھیجنے سے پہلے چھپے میٹا ڈیٹا، ملے جلے سائز اور اسکین صفحات پکڑ لیتا ہے۔ ابھی [PDF Document Analysis](/pdf-document-analysis) کھولیں۔",
+        "پرنٹنگ کے لیے بھیجنے، ویب سائٹ پر اپ لوڈ کرنے یا سرکاری پورٹل پر جمع کرانے سے پہلے اس تیز تکنیکی جانچ کو اپنا مستقل آخری مرحلہ بنائیں۔ چند سیکنڈ میں آپ غیر شامل شدہ فونٹس، مختلف سائز کے صفحات، میٹا ڈیٹا میں رہ جانے والی پرانی تفصیلات اور فعال سیکیورٹی پابندیوں کی نشاندہی کر لیتے ہیں اور ہر منظور شدہ ورژن کا واضح ریکارڈ محفوظ رہتا ہے۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}

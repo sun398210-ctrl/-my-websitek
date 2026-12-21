@@ -1,0 +1,2242 @@
+{
+  "sourceId": "art-32",
+  "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "es",
+      "slug": "poner-marca-de-agua-pdf-texto-logo",
+      "title": "Añadir marca de agua a un PDF: Estampa BORRADOR, CONFIDENCIAL o tu logo",
+      "shortTitle": "Añadir marcas de agua PDF",
+      "category": "Guías de edición",
+      "tags": [
+        "Marca de agua PDF",
+        "Sello confidencial",
+        "Logo en PDF",
+        "Edición privada"
+      ],
+      "seoTitle": "Añadir marca de agua a PDF gratis — Texto y logotipo",
+      "seoDescription": "Estampa marcas de agua diagonales, centradas o en mosaico con texto CONFIDENCIAL o tu logo PNG transparente controlando opacidad y color en el navegador.",
+      "keywords": [
+        "añadir marca de agua pdf gratis",
+        "poner marca de agua en pdf",
+        "estampar confidencial pdf",
+        "marca de agua logo pdf"
+      ],
+      "featuredImageAlt": "Aplicación de marcas de agua semitransparentes diagonales de texto y logo en páginas PDF",
+      "visualGuideAlt": "Guía visual sobre opacidad del 12 al 25 por ciento, diseño diagonal o mosaico y seguridad de marcas de agua PDF",
+      "visualGuideCaption": "Aplica sellos discretos de BORRADOR, CONFIDENCIAL o logotipos PNG transparentes en local sin subir documentos.",
+      "excerpt": "Protege propuestas preliminares y muestras de portafolio con marcas de agua de texto o logotipo ajustando opacidad, ángulo y mosaico en tu navegador.",
+      "intro": [
+        "Enviar un presupuesto sin cerrar, un borrador interno o muestras de diseño sin identificar suele provocar confusiones: alguien comparte la versión preliminar como definitiva o reutiliza tus bocetos sin autorización.",
+        "Con [Añadir marcas de agua](/add-watermark) estampas etiquetas claras como BORRADOR o CONFIDENCIAL, o bien un logotipo PNG transparente, directamente en memoria del navegador y sin subir propuestas confidenciales."
+      ],
+      "sections": [
+        {
+          "heading": "Marcas de agua de texto frente a logotipo PNG",
+          "paragraphs": [
+            "El estilo ideal depende de si buscas indicar el estado operativo de un documento o señalar la autoría de una marca."
+          ],
+          "bullets": [
+            "Texto vectorial: ideal para etiquetas de estado como BORRADOR, CONFIDENCIAL, COPIA INTERNA o MUESTRA con nitidez a cualquier zoom.",
+            "Logotipo en imagen: perfecto para agencias, fotógrafos o estudios que añaden un emblema PNG transparente.",
+            "Diagonal centrado: mantiene limpios los informes y contratos con mucho texto.",
+            "Patrón en mosaico: dificulta recortar la atribución en portafolios y pruebas visuales."
+          ],
+          "subsections": [
+            {
+              "heading": "Advertencia honesta de seguridad: no es un candado",
+              "paragraphs": [
+                "Una marca de agua disuade copias casuales pero no bloquea el archivo. Para impedir la apertura no autorizada usa [Proteger PDF](/protect-pdf), y para borrar datos secretos definitivamente usa [Censurar PDF](/redact-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pasos para estampar una marca de agua en cada página",
+          "paragraphs": [
+            "Personaliza todos los parámetros visuales antes de descargar tu archivo:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Añadir marcas de agua](/add-watermark) y carga tu documento PDF local.",
+            "Paso 2: Escribe tu etiqueta de texto o sube un logotipo PNG con fondo transparente.",
+            "Paso 3: Ajusta la opacidad entre el 12 % y el 25 %, el ángulo diagonal de 45°, el color y el modo único o mosaico.",
+            "Paso 4: Aplica el sello, verifica la legibilidad y descarga sin marcas de plataforma."
+          ]
+        },
+        {
+          "heading": "Legibilidad, contraste de impresión y páginas mixtas",
+          "paragraphs": [
+            "Las marcas oscuras dificultan leer tablas y cláusulas pequeñas. Un gris pizarra o azul suave al 12–25 % destaca sin cansar la vista. Revisa páginas mixtas verticales y horizontales tras descargar e imprime una prueba en blanco y negro. Guarda siempre una copia maestra limpia; para un logo de esquina usa [Añadir imágenes a PDF](/add-images-to-pdf) y firma versiones finales con [Firmar PDF](/sign-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Qué opacidad mantiene el texto legible?",
+          "answer": "Entre el 12 % y el 25 % el sello se distingue al instante sin tapar párrafos ni cifras."
+        },
+        {
+          "question": "¿Puedo usar un logotipo PNG transparente?",
+          "answer": "Sí. La herramienta admite texto personalizado y logotipos PNG o JPG con transparencia limpia."
+        },
+        {
+          "question": "¿Una marca de agua impide copiar o editar el PDF?",
+          "answer": "No por sí sola. Añade cifrado con Proteger PDF y borra datos sensibles con Censurar PDF."
+        }
+      ],
+      "conclusion": [
+        "Las marcas sutiles separan borradores de copias finales y protegen muestras creativas sin entorpecer la lectura. Prueba [Añadir marcas de agua](/add-watermark) ahora en local."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "fr",
+      "slug": "ajouter-filigrane-pdf-texte-logo",
+      "title": "Ajouter un filigrane sur un PDF : Texte BROUILLON, CONFIDENTIEL ou logo",
+      "shortTitle": "Ajouter un filigrane PDF",
+      "category": "Guides d’édition",
+      "tags": [
+        "Filigrane PDF",
+        "Tampon confidentiel",
+        "Logo PDF",
+        "Édition locale"
+      ],
+      "seoTitle": "Ajouter un filigrane PDF gratuit — Texte et logo",
+      "seoDescription": "Appliquez un filigrane diagonal, centré ou en mosaïque avec texte CONFIDENTIEL ou logo PNG transparent en réglant opacité et couleur dans le navigateur.",
+      "keywords": [
+        "ajouter filigrane pdf gratuit",
+        "mettre filigrane sur pdf",
+        "tampon brouillon pdf",
+        "filigrane logo pdf"
+      ],
+      "featuredImageAlt": "Application de filigranes semi-transparents en diagonale de texte et de logo sur des pages PDF",
+      "visualGuideAlt": "Guide visuel d’opacité de 12 à 25 %, disposition diagonale ou mosaïque et limites de sécurité des filigranes",
+      "visualGuideCaption": "Apposez des mentions BROUILLON, CONFIDENTIEL ou un logo PNG transparent localement sans téléversement.",
+      "excerpt": "Identifiez vos devis provisoires et maquettes clients grâce à des filigranes texte ou logo réglables directement dans votre navigateur.",
+      "intro": [
+        "Diffuser une proposition non finalisée ou des maquettes sans marquage visuel expose à des confusions : un client valide une ancienne version ou réutilise un échantillon sans accord.",
+        "Avec [Ajouter des filigranes](/add-watermark), vous apposez une mention BROUILLON ou CONFIDENTIEL ou un logo PNG transparent dans la mémoire vive du navigateur, sans envoyer vos dossiers sur un serveur."
+      ],
+      "sections": [
+        {
+          "heading": "Filigrane texte ou filigrane logo PNG",
+          "paragraphs": [
+            "Choisissez le format adapté selon que vous signalez un statut de validation ou l’identité de votre marque."
+          ],
+          "bullets": [
+            "Texte vectoriel : parfait pour BROUILLON, CONFIDENTIEL, SPÉCIMEN ou COPIE INTERNE avec une netteté constante.",
+            "Logo transparent : idéal pour les agences, architectes et créateurs apposant une signature visuelle.",
+            "Diagonal centré : préserve la clarté des rapports et contrats riches en texte.",
+            "Mosaïque répétée : complique le recadrage des portfolios et épreuves visuelles."
+          ],
+          "subsections": [
+            {
+              "heading": "Rappel de sécurité : un filigrane n’est pas un verrou",
+              "paragraphs": [
+                "Un filigrane dissuade les usages non autorisés sans bloquer la lecture. Chiffrez l’accès avec [Protéger PDF](/protect-pdf) et supprimez définitivement les données secrètes via [Caviarder PDF](/redact-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour appliquer un filigrane sur chaque page",
+          "paragraphs": [
+            "Réglez précisément l’apparence avant d’exporter le PDF :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Ajouter des filigranes](/add-watermark) et chargez votre fichier PDF local.",
+            "Étape 2 : Saisissez votre mention textuelle ou importez un logo PNG au fond transparent.",
+            "Étape 3 : Ajustez l’opacité (12 à 25 %), l’angle diagonal à 45°, la couleur et le placement unique ou mosaïque.",
+            "Étape 4 : Appliquez le marquage, vérifiez le contraste et téléchargez sans filigrane publicitaire."
+          ]
+        },
+        {
+          "heading": "Lisibilité, contraste d’impression et orientations mixtes",
+          "paragraphs": [
+            "Un tampon trop sombre masque les chiffres financiers et fatigue la lecture des clauses juridiques. Un gris ardoise discret ou un bleu sourd entre 12 et 25 % reste immédiatement repérable sans gêner les paragraphes. Si le document alterne pages verticales et graphiques horizontaux, contrôlez le cadrage après export pour éviter de couper un texte trop long dans la marge. Pensez à imprimer une page test en niveaux de gris : en dessous de 8 %, un filigrane disparaît souvent sur une imprimante laser économe. Conservez toujours une version vierge originale avant d’appliquer un marquage permanent ; pour un logo discret dans un seul coin utilisez [Ajouter des images au PDF](/add-images-to-pdf), puis signez la version finale avec [Signer PDF](/sign-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quelle opacité choisir pour garder un texte lisible ?",
+          "answer": "Entre 12 et 25 %, le filigrane se remarque tout de suite tout en préservant le confort de lecture."
+        },
+        {
+          "question": "Puis-je insérer le logo PNG de mon entreprise ?",
+          "answer": "Oui. Les mentions texte et les logos PNG ou JPG transparents sont pris en charge."
+        },
+        {
+          "question": "Le filigrane empêche-t-il de copier le contenu ?",
+          "answer": "Non. Complétez avec Protéger PDF pour le chiffrement et Caviarder PDF pour la suppression irréversible."
+        }
+      ],
+      "conclusion": [
+        "Des filigranes discrets évitent les confusions de version et protègent vos épreuves sans nuire à la lecture. Essayez [Ajouter des filigranes](/add-watermark) localement."
+      ],
+      "readTime": "5 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "de",
+      "slug": "wasserzeichen-in-pdf-einfuegen-text-logo",
+      "title": "Wasserzeichen in PDF einfügen: ENTWURF, VERTRAULICH oder eigenes Logo",
+      "shortTitle": "Wasserzeichen in PDF",
+      "category": "Bearbeitungs-Ratgeber",
+      "tags": [
+        "PDF Wasserzeichen",
+        "Vertraulich Stempel",
+        "Logo Wasserzeichen",
+        "Lokal"
+      ],
+      "seoTitle": "Wasserzeichen in PDF gratis — Text & Logo einfügen",
+      "seoDescription": "Setze diagonale, zentrierte oder gekachelte VERTRAULICH-, ENTWURF- oder transparente PNG-Logo-Wasserzeichen mit Deckkraft und Farbe lokal im Browser.",
+      "keywords": [
+        "wasserzeichen in pdf einfügen kostenlos",
+        "pdf mit wasserzeichen versehen",
+        "entwurf stempel pdf",
+        "logo wasserzeichen pdf"
+      ],
+      "featuredImageAlt": "Halbtransparente diagonale Text- und Firmenlogo-Wasserzeichen auf PDF-Seiten",
+      "visualGuideAlt": "Visueller Leitfaden zu 12–25 % Deckkraft, diagonalem oder gekacheltem Layout und Sicherheitsgrenzen",
+      "visualGuideCaption": "Stemple dezente ENTWURF-, VERTRAULICH- oder transparente PNG-Logos lokal ohne Datei-Upload.",
+      "excerpt": "Kennzeichne Entwürfe, interne Angebote oder Portfolio-Proben mit anpassbaren Text- oder Logo-Wasserzeichen direkt im Browser.",
+      "intro": [
+        "Wenn unfertige Angebote, interne Richtlinien oder Designmuster ohne klare Kennzeichnung verschickt werden, entstehen schnell Missverständnisse: Eine alte Fassung gilt als final oder Entwürfe werden ohne Freigabe weitergegeben.",
+        "Mit [Wasserzeichen hinzufügen](/add-watermark) prägst du Textmarken wie ENTWURF oder VERTRAULICH sowie transparente PNG-Logos direkt im Arbeitsspeicher deines Browsers ein, ohne sensible Dokumente hochzuladen."
+      ],
+      "sections": [
+        {
+          "heading": "Text-Wasserzeichen versus Bild- und Logo-Wasserzeichen",
+          "paragraphs": [
+            "Die richtige Variante hängt davon ab, ob du den Bearbeitungsstatus sichtbar machen oder deine Markenherkunft kennzeichnen willst."
+          ],
+          "bullets": [
+            "Vektortext: ideal für ENTWURF, VERTRAULICH, MUSTER oder INTERN — bleibt in jeder Zoomstufe gestochen scharf.",
+            "Logo-Bild: optimal für Agenturen, Architekten und Trainer mit transparentem PNG-Emblem.",
+            "Einzeln diagonal: hält textreiche Verträge und Berichte ruhig und übersichtlich.",
+            "Gekacheltes Raster: erschwert das Herausschneiden der Kennzeichnung auf visuellen Proben."
+          ],
+          "subsections": [
+            {
+              "heading": "Ehrlicher Sicherheitshinweis: kein Ersatz für Verschlüsselung",
+              "paragraphs": [
+                "Ein Wasserzeichen schreckt ab, verhindert aber keinen unbefugten Zugriff. Nutze [PDF schützen](/protect-pdf) für Passwörter und [PDF schwärzen](/redact-pdf) zum endgültigen Entfernen sensibler Daten."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: Wasserzeichen auf jede PDF-Seite stempeln",
+          "paragraphs": [
+            "Passe Deckkraft, Winkel und Platzierung vor dem Export genau an:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [Wasserzeichen hinzufügen](/add-watermark) und lade dein PDF lokal.",
+            "Schritt 2: Gib Text wie VERTRAULICH ein oder wähle ein transparentes PNG-Logo.",
+            "Schritt 3: Stelle 12 bis 25 Prozent Deckkraft, 45°-Neigung, Farbe sowie Einzel- oder Kachelmodus ein.",
+            "Schritt 4: Wende das Wasserzeichen an, prüfe die Lesbarkeit und lade ohne Fremdlogo herunter."
+          ]
+        },
+        {
+          "heading": "Lesbarkeit, Druckkontrast und gemischte Seitenformate prüfen",
+          "paragraphs": [
+            "Zu dunkle Stempel erschweren das Lesen von Finanztabellen und kleingedruckten Vertragsklauseln erheblich. Ein zurückhaltendes Schiefergrau oder gedämpftes Blau zwischen 12 und 25 Prozent Deckkraft signalisiert den Status sofort, ohne Absätze zu überlagern. Wechselt dein PDF zwischen Hochformat-Text und Querformat-Diagrammen, kontrolliere den Export umgehend, damit lange Begriffe nicht am Rand abgeschnitten werden. Bei Ausdrucken auf älteren Schwarz-Weiß-Laserdruckern empfiehlt sich ein kurzer Testdruck, da extrem blasse Werte unter 8 Prozent leicht verschwinden. Bewahre grundsätzlich eine unmarkierte Originaldatei separat auf; für ein Logo in nur einer Ecke eignet sich [Bilder in PDF einfügen](/add-images-to-pdf), während finale Verträge danach mit [PDF unterschreiben](/sign-pdf) abgeschlossen werden."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welche Deckkraft erhält die beste Lesbarkeit?",
+          "answer": "Zwischen 12 und 25 Prozent ist die Markierung eindeutig sichtbar, während der Fließtext angenehm lesbar bleibt."
+        },
+        {
+          "question": "Kann ich ein transparentes PNG-Firmenlogo verwenden?",
+          "answer": "Ja. Sowohl freier Text als auch transparente PNG- und JPG-Logos werden unterstützt."
+        },
+        {
+          "question": "Verhindert ein Wasserzeichen das Kopieren von Text?",
+          "answer": "Nein. Für echten Zugriffsschutz brauchst du PDF schützen und für Datenlöschung PDF schwärzen."
+        }
+      ],
+      "conclusion": [
+        "Dezente Wasserzeichen trennen Entwürfe sauber von freigegebenen Originalen und schützen Proben ohne Leseverlust. Nutze [Wasserzeichen hinzufügen](/add-watermark) direkt lokal."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "it",
+      "slug": "aggiungere-filigrana-pdf-testo-logo",
+      "title": "Aggiungere filigrana a un PDF: Timbra BOZZA, RISERVATO o il tuo logo",
+      "shortTitle": "Aggiungi filigrana PDF",
+      "category": "Guide di modifica",
+      "tags": [
+        "Filigrana PDF",
+        "Timbro riservato",
+        "Logo PDF",
+        "Privacy locale"
+      ],
+      "seoTitle": "Aggiungere filigrana PDF gratis — Testo e logo",
+      "seoDescription": "Applica filigrane diagonali, centrate o a griglia con testo RISERVATO o logo PNG trasparente regolando opacità, angolo e colore nel browser.",
+      "keywords": [
+        "aggiungere filigrana pdf gratis",
+        "mettere watermark su pdf",
+        "timbro bozza pdf",
+        "filigrana logo pdf"
+      ],
+      "featuredImageAlt": "Applicazione di filigrane diagonali semitrasparenti di testo e logo aziendale su pagine PDF",
+      "visualGuideAlt": "Guida visiva su opacità dal 12 al 25 percento, layout diagonale o a mosaico e limiti di sicurezza",
+      "visualGuideCaption": "Imprimi timbri discreti BOZZA, RISERVATO o loghi PNG trasparenti localmente senza inviare file.",
+      "excerpt": "Segnala bozze contrattuali, offerte o campioni creativi con filigrane di testo o logo regolando opacità e rotazione nel browser.",
+      "intro": [
+        "Condividere un preventivo provvisorio o un portfolio di prova senza marcatura visiva genera equivoci: una bozza viene scambiata per versione definitiva o ridistribuita senza consenso.",
+        "Con [Aggiungi filigrane](/add-watermark) applichi etichette come BOZZA o RISERVATO oppure un logo PNG trasparente nella memoria del browser, senza caricare proposte private online."
+      ],
+      "sections": [
+        {
+          "heading": "Filigrana di testo o filigrana con logo PNG",
+          "paragraphs": [
+            "Scegli la modalità più adatta in base alla necessità di chiarire lo stato del file oppure firmare l’origine del marchio."
+          ],
+          "bullets": [
+            "Testo vettoriale: perfetto per BOZZA, RISERVATO, COPIA INTERNA o CAMPIONE sempre nitidi.",
+            "Logo immagine: ideale per studi, agenzie e fotografi che inseriscono un PNG trasparente.",
+            "Diagonale centrata: mantiene puliti contratti e relazioni testuali.",
+            "Griglia a mosaico: rende difficile ritagliare il marchio da prove grafiche e portfolio."
+          ],
+          "subsections": [
+            {
+              "heading": "Nota onesta di sicurezza: non è un lucchetto",
+              "paragraphs": [
+                "La filigrana dissuade usi impropri ma non impedisce l’apertura del file. Usa [Proteggi PDF](/protect-pdf) per la crittografia e [Oscura PDF](/redact-pdf) per eliminare dati sensibili."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come inserire una filigrana in tutte le pagine PDF",
+          "paragraphs": [
+            "Regola opacità, colore e posizione prima di scaricare il documento:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Aggiungi filigrane](/add-watermark) e carica il tuo file PDF locale.",
+            "Passo 2: Scrivi l’etichetta desiderata oppure carica un logo PNG trasparente.",
+            "Passo 3: Imposta opacità 12–25 %, angolo diagonale 45°, colore e disposizione singola o a mosaico.",
+            "Passo 4: Applica il timbro, controlla il contrasto e scarica senza loghi esterni."
+          ]
+        },
+        {
+          "heading": "Leggibilità, contrasto di stampa e pagine miste",
+          "paragraphs": [
+            "Una filigrana troppo scura copre i numeri nelle tabelle contabili e stanca chi legge clausole legali. Un grigio ardesia o un blu tenue tra il 12 % e il 25 % evidenzia lo stato del file senza compromettere la lettura dei paragrafi. Nei documenti che mescolano testo verticale e grafici orizzontali verifica sempre il risultato dopo il download affinché stringhe lunghe non vengano tagliate sui bordi. Conviene inoltre fare una stampa di prova in scala di grigi perché opacità sotto l’8 % tendono a scomparire su stampanti laser con poco toner. Tieni sempre al sicuro una copia originale pulita; per un solo logo d’angolo usa [Aggiungi immagini al PDF](/add-images-to-pdf) e firma la versione approvata su [Firma PDF](/sign-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quale opacità garantisce la migliore leggibilità?",
+          "answer": "Tra il 12 % e il 25 % il timbro è ben visibile mentre il testo sottostante resta comodo da leggere."
+        },
+        {
+          "question": "Posso usare un logo PNG trasparente?",
+          "answer": "Sì. Sono supportate sia etichette di testo sia immagini PNG o JPG trasparenti."
+        },
+        {
+          "question": "La filigrana impedisce di copiare il PDF?",
+          "answer": "No. Abbinala a Proteggi PDF per bloccare l’accesso e a Oscura PDF per rimuovere segreti."
+        }
+      ],
+      "conclusion": [
+        "Filigrane discrete distinguono chiaramente bozze e copie definitive proteggendo il tuo lavoro. Prova [Aggiungi filigrane](/add-watermark) direttamente in locale."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "pt",
+      "slug": "adicionar-marca-dagua-pdf-texto-logo",
+      "title": "Adicionar marca d’água em PDF: Carimbe RASCUNHO, CONFIDENCIAL ou logo",
+      "shortTitle": "Marca d’água em PDF",
+      "category": "Guias de edição",
+      "tags": [
+        "Marca d’água PDF",
+        "Carimbo confidencial",
+        "Logo no PDF",
+        "Privacidade"
+      ],
+      "seoTitle": "Adicionar marca d’água em PDF grátis — Texto e logo",
+      "seoDescription": "Aplique marcas d’água diagonais, centralizadas ou em grade com texto CONFIDENCIAL ou logo PNG transparente ajustando opacidade e cor no navegador.",
+      "keywords": [
+        "adicionar marca dagua pdf gratis",
+        "colocar marca dagua em pdf",
+        "carimbo rascunho pdf",
+        "marca dagua logo pdf"
+      ],
+      "featuredImageAlt": "Aplicação de marcas d’água diagonais semitransparentes de texto e logotipo em páginas PDF",
+      "visualGuideAlt": "Guia visual de opacidade entre 12 e 25 por cento, layout diagonal ou mosaico e limites de segurança",
+      "visualGuideCaption": "Aplique selos RASCUNHO, CONFIDENCIAL ou logos PNG transparentes localmente sem enviar arquivos.",
+      "excerpt": "Identifique propostas preliminares e amostras de portfólio com marcas d’água de texto ou logotipo controlando opacidade e ângulo no navegador.",
+      "intro": [
+        "Enviar um orçamento em revisão, política interna ou prova de design sem marcação visual abre margem para enganos: alguém trata o rascunho como final ou repassa amostras sem crédito.",
+        "Com [Adicionar marcas d’água](/add-watermark), você carimba RASCUNHO, CONFIDENCIAL ou um logo PNG transparente diretamente na memória local do navegador, sem uploads para terceiros."
+      ],
+      "sections": [
+        {
+          "heading": "Marca d’água de texto versus logotipo PNG",
+          "paragraphs": [
+            "A escolha depende se você quer sinalizar o estágio do documento ou destacar a autoria da sua marca."
+          ],
+          "bullets": [
+            "Texto vetorial: ideal para RASCUNHO, CONFIDENCIAL, AMOSTRA ou CÓPIA INTERNA com nitidez total.",
+            "Logo em imagem: ótimo para agências, arquitetos e criadores que aplicam um PNG transparente.",
+            "Diagonal centralizada: mantém relatórios e contratos longos limpos e organizados.",
+            "Grade repetida: dificulta recortar a autoria em portfólios e catálogos visuais."
+          ],
+          "subsections": [
+            {
+              "heading": "Aviso transparente de segurança: não substitui senha",
+              "paragraphs": [
+                "A marca d’água é apenas dissuasiva. Para restringir abertura use [Proteger PDF](/protect-pdf) e para apagar dados secretos definitivamente use [Ocultar/Redigir PDF](/redact-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: Aplicar marca d’água em todas as páginas",
+          "paragraphs": [
+            "Ajuste opacidade, rotação e estilo antes de exportar o arquivo:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Adicionar marcas d’água](/add-watermark) e carregue o PDF localmente.",
+            "Passo 2: Digite o texto desejado ou selecione um logo PNG transparente.",
+            "Passo 3: Defina opacidade entre 12 % e 25 %, ângulo diagonal de 45°, cor e modo único ou mosaico.",
+            "Passo 4: Aplique o selo, verifique o contraste e baixe sem carimbos da plataforma."
+          ]
+        },
+        {
+          "heading": "Legibilidade, contraste na impressão e páginas mistas",
+          "paragraphs": [
+            "Carimbos escuros demais atrapalham a leitura de planilhas financeiras e cláusulas jurídicas. Um cinza suave ou azul discreto entre 12 % e 25 % deixa o aviso evidente sem prejudicar os parágrafos. Se o PDF mistura páginas verticais com gráficos horizontais, confira o resultado baixado para garantir que textos extensos não sejam cortados nas bordas. Vale fazer um teste de impressão em preto e branco, pois opacidades abaixo de 8 % costumam sumir em impressoras laser econômicas. Guarde sempre uma cópia matriz limpa; para posicionar um logo apenas em um canto use [Adicionar imagens ao PDF](/add-images-to-pdf) e assine versões aprovadas com [Assinar PDF](/sign-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Qual opacidade mantém o texto confortável para leitura?",
+          "answer": "Entre 12 % e 25 % o selo aparece claramente sem encobrir números nem parágrafos."
+        },
+        {
+          "question": "Posso usar um logo PNG transparente?",
+          "answer": "Sim. A ferramenta aceita texto livre e logotipos PNG ou JPG transparentes."
+        },
+        {
+          "question": "Marca d’água impede cópia ou edição?",
+          "answer": "Não sozinha. Proteja o acesso com Proteger PDF e remova dados sensíveis com Redigir PDF."
+        }
+      ],
+      "conclusion": [
+        "Marcas discretas separam rascunhos de versões finais e protegem suas amostras visuais. Abra [Adicionar marcas d’água](/add-watermark) agora."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "nl",
+      "slug": "watermerk-toevoegen-aan-pdf-tekst-logo",
+      "title": "Watermerk toevoegen aan PDF: Stempel CONCEPT, VERTROUWELIJK of logo",
+      "shortTitle": "Watermerk toevoegen PDF",
+      "category": "Bewerkingsgidsen",
+      "tags": [
+        "PDF watermerk",
+        "Vertrouwelijk stempel",
+        "Logo watermerk",
+        "Lokaal"
+      ],
+      "seoTitle": "Watermerk toevoegen aan PDF gratis — Tekst en logo",
+      "seoDescription": "Plaats diagonale, gecentreerde of herhaalde VERTROUWELIJK-, CONCEPT- of transparante PNG-logowatermerken met dekking en kleur in je browser.",
+      "keywords": [
+        "watermerk toevoegen aan pdf gratis",
+        "pdf van watermerk voorzien",
+        "concept stempel pdf",
+        "logo watermerk pdf"
+      ],
+      "featuredImageAlt": "Halftransparante diagonale tekst- en bedrijfslogowatermerken op PDF-pagina’s",
+      "visualGuideAlt": "Visuele gids met 12–25 procent dekking, diagonaal of rasterpatroon en beveiligingsgrenzen",
+      "visualGuideCaption": "Stempel subtiele CONCEPT-, VERTROUWELIJK- of PNG-logowatermerken lokaal zonder upload.",
+      "excerpt": "Bescherm voorlopige offertes en portfolio-proeven met instelbare tekst- of logowatermerken rechtstreeks in je browser.",
+      "intro": [
+        "Wanneer een voorlopige offerte, intern beleid of ontwerpschets zonder duidelijke markering wordt verstuurd, ontstaat snel verwarring: een eerdere versie wordt als definitief gebruikt of proeven circuleren zonder bronvermelding.",
+        "Met [Watermerken toevoegen](/add-watermark) stempel je labels zoals CONCEPT of VERTROUWELIJK of een transparant PNG-logo rechtstreeks in het browsergeheugen, zonder gevoelige bestanden online te uploaden."
+      ],
+      "sections": [
+        {
+          "heading": "Tekstwatermerk versus transparant PNG-logo",
+          "paragraphs": [
+            "De beste keuze hangt af van of je een documentstatus wilt tonen of eigendom en merkherkenning wilt aangeven."
+          ],
+          "bullets": [
+            "Vectortekst: perfect voor CONCEPT, VERTROUWELIJK, VOORBEELD of INTERN en scherp op elk zoomniveau.",
+            "Logobeeld: handig voor bureaus, architecten en fotografen met een transparant PNG-embleem.",
+            "Diagonaal gecentreerd: houdt tekstzware contracten en rapporten rustig en overzichtelijk.",
+            "Herhaald raster: maakt het wegknippen van naamsvermelding op proeven aanzienlijk lastiger."
+          ],
+          "subsections": [
+            {
+              "heading": "Eerlijke beveiligingsnoot: geen echt slot",
+              "paragraphs": [
+                "Een watermerk schrikt af maar blokkeert geen toegang. Gebruik [PDF beveiligen](/protect-pdf) voor wachtwoorden en [PDF redigeren](/redact-pdf) om geheime tekst permanent te vernietigen."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: Watermerk op elke PDF-pagina plaatsen",
+          "paragraphs": [
+            "Stem dekking, hoek en kleur nauwkeurig af vóór de export:"
+          ],
+          "bullets": [
+            "Stap 1: Open [Watermerken toevoegen](/add-watermark) en laad je PDF lokaal.",
+            "Stap 2: Voer tekst in zoals VERTROUWELIJK of upload een transparant PNG-logo.",
+            "Stap 3: Kies 12–25 % dekking, diagonale hoek van 45°, kleur en enkel of herhaald raster.",
+            "Stap 4: Pas het watermerk toe, controleer leesbaarheid en download zonder platformstempel."
+          ]
+        },
+        {
+          "heading": "Leesbaarheid, printcontrast en gemengde paginarichtingen",
+          "paragraphs": [
+            "Zware donkere stempels verstoren financiële tabellen en maken kleine juridische regels vermoeiend om te lezen. Een neutrale lei-grijze tint of zacht blauw tussen 12 en 25 procent valt direct op terwijl alinea’s scherp leesbaar blijven. Mixt jouw PDF staande pagina’s met liggende grafieken, controleer de download dan meteen zodat lange teksten niet over de rand vallen. Maak bij kantoorprinters even een zwart-wit proefafdruk, omdat waarden onder 8 procent soms volledig wegvallen op printers met weinig toner. Bewaar altijd een ongemarkeerde hoofdversie apart; voor een logo in één hoek kies je [Afbeeldingen toevoegen aan PDF](/add-images-to-pdf), en finale stukken onderteken je daarna via [PDF ondertekenen](/sign-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welke dekking houdt tekst goed leesbaar?",
+          "answer": "Tussen 12 en 25 procent is het watermerk direct herkenbaar zonder cijfers of alinea’s te verbergen."
+        },
+        {
+          "question": "Kan ik een transparant PNG-bedrijfslogo gebruiken?",
+          "answer": "Ja. Zowel aangepaste tekst als transparante PNG- en JPG-logo’s worden ondersteund."
+        },
+        {
+          "question": "Voorkomt een watermerk kopiëren of bewerken?",
+          "answer": "Niet alleen. Combineer met PDF beveiligen en PDF redigeren voor echte bescherming."
+        }
+      ],
+      "conclusion": [
+        "Subtiele watermerken scheiden concepten netjes van eindversies en beschermen proeven zonder leesverlies. Probeer [Watermerken toevoegen](/add-watermark) lokaal."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "ru",
+      "slug": "dobavit-vodyanoj-znak-pdf-tekst-logo",
+      "title": "Добавить водяной знак в PDF: штамп ЧЕРНОВИК, КОНФИДЕНЦИАЛЬНО или логотип",
+      "shortTitle": "Водяной знак в PDF",
+      "category": "Руководства по редактированию",
+      "tags": [
+        "Водяной знак PDF",
+        "Штамп конфиденциально",
+        "Логотип в PDF",
+        "Локально"
+      ],
+      "seoTitle": "Добавить водяной знак в PDF бесплатно — текст и лого",
+      "seoDescription": "Ставьте диагональные, центральные или сетчатые водяные знаки КОНФИДЕНЦИАЛЬНО, ЧЕРНОВИК или PNG-логотип с настройкой прозрачности и цвета прямо в браузере.",
+      "keywords": [
+        "добавить водяной знак в pdf бесплатно",
+        "поставить штамп черновик pdf",
+        "водяной знак логотип pdf",
+        "конфиденциально на pdf"
+      ],
+      "featuredImageAlt": "Наложение полупрозрачных диагональных текстовых и логотипных водяных знаков на страницы PDF",
+      "visualGuideAlt": "Наглядная схема прозрачности 12–25 %, диагонального или сетчатого размещения и ограничений безопасности",
+      "visualGuideCaption": "Добавляйте аккуратные штампы ЧЕРНОВИК, КОНФИДЕНЦИАЛЬНО или прозрачный PNG-логотип локально без загрузки.",
+      "excerpt": "Помечайте черновики договоров и макеты портфолио текстовыми или графическими водяными знаками с гибкой настройкой прямо в браузере.",
+      "intro": [
+        "Отправка несогласованного коммерческого предложения, внутреннего черновика или макета без визуальной пометки часто приводит к путанице: раннюю версию принимают за итоговую или распространяют образцы без согласия.",
+        "Инструмент [Добавить водяные знаки](/add-watermark) накладывает надписи ЧЕРНОВИК и КОНФИДЕНЦИАЛЬНО либо прозрачный PNG-логотип прямо в памяти браузера, не отправляя важные документы на чужие серверы."
+      ],
+      "sections": [
+        {
+          "heading": "Текстовый водяной знак или логотип PNG",
+          "paragraphs": [
+            "Выбор зависит от вашей задачи: обозначить статус документа либо закрепить визуальное авторство бренда."
+          ],
+          "bullets": [
+            "Векторный текст: подходит для пометок ЧЕРНОВИК, КОНФИДЕНЦИАЛЬНО, ОБРАЗЕЦ и остаётся чётким при любом масштабе.",
+            "Логотип PNG: оптимален для агентств, архитекторов и фотографов с прозрачной эмблемой.",
+            "Диагонально по центру: не перегружает текстовые договоры и отчёты.",
+            "Сетка из повторов: мешает вырезать авторство на макетах и визуальных пробах."
+          ],
+          "subsections": [
+            {
+              "heading": "Честное предупреждение: это не защита паролем",
+              "paragraphs": [
+                "Водяной знак служит визуальным сдерживанием, но не закрывает доступ. Для шифрования используйте [Защитить PDF](/protect-pdf), а для безвозвратного удаления данных — [Скрыть/редактировать PDF](/redact-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Как нанести водяной знак на все страницы PDF",
+          "paragraphs": [
+            "Настройте прозрачность, наклон и стиль перед сохранением:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Добавить водяные знаки](/add-watermark) и загрузите локальный PDF.",
+            "Шаг 2: Введите нужный текст либо выберите прозрачный PNG-логотип.",
+            "Шаг 3: Установите прозрачность 12–25 %, угол 45°, цвет и одиночный или сетчатый режим.",
+            "Шаг 4: Примените штамп, оцените читаемость и скачайте файл без чужих логотипов."
+          ]
+        },
+        {
+          "heading": "Читаемость, контраст при печати и смешанная ориентация",
+          "paragraphs": [
+            "Слишком тёмные штампы перекрывают финансовые таблицы и мешают чтению мелкого юридического шрифта. Мягкий серо-синий или сланцевый оттенок с прозрачностью от 12 до 25 процентов хорошо заметен сразу и не утомляет глаза. Если документ чередует книжные страницы с альбомными графиками, обязательно просмотрите готовый файл, чтобы длинные надписи не обрезались у краёв. Перед массовой печатью на офисном принтере распечатайте одну пробную страницу: пометки ниже 8 процентов нередко исчезают при слабом тонере. Всегда храните чистый оригинал отдельно; чтобы поставить логотип только в угол, откройте [Добавить изображения в PDF](/add-images-to-pdf), а финальный договор заверьте в [Подписать PDF](/sign-pdf).",
+            "Всегда проверяйте итоговый PDF на экране смартфона и компьютера в масштабе 100 процентов перед рассылкой клиентам, чтобы убедиться, что пометки хорошо видны и не мешают чтению мелких сносок."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Какая прозрачность лучше для чтения?",
+          "answer": "Диапазон 12–25 % делает штамп хорошо заметным, сохраняя лёгкость чтения текста и цифр."
+        },
+        {
+          "question": "Можно ли использовать прозрачный PNG-логотип?",
+          "answer": "Да. Поддерживаются как текстовые надписи, так и прозрачные логотипы PNG и JPG."
+        },
+        {
+          "question": "Защищает ли водяной знак от копирования?",
+          "answer": "Нет. Для реальной защиты применяйте Защитить PDF и безвозвратное удаление через Редактирование/Скрытие."
+        }
+      ],
+      "conclusion": [
+        "Аккуратные водяные знаки чётко отделяют черновики от финальных копий и берегут образцы. Попробуйте [Добавить водяные знаки](/add-watermark) локально."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "ar",
+      "slug": "idafat-alama-maiya-pdf-nass-shiaar",
+      "title": "إضافة علامة مائية إلى PDF: ختم مسودة أو سري أو شعار شركتك",
+      "shortTitle": "إضافة علامة مائية PDF",
+      "category": "أدلة التحرير",
+      "tags": [
+        "علامة مائية PDF",
+        "ختم سري",
+        "شعار على PDF",
+        "خصوصية محلية"
+      ],
+      "seoTitle": "إضافة علامة مائية إلى PDF مجاناً — نص وشعار",
+      "seoDescription": "أضف علامات مائية مائلة أو متوسطة أو متكررة بكلمة سري أو مسودة أو شعار PNG شفاف مع التحكم بالشفافية واللون محلياً داخل المتصفح.",
+      "keywords": [
+        "إضافة علامة مائية pdf مجانا",
+        "وضع علامة مائية على pdf",
+        "ختم مسودة على pdf",
+        "علامة مائية شعار pdf"
+      ],
+      "featuredImageAlt": "تطبيق علامات مائية مائلة شبه شفافة للنص وشعار الشركة عبر صفحات PDF",
+      "visualGuideAlt": "دليل مرئي لشفافية 12 إلى 25 بالمئة وتنسيق مائل أو شبكي وحدود الأمان",
+      "visualGuideCaption": "اطبع ختماً أنيقاً مثل مسودة أو سري أو شعار PNG شفاف محلياً دون رفع ملفاتك.",
+      "excerpt": "ميّز المسودات والعروض الأولية ونماذج الأعمال بعلامات مائية نصية أو شعارات شفافة مع ضبط الزاوية والشفافية داخل متصفحك.",
+      "intro": [
+        "مشاركة عرض سعر غير نهائي أو سياسة داخلية أو نماذج تصميم دون علامة مرئية واضحة يسبب التباساً كبيراً، فقد يُعتمد الإصدار المبكر كنسخة نهائية أو تُعاد مشاركة العينات دون إذن.",
+        "عبر أداة [إضافة علامات مائية](/add-watermark) يمكنك ختم عبارات مثل مسودة أو سري أو إدراج شعار PNG شفاف داخل ذاكرة المتصفح المحلية دون رفع مستنداتك الحساسة."
+      ],
+      "sections": [
+        {
+          "heading": "الفرق بين العلامة المائية النصية وشعار PNG",
+          "paragraphs": [
+            "يعتمد الاختيار على هدفك: توضيح حالة المستند التشغيلية أم إبراز ملكية العلامة التجارية."
+          ],
+          "bullets": [
+            "نص متجه: مثالي لعبارات مسودة وسري وعينة ونسخة داخلية مع وضوح تام عند التكبير.",
+            "شعار صورة: مناسب للوكالات والمعماريين والمصورين الذين يستخدمون شعار PNG شفافاً.",
+            "مائل بالوسط: يحافظ على هدوء التقارير والعقود المليئة بالنصوص.",
+            "شبكة مكررة: تصعّب قص العلامة من ملفات الأعمال والعينات المرئية."
+          ],
+          "subsections": [
+            {
+              "heading": "ملاحظة أمنية صريحة: ليست قفل تشفير",
+              "paragraphs": [
+                "العلامة المائية رادع بصري فقط ولا تمنع فتح الملف. استخدم [حماية PDF](/protect-pdf) للتشفير بكلمة مرور و[تنقيح PDF](/redact-pdf) لإزالة البيانات الحساسة نهائياً."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات وضع علامة مائية على كل صفحة PDF",
+          "paragraphs": [
+            "اضبط الشفافية واللون والزاوية بدقة قبل تنزيل النسخة النهائية:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [إضافة علامات مائية](/add-watermark) وحمّل ملف PDF محلياً.",
+            "الخطوة 2: اكتب العبارة المطلوبة أو ارفع شعار PNG بخلفية شفافة.",
+            "الخطوة 3: اضبط الشفافية بين 12 و25 بالمئة والزاوية المائلة 45 درجة واللون والنمط المفرد أو الشبكي.",
+            "الخطوة 4: طبّق العلامة وتأكد من سهولة القراءة ثم نزّل الملف دون أي شعارات خارجية."
+          ]
+        },
+        {
+          "heading": "وضوح القراءة وتباين الطباعة والصفحات المختلطة",
+          "paragraphs": [
+            "الأختام الداكنة جداً تفسد وضوح الجداول المالية وترهق العين أثناء قراءة البنود القانونية. يُنصح بلون رمادي هادئ أو أزرق باهت بشفافية بين 12 و25 بالمئة ليظهر التحذير فوراً دون حجب الفقرات. إذا كان المستند يجمع بين صفحات عمودية ومخططات أفقية فراجع الملف بعد تنزيله للتأكد من عدم قص العبارات الطويلة عند الهوامش. ومن المفيد طباعة صفحة تجريبية بالأبيض والأسود لأن الدرجات الأقل من 8 بالمئة قد تختفي تماماً على طابعات الليزر منخفضة الحبر. احتفظ دائماً بنسخة أصلية نظيفة، ولوضع شعار في زاوية واحدة استخدم [إضافة صور إلى PDF](/add-images-to-pdf)، ثم وقّع النسخ المعتمدة عبر [توقيع PDF](/sign-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ما أفضل نسبة شفافية للحفاظ على وضوح النص؟",
+          "answer": "تُعد نسبة 12 إلى 25 بالمئة مثالية لأن العلامة واضحة فوراً مع بقاء الفقرات والأرقام مريحة للقراءة."
+        },
+        {
+          "question": "هل يمكنني استخدام شعار شركتي بصيغة PNG شفافة؟",
+          "answer": "نعم. تدعم الأداة كلاً من النصوص المخصصة وشعارات PNG وJPG الشفافة."
+        },
+        {
+          "question": "هل تمنع العلامة المائية نسخ الملف أو تعديله؟",
+          "answer": "لا وحدها؛ اجمعها مع حماية PDF للتشفير وتنقيح PDF للحذف الدائم."
+        }
+      ],
+      "conclusion": [
+        "تحافظ العلامات المائية الهادئة على تمييز المسودات وحماية عيناتك دون إزعاج القارئ. جرّب [إضافة علامات مائية](/add-watermark) الآن محلياً."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "zh",
+      "slug": "pdf-tianjia-shuiyin-wenzi-logo",
+      "title": "PDF 添加水印指南：盖上机密、草稿文字或透明公司 Logo",
+      "shortTitle": "PDF 添加水印指南",
+      "category": "编辑指南",
+      "tags": [
+        "PDF 水印",
+        "机密印章",
+        "Logo 水印",
+        "本地编辑"
+      ],
+      "seoTitle": "免费给 PDF 添加水印 — 文字与透明 Logo",
+      "seoDescription": "在浏览器本地为每页 PDF 添加斜角、居中或平铺的机密、草稿文字水印以及透明 PNG 公司 Logo，支持自定义透明度、旋转角度与颜色，不上传商业提案且无平台附加水印。",
+      "keywords": [
+        "pdf 添加水印免费",
+        "给 pdf 加机密水印",
+        "pdf logo 水印",
+        "本地 pdf 水印工具"
+      ],
+      "featuredImageAlt": "在 PDF 页面上应用半透明斜角文字与公司 Logo 水印",
+      "visualGuideAlt": "PDF 水印 12-25% 透明度规范、斜角与平铺布局及安全边界说明",
+      "visualGuideCaption": "在本地浏览器中盖上清晰的草稿、机密或透明 PNG Logo 水印，无需上传敏感提案。",
+      "excerpt": "为报价草稿、内部制度或作品集样稿加上可调透明度、角度与平铺模式的文字或 Logo 水印，全程本地处理。",
+      "intro": [
+        "发送未定稿报价、内部草案或设计样稿时若缺少视觉标识，别人很容易误当正式版传播或在未授权情况下挪用样本。",
+        "使用 [添加水印](/add-watermark) 可在浏览器本地内存中直接加上“草稿”“机密”等文字或透明 PNG 标识，无需把商业文档上传到外部服务器。"
+      ],
+      "sections": [
+        {
+          "heading": "文字水印与透明 Logo 水印如何选择",
+          "paragraphs": [
+            "根据你想表达文档审批状态还是声明品牌归属来选择合适样式："
+          ],
+          "bullets": [
+            "矢量文字：适合“草稿”“机密”“内部资料”“样稿”等状态提示，任意放大都清晰。",
+            "图片 Logo：适合设计团队、建筑师或摄影师在交付样本中嵌入透明 PNG 徽标。",
+            "居中斜角：保持文字密集合同与报告的版面整洁。",
+            "平铺网格：增加裁掉作品集与样图署名的难度。"
+          ],
+          "subsections": [
+            {
+              "heading": "诚实安全提示：水印不是加密锁",
+              "paragraphs": [
+                "水印属于视觉威慑而非访问控制。限制打开请配合 [保护 PDF](/protect-pdf)，彻底销毁敏感号码请使用 [密文涂黑 PDF](/redact-pdf)。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步为每一页 PDF 添加自定义水印",
+          "paragraphs": [
+            "导出前先调好透明度、角度和配色："
+          ],
+          "bullets": [
+            "步骤 1：打开 [添加水印](/add-watermark) 并加载本地 PDF 文档。",
+            "步骤 2：输入自定义文字或上传背景透明的 PNG Logo。",
+            "步骤 3：调节透明度至 12%–25%、45° 斜角、颜色及单个或平铺布局。",
+            "步骤 4：应用水印并检查可读性，下载无平台附加标记的干净文件。"
+          ]
+        },
+        {
+          "heading": "可读性、打印对比度与横竖混排检查",
+          "paragraphs": [
+            "过深的水印会遮盖财务表格并让法律小字难以辨认。推荐 12%–25% 透明度的柔和石板灰或低饱和蓝色，既醒目又不伤眼。若文档同时包含竖版正文与横版图表，导出后请检查长文字是否贴边被裁切。在黑白激光打印机上建议先试打一页，低于 8% 的极浅灰印很容易完全消失。永远保留一份未盖章的原件；只需在单角放 Logo 可用 [向 PDF 添加图片](/add-images-to-pdf)，定稿后再通过 [签署 PDF](/sign-pdf) 落款。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "透明度设多少既醒目又不影响阅读？",
+          "answer": "12% 到 25% 通常最均衡，一眼能辨认水印同时正文数字依然清晰。"
+        },
+        {
+          "question": "支持透明 PNG 公司 Logo 吗？",
+          "answer": "支持。工具同时兼容自定义文字与透明 PNG/JPG Logo。"
+        },
+        {
+          "question": "水印能阻止别人复制或修改内容吗？",
+          "answer": "不能单靠水印。请配合保护 PDF 加密和密文涂黑彻底清除秘密信息。"
+        }
+      ],
+      "conclusion": [
+        "克制清晰的水印能让草稿与正式版一目了然并保护样稿。立即在本地打开 [添加水印](/add-watermark) 试试。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "ja",
+      "slug": "pdf-sukashi-moji-logo-tuika",
+      "title": "PDFに透かしを入れる方法：社外秘・下書き・企業ロゴを美しく配置",
+      "shortTitle": "PDF透かし追加ガイド",
+      "category": "編集ガイド",
+      "tags": [
+        "PDF透かし",
+        "社外秘スタンプ",
+        "ロゴ透かし",
+        "ローカル処理"
+      ],
+      "seoTitle": "PDF透かし追加無料 — 文字・透明ロゴ対応",
+      "seoDescription": "ブラウザ上で社外秘・下書きなどのテキストや透過PNGロゴを斜め・中央・タイル状に配置できます。透明度・角度・色を調整でき、機密資料を外部アップロードせず安全に書き出せます。",
+      "keywords": [
+        "pdf 透かし 入れる 無料",
+        "pdf 社外秘 スタンプ",
+        "pdf ロゴ 透かし",
+        "ウォーターマーク pdf ローカル"
+      ],
+      "featuredImageAlt": "PDFページ全体に半透明の斜め文字および企業ロゴの透かしを入れた図",
+      "visualGuideAlt": "透明度12〜25%の目安、斜め・タイル配置とセキュリティ上の注意を示す図解",
+      "visualGuideCaption": "外部送信なしで下書き・社外秘や透過PNGロゴの透かしをローカル適用します。",
+      "excerpt": "未確定の見積書やポートフォリオ見本に、透明度や角度を調整したテキスト・ロゴの透かしをブラウザ上で追加できます。",
+      "intro": [
+        "承認前の提案書や社内資料、デザイン見本を無印のまま共有すると、旧版が正式版として扱われたり無断転用される恐れがあります。",
+        "[透かしを追加](/add-watermark)なら、「下書き」「社外秘」といった文字や透過PNGロゴをブラウザメモリ内で直接配置でき、機密ファイルを外部送信せずに済みます。"
+      ],
+      "sections": [
+        {
+          "heading": "テキスト透かしと透過PNGロゴ透かしの使い分け",
+          "paragraphs": [
+            "文書のステータス表示が目的なのか、ブランド帰属の明示が目的なのかで選び分けましょう。"
+          ],
+          "bullets": [
+            "ベクター文字：「下書き」「社外秘」「見本」など拡大しても鮮明な状態表示に最適です。",
+            "画像ロゴ：制作会社や写真家が透過PNGの紋章・マークを入れる用途に向いています。",
+            "斜め中央配置：文章量の多い契約書や報告書をすっきり保ちます。",
+            "タイル繰り返し：作品集やサンプル画像から署名を切り抜かれにくくします。"
+          ],
+          "subsections": [
+            {
+              "heading": "セキュリティ上の注意点：暗号化の代わりにはなりません",
+              "paragraphs": [
+                "透かしは視覚的な抑止力であり閲覧制限ではありません。パスワードには[PDF保護](/protect-pdf)、機密消去には[PDF墨消し](/redact-pdf)を併用してください。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "全ページに透かしを入れる手順",
+          "paragraphs": [
+            "書き出す前に透明度・角度・色を整えます："
+          ],
+          "bullets": [
+            "手順1：[透かしを追加](/add-watermark)を開き、ローカルのPDFを読み込みます。",
+            "手順2：テキストを入力するか、背景透過のPNGロゴを選択します。",
+            "手順3：透明度12〜25%、斜め45°、色、単独またはタイル配置を調整します。",
+            "手順4：適用後に視認性を確認し、サービスロゴなしのPDFを保存します。"
+          ]
+        },
+        {
+          "heading": "視認性・印刷コントラスト・縦横混在ページの確認",
+          "paragraphs": [
+            "濃すぎる透かしは表や条項を読みにくくします。12〜25%の落ち着いたグレーや青を選び、縦横混在ページでは余白の切れを確認しましょう。原本は別保管し、隅のロゴは[PDFに画像追加](/add-images-to-pdf)、確定版は[PDF署名](/sign-pdf)が便利です。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "文字が読みやすい最適な透明度は？",
+          "answer": "12〜25%が目安です。透かしが一目で分かりながら本文や数値も読みやすく保てます。"
+        },
+        {
+          "question": "透過PNGの企業ロゴは使えますか？",
+          "answer": "はい。カスタム文字と透過PNG・JPGロゴの両方に対応しています。"
+        },
+        {
+          "question": "透かしを入れればコピーや編集を防げますか？",
+          "answer": "いいえ。閲覧制御にはPDF保護、機密の完全消去にはPDF墨消しをご利用ください。"
+        }
+      ],
+      "conclusion": [
+        "控えめな透かしで下書きと確定版を明確に区別できます。今すぐ[透かしを追加](/add-watermark)をローカルで試してみましょう。"
+      ],
+      "readTime": "5分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "ko",
+      "slug": "pdf-watermark-neoki-text-logo",
+      "title": "PDF 워터마크 넣기: 대외비·초안 문구 및 투명 로고 스탬프",
+      "shortTitle": "PDF 워터마크 추가",
+      "category": "편집 가이드",
+      "tags": [
+        "PDF 워터마크",
+        "대외비 도장",
+        "로고 워터마크",
+        "로컬 편집"
+      ],
+      "seoTitle": "PDF 워터마크 넣기 무료 — 텍스트 및 로고 스탬프",
+      "seoDescription": "브라우저에서 대외비·초안 텍스트나 투명 PNG 회사 로고를 대각선·중앙·바둑판 형태로 넣고 투명도와 색상을 자유롭게 조절하세요.",
+      "keywords": [
+        "pdf 워터마크 넣기 무료",
+        "pdf 대외비 표시",
+        "pdf 로고 워터마크",
+        "문서 워터마크 삽입"
+      ],
+      "featuredImageAlt": "PDF 페이지에 반투명 대각선 텍스트와 기업 로고 워터마크를 적용하는 모습",
+      "visualGuideAlt": "12~25% 투명도 기준과 대각선·타일 배치 및 보안 한계를 안내하는 시각 가이드",
+      "visualGuideCaption": "민감한 제안서를 업로드하지 않고 로컬에서 깔끔한 초안·대외비·PNG 로고를 스탬프합니다.",
+      "excerpt": "확정 전 견적서나 포트폴리오 시안을 업로드 없이 브라우저에서 투명도와 각도가 조절된 텍스트·로고 워터마크로 보호하세요.",
+      "intro": [
+        "아직 확정되지 않은 견적서, 내부 규정 초안, 디자인 시안을 아무런 표시 없이 공유하면 구버전이 최종본으로 오해되거나 시안이 무단 재배포되는 혼선이 생깁니다.",
+        "[워터마크 추가](/add-watermark)는 대외비·초안 문구 또는 투명 PNG 로고를 브라우저 메모리 안에서 직접 적용하므로 중요한 제안서가 외부 서버에 올라가지 않습니다."
+      ],
+      "sections": [
+        {
+          "heading": "텍스트 워터마크와 투명 PNG 로고 비교",
+          "paragraphs": [
+            "문서의 승인 상태를 알려야 하는지, 브랜드 출처를 표시해야 하는지에 따라 알맞은 방식을 선택하세요."
+          ],
+          "bullets": [
+            "벡터 텍스트: 초안, 대외비, 내부용, 샘플 문구를 어느 배율에서나 선명하게 표시합니다.",
+            "이미지 로고: 에이전시·건축가·사진가가 투명 PNG 엠블럼을 깔끔히 얹기에 좋습니다.",
+            "중앙 대각선: 글이 많은 계약서와 보고서를 깔끔하게 유지합니다.",
+            "타일 반복: 포트폴리오나 시안에서 워터마크를 잘라내기 어렵게 만듭니다."
+          ],
+          "subsections": [
+            {
+              "heading": "보안 유의사항: 워터마크는 잠금장치가 아닙니다",
+              "paragraphs": [
+                "워터마크는 시각적 억제 장치일 뿐 열람을 차단하지 못합니다. 암호화는 [PDF 보호](/protect-pdf), 기밀 완전 삭제는 [PDF 민감정보 가리기](/redact-pdf)를 사용하세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "모든 PDF 페이지에 워터마크 넣는 순서",
+          "paragraphs": [
+            "내보내기 전에 투명도와 각도, 배치를 먼저 조정하세요:"
+          ],
+          "bullets": [
+            "1단계: [워터마크 추가](/add-watermark)를 열고 로컬 PDF 파일을 불러옵니다.",
+            "2단계: 대외비 같은 문구를 입력하거나 투명 배경의 PNG 로고를 선택합니다.",
+            "3단계: 투명도 12~25%, 대각선 45°, 색상 및 단일·타일 배치를 지정합니다.",
+            "4단계: 적용 후 가독성을 점검하고 플랫폼 워터마크 없는 파일을 내려받습니다."
+          ]
+        },
+        {
+          "heading": "가독성, 흑백 인쇄 대비 및 혼합 방향 페이지 점검",
+          "paragraphs": [
+            "너무 진한 도장은 재무표 숫자를 가리고 작은 계약 조항의 가독성을 떨어뜨립니다. 12~25% 투명도의 은은한 슬레이트 그레이나 차분한 남색은 본문을 방해하지 않으면서 상태를 분명히 드러냅니다. 문서에 세로 본문과 가로 도표가 섞여 있다면 내려받은 파일에서 긴 문구가 여백 밖으로 잘리지 않는지 반드시 확인하세요. 사무실 흑백 레이저 프린터는 토너가 부족할 때 8% 이하의 옅은 표시가 거의 보이지 않을 수 있으므로 첫 장만 시험 인쇄해 두는 것이 안전합니다. 수정 전 원본은 따로 보관하고, 한쪽 모서리에만 로고를 넣으려면 [PDF에 이미지 추가](/add-images-to-pdf), 최종 계약서 날인은 [PDF 서명](/sign-pdf)으로 마무리하세요.",
+            "전송 전에는 컴퓨터와 스마트폰 화면에서 완성된 PDF를 100퍼센트 배율로 한 번 열어 워터마크가 지나치게 진하지 않고 본문과 각주, 숫자가 또렷하게 보이는지 확인하세요. 원본 파일은 항상 별도 폴더에 보관해 두고 추후 수정본을 내보낼 때 깔끔히 재사용하는 것이 안전합니다. 이렇게 하면 문서 유출 우려는 줄이면서도 가독성을 잃지 않는 전문적인 결과물을 완성할 수 있습니다.",
+            "필요하다면 출력 전 한 페이지를 먼저 흑백 인쇄해 워터마크 농도가 흐려지지 않는지 확인하세요. 이렇게 하면 회의 자료나 계약서 사본의 가독성을 안정적으로 유지할 수 있습니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "본문이 잘 보이는 적정 투명도는 얼마인가요?",
+          "answer": "12~25%가 적당합니다. 워터마크가 한눈에 띄면서도 글자와 숫자를 편하게 읽을 수 있습니다."
+        },
+        {
+          "question": "투명 PNG 회사 로고를 넣을 수 있나요?",
+          "answer": "네. 사용자 지정 문구와 투명 PNG·JPG 로고를 모두 지원합니다."
+        },
+        {
+          "question": "워터마크만으로 복사나 편집이 막히나요?",
+          "answer": "아니요. 열람 제한은 PDF 보호, 기밀 완전 삭제는 민감정보 가리기를 함께 써야 합니다."
+        }
+      ],
+      "conclusion": [
+        "절제된 워터마크로 초안과 최종본을 뚜렷이 구분하고 시안을 깔끔히 보호하세요. 지금 [워터마크 추가](/add-watermark)를 로컬에서 실행해 보세요."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "hi",
+      "slug": "pdf-me-watermark-kaise-lagaye-text-logo",
+      "title": "PDF में वॉटरमार्क लगाएं: DRAFT, CONFIDENTIAL या कंपनी का लोगो",
+      "shortTitle": "PDF वॉटरमार्क गाइड",
+      "category": "संपादन गाइड",
+      "tags": [
+        "PDF वॉटरमार्क",
+        "गोपनीय स्टैंप",
+        "लोगो वॉटरमार्क",
+        "लोकल प्रोसेसिंग"
+      ],
+      "seoTitle": "PDF में मुफ़्त वॉटरमार्क लगाएं — टेक्स्ट और लोगो",
+      "seoDescription": "अपने ब्राउज़र में तिरछे, केंद्रित या टाइल पैटर्न में CONFIDENTIAL, DRAFT या पारदर्शी PNG लोगो वॉटरमार्क अपारदर्शिता और रंग सेट कर लगाएं।",
+      "keywords": [
+        "pdf में वॉटरमार्क कैसे लगाएं",
+        "मुफ़्त pdf वॉटरमार्क",
+        "confidential स्टैंप pdf",
+        "pdf लोगो वॉटरमार्क"
+      ],
+      "featuredImageAlt": "PDF पेजों पर अर्ध-पारदर्शी तिरछे टेक्स्ट और कंपनी लोगो वॉटरमार्क लगाने का उदाहरण",
+      "visualGuideAlt": "12-25% अपारदर्शिता नियम, तिरछा बनाम टाइल लेआउट और सुरक्षा सीमाओं की विज़ुअल गाइड",
+      "visualGuideCaption": "बिना फ़ाइल अपलोड किए लोकल ब्राउज़र में साफ़ DRAFT, CONFIDENTIAL या PNG लोगो वॉटरमार्क लगाएं।",
+      "excerpt": "ड्राफ्ट प्रस्तावों और पोर्टफ़ोलियो सैंपल को ब्राउज़र में ही कस्टम टेक्स्ट या पारदर्शी लोगो वॉटरमार्क से सुरक्षित पहचान दें।",
+      "intro": [
+        "बिना स्पष्ट निशान के अधूरा कोटेशन, आंतरिक ड्राफ्ट या डिज़ाइन सैंपल भेजने से भ्रम फैलता है: कोई पुरानी कॉपी को फ़ाइनल मान सकता है या सैंपल बिना अनुमति साझा कर सकता है।",
+        "[वॉटरमार्क जोड़ें](/add-watermark) की मदद से आप DRAFT, CONFIDENTIAL या पारदर्शी PNG लोगो सीधे अपने ब्राउज़र की लोकल मेमोरी में लगा सकते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "टेक्स्ट वॉटरमार्क बनाम पारदर्शी PNG लोगो",
+          "paragraphs": [
+            "दस्तावेज़ की स्थिति दिखानी हो या ब्रांड स्वामित्व, उसके अनुसार सही शैली चुनें।"
+          ],
+          "bullets": [
+            "वेक्टर टेक्स्ट: DRAFT, CONFIDENTIAL, SAMPLE या INTERNAL के लिए हर ज़ूम पर साफ़ दिखता है।",
+            "लोगो इमेज: एजेंसी, आर्किटेक्ट और फ़ोटोग्राफ़र के लिए पारदर्शी PNG चिह्न सबसे बेहतर है।",
+            "केंद्रित तिरछा: लंबे अनुबंध और रिपोर्ट साफ़ और व्यवस्थित रहते हैं।",
+            "टाइल ग्रिड: डिज़ाइन सैंपल से पहचान क्रॉप करना कठिन बनाता है।"
+          ],
+          "subsections": [
+            {
+              "heading": "ईमानदार सुरक्षा नोट: यह पासवर्ड लॉक नहीं है",
+              "paragraphs": [
+                "वॉटरमार्क केवल दृश्य चेतावनी है, वास्तविक सुरक्षा लॉक नहीं। खोलने पर रोक के लिए [PDF सुरक्षित करें](/protect-pdf) और गोपनीय डेटा मिटाने के लिए [PDF रिडैक्ट करें](/redact-pdf) इस्तेमाल करें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "हर PDF पृष्ठ पर वॉटरमार्क लगाने के चरण",
+          "paragraphs": [
+            "निर्यात से पहले अपारदर्शिता, कोण और रंग संतुलित रखें:"
+          ],
+          "bullets": [
+            "चरण 1: [वॉटरमार्क जोड़ें](/add-watermark) खोलें और अपनी लोकल PDF फ़ाइल चुनें।",
+            "चरण 2: अपना टेक्स्ट लिखें या पारदर्शी बैकग्राउंड वाला PNG लोगो अपलोड करें।",
+            "चरण 3: अपारदर्शिता 12% से 25%, तिरछा कोण 45°, रंग और सिंगल या टाइल मोड तय करें।",
+            "चरण 4: वॉटरमार्क लागू करें, पठनीयता जांचें और बिना प्लेटफ़ॉर्म निशान डाउनलोड करें।"
+          ]
+        },
+        {
+          "heading": "पठनीयता, प्रिंट कंट्रास्ट और मिश्रित ओरिएंटेशन जांच",
+          "paragraphs": [
+            "बहुत गहरे स्टैंप वित्तीय तालिकाओं के अंक ढक देते हैं और कानूनी धाराओं को पढ़ना कठिन बना देते हैं। हल्का स्लेट ग्रे या मंद नीला रंग 12 से 25 प्रतिशत अपारदर्शिता पर तुरंत दिखता है और मुख्य पाठ भी साफ़ रहता है। यदि फ़ाइल में खड़े और आड़े दोनों तरह के पेज हैं तो डाउनलोड के बाद देख लें कि लंबा टेक्स्ट किनारे से कटे नहीं। ऑफ़िस ब्लैक-एंड-व्हाइट लेज़र प्रिंटर के लिए एक पेज टेस्ट प्रिंट करें क्योंकि 8 प्रतिशत से कम के बहुत हल्के निशान गायब हो सकते हैं। हमेशा बिना निशान वाली मूल प्रति अलग रखें; केवल कोने में लोगो रखने के लिए [PDF में इमेज जोड़ें](/add-images-to-pdf) और अंतिम हस्ताक्षर हेतु [PDF साइन करें](/sign-pdf) खोलें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "सबसे अच्छी पठनीयता के लिए कितनी अपारदर्शिता रखें?",
+          "answer": "12% से 25% के बीच वॉटरमार्क साफ़ दिखता है और मुख्य पाठ व अंक भी आसानी से पढ़े जा सकते हैं।"
+        },
+        {
+          "question": "क्या मैं पारदर्शी PNG कंपनी लोगो लगा सकता हूँ?",
+          "answer": "हाँ, आप कस्टम टेक्स्ट और पारदर्शी PNG या JPG दोनों प्रकार के लोगो उपयोग कर सकते हैं।"
+        },
+        {
+          "question": "क्या वॉटरमार्क से कॉपी या एडिटिंग रुक जाती है?",
+          "answer": "केवल वॉटरमार्क से नहीं; इसके लिए PDF सुरक्षा और स्थायी रिडक्शन साथ में उपयोग करें।"
+        }
+      ],
+      "conclusion": [
+        "संतुलित वॉटरमार्क ड्राफ्ट और अंतिम दस्तावेज़ में साफ़ अंतर रखता है और सैंपल सुरक्षित करता है। अभी लोकल रूप से [वॉटरमार्क जोड़ें](/add-watermark) आज़माएं।"
+      ],
+      "readTime": "5 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "tr",
+      "slug": "pdf-filigran-ekleme-yazi-logo",
+      "title": "PDF’ye Filigran Ekleme: TASLAK, GİZLİ veya Şirket Logosu Damgalayın",
+      "shortTitle": "PDF Filigran Ekleme",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF Filigran",
+        "Gizli Damga",
+        "Logo Filigran",
+        "Yerel"
+      ],
+      "seoTitle": "PDF Filigran Ekleme Ücretsiz — Yazı ve Logo Damgası",
+      "seoDescription": "Tarayıcıda opaklık, açı ve renk ayarlayarak her PDF sayfasına çapraz, ortalanmış veya döşeme GİZLİ, TASLAK ya da şeffaf PNG logo filigranı ekleyin.",
+      "keywords": [
+        "pdf filigran ekleme ücretsiz",
+        "pdf gizli damga koyma",
+        "pdf logo filigran",
+        "pdf watermark ekle"
+      ],
+      "featuredImageAlt": "PDF sayfalarına yarı şeffaf çapraz metin ve şirket logosu filigranı uygulama görünümü",
+      "visualGuideAlt": "Yüzde 12–25 opaklık rehberi, çapraz veya döşeme yerleşim ve güvenlik sınırlarını gösteren şema",
+      "visualGuideCaption": "Hassas teklifleri yüklemeden yerelde sade TASLAK, GİZLİ veya şeffaf PNG logo damgalayın.",
+      "excerpt": "Taslak tekliflerinizi ve portföy örneklerinizi tarayıcıda opaklık ve döndürme ayarıyla metin ya da logo filigranıyla işaretleyin.",
+      "intro": [
+        "Henüz onaylanmamış bir teklif, iç politika taslağı veya tasarım örneği görsel işaretleme olmadan paylaşıldığında ciddi karışıklık doğar: eski sürüm son hâl sanılabilir veya örnekler izinsiz dağıtılabilir.",
+        "[Filigran Ekle](/add-watermark) aracıyla TASLAK, GİZLİ gibi etiketleri ya da şeffaf PNG logonuzu gizli dosyalarınızı sunucuya yüklemeden doğrudan tarayıcı belleğinde ekleyebilirsiniz."
+      ],
+      "sections": [
+        {
+          "heading": "Metin Filigranı ve Şeffaf PNG Logo Karşılaştırması",
+          "paragraphs": [
+            "Amacınız belge durumunu belirtmek mi yoksa marka aidiyetini göstermek mi olduğuna göre uygun türü seçin."
+          ],
+          "bullets": [
+            "Vektör metin: TASLAK, GİZLİ, ÖRNEK ve ŞİRKET İÇİ etiketlerini her yakınlaştırmada keskin tutar.",
+            "Görsel logo: Ajans, mimar ve fotoğrafçıların şeffaf PNG amblem eklemesi için idealdir.",
+            "Ortalanmış çapraz: Yoğun metinli sözleşme ve raporları sade tutar.",
+            "Döşeme ızgarası: Örnek portföy ve taslaklardan markayı kırpmayı zorlaştırır."
+          ],
+          "subsections": [
+            {
+              "heading": "Dürüst Güvenlik Notu: Filigran Kilit Değildir",
+              "paragraphs": [
+                "Filigran görsel caydırıcılık sağlar ancak erişimi engellemez. Parola koruması için [PDF Koru](/protect-pdf), gizli verileri kalıcı silmek için [PDF Karart](/redact-pdf) kullanın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım Her PDF Sayfasına Filigran Ekleme",
+          "paragraphs": [
+            "Dışa aktarmadan önce opaklık, döndürme açısı ve renk dengesini belirleyin:"
+          ],
+          "bullets": [
+            "Adım 1: [Filigran Ekle](/add-watermark) sayfasını açıp yerel PDF dosyanızı yükleyin.",
+            "Adım 2: İstenen metni yazın veya arka planı şeffaf bir PNG logo seçin.",
+            "Adım 3: Yüzde 12–25 opaklık, 45° çapraz açı, renk ve tekli veya döşeme modunu ayarlayın.",
+            "Adım 4: Filigranı uygulayın, okunaklılığı kontrol edin ve araç logosu olmadan indirin."
+          ]
+        },
+        {
+          "heading": "Okunaklılık, Baskı Kontrastı ve Karışık Sayfa Yönleri",
+          "paragraphs": [
+            "Çok koyu damgalar mali tabloların rakamlarını örter ve küçük sözleşme maddelerini okumayı zorlaştırır. Yüzde 12 ila 25 opaklıkta yumuşak arduvaz grisi veya mat mavi tonları paragrafları boğmadan durumu hemen belli eder. Belgeniz dikey metinlerle yatay grafikleri birleştiriyorsa, uzun etiketlerin kenarlardan kesilmediğini indirdikten sonra mutlaka inceleyin. Ofis lazer yazıcısında çıktı almadan önce tek bir deneme sayfası yazdırın; yüzde 8 altındaki çok soluk tonlar az tonerle tamamen kaybolabilir. Damgasız ana kopyayı her zaman ayrı saklayın; yalnızca köşeye logo koymak için [PDF’ye Görsel Ekle](/add-images-to-pdf), onaylı sözleşmeler içinse [PDF İmzala](/sign-pdf) aracını kullanın.",
+            "Müşterilere veya ekip arkadaşlarınıza göndermeden önce dışa aktarılan dosyayı bilgisayar ve telefon ekranında yüzde 100 yakınlaştırmayla açıp dipnotların, rakamların ve tablo çizgilerinin okunaklı kaldığını doğrulayın."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Metin okunaklılığı için en uygun opaklık nedir?",
+          "answer": "Yüzde 12–25 aralığı filigranı belirgin kılarken gövde metnini ve sayıları rahat okunur tutar."
+        },
+        {
+          "question": "Şeffaf PNG şirket logosu kullanabilir miyim?",
+          "answer": "Evet. Özel metinlerin yanı sıra şeffaf PNG ve JPG logolar da desteklenir."
+        },
+        {
+          "question": "Filigran kopyalamayı veya düzenlemeyi önler mi?",
+          "answer": "Tek başına hayır. Gerçek koruma için PDF Koru ve kalıcı silme için PDF Karart kullanın."
+        }
+      ],
+      "conclusion": [
+        "Ölçülü filigranlar taslaklarla kesin nüshaları net ayırır ve örneklerinizi korur. Hemen yerelde [Filigran Ekle](/add-watermark) aracını deneyin."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "pl",
+      "slug": "znak-wodny-w-pdf-tekst-logo",
+      "title": "Znak wodny w PDF: Oznacz plik jako SZKIC, POUFNE lub logo firmy",
+      "shortTitle": "Znak wodny w PDF",
+      "category": "Poradniki edycji",
+      "tags": [
+        "Znak wodny PDF",
+        "Stempel poufne",
+        "Logo w PDF",
+        "Lokalna edycja"
+      ],
+      "seoTitle": "Znak wodny w PDF za darmo — Tekst i logo PNG",
+      "seoDescription": "Dodawaj ukośne, wyśrodkowane lub kafelkowe znaki wodne POUFNE, SZKIC albo przezroczyste logo PNG z regulacją krycia i koloru w przeglądarce.",
+      "keywords": [
+        "znak wodny w pdf za darmo",
+        "stempel poufne pdf",
+        "logo jako znak wodny pdf",
+        "dodaj watermark pdf"
+      ],
+      "featuredImageAlt": "Nakładanie półprzezroczystych ukośnych znaków wodnych z tekstem i logo firmy na strony PDF",
+      "visualGuideAlt": "Schemat zalecanego krycia 12–25 procent, układu ukośnego i kafelkowego oraz granic bezpieczeństwa",
+      "visualGuideCaption": "Stempluj dyskretne napisy SZKIC, POUFNE lub przezroczyste logo PNG lokalnie bez wysyłania plików.",
+      "excerpt": "Chroń wstępne oferty i próbki portfolio za pomocą znaków wodnych z tekstem lub logo, sterując kryciem i kątem w przeglądarce.",
+      "intro": [
+        "Wysyłanie niezatwierdzonej wyceny, wewnętrznego projektu polityki lub próbek graficznych bez wyraźnego oznaczenia często prowadzi do nieporozumień: ktoś uznaje szkic za wersję finalną albo udostępnia materiały bez zgody.",
+        "Dzięki [Dodaj znaki wodne](/add-watermark) naniesiesz etykiety SZKIC, POUFNE lub przezroczyste logo PNG prosto w pamięci przeglądarki bez wysyłania poufnych ofert na zewnętrzne serwery."
+      ],
+      "sections": [
+        {
+          "heading": "Znak wodny tekstowy a przezroczyste logo PNG",
+          "paragraphs": [
+            "Dobór formy zależy od tego, czy chcesz podkreślić status dokumentu, czy wskazać właściciela marki."
+          ],
+          "bullets": [
+            "Tekst wektorowy: idealny dla etykiet SZKIC, POUFNE, WZÓR i KOPIA WEWNĘTRZNA — ostry w każdym powiększeniu.",
+            "Logo graficzne: wygodne dla agencji, architektów i fotografów korzystających z przezroczystego PNG.",
+            "Układ ukośny na środku: zachowuje przejrzystość długich umów i raportów.",
+            "Siatka kafelkowa: utrudnia wykadrowanie podpisu z portfolio i makiet wizualnych."
+          ],
+          "subsections": [
+            {
+              "heading": "Uczciwa uwaga bezpieczeństwa: to nie jest szyfrowanie",
+              "paragraphs": [
+                "Znak wodny zniechęca do kopiowania, lecz nie blokuje dostępu. Do ochrony hasłem użyj [Zabezpiecz PDF](/protect-pdf), a do trwałego usunięcia tajnych danych [Redaguj/Cenzuruj PDF](/redact-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak dodać znak wodny na każdą stronę PDF",
+          "paragraphs": [
+            "Ustaw krycie, obrót oraz kolor zanim zapiszesz dokument:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Dodaj znaki wodne](/add-watermark) i wczytaj lokalny plik PDF.",
+            "Krok 2: Wpisz wybrany tekst albo wybierz logo PNG z przezroczystym tłem.",
+            "Krok 3: Ustaw krycie 12–25 %, kąt 45°, kolor oraz układ pojedynczy lub kafelkowy.",
+            "Krok 4: Zastosuj znak, sprawdź kontrast i pobierz plik bez dopisków platformy."
+          ]
+        },
+        {
+          "heading": "Czytelność, kontrast druku i strony o różnej orientacji",
+          "paragraphs": [
+            "Zbyt ciemne stemple zasłaniają liczby w tabelach finansowych i męczą oczy przy drobnych paragrafach umów. Stonowana szarość łupkowa lub przygaszony błękit przy kryciu 12 do 25 procent są od razu widoczne bez psucia odbioru tekstu głównego. Jeżeli dokument łączy pionowe strony z poziomymi wykresami, obejrzyj plik po zapisie, aby długi napis nie został przycięty przy krawędzi marginesu. W przypadku druku czarno-białego warto puścić jedną stronę próbną, bo bardzo jasne wartości poniżej 8 procent łatwo znikają na drukarkach laserowych z małą ilością toneru. Zawsze trzymaj czysty oryginał w osobnym folderze; logo tylko w jednym rogu wstawisz w [Dodaj obrazy do PDF](/add-images-to-pdf), a gotowy dokument podpiszesz przez [Podpisz PDF](/sign-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jakie krycie zachowuje dobrą czytelność tekstu?",
+          "answer": "Zakres 12–25 % daje wyraźny znak przy zachowaniu komfortowego czytania treści i liczb."
+        },
+        {
+          "question": "Czy mogę użyć firmowego logo PNG bez tła?",
+          "answer": "Tak. Narzędzie obsługuje zarówno własne teksty, jak i przezroczyste logotypy PNG oraz JPG."
+        },
+        {
+          "question": "Czy znak wodny blokuje kopiowanie lub edycję PDF?",
+          "answer": "Nie samodzielnie. Właściwą ochronę zapewniają Zabezpiecz PDF i trwała cenzura PDF."
+        }
+      ],
+      "conclusion": [
+        "Dyskretne znaki wodne wyraźnie oddzielają szkice od kopii końcowych i chronią projekty. Sprawdź [Dodaj znaki wodne](/add-watermark) lokalnie."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "id",
+      "slug": "tambah-watermark-pdf-teks-logo",
+      "title": "Tambah Watermark PDF: Cap DRAFT, RAHASIA, atau Logo Perusahaan",
+      "shortTitle": "Tambah Watermark PDF",
+      "category": "Panduan Edit",
+      "tags": [
+        "Watermark PDF",
+        "Cap rahasia",
+        "Logo PDF",
+        "Edit lokal"
+      ],
+      "seoTitle": "Tambah Watermark PDF Gratis — Teks & Logo Transparan",
+      "seoDescription": "Tempelkan watermark diagonal, tengah, atau pola ubin bertuliskan RAHASIA, DRAFT, atau logo PNG transparan dengan kontrol opasitas dan warna di browser.",
+      "keywords": [
+        "tambah watermark pdf gratis",
+        "beri cap rahasia pdf",
+        "watermark logo pdf",
+        "stempel draft pdf"
+      ],
+      "featuredImageAlt": "Penerapan watermark teks diagonal semi-transparan dan logo perusahaan di halaman PDF",
+      "visualGuideAlt": "Panduan visual opasitas 12–25 persen, tata letak diagonal atau ubin, dan batas keamanan watermark",
+      "visualGuideCaption": "Bubuhkan tanda DRAFT, RAHASIA, atau logo PNG transparan secara lokal tanpa mengunggah dokumen.",
+      "excerpt": "Tandai draf proposal dan contoh portofolio dengan watermark teks atau logo transparan lengkap dengan pengatur opasitas langsung di browser.",
+      "intro": [
+        "Mengirim penawaran sementara, draf kebijakan internal, atau sampel desain tanpa penanda visual sering memicu kesalahpahaman: versi lama dianggap final atau sampel disebarluaskan tanpa izin.",
+        "Dengan [Tambahkan Watermark](/add-watermark), Anda dapat mencetak label DRAFT, RAHASIA, atau logo PNG transparan langsung di memori RAM browser tanpa mengunggah dokumen sensitif."
+      ],
+      "sections": [
+        {
+          "heading": "Watermark Teks versus Logo PNG Transparan",
+          "paragraphs": [
+            "Pilih gaya yang paling tepat tergantung apakah Anda ingin menunjukkan status dokumen atau identitas kepemilikan merek."
+          ],
+          "bullets": [
+            "Teks vektor: cocok untuk label DRAFT, RAHASIA, SAMPEL, atau INTERNAL yang tajam di semua zoom.",
+            "Logo gambar: ideal bagi agensi, arsitek, dan fotografer dengan emblem PNG transparan.",
+            "Diagonal di tengah: menjaga laporan dan kontrak panjang tetap rapi dibaca.",
+            "Pola ubin berulang: menyulitkan pemotongan atribusi pada portofolio dan bukti desain."
+          ],
+          "subsections": [
+            {
+              "heading": "Catatan Keamanan Jujur: Bukan Pengunci Akses",
+              "paragraphs": [
+                "Watermark hanya berfungsi sebagai pencegah visual. Untuk mengunci akses gunakan [Lindungi PDF](/protect-pdf) dan untuk menghapus data rahasia secara permanen pakai [Redaksi PDF](/redact-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Memberi Watermark pada Setiap Halaman PDF",
+          "paragraphs": [
+            "Sesuaikan tingkat transparansi, rotasi, dan warna sebelum mengekspor dokumen:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Tambahkan Watermark](/add-watermark) dan muat file PDF lokal Anda.",
+            "Langkah 2: Ketik teks pilihan atau unggah logo PNG berlatar transparan.",
+            "Langkah 3: Atur opasitas 12–25 %, sudut diagonal 45°, warna, serta tata letak tunggal atau ubin.",
+            "Langkah 4: Terapkan cap, cek keterbacaan, lalu unduh tanpa watermark pihak ketiga."
+          ]
+        },
+        {
+          "heading": "Keterbacaan, Kontras Cetak, dan Halaman Orientasi Campuran",
+          "paragraphs": [
+            "Stempel yang terlalu gelap menutupi angka tabel keuangan serta membuat pasal hukum kecil melelahkan untuk dibaca. Warna abu-abu batu lembut atau biru redup pada opasitas 12 hingga 25 persen sudah langsung terlihat tanpa mengganggu paragraf utama. Bila dokumen mencampur halaman potret dan bagan lanskap, periksa hasil unduhan agar teks panjang tidak terpotong di tepi margin. Saat mencetak hitam-putih di kantor, lakukan uji cetak satu halaman karena nilai terlalu tipis di bawah 8 persen mudah hilang pada printer laser dengan toner tipis. Simpan selalu salinan master tanpa watermark; untuk logo di satu sudut saja gunakan [Tambah Gambar ke PDF](/add-images-to-pdf) dan tanda tangani versi final lewat [Tanda Tangan PDF](/sign-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Berapa opasitas terbaik agar teks tetap jelas?",
+          "answer": "Rentang 12–25 % membuat watermark langsung terbaca sementara isi dokumen dan angka tetap nyaman dilihat."
+        },
+        {
+          "question": "Bisakah memakai logo PNG transparan perusahaan?",
+          "answer": "Ya. Teks kustom maupun logo PNG dan JPG transparan didukung sepenuhnya."
+        },
+        {
+          "question": "Apakah watermark mencegah salin atau edit PDF?",
+          "answer": "Tidak sendiri. Gunakan Lindungi PDF untuk enkripsi dan Redaksi PDF untuk penghapusan permanen."
+        }
+      ],
+      "conclusion": [
+        "Watermark yang proporsional membedakan draf dari salinan final serta menjaga sampel desain Anda. Coba [Tambahkan Watermark](/add-watermark) secara lokal sekarang."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "th",
+      "slug": "sai-lai-nam-pdf-khokhwam-logo",
+      "title": "วิธีใส่ลายน้ำใน PDF: ประทับคำว่า ลับ ร่าง หรือโลโก้บริษัทอย่างมืออาชีพ",
+      "shortTitle": "ใส่ลายน้ำ PDF",
+      "category": "คู่มือการแก้ไข",
+      "tags": [
+        "ลายน้ำ PDF",
+        "ตราลับ",
+        "โลโก้ PDF",
+        "ทำงานในเบราว์เซอร์"
+      ],
+      "seoTitle": "ใส่ลายน้ำ PDF ฟรี — ข้อความและโลโก้โปร่งใส",
+      "seoDescription": "ประทับลายน้ำแนวทแยง ตรงกลาง หรือแบบตารางซ้ำด้วยข้อความ ลับ ร่าง หรือโลโก้ PNG โปร่งใส พร้อมปรับความทึบและสีในเบราว์เซอร์โดยไม่อัปโหลด",
+      "keywords": [
+        "ใส่ลายน้ำ pdf ฟรี",
+        "เพิ่ม watermark pdf",
+        "ประทับคำว่าร่าง pdf",
+        "ใส่โลโก้ลายน้ำ pdf"
+      ],
+      "featuredImageAlt": "การวางลายน้ำข้อความกึ่งโปร่งใสแนวทแยงและโลโก้บริษัทลงบนหน้าเอกสาร PDF",
+      "visualGuideAlt": "ภาพแนะนำความทึบ 12-25 เปอร์เซ็นต์ การวางแนวทแยงหรือตารางซ้ำ และขอบเขตความปลอดภัย",
+      "visualGuideCaption": "ใส่ลายน้ำข้อความร่าง ลับ หรือโลโก้ PNG โปร่งใสได้ในเครื่องโดยไม่อัปโหลดเอกสาร",
+      "excerpt": "ปกป้องใบเสนอราคาฉบับร่างและตัวอย่างงานออกแบบด้วยลายน้ำข้อความหรือโลโก้ที่ปรับความทึบและมุมได้ในเบราว์เซอร์",
+      "intro": [
+        "การส่งใบเสนอราคาที่ยังไม่สรุป นโยบายฉบับร่าง หรือตัวอย่างงานออกแบบโดยไร้สัญลักษณ์บ่งชี้มักก่อให้เกิดความสับสนและนำไปใช้ผิดฉบับได้ง่าย",
+        "ด้วยเครื่องมือ [เพิ่มลายน้ำ](/add-watermark) คุณประทับข้อความ ลับ ร่าง หรือโลโก้ PNG โปร่งใสได้โดยตรงในหน่วยความจำเบราว์เซอร์โดยไม่ส่งไฟล์ออกนอกเครื่อง"
+      ],
+      "sections": [
+        {
+          "heading": "ลายน้ำข้อความเทียบกับโลโก้ PNG โปร่งใส",
+          "paragraphs": [
+            "เลือกรูปแบบที่เหมาะสมกับเป้าหมายว่าต้องการบอกสถานะเอกสารหรือยืนยันความเป็นเจ้าของแบรนด์"
+          ],
+          "bullets": [
+            "ข้อความเวกเตอร์: คมชัดทุกระดับซูม เหมาะกับคำว่า ร่าง ลับ ตัวอย่าง และใช้ภายใน",
+            "โลโก้รูปภาพ: เหมาะสำหรับเอเจนซี สถาปนิก และช่างภาพที่ต้องการวางตรา PNG โปร่งใส",
+            "แนวทแยงตรงกลาง: ช่วยให้สัญญาและรายงานข้อความยาวดูสะอาดตา",
+            "ตารางซ้ำ: ป้องกันการครอปตัดลายน้ำออกจากพอร์ตโฟลิโอและตัวอย่างภาพ"
+          ],
+          "subsections": [
+            {
+              "heading": "ข้อเท็จจริงด้านความปลอดภัย: ลายน้ำไม่ใช่ตัวล็อก",
+              "paragraphs": [
+                "ลายน้ำช่วยเตือนสายตาแต่ไม่บล็อกการเปิดอ่าน หากต้องการล็อกไฟล์ให้ใช้ [ป้องกัน PDF](/protect-pdf) และหากต้องการลบข้อมูลลับถาวรให้ใช้ [ปิดบังข้อมูล PDF](/redact-pdf)"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการใส่ลายน้ำบนทุกหน้า PDF",
+          "paragraphs": [
+            "ปรับความทึบ มุมเอียง และสีให้พอดีก่อนดาวน์โหลด:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [เพิ่มลายน้ำ](/add-watermark) แล้วเลือกไฟล์ PDF ในเครื่องของคุณ",
+            "ขั้นที่ 2: พิมพ์ข้อความที่ต้องการหรืออัปโหลดโลโก้ PNG พื้นหลังโปร่งใส",
+            "ขั้นที่ 3: ตั้งค่าความทึบ 12–25% มุมทแยง 45° สี และแบบเดี่ยวหรือตารางซ้ำ",
+            "ขั้นที่ 4: ใช้ลายน้ำ ตรวจความคมชัด แล้วดาวน์โหลดโดยไม่มีลายน้ำโฆษณา"
+          ]
+        },
+        {
+          "heading": "ความอ่านง่าย ความเปรียบต่างเมื่อพิมพ์ และหน้าผสมแนวตั้งแนวนอน",
+          "paragraphs": [
+            "ลายน้ำที่เข้มเกินไปจะบดบังตารางตัวเลข สีเทาหรือฟ้าอ่อนความทึบ 12–25% ช่วยให้เห็นสถานะชัดโดยไม่รบกวนเนื้อหา เก็บต้นฉบับเปล่าไว้เสมอ หากต้องการโลโก้มุมเดียวใช้ [เพิ่มรูปภาพใน PDF](/add-images-to-pdf) และลงนามด้วย [เซ็น PDF](/sign-pdf)"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ควรตั้งค่าความทึบเท่าไรให้อ่านง่าย?",
+          "answer": "ช่วง 12–25% เหมาะที่สุดเพราะเห็นลายน้ำชัดในพริบตาโดยไม่กลบตัวอักษรและตัวเลข"
+        },
+        {
+          "question": "ใช้โลโก้บริษัทแบบ PNG โปร่งใสได้หรือไม่?",
+          "answer": "ได้ รองรับทั้งข้อความกำหนดเองและโลโก้ PNG หรือ JPG โปร่งใส"
+        },
+        {
+          "question": "ลายน้ำป้องกันการคัดลอกหรือแก้ไขได้ไหม?",
+          "answer": "ไม่ได้ด้วยตัวเอง ควรใช้ร่วมกับการเข้ารหัสและการปิดบังข้อมูลถาวร"
+        }
+      ],
+      "conclusion": [
+        "ลายน้ำที่พอดีช่วยแยกฉบับร่างออกจากฉบับจริงและคุ้มครองงานตัวอย่าง ลองใช้ [เพิ่มลายน้ำ](/add-watermark) ในเบราว์เซอร์ได้เลย"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "vi",
+      "slug": "chen-watermark-pdf-chu-logo",
+      "title": "Chèn watermark vào PDF: Đóng dấu BẢN NHÁP, MẬT hoặc logo",
+      "shortTitle": "Chèn watermark PDF",
+      "category": "Hướng dẫn chỉnh sửa",
+      "tags": [
+        "Watermark PDF",
+        "Đóng dấu mật",
+        "Logo PDF",
+        "Cục bộ"
+      ],
+      "seoTitle": "Chèn watermark PDF miễn phí — Chữ và logo PNG",
+      "seoDescription": "Đóng dấu chéo, giữa trang hoặc lặp lưới chữ MẬT, BẢN NHÁP hay logo PNG trong suốt với tùy chỉnh độ mờ và màu ngay trong trình duyệt.",
+      "keywords": [
+        "chèn watermark pdf miễn phí",
+        "đóng dấu bản nháp pdf",
+        "chèn logo chìm pdf",
+        "thêm dấu mờ pdf"
+      ],
+      "featuredImageAlt": "Chèn dấu mờ chữ chéo bán trong suốt và logo công ty trên các trang PDF",
+      "visualGuideAlt": "Hướng dẫn độ mờ 12-25 phần trăm, bố cục chéo hoặc lưới và lưu ý bảo mật",
+      "visualGuideCaption": "Đóng dấu BẢN NHÁP, MẬT hoặc logo PNG trong suốt cục bộ không cần tải lên.",
+      "excerpt": "Đánh dấu bản nháp hợp đồng hoặc mẫu thiết kế bằng watermark chữ hay logo ngay trong trình duyệt.",
+      "intro": [
+        "Gửi báo giá chưa chốt hoặc mẫu thiết kế không đánh dấu dễ khiến người nhận nhầm bản cũ là bản chính.",
+        "Với [Thêm watermark](/add-watermark), bạn chèn chữ MẬT, BẢN NHÁP hoặc logo PNG ngay trong RAM trình duyệt mà không tải tệp lên máy chủ."
+      ],
+      "sections": [
+        {
+          "heading": "So sánh watermark chữ và logo PNG",
+          "paragraphs": [
+            "Chọn kiểu phù hợp để báo trạng thái tài liệu hay khẳng định thương hiệu."
+          ],
+          "bullets": [
+            "Chữ vector: hợp với BẢN NHÁP, MẬT, MẪU và luôn sắc nét.",
+            "Logo PNG: lý tưởng cho đơn vị thiết kế gắn dấu trong suốt.",
+            "Chéo giữa trang: giữ báo cáo gọn gàng dễ đọc.",
+            "Lưới lặp lại: khó cắt bỏ khỏi portfolio và bản xem trước."
+          ],
+          "subsections": [
+            {
+              "heading": "Lưu ý bảo mật trung thực",
+              "paragraphs": [
+                "Watermark chỉ mang tính cảnh báo thị giác. Hãy dùng [Bảo vệ PDF](/protect-pdf) để khóa mật khẩu và [Che mờ/Xóa nhạy cảm](/redact-pdf) để xóa dữ liệu mật."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước chèn watermark lên mọi trang PDF",
+          "paragraphs": [
+            "Điều chỉnh độ mờ, góc xoay và màu trước khi tải:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Thêm watermark](/add-watermark) và tải tệp PDF.",
+            "Bước 2: Nhập chữ hoặc chọn logo PNG nền trong suốt.",
+            "Bước 3: Chỉnh độ mờ 12–25%, góc 45°, màu và chế độ đơn hay lặp.",
+            "Bước 4: Áp dụng, kiểm tra độ rõ và tải bản sạch."
+          ]
+        },
+        {
+          "heading": "Mẹo in ấn và kiểm tra trang dọc ngang",
+          "paragraphs": [
+            "Màu xám nhẹ ở độ mờ 12–25% vừa rõ vừa không che bảng số liệu. Khi PDF lẫn trang dọc và ngang, hãy xem kỹ sau khi lưu để chữ không bị cắt lề. Dưới 8% dấu mờ dễ biến mất trên máy in laser nhạt mực; hãy giữ bản gốc chưa đóng dấu. Cần gắn logo một góc thì dùng [Thêm ảnh vào PDF](/add-images-to-pdf), rồi ký bằng [Ký PDF](/sign-pdf).",
+            "Trước khi gửi cho khách hàng hoặc đối tác, hãy mở lại tệp PDF đã đóng dấu ở mức 100% trên máy tính và điện thoại để chắc chắn chữ nhỏ, số liệu và bảng biểu vẫn hiển thị rõ nét, không bị mờ hay lệch lề."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Độ mờ bao nhiêu dễ đọc nhất?",
+          "answer": "Khoảng 12–25% giúp thấy rõ dấu mờ mà vẫn đọc văn bản thoải mái."
+        },
+        {
+          "question": "Có chèn được logo PNG trong suốt không?",
+          "answer": "Có, hỗ trợ cả chữ tùy chỉnh và logo PNG/JPG trong suốt."
+        },
+        {
+          "question": "Watermark có chặn sao chép PDF không?",
+          "answer": "Không. Cần kết hợp Bảo vệ PDF và công cụ xóa vĩnh viễn dữ liệu."
+        }
+      ],
+      "conclusion": [
+        "Watermark tinh tế tách bạch bản nháp và bản chính rất hiệu quả. Mở [Thêm watermark](/add-watermark) ngay."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "sv",
+      "slug": "lagg-till-vattenstampel-pdf-text-logotyp",
+      "title": "Lägg till vattenstämpel i PDF: Märk med UTKAST, KONFIDENTIELLT eller logotyp",
+      "shortTitle": "Vattenstämpel i PDF",
+      "category": "Redigeringsguider",
+      "tags": [
+        "PDF vattenstämpel",
+        "Konfidentiellt",
+        "Logotyp PDF",
+        "Lokal redigering"
+      ],
+      "seoTitle": "Lägg till vattenstämpel i PDF gratis — Text & logotyp",
+      "seoDescription": "Stämpla diagonala, centrerade eller upprepade KONFIDENTIELLT-, UTKAST- eller transparenta PNG-logotyper med opacitet och färg i webbläsaren.",
+      "keywords": [
+        "lägga till vattenstämpel pdf gratis",
+        "utkast stämpel pdf",
+        "logotyp vattenstämpel pdf",
+        "watermark pdf lokalt"
+      ],
+      "featuredImageAlt": "Halvtransparenta diagonala text- och företagslogotyper som vattenstämplar på PDF-sidor",
+      "visualGuideAlt": "Visuell guide för 12–25 procents opacitet, diagonal eller rutnätsplacering och säkerhetsgränser",
+      "visualGuideCaption": "Stämpla diskreta UTKAST-, KONFIDENTIELLT- eller PNG-logotyper lokalt utan uppladdning.",
+      "excerpt": "Skydda preliminära offerter och portfolioprover med anpassade text- eller logovattenstämplar direkt i webbläsaren.",
+      "intro": [
+        "Att dela en ofärdig offert, intern riktlinje eller designskiss utan tydlig märkning skapar lätt förvirring: en tidig version tas för slutgiltig eller sprids utan godkännande.",
+        "Med [Lägg till vattenstämplar](/add-watermark) placerar du text som UTKAST eller KONFIDENTIELLT eller en transparent PNG-logotyp direkt i webbläsarens minne utan att ladda upp känsliga dokument."
+      ],
+      "sections": [
+        {
+          "heading": "Textvattenstämpel jämfört med transparent PNG-logotyp",
+          "paragraphs": [
+            "Välj stil beroende på om du vill visa dokumentets status eller markera avsändare och varumärke."
+          ],
+          "bullets": [
+            "Vektortext: passar perfekt för UTKAST, KONFIDENTIELLT, PROV och INTERN KOPIA i alla zoomlägen.",
+            "Bildlogotyp: utmärkt för byråer, arkitekter och fotografer med transparent PNG-emblem.",
+            "Centrerad diagonal: håller texttunga avtal och rapporter prydliga.",
+            "Upprepat mönster: gör det svårare att beskära bort ursprunget från designprover."
+          ],
+          "subsections": [
+            {
+              "heading": "Ärlig säkerhetsnotis: inte ett lås",
+              "paragraphs": [
+                "En vattenstämpel avskräcker men stoppar inte åtkomst. Använd [Skydda PDF](/protect-pdf) för lösenord och [Maskera PDF](/redact-pdf) för att radera hemlig text permanent."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Stämpla alla PDF-sidor",
+          "paragraphs": [
+            "Anpassa opacitet, vinkel och färg innan du exporterar:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Lägg till vattenstämplar](/add-watermark) och ladda PDF-filen lokalt.",
+            "Steg 2: Skriv önskad text eller välj en transparent PNG-logotyp.",
+            "Steg 3: Ställ in 12–25 % opacitet, 45° diagonal vinkel, färg och enkel eller rutnätslayout.",
+            "Steg 4: Tillämpa stämpeln, kontrollera läsbarheten och ladda ned utan plattformslogotyp."
+          ]
+        },
+        {
+          "heading": "Läsbarhet, utskriftskontrast och blandade sidformat",
+          "paragraphs": [
+            "Alltför mörka stämplar skymmer siffror i ekonomiska tabeller och gör finstilta villkor tröttsamma att läsa. En dämpad skiffergrå eller svagt blå ton på 12 till 25 procents opacitet syns direkt utan att störa löptexten. Blandar dokumentet stående textsidor med liggande diagram bör du granska den nedladdade filen så att långa etiketter inte kapas vid marginalen. Gör gärna en snabb svartvit provutskrift eftersom extremt svaga värden under 8 procent kan försvinna på laserskrivare med lite toner. Spara alltid en ren originalkopia separat; för en logotyp i ett enda hörn väljer du [Lägg till bilder i PDF](/add-images-to-pdf) och färdiga avtal signeras sedan i [Signera PDF](/sign-pdf).",
+            "Öppna alltid den exporterade PDF-filen i 100 procents zoom på både dator och mobil innan du skickar den vidare så att siffror, fotnoter och tabellrader förblir skarpa."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Vilken opacitet ger bäst läsbarhet?",
+          "answer": "Mellan 12 och 25 procent syns stämpeln tydligt medan text och siffror förblir bekväma att läsa."
+        },
+        {
+          "question": "Kan jag använda företagets transparenta PNG-logotyp?",
+          "answer": "Ja. Både fri text och transparenta PNG- eller JPG-logotyper stöds."
+        },
+        {
+          "question": "Hindrar vattenstämpeln kopiering eller redigering?",
+          "answer": "Inte ensam. Kombinera med Skydda PDF och Maskera PDF för verkligt skydd."
+        }
+      ],
+      "conclusion": [
+        "Diskreta vattenstämplar håller isär utkast och original samt skyddar dina prover. Testa [Lägg till vattenstämplar](/add-watermark) lokalt."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "ca",
+      "slug": "afegir-marca-daigua-pdf-text-logo",
+      "title": "Afegir marca d’aigua a un PDF: Estampa ESBORRANY, CONFIDENCIAL o logo",
+      "shortTitle": "Marca d’aigua PDF",
+      "category": "Guies d’edició",
+      "tags": [
+        "Marca d’aigua PDF",
+        "Segell confidencial",
+        "Logo PDF",
+        "Privadesa"
+      ],
+      "seoTitle": "Afegir marca d’aigua PDF gratis — Text i logo",
+      "seoDescription": "Aplica marques d’aigua diagonals, centrades o en mosaic amb text CONFIDENCIAL o logo PNG transparent ajustant opacitat i color al navegador.",
+      "keywords": [
+        "afegir marca daigua pdf gratis",
+        "posar marca daigua pdf",
+        "segell esborrany pdf",
+        "logo marca daigua pdf"
+      ],
+      "featuredImageAlt": "Aplicació de marques d’aigua diagonals semitransparents de text i logo en pàgines PDF",
+      "visualGuideAlt": "Guia visual sobre opacitat del 12 al 25 per cent, disseny diagonal o mosaic i límits de seguretat",
+      "visualGuideCaption": "Estampa segells ESBORRANY, CONFIDENCIAL o logotips PNG transparents localment sense pujar fitxers.",
+      "excerpt": "Identifica pressupostos provisionals i mostres de portafoli amb marques d’aigua de text o logo ajustant opacitat i angle al navegador.",
+      "intro": [
+        "Compartir una proposta inacabada o mostres de disseny sense marcatge visual genera confusions: algú pren l’esborrany per definitiu o reutilitza els esbossos sense permís.",
+        "Amb [Afegir marques d’aigua](/add-watermark) estampes etiquetes com ESBORRANY o CONFIDENCIAL o un logo PNG transparent a la memòria local del navegador sense enviar documents a servidors externs."
+      ],
+      "sections": [
+        {
+          "heading": "Marca d’aigua de text o logotip PNG transparent",
+          "paragraphs": [
+            "L’opció adequada depèn de si vols indicar l’estat del document o remarcar l’autoria de la marca."
+          ],
+          "bullets": [
+            "Text vectorial: ideal per a ESBORRANY, CONFIDENCIAL, MOSTRA o CÒPIA INTERNA amb nitidesa total.",
+            "Logotip d’imatge: òptim per a agències, arquitectes i fotògrafs amb un emblema PNG transparent.",
+            "Diagonal centrada: manté nets els contractes i informes extensos.",
+            "Mosaic repetit: dificulta retallar l’atribució en portafolis i proves visuals."
+          ],
+          "subsections": [
+            {
+              "heading": "Avís honest de seguretat: no és un cadenat",
+              "paragraphs": [
+                "Una marca d’aigua dissuadeix però no bloqueja l’accés. Per protegir amb contrasenya utilitza [Protegir PDF](/protect-pdf) i per esborrar dades secretes [Censurar PDF](/redact-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per estampar una marca d’aigua a cada pàgina",
+          "paragraphs": [
+            "Ajusta opacitat, rotació i color abans de desar el document:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Afegir marques d’aigua](/add-watermark) i carrega el PDF local.",
+            "Pas 2: Escriu l’etiqueta desitjada o puja un logotip PNG transparent.",
+            "Pas 3: Defineix opacitat 12–25 %, angle diagonal de 45°, color i col·locació única o en mosaic.",
+            "Pas 4: Aplica el segell, comprova el contrast i descarrega sense marques de plataforma."
+          ]
+        },
+        {
+          "heading": "Llegibilitat, contrast d’impressió i pàgines mixtes",
+          "paragraphs": [
+            "Els segells massa foscos dificulten la lectura de taules financeres i cansen la vista en clàusules petites. Un gris suau o blau apagat entre el 12 i el 25 per cent destaca immediatament sense molestar els paràgrafs. Si el fitxer barreja pàgines verticals i gràfics horitzontals, revisa la descàrrega per evitar que etiquetes llargues quedin tallades als marges. També convé fer una impressió de prova en blanc i negre, perquè opacitats sota el 8 per cent sovint desapareixen amb poc tòner. Desa sempre un original net apart; per a un logo en una sola cantonada usa [Afegir imatges a PDF](/add-images-to-pdf) i signa versions finals a [Signar PDF](/sign-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quina opacitat conserva millor la llegibilitat?",
+          "answer": "Entre el 12 i el 25 % la marca es veu al moment sense amagar paràgrafs ni xifres."
+        },
+        {
+          "question": "Puc fer servir un logotip PNG transparent?",
+          "answer": "Sí. S’admeten tant textos lliures com logotips PNG o JPG transparents."
+        },
+        {
+          "question": "Evita copiar o editar el contingut?",
+          "answer": "No per si sola. Combina-la amb Protegir PDF i Censurar PDF per a una protecció real."
+        }
+      ],
+      "conclusion": [
+        "Les marques discretes separen clarament esborranys i còpies finals protegint les teves mostres. Prova [Afegir marques d’aigua](/add-watermark) ara."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "bg",
+      "slug": "voden-znak-v-pdf-tekst-logo",
+      "title": "Добавяне на воден знак в PDF: Печат ЧЕРНОВА, ПОВЕРИТЕЛНО или лого",
+      "shortTitle": "Воден знак в PDF",
+      "category": "Ръководства за редакция",
+      "tags": [
+        "Воден знак PDF",
+        "Печат поверително",
+        "Лого в PDF",
+        "Локална обработка"
+      ],
+      "seoTitle": "Воден знак в PDF безплатно — Текст и лого PNG",
+      "seoDescription": "Поставяйте диагонални, центрирани или повтарящи се водни знаци ПОВЕРИТЕЛНО, ЧЕРНОВА или прозрачно PNG лого с избор на прозрачност и цвят в браузъра.",
+      "keywords": [
+        "воден знак в pdf безплатно",
+        "печат чернова pdf",
+        "лого воден знак pdf",
+        "добави watermark pdf"
+      ],
+      "featuredImageAlt": "Поставяне на полупрозрачни диагонални текстови и фирмени водни знаци върху PDF страници",
+      "visualGuideAlt": "Визуално ръководство за 12–25 процента прозрачност, диагонална или мрежова подредба и граници на сигурност",
+      "visualGuideCaption": "Поставяйте дискретни надписи ЧЕРНОВА, ПОВЕРИТЕЛНО или прозрачно PNG лого локално без качване.",
+      "excerpt": "Означете работни оферти и портфолио мостри с текстови или графични водни знаци директно в браузъра.",
+      "intro": [
+        "Споделянето на неокончателна оферта, вътрешна чернова или дизайнерска проба без визуален знак често води до объркване: стара версия се приема за финална или мостри се разпространяват без разрешение.",
+        "С [Добавяне на водни знаци](/add-watermark) поставяте надписи ЧЕРНОВА и ПОВЕРИТЕЛНО или прозрачно PNG лого директно в паметта на браузъра без да качвате поверителни файлове."
+      ],
+      "sections": [
+        {
+          "heading": "Текстов воден знак спрямо прозрачно PNG лого",
+          "paragraphs": [
+            "Подходът зависи от това дали указвате статус на документа или показвате принадлежност към марката."
+          ],
+          "bullets": [
+            "Векторен текст: подходящ за ЧЕРНОВА, ПОВЕРИТЕЛНО, МОСТРА и остава остър при всяко увеличение.",
+            "Лого изображение: отличен избор за агенции, архитекти и фотографи с прозрачен PNG знак.",
+            "Диагонален в центъра: пази дългите договори и отчети чисти и подредени.",
+            "Повтаряща се мрежа: затруднява изрязването на авторството от портфолио и макети."
+          ],
+          "subsections": [
+            {
+              "heading": "Честна бележка за сигурност: не е криптиране",
+              "paragraphs": [
+                "Водният знак има възпиращ визуален ефект, но не заключва достъпа. Използвайте [Защити PDF](/protect-pdf) за парола и [Цензурирай PDF](/redact-pdf) за трайно изтриване на данни."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: Воден знак върху всяка страница",
+          "paragraphs": [
+            "Настройте прозрачността, наклона и цвета преди изтегляне:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Добавяне на водни знаци](/add-watermark) и заредете локален PDF файл.",
+            "Стъпка 2: Въведете текст или качете прозрачно PNG лого.",
+            "Стъпка 3: Задайте 12–25 % прозрачност, ъгъл 45°, цвят и единичен или мрежов режим.",
+            "Стъпка 4: Приложете знака, проверете четимостта и изтеглете без външни логотипи."
+          ]
+        },
+        {
+          "heading": "Четимост, контраст при печат и смесена ориентация",
+          "paragraphs": [
+            "Прекалено тъмните печати закриват числата във финансови таблици и затрудняват четенето на дребни клаузи. Нежно сиво или приглушено синьо при прозрачност от 12 до 25 процента се забелязва веднага без да натоварва очите. Ако документът смесва вертикални страници с хоризонтални диаграми, проверете изтегления файл, за да не се отрежат дълги надписи в полетата. При черно-бял печат направете една пробна страница, защото стойности под 8 процента често изчезват при слаб тонер. Пазете чист оригинал отделно; за лого само в ъгъл използвайте [Добавяне на изображения в PDF](/add-images-to-pdf), а готовите договори подпишете чрез [Подпиши PDF](/sign-pdf).",
+            "Преди изпращане проверете готовия PDF на компютър и телефон при 100 процента увеличение, за да се уверите, че цифрите и дребният текст остават ясни."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Каква прозрачност запазва най-добра четимост?",
+          "answer": "Между 12 и 25 процента знакът личи ясно, докато текстът и числата остават лесни за четене."
+        },
+        {
+          "question": "Мога ли да използвам прозрачно PNG лого?",
+          "answer": "Да. Поддържат се както текстов надпис, така и прозрачни PNG и JPG лога."
+        },
+        {
+          "question": "Пречи ли водният знак на копирането?",
+          "answer": "Не самостоятелно. За истинска защита добавете криптиране и трайно заличаване."
+        }
+      ],
+      "conclusion": [
+        "Дискретните водни знаци ясно разделят черновите от финалните копия и пазят мострите. Изпробвайте [Добавяне на водни знаци](/add-watermark) локално."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "el",
+      "slug": "prosthiki-ydatografimatos-pdf-keimeno-logo",
+      "title": "Προσθήκη υδατογραφήματος σε PDF: Σφραγίδα ΠΡΟΣΧΕΔΙΟ, ΕΜΠΙΣΤΕΥΤΙΚΟ ή λογότυπο",
+      "shortTitle": "Υδατογράφημα σε PDF",
+      "category": "Οδηγοί επεξεργασίας",
+      "tags": [
+        "Υδατογράφημα PDF",
+        "Σφραγίδα εμπιστευτικό",
+        "Λογότυπο PDF",
+        "Τοπική χρήση"
+      ],
+      "seoTitle": "Υδατογράφημα σε PDF δωρεάν — Κείμενο και λογότυπο",
+      "seoDescription": "Τοποθετήστε διαγώνια, κεντρικά ή επαναλαμβανόμενα υδατογραφήματα ΕΜΠΙΣΤΕΥΤΙΚΟ, ΠΡΟΣΧΕΔΙΟ ή διαφανές PNG λογότυπο με ρύθμιση αδιαφάνειας στον browser.",
+      "keywords": [
+        "υδατογράφημα σε pdf δωρεάν",
+        "σφραγίδα πρόχειρο pdf",
+        "λογότυπο υδατογράφημα pdf",
+        "watermark pdf ελληνικά"
+      ],
+      "featuredImageAlt": "Εφαρμογή ημιδιαφανών διαγώνιων υδατογραφημάτων κειμένου και λογοτύπου σε σελίδες PDF",
+      "visualGuideAlt": "Οπτικός οδηγός αδιαφάνειας 12–25 τοις εκατό, διαγώνιας ή πλέγματος διάταξης και ορίων ασφάλειας",
+      "visualGuideCaption": "Εφαρμόστε διακριτικές σφραγίδες ΠΡΟΣΧΕΔΙΟ, ΕΜΠΙΣΤΕΥΤΙΚΟ ή PNG λογότυπο τοπικά χωρίς μεταφόρτωση.",
+      "excerpt": "Προστατέψτε πρόχειρες προσφορές και δείγματα portfolio με υδατογραφήματα κειμένου ή λογοτύπου απευθείας στον browser σας.",
+      "intro": [
+        "Η αποστολή μιας ημιτελούς προσφοράς, εσωτερικού σχεδίου ή δείγματος χωρίς οπτική σήμανση προκαλεί συχνά παρεξηγήσεις: μια παλαιότερη έκδοση εκλαμβάνεται ως τελική ή κυκλοφορεί χωρίς άδεια.",
+        "Με την [Προσθήκη υδατογραφημάτων](/add-watermark) σφραγίζετε κείμενο όπως ΠΡΟΣΧΕΔΙΟ ή ΕΜΠΙΣΤΕΥΤΙΚΟ είτε ένα διαφανές PNG λογότυπο απευθείας στη μνήμη του browser χωρίς μεταφόρτωση."
+      ],
+      "sections": [
+        {
+          "heading": "Υδατογράφημα κειμένου έναντι διαφανούς PNG λογοτύπου",
+          "paragraphs": [
+            "Επιλέξτε τη μορφή ανάλογα με το αν δηλώνετε κατάσταση εγγράφου ή προέλευση επωνυμίας."
+          ],
+          "bullets": [
+            "Διανυσματικό κείμενο: ιδανικό για ΠΡΟΣΧΕΔΙΟ, ΕΜΠΙΣΤΕΥΤΙΚΟ και ΔΕΙΓΜΑ με απόλυτη ευκρίνεια.",
+            "Λογότυπο εικόνας: εξαιρετικό για γραφεία, αρχιτέκτονες και φωτογράφους με διαφανές PNG.",
+            "Διαγώνιο στο κέντρο: διατηρεί καθαρές τις συμβάσεις και τις εκτενείς εκθέσεις.",
+            "Επαναλαμβανόμενο πλέγμα: δυσκολεύει την περικοπή της υπογραφής από δείγματα portfolio."
+          ],
+          "subsections": [
+            {
+              "heading": "Ειλικρινής σημείωση ασφάλειας: δεν αποτελεί κλείδωμα",
+              "paragraphs": [
+                "Το υδατογράφημα αποτρέπει οπτικά αλλά δεν εμποδίζει την πρόσβαση. Χρησιμοποιήστε [Προστασία PDF](/protect-pdf) για κωδικό και [Απόκρυψη/Διαγραφή PDF](/redact-pdf) για μόνιμη εξάλειψη δεδομένων."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα για υδατογράφημα σε κάθε σελίδα PDF",
+          "paragraphs": [
+            "Ρυθμίστε αδιαφάνεια, γωνία και χρώμα πριν από την εξαγωγή:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε την [Προσθήκη υδατογραφημάτων](/add-watermark) και φορτώστε το τοπικό PDF.",
+            "Βήμα 2: Πληκτρολογήστε το κείμενο ή επιλέξτε ένα διαφανές PNG λογότυπο.",
+            "Βήμα 3: Ορίστε αδιαφάνεια 12–25 %, γωνία 45°, χρώμα και μονή ή πλέγματος διάταξη.",
+            "Βήμα 4: Εφαρμόστε τη σφραγίδα, ελέγξτε την αναγνωσιμότητα και κατεβάστε καθαρό αρχείο."
+          ]
+        },
+        {
+          "heading": "Αναγνωσιμότητα, αντίθεση εκτύπωσης και μικτός προσανατολισμός",
+          "paragraphs": [
+            "Οι πολύ σκούρες σφραγίδες καλύπτουν αριθμούς σε οικονομικούς πίνακες και κουράζουν στην ανάγνωση μικρών όρων. Ένα απαλό γκρι ή ήπιο μπλε με αδιαφάνεια 12 έως 25 τοις εκατό ξεχωρίζει αμέσως χωρίς να εμποδίζει τις παραγράφους. Αν το αρχείο συνδυάζει κάθετες σελίδες με οριζόντια γραφήματα, ελέγξτε τη λήψη ώστε μεγάλα κείμενα να μην κόβονται στα περιθώρια. Για ασπρόμαυρες εκτυπώσεις κάντε μία δοκιμή, καθώς τιμές κάτω από 8 τοις εκατό χάνονται εύκολα με χαμηλό τόνερ. Κρατάτε πάντα ένα καθαρό πρωτότυπο ξεχωριστά· για λογότυπο μόνο σε γωνία ανοίξτε [Προσθήκη εικόνων σε PDF](/add-images-to-pdf) και υπογράψτε με [Υπογραφή PDF](/sign-pdf).",
+            "Πριν από την αποστολή, ανοίξτε το τελικό PDF σε υπολογιστή και κινητό στο 100 τοις εκατό για να επιβεβαιώσετε ότι οι αριθμοί, οι υποσημειώσεις και οι πίνακες παραμένουν απόλυτα καθαροί."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ποια αδιαφάνεια διατηρεί το κείμενο ευανάγνωστο;",
+          "answer": "Μεταξύ 12 και 25 τοις εκατό το υδατογράφημα φαίνεται καθαρά χωρίς να δυσκολεύει την ανάγνωση."
+        },
+        {
+          "question": "Μπορώ να χρησιμοποιήσω διαφανές PNG λογότυπο;",
+          "answer": "Ναι. Υποστηρίζονται τόσο κείμενα όσο και διαφανή λογότυπα PNG και JPG."
+        },
+        {
+          "question": "Εμποδίζει το υδατογράφημα την αντιγραφή;",
+          "answer": "Όχι μόνο του. Συνδυάστε το με Προστασία PDF και μόνιμη απόκρυψη δεδομένων."
+        }
+      ],
+      "conclusion": [
+        "Τα διακριτικά υδατογραφήματα ξεχωρίζουν προσχέδια από τελικά αντίγραφα χωρίς να χαλάνε την ανάγνωση. Δοκιμάστε την [Προσθήκη υδατογραφημάτων](/add-watermark) τοπικά."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "uk",
+      "slug": "vodyanyj-znak-u-pdf-tekst-logo",
+      "title": "Додати водяний знак у PDF: штамп ЧЕРНЕТКА, КОНФІДЕНЦІЙНО або логотип",
+      "shortTitle": "Водяний знак у PDF",
+      "category": "Посібники з редагування",
+      "tags": [
+        "Водяний знак PDF",
+        "Штамп конфіденційно",
+        "Логотип PDF",
+        "Локально"
+      ],
+      "seoTitle": "Водяний знак у PDF безкоштовно — текст і лого PNG",
+      "seoDescription": "Додавайте діагональні, центральні або сітчасті водяні знаки КОНФІДЕНЦІЙНО, ЧЕРНЕТКА чи прозорий PNG-логотип із вибором прозорості прямо в браузері.",
+      "keywords": [
+        "додати водяний знак pdf безкоштовно",
+        "штамп чернетка pdf",
+        "логотип водяний знак pdf",
+        "watermark pdf онлайн"
+      ],
+      "featuredImageAlt": "Нанесення напівпрозорих діагональних текстових і логотипних водяних знаків на сторінки PDF",
+      "visualGuideAlt": "Наочна схема прозорості 12–25 відсотків, діагонального чи сітчастого макета та меж безпеки",
+      "visualGuideCaption": "Ставте охайні написи ЧЕРНЕТКА, КОНФІДЕНЦІЙНО або прозорий PNG-логотип локально без завантаження.",
+      "excerpt": "Позначайте чернетки договорів і зразки портфоліо текстовими або графічними водяними знаками просто в браузері.",
+      "intro": [
+        "Надсилання нефіналізованої пропозиції, внутрішньої чернетки або макета без візуальної позначки часто викликає плутанину: ранній варіант сприймають як остаточний або поширюють зразки без дозволу.",
+        "Завдяки [Додати водяні знаки](/add-watermark) ви наносите написи ЧЕРНЕТКА та КОНФІДЕНЦІЙНО або прозорий PNG-логотип прямо в пам’яті браузера без передачі файлів на сервери."
+      ],
+      "sections": [
+        {
+          "heading": "Текстовий водяний знак проти прозорого PNG-логотипа",
+          "paragraphs": [
+            "Вибір залежить від того, чи потрібно позначити статус документа або закріпити належність бренду."
+          ],
+          "bullets": [
+            "Векторний текст: підходить для позначок ЧЕРНЕТКА, КОНФІДЕНЦІЙНО, ЗРАЗОК із чіткістю на будь-якому масштабі.",
+            "Логотип PNG: оптимальний для агенцій, архітекторів і фотографів із прозорою емблемою.",
+            "По діагоналі в центрі: зберігає охайний вигляд текстових угод і звітів.",
+            "Повторювана сітка: ускладнює обрізання авторства на портфоліо та візуальних пробах."
+          ],
+          "subsections": [
+            {
+              "heading": "Чесна примітка безпеки: це не замок",
+              "paragraphs": [
+                "Водяний знак лише візуально стримує, але не закриває доступ. Для пароля використовуйте [Захистити PDF](/protect-pdf), а для повного знищення даних — [Редагування/Цензура PDF](/redact-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Як нанести водяний знак на всі сторінки PDF",
+          "paragraphs": [
+            "Налаштуйте прозорість, кут і колір перед експортом:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Додати водяні знаки](/add-watermark) та завантажте локальний PDF.",
+            "Крок 2: Введіть текст або оберіть прозорий PNG-логотип.",
+            "Крок 3: Задайте 12–25 % прозорості, нахил 45°, колір і одиночний або сітчастий режим.",
+            "Крок 4: Застосуйте знак, перевірте читабельність та скачайте файл без сторонніх лого."
+          ]
+        },
+        {
+          "heading": "Читабельність, контраст друку та змішана орієнтація",
+          "paragraphs": [
+            "Занадто темні штампи перекривають фінансові таблиці й ускладнюють читання дрібних юридичних пунктів. Стриманий сланцево-сірий або приглушений синій відтінок на рівні 12–25 відсотків помітний одразу без перевантаження очей. Якщо файл поєднує книжкові сторінки з альбомними графіками, перегляньте результат після завантаження, щоб довгий текст не обрізався біля країв. Для чорно-білого принтера зробіть пробний відбиток однієї сторінки, бо значення нижче 8 відсотків зникають за малого тонера. Завжди зберігайте чистий оригінал окремо; лого лише в куті ставте через [Додати зображення в PDF](/add-images-to-pdf), а підпис виконайте в [Підписати PDF](/sign-pdf).",
+            "Перед надсиланням клієнтам або колегам обов’язково відкрийте готовий файл у масштабі 100 відсотків на комп’ютері й телефоні, щоб перевірити чіткість цифр, виносок і меж таблиць. Чистий оригінал краще тримати в окремій папці для подальших правок.",
+            "Цей простий крок гарантує охайний вигляд документів і на екрані, і на папері."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Яка прозорість найкомфортніша для читання?",
+          "answer": "Проміжок 12–25 % робить позначку помітною, не заважаючи читанню абзаців і цифр."
+        },
+        {
+          "question": "Чи підтримується прозорий PNG-логотип компанії?",
+          "answer": "Так. Працюють і довільний текст, і прозорі логотипи PNG та JPG."
+        },
+        {
+          "question": "Чи захищає водяний знак від копіювання?",
+          "answer": "Ні сам по собі. Додайте Захистити PDF та незворотне видалення секретних даних."
+        }
+      ],
+      "conclusion": [
+        "Стримані водяні знаки чітко відокремлюють чернетки від фіналів і бережуть ваші зразки. Спробуйте [Додати водяні знаки](/add-watermark) локально."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "ms",
+      "slug": "tambah-tera-air-pdf-teks-logo",
+      "title": "Tambah Tera Air PDF: Cop DRAF, SULIT atau Logo Syarikat",
+      "shortTitle": "Tambah Tera Air PDF",
+      "category": "Panduan Suntingan",
+      "tags": [
+        "Tera air PDF",
+        "Cop sulit",
+        "Logo PDF",
+        "Sunting tempatan"
+      ],
+      "seoTitle": "Tambah Tera Air PDF Percuma — Teks & Logo PNG",
+      "seoDescription": "Letakkan tera air menyerong, tengah atau grid berulang bertulis SULIT, DRAF atau logo PNG lutsinar dengan kawalan kelegapan dan warna di pelayar.",
+      "keywords": [
+        "tambah tera air pdf percuma",
+        "letak cop sulit pdf",
+        "logo watermark pdf",
+        "tera air draf pdf"
+      ],
+      "featuredImageAlt": "Penerapan tera air teks menyerong separa lutsinar dan logo syarikat pada halaman PDF",
+      "visualGuideAlt": "Panduan visual kelegapan 12–25 peratus, susunan menyerong atau grid dan batas keselamatan",
+      "visualGuideCaption": "Cop penanda DRAF, SULIT atau logo PNG lutsinar secara tempatan tanpa memuat naik fail.",
+      "excerpt": "Lindungi cadangan awal dan sampel portfolio dengan tera air teks atau logo lutsinar bersama pelaras kelegapan terus dalam pelayar.",
+      "intro": [
+        "Menghantar sebut harga belum muktamad, draf dasar dalaman atau sampel reka bentuk tanpa tanda visual sering mengundang kekeliruan: versi lama dianggap muktamad atau sampel diedarkan tanpa izin.",
+        "Dengan [Tambah Tera Air](/add-watermark), anda boleh mengecop label DRAF, SULIT atau logo PNG lutsinar terus dalam memori pelayar tempatan tanpa memuat naik dokumen sensitif."
+      ],
+      "sections": [
+        {
+          "heading": "Tera Air Teks berbanding Logo PNG Lutsinar",
+          "paragraphs": [
+            "Pilihan terbaik bergantung kepada sama ada anda mahu menunjukkan status dokumen atau identiti pemilik jenama."
+          ],
+          "bullets": [
+            "Teks vektor: sesuai untuk DRAF, SULIT, SAMPEL atau DALAMAN dengan ketajaman penuh.",
+            "Logo imej: ideal untuk agensi, arkitek dan jurugambar menggunakan emblem PNG lutsinar.",
+            "Menyerong di tengah: memastikan kontrak dan laporan panjang kekal kemas.",
+            "Corak grid berulang: menyukarkan pemotongan atribusi pada portfolio dan bukti visual."
+          ],
+          "subsections": [
+            {
+              "heading": "Nota Keselamatan Jujur: Bukan Kunci Akses",
+              "paragraphs": [
+                "Tera air hanya memberi peringatan visual. Untuk sekatan kata laluan gunakan [Lindungi PDF](/protect-pdf) dan untuk memadam data rahsia secara kekal pakai [Redaksi PDF](/redact-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Meletakkan Tera Air pada Setiap Halaman PDF",
+          "paragraphs": [
+            "Laraskan kelegapan, sudut putaran dan warna sebelum mengeksport fail:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Tambah Tera Air](/add-watermark) dan muatkan fail PDF tempatan.",
+            "Langkah 2: Taip teks pilihan atau pilih logo PNG berlatar lutsinar.",
+            "Langkah 3: Tetapkan kelegapan 12–25 %, sudut 45°, warna dan mod tunggal atau grid.",
+            "Langkah 4: Guna tera air, semak kejelasan dan muat turun tanpa tanda platform."
+          ]
+        },
+        {
+          "heading": "Keterbacaan, Kontras Cetakan dan Orientasi Halaman Bercampur",
+          "paragraphs": [
+            "Cop yang terlalu gelap menutupi angka jadual kewangan dan menyukarkan pembacaan klausa kecil. Kelabu lembut atau biru pudar pada kelegapan 12 hingga 25 peratus jelas kelihatan tanpa mengganggu perenggan utama. Jika fail mencampurkan halaman potret dengan carta landskap, semak hasil muat turun supaya teks panjang tidak terpotong di tepi jidar. Untuk cetakan hitam putih pejabat, lakukan ujian satu halaman kerana nilai terlalu cair di bawah 8 peratus mudah hilang apabila toner nipis. Simpan selalu salinan asal tanpa tera air; bagi logo di satu penjuru sahaja guna [Tambah Imej ke PDF](/add-images-to-pdf) dan tandatangani versi akhir melalui [Tandatangan PDF](/sign-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Berapa kelegapan terbaik supaya teks kekal jelas?",
+          "answer": "Antara 12 hingga 25 % memastikan tera air mudah dilihat sementara teks dan nombor kekal selesa dibaca."
+        },
+        {
+          "question": "Bolehkah saya guna logo PNG lutsinar syarikat?",
+          "answer": "Ya. Teks tersuai serta logo PNG dan JPG lutsinar disokong sepenuhnya."
+        },
+        {
+          "question": "Adakah tera air menghalang salinan atau suntingan?",
+          "answer": "Tidak sendiri. Gunakan Lindungi PDF dan Redaksi PDF untuk perlindungan sebenar."
+        }
+      ],
+      "conclusion": [
+        "Tera air yang seimbang membezakan draf daripada salinan muktamad serta menjaga sampel kerja anda. Cuba [Tambah Tera Air](/add-watermark) secara tempatan."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "cs",
+      "slug": "vodoznak-do-pdf-text-logo",
+      "title": "Vodoznak do PDF: Označte soubor jako NÁVRH, DŮVĚRNÉ nebo logo firmy",
+      "shortTitle": "Vodoznak do PDF",
+      "category": "Průvodce úpravami",
+      "tags": [
+        "Vodoznak PDF",
+        "Razítko důvěrné",
+        "Logo v PDF",
+        "Lokální úpravy"
+      ],
+      "seoTitle": "Vodoznak do PDF zdarma — Text a logo PNG",
+      "seoDescription": "Přidávejte šikmé, středové nebo dlaždicové vodoznaky DŮVĚRNÉ, NÁVRH či průhledné logo PNG s nastavením průhlednosti a barvy přímo v prohlížeči.",
+      "keywords": [
+        "vodoznak do pdf zdarma",
+        "razítko návrh pdf",
+        "logo jako vodoznak pdf",
+        "přidat watermark pdf"
+      ],
+      "featuredImageAlt": "Aplikace poloprůhledných šikmých textových a firemních vodoznaků na stránky PDF",
+      "visualGuideAlt": "Vizuální průvodce krytím 12–25 procent, šikmým či mřížkovým rozvržením a bezpečnostními limity",
+      "visualGuideCaption": "Vkládejte decentní popisky NÁVRH, DŮVĚRNÉ nebo průhledné logo PNG lokálně bez nahrávání souborů.",
+      "excerpt": "Odlište předběžné nabídky a ukázky portfolia pomocí textových či obrázkových vodoznaků přímo v paměti prohlížeče.",
+      "intro": [
+        "Sdílet rozpracovanou cenovou nabídku, interní koncept nebo grafickou ukázku bez jasného označení vede snadno ke zmatkům: někdo považuje návrh za finální nebo jej šíří dál bez souhlasu.",
+        "S nástrojem [Přidat vodoznaky](/add-watermark) nanesete texty NÁVRH či DŮVĚRNÉ nebo průhledné logo PNG přímo v prohlížeči bez odesílání citlivých nabídek na cizí servery."
+      ],
+      "sections": [
+        {
+          "heading": "Textový vodoznak oproti průhlednému logu PNG",
+          "paragraphs": [
+            "Zvolte podobu podle toho, zda chcete zdůraznit stav dokumentu, nebo označit původ značky."
+          ],
+          "bullets": [
+            "Vektorový text: ideální pro NÁVRH, DŮVĚRNÉ, VZOR a INTERNÍ — ostrý při každém přiblížení.",
+            "Obrázkové logo: skvělé pro agentury, architekty a fotografy s průhledným PNG znakem.",
+            "Šikmo uprostřed: udržuje dlouhé smlouvy i zprávy čisté a přehledné.",
+            "Dlaždicová mřížka: ztěžuje oříznutí autorství na ukázkách a portfoliu."
+          ],
+          "subsections": [
+            {
+              "heading": "Poctivá bezpečnostní poznámka: není to zámek",
+              "paragraphs": [
+                "Vodoznak působí vizuálně, ale nebrání otevření. Pro heslo použijte [Zabezpečit PDF](/protect-pdf) a pro trvalé zničení dat [Redigovat/Začernit PDF](/redact-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak vložit vodoznak na každou stránku PDF",
+          "paragraphs": [
+            "Upravte krytí, úhel otočení i barvu ještě před stažením:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Přidat vodoznaky](/add-watermark) a načtěte lokální PDF.",
+            "Krok 2: Zadejte text nebo nahrajte logo PNG s průhledným pozadím.",
+            "Krok 3: Nastavte krytí 12–25 %, úhel 45°, barvu a jednoduché nebo mřížkové umístění.",
+            "Krok 4: Použijte vodoznak, ověřte čitelnost a stáhněte čistý výstup bez cizích log."
+          ]
+        },
+        {
+          "heading": "Čitelnost, kontrast tisku a smíšená orientace stránek",
+          "paragraphs": [
+            "Příliš tmavé značky zakrývají čísla ve finančních tabulkách a komplikují čtení malých smluvních bodů. Jemná břidlicová šedá nebo tlumená modrá při krytí 12 až 25 procent je okamžitě viditelná bez zatížení očí. Pokud dokument střídá stránky na výšku a grafy na šířku, překontrolujte stažený soubor, aby dlouhé popisky nebyly oříznuté u okrajů. Při černobílém tisku v kanceláři doporučujeme nejprve zkusit jednu stranu, protože velmi světlé tóny pod 8 procent snadno zmizí při slabém toneru. Vždy uchovejte čistý originál zvlášť; logo pouze v rohu vložíte v [Přidat obrázky do PDF](/add-images-to-pdf) a finální smlouvu podepíšete přes [Podepsat PDF](/sign-pdf).",
+            "Před odesláním klientům otevřete výsledný PDF soubor na počítači i mobilu při stoprocentním zvětšení a ověřte, že drobný text, poznámky a čísla v tabulkách zůstávají snadno čitelné."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jaké krytí zachová nejlepší čitelnost textu?",
+          "answer": "Hodnota 12 až 25 procent je výrazná na první pohled, ale text i čísla zůstávají pohodlně čitelné."
+        },
+        {
+          "question": "Mohu použít firemní logo PNG bez pozadí?",
+          "answer": "Ano. Podporován je jak vlastní text, tak průhledná loga PNG i JPG."
+        },
+        {
+          "question": "Zabrání vodoznak kopírování nebo úpravám?",
+          "answer": "Ne sám o sobě. Pro skutečné zabezpečení přidejte šifrování a trvalé začernění."
+        }
+      ],
+      "conclusion": [
+        "Decentní vodoznaky jasně oddělují návrhy od konečných kopií a chrání vaše ukázky. Vyzkoušejte [Přidat vodoznaky](/add-watermark) lokálně."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-32",
+      "sourceSlug": "add-watermark-to-pdf-text-logo-guide",
+      "locale": "ur",
+      "slug": "pdf-par-watermark-kaise-lagaye-text-logo",
+      "title": "PDF میں واٹر مارک لگائیں: DRAFT، CONFIDENTIAL یا کمپنی کا لوگو",
+      "shortTitle": "واٹر مارک PDF گائیڈ",
+      "category": "ایڈیٹنگ گائیڈز",
+      "tags": [
+        "PDF واٹر مارک",
+        "خفیہ اسٹیمپ",
+        "لوگو واٹر مارک",
+        "لوکل ایڈیٹنگ"
+      ],
+      "seoTitle": "PDF پر مفت واٹر مارک لگائیں — ٹیکسٹ اور لوگو",
+      "seoDescription": "اپنے براؤزر میں ترچھا، درمیانی یا بار بار دہرانے والا CONFIDENTIAL، DRAFT یا شفاف PNG لوگو واٹر مارک شفافیت اور رنگ کے ساتھ لگائیں۔",
+      "keywords": [
+        "pdf par watermark kaise lagaye",
+        "confidential stamp pdf urdu",
+        "pdf logo watermark free",
+        "watermark lagane ka tarika"
+      ],
+      "featuredImageAlt": "PDF صفحات پر نیم شفاف ترچھے ٹیکسٹ اور کمپنی لوگو واٹر مارک کا عملی منظر",
+      "visualGuideAlt": "12 سے 25 فیصد شفافیت، ترچھے یا ٹائل ڈیزائن اور حفاظتی حد کی بصری گائیڈ",
+      "visualGuideCaption": "فائلیں اپ لوڈ کیے بغیر لوکل براؤزر میں صاف DRAFT، CONFIDENTIAL یا PNG لوگو لگائیں۔",
+      "excerpt": "ڈرافٹ کوٹیشن یا پورٹ فولیو نمونوں کو براؤزر میں ہی شفافیت اور زاویہ سیٹ کر کے ٹیکسٹ یا لوگو واٹر مارک سے نمایاں کریں۔",
+      "intro": [
+        "ادھورا کوٹیشن، داخلی ڈرافٹ یا ڈیزائن سیمپل واضح نشان کے بغیر بھیجنے سے الجھن پیدا ہوتی ہے: پرانی کاپی فائنل سمجھ لی جاتی ہے یا نمونہ بغیر اجازت آگے چلا جاتا ہے۔ (PDF mein watermark lagane ka asaan tarika.)",
+        "[واٹر مارک شامل کریں](/add-watermark) کے ذریعے آپ DRAFT، CONFIDENTIAL یا شفاف PNG لوگو سیدھا براؤزر میموری میں لگاتے ہیں اور آپ کا خفیہ مسودہ کسی سرور پر نہیں جاتا۔"
+      ],
+      "sections": [
+        {
+          "heading": "ٹیکسٹ واٹر مارک بمقابلہ شفاف PNG لوگو",
+          "paragraphs": [
+            "ضرورت کے مطابق انتخاب کریں کہ آپ دستاویز کی حیثیت دکھانا چاہتے ہیں یا برانڈ کی پہچان۔"
+          ],
+          "bullets": [
+            "ویکٹر ٹیکسٹ: DRAFT، CONFIDENTIAL اور SAMPLE جیسے لیبل ہر زوم پر صاف رہتے ہیں۔",
+            "لوگو امیج: ایجنسیوں، معماروں اور فوٹوگرافرز کے لیے شفاف PNG نشان بہترین ہے۔",
+            "ترچھا درمیانی: لمبے معاہدوں اور رپورٹس کا صفحہ صاف رکھتا ہے۔",
+            "ٹائل گرڈ: نمونہ ڈیزائن سے نام یا لوگو کراپ کرنا مشکل بناتا ہے۔"
+          ],
+          "subsections": [
+            {
+              "heading": "اہم حفاظتی وضاحت: یہ پاس ورڈ لاک نہیں ہے",
+              "paragraphs": [
+                "واٹر مارک صرف ظاہری انتباہ ہے، رسائی نہیں روکتا۔ پاس ورڈ کے لیے [PDF محفوظ کریں](/protect-pdf) اور خفیہ نمبر مستقل مٹانے کے لیے [Redact PDF](/redact-pdf) استعمال کریں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ہر PDF صفحے پر واٹر مارک لگانے کے مراحل",
+          "paragraphs": [
+            "ڈاؤن لوڈ سے پہلے شفافیت، زاویہ اور رنگ ترتیب دیں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [واٹر مارک شامل کریں](/add-watermark) کھولیں اور لوکل PDF لوڈ کریں۔",
+            "مرحلہ 2: اپنی عبارت لکھیں یا شفاف پس منظر والا PNG لوگو منتخب کریں۔",
+            "مرحلہ 3: شفافیت 12 سے 25 فیصد، زاویہ 45°، رنگ اور سنگل یا ٹائل لے آؤٹ سیٹ کریں۔",
+            "مرحلہ 4: واٹر مارک لگا کر صفائی چیک کریں اور بغیر اضافی نشان ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "پڑھنے کی آسانی، پرنٹ کنٹراسٹ اور سیدھے ترچھے صفحات",
+          "paragraphs": [
+            "بہت گہرا اسٹیمپ مالی جدول کے ہندسے ڈھک دیتا ہے اور چھوٹی شقیں پڑھنا مشکل بناتا ہے۔ ہلکا سلیٹی گرے یا مدھم نیلا رنگ 12 سے 25 فیصد شفافیت پر صاف دکھائی دیتا ہے اور تحریر بھی واضح رہتی ہے۔ اگر فائل میں پورٹریٹ اور لینڈاسکیپ دونوں صفحات ہوں تو ڈاؤن لوڈ کے بعد دیکھ لیں کہ لمبا لفظ کنارے سے کٹ تو نہیں رہا۔ بلیک اینڈ وائٹ پرنٹ سے پہلے ایک صفحہ ٹیسٹ کریں کیونکہ 8 فیصد سے کم نشان کم ٹونر پر غائب ہو سکتے ہیں۔ اصل صاف فائل الگ رکھیں اور کونے میں صرف لوگو کے لیے [Add Images to PDF](/add-images-to-pdf) جبکہ فائنل دستخط کے لیے [Sign PDF](/sign-pdf) کھولیں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "تحریر صاف رکھنے کے لیے کتنی شفافیت بہتر ہے؟",
+          "answer": "12 سے 25 فیصد کے درمیان واٹر مارک فوراً نمایاں ہوتا ہے اور متن آرام سے پڑھا جا سکتا ہے۔"
+        },
+        {
+          "question": "کیا کمپنی کا شفاف PNG لوگو لگایا جا سکتا ہے؟",
+          "answer": "جی ہاں، ٹیکسٹ اور شفاف PNG یا JPG لوگو دونوں استعمال ہو سکتے ہیں۔"
+        },
+        {
+          "question": "کیا واٹر مارک سے کاپی یا ایڈیٹنگ رکتی ہے؟",
+          "answer": "نہیں، مکمل حفاظت کے لیے PDF Protect اور مستقل Redact PDF ساتھ استعمال کریں۔"
+        }
+      ],
+      "conclusion": [
+        "متوازن واٹر مارک ڈرافٹ اور فائنل کاپی میں واضح فرق رکھتا ہے۔ ابھی لوکل براؤزر میں [واٹر مارک شامل کریں](/add-watermark) آزمائیں۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}

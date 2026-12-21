@@ -1,0 +1,2285 @@
+{
+  "sourceId": "art-40",
+  "sourceSlug": "pdf-to-notes-study-outlines-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "es",
+      "slug": "pdf-a-notas-esquemas-estudio-cornell",
+      "title": "PDF a Notas: Convierte apuntes y clases en esquemas de estudio claros",
+      "shortTitle": "PDF a Notas de estudio",
+      "category": "Guías de IA y OCR",
+      "tags": [
+        "PDF a Notas",
+        "Apuntes de estudio",
+        "Método Cornell",
+        "Exámenes"
+      ],
+      "seoTitle": "PDF a Notas gratis — Esquemas Cornell y glosario",
+      "seoDescription": "Convierte PDFs de clase y artículos en apuntes estructurados estilo Cornell, títulos temáticos, glosario y viñetas exportables a Markdown o Word.",
+      "keywords": [
+        "pdf a notas gratis",
+        "convertir pdf en apuntes",
+        "crear apuntes cornell desde pdf",
+        "pdf de clase a esquema"
+      ],
+      "featuredImageAlt": "Conversión de PDFs de clase densos en apuntes estilo Cornell, encabezados, términos clave y viñetas",
+      "visualGuideAlt": "Guía del flujo PDF a Notas estilo Cornell con exportación a Markdown para Notion/Obsidian o Word",
+      "visualGuideCaption": "Transforma clases y artículos en títulos escaneables, definiciones y notas de repaso activo para Notion u Obsidian.",
+      "excerpt": "¿Tienes 45 páginas de apuntes antes del examen? Convierte capítulos densos en esquemas Cornell, glosarios y viñetas editables.",
+      "intro": [
+        "Copiar definiciones a mano desde un PDF de cuarenta páginas hacia Word consume horas y deja poca energía para repasar activamente. Releer sin estructurar da falsa sensación de dominio.",
+        "Con [PDF a Notas](/pdf-to-notes) conviertes apuntes y artículos en esquemas estilo Cornell, encabezados claros y glosarios descargables en Markdown o Word, con procesamiento local y opción IA en la nube solo si lo autorizas."
+      ],
+      "sections": [
+        {
+          "heading": "Por qué las notas estructuradas superan al resumen simple",
+          "paragraphs": [
+            "Un resumen breve cuenta de qué trata el capítulo; las notas de estudio organizan el contenido para que puedas autoevaluarte:"
+          ],
+          "bullets": [
+            "Encabezados temáticos: reflejan cada concepto para repasar capítulos en segundos.",
+            "Estructura Cornell: separa preguntas guía, ideas clave y síntesis para recuerdo activo.",
+            "Glosario automático: reúne términos recurrentes junto a explicaciones claras.",
+            "Exportación abierta: descarga en Markdown (.md) para Notion/Obsidian o Word (.docx) editable."
+          ],
+          "subsections": [
+            {
+              "heading": "Convertir capítulos escaneados en apuntes limpios",
+              "paragraphs": [
+                "Si tu profesor subió páginas escaneadas como imagen, pásalas antes por [OCR PDF](/ocr-pdf) para añadir texto seleccionable y lograr esquemas precisos."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cómo convertir un PDF de clase en notas paso a paso",
+          "paragraphs": [
+            "Prepara apuntes listos para examen directamente en tu navegador:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [PDF a Notas](/pdf-to-notes) y sube tus apuntes, capítulo o artículo PDF.",
+            "Paso 2: Elige modo local sin subida — o autoriza síntesis IA en la nube solo si te conviene.",
+            "Paso 3: Revisa títulos, claves Cornell, glosario y viñetas junto al documento original.",
+            "Paso 4: Descarga como Markdown (.md) o Word (.docx) y añade ejemplos propios."
+          ]
+        },
+        {
+          "heading": "Importar a Notion, Obsidian y hábitos de recuerdo activo",
+          "paragraphs": [
+            "Al exportar formatos abiertos en lugar de encerrarte en una app propia, los archivos Markdown (.md) se abren directo en Obsidian, Notion o GitHub conservando títulos y listas. Si prefieres imprimir para estudiar en biblioteca o colaborar en grupo, descarga el archivo Word (.docx).",
+            "Divide manuales de 200 páginas por semanas con [Dividir PDF](/split-pdf) o [Extraer páginas PDF](/extract-pdf-pages) para glosarios más precisos, combina subrayado visual con [Resaltar PDF](/highlight-pdf) y resuelve dudas puntuales usando [Chatear con PDF](/chat-with-pdf). Verifica siempre fórmulas, citas y fechas frente al original."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Qué formatos de exportación ofrece PDF a Notas?",
+          "answer": "Puedes descargar apuntes estructurados en Markdown (.md) para Notion/Obsidian o en Word editable (.docx)."
+        },
+        {
+          "question": "¿Mis apuntes se envían a servidores externos?",
+          "answer": "La lectura es local; el texto solo se envía a la nube si activas explícitamente síntesis IA y nunca se almacena."
+        },
+        {
+          "question": "¿Sirve también para informes de oficina?",
+          "answer": "Sí. Profesionales lo usan para resumir manuales SOP y briefings en listas claras de equipo."
+        }
+      ],
+      "conclusion": [
+        "Los esquemas Cornell y glosarios eliminan horas de copiado manual para centrarte en comprender. Abre [PDF a Notas](/pdf-to-notes) para tu próximo tema."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "fr",
+      "slug": "pdf-vers-notes-fiches-revision-cornell",
+      "title": "PDF vers Notes : Transformez cours et articles en fiches de révision claires",
+      "shortTitle": "PDF vers Notes d’étude",
+      "category": "Guides IA et OCR",
+      "tags": [
+        "PDF vers Notes",
+        "Fiches de révision",
+        "Méthode Cornell",
+        "Examens"
+      ],
+      "seoTitle": "PDF vers Notes gratuit — Fiches Cornell et glossaire",
+      "seoDescription": "Convertissez PDF de cours et articles en notes structurées style Cornell, titres, glossaire et puces exportables en Markdown ou Word.",
+      "keywords": [
+        "pdf vers notes gratuit",
+        "transformer pdf en fiches",
+        "notes cornell depuis pdf",
+        "résumé cours pdf en plan"
+      ],
+      "featuredImageAlt": "Conversion de polycopiés PDF denses en fiches style Cornell avec titres, termes clés et puces",
+      "visualGuideAlt": "Flux PDF vers Notes Cornell avec export Markdown pour Notion/Obsidian ou Word",
+      "visualGuideCaption": "Transformez vos cours en titres lisibles, définitions et fiches de rappel actif prêtes pour Notion ou Word.",
+      "excerpt": "45 pages de cours à réviser avant vendredi ? Transformez les chapitres denses en fiches Cornell, glossaires et puces éditables.",
+      "intro": [
+        "Recopier à la main des définitions depuis un PDF de quarante pages prend des heures et laisse peu de place au rappel actif. Relire passivement ne suffit pas à mémoriser.",
+        "Avec [PDF vers Notes](/pdf-to-notes), vous générez des plans style Cornell, des titres thématiques et des glossaires téléchargeables en Markdown ou Word, avec traitement local et cloud optionnel sur accord."
+      ],
+      "sections": [
+        {
+          "heading": "Pourquoi des notes structurées surpassent un simple résumé",
+          "paragraphs": [
+            "Un court résumé décrit globalement le thème ; des fiches structurées permettent de se tester efficacement :"
+          ],
+          "bullets": [
+            "Titres thématiques : reflètent les notions majeures pour balayer un chapitre en secondes.",
+            "Structure Cornell : sépare repères, points clés et synthèse pour la révision active.",
+            "Glossaire ciblé : rassemble les termes récurrents accompagnés d’explications claires.",
+            "Exports ouverts : téléchargez en Markdown (.md) pour Notion/Obsidian ou en Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Traiter des chapitres scannés proprement",
+              "paragraphs": [
+                "Si un enseignant a fourni des pages photographiées, passez-les d’abord dans [OCR PDF](/ocr-pdf) afin de rendre le texte lisible et d’obtenir des fiches fidèles."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour convertir un PDF de cours en fiches",
+          "paragraphs": [
+            "Préparez vos fiches d’examen directement dans le navigateur :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [PDF vers Notes](/pdf-to-notes) et chargez votre polycopié ou article.",
+            "Étape 2 : Choisissez le mode local sans envoi — ou activez explicitement le cloud IA si souhaité.",
+            "Étape 3 : Vérifiez les titres, points Cornell, glossaire et puces face à l’original.",
+            "Étape 4 : Exportez en Markdown (.md) ou Word (.docx) puis ajoutez vos exemples personnels."
+          ]
+        },
+        {
+          "heading": "Import dans Notion, Obsidian et révision active",
+          "paragraphs": [
+            "Grâce aux formats ouverts, vos fichiers Markdown (.md) s’intègrent sans retouche dans Obsidian, Notion ou GitHub avec leurs titres et listes. Si vous préférez imprimer ou coéditer en groupe, optez pour le document Word (.docx).",
+            "Découpez un manuel de 200 pages par semaine avec [Diviser PDF](/split-pdf) ou [Extraire des pages PDF](/extract-pdf-pages) pour affiner le glossaire, surlignez d’abord dans [Surligner PDF](/highlight-pdf) et clarifiez un point précis via [Discuter avec un PDF](/chat-with-pdf). Vérifiez toujours formules, dates et citations."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quels formats propose PDF vers Notes ?",
+          "answer": "Téléchargez vos notes structurées en Markdown (.md) pour Notion/Obsidian ou en Word éditable (.docx)."
+        },
+        {
+          "question": "Mes cours sont-ils envoyés à des serveurs ?",
+          "answer": "La lecture est locale ; le texte ne part vers le cloud que si vous activez l’IA explicitement, sans stockage."
+        },
+        {
+          "question": "Est-ce utile aussi en entreprise ?",
+          "answer": "Oui. Les professionnels découpent procédures internes et rapports en listes de synthèse claires."
+        }
+      ],
+      "conclusion": [
+        "Les plans Cornell et glossaires évitent des heures de copie manuelle pour privilégier la compréhension. Ouvrez [PDF vers Notes](/pdf-to-notes) maintenant."
+      ],
+      "readTime": "5 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "de",
+      "slug": "pdf-zu-notizen-lernuebersichten-cornell",
+      "title": "PDF zu Notizen: Skripte und Vorlesungen in klare Lernübersichten umwandeln",
+      "shortTitle": "PDF zu Notizen",
+      "category": "KI- & OCR-Ratgeber",
+      "tags": [
+        "PDF zu Notizen",
+        "Lernnotizen",
+        "Cornell-Methode",
+        "Prüfungsvorbereitung"
+      ],
+      "seoTitle": "PDF zu Notizen gratis — Cornell-Übersicht & Glossar",
+      "seoDescription": "Verwandle Vorlesungs-PDFs und Artikel in strukturierte Cornell-Notizen, Überschriften, Glossare und Stichpunkte als Markdown oder Word (.docx).",
+      "keywords": [
+        "pdf zu notizen konverter",
+        "pdf in lernzettel umwandeln",
+        "cornell notizen aus pdf",
+        "vorlesung pdf zusammenfassen"
+      ],
+      "featuredImageAlt": "Umwandlung dichter Vorlesungs-PDFs in Cornell-Lernnotizen mit Überschriften, Begriffen und Stichpunkten",
+      "visualGuideAlt": "Cornell-Workflow von PDF zu Notizen mit Export in Markdown für Notion/Obsidian oder Word",
+      "visualGuideCaption": "Erzeuge übersichtliche Themenüberschriften, Definitionen und Lernpunkte für Notion, Obsidian oder Word.",
+      "excerpt": "45 Seiten Skript vor der Klausur? Verwandle dichte Kapitel in strukturierte Cornell-Notizen, Glossare und bearbeitbare Stichpunkte.",
+      "intro": [
+        "Definitionen aus einem vierzigseitigen PDF mühsam nach Word abzutippen kostet Stunden und lässt kaum Zeit fürs aktive Wiederholen. Passives Lesen allein prägt sich schlecht ein.",
+        "Mit [PDF zu Notizen](/pdf-to-notes) erstellst du Cornell-Gliederungen, Überschriften und Glossare als Markdown oder Word — lokal im Browser mit optionaler Cloud-KI nur auf Zustimmung."
+      ],
+      "sections": [
+        {
+          "heading": "Warum strukturierte Lernnotizen besser sind als reine Kurztexte",
+          "paragraphs": [
+            "Eine kurze Zusammenfassung nennt nur den Überblick; gute Lernzettel helfen dir aktiv beim Selbsttest:"
+          ],
+          "bullets": [
+            "Themenüberschriften: spiegeln Kernkonzepte wider für rasches Scannen.",
+            "Cornell-Aufbau: trennt Leitfragen, Kernaussagen und Fazit für aktives Erinnern.",
+            "Glossar-Definitionen: sammelt Fachbegriffe mit verständlichen Erklärungen.",
+            "Offene Formate: Export als Markdown (.md) für Notion/Obsidian oder Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Gescannte Lehrbuchkapitel vorbereiten",
+              "paragraphs": [
+                "Bei abfotografierten Buchseiten solltest du vorab [OCR PDF](/ocr-pdf) ausführen, damit erkennbarer Text für präzise Gliederungen vorliegt."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: Vorlesungs-PDF in Notizen umwandeln",
+          "paragraphs": [
+            "Erstelle prüfungsreife Übersichten direkt im Browser:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [PDF zu Notizen](/pdf-to-notes) und lade Skript oder Fachartikel hoch.",
+            "Schritt 2: Nutze den lokalen Modus ohne Upload — oder aktiviere Cloud-KI bewusst auf Wunsch.",
+            "Schritt 3: Prüfe Überschriften, Cornell-Punkte und Glossar anhand der Quelle.",
+            "Schritt 4: Speichere Markdown (.md) oder Word (.docx) und ergänze eigene Beispiele."
+          ]
+        },
+        {
+          "heading": "Import in Notion, Obsidian und aktives Lernen",
+          "paragraphs": [
+            "Dank offener Dateiformate lassen sich Markdown-Dateien (.md) sofort in Obsidian, Notion oder GitHub öffnen — Überschriften und Listen bleiben sauber erhalten. Für Papierausdrucke oder Gruppenarbeit lädst du einfach die Word-Datei (.docx) herunter.",
+            "Teile 200-seitige Bücher per [PDF teilen](/split-pdf) oder [PDF-Seiten extrahieren](/extract-pdf-pages) in Wochenkapitel auf, markiere Kernideen mit [PDF hervorheben](/highlight-pdf) und kläre Detailfragen in [Mit PDF chatten](/chat-with-pdf). Prüfe Formeln und Zitate stets im Original."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welche Exportformate bietet PDF zu Notizen?",
+          "answer": "Lade Notizen sauber als Markdown (.md) für Notion/Obsidian oder als Word (.docx) herunter."
+        },
+        {
+          "question": "Werden meine Skripte auf Server geschickt?",
+          "answer": "Das Auslesen ist lokal; Text geht nur nach ausdrücklicher Zustimmung kurz an die Cloud-KI und wird nicht gespeichert."
+        },
+        {
+          "question": "Eignet sich das Tool auch für Arbeitsdokumente?",
+          "answer": "Ja. Teams zerlegen damit lange Richtlinien und Berichte in übersichtliche Briefing-Listen."
+        }
+      ],
+      "conclusion": [
+        "Cornell-Gliederungen und Glossare sparen Stunden beim Abschreiben und fördern echtes Verständnis. Öffne [PDF zu Notizen](/pdf-to-notes) jetzt.",
+        "Übertragen Sie die erzeugte Gliederung direkt nach dem Export in Ihr Lernheft oder digitales Notizbuch und ergänzen Sie zu jedem Abschnitt zwei eigene Prüfungsfragen. Gerade bei umfangreichen Skripten und Fachartikeln sparen strukturierte Stichpunkte enorm viel Wiederholungszeit, da Kernaussagen, Begriffe und Beispiele übersichtlich voneinander getrennt bleiben. Prüfen Sie dabei stets Zahlen und Definitionen anhand der Ausgangsseiten, damit keine Feinheiten aus Tabellen oder Fußnoten verloren gehen."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "it",
+      "slug": "pdf-in-note-schemi-studio-cornell",
+      "title": "PDF in Note: Trasforma dispense e lezioni in schemi di studio chiari",
+      "shortTitle": "PDF in Note di studio",
+      "category": "Guide IA e OCR",
+      "tags": [
+        "PDF in Note",
+        "Appunti di studio",
+        "Metodo Cornell",
+        "Esami"
+      ],
+      "seoTitle": "PDF in Note gratis — Schemi Cornell e glossario",
+      "seoDescription": "Trasforma dispense e articoli PDF in appunti strutturati stile Cornell, titoli tematici, glossario ed elenchi esportabili in Markdown o Word.",
+      "keywords": [
+        "pdf in note gratis",
+        "trasformare pdf in appunti",
+        "schemi cornell da pdf",
+        "riassumere dispense pdf in schema"
+      ],
+      "featuredImageAlt": "Conversione di PDF universitari densi in appunti stile Cornell con titoli, termini chiave e punti elenco",
+      "visualGuideAlt": "Guida al flusso PDF in Note Cornell con esportazione Markdown per Notion/Obsidian o Word",
+      "visualGuideCaption": "Crea titoli chiari, definizioni e punti di ripasso attivo pronti per Notion, Obsidian o Word.",
+      "excerpt": "45 pagine di dispensa prima dell’esame? Trasforma capitoli densi in schemi Cornell, glossari e punti editabili.",
+      "intro": [
+        "Ricopiare definizioni a mano da un PDF di quaranta pagine in Word porta via ore e lascia poco tempo al ripasso attivo. Rileggere senza struttura non aiuta a ricordare.",
+        "Con [PDF in Note](/pdf-to-notes) ottieni schemi stile Cornell, titoli e glossari scaricabili in Markdown o Word con elaborazione locale e cloud solo su consenso."
+      ],
+      "sections": [
+        {
+          "heading": "Perché gli appunti strutturati superano il riassunto semplice",
+          "paragraphs": [
+            "Un breve riassunto descrive il tema; appunti ordinati ti permettono di metterti davvero alla prova:"
+          ],
+          "bullets": [
+            "Titoli tematici: rispecchiano i concetti chiave per scorrere il capitolo rapidamente.",
+            "Struttura Cornell: separa spunti, punti essenziali e sintesi per il richiamo attivo.",
+            "Glossario automatico: raccoglie termini ricorrenti con spiegazioni chiare.",
+            "Esportazione aperta: scarica Markdown (.md) per Notion/Obsidian o Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Preparare capitoli scansionati",
+              "paragraphs": [
+                "Se la dispensa contiene pagine fotografate, esegui prima [OCR PDF](/ocr-pdf) affinché il testo diventi leggibile e gli schemi risultino accurati."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come convertire un PDF di lezione in appunti",
+          "paragraphs": [
+            "Crea schemi pronti per l’esame direttamente nel browser:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [PDF in Note](/pdf-to-notes) e carica la dispensa o l’articolo PDF.",
+            "Passo 2: Scegli modalità locale senza upload oppure consenti la sintesi cloud se preferisci.",
+            "Passo 3: Controlla titoli, punti Cornell, glossario ed elenchi rispetto all’originale.",
+            "Passo 4: Scarica in Markdown (.md) o Word (.docx) aggiungendo esempi personali."
+          ]
+        },
+        {
+          "heading": "Importazione in Notion, Obsidian e ripasso attivo",
+          "paragraphs": [
+            "Usando formati aperti, i file Markdown (.md) si aprono subito in Obsidian, Notion o GitHub conservando titoli ed elenchi. Se preferisci stampare o lavorare in gruppo, esporta il file Word (.docx).",
+            "Spezza testi di 200 pagine in capitoli settimanali con [Dividi PDF](/split-pdf) o [Estrai pagine PDF](/extract-pdf-pages), evidenzia prima con [Evidenzia PDF](/highlight-pdf) e chiarisci dubbi su [Chatta con PDF](/chat-with-pdf). Verifica sempre formule e citazioni sull’originale."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quali formati offre PDF in Note?",
+          "answer": "Esporta appunti ordinati in Markdown (.md) per Notion/Obsidian o in Word (.docx) modificabile."
+        },
+        {
+          "question": "Le dispense vengono inviate a server esterni?",
+          "answer": "La lettura è locale; il testo va nel cloud solo se attivi esplicitamente l’IA e non viene salvato."
+        },
+        {
+          "question": "Va bene anche per letture di lavoro?",
+          "answer": "Sì. Molti professionisti trasformano procedure e report in briefing chiari per il team."
+        }
+      ],
+      "conclusion": [
+        "Schemi Cornell e glossari evitano ore di copiatura manuale per concentrarsi sullo studio vero. Apri [PDF in Note](/pdf-to-notes) subito.",
+        "Dopo l’esportazione, aggiungi accanto a ogni sezione una domanda di ripasso personale e verifica eventuali formule o date nelle pagine originali del PDF per rendere gli appunti davvero efficaci in vista dell’esame."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "pt",
+      "slug": "pdf-para-notas-resumos-estudo-cornell",
+      "title": "PDF para Notas: Transforme apostilas e aulas em esquemas de estudo",
+      "shortTitle": "PDF para Notas",
+      "category": "Guias de IA e OCR",
+      "tags": [
+        "PDF para Notas",
+        "Notas de estudo",
+        "Método Cornell",
+        "Provas"
+      ],
+      "seoTitle": "PDF para Notas grátis — Esquemas Cornell e glossário",
+      "seoDescription": "Converta PDFs de aula e artigos em notas estruturadas estilo Cornell, títulos temáticos, glossário e tópicos exportáveis em Markdown ou Word.",
+      "keywords": [
+        "pdf para notas gratis",
+        "transformar pdf em anotações",
+        "notas cornell de pdf",
+        "esquema de estudo pdf"
+      ],
+      "featuredImageAlt": "Conversão de PDFs de aula em anotações estilo Cornell com títulos, termos-chave e tópicos",
+      "visualGuideAlt": "Fluxo PDF para Notas Cornell com exportação Markdown para Notion/Obsidian ou Word",
+      "visualGuideCaption": "Converta aulas e artigos em títulos, definições e tópicos de revisão ativa prontos para Notion ou Word.",
+      "excerpt": "45 páginas de aula antes da prova? Converta capítulos densos em esquemas Cornell, glossários e tópicos editáveis.",
+      "intro": [
+        "Copiar definições à mão de um PDF longo para o Word consome horas e tira o tempo da revisão ativa. Reler passivamente passa uma falsa sensação de domínio.",
+        "Com [PDF para Notas](/pdf-to-notes), você gera esquemas Cornell, títulos claros e glossários em Markdown ou Word com processamento local e nuvem opcional mediante permissão."
+      ],
+      "sections": [
+        {
+          "heading": "Por que notas estruturadas superam resumos simples",
+          "paragraphs": [
+            "Um resumo curto diz sobre o que o capítulo trata; notas organizadas ajudam a testar seu conhecimento:"
+          ],
+          "bullets": [
+            "Títulos temáticos: espelham conceitos centrais para revisão rápida.",
+            "Estrutura Cornell: separa dicas, pontos principais e síntese para recordação ativa.",
+            "Glossário de termos: reúne definições importantes lado a lado.",
+            "Exportação aberta: baixe Markdown (.md) para Notion/Obsidian ou Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Transformando capítulos escaneados em notas",
+              "paragraphs": [
+                "Se o professor enviou páginas fotografadas, passe-as antes por [OCR PDF](/ocr-pdf) para gerar texto legível e extrair tópicos com precisão."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: Converter PDF de aula em notas",
+          "paragraphs": [
+            "Monte esquemas prontos para revisão direto no navegador:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [PDF para Notas](/pdf-to-notes) e carregue o PDF da aula ou artigo.",
+            "Passo 2: Use o modo local sem upload — ou ative nuvem IA somente se concordar.",
+            "Passo 3: Revise títulos, pontos Cornell, glossário e marcadores junto ao original.",
+            "Passo 4: Baixe em Markdown (.md) ou Word (.docx) e inclua seus próprios exemplos."
+          ]
+        },
+        {
+          "heading": "Importação no Notion, Obsidian e revisão ativa",
+          "paragraphs": [
+            "Por exportar formatos abertos, arquivos Markdown (.md) entram direto no Obsidian, Notion ou GitHub preservando títulos e listas. Para imprimir ou editar em grupo, baixe em Word (.docx).",
+            "Quebre apostilas de 200 páginas por semana com [Dividir PDF](/split-pdf) ou [Extrair páginas PDF](/extract-pdf-pages), destaque antes com [Destacar PDF](/highlight-pdf) e tire dúvidas no [Conversar com PDF](/chat-with-pdf). Confira sempre fórmulas e citações no original."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quais formatos de exportação estão disponíveis?",
+          "answer": "Baixe notas estruturadas em Markdown (.md) para Notion/Obsidian ou Word (.docx) editável."
+        },
+        {
+          "question": "Meus PDFs são enviados para servidores?",
+          "answer": "A leitura é local; texto só vai para nuvem se você autorizar expressamente a síntese IA, sem armazenamento."
+        },
+        {
+          "question": "Serve também para leitura profissional?",
+          "answer": "Sim. Equipes transformam manuais internos e relatórios em tópicos práticos de briefing."
+        }
+      ],
+      "conclusion": [
+        "Esquemas Cornell e glossários poupam horas de cópia manual para focar no aprendizado real. Abra [PDF para Notas](/pdf-to-notes) agora.",
+        "Logo após exportar o roteiro, adicione uma pergunta de revisão por tópico e confira números, fórmulas ou datas diretamente nas páginas originais do PDF para fortalecer a memorização ativa antes das provas."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "nl",
+      "slug": "pdf-naar-notities-cornell-samenvatting",
+      "title": "PDF naar Notities: Zet colleges en artikelen om in heldere studieoverzichten",
+      "shortTitle": "PDF naar Notities",
+      "category": "AI- & OCR-gidsen",
+      "tags": [
+        "PDF naar Notities",
+        "Studienotities",
+        "Cornell-methode",
+        "Tentamens"
+      ],
+      "seoTitle": "PDF naar Notities gratis — Cornell-overzicht & glossarium",
+      "seoDescription": "Zet college-PDF’s en artikelen om in Cornell-notities, koppen, begrippenlijsten en opsommingen als Markdown of Word (.docx).",
+      "keywords": [
+        "pdf naar notities converter",
+        "pdf omzetten in aantekeningen",
+        "cornell notities uit pdf",
+        "college pdf samenvatten"
+      ],
+      "featuredImageAlt": "Omzetten van dichte college-PDF’s naar Cornell-aantekeningen met koppen, kernbegrippen en bullets",
+      "visualGuideAlt": "Cornell-workflow van PDF naar Notities met Markdown-export voor Notion/Obsidian of Word",
+      "visualGuideCaption": "Zet colleges om in scanbare koppen, definities en oefenpunten voor Notion, Obsidian of Word.",
+      "excerpt": "45 pagina’s collegestof vóór vrijdag? Maak van dikke hoofdstukken heldere Cornell-aantekeningen, begrippenlijsten en bewerkbare bullets.",
+      "intro": [
+        "Definities handmatig uit een PDF van veertig pagina’s overtypen kost uren en laat weinig tijd over voor actief oefenen. Passief herlezen geeft vaak een vals gevoel van zekerheid.",
+        "Met [PDF naar Notities](/pdf-to-notes) maak je Cornell-overzichten, koppen en begrippenlijsten in Markdown of Word — lokaal verwerkt met optionele cloud-AI op toestemming."
+      ],
+      "sections": [
+        {
+          "heading": "Waarom gestructureerde notities beter werken dan losse tekst",
+          "paragraphs": [
+            "Een korte samenvatting geeft alleen de grote lijn; echte studienotities helpen jezelf te overhoren:"
+          ],
+          "bullets": [
+            "Thematische koppen: maken elk hoofdstuk in seconden scanbaar.",
+            "Cornell-opbouw: scheidt kernvragen, punten en samenvatting voor actief geheugen.",
+            "Begrippenlijst: bundelt terugkerende termen met heldere uitleg.",
+            "Open exports: download Markdown (.md) voor Notion/Obsidian of Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Gescande hoofdstukken verwerken",
+              "paragraphs": [
+                "Bevat je PDF gefotografeerde boekpagina’s, haal die dan eerst door [OCR PDF](/ocr-pdf) voor betrouwbare koppen en definities."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: Een college-PDF omzetten in notities",
+          "paragraphs": [
+            "Bouw overzichtelijke tentamenschema’s direct in je browser:"
+          ],
+          "bullets": [
+            "Stap 1: Open [PDF naar Notities](/pdf-to-notes) en laad je college-PDF of artikel.",
+            "Stap 2: Kies lokaal zonder upload — of geef optioneel toestemming voor cloud-AI.",
+            "Stap 3: Controleer koppen, Cornell-kernpunten en begrippenlijst tegen de bron.",
+            "Stap 4: Download Markdown (.md) of Word (.docx) en voeg eigen voorbeelden toe."
+          ]
+        },
+        {
+          "heading": "Importeren in Notion, Obsidian en actief herhalen",
+          "paragraphs": [
+            "Open formaten zoals Markdown (.md) sleep je zo je Obsidian-kluis, Notion-pagina of GitHub-map in met behoud van koppen en lijsten. Voor afdrukken of samenwerken exporteer je de Word-versie (.docx).",
+            "Splits boeken van 200 pagina’s per week via [PDF splitsen](/split-pdf) of [PDF-pagina’s extraheren](/extract-pdf-pages), markeer vooraf met [PDF markeren](/highlight-pdf) en stel detailvragen in [Chat met PDF](/chat-with-pdf). Controleer formules en citaten altijd op het origineel."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welke exportformaten biedt PDF naar Notities?",
+          "answer": "Download netjes als Markdown (.md) voor Notion/Obsidian of bewerkbaar Word (.docx)."
+        },
+        {
+          "question": "Worden mijn college-PDF’s opgestuurd?",
+          "answer": "Inlezen is lokaal; tekst gaat alleen bij uitdrukkelijke keuze tijdelijk naar cloud-AI zonder opslag."
+        },
+        {
+          "question": "Werkt het ook voor zakelijke documenten?",
+          "answer": "Zeker. Professionals vatten handboeken en beleid samen in strakke briefing-bullets."
+        }
+      ],
+      "conclusion": [
+        "Cornell-overzichten en begrippenlijsten besparen uren overtypwerk zodat je écht kunt leren. Open [PDF naar Notities](/pdf-to-notes) nu.",
+        "Voeg na het exporteren van uw samenvatting bij elk hoofdonderdeel twee korte zelftestvragen toe. Door kernbegrippen, korte definities en praktijkvoorbeelden in een heldere hiërarchie te bewaren, herhaalt u dikke studiewijzers of projecthandleidingen veel sneller vlak voor een tentamen of bespreking. Vergelijk belangrijke cijfers, uitzonderingen en schema’s altijd eenmaal met het originele PDF-document zodat belangrijke nuances volledig intact blijven.",
+        "Plan na een week een korte herhaling van tien minuten aan de hand van uw eigen samenvatting, zodat de hoofdlijnen langdurig blijven hangen zonder dikke PDF’s opnieuw door te spitten."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "ru",
+      "slug": "pdf-v-zametki-konspekt-cornell",
+      "title": "PDF в заметки: превращайте лекции и учебники в удобные конспекты",
+      "shortTitle": "PDF в заметки",
+      "category": "Руководства по ИИ и OCR",
+      "tags": [
+        "PDF в заметки",
+        "Конспекты",
+        "Метод Корнелла",
+        "Подготовка к экзаменам"
+      ],
+      "seoTitle": "PDF в заметки бесплатно — конспекты и глоссарий",
+      "seoDescription": "Превращайте лекции и статьи PDF в конспекты по методу Корнелла с заголовками, глоссарием и списками с экспортом в Markdown или Word (.docx).",
+      "keywords": [
+        "pdf в заметки бесплатно",
+        "сделать конспект из pdf",
+        "метод корнелла из pdf",
+        "превратить лекцию pdf в план"
+      ],
+      "featuredImageAlt": "Преобразование объёмных лекционных PDF в конспекты по методу Корнелла с заголовками и терминами",
+      "visualGuideAlt": "Схема PDF в заметки по методу Корнелла с экспортом в Markdown для Notion/Obsidian или Word",
+      "visualGuideCaption": "Создавайте ясные заголовки, определения и списки для активного повторения в Notion, Obsidian или Word.",
+      "excerpt": "Впереди экзамен по 45-страничной лекции? Превратите сложные главы в конспекты Корнелла, глоссарий и редактируемые пункты.",
+      "intro": [
+        "Переписывать определения вручную из сорокастраничного PDF в Word отнимает часы, не оставляя сил на самопроверку. Пассивное перечитывание лишь создаёт иллюзию знания.",
+        "С [PDF в заметки](/pdf-to-notes) вы получаете конспекты Корнелла, заголовки и глоссарий в Markdown или Word — с локальной обработкой и облаком только по согласию."
+      ],
+      "sections": [
+        {
+          "heading": "Почему структурированный конспект лучше краткого пересказа",
+          "paragraphs": [
+            "Короткий пересказ лишь описывает тему, а учебные заметки помогают проверять себя:"
+          ],
+          "bullets": [
+            "Тематические заголовки: отражают структуру главы для быстрого обзора.",
+            "Формат Корнелла: разделяет вопросы, ключевые тезисы и вывод для активного вспоминания.",
+            "Глоссарий терминов: собирает важные понятия с понятными определениями.",
+            "Открытый экспорт: скачивайте Markdown (.md) для Notion/Obsidian или Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Работа со сканированными учебниками",
+              "paragraphs": [
+                "Если преподаватель выложил фотостраницы без текстового слоя, сначала пропустите их через [OCR PDF](/ocr-pdf) для точного извлечения конспектов."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Как превратить лекцию PDF в заметки шаг за шагом",
+          "paragraphs": [
+            "Подготовьте готовый конспект к экзамену прямо в браузере:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [PDF в заметки](/pdf-to-notes) и загрузите лекцию или статью PDF.",
+            "Шаг 2: Выберите локальный режим без отправки или осознанно разрешите облачный ИИ.",
+            "Шаг 3: Сверьте заголовки, блоки Корнелла и глоссарий с оригиналом.",
+            "Шаг 4: Скачайте Markdown (.md) или Word (.docx) и добавьте свои примеры."
+          ]
+        },
+        {
+          "heading": "Импорт в Notion, Obsidian и активное повторение",
+          "paragraphs": [
+            "Открытые форматы избавляют от привязки к одному приложению: файлы Markdown (.md) сразу открываются в Obsidian, Notion и GitHub с готовыми заголовками и списками. Для печати или командных правок скачивайте Word (.docx).",
+            "Делите толстые пособия на главы с помощью [Разделить PDF](/split-pdf) или [Извлечь страницы PDF](/extract-pdf-pages), выделяйте важное в [Выделить PDF](/highlight-pdf) и уточняйте сложные места в [Чат с PDF](/chat-with-pdf). Обязательно проверяйте формулы и ссылки по оригиналу."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Какие форматы экспорта поддерживает PDF в заметки?",
+          "answer": "Доступны чистый Markdown (.md) для Notion/Obsidian и редактируемый Word (.docx)."
+        },
+        {
+          "question": "Уходят ли мои лекции на внешние серверы?",
+          "answer": "Разбор локальный; текст отправляется в облако только при явном выборе синтеза ИИ без сохранения."
+        },
+        {
+          "question": "Подходит ли инструмент для рабочих документов?",
+          "answer": "Да. Специалисты разбирают регламенты и отчёты на удобные списки задач и терминов."
+        }
+      ],
+      "conclusion": [
+        "Конспекты Корнелла и глоссарии избавляют от часов ручного переписывания и помогают сосредоточиться на сути. Откройте [PDF в заметки](/pdf-to-notes) сейчас.",
+        "После сохранения структурированного конспекта добавьте к каждому разделу пару собственных вопросов для самопроверки и выделите термины, которые чаще всего путаются при повторении. Такой подход превращает длинную PDF-лекцию или рабочую инструкцию в удобную карточку повторения перед экзаменом или совещанием. Не забывайте сверять формулы, даты, сноски и табличные значения с исходными страницами документа, чтобы сохранить полную точность материала.",
+        "Через неделю уделите десять минут повторному просмотру сохранённого конспекта: так ключевые термины и связи закрепятся в памяти намного надёжнее без повторного чтения длинного PDF."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "ar",
+      "slug": "tahweel-pdf-ila-mulaahazat-dirasa",
+      "title": "تحويل PDF إلى ملاحظات: حوّل الكتب والمحاضرات إلى ملخصات دراسية منظمة",
+      "shortTitle": "PDF إلى ملاحظات",
+      "category": "أدلة الذكاء وOCR",
+      "tags": [
+        "PDF إلى ملاحظات",
+        "ملاحظات دراسية",
+        "طريقة كورنيل",
+        "مذاكرة"
+      ],
+      "seoTitle": "تحويل PDF إلى ملاحظات مجاناً — مخطط كورنيل ومعجم",
+      "seoDescription": "حوّل ملفات المحاضرات والمقالات PDF إلى ملاحظات منظمة بأسلوب كورنيل وعناوين ومعجم مصطلحات ونقاط قابلة للتصدير إلى Markdown أو Word.",
+      "keywords": [
+        "تحويل pdf إلى ملاحظات",
+        "تحويل pdf لمذكرة دراسية",
+        "ملاحظات كورنيل من pdf",
+        "تلخيص محاضرة pdf"
+      ],
+      "featuredImageAlt": "تحويل محاضرات PDF الكثيفة إلى ملاحظات بأسلوب كورنيل مع عناوين ومصطلحات ونقاط",
+      "visualGuideAlt": "مخطط تحويل PDF إلى ملاحظات كورنيل مع تصدير Markdown لـ Notion/Obsidian أو Word",
+      "visualGuideCaption": "حوّل المحاضرات والمقالات إلى عناوين واضحة وتعريفات ونقاط استرجاع نشط جاهزة للمراجعة.",
+      "excerpt": "لديك محاضرة من 45 صفحة قبل الاختبار؟ حوّل الفصول الكثيفة إلى مخططات كورنيل ومعجم مصطلحات ونقاط قابلة للتعديل.",
+      "intro": [
+        "نسخ التعريفات يدوياً من ملف PDF من أربعين صفحة يضيع ساعات ولا يترك وقتاً للمراجعة النشطة. كما أن إعادة القراءة السلبية لا تثبّت الفهم.",
+        "عبر [PDF إلى ملاحظات](/pdf-to-notes) تحصل على مخططات كورنيل وعناوين ومعاجم بصيغة Markdown أو Word مع معالجة محلية وخيار سحابي بموافقتك."
+      ],
+      "sections": [
+        {
+          "heading": "لماذا تتفوق الملاحظات المنظمة على الملخص البسيط؟",
+          "paragraphs": [
+            "الملخص القصير يصف الفكرة العامة، بينما تساعدك الملاحظات المنظمة على اختبار نفسك فعلياً:"
+          ],
+          "bullets": [
+            "عناوين موضوعية: تعكس المفاهيم الأساسية لمراجعة سريعة.",
+            "أسلوب كورنيل: يفصل الأسئلة عن النقاط الرئيسة للاسترجاع النشط.",
+            "معجم مصطلحات: يجمع التعريفات المتكررة مع شرح واضح.",
+            "تصدير مفتوح: نزّل بصيغة Markdown (.md) أو Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "معالجة الفصول الممسوحة ضوئياً",
+              "paragraphs": [
+                "إن كانت صفحات الكتاب مصوّرة دون نص، مرّرها أولاً عبر [OCR PDF](/ocr-pdf) لتحصل على عناوين وملاحظات دقيقة."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات تحويل PDF المحاضرة إلى ملاحظات",
+          "paragraphs": [
+            "أعدّ ملخصات جاهزة للاختبار مباشرة داخل متصفحك:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [PDF إلى ملاحظات](/pdf-to-notes) وارفع ملف المحاضرة أو المقال.",
+            "الخطوة 2: اختر الوضع المحلي بلا رفع — أو وافق صراحةً على السحابة عند رغبتك.",
+            "الخطوة 3: راجع العناوين ونقاط كورنيل والمعجم مع المستند الأصلي.",
+            "الخطوة 4: نزّل بصيغة Markdown (.md) أو Word (.docx) وأضف أمثلتك الخاصة."
+          ]
+        },
+        {
+          "heading": "الاستيراد إلى Notion وObsidian والمراجعة النشطة",
+          "paragraphs": [
+            "بفضل الصيغ المفتوحة تعمل ملفات Markdown (.md) مباشرة في Obsidian وNotion وGitHub مع حفظ العناوين والقوائم. وإن فضّلت الطباعة أو العمل الجماعي فنزّل نسخة Word (.docx).",
+            "قسّم الكتب الكبيرة أسبوعياً عبر [تقسيم PDF](/split-pdf) أو [استخراج صفحات PDF](/extract-pdf-pages)، وظلّل أولاً في [تظليل PDF](/highlight-pdf) واسأل عن التفاصيل الصعبة في [الدردشة مع PDF](/chat-with-pdf). تحقّق دائماً من المعادلات والمراجع في الأصل."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ما صيغ التصدير المتاحة؟",
+          "answer": "نزّل الملاحظات المنظمة بصيغة Markdown (.md) أو Microsoft Word (.docx) القابلة للتعديل."
+        },
+        {
+          "question": "هل تُرسل ملفاتي الدراسية لخادم خارجي؟",
+          "answer": "القراءة محلية؛ ولا يُرسل النص للسحابة إلا عند تفعيل الذكاء الاصطناعي صراحةً دون حفظ."
+        },
+        {
+          "question": "هل تناسب أيضاً بيئة العمل؟",
+          "answer": "نعم. تُستخدم لتحويل الأدلة والتقارير إلى نقاط إحاطة واضحة للفرق."
+        }
+      ],
+      "conclusion": [
+        "المخططات المنظمة توفر ساعات من النسخ اليدوي لتركّز على الفهم الحقيقي. افتح [PDF إلى ملاحظات](/pdf-to-notes) الآن.",
+        "بعد تصدير الملخص المنظم، أضف سؤالين قصيرين للمراجعة الذاتية تحت كل عنوان رئيسي حتى تتحول الملاحظات من مجرد قراءة سلبية إلى أداة تدريب فعّالة قبل الاختبارات أو الاجتماعات المهمة. يساعدك فصل المصطلحات والتعريفات والأمثلة العملية داخل تسلسل واضح على استيعاب الفصول الطويلة بسرعة أكبر. وتأكد دائمًا من مراجعة الأرقام والتواريخ والمعادلات والهوامش في صفحات PDF الأصلية للحفاظ على الدقة الكاملة.",
+        "خصّص عشر دقائق بعد أسبوع واحد لمراجعة الملاحظات المختصرة وحل الأسئلة الذاتية التي أضفتها، فهذه الخطوة البسيطة ترسّخ المفاهيم الأساسية في الذاكرة وتوفر ساعات من إعادة قراءة الملف الكامل قبل الامتحان."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "zh",
+      "slug": "pdf-zhuan-biji-kangnaier-xuexi",
+      "title": "PDF 转笔记：把教材讲义快速整理成康奈尔学习提纲",
+      "shortTitle": "PDF 转学习笔记",
+      "category": "AI 与 OCR 指南",
+      "tags": [
+        "PDF 转笔记",
+        "学习笔记",
+        "康奈尔笔记",
+        "考前复习"
+      ],
+      "seoTitle": "免费 PDF 转笔记 — 康奈尔提纲与术语表",
+      "seoDescription": "将讲义和文章 PDF 自动整理为康奈尔结构笔记、主题标题、术语表与要点列表，支持导出 Markdown (.md) 或可编辑 Word (.docx) 方便导入 Notion。",
+      "keywords": [
+        "pdf 转笔记免费",
+        "pdf 生成学习笔记",
+        "康奈尔笔记 pdf",
+        "讲义 pdf 转大纲"
+      ],
+      "featuredImageAlt": "将密集讲义 PDF 转换为康奈尔笔记结构、主题标题、关键词和要点",
+      "visualGuideAlt": "PDF 转康奈尔学习笔记并导出 Markdown/Word 至 Notion 或 Obsidian 的流程图",
+      "visualGuideCaption": "把讲义转化为可扫读的标题、术语解释与复习要点，直接导入 Notion、Obsidian 或 Word。",
+      "excerpt": "考前面临 45 页讲义 PDF？把冗长章节整理成康奈尔学习提纲、术语表和可编辑要点。",
+      "intro": [
+        "手动从四十页讲义摘抄定义耗时费力，也很难形成主动回忆复习。",
+        "[PDF 转笔记](/pdf-to-notes) 支持本地解析并可选授权云端润色，直接导出 Markdown 或 Word。"
+      ],
+      "sections": [
+        {
+          "heading": "为什么结构化笔记优于普通摘要",
+          "paragraphs": [
+            "学习笔记能让你自测巩固："
+          ],
+          "bullets": [
+            "主题标题：快速浏览章节框架。",
+            "康奈尔结构：区分线索与要点助力主动回忆。",
+            "术语表：集中列出核心名词与解释。",
+            "开放格式：支持 Markdown (.md) 和 Word (.docx)。"
+          ],
+          "subsections": [
+            {
+              "heading": "扫描版教材怎么处理",
+              "paragraphs": [
+                "先通过 [OCR PDF](/ocr-pdf) 识别文字层，再生成准确笔记提纲。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步把讲义 PDF 转成笔记",
+          "paragraphs": [
+            "四步完成考前复习资料："
+          ],
+          "bullets": [
+            "步骤 1：打开 [PDF 转笔记](/pdf-to-notes) 上传讲义。",
+            "步骤 2：默认本地处理，或自愿勾选云端 AI。",
+            "步骤 3：对照原文检查标题与术语表。",
+            "步骤 4：导出 MD 或 Word 并补充个人例题。"
+          ]
+        },
+        {
+          "heading": "导入 Notion、Obsidian 与拆分建议",
+          "paragraphs": [
+            "大教材可先用 [拆分 PDF](/split-pdf) 或 [提取 PDF 页面](/extract-pdf-pages) 按周拆分，配合 [PDF 高亮](/highlight-pdf) 与 [与 PDF 对话](/chat-with-pdf) 效果更好。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "支持哪些导出格式？",
+          "answer": "支持 Markdown (.md) 和可编辑 Word (.docx)。"
+        },
+        {
+          "question": "课程 PDF 会上传服务器吗？",
+          "answer": "本地解析不上传，云端仅在你明确同意时使用且不留存。"
+        },
+        {
+          "question": "适合职场文档吗？",
+          "answer": "适合，可用于整理手册、SOP 与汇报要点。"
+        }
+      ],
+      "conclusion": [
+        "康奈尔提纲与术语表省去手动抄写时间，立即打开 [PDF 转笔记](/pdf-to-notes)。",
+        "导出结构化学习笔记后，建议立即在每个二级标题下方补充两到三个自测问题，并用自己的话重述核心概念之间的因果关系。这种基于康奈尔笔记法的二次整理，能够把动辄数十页的教材章节、讲座幻灯片或技术白皮书转化为考前或会前即可快速翻阅的知识卡片。对于公式、统计数据、年份、案例条件和页脚注释，请务必对照原始 PDF 页面逐项复核，以免提炼过程中遗漏重要前提限制。将整理好的 Markdown 或文本笔记同步归档后，下次复习只需几分钟就能精准定位薄弱知识点。",
+        "建议在整理完毕的一周后花十分钟快速浏览这份结构化笔记并遮住答案自测核心要点，通过间隔重复加深记忆，彻底告别考前熬夜重翻整本教材或长篇 PDF 讲义的低效复习方式。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "ja",
+      "slug": "pdf-noto-henkan-cornell-gakushu",
+      "title": "PDFをノートに変換：講義資料をコーネル式学習アウトラインへ整理",
+      "shortTitle": "PDFノート変換",
+      "category": "AI・OCRガイド",
+      "tags": [
+        "PDFノート変換",
+        "学習ノート",
+        "コーネル式",
+        "試験対策"
+      ],
+      "seoTitle": "PDFノート変換無料 — コーネル式・用語集作成",
+      "seoDescription": "講義PDFや論文をコーネル式ノート、見出し、用語集、箇条書きに整理し、NotionやObsidian向けのMarkdownやWord (.docx)で出力できます。",
+      "keywords": [
+        "pdf ノート 変換 無料",
+        "pdf 勉強 まとめ",
+        "コーネル式 ノート pdf",
+        "講義資料 アウトライン"
+      ],
+      "featuredImageAlt": "講義PDFをコーネル式ノート・見出し・用語集・箇条書きに変換する図",
+      "visualGuideAlt": "PDFからコーネル式ノートを作成しMarkdownやWordへ出力する流れ",
+      "visualGuideCaption": "見出し・用語・復習ポイントをNotionやObsidian、Wordへそのまま取り込めます。",
+      "excerpt": "試験前の45ページの資料を効率的に整理。コーネル式アウトラインと用語集をすぐ作成できます。",
+      "intro": [
+        "長い講義PDFから用語を手作業で書き写すと時間がかかり復習に回りません。",
+        "[PDFをノート化](/pdf-to-notes)ならローカル処理と同意型クラウドAIを使い分けてMarkdown・Word出力できます。"
+      ],
+      "sections": [
+        {
+          "heading": "構造化ノートが要約より学習に向く理由",
+          "paragraphs": [
+            "自分で思い出す学習に適しています："
+          ],
+          "bullets": [
+            "章見出しで全体構成を一目で確認。",
+            "コーネル式構造で手がかりと要点を分離。",
+            "重要用語と説明を用語集として整理。",
+            "MarkdownとWordのオープン形式出力。"
+          ],
+          "subsections": [
+            {
+              "heading": "スキャン教材の場合",
+              "paragraphs": [
+                "事前に[OCR PDF](/ocr-pdf)を通すと正確なノートが作れます。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "講義PDFをノートに変える手順",
+          "paragraphs": [
+            "ブラウザ上で4ステップ作成："
+          ],
+          "bullets": [
+            "手順1：[PDFをノート化](/pdf-to-notes)に資料を読込。",
+            "手順2：ローカル処理または同意時クラウドを選択。",
+            "手順3：見出し・用語集を確認。",
+            "手順4：MDやWordで保存し自分の例を追記。"
+          ]
+        },
+        {
+          "heading": "Notion・Obsidian連携のコツ",
+          "paragraphs": [
+            "厚い教科書は[PDF分割](/split-pdf)や[PDFページ抽出](/extract-pdf-pages)で章分けし、[PDFハイライト](/highlight-pdf)や[PDFとチャット](/chat-with-pdf)と併用すると効果的です。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "どの形式で保存できますか？",
+          "answer": "Markdown (.md) と Word (.docx) に対応します。"
+        },
+        {
+          "question": "資料はサーバーへ送られますか？",
+          "answer": "標準はローカルで、クラウドは同意時のみ一時処理されます。"
+        },
+        {
+          "question": "ビジネス文書にも使えますか？",
+          "answer": "はい、手順書や白書の整理にも役立ちます。"
+        }
+      ],
+      "conclusion": [
+        "書き写す時間を減らして理解に集中できます。[PDFをノート化](/pdf-to-notes)をお試しください。",
+        "構造化されたノートを書き出したら、各見出しの下に自分で解ける確認質問を2つほど追加し、重要な用語同士のつながりを自分の言葉で補足してみてください。長大な講義資料や技術ドキュメントを要点・定義・具体例に分けて整理しておくことで、試験直前や会議前の見直し効率が大きく向上します。数値・日付・数式・表の注釈・例外条件については必ず元のPDFページと照合し、抜け漏れがないか確認したうえで保存しておくと後から何度でも安心して活用できます。"
+      ],
+      "readTime": "5分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "ko",
+      "slug": "pdf-note-byeonhwan-cornell-gongbu",
+      "title": "PDF 노트 변환: 강의 자료와 논문을 코넬식 학습 정리본으로 만들기",
+      "shortTitle": "PDF 노트 변환",
+      "category": "AI 및 OCR 가이드",
+      "tags": [
+        "PDF 노트 변환",
+        "학습 노트",
+        "코넬 노트",
+        "시험 대비"
+      ],
+      "seoTitle": "PDF 노트 변환 무료 — 코넬식 정리·용어집",
+      "seoDescription": "두꺼운 강의 PDF와 논문을 코넬식 노트, 주제 제목, 용어집, 글머리표로 정리해 Markdown(.md)이나 Word(.docx)로 내보내세요.",
+      "keywords": [
+        "pdf 노트 변환 무료",
+        "pdf 공부 정리본",
+        "코넬 노트 pdf 생성",
+        "강의 pdf 아웃라인"
+      ],
+      "featuredImageAlt": "강의 PDF를 코넬식 노트, 제목, 핵심 용어, 글머리표로 변환하는 화면",
+      "visualGuideAlt": "PDF에서 코넬식 노트로 변환해 Notion·Obsidian용 Markdown이나 Word로 내보내는 가이드",
+      "visualGuideCaption": "강의를 한눈에 읽히는 제목과 정의, 능동 회상 노트로 바꿔 Notion·Obsidian·Word에 바로 넣으세요.",
+      "excerpt": "금요일 시험 전 45쪽 강의 PDF를 앞두고 있나요? 코넬식 정리본과 용어집, 편집 가능한 핵심 노트로 바로 변환하세요.",
+      "intro": [
+        "마흔 페이지가 넘는 강의 자료에서 정의를 일일이 Word로 옮겨 적다 보면 정작 복습할 시간이 사라집니다. 수동적으로 다시 읽는 방식은 기억에 오래 남지 않습니다.",
+        "[PDF 노트 변환](/pdf-to-notes)은 코넬식 구조, 주제 제목, 용어집을 Markdown 또는 Word로 만들어 주며 로컬 처리와 동의형 클라우드 AI를 명확히 구분합니다."
+      ],
+      "sections": [
+        {
+          "heading": "단순 요약보다 구조화된 학습 노트가 좋은 이유",
+          "paragraphs": [
+            "짧은 요약은 전체 주제만 알려 주지만, 구조화된 노트는 스스로 시험해 볼 수 있습니다:"
+          ],
+          "bullets": [
+            "주제 제목: 핵심 개념 구조를 반영해 장 전체를 빠르게 훑어봄.",
+            "코넬식 구성: 단서 질문과 핵심 요약을 나누어 능동 회상을 도움.",
+            "용어집 정리: 자주 나오는 핵심 용어와 설명을 깔끔하게 모음.",
+            "개방형 내보내기: Notion·Obsidian용 Markdown(.md) 또는 Word(.docx) 지원."
+          ],
+          "subsections": [
+            {
+              "heading": "스캔된 교재 챕터 처리하기",
+              "paragraphs": [
+                "교수님이 올린 자료가 사진 스캔본이라면 먼저 [OCR PDF](/ocr-pdf)를 거쳐 텍스트를 선택 가능하게 만든 뒤 변환해야 빠짐없는 노트가 완성됩니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "강의 PDF를 학습 노트로 변환하는 단계",
+          "paragraphs": [
+            "브라우저 안에서 바로 시험 대비 정리본을 완성하세요:"
+          ],
+          "bullets": [
+            "1단계: [PDF 노트 변환](/pdf-to-notes)을 열고 강의안이나 논문 PDF를 올립니다.",
+            "2단계: 업로드 없는 로컬 모드를 쓰거나 필요할 때만 클라우드 AI에 명시적으로 동의합니다.",
+            "3단계: 생성된 제목, 코넬 포인트, 용어집을 원문과 함께 확인합니다.",
+            "4단계: Markdown(.md)이나 Word(.docx)로 받아 나만의 예시를 덧붙입니다."
+          ]
+        },
+        {
+          "heading": "Notion·Obsidian 가져오기 및 능동 복습 팁",
+          "paragraphs": [
+            "특정 앱에 묶이지 않는 개방형 형식을 내보내므로 Markdown(.md) 파일은 Obsidian, Notion, GitHub에서 제목과 목록이 깨지지 않고 바로 열립니다. 인쇄해서 보거나 조별 과제에 공유하려면 Word(.docx) 버전을 내려받으세요.",
+            "200쪽 교재는 [PDF 분할](/split-pdf)이나 [PDF 페이지 추출](/extract-pdf-pages)로 주차별로 나누고, [PDF 형광펜](/highlight-pdf) 표시 후 궁금한 수식은 [PDF와 채팅](/chat-with-pdf)으로 확인하세요. 공식과 인용은 반드시 원문과 대조해야 합니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "어떤 내보내기 형식을 지원하나요?",
+          "answer": "Notion·Obsidian용 Markdown(.md)과 편집 가능한 Word(.docx)를 제공합니다."
+        },
+        {
+          "question": "수업 PDF가 외부 서버로 전송되나요?",
+          "answer": "파싱은 로컬이며 클라우드 AI를 명시적으로 고른 경우에만 일시 처리되고 저장되지 않습니다."
+        },
+        {
+          "question": "업무 보고서 정리에도 활용할 수 있나요?",
+          "answer": "네. 매뉴얼이나 백서를 팀 브리핑용 구조화 노트로 쉽게 바꿀 수 있습니다."
+        }
+      ],
+      "conclusion": [
+        "코넬식 정리본과 용어집은 필기 노동을 줄여 진짜 이해에 집중하게 해 줍니다. 지금 [PDF 노트 변환](/pdf-to-notes)을 열어 보세요.",
+        "구조화된 노트를 내려받은 뒤에는 각 핵심 소제목 아래에 스스로 답할 수 있는 복습 질문 두세 개를 바로 덧붙여 보세요. 긴 전공 강의안이나 보고서를 용어, 정의, 핵심 사례, 결론으로 깔끔하게 나눠 두면 시험 직전이나 발표 준비 때 훨씬 빠르게 전체 흐름을 복습할 수 있습니다. 수식이나 날짜, 통계 수치, 각주에 적힌 예외 조건은 원본 PDF 페이지와 한 번 더 대조해 누락 없이 반영해 두는 것이 가장 안전합니다. 정리된 파일은 과목이나 프로젝트별 폴더에 보관해 다음 검색에도 바로 재사용하세요.",
+        "노트를 완성한 뒤 일주일쯤 지나 10분만 투자해 핵심 요약과 자작 질문을 다시 훑어보세요. 간격 반복 학습을 병행하면 두꺼운 원본 PDF를 처음부터 다시 읽지 않고도 주요 개념과 논리 구조를 훨씬 오래 기억할 수 있어 시험 대비나 실무 발표 모두에 큰 도움이 됩니다."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "hi",
+      "slug": "pdf-se-notes-cornell-study-outline",
+      "title": "PDF से नोट्स: लेक्चर और किताबों को साफ़ स्टडी आउटलाइन में बदलें",
+      "shortTitle": "PDF से नोट्स गाइड",
+      "category": "AI और OCR गाइड",
+      "tags": [
+        "PDF से नोट्स",
+        "अध्ययन नोट्स",
+        "कॉर्नेल नोट्स",
+        "परीक्षा तैयारी"
+      ],
+      "seoTitle": "मुफ़्त PDF से नोट्स — कॉर्नेल आउटलाइन व शब्दकोश",
+      "seoDescription": "लेक्चर PDF और लेखों को संरचित कॉर्नेल नोट्स, शीर्षक, शब्दावली और बुलेट बिंदुओं में बदलें और Markdown या Word (.docx) में डाउनलोड करें।",
+      "keywords": [
+        "pdf से नोट्स बनाएं",
+        "मुफ़्त pdf नोट्स कन्वर्टर",
+        "कॉर्नेल नोट्स pdf",
+        "लेक्चर pdf से आउटलाइन"
+      ],
+      "featuredImageAlt": "लेक्चर PDF को कॉर्नेल स्टाइल नोट्स, शीर्षक, मुख्य शब्दों और बुलेट में बदलने का दृश्य",
+      "visualGuideAlt": "Notion/Obsidian हेतु Markdown और Word एक्सपोर्ट वाला PDF से कॉर्नेल नोट्स वर्कफ़्लो",
+      "visualGuideCaption": "लेक्चर और लेखों को साफ़ शीर्षक, परिभाषाओं और रिवीज़न नोट्स में बदलकर Notion या Word में ले जाएं।",
+      "excerpt": "परीक्षा से पहले 45 पन्नों के लेक्चर PDF की तैयारी है? कठिन अध्यायों को कॉर्नेल नोट्स, शब्दावली और संपादन योग्य बुलेट में बदलें।",
+      "intro": [
+        "चालीस पन्नों की PDF से परिभाषाएं हाथ से कॉपी करने में घंटों लग जाते हैं और दोहराने के लिए ऊर्जा नहीं बचती। बिना ढांचे के सिर्फ़ पढ़ना याद रखने में मदद नहीं करता।",
+        "[PDF से नोट्स](/pdf-to-notes) लोकल पार्सिंग और वैकल्पिक सहमति-आधारित क्लाउड AI के साथ Markdown या Word में कॉर्नेल नोट्स तैयार करता है।"
+      ],
+      "sections": [
+        {
+          "heading": "साधारण सारांश से संरचित स्टडी नोट्स बेहतर क्यों हैं",
+          "paragraphs": [
+            "छोटा सारांश केवल विषय बताता है; संरचित नोट्स आपको खुद की जांच करने देते हैं:"
+          ],
+          "bullets": [
+            "विषय शीर्षक: अध्याय की मुख्य संरचना तुरंत स्पष्ट करते हैं।",
+            "कॉर्नेल ढांचा: मुख्य प्रश्नों, बिंदुओं और सार को अलग कर याददाश्त मज़बूत करता है।",
+            "शब्दावली (Glossary): ज़रूरी तकनीकी शब्दों की स्पष्ट परिभाषाएं समेटता है।",
+            "ओपन एक्सपोर्ट: Notion/Obsidian के लिए Markdown (.md) या Word (.docx)।"
+          ],
+          "subsections": [
+            {
+              "heading": "स्कैन किए गए अध्यायों से नोट्स बनाना",
+              "paragraphs": [
+                "यदि शिक्षक ने फ़ोटो-स्कैन PDF दी है तो पहले [OCR PDF](/ocr-pdf) चलाएं ताकि टेक्स्ट पढ़ने योग्य बने और कोई पैराग्राफ़ न छूटे।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "लेक्चर PDF को नोट्स में बदलने के चरण",
+          "paragraphs": [
+            "ब्राउज़र में सीधे परीक्षा के लिए तैयार आउटलाइन बनाएं:"
+          ],
+          "bullets": [
+            "चरण 1: [PDF से नोट्स](/pdf-to-notes) खोलें और अपनी लेक्चर PDF या लेख अपलोड करें।",
+            "चरण 2: ज़ीरो-अपलोड लोकल मोड चुनें या पसंद होने पर क्लाउड AI को स्पष्ट अनुमति दें।",
+            "चरण 3: शीर्षकों, कॉर्नेल बिंदुओं और शब्दावली को मूल PDF से मिला लें।",
+            "चरण 4: Markdown (.md) या Word (.docx) डाउनलोड कर अपने उदाहरण जोड़ें।"
+          ]
+        },
+        {
+          "heading": "Notion, Obsidian में इम्पोर्ट और सक्रिय दोहराव",
+          "paragraphs": [
+            "खुले फ़ॉर्मेट के कारण Markdown (.md) फ़ाइलें Obsidian, Notion और GitHub में शीर्षक व सूचियों सहित साफ़ खुलती हैं। प्रिंट या समूह अध्ययन के लिए Word (.docx) चुनें।",
+            "200 पन्नों की किताबों को [PDF स्प्लिट](/split-pdf) या [PDF पेज एक्सट्रैक्ट](/extract-pdf-pages) से अध्यायवार बांटें, [PDF हाइलाइट](/highlight-pdf) करें और जटिल सूत्रों के लिए [PDF से चैट](/chat-with-pdf) पूछें। सूत्र और संदर्भ हमेशा मूल फ़ाइल से जांचें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF से नोट्स कौन-से फ़ॉर्मेट देता है?",
+          "answer": "Notion/Obsidian हेतु Markdown (.md) और संपादन योग्य Word (.docx) दोनों मिलते हैं।"
+        },
+        {
+          "question": "क्या मेरे कोर्स PDF सर्वर पर भेजे जाते हैं?",
+          "answer": "पार्सिंग लोकल है; केवल आपकी स्पष्ट सहमति पर ही टेक्स्ट क्लाउड AI तक जाता है और सेव नहीं होता।"
+        },
+        {
+          "question": "क्या यह ऑफ़िस पढ़ने के लिए भी उपयोगी है?",
+          "answer": "हाँ, पेशेवर लोग रिपोर्ट और SOP को टीम ब्रीफिंग बिंदुओं में बदलने हेतु इसका उपयोग करते हैं।"
+        }
+      ],
+      "conclusion": [
+        "कॉर्नेल आउटलाइन और शब्दावली नकल में लगने वाला समय बचाकर समझ को गहरा करती हैं। अभी [PDF से नोट्स](/pdf-to-notes) खोलें।",
+        "निर्यात किए गए नोट्स में प्रत्येक शीर्षक के नीचे स्वयं से पूछने लायक दो छोटे अभ्यास प्रश्न जोड़ लें ताकि पढ़ाई केवल रटने के बजाय सक्रिय रिवीजन बन सके।"
+      ],
+      "readTime": "5 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "tr",
+      "slug": "pdf-notlara-donusturme-cornell-ozet",
+      "title": "PDF’den Notlara: Ders Notları ve Makaleleri Düzenli Çalışma Planına Çevirin",
+      "shortTitle": "PDF’den Notlara",
+      "category": "AI ve OCR Rehberleri",
+      "tags": [
+        "PDF’den Notlara",
+        "Çalışma Notları",
+        "Cornell Yöntemi",
+        "Sınav Hazırlığı"
+      ],
+      "seoTitle": "PDF’den Notlara Ücretsiz — Cornell Planı ve Sözlük",
+      "seoDescription": "Ders PDF’lerini ve makaleleri yapılandırılmış Cornell çalışma notlarına, başlıklara, sözlüğe ve Markdown ya da Word (.docx) çıktılarına dönüştürün.",
+      "keywords": [
+        "pdf notlara dönüştürme ücretsiz",
+        "pdf ders notu çıkarma",
+        "cornell notları pdf",
+        "pdf özet plan oluşturma"
+      ],
+      "featuredImageAlt": "Yoğun ders PDF’lerinin Cornell tarzı notlara, başlıklara, terimlere ve maddelere dönüştürülmesi",
+      "visualGuideAlt": "Notion/Obsidian için Markdown veya Word dışa aktarımlı PDF’den Cornell Notlara akışı",
+      "visualGuideCaption": "Dersleri Notion, Obsidian veya Word’e hazır taranabilir başlıklar ve aktif tekrar notlarına çevirin.",
+      "excerpt": "Sınav öncesi 45 sayfalık ders PDF’si mi var? Yoğun bölümleri Cornell planına, sözlüğe ve düzenlenebilir maddelere dönüştürün.",
+      "intro": [
+        "Kırk sayfalık bir PDF’den tanımları Word’e elle kopyalamak saatler sürer ve aktif tekrar için enerji bırakmaz. Yapısız tekrar okuma kalıcı öğrenme sağlamaz.",
+        "[PDF’den Notlara](/pdf-to-notes) aracı yerel işleme ve isteğe bağlı izinli bulut AI ile Markdown veya Word biçiminde Cornell notları üretir."
+      ],
+      "sections": [
+        {
+          "heading": "Yapılandırılmış Notlar Neden Sade Özetten İyidir?",
+          "paragraphs": [
+            "Kısa özet yalnızca konuyu anlatır; düzenli notlar kendinizi gerçekten sınamanızı sağlar:"
+          ],
+          "bullets": [
+            "Konu başlıkları: bölümü saniyeler içinde taramanız için ana kavramları yansıtır.",
+            "Cornell yapısı: ipucu sorularını ve temel fikirleri aktif hatırlama için ayırır.",
+            "Sözlük tanımları: tekrarlanan önemli terimleri açık açıklamalarla toplar.",
+            "Açık dışa aktarım: Notion/Obsidian için Markdown (.md) veya Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Taranmış Ders Bölümlerini Notlara Çevirme",
+              "paragraphs": [
+                "Öğretmeniniz fotoğraflanmış sayfalar paylaştıysa önce [OCR PDF](/ocr-pdf) uygulayın; böylece başlık ve tanımlar eksiksiz çıkarılır."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım Ders PDF’sini Notlara Dönüştürme",
+          "paragraphs": [
+            "Sınava hazır çalışma özetlerini doğrudan tarayıcınızda oluşturun:"
+          ],
+          "bullets": [
+            "Adım 1: [PDF’den Notlara](/pdf-to-notes) aracını açıp ders PDF’sini veya makaleyi yükleyin.",
+            "Adım 2: Yüklemesiz yerel modu kullanın veya isterseniz bulut AI’ye açık izin verin.",
+            "Adım 3: Başlıkları, Cornell maddelerini ve sözlüğü orijinal dosyayla kontrol edin.",
+            "Adım 4: Markdown (.md) ya da Word (.docx) indirip kendi örneklerinizi ekleyin."
+          ]
+        },
+        {
+          "heading": "Notion, Obsidian Aktarımı ve Aktif Tekrar",
+          "paragraphs": [
+            "Açık formatlar sayesinde Markdown (.md) dosyaları Obsidian, Notion ve GitHub içinde başlık ve listeler bozulmadan açılır. Çıktı almak veya grup çalışması yapmak için Word (.docx) dosyasını indirin.",
+            "200 sayfalık kitapları [PDF Bölme](/split-pdf) veya [PDF Sayfa Çıkarma](/extract-pdf-pages) ile haftalara ayırın, [PDF Vurgula](/highlight-pdf) sonrası zor formülleri [PDF ile Sohbet](/chat-with-pdf) üzerinden sorun. Formülleri daima asıl kaynakla doğrulayın."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Hangi dışa aktarım biçimleri sunuluyor?",
+          "answer": "Notion/Obsidian için Markdown (.md) ve düzenlenebilir Word (.docx) indirebilirsiniz."
+        },
+        {
+          "question": "Ders PDF’lerim dış sunuculara gönderiliyor mu?",
+          "answer": "Okuma yereldir; yalnızca bulut AI’yi açıkça seçerseniz geçici işlenir ve saklanmaz."
+        },
+        {
+          "question": "İş toplantıları ve raporlar için de uygun mu?",
+          "answer": "Evet. Profesyoneller el kitaplarını ve raporları ekip brifing notlarına çevirmek için kullanır."
+        }
+      ],
+      "conclusion": [
+        "Cornell planları ve sözlükler saatlerce elle yazma yükünü kaldırır. Bir sonraki ders için [PDF’den Notlara](/pdf-to-notes) aracını açın.",
+        "Dışa aktardığınız düzenli notların her ana başlığı altına kendi cümlelerinizle iki kısa tekrar sorusu eklemek, pasif okumayı aktif öğrenmeye dönüştürür. Uzun ders slaytlarını, akademik makaleleri veya proje el kitaplarını kavramlar, tanımlar ve örnekler hâlinde ayırmak sınav ya da toplantı öncesinde ciddi zaman kazandırır. Sayısal verileri, tarihleri, formülleri ve dipnotlardaki özel şartları mutlaka orijinal PDF sayfalarıyla karşılaştırıp doğrulayın ve dosyalarınızı konu klasörlerinde düzenli biçimde saklayın.",
+        "Notları oluşturduktan yaklaşık bir hafta sonra yalnızca on dakikanızı ayırıp özet başlıkları ve kendi sorularınızı gözden geçirmek, kalın PDF dosyalarını baştan sona tekrar okumadan bilgileri kalıcı hâle getirmenize yardımcı olur."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "pl",
+      "slug": "pdf-do-notatek-schemat-cornella",
+      "title": "PDF do notatek: Zamień wykłady i podręczniki w przejrzyste konspekty",
+      "shortTitle": "PDF do notatek",
+      "category": "Poradniki AI i OCR",
+      "tags": [
+        "PDF do notatek",
+        "Notatki do nauki",
+        "Metoda Cornella",
+        "Egzaminy"
+      ],
+      "seoTitle": "PDF do notatek za darmo — Konspekt Cornella i słowniczek",
+      "seoDescription": "Przekształć wykłady i artykuły PDF w ustrukturyzowane notatki Cornella, nagłówki, słowniczek i wypunktowania eksportowane do Markdown lub Word.",
+      "keywords": [
+        "pdf do notatek za darmo",
+        "zamień pdf w notatki",
+        "notatki cornella z pdf",
+        "konspekt z wykładu pdf"
+      ],
+      "featuredImageAlt": "Konwersja wykładowych PDF w notatki Cornella z nagłówkami, kluczowymi terminami i punktami",
+      "visualGuideAlt": "Schemat PDF do notatek Cornella z eksportem Markdown do Notion/Obsidian lub Word",
+      "visualGuideCaption": "Twórz przejrzyste nagłówki, definicje i punkty do aktywnej nauki gotowe dla Notion, Obsidian lub Worda.",
+      "excerpt": "Czeka Cię 45 stron wykładu przed kolokwium? Zamień gęste rozdziały w konspekty Cornella, słowniczek i edytowalne punkty.",
+      "intro": [
+        "Ręczne przepisywanie definicji z czterdziestostronicowego PDF do Worda pożera godziny i nie zostawia czasu na aktywną powtórkę. Samo czytanie bez struktury słabo utrwala wiedzę.",
+        "Dzięki [PDF do notatek](/pdf-to-notes) tworzysz konspekty Cornella, nagłówki i słowniczek w Markdown lub Wordzie — lokalnie lub z chmurą AI wyłącznie za zgodą."
+      ],
+      "sections": [
+        {
+          "heading": "Dlaczego ustrukturyzowane notatki wygrywają ze zwykłym streszczeniem",
+          "paragraphs": [
+            "Krótkie streszczenie opisuje temat ogólnie; notatki pozwalają realnie sprawdzić pamięć:"
+          ],
+          "bullets": [
+            "Nagłówki tematyczne: odzwierciedlają strukturę rozdziału dla szybkiego skanowania.",
+            "Układ Cornella: oddziela pytania od tez, wspierając aktywne przypominanie.",
+            "Słowniczek pojęć: zbiera powtarzające się terminy z klarownymi definicjami.",
+            "Otwarte formaty: pobierz Markdown (.md) do Notion/Obsidian albo Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Przerabianie skanowanych rozdziałów na notatki",
+              "paragraphs": [
+                "Jeśli prowadzący wrzucił skanowane strony, najpierw przepuść plik przez [OCR PDF](/ocr-pdf), aby tekst stał się czytelny i nic nie umknęło."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak zamienić wykład PDF w notatki krok po kroku",
+          "paragraphs": [
+            "Przygotuj konspekt egzaminacyjny bezpośrednio w przeglądarce:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [PDF do notatek](/pdf-to-notes) i wgraj wykład lub artykuł PDF.",
+            "Krok 2: Zostań przy lokalnym trybie bez wysyłki albo świadomie zatwierdź chmurę AI.",
+            "Krok 3: Sprawdź nagłówki, punkty Cornella i słowniczek obok oryginału.",
+            "Krok 4: Pobierz Markdown (.md) lub Word (.docx) i dopisz własne przykłady."
+          ]
+        },
+        {
+          "heading": "Import do Notion, Obsidian i aktywna powtórka",
+          "paragraphs": [
+            "Dzięki otwartym plikom Markdown (.md) bez problemu wkleisz konspekty do Obsidian, Notion lub GitHuba z zachowaniem nagłówków i list. Do druku albo pracy zespołowej wybierz plik Word (.docx).",
+            "Podziel 200-stronicowy podręcznik przez [Podziel PDF](/split-pdf) albo [Wyodrębnij strony PDF](/extract-pdf-pages), użyj [Zakreśl PDF](/highlight-pdf) i dopytaj o trudne wzory w [Czat z PDF](/chat-with-pdf). Wzory i cytaty zawsze sprawdzaj w oryginale."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jakie formaty eksportu oferuje PDF do notatek?",
+          "answer": "Pobierzesz gotowe notatki jako Markdown (.md) dla Notion/Obsidian lub edytowalny Word (.docx)."
+        },
+        {
+          "question": "Czy moje materiały trafiają na serwer?",
+          "answer": "Parsowanie jest lokalne; tekst leci do chmury wyłącznie za jawną zgodą i nie jest przechowywany."
+        },
+        {
+          "question": "Czy sprawdzi się też przy dokumentach firmowych?",
+          "answer": "Tak. Zespoły przekształcają procedury i raporty w zwięzłe listy briefingowe."
+        }
+      ],
+      "conclusion": [
+        "Konspekty Cornella i słowniczki eliminują godziny przepisywania i wspierają prawdziwą naukę. Otwórz [PDF do notatek](/pdf-to-notes) teraz.",
+        "Po wyeksportowaniu gotowego zarysu dopisz pod każdym większym nagłówkiem dwa krótkie pytania sprawdzające własnymi słowami. Podział długiego skryptu, podręcznika lub dokumentacji projektowej na pojęcia, definicje i przykłady ułatwia szybką powtórkę przed egzaminem albo ważnym spotkaniem. Pamiętaj, aby przed nauką czy prezentacją raz jeszcze porównać daty, wzory, liczby i przypisy ze źródłowymi stronami PDF, dzięki czemu zachowasz pełną rzetelność swoich notatek.",
+        "Po tygodniu poświęć dziesięć minut na szybkie przejrzenie zapisanych nagłówków i pytań kontrolnych, aby utrwalić wiedzę bez ponownego czytania całego pliku PDF."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "id",
+      "slug": "pdf-ke-catatan-ringkasan-belajar-cornell",
+      "title": "PDF ke Catatan: Ubah Materi Kuliah & Buku Jadi Ringkasan Belajar Rapi",
+      "shortTitle": "PDF ke Catatan",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "PDF ke Catatan",
+        "Catatan belajar",
+        "Metode Cornell",
+        "Persiapan ujian"
+      ],
+      "seoTitle": "PDF ke Catatan Gratis — Ringkasan Cornell & Glosarium",
+      "seoDescription": "Ubah PDF kuliah dan artikel menjadi catatan belajar gaya Cornell, judul topik, glosarium, dan poin yang bisa diekspor ke Markdown atau Word (.docx).",
+      "keywords": [
+        "pdf ke catatan gratis",
+        "ubah pdf jadi catatan belajar",
+        "catatan cornell dari pdf",
+        "materi kuliah pdf ke outline"
+      ],
+      "featuredImageAlt": "Konversi PDF kuliah tebal menjadi catatan gaya Cornell, judul, istilah kunci, dan poin",
+      "visualGuideAlt": "Alur PDF ke Catatan Cornell dengan ekspor Markdown untuk Notion/Obsidian atau Word",
+      "visualGuideCaption": "Ubah materi menjadi judul mudah dipindai, definisi, dan catatan belajar aktif untuk Notion atau Word.",
+      "excerpt": "Menghadapi 45 halaman PDF kuliah sebelum ujian? Ubah bab tebal menjadi catatan Cornell, glosarium, dan poin yang bisa diedit.",
+      "intro": [
+        "Menyalin definisi secara manual dari PDF empat puluh halaman ke Word memakan berjam-jam dan menyisakan sedikit tenaga untuk latihan soal. Membaca ulang tanpa struktur tidak menjamin pemahaman.",
+        "Dengan [PDF ke Catatan](/pdf-to-notes), Anda menghasilkan catatan Cornell, judul rapi, dan glosarium dalam Markdown atau Word secara lokal dengan opsi cloud berbasis izin."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Catatan Terstruktur Lebih Baik dari Ringkasan Biasa",
+          "paragraphs": [
+            "Ringkasan pendek memberi gambaran umum; catatan belajar membantu Anda menguji diri sendiri:"
+          ],
+          "bullets": [
+            "Judul topik: memetakan konsep utama agar mudah dipindai cepat.",
+            "Struktur Cornell: memisahkan pertanyaan pemicu dan inti materi untuk ingatan aktif.",
+            "Glosarium istilah: mengumpulkan definisi penting beserta penjelasan jelas.",
+            "Ekspor terbuka: unduh Markdown (.md) untuk Notion/Obsidian atau Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Mengolah Bab Buku Hasil Pindaian",
+              "paragraphs": [
+                "Jika dosen membagikan file foto scan, jalankan [OCR PDF](/ocr-pdf) terlebih dulu agar teks bisa dibaca dan tak ada paragraf terlewat."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Mengubah PDF Kuliah Menjadi Catatan",
+          "paragraphs": [
+            "Siapkan ringkasan siap ujian langsung di browser:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [PDF ke Catatan](/pdf-to-notes) lalu unggah PDF kuliah atau artikel.",
+            "Langkah 2: Pakai mode lokal tanpa unggah — atau setujui AI cloud bila diperlukan.",
+            "Langkah 3: Periksa judul, poin Cornell, dan glosarium bersama dokumen asli.",
+            "Langkah 4: Unduh sebagai Markdown (.md) atau Word (.docx) dan tambah contoh sendiri."
+          ]
+        },
+        {
+          "heading": "Impor ke Notion, Obsidian, dan Ingatan Aktif",
+          "paragraphs": [
+            "Format terbuka membuat file Markdown (.md) langsung rapi di Obsidian, Notion, maupun GitHub lengkap dengan judul dan daftar. Untuk dicetak atau dikerjakan bersama, unduh file Word (.docx).",
+            "Pecah buku 200 halaman per minggu memakai [Pisah PDF](/split-pdf) atau [Ekstrak Halaman PDF](/extract-pdf-pages), tandai dengan [Sorot PDF](/highlight-pdf), lalu tanyakan rumus sulit di [Chat dengan PDF](/chat-with-pdf). Verifikasi selalu angka dan rujukan di file asli."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Format ekspor apa saja yang didukung?",
+          "answer": "Unduh catatan terstruktur sebagai Markdown (.md) untuk Notion/Obsidian atau Word (.docx) yang bisa diedit."
+        },
+        {
+          "question": "Apakah PDF kuliah saya dikirim ke server?",
+          "answer": "Pembacaan bersifat lokal; teks hanya dikirim bila Anda secara eksplisit memilih AI cloud dan tidak disimpan."
+        },
+        {
+          "question": "Cocokkah untuk bacaan kantor juga?",
+          "answer": "Ya. Banyak profesional merapikan SOP dan laporan menjadi daftar briefing tim."
+        }
+      ],
+      "conclusion": [
+        "Skema Cornell dan glosarium menghemat jam menyalin manual agar Anda fokus memahami materi. Buka [PDF ke Catatan](/pdf-to-notes) sekarang.",
+        "Setelah mengekspor catatan terstruktur, tambahkan satu atau dua pertanyaan latihan singkat di bawah setiap subjudul agar proses belajar lebih aktif dan mudah diingat. Memisahkan istilah penting, definisi, serta contoh nyata sangat membantu saat mengulang modul kuliah atau panduan kerja tebal. Selalu cocokkan kembali angka, tanggal, rumus, dan catatan kaki pada halaman PDF asli agar tidak ada syarat penting yang terlewat."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "th",
+      "slug": "pdf-pen-note-cornell-sarup-rian",
+      "title": "แปลง PDF เป็นโน้ต: เปลี่ยนชีทเรียนเป็นโครงร่าง Cornell อ่านง่าย",
+      "shortTitle": "PDF เป็นโน้ต",
+      "category": "คู่มือ AI และ OCR",
+      "tags": [
+        "PDF เป็นโน้ต",
+        "โน้ตเรียน",
+        "โน้ต Cornell",
+        "เตรียมสอบ"
+      ],
+      "seoTitle": "แปลง PDF เป็นโน้ตฟรี — โครงร่าง Cornell และคำศัพท์",
+      "seoDescription": "เปลี่ยนเอกสารบรรยายและบทความ PDF เป็นโน้ตเรียนแบบ Cornell หัวข้อสำคัญ คำศัพท์ และบูลเล็ต ส่งออกเป็น Markdown หรือ Word (.docx) ได้ทันที",
+      "keywords": [
+        "แปลง pdf เป็นโน้ต ฟรี",
+        "ทำสรุปเรียนจาก pdf",
+        "โน้ต cornell pdf",
+        "สรุปชีทเรียน pdf"
+      ],
+      "featuredImageAlt": "การแปลง PDF ชีทเรียนหนาๆ ให้เป็นโน้ตสไตล์ Cornell หัวข้อ คำศัพท์ และบูลเล็ต",
+      "visualGuideAlt": "แผนภาพแปลง PDF เป็นโน้ต Cornell และส่งออก Markdown/Word สำหรับ Notion หรือ Obsidian",
+      "visualGuideCaption": "เปลี่ยนบทเรียนเป็นหัวข้ออ่านง่าย คำนิยาม และโน้ตทบทวนสำหรับ Notion, Obsidian หรือ Word",
+      "excerpt": "มีชีทเรียน 45 หน้าก่อนสอบใช่ไหม เปลี่ยนบทเรียนแน่นๆ ให้เป็นโครงร่าง Cornell คำศัพท์ และโน้ตแก้ไขได้",
+      "intro": [
+        "การคัดลอกคำนิยามจาก PDF ยาวๆ ด้วยมือเสียเวลามากและเหลือพลังทบทวนน้อย",
+        "[PDF เป็นโน้ต](/pdf-to-notes) ช่วยสร้างโครงร่าง Cornell หัวข้อ และอภิธานศัพท์เป็น Markdown หรือ Word โดยทำงานในเครื่องพร้อมตัวเลือกคลาวด์เมื่ออนุญาต"
+      ],
+      "sections": [
+        {
+          "heading": "ทำไมโน้ตแบบมีโครงสร้างจึงดีกว่าสรุปทั่วไป",
+          "paragraphs": [
+            "โน้ตที่ดีช่วยให้คุณฝึกทบทวนแบบถามตอบได้จริง:"
+          ],
+          "bullets": [
+            "หัวข้อหลักชัดเจน สแกนบทเรียนได้เร็ว",
+            "โครงสร้าง Cornell แยกประเด็นสำคัญเพื่อการจำเชิงรุก",
+            "รวมคำศัพท์และคำนิยามสำคัญไว้ครบ",
+            "ส่งออกเปิดกว้างเป็น Markdown (.md) และ Word (.docx)"
+          ],
+          "subsections": [
+            {
+              "heading": "กรณีบทเรียนเป็นไฟล์ภาพสแกน",
+              "paragraphs": [
+                "ควรผ่าน [OCR PDF](/ocr-pdf) ก่อนเพื่อให้ระบบอ่านข้อความได้ครบถ้วน"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการแปลง PDF เป็นโน้ตเรียน",
+          "paragraphs": [
+            "สร้างโครงร่างพร้อมสอบได้ใน 4 ขั้นตอน:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [PDF เป็นโน้ต](/pdf-to-notes) และอัปโหลดชีทเรียน",
+            "ขั้นที่ 2: ใช้โหมดในเครื่อง หรืออนุญาตคลาวด์ AI เมื่อต้องการ",
+            "ขั้นที่ 3: ตรวจหัวข้อและคำศัพท์เทียบกับต้นฉบับ",
+            "ขั้นที่ 4: ดาวน์โหลด MD หรือ Word แล้วเติมตัวอย่างส่วนตัว"
+          ]
+        },
+        {
+          "heading": "นำเข้าสู่ Notion และ Obsidian",
+          "paragraphs": [
+            "หนังสือหนาๆ ควรใช้ [แยก PDF](/split-pdf) หรือ [แยกหน้า PDF](/extract-pdf-pages) แบ่งตามสัปดาห์ก่อน แล้วใช้คู่กับ [ไฮไลต์ PDF](/highlight-pdf) และ [แชตกับ PDF](/chat-with-pdf)"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "รองรับการส่งออกรูปแบบใดบ้าง?",
+          "answer": "ดาวน์โหลดเป็น Markdown (.md) หรือ Word (.docx) ที่แก้ไขได้"
+        },
+        {
+          "question": "ชีทเรียนจะถูกส่งไปเซิร์ฟเวอร์ไหม?",
+          "answer": "การอ่านทำในเครื่อง ส่งไปคลาวด์เฉพาะเมื่อคุณอนุญาตชัดเจนเท่านั้น"
+        },
+        {
+          "question": "ใช้กับเอกสารทำงานได้ไหม?",
+          "answer": "ได้ เหมาะสำหรับสรุปคู่มือและรายงานเป็นบูลเล็ตประชุม"
+        }
+      ],
+      "conclusion": [
+        "โครงร่าง Cornell และคำศัพท์ช่วยลดเวลาลอกข้อความเพื่อให้เข้าใจบทเรียนลึกขึ้น เปิด [PDF เป็นโน้ต](/pdf-to-notes) ได้เลย",
+        "หลังจากส่งออกบันทึกสรุปแบบมีโครงสร้างแล้ว ควรเพิ่มคำถามทบทวนสั้นๆ ด้วยภาษาของตนเองไว้ใต้แต่ละหัวข้อหลัก เพื่อให้การอ่านทบทวนกลายเป็นการฝึกจำเชิงรุกแทนการอ่านผ่านๆ การแยกคำศัพท์สำคัญ คำนิยาม และตัวอย่างการใช้งานออกจากกันช่วยให้ทบทวนเอกสารการเรียนหรือคู่มือการทำงานหนาๆ ได้เร็วขึ้นก่อนสอบหรือก่อนประชุม และอย่าลืมตรวจสอบตัวเลข วันที่ สูตรคำนวณ รวมถึงหมายเหตุท้ายหน้าจากไฟล์ PDF ต้นฉบับอีกครั้งเพื่อความถูกต้องครบถ้วน"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "vi",
+      "slug": "pdf-sang-ghi-chu-cornell-on-tap",
+      "title": "PDF sang Ghi chú: Biến bài giảng thành dàn ý học tập Cornell gọn gàng",
+      "shortTitle": "PDF sang Ghi chú",
+      "category": "Hướng dẫn AI & OCR",
+      "tags": [
+        "PDF sang ghi chú",
+        "Ghi chú học tập",
+        "Cornell",
+        "Ôn thi"
+      ],
+      "seoTitle": "PDF sang Ghi chú miễn phí — Dàn ý Cornell & từ vựng",
+      "seoDescription": "Chuyển PDF bài giảng và bài báo thành ghi chú Cornell, tiêu đề, thuật ngữ và gạch đầu dòng xuất sạch sang Markdown (.md) hoặc Word (.docx).",
+      "keywords": [
+        "pdf sang ghi chú miễn phí",
+        "tạo ghi chú học tập từ pdf",
+        "ghi chú cornell pdf",
+        "chuyển bài giảng pdf thành dàn ý"
+      ],
+      "featuredImageAlt": "Chuyển đổi PDF bài giảng dày thành ghi chú Cornell, tiêu đề, thuật ngữ và gạch đầu dòng",
+      "visualGuideAlt": "Quy trình PDF sang ghi chú Cornell xuất Markdown cho Notion/Obsidian hoặc Word",
+      "visualGuideCaption": "Biến bài giảng thành tiêu đề, định nghĩa và ý ôn tập chủ động cho Notion, Obsidian hay Word.",
+      "excerpt": "Sắp thi với 45 trang bài giảng PDF? Biến chương dài thành ghi chú Cornell, bảng thuật ngữ và gạch đầu dòng chỉnh sửa được.",
+      "intro": [
+        "Chép định nghĩa thủ công từ PDF dài sang Word tốn hàng giờ mà không còn sức ôn chủ động.",
+        "[PDF sang Ghi chú](/pdf-to-notes) tạo dàn ý Cornell và bảng thuật ngữ xuất Markdown/Word với xử lý cục bộ và tùy chọn đám mây khi bạn đồng ý."
+      ],
+      "sections": [
+        {
+          "heading": "Vì sao ghi chú có cấu trúc tốt hơn tóm tắt thường?",
+          "paragraphs": [
+            "Ghi chú giúp bạn tự kiểm tra dễ dàng hơn:"
+          ],
+          "bullets": [
+            "Tiêu đề rõ ràng giúp quét nhanh cả chương.",
+            "Cấu trúc Cornell tách gợi ý và ý chính cho ghi nhớ chủ động.",
+            "Bảng thuật ngữ gom các định nghĩa quan trọng.",
+            "Xuất mở sang Markdown (.md) và Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Với giáo trình dạng quét ảnh",
+              "paragraphs": [
+                "Chạy [OCR PDF](/ocr-pdf) trước để nhận diện đầy đủ chữ."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước chuyển bài giảng PDF thành ghi chú",
+          "paragraphs": [
+            "Tạo dàn ý ôn thi ngay trong trình duyệt:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [PDF sang Ghi chú](/pdf-to-notes) và tải bài giảng.",
+            "Bước 2: Chọn chế độ cục bộ hoặc đồng ý đám mây khi cần.",
+            "Bước 3: Rà soát tiêu đề và thuật ngữ với bản gốc.",
+            "Bước 4: Tải MD hoặc Word rồi thêm ví dụ riêng."
+          ]
+        },
+        {
+          "heading": "Đưa vào Notion, Obsidian dễ dàng",
+          "paragraphs": [
+            "Tách sách dày bằng [Tách PDF](/split-pdf) hoặc [Trích xuất trang PDF](/extract-pdf-pages), kết hợp [Tô sáng PDF](/highlight-pdf) và [Trò chuyện với PDF](/chat-with-pdf) để hiểu sâu hơn."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Hỗ trợ định dạng xuất nào?",
+          "answer": "Xuất Markdown (.md) và Word (.docx) chỉnh sửa được."
+        },
+        {
+          "question": "Tài liệu có gửi lên máy chủ không?",
+          "answer": "Đọc tệp luôn cục bộ; đám mây chỉ chạy khi bạn cho phép rõ."
+        },
+        {
+          "question": "Dùng cho tài liệu công việc được không?",
+          "answer": "Có, rất tiện tóm tắt quy trình và báo cáo."
+        }
+      ],
+      "conclusion": [
+        "Dàn ý Cornell tiết kiệm thời gian chép tay để tập trung hiểu bài. Mở [PDF sang Ghi chú](/pdf-to-notes) ngay.",
+        "Sau khi xuất dàn ý ghi chú, bạn nên thêm ngay hai câu hỏi tự kiểm tra dưới mỗi mục chính và diễn đạt lại mối liên hệ giữa các khái niệm bằng lời của mình. Việc tách bạch thuật ngữ, định nghĩa, ví dụ minh họa và kết luận giúp ôn tập giáo trình dày hoặc tài liệu dự án nhanh hơn rất nhiều trước kỳ thi hay buổi họp quan trọng. Đừng quên đối chiếu lại số liệu, ngày tháng, công thức và chú thích cuối trang với tệp PDF gốc để bảo đảm ghi chú luôn chính xác."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "sv",
+      "slug": "pdf-till-anteckningar-cornell-studier",
+      "title": "PDF till Anteckningar: Förvandla föreläsningar till tydliga studieöversikter",
+      "shortTitle": "PDF till Anteckningar",
+      "category": "AI- och OCR-guider",
+      "tags": [
+        "PDF till Anteckningar",
+        "Studieanteckningar",
+        "Cornell-metoden",
+        "Tentaplugg"
+      ],
+      "seoTitle": "PDF till Anteckningar gratis — Cornell & ordlista",
+      "seoDescription": "Gör om föreläsnings-PDF:er och artiklar till Cornell-anteckningar, rubriker, ordlista och punktlistor för export till Markdown eller Word (.docx).",
+      "keywords": [
+        "pdf till anteckningar gratis",
+        "gör studieanteckningar av pdf",
+        "cornell anteckningar pdf",
+        "föreläsning pdf översikt"
+      ],
+      "featuredImageAlt": "Omvandling av täta föreläsnings-PDF:er till Cornell-anteckningar med rubriker, nyckeltermer och punkter",
+      "visualGuideAlt": "Cornell-arbetsflöde från PDF till Anteckningar med export till Markdown eller Word",
+      "visualGuideCaption": "Skapa skanningsbara rubriker, definitioner och aktiva repetitionsnotiser för Notion, Obsidian eller Word.",
+      "excerpt": "45 sidor föreläsning före fredagens prov? Gör om tunga kapitel till Cornell-översikter, ordlistor och redigerbara punkter.",
+      "intro": [
+        "Att manuellt skriva av definitioner ur en fyrtiosidig PDF till Word tar timmar och lämnar lite ork kvar för aktiv repetition. Passiv omläsning ger ofta en falsk trygghet.",
+        "Med [PDF till Anteckningar](/pdf-to-notes) skapar du Cornell-strukturer, rubriker och ordlistor i Markdown eller Word — lokalt med valfri moln-AI enbart vid samtycke."
+      ],
+      "sections": [
+        {
+          "heading": "Varför strukturerade anteckningar slår en enkel sammanfattning",
+          "paragraphs": [
+            "En kort sammanfattning beskriver bara temat; riktiga studieanteckningar hjälper dig att förhöra dig själv:"
+          ],
+          "bullets": [
+            "Ämnesrubriker: speglar kapitlets struktur för snabb överblick.",
+            "Cornell-upplägg: skiljer nyckelfrågor från kärnpunkter för aktivt minne.",
+            "Ordlista: samlar återkommande begrepp med tydliga förklaringar.",
+            "Öppen export: ladda ned Markdown (.md) för Notion/Obsidian eller Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Så hanterar du skannade kurskapitel",
+              "paragraphs": [
+                "Om läraren delat fotokopierade sidor bör du först köra [OCR PDF](/ocr-pdf) så att texten blir läsbar och inga stycken missas."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Gör om en föreläsnings-PDF till anteckningar",
+          "paragraphs": [
+            "Bygg tentafärdiga översikter direkt i webbläsaren:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [PDF till Anteckningar](/pdf-to-notes) och ladda upp föreläsning eller artikel.",
+            "Steg 2: Välj lokalt läge utan uppladdning — eller tillåt moln-AI medvetet om du vill.",
+            "Steg 3: Kontrollera rubriker, Cornell-punkter och ordlista mot originalet.",
+            "Steg 4: Hämta som Markdown (.md) eller Word (.docx) och lägg till egna exempel."
+          ]
+        },
+        {
+          "heading": "Importera till Notion, Obsidian och aktiv repetition",
+          "paragraphs": [
+            "Tack vare öppna format öppnas Markdown-filer (.md) smidigt i Obsidian, Notion eller GitHub med bevarade rubriker och listor. För utskrift eller grupparbete laddar du ned Word (.docx).",
+            "Dela upp 200-sidiga böcker veckovis med [Dela PDF](/split-pdf) eller [Extrahera PDF-sidor](/extract-pdf-pages), markera först med [Markera PDF](/highlight-pdf) och fråga om svåra formler i [Chatta med PDF](/chat-with-pdf). Kontrollera alltid formler och källor mot originalet."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Vilka exportformat finns i PDF till Anteckningar?",
+          "answer": "Hämta strukturerade anteckningar som Markdown (.md) för Notion/Obsidian eller redigerbar Word (.docx)."
+        },
+        {
+          "question": "Skickas mina kursfiler till externa servrar?",
+          "answer": "Inläsningen är lokal; text skickas enbart om du uttryckligen väljer moln-AI och sparas aldrig."
+        },
+        {
+          "question": "Passar verktyget även för arbetsdokument?",
+          "answer": "Ja. Många team bryter ned manualer och rapporter till tydliga briefing-listor."
+        }
+      ],
+      "conclusion": [
+        "Cornell-översikter och ordlistor eliminerar timmar av avskrift så att du kan fokusera på förståelse. Öppna [PDF till Anteckningar](/pdf-to-notes) nu.",
+        "Lägg gärna till två korta kontrollfrågor under varje huvudrubrik direkt efter exporten, så blir anteckningarna ett aktivt verktyg inför prov eller presentationer. Genom att skilja på nyckelbegrepp, definitioner och korta exempel kan du repetera tjocka kurskompendier eller tekniska guider mycket snabbare. Dubbelkolla alltid siffror, datum, formler och fotnoter mot de ursprungliga PDF-sidorna så att inga viktiga reservationer eller detaljer går förlorade under sammanfattningen."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "ca",
+      "slug": "pdf-a-notes-esquemes-estudi-cornell",
+      "title": "PDF a Notes: Converteix apunts i classes en esquemes d’estudi clars",
+      "shortTitle": "PDF a Notes",
+      "category": "Guies d’IA i OCR",
+      "tags": [
+        "PDF a Notes",
+        "Apunts d’estudi",
+        "Mètode Cornell",
+        "Exàmens"
+      ],
+      "seoTitle": "PDF a Notes gratis — Esquemes Cornell i glossari",
+      "seoDescription": "Converteix PDF de classe i articles en apunts estructurats estil Cornell, títols temàtics, glossari i vinyetes exportables a Markdown o Word.",
+      "keywords": [
+        "pdf a notes gratis",
+        "convertir pdf en apunts",
+        "crear notes cornell pdf",
+        "classe pdf a esquema"
+      ],
+      "featuredImageAlt": "Conversió de PDF de classe densos en apunts estil Cornell amb títols, termes i punts",
+      "visualGuideAlt": "Flux PDF a Notes Cornell amb exportació Markdown per a Notion/Obsidian o Word",
+      "visualGuideCaption": "Transforma classes en títols llegibles, definicions i notes de repàs actiu per a Notion o Word.",
+      "excerpt": "Tens 45 pàgines d’apunts abans de l’examen? Converteix capítols densos en esquemes Cornell, glossaris i punts editables.",
+      "intro": [
+        "Copiar definicions a mà des d’un PDF de quaranta pàgines a Word ocupa hores i resta energia per repassar activament. Rellegir passivament no consolida la memòria.",
+        "Amb [PDF a Notes](/pdf-to-notes) generes esquemes Cornell, títols i glossaris en Markdown o Word amb procés local i opció al núvol només amb permís."
+      ],
+      "sections": [
+        {
+          "heading": "Per què les notes estructurades superen un resum simple",
+          "paragraphs": [
+            "Un resum curt descriu el tema; unes bones notes et deixen posar-te a prova:"
+          ],
+          "bullets": [
+            "Títols temàtics: reflecteixen cada concepte per escanejar el capítol en segons.",
+            "Estructura Cornell: separa pistes i idees clau per al record actiu.",
+            "Glossari automàtic: aplega termes freqüents amb explicacions clares.",
+            "Exportació oberta: baixa Markdown (.md) per a Notion/Obsidian o Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Convertir capítols escanejats en apunts",
+              "paragraphs": [
+                "Si el docent va pujar pàgines escanejades, passa-les abans per [OCR PDF](/ocr-pdf) per obtenir text llegible i esquemes fidels."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per convertir un PDF de classe en notes",
+          "paragraphs": [
+            "Prepara esquemes llestos per a examen directament al navegador:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [PDF a Notes](/pdf-to-notes) i puja els apunts o l’article PDF.",
+            "Pas 2: Tria el mode local sense càrrega — o autoritza el núvol IA si et convé.",
+            "Pas 3: Revisa títols, punts Cornell i glossari al costat de l’original.",
+            "Pas 4: Descarrega en Markdown (.md) o Word (.docx) i afegeix exemples propis."
+          ]
+        },
+        {
+          "heading": "Importar a Notion, Obsidian i record actiu",
+          "paragraphs": [
+            "En exportar formats oberts, els fitxers Markdown (.md) s’obren directament a Obsidian, Notion o GitHub mantenint títols i llistes. Si prefereixes imprimir o treballar en grup, descarrega Word (.docx).",
+            "Divideix llibres de 200 pàgines per setmanes amb [Dividir PDF](/split-pdf) o [Extreure pàgines PDF](/extract-pdf-pages), marca amb [Ressaltar PDF](/highlight-pdf) i pregunta dubtes a [Xateja amb PDF](/chat-with-pdf). Verifica sempre fórmules i cites."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quins formats d’exportació ofereix PDF a Notes?",
+          "answer": "Pots descarregar apunts en Markdown (.md) per a Notion/Obsidian o en Word (.docx) editable."
+        },
+        {
+          "question": "Els apunts s’envien a servidors externs?",
+          "answer": "La lectura és local; el text només va al núvol si actives explícitament la IA i no s’emmagatzema."
+        },
+        {
+          "question": "Serveix també per a manuals laborals?",
+          "answer": "Sí. Professionals el fan servir per convertir procediments i informes en resums clars."
+        }
+      ],
+      "conclusion": [
+        "Els esquemes Cornell i glossaris estalvien hores de còpia manual per centrar-te en entendre la matèria. Obre [PDF a Notes](/pdf-to-notes) ara.",
+        "Després d'exportar l'esquema, afegeix dues preguntes de repàs sota cada apartat i comprova xifres, dates i notes al peu al PDF original.",
+        "Dedica deu minuts una setmana després a repassar l'esquema i les preguntes pròpies per consolidar la memòria sense rellegir tot el PDF."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "bg",
+      "slug": "pdf-kam-belezhki-uchebni-konspekti-cornell",
+      "title": "PDF към бележки: превърнете лекциите в ясни учебни конспекти",
+      "shortTitle": "PDF към бележки",
+      "category": "Ръководства за ИИ и OCR",
+      "tags": [
+        "PDF към бележки",
+        "Учебни бележки",
+        "Метод Корнел",
+        "Изпити"
+      ],
+      "seoTitle": "PDF към бележки безплатно — Корнел и речник",
+      "seoDescription": "Превръщайте лекционни PDF и статии в структурирани бележки по метода Корнел, заглавия, речник и точки за експорт в Markdown или Word (.docx).",
+      "keywords": [
+        "pdf към бележки безплатно",
+        "направи конспект от pdf",
+        "бележки корнел pdf",
+        "лекция pdf в план"
+      ],
+      "featuredImageAlt": "Преобразуване на плътни лекционни PDF в бележки по метода Корнел със заглавия и термини",
+      "visualGuideAlt": "Схема PDF към бележки Корнел с експорт в Markdown за Notion/Obsidian или Word",
+      "visualGuideCaption": "Превръщайте лекции в ясни заглавия, определения и точки за активно учене в Notion или Word.",
+      "excerpt": "Предстои ви изпит върху 45 страници лекция? Превърнете сложните глави в конспекти Корнел, речник и редактируеми точки.",
+      "intro": [
+        "Ръчното преписване на определения от четиридесетстраничен PDF в Word отнема часове и изчерпва силите за активно преговаряне. Пасивното препрочитане рядко помага за трайна памет.",
+        "С [PDF към бележки](/pdf-to-notes) създавате конспекти Корнел, заглавия и речник в Markdown или Word — локално с опционален облачен ИИ само след съгласие."
+      ],
+      "sections": [
+        {
+          "heading": "Защо структурираните бележки превъзхождат обикновеното резюме",
+          "paragraphs": [
+            "Краткото резюме дава само общата тема; подредените бележки ви позволяват да се проверявате:"
+          ],
+          "bullets": [
+            "Тематични заглавия: отразяват структурата на главата за бърз преглед.",
+            "Формат Корнел: отделя въпросите от основните идеи за активно припомняне.",
+            "Речник на термините: събира ключови понятия с ясни обяснения.",
+            "Отворен експорт: сваляйте Markdown (.md) за Notion/Obsidian или Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Обработка на сканирани учебни глави",
+              "paragraphs": [
+                "Ако преподавателят е качил снимани страници, пуснете ги първо през [OCR PDF](/ocr-pdf), за да стане текстът четим и конспектът пълен."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпки за превръщане на лекционен PDF в бележки",
+          "paragraphs": [
+            "Създайте готови за изпит планове директно в браузъра:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [PDF към бележки](/pdf-to-notes) и качете лекция или статия PDF.",
+            "Стъпка 2: Изберете локален режим без качване или разрешете облачен ИИ при желание.",
+            "Стъпка 3: Проверете заглавията, точките Корнел и речника спрямо оригинала.",
+            "Стъпка 4: Изтеглете Markdown (.md) или Word (.docx) и добавете ваши примери."
+          ]
+        },
+        {
+          "heading": "Импорт в Notion, Obsidian и активно преговаряне",
+          "paragraphs": [
+            "Отворените формати позволяват файловете Markdown (.md) да се отварят директно в Obsidian, Notion и GitHub с запазени заглавия и списъци. За печат или екипна работа изтеглете Word (.docx).",
+            "Разделете дебелите учебници по седмици с [Раздели PDF](/split-pdf) или [Извличане на PDF страници](/extract-pdf-pages), подчертавайте с [Маркиране на PDF](/highlight-pdf) и уточнявайте формули в [Чат с PDF](/chat-with-pdf). Винаги проверявайте формули и цитати в оригинала."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Какви формати за експорт предлага PDF към бележки?",
+          "answer": "Сваляйте готови бележки в Markdown (.md) за Notion/Obsidian или редактируем Word (.docx)."
+        },
+        {
+          "question": "Изпращат ли се учебните PDF на сървър?",
+          "answer": "Четенето е локално; текстът отива в облака само при изричен избор на ИИ и не се пази."
+        },
+        {
+          "question": "Подходящо ли е и за служебни документи?",
+          "answer": "Да. Екипи превръщат наръчници и отчети в кратки списъци за брифинг."
+        }
+      ],
+      "conclusion": [
+        "Конспектите Корнел и речниците пестят часове преписване, за да се съсредоточите върху разбирането. Отворете [PDF към бележки](/pdf-to-notes) сега.",
+        "След като експортирате структурираните бележки, добавете по два кратки въпроса за самопроверка под всяко основно заглавие. Разделянето на дълги лекции, учебници или работни ръководства на термини, определения и примери спестява много време при преговор преди изпит или важна среща. Задължително сверете датите, формулите, числата и бележките под линия с оригиналните страници на PDF файла, за да запазите пълната точност."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "el",
+      "slug": "pdf-se-simioseis-schediagramma-cornell",
+      "title": "PDF σε Σημειώσεις: Μετατρέψτε διαλέξεις σε καθαρά διαγράμματα μελέτης",
+      "shortTitle": "PDF σε Σημειώσεις",
+      "category": "Οδηγοί AI και OCR",
+      "tags": [
+        "PDF σε Σημειώσεις",
+        "Σημειώσεις μελέτης",
+        "Μέθοδος Cornell",
+        "Εξετάσεις"
+      ],
+      "seoTitle": "PDF σε Σημειώσεις δωρεάν — Cornell και γλωσσάρι",
+      "seoDescription": "Μετατρέψτε σημειώσεις διαλέξεων και άρθρα PDF σε δομημένα σχέδια Cornell, επικεφαλίδες, γλωσσάρι και κουκκίδες με εξαγωγή σε Markdown ή Word.",
+      "keywords": [
+        "pdf σε σημειώσεις δωρεάν",
+        "δημιουργία σημειώσεων από pdf",
+        "σημειώσεις cornell pdf",
+        "μετατροπή διάλεξης pdf"
+      ],
+      "featuredImageAlt": "Μετατροπή πυκνών PDF διαλέξεων σε σημειώσεις Cornell με επικεφαλίδες, όρους και κουκκίδες",
+      "visualGuideAlt": "Ροή PDF σε Σημειώσεις Cornell με εξαγωγή Markdown για Notion/Obsidian ή Word",
+      "visualGuideCaption": "Δημιουργήστε καθαρές επικεφαλίδες, ορισμούς και σημεία ενεργής ανάκλησης έτοιμα για Notion ή Word.",
+      "excerpt": "Έχετε 45 σελίδες σημειώσεων πριν τις εξετάσεις; Μετατρέψτε πυκνά κεφάλαια σε σχέδια Cornell, γλωσσάρια και επεξεργάσιμα σημεία.",
+      "intro": [
+        "Η χειρόγραφη αντιγραφή ορισμών από ένα PDF σαράντα σελίδων στο Word κοστίζει ώρες και αφήνει ελάχιστο χρόνο για ενεργή επανάληψη. Το απλό ξαναδιάβασμα δεν εδραιώνει τη γνώση.",
+        "Με το [PDF σε Σημειώσεις](/pdf-to-notes) φτιάχνετε διαγράμματα Cornell, επικεφαλίδες και γλωσσάρια σε Markdown ή Word με τοπική επεξεργασία και cloud μόνο με συναίνεση."
+      ],
+      "sections": [
+        {
+          "heading": "Γιατί οι δομημένες σημειώσεις υπερτερούν μιας απλής περίληψης",
+          "paragraphs": [
+            "Μια σύντομη περίληψη δίνει απλώς το θέμα· οι οργανωμένες σημειώσεις σάς βοηθούν να αυτοεξεταστείτε:"
+          ],
+          "bullets": [
+            "Θεματικές επικεφαλίδες: δείχνουν τη δομή κάθε κεφαλαίου για γρήγορη ματιά.",
+            "Δομή Cornell: διαχωρίζει ερωτήσεις από κύρια σημεία για ενεργή ανάκληση.",
+            "Γλωσσάρι όρων: συγκεντρώνει βασικές έννοιες με σαφείς εξηγήσεις.",
+            "Ανοιχτή εξαγωγή: κατεβάστε Markdown (.md) για Notion/Obsidian ή Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Επεξεργασία σαρωμένων κεφαλαίων",
+              "paragraphs": [
+                "Αν ο καθηγητής ανέβασε φωτογραφημένες σελίδες, περάστε τες πρώτα από το [OCR PDF](/ocr-pdf) ώστε το κείμενο να διαβάζεται σωστά."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα μετατροπής PDF διάλεξης σε σημειώσεις",
+          "paragraphs": [
+            "Ετοιμάστε διαγράμματα εξετάσεων απευθείας στον browser:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το [PDF σε Σημειώσεις](/pdf-to-notes) και ανεβάστε τη διάλεξη ή το άρθρο.",
+            "Βήμα 2: Επιλέξτε τοπική λειτουργία χωρίς αποστολή — ή επιτρέψτε cloud AI αν θέλετε.",
+            "Βήμα 3: Ελέγξτε επικεφαλίδες, σημεία Cornell και γλωσσάρι με το πρωτότυπο.",
+            "Βήμα 4: Κατεβάστε Markdown (.md) ή Word (.docx) και προσθέστε δικά σας παραδείγματα."
+          ]
+        },
+        {
+          "heading": "Εισαγωγή σε Notion, Obsidian και ενεργή επανάληψη",
+          "paragraphs": [
+            "Χάρη στις ανοιχτές μορφές τα αρχεία Markdown (.md) ανοίγουν κατευθείαν σε Obsidian, Notion ή GitHub κρατώντας τίτλους και λίστες. Για εκτύπωση ή ομαδική εργασία κατεβάστε Word (.docx).",
+            "Χωρίστε μεγάλα βιβλία ανά εβδομάδα με [Διαίρεση PDF](/split-pdf) ή [Εξαγωγή σελίδων PDF](/extract-pdf-pages), τονίστε με [Επισήμανση PDF](/highlight-pdf) και ρωτήστε απορίες στη [Συνομιλία με PDF](/chat-with-pdf). Επαληθεύετε πάντα τύπους και παραπομπές."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ποιες μορφές εξαγωγής υποστηρίζονται;",
+          "answer": "Κατεβάστε οργανωμένες σημειώσεις σε Markdown (.md) ή επεξεργάσιμο Word (.docx)."
+        },
+        {
+          "question": "Στέλνονται τα πανεπιστημιακά PDF σε διακομιστές;",
+          "answer": "Η ανάγνωση είναι τοπική· κείμενο φεύγει μόνο αν επιλέξετε ρητά cloud AI και δεν αποθηκεύεται."
+        },
+        {
+          "question": "Χρησιμεύει και για επαγγελματική ανάγνωση;",
+          "answer": "Ναι. Ομάδες μετατρέπουν εγχειρίδια και εκθέσεις σε καθαρές λίστες ενημέρωσης."
+        }
+      ],
+      "conclusion": [
+        "Τα διαγράμματα Cornell και τα γλωσσάρια γλιτώνουν ώρες αντιγραφής ώστε να εστιάσετε στην κατανόηση. Ανοίξτε το [PDF σε Σημειώσεις](/pdf-to-notes).",
+        "Αφού εξάγετε τις δομημένες σημειώσεις, προσθέστε δύο σύντομες ερωτήσεις αυτοελέγχου κάτω από κάθε βασική ενότητα για πιο ενεργητική επανάληψη. Ο διαχωρισμός εννοιών, ορισμών και πρακτικών παραδειγμάτων σάς επιτρέπει να διαβάζετε πολύ γρηγορότερα μεγάλες διαλέξεις, συγγράμματα ή οδηγούς έργων πριν από εξετάσεις και συσκέψεις. Να ελέγχετε πάντα αριθμούς, ημερομηνίες, τύπους και υποσημειώσεις στο αρχικό PDF ώστε να μη χαθεί καμία λεπτομέρεια.",
+        "Αφιερώστε δέκα λεπτά μία εβδομάδα αργότερα για να ξαναδείτε τις ενότητες και τις ερωτήσεις σας, ώστε να σταθεροποιήσετε τη γνώση χωρίς επαναλαμβανόμενη ανάγνωση του πλήρους PDF."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "uk",
+      "slug": "pdf-u-notatky-konspekt-cornell",
+      "title": "PDF у нотатки: перетворюйте лекції та підручники на чіткі конспекти",
+      "shortTitle": "PDF у нотатки",
+      "category": "Посібники з ШІ та OCR",
+      "tags": [
+        "PDF у нотатки",
+        "Конспекти",
+        "Метод Корнелла",
+        "Іспити"
+      ],
+      "seoTitle": "PDF у нотатки безкоштовно — Корнелл і глосарій",
+      "seoDescription": "Перетворюйте лекційні PDF і статті на структуровані нотатки Корнелла, заголовки, глосарій і списки з експортом у Markdown чи Word (.docx).",
+      "keywords": [
+        "pdf у нотатки безкоштовно",
+        "зробити конспект із pdf",
+        "метод корнелла pdf",
+        "лекція pdf у план"
+      ],
+      "featuredImageAlt": "Перетворення лекційних PDF на конспекти за методом Корнелла із заголовками та термінами",
+      "visualGuideAlt": "Схема PDF у нотатки Корнелла з експортом у Markdown для Notion/Obsidian чи Word",
+      "visualGuideCaption": "Створюйте зручні заголовки, визначення та списки для активного повторення в Notion або Word.",
+      "excerpt": "Попереду іспит за 45-сторінковою лекцією? Перетворіть складні розділи на конспекти Корнелла, глосарій і редаговані пункти.",
+      "intro": [
+        "Ручне переписування визначень із сорокасторінкового PDF у Word забирає години й не лишає сил на активне повторення. Пасивне перечитування рідко закріплює матеріал.",
+        "У [PDF у нотатки](/pdf-to-notes) ви отримуєте конспекти Корнелла, заголовки та глосарій у Markdown або Word — локально або з хмарою ШІ лише за згодою."
+      ],
+      "sections": [
+        {
+          "heading": "Чому структуровані нотатки кращі за просте резюме",
+          "paragraphs": [
+            "Стисле резюме окреслює тему, тоді як навчальні нотатки допомагають перевірити себе:"
+          ],
+          "bullets": [
+            "Тематичні заголовки: відображають структуру розділу для швидкого огляду.",
+            "Формат Корнелла: розділяє запитання й головні думки для активного пригадування.",
+            "Глосарій термінів: збирає важливі поняття з чіткими поясненнями.",
+            "Відкритий експорт: завантажуйте Markdown (.md) для Notion/Obsidian або Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Підготовка сканованих розділів",
+              "paragraphs": [
+                "Якщо викладач надав фотоскани без текстового шару, спершу пропустіть їх через [OCR PDF](/ocr-pdf), щоб отримати точний конспект."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Як перетворити лекційний PDF на нотатки",
+          "paragraphs": [
+            "Створіть готовий до іспиту план прямо в браузері:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [PDF у нотатки](/pdf-to-notes) і завантажте лекцію чи статтю PDF.",
+            "Крок 2: Оберіть локальний режим без відправлення або свідомо дозвольте хмарний ШІ.",
+            "Крок 3: Звірте заголовки, блоки Корнелла та глосарій з оригіналом.",
+            "Крок 4: Завантажте Markdown (.md) чи Word (.docx) і додайте власні приклади."
+          ]
+        },
+        {
+          "heading": "Імпорт у Notion, Obsidian та активне повторення",
+          "paragraphs": [
+            "Завдяки відкритим форматам файли Markdown (.md) одразу відкриваються в Obsidian, Notion і GitHub зі збереженими заголовками та списками. Для друку або командної роботи завантажте Word (.docx).",
+            "Діліть товсті підручники по тижнях через [Розділити PDF](/split-pdf) або [Витягти сторінки PDF](/extract-pdf-pages), позначайте у [Виділити PDF](/highlight-pdf) та питайте про формули в [Чат з PDF](/chat-with-pdf). Завжди перевіряйте формули й посилання за оригіналом."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Які формати експорту доступні?",
+          "answer": "Завантажуйте готові нотатки у Markdown (.md) для Notion/Obsidian або редагованому Word (.docx)."
+        },
+        {
+          "question": "Чи надсилаються мої лекції на сервери?",
+          "answer": "Читання локальне; текст потрапляє у хмару лише за явної згоди на ШІ й не зберігається."
+        },
+        {
+          "question": "Чи підійде інструмент для робочих звітів?",
+          "answer": "Так. Команди перетворюють інструкції та звіти на зрозумілі списки для брифінгу."
+        }
+      ],
+      "conclusion": [
+        "Конспекти Корнелла та глосарії бережуть години переписування для справжнього розуміння. Відкрийте [PDF у нотатки](/pdf-to-notes) зараз.",
+        "Після експорту структурованого конспекту додайте по два власні запитання для самоперевірки під кожним головним розділом, щоб перетворити текст на дієвий інструмент активного навчання. Чіткий поділ об’ємного підручника, лекції чи інструкції на терміни, визначення й приклади значно прискорює повторення перед іспитом або нарадою. Завжди звіряйте дати, формули, числа та виноски з оригінальними сторінками PDF, аби зберегти абсолютну точність матеріалу.",
+        "Через тиждень приділіть десять хвилин короткому повторенню готового плану та власних запитань — це надійно закріплює матеріал без потреби знову перечитувати весь великий PDF-файл."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "ms",
+      "slug": "pdf-ke-nota-ringkasan-belajar-cornell",
+      "title": "PDF ke Nota: Tukar Kuliah & Buku Teks Menjadi Rangka Belajar Kemas",
+      "shortTitle": "PDF ke Nota",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "PDF ke Nota",
+        "Nota belajar",
+        "Kaedah Cornell",
+        "Peperiksaan"
+      ],
+      "seoTitle": "PDF ke Nota Percuma — Rangka Cornell & Glosari",
+      "seoDescription": "Tukar PDF kuliah dan artikel menjadi nota belajar gaya Cornell, tajuk topik, glosari dan poin yang boleh dieksport ke Markdown atau Word (.docx).",
+      "keywords": [
+        "pdf ke nota percuma",
+        "tukar pdf jadi nota belajar",
+        "nota cornell daripada pdf",
+        "kuliah pdf ke rangka"
+      ],
+      "featuredImageAlt": "Penukaran PDF kuliah tebal kepada nota gaya Cornell, tajuk, istilah kunci dan poin",
+      "visualGuideAlt": "Aliran PDF ke Nota Cornell dengan eksport Markdown untuk Notion/Obsidian atau Word",
+      "visualGuideCaption": "Tukar kuliah kepada tajuk mudah imbas, definisi dan nota ulang kaji aktif untuk Notion atau Word.",
+      "excerpt": "Menghadapi 45 halaman PDF kuliah sebelum peperiksaan? Tukar bab padat menjadi nota Cornell, glosari dan poin boleh sunting.",
+      "intro": [
+        "Menyalin definisi secara manual dari PDF empat puluh halaman ke Word memakan masa dan mengurangkan tenaga untuk ulang kaji aktif. Membaca semula tanpa struktur tidak menjamin ingatan kukuh.",
+        "Dengan [PDF ke Nota](/pdf-to-notes), anda menjana nota Cornell, tajuk kemas dan glosari dalam Markdown atau Word secara tempatan dengan pilihan awan berizin."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Nota Berstruktur Lebih Baik daripada Ringkasan Biasa",
+          "paragraphs": [
+            "Ringkasan pendek sekadar menerangkan topik; nota belajar membantu anda menguji kefahaman sendiri:"
+          ],
+          "bullets": [
+            "Tajuk topik: memetakan konsep utama supaya mudah diimbas pantas.",
+            "Struktur Cornell: memisahkan soalan pencetus dan isi utama untuk ingatan aktif.",
+            "Glosari istilah: menghimpun definisi penting dengan penerangan jelas.",
+            "Eksport terbuka: muat turun Markdown (.md) untuk Notion/Obsidian atau Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Mengolah Bab Buku Hasil Imbasan",
+              "paragraphs": [
+                "Jika pensyarah memuat naik fail imbasan foto, jalankan [OCR PDF](/ocr-pdf) dahulu supaya teks boleh dibaca dan tiada perenggan tertinggal."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Menukar PDF Kuliah Menjadi Nota",
+          "paragraphs": [
+            "Sediakan rangka siap peperiksaan terus dalam pelayar:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [PDF ke Nota](/pdf-to-notes) lalu muat naik PDF kuliah atau artikel.",
+            "Langkah 2: Guna mod tempatan tanpa muat naik — atau setujui AI awan jika perlu.",
+            "Langkah 3: Semak tajuk, poin Cornell dan glosari bersama dokumen asal.",
+            "Langkah 4: Muat turun Markdown (.md) atau Word (.docx) dan tambah contoh sendiri."
+          ]
+        },
+        {
+          "heading": "Import ke Notion, Obsidian dan Ingatan Aktif",
+          "paragraphs": [
+            "Format terbuka membolehkan fail Markdown (.md) terus dibuka kemas dalam Obsidian, Notion atau GitHub dengan tajuk dan senarai. Untuk cetakan atau kerja berkumpulan, muat turun Word (.docx).",
+            "Pecahkan buku 200 halaman mengikut minggu menggunakan [Pecah PDF](/split-pdf) atau [Ekstrak Halaman PDF](/extract-pdf-pages), tandakan di [Serlah PDF](/highlight-pdf) dan tanya rumus sukar melalui [Sembang dengan PDF](/chat-with-pdf). Sentiasa sahkan rumus dan rujukan pada asal."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Format eksport manakah yang disokong?",
+          "answer": "Muat turun nota tersusun sebagai Markdown (.md) untuk Notion/Obsidian atau Word (.docx) boleh sunting."
+        },
+        {
+          "question": "Adakah PDF kuliah saya dihantar ke pelayan?",
+          "answer": "Pembacaan bersifat tempatan; teks hanya dihantar jika anda memilih AI awan secara jelas dan tidak disimpan."
+        },
+        {
+          "question": "Sesuaikah untuk bacaan kerja pejabat juga?",
+          "answer": "Ya. Ramai profesional menyusun SOP dan laporan menjadi senarai taklimat pasukan."
+        }
+      ],
+      "conclusion": [
+        "Rangka Cornell dan glosari menjimatkan masa menyalin manual supaya anda fokus memahami isi. Buka [PDF ke Nota](/pdf-to-notes) sekarang.",
+        "Selepas mengeksport nota berstruktur, tambahkan dua soalan ulang kaji ringkas di bawah setiap tajuk utama bagi mengukuhkan ingatan aktif sebelum peperiksaan atau mesyuarat. Memisahkan istilah penting, definisi dan contoh praktikal memudahkan semakan semula buku modul atau panduan kerja yang tebal. Pastikan angka, tarikh, formula dan nota kaki disemak semula bersama halaman PDF asal supaya tiada butiran penting tercicir."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "cs",
+      "slug": "pdf-do-poznamek-cornell-osnova",
+      "title": "PDF do poznámek: Proměňte přednášky a učebnice v přehledné osnovy",
+      "shortTitle": "PDF do poznámek",
+      "category": "Průvodce AI a OCR",
+      "tags": [
+        "PDF do poznámek",
+        "Studijní poznámky",
+        "Cornellova metoda",
+        "Zkoušky"
+      ],
+      "seoTitle": "PDF do poznámek zdarma — Cornellova osnova a slovníček",
+      "seoDescription": "Převeďte přednášková PDF a články do strukturovaných Cornellových poznámek, nadpisů, slovníčku a odrážek pro export do Markdownu nebo Wordu.",
+      "keywords": [
+        "pdf do poznámek zdarma",
+        "udělat poznámky z pdf",
+        "cornellovy poznámky pdf",
+        "přednáška pdf na osnovu"
+      ],
+      "featuredImageAlt": "Převod hutných přednáškových PDF do Cornellových poznámek s nadpisy, pojmy a odrážkami",
+      "visualGuideAlt": "Postup PDF do poznámek Cornella s exportem Markdownu pro Notion/Obsidian nebo Word",
+      "visualGuideCaption": "Vytvářejte přehledné nadpisy, definice a body pro aktivní opakování v Notionu, Obsidianu či Wordu.",
+      "excerpt": "Čeká vás 45 stran přednášky před zkouškou? Proměňte hutné kapitoly v Cornellovy osnovy, slovníček a upravitelné odrážky.",
+      "intro": [
+        "Ruční přepisování definic ze čtyřicetistránkového PDF do Wordu bere hodiny a nezbývá síla na aktivní zkoušení. Pasivní čtení samo o sobě nestačí.",
+        "S nástrojem [PDF do poznámek](/pdf-to-notes) vytvoříte Cornellovy osnovy, nadpisy a slovníček v Markdownu nebo Wordu — lokálně nebo s cloudem jen po souhlasu."
+      ],
+      "sections": [
+        {
+          "heading": "Proč strukturované poznámky předčí obyčejný souhrn",
+          "paragraphs": [
+            "Krátký souhrn jen popíše téma; učební poznámky vám umožní skutečné sebezkoušení:"
+          ],
+          "bullets": [
+            "Tematické nadpisy: vystihují strukturu kapitoly pro rychlý přehled.",
+            "Cornellovo rozvržení: odděluje otázky od hlavních tezí pro aktivní paměť.",
+            "Slovníček pojmů: shromažďuje klíčové termíny s jasnými definicemi.",
+            "Otevřený export: stáhněte Markdown (.md) pro Notion/Obsidian nebo Word (.docx)."
+          ],
+          "subsections": [
+            {
+              "heading": "Zpracování naskenovaných kapitol",
+              "paragraphs": [
+                "Pokud vyučující nahrál vyfocené stránky bez textové vrstvy, projeďte je nejdříve přes [OCR PDF](/ocr-pdf), aby osnova byla přesná."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak převést přednáškové PDF do poznámek",
+          "paragraphs": [
+            "Připravte osnovu ke zkoušce přímo v prohlížeči:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [PDF do poznámek](/pdf-to-notes) a nahrajte přednášku či článek PDF.",
+            "Krok 2: Použijte lokální mód bez odesílání — nebo vědomě schvalte cloudové AI.",
+            "Krok 3: Porovnejte nadpisy, body Cornella a slovníček s originálem.",
+            "Krok 4: Stáhněte Markdown (.md) nebo Word (.docx) a připište vlastní příklady."
+          ]
+        },
+        {
+          "heading": "Import do Notionu, Obsidianu a aktivní opakování",
+          "paragraphs": [
+            "Otevřené formáty umožňují vložit soubory Markdown (.md) rovnou do Obsidianu, Notionu nebo GitHubu se zachovanými nadpisy a seznamy. Pro tisk nebo týmovou práci stáhněte Word (.docx).",
+            "Rozdělte 200stránková skripta po týdnech přes [Rozdělit PDF](/split-pdf) nebo [Extrahovat stránky PDF](/extract-pdf-pages), zvýrazněte v [Zvýraznit PDF](/highlight-pdf) a na vzorce se ptejte v [Chat s PDF](/chat-with-pdf). Vzorce i citace vždy ověřte v originálu."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jaké formáty exportu nabízí PDF do poznámek?",
+          "answer": "Stáhněte si čistý Markdown (.md) pro Notion/Obsidian nebo upravitelný Word (.docx)."
+        },
+        {
+          "question": "Odesílají se má skripta na server?",
+          "answer": "Čtení je lokální; text jde do cloudu pouze po výslovném zvolení AI a neukládá se."
+        },
+        {
+          "question": "Hodí se nástroj i pro pracovní materiály?",
+          "answer": "Ano. Týmy převádějí příručky a zprávy do přehledných bodů na poradu."
+        }
+      ],
+      "conclusion": [
+        "Cornellovy osnovy a slovníčky ušetří hodiny opisování, abyste se soustředili na pochopení. Otevřete [PDF do poznámek](/pdf-to-notes) hned.",
+        "Po exportu strukturovaných poznámek přidejte pod každý hlavní oddíl dvě krátké kontrolní otázky vlastními slovy, aby šlo o aktivní procvičování před zkouškou nebo poradou. Oddělení klíčových pojmů, definic a konkrétních příkladů výrazně zrychluje opakování rozsáhlých skript i pracovních manuálů. Vždy si ověřte čísla, data, vzorce a poznámky pod čarou přímo na původních stránkách PDF, ať neztratíte důležité detaily.",
+        "Po týdnu věnujte deset minut rychlému projití uložené osnovy a vlastních otázek, čímž učivo upevníte bez zdlouhavého opětovného čtení celého zdrojového PDF."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-40",
+      "sourceSlug": "pdf-to-notes-study-outlines-guide",
+      "locale": "ur",
+      "slug": "pdf-to-notes-study-outline-urdu",
+      "title": "PDF to Notes: لیکچر اور کتابوں کو صاف اسٹڈی نوٹس میں بدلیں",
+      "shortTitle": "PDF to Notes گائیڈ",
+      "category": "AI اور OCR گائیڈز",
+      "tags": [
+        "PDF to Notes",
+        "اسٹڈی نوٹس",
+        "کارنیل نوٹس",
+        "امتحان تیاری"
+      ],
+      "seoTitle": "مفت PDF to Notes — کارنیل آؤٹ لائن اور فرہنگ",
+      "seoDescription": "لیکچر PDF اور مضامین کو منظم کارنیل اسٹڈی نوٹس، عنوانات، تعریفوں اور بلٹس میں بدل کر Markdown (.md) یا Word (.docx) میں ڈاؤن لوڈ کریں۔",
+      "keywords": [
+        "pdf se notes kaise banayen",
+        "pdf to notes urdu",
+        "cornell study notes pdf free",
+        "lecture pdf outline"
+      ],
+      "featuredImageAlt": "لیکچر PDF کو کارنیل نوٹس، عنوانات، اہم اصطلاحات اور بلٹس میں تبدیل کرنے کا منظر",
+      "visualGuideAlt": "Notion اور Obsidian کے لیے Markdown یا Word ایکسپورٹ کے ساتھ کارنیل نوٹس گائیڈ",
+      "visualGuideCaption": "لیکچرز کو صاف عنوانات، تعریفوں اور دہرائی کے نوٹس میں بدل کر Notion یا Word میں استعمال کریں۔",
+      "excerpt": "امتحان سے پہلے پینتالیس صفحات کا لیکچر PDF تیار کرنا ہے؟ اسے کارنیل آؤٹ لائن، اصطلاحات اور ایڈیٹیبل بلٹس میں بدلیں۔",
+      "intro": [
+        "چالیس صفحات کی PDF سے تعریفیں ہاتھ سے نقل کرنے میں گھنٹے لگ جاتے ہیں اور دہرائی کا وقت کم رہ جاتا ہے۔ (PDF se study notes banane ka asaan tarika.)",
+        "[PDF to Notes](/pdf-to-notes) لوکل پارسنگ اور اختیاری کلاؤڈ AI کے ساتھ Markdown یا Word میں منظم نوٹس بناتا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "عام خلاصے سے منظم اسٹڈی نوٹس بہتر کیوں ہیں؟",
+          "paragraphs": [
+            "یہ نوٹس امتحان میں خود کو پرکھنے کے کام آتے ہیں:"
+          ],
+          "bullets": [
+            "واضح عنوانات باب کی ترتیب فوراً دکھاتے ہیں۔",
+            "کارنیل ڈھانچہ سوالات اور اہم نکات کو الگ رکھتا ہے۔",
+            "اہم اصطلاحات اور تعریفیں ایک جگہ جمع ملتی ہیں۔",
+            "Markdown (.md) اور Word (.docx) دونوں کھلے فارمیٹس دستیاب ہیں۔"
+          ],
+          "subsections": [
+            {
+              "heading": "اسکین شدہ کتاب سے نوٹس بنانا",
+              "paragraphs": [
+                "اگر استاد نے تصویر والا اسکین دیا ہو تو پہلے [OCR PDF](/ocr-pdf) چلائیں تاکہ تمام تحریر درست پڑھی جائے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "لیکچر PDF کو نوٹس میں بدلنے کے مراحل",
+          "paragraphs": [
+            "براؤزر میں سیدھا امتحان کی تیاری کے نوٹس بنائیں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [PDF to Notes](/pdf-to-notes) کھولیں اور لیکچر PDF لوڈ کریں۔",
+            "مرحلہ 2: لوکل موڈ رکھیں یا ضرورت ہو تو واضح اجازت سے کلاؤڈ AI چلائیں۔",
+            "مرحلہ 3: عنوانات اور اصطلاحات کو اصل PDF سے ملا کر دیکھیں۔",
+            "مرحلہ 4: Markdown یا Word ڈاؤن لوڈ کر کے اپنی مثالیں شامل کریں۔"
+          ]
+        },
+        {
+          "heading": "Notion، Obsidian اور بہتر دہرائی کے مشورے",
+          "paragraphs": [
+            "دو سو صفحات کی کتاب کو پہلے [Split PDF](/split-pdf) یا [Extract PDF Pages](/extract-pdf-pages) سے ہفتہ وار ابواب میں بانٹیں، [Highlight PDF](/highlight-pdf) لگائیں اور مشکل سوال [Chat With PDF](/chat-with-pdf) میں پوچھیں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کون سے ایکسپورٹ فارمیٹس ملتے ہیں؟",
+          "answer": "Notion یا Obsidian کے لیے Markdown (.md) اور پرنٹنگ کے لیے Word (.docx)۔"
+        },
+        {
+          "question": "کیا لیکچر PDF سرور پر جاتی ہے؟",
+          "answer": "پارسنگ لوکل ہے، اور کلاؤڈ AI صرف واضح اجازت کے بعد عارضی طور پر چلتا ہے۔"
+        },
+        {
+          "question": "کیا یہ دفتری رپورٹس کے لیے بھی مفید ہے؟",
+          "answer": "جی ہاں، رپورٹس اور SOPs کو مختصر ٹیم نوٹس میں بدلنے کے لیے بہترین ہے۔"
+        }
+      ],
+      "conclusion": [
+        "کارنیل نوٹس نقل کرنے کا وقت بچا کر سمجھنے پر توجہ دیتے ہیں۔ ابھی [PDF to Notes](/pdf-to-notes) کھولیں۔",
+        "تیار شدہ نوٹس برآمد کرنے کے بعد ہر اہم عنوان کے نیچے دو مختصر سوالات لکھ کر اپنی دہرائی کو فعال بنائیں۔ طویل اسباق، تحقیقی مقالات یا دفتری ہدایات کو اصطلاحات، تعریفوں اور مثالوں میں الگ رکھنے سے امتحان یا میٹنگ سے پہلے تیاری بہت تیز ہو جاتی ہے۔ اعداد و شمار، تاریخیں اور فٹ نوٹس اصلی پی ڈی ایف صفحات سے ضرور ملا کر تصدیق کر لیں تاکہ کوئی اہم نکتہ رہ نہ جائے۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}

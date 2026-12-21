@@ -1,0 +1,2233 @@
+{
+  "sourceId": "art-31",
+  "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "es",
+      "slug": "comprimir-varios-pdf-a-la-vez-en-zip",
+      "title": "Comprimir varios PDF por lotes: Optimiza carpetas enteras en un ZIP",
+      "shortTitle": "Compresión PDF por lotes",
+      "category": "Guías de optimización",
+      "tags": [
+        "Comprimir varios PDF",
+        "Compresión por lotes",
+        "Descargar ZIP",
+        "Flujo de oficina"
+      ],
+      "seoTitle": "Comprimir varios PDF gratis — Optimización en lote a ZIP",
+      "seoDescription": "Agrupa varios PDF, aplica compresión Sin pérdida, Recomendada o Máxima a cada archivo, revisa el ahorro exacto y descarga un único ZIP local.",
+      "keywords": [
+        "comprimir varios pdf a la vez",
+        "compresión pdf por lotes gratis",
+        "comprimir multiples pdf en zip",
+        "reducir tamaño varios pdf"
+      ],
+      "featuredImageAlt": "Compresión por lotes de múltiples documentos PDF en memoria del navegador exportados en un ZIP",
+      "visualGuideAlt": "Guía visual de compresión PDF por lotes comparando perfiles Sin pérdida, Recomendada y Máxima con salida ZIP",
+      "visualGuideCaption": "Procesa varios PDF en local con Smart Size Guard por archivo y guarda todos los resultados en un único ZIP organizado.",
+      "excerpt": "Reducir veinte facturas o escaneos uno por uno consume demasiado tiempo. Aprende a optimizarlos juntos y descargar un único ZIP limpio.",
+      "intro": [
+        "Optimizar un solo PDF antes de enviarlo lleva segundos, pero repetir la operación con veinticinco facturas escaneadas, currículums o folletos se convierte en un cuello de botella diario.",
+        "Con [Compresión PDF por lotes](/batch-compress-pdf) puedes poner varios archivos en cola, aplicar un perfil uniforme, revisar el ahorro exacto en bytes y descargar todo dentro de un ZIP local sin subir documentos confidenciales."
+      ],
+      "sections": [
+        {
+          "heading": "Perfiles de compresión: Sin pérdida, Recomendada y Máxima",
+          "paragraphs": [
+            "Cuando una carpeta mezcla contratos de solo texto con catálogos llenos de fotos, elegir el perfil adecuado protege tanto la nitidez como el espacio en disco."
+          ],
+          "bullets": [
+            "Sin pérdida: Conserva píxeles y texto vectorial eliminando objetos redundantes; ideal para contratos e imprenta.",
+            "Recomendada: Reequilibra imágenes pesadas manteniendo tipografía nítida para archivo de oficina y correo.",
+            "Máxima: Reduce resolución de mapas de bits para superar límites estrictos de correo o envíos móviles.",
+            "Smart Size Guard: Mantiene intacto el archivo original si comprimirlo resultaría más pesado."
+          ],
+          "subsections": [
+            {
+              "heading": "Por qué el porcentaje varía entre archivos de un mismo lote",
+              "paragraphs": [
+                "Un catálogo de 12 MB con fotos sin comprimir puede reducirse notablemente, mientras que una factura de 45 KB creada en Word ya viene compactada y apenas cambiará."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cómo comprimir varios PDF en un ZIP paso a paso",
+          "paragraphs": [
+            "Optimiza una carpeta completa directamente en la memoria RAM de tu navegador:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Compresión PDF por lotes](/batch-compress-pdf) y selecciona dos o más archivos PDF.",
+            "Paso 2: Elige Sin pérdida, Recomendada o Máxima según necesites máxima claridad o menor peso.",
+            "Paso 3: Inicia el proceso secuencial que evita saturar la memoria del ordenador o teléfono.",
+            "Paso 4: Revisa el tamaño original frente al final y descarga el archivo ZIP sin nombres duplicados."
+          ]
+        },
+        {
+          "heading": "Consejos prácticos de memoria, revisión y archivos protegidos",
+          "paragraphs": [
+            "Los equipos contables optimizan decenas de facturas cada trimestre antes de archivarlas. En móviles antiguos divide treinta archivos pesados en tandas de ocho a doce y cierra pestañas innecesarias. Tras descomprimir el ZIP, revisa al 150 % el PDF más ligero y el más cargado de fotos para confirmar que cifras y notas siguen legibles. Para un tope exacto en kilobytes usa [Comprimir PDF](/compress-pdf), abre archivos cifrados en [Desbloquear PDF](/unlock-pdf) y únelos después con [Unir PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Qué pasa si un PDF del lote ya está muy comprimido?",
+          "answer": "Smart Size Guard compara el tamaño exacto y conserva los bytes originales si el resultado fuera mayor."
+        },
+        {
+          "question": "¿Se sobrescriben dos archivos con el mismo nombre en el ZIP?",
+          "answer": "No. La herramienta renombra automáticamente las copias para evitar colisiones dentro del ZIP."
+        },
+        {
+          "question": "¿Se sube mi carpeta de oficina a servidores externos?",
+          "answer": "No. Todo el procesamiento y empaquetado ZIP ocurren de forma local en tu navegador."
+        }
+      ],
+      "conclusion": [
+        "Optimizar lotes completos en local ahorra tiempo real y protege documentos sensibles. Abre [Compresión PDF por lotes](/batch-compress-pdf) para preparar tu próxima carpeta en un solo ZIP."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "fr",
+      "slug": "compresser-plusieurs-pdf-en-lot-zip",
+      "title": "Compresser plusieurs PDF en lot : Optimisez vos dossiers en un seul ZIP",
+      "shortTitle": "Compression PDF par lot",
+      "category": "Guides d’optimisation",
+      "tags": [
+        "Compresser plusieurs PDF",
+        "Traitement par lot",
+        "Export ZIP",
+        "Productivité"
+      ],
+      "seoTitle": "Compresser plusieurs PDF gratuit — Lot optimisé en ZIP",
+      "seoDescription": "Mettez plusieurs PDF en file d’attente, appliquez les profils Sans perte, Recommandé ou Maximum, vérifiez les gains et téléchargez un ZIP local unique.",
+      "keywords": [
+        "compresser plusieurs pdf",
+        "compression pdf par lot gratuit",
+        "réduire taille plusieurs pdf en zip",
+        "optimiser dossier pdf"
+      ],
+      "featuredImageAlt": "Compression par lot de plusieurs fichiers PDF dans la mémoire du navigateur avec export ZIP unique",
+      "visualGuideAlt": "Guide visuel de compression PDF par lot comparant les profils Sans perte, Recommandé et Maximum",
+      "visualGuideCaption": "Optimisez plusieurs PDF localement avec Smart Size Guard par fichier et regroupez tout dans une archive ZIP propre.",
+      "excerpt": "Réduire vingt factures ou dossiers scannés un par un fait perdre un temps précieux. Compressez tout le lot localement en une archive ZIP.",
+      "intro": [
+        "Compresser un seul fichier avant un envoi prend quelques secondes, mais traiter vingt-cinq factures scannées, CV ou fiches techniques à la suite devient vite fastidieux.",
+        "Avec [Compression PDF par lot](/batch-compress-pdf), vous placez plusieurs documents en file d’attente, appliquez un profil homogène, contrôlez le gain exact par fichier et téléchargez un unique ZIP sans téléversement externe."
+      ],
+      "sections": [
+        {
+          "heading": "Choisir le bon profil : Sans perte, Recommandé ou Maximum",
+          "paragraphs": [
+            "Un même dossier combine souvent des contrats texte et des brochures riches en images ; choisir le profil adapté équilibre lisibilité et poids."
+          ],
+          "bullets": [
+            "Sans perte : Conserve pixels d’origine et vecteurs en supprimant les objets superflus ; parfait pour les contrats.",
+            "Recommandé : Récompresse les photos volumineuses tout en gardant un texte net pour l’archivage courant.",
+            "Maximum : Réduit plus fortement les images matricielles pour respecter des plafonds d’e-mail stricts.",
+            "Smart Size Guard : Conserve les octets d’origine si la compression alourdirait un PDF déjà compact."
+          ],
+          "subsections": [
+            {
+              "heading": "Pourquoi le taux de réduction varie d’un fichier à l’autre",
+              "paragraphs": [
+                "Une brochure de 12 Mo chargée en photos peut fondre sensiblement, tandis qu’une facture texte de 45 Ko exportée depuis Word est déjà compressée."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour compresser plusieurs PDF dans un ZIP",
+          "paragraphs": [
+            "Traitez tout votre dossier directement dans la mémoire vive de votre navigateur :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Compression PDF par lot](/batch-compress-pdf) et ajoutez deux PDF ou plus.",
+            "Étape 2 : Sélectionnez Sans perte, Recommandé ou Maximum selon votre priorité qualité ou taille.",
+            "Étape 3 : Lancez le traitement séquentiel afin de ménager la mémoire RAM sur ordinateur ou mobile.",
+            "Étape 4 : Vérifiez le tableau des tailles avant/après puis téléchargez l’archive ZIP dédupliquée."
+          ]
+        },
+        {
+          "heading": "Bonnes pratiques de vérification, mémoire mobile et fichiers chiffrés",
+          "paragraphs": [
+            "Les services comptables optimisent fréquemment leurs liasses trimestrielles de factures avant archivage partagé. Sur un smartphone plus ancien, préférez des vagues de huit à douze fichiers lourds et fermez les onglets inutiles afin d’offrir une marge confortable au navigateur. Après extraction du ZIP, zoomez à 150 % sur le fichier le plus léger et sur le plus illustré pour contrôler la netteté des chiffres, codes et notes de bas de page avant de supprimer vos copies originales. Si un seul document exige un plafond exact en kilo-octets, ajustez-le dans [Compresser PDF](/compress-pdf). Déverrouillez d’abord les PDF protégés avec votre mot de passe autorisé via [Déverrouiller PDF](/unlock-pdf), puis assemblez-les au besoin avec [Fusionner PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Que devient un PDF déjà fortement compressé ?",
+          "answer": "Smart Size Guard garde le fichier original dès que la version traitée devient plus volumineuse."
+        },
+        {
+          "question": "Deux fichiers homonymes sont-ils écrasés dans le ZIP ?",
+          "answer": "Non. Les noms sont automatiquement dédupliqués afin qu’aucun document ne disparaisse."
+        },
+        {
+          "question": "Mes dossiers professionnels partent-ils sur un serveur ?",
+          "answer": "Jamais. Chaque optimisation et la création du ZIP restent strictement locales dans le navigateur."
+        }
+      ],
+      "conclusion": [
+        "La compression par lot simplifie l’archivage et l’envoi de dossiers entiers sans exposer vos données. Lancez [Compression PDF par lot](/batch-compress-pdf) pour optimiser votre prochain groupe de fichiers."
+      ],
+      "readTime": "5 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "de",
+      "slug": "mehrere-pdf-gleichzeitig-komprimieren-zip",
+      "title": "Mehrere PDFs gleichzeitig komprimieren: Ganze Ordner als ein ZIP",
+      "shortTitle": "Stapel-Komprimierung PDF",
+      "category": "Optimierungs-Ratgeber",
+      "tags": [
+        "Stapel-Komprimierung",
+        "Mehrere PDF komprimieren",
+        "ZIP-Download",
+        "Büro-Workflow"
+      ],
+      "seoTitle": "Mehrere PDFs gratis komprimieren — Stapelverarbeitung ZIP",
+      "seoDescription": "Stelle mehrere PDFs in eine Warteschlange, wähle Verlustfrei, Empfohlen oder Maximum, prüfe jede Ersparnis und lade ein sauberes ZIP lokal herunter.",
+      "keywords": [
+        "mehrere pdf gleichzeitig komprimieren",
+        "pdf stapel komprimierung kostenlos",
+        "pdf ordner verkleinern zip",
+        "viele pdf komprimieren"
+      ],
+      "featuredImageAlt": "Stapelkomprimierung mehrerer PDF-Dokumente lokal im Browser mit Ausgabe als einzelnes ZIP-Archiv",
+      "visualGuideAlt": "Visuelle Anleitung zur PDF-Stapelkomprimierung mit Verlustfrei-, Empfohlen- und Maximum-Profilen",
+      "visualGuideCaption": "Komprimiere mehrere PDFs lokal mit Smart Size Guard pro Datei und speichere alles geordnet in einem ZIP-Archiv.",
+      "excerpt": "Zwanzig Rechnungen oder Scans einzeln zu verkleinern kostet wertvolle Zeit. Optimiere ganze Ordner lokal in einem einzigen ZIP-Download.",
+      "intro": [
+        "Eine einzelne PDF-Datei vor dem Versand zu verkleinern dauert Sekunden. Wer jedoch fünfundzwanzig gescannte Belege, Lebensläufe oder Datenblätter nacheinander hochlädt und umbenennt, verliert schnell eine halbe Stunde.",
+        "Mit [PDF-Stapelkomprimierung](/batch-compress-pdf) verarbeitest du mehrere Dateien gebündelt, wählst ein einheitliches Profil, prüfst die genaue Bytes-Ersparnis je Datei und lädst alles ohne Cloud-Upload in einem ZIP herunter."
+      ],
+      "sections": [
+        {
+          "heading": "Das passende Profil wählen: Verlustfrei, Empfohlen oder Maximum",
+          "paragraphs": [
+            "Da Ordner oft reine Textverträge mit bildlastigen Broschüren mischen, schützt die richtige Profilwahl Lesbarkeit und Dateigröße zugleich."
+          ],
+          "bullets": [
+            "Verlustfrei: Lässt Pixel und Vektoren unverändert und entfernt unnötige PDF-Objekte — ideal für Verträge.",
+            "Empfohlen: Reduziert überdimensionierte Fotos sinnvoll bei scharfem Text für den Büroalltag.",
+            "Maximum: Stärkere Raster-Verkleinerung für strenge E-Mail-Grenzen oder mobile Übertragungen.",
+            "Smart Size Guard: Behält das Original bei, falls eine Datei durch die Komprimierung größer würde."
+          ],
+          "subsections": [
+            {
+              "heading": "Warum die Ersparnis innerhalb eines Ordners stark schwankt",
+              "paragraphs": [
+                "Eine 12-MB-Broschüre mit Rohfotos schrumpft spürbar, während eine kompakte 45-KB-Word-Rechnung bereits stark komprimierte Streams enthält und kaum kleiner wird."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: Mehrere PDFs als ZIP verkleinern",
+          "paragraphs": [
+            "Optimiere ganze Dokumentenstapel direkt im Arbeitsspeicher deines Browsers:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [PDF-Stapelkomprimierung](/batch-compress-pdf) und wähle zwei oder mehr PDF-Dateien aus.",
+            "Schritt 2: Bestimme Verlustfrei, Empfohlen oder Maximum passend zu Qualität oder Dateigröße.",
+            "Schritt 3: Starte den sequenziellen Durchlauf, der den Speicher auf Laptop und Smartphone schont.",
+            "Schritt 4: Prüfe Original- und Zielgrößen pro Datei und lade das konfliktfreie ZIP-Archiv herunter."
+          ]
+        },
+        {
+          "heading": "Praxistipps für große Ordner, Qualitätskontrolle und verschlüsselte Dateien",
+          "paragraphs": [
+            "Buchhaltungsteams bündeln am Quartalsende häufig dutzende Lieferantenrechnungen für die Cloud-Ablage oder den E-Mail-Versand. Auf älteren Smartphones empfiehlt es sich, dreißig sehr große Dateien über 20 MB in Paketen von acht bis zwölf PDFs zu verarbeiten und speicherhungrige Tabs zu schließen. Öffne nach dem Entpacken des ZIP-Archivs sowohl die kleinste Textdatei als auch das bildreichste PDF bei 150 Prozent Zoom, bevor du Originalkopien aus deinem Sicherungsordner entfernst. So stellst du sicher, dass Rechnungsnummern, Steuersätze, Tabellenränder und Fußnoten gestochen scharf bleiben. Braucht ein einzelnes Dokument eine genaue Kilobyte-Obergrenze, optimiere es anschließend gezielt in [PDF komprimieren](/compress-pdf). Verschlüsselte Dateien öffnest du vorab mit deinem autorisierten Kennwort über [PDF entsperren](/unlock-pdf), und abschließend lassen sich alle Dateien bei Bedarf mit [PDF zusammenfügen](/merge-pdf) bündeln."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Was passiert bei bereits stark komprimierten PDFs?",
+          "answer": "Smart Size Guard vergleicht exakt die Byte-Anzahl und behält im Zweifel die unveränderte Originaldatei."
+        },
+        {
+          "question": "Werden zwei gleichnamige Dateien im ZIP überschrieben?",
+          "answer": "Nein. Dateinamen werden innerhalb des ZIP-Archivs automatisch eindeutig nummeriert."
+        },
+        {
+          "question": "Landen meine Firmenordner auf einem fremden Server?",
+          "answer": "Nein. Optimierung und ZIP-Erstellung laufen vollständig lokal im Browser-Arbeitsspeicher."
+        }
+      ],
+      "conclusion": [
+        "Gebündelte lokale Komprimierung spart spürbar Zeit bei Archiven und Projektordnern und schützt vertrauliche Unterlagen. Starte [PDF-Stapelkomprimierung](/batch-compress-pdf) für deinen nächsten Ordner."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "it",
+      "slug": "comprimere-piu-pdf-insieme-zip",
+      "title": "Comprimere più PDF insieme: Ottimizza intere cartelle in un unico ZIP",
+      "shortTitle": "Compressione PDF multipla",
+      "category": "Guide di ottimizzazione",
+      "tags": [
+        "Comprimere più PDF",
+        "Compressione multipla",
+        "Download ZIP",
+        "Ufficio"
+      ],
+      "seoTitle": "Comprimere più PDF gratis — Ottimizzazione batch in ZIP",
+      "seoDescription": "Metti in coda più PDF, applica Senza perdita, Consigliata o Massima, confronta il risparmio per singolo file e scarica un unico ZIP locale.",
+      "keywords": [
+        "comprimere più pdf insieme",
+        "compressione pdf multipla gratis",
+        "ridurre peso tanti pdf zip",
+        "comprimere cartella pdf"
+      ],
+      "featuredImageAlt": "Compressione batch di più file PDF nella memoria del browser con esportazione ZIP organizzata",
+      "visualGuideAlt": "Guida visiva alla compressione batch PDF con profili Senza perdita, Consigliata e Massima",
+      "visualGuideCaption": "Elabora più PDF in locale con Smart Size Guard per ogni file e salva tutto in un archivio ZIP pulito.",
+      "excerpt": "Ridurre venti fatture o scansioni una alla volta porta via troppo tempo. Ottimizzale insieme nel browser e scarica un solo ZIP.",
+      "intro": [
+        "Comprimere un singolo PDF richiede pochi secondi, ma ripetere upload e salvataggio su venticinque fatture scansionate, CV o schede tecniche diventa rapidamente un collo di bottiglia.",
+        "Con [Compressione PDF multipla](/batch-compress-pdf) carichi più file in coda, scegli un profilo uniforme, verifichi il risparmio esatto in byte e scarichi tutto in un unico ZIP senza inviare documenti nel cloud."
+      ],
+      "sections": [
+        {
+          "heading": "Profili disponibili: Senza perdita, Consigliata e Massima",
+          "paragraphs": [
+            "Quando una cartella unisce contratti testuali e brochure piene di fotografie, la scelta del profilo protegge nitidezza e peso."
+          ],
+          "bullets": [
+            "Senza perdita: Mantiene intatti pixel e vettori eliminando oggetti ridondanti; ideale per atti legali.",
+            "Consigliata: Riduce le foto pesanti lasciando nitido il testo per l’archiviazione quotidiana.",
+            "Massima: Applica una riduzione più decisa per email stringenti o invii da smartphone.",
+            "Smart Size Guard: Conserva il file originale se comprimerlo aumenterebbe i byte finali."
+          ],
+          "subsections": [
+            {
+              "heading": "Perché la riduzione varia dentro la stessa cartella",
+              "paragraphs": [
+                "Una brochure da 12 MB ricca di foto scende molto di peso, mentre una fattura testuale da 45 KB generata da Word è già ottimizzata."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come comprimere più PDF in un ZIP passo dopo passo",
+          "paragraphs": [
+            "Ottimizza un intero gruppo di documenti direttamente nella memoria locale:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Compressione PDF multipla](/batch-compress-pdf) e seleziona due o più file PDF.",
+            "Passo 2: Scegli tra Senza perdita, Consigliata o Massima in base alla priorità qualità o peso.",
+            "Passo 3: Avvia l’elaborazione sequenziale che evita picchi di RAM su laptop e telefono.",
+            "Passo 4: Controlla le dimensioni prima e dopo e scarica il file ZIP senza collisioni di nome."
+          ]
+        },
+        {
+          "heading": "Consigli pratici su memoria, verifica qualità e file protetti",
+          "paragraphs": [
+            "Gli studi contabili comprimono spesso decine di fatture trimestrali prima di caricarle in archivi condivisi o inviarle via email. Se lavori su uno smartphone meno recente con trenta file da oltre 20 MB, dividili in gruppi da otto o dodici documenti e chiudi le schede inutilizzate. Dopo aver estratto lo ZIP, controlla allo zoom 150 % sia il documento più leggero sia quello con più foto, verificando la leggibilità di importi, codici e note. Se un solo PDF deve rispettare una soglia precisa in kilobyte, rifiniscilo in [Comprimi PDF](/compress-pdf). I file cifrati vanno sbloccati prima con la tua password autorizzata su [Sblocca PDF](/unlock-pdf), e in seguito puoi unirli tramite [Unisci PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Che succede se un PDF è già molto compresso?",
+          "answer": "Smart Size Guard confronta i byte reali e restituisce l’originale ogni volta che la copia compressa risulterebbe più grande."
+        },
+        {
+          "question": "Due file con lo stesso nome vengono sovrascritti nello ZIP?",
+          "answer": "No. I nomi duplicati vengono gestiti automaticamente così nessun PDF va perso."
+        },
+        {
+          "question": "I documenti d’ufficio vengono caricati online?",
+          "answer": "No. L’intero processo di compressione e creazione ZIP avviene localmente nel browser."
+        }
+      ],
+      "conclusion": [
+        "La compressione batch velocizza archiviazione e invii tutelando la riservatezza aziendale. Apri [Compressione PDF multipla](/batch-compress-pdf) per ottimizzare subito la tua prossima cartella."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "pt",
+      "slug": "comprimir-varios-pdf-ao-mesmo-tempo-zip",
+      "title": "Comprimir vários PDF de uma vez: Otimize pastas inteiras em um ZIP",
+      "shortTitle": "Compressão PDF em lote",
+      "category": "Guias de otimização",
+      "tags": [
+        "Comprimir vários PDF",
+        "Compressão em lote",
+        "Download ZIP",
+        "Produtividade"
+      ],
+      "seoTitle": "Comprimir vários PDF grátis — Otimização em lote para ZIP",
+      "seoDescription": "Enfileire vários PDFs, aplique Sem perda, Recomendada ou Máxima, confira a economia exata por arquivo e baixe um único ZIP local.",
+      "keywords": [
+        "comprimir vários pdf de uma vez",
+        "compressão pdf em lote grátis",
+        "reduzir tamanho vários pdf zip",
+        "comprimir pasta pdf"
+      ],
+      "featuredImageAlt": "Compressão em lote de vários arquivos PDF na memória do navegador com exportação ZIP única",
+      "visualGuideAlt": "Guia visual de compressão PDF em lote com perfis Sem perda, Recomendada e Máxima",
+      "visualGuideCaption": "Processe vários PDFs localmente com Smart Size Guard por arquivo e salve tudo em um ZIP organizado.",
+      "excerpt": "Reduzir vinte faturas ou digitalizações uma a uma consome tempo demais. Otimize todas juntas localmente em um único arquivo ZIP.",
+      "intro": [
+        "Diminuir um único PDF antes de enviar leva segundos, mas repetir o processo em vinte e cinco recibos digitalizados, currículos ou catálogos vira rapidamente um gargalo.",
+        "Com [Compressão PDF em lote](/batch-compress-pdf), você coloca vários arquivos na fila, escolhe um perfil consistente, confere a economia exata em bytes e baixa tudo em um ZIP sem enviar pastas confidenciais para a nuvem."
+      ],
+      "sections": [
+        {
+          "heading": "Perfis de compressão: Sem perda, Recomendada e Máxima",
+          "paragraphs": [
+            "Quando uma pasta mistura contratos em texto e catálogos com fotos pesadas, o perfil certo equilibra qualidade visual e tamanho."
+          ],
+          "bullets": [
+            "Sem perda: Mantém pixels originais e vetores removendo objetos redundantes; ideal para contratos.",
+            "Recomendada: Reotimiza fotos grandes preservando texto nítido para arquivo diário e e-mail.",
+            "Máxima: Reduz mais fortemente imagens rasterizadas para limites rígidos de envio.",
+            "Smart Size Guard: Preserva o arquivo original caso comprimir deixe o PDF maior."
+          ],
+          "subsections": [
+            {
+              "heading": "Por que o percentual varia entre arquivos do mesmo lote",
+              "paragraphs": [
+                "Uma apresentação de 12 MB cheia de fotos cai bastante de peso, enquanto uma fatura de 45 KB exportada do Word já está compactada."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: Comprimir vários PDFs em um ZIP",
+          "paragraphs": [
+            "Otimize toda a sua coleção diretamente na memória do navegador:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Compressão PDF em lote](/batch-compress-pdf) e selecione dois ou mais PDFs.",
+            "Passo 2: Defina Sem perda, Recomendada ou Máxima conforme a necessidade de nitidez ou peso.",
+            "Passo 3: Execute o processamento sequencial para manter o uso de RAM estável no computador ou celular.",
+            "Passo 4: Compare os tamanhos antes e depois e baixe o ZIP sem nomes duplicados."
+          ]
+        },
+        {
+          "heading": "Dicas de memória, inspeção visual e arquivos com senha",
+          "paragraphs": [
+            "Equipes financeiras otimizam dezenas de faturas ao fim de cada trimestre antes do armazenamento em rede. Em celulares mais antigos, execute trinta arquivos muito pesados em grupos de oito a doze PDFs e feche abas extras para manter folga de memória. Depois de extrair o ZIP, amplie em 150 % o arquivo menor e o mais rico em fotos para checar dígitos, tabelas e notas de rodapé antes de apagar seus backups. Se algum documento exigir limite exato em kilobytes, ajuste-o em [Comprimir PDF](/compress-pdf). Documentos protegidos devem ser abertos antes com sua senha autorizada em [Desbloquear PDF](/unlock-pdf), podendo depois ser reunidos em [Juntar PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "E se um PDF do lote já estiver otimizado ao máximo?",
+          "answer": "O Smart Size Guard compara os bytes exatos e mantém o arquivo original se a cópia nova ficar maior."
+        },
+        {
+          "question": "Arquivos com o mesmo nome são sobrescritos no ZIP?",
+          "answer": "Não. Os nomes são renomeados automaticamente para impedir perdas dentro do arquivo ZIP."
+        },
+        {
+          "question": "Meus arquivos são enviados a servidores externos?",
+          "answer": "Não. Toda a otimização e geração do ZIP acontecem localmente no seu navegador."
+        }
+      ],
+      "conclusion": [
+        "Otimizar pastas inteiras no navegador economiza tempo e protege informações confidenciais. Abra [Compressão PDF em lote](/batch-compress-pdf) para preparar seu próximo ZIP."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "nl",
+      "slug": "meerdere-pdf-tegelijk-comprimeren-zip",
+      "title": "Meerdere PDF’s tegelijk comprimeren: Hele mappen in één ZIP-bestand",
+      "shortTitle": "Batch PDF-compressie",
+      "category": "Optimalisatiegidsen",
+      "tags": [
+        "Meerdere PDF comprimeren",
+        "Batchcompressie",
+        "ZIP-download",
+        "Kantoor"
+      ],
+      "seoTitle": "Meerdere PDF’s gratis comprimeren — Batchverwerking ZIP",
+      "seoDescription": "Zet meerdere PDF’s in een wachtrij, kies Zonder verlies, Aanbevolen of Maximaal, bekijk exacte besparing en download één lokaal ZIP-archief.",
+      "keywords": [
+        "meerdere pdf tegelijk comprimeren",
+        "batch pdf compressie gratis",
+        "pdf map verkleinen zip",
+        "grote batch pdf verkleinen"
+      ],
+      "featuredImageAlt": "Batchcompressie van meerdere PDF-documenten in het browsergeheugen met georganiseerde ZIP-export",
+      "visualGuideAlt": "Visuele gids voor batch PDF-compressie met profielen Zonder verlies, Aanbevolen en Maximaal",
+      "visualGuideCaption": "Optimaliseer meerdere PDF’s lokaal met Smart Size Guard per bestand en bewaar alles overzichtelijk in één ZIP.",
+      "excerpt": "Twintig facturen of scans één voor één verkleinen kost onnodig veel tijd. Optimaliseer ze samen lokaal in één overzichtelijke ZIP.",
+      "intro": [
+        "Eén PDF verkleinen vóór een upload kost seconden, maar vijfentwintig gescande bonnen, cv’s of brochures apart verwerken wordt snel een vertragende routine.",
+        "Met [Batch PDF-compressie](/batch-compress-pdf) plaats je meerdere bestanden tegelijk in de wachtrij, kies je één profiel, zie je per bestand de exacte besparing in bytes en download je alles zonder cloud-upload als ZIP."
+      ],
+      "sections": [
+        {
+          "heading": "Het juiste profiel: Zonder verlies, Aanbevolen of Maximaal",
+          "paragraphs": [
+            "Een map bevat vaak zowel tekstcontracten als brochures vol foto’s; met de juiste stand blijven leesbaarheid en opslagruimte in balans."
+          ],
+          "bullets": [
+            "Zonder verlies: Laat pixels en vectoren ongemoeid en verwijdert overbodige objecten; ideaal voor contracten.",
+            "Aanbevolen: Verkleint te zware foto’s verstandig terwijl tekst scherp blijft voor dagelijks archiefwerk.",
+            "Maximaal: Sterkere rasterverkleining voor strenge e-maillimieten of mobiele verzending.",
+            "Smart Size Guard: Behoudt het origineel wanneer comprimeren een bestand groter zou maken."
+          ],
+          "subsections": [
+            {
+              "heading": "Waarom besparingen binnen dezelfde map sterk verschillen",
+              "paragraphs": [
+                "Een 12 MB brochure met grote camera-opnames krimpt flink, terwijl een 45 KB tekstfactuur uit Word al compact is opgeslagen."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: Meerdere PDF’s samen comprimeren tot één ZIP",
+          "paragraphs": [
+            "Optimaliseer een complete map rechtstreeks in het geheugen van je browser:"
+          ],
+          "bullets": [
+            "Stap 1: Open [Batch PDF-compressie](/batch-compress-pdf) en selecteer twee of meer PDF-bestanden.",
+            "Stap 2: Kies Zonder verlies, Aanbevolen of Maximaal passend bij scherpte of bestandsgrootte.",
+            "Stap 3: Start de sequentiële verwerking zodat je laptop of telefoon stabiel blijft werken.",
+            "Stap 4: Controleer het overzicht van alle besparingen en download het dubbele-namen-vrije ZIP-bestand."
+          ]
+        },
+        {
+          "heading": "Praktische geheugentips, kwaliteitscontrole en beveiligde PDF’s",
+          "paragraphs": [
+            "Financiële teams verkleinen na elk kwartaal tientallen leveranciersfacturen voordat deze in gedeelde mappen of e-mailbundels worden opgeslagen. Werk je op een oudere telefoon met dertig zware PDF’s van 20 MB of meer, splits ze dan in groepen van acht tot twaalf bestanden en sluit ongebruikte browsertabs. Controleer na het uitpakken van de ZIP zowel het kleinste tekstdocument als de grootste fotobrochure op 150 procent zoom, zodat bedragen, codes en voetnoten scherp leesbaar blijven voordat je originelen verplaatst. Heeft één enkel bestand een precieze kilobyte-limiet nodig, finetune dat document daarna via [PDF comprimeren](/compress-pdf). Versleutelde bestanden open je vooraf met je geldige wachtwoord in [PDF ontgrendelen](/unlock-pdf), en daarna kun je alles optioneel bundelen met [PDF samenvoegen](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Wat gebeurt er als een PDF al maximaal gecomprimeerd is?",
+          "answer": "Smart Size Guard vergelijkt exacte bytes en bewaart altijd het origineel wanneer de nieuwe versie groter zou uitvallen."
+        },
+        {
+          "question": "Worden identieke bestandsnamen in de ZIP overschreven?",
+          "answer": "Nee. Dubbele bestandsnamen krijgen automatisch een unieke naam in het ZIP-archief."
+        },
+        {
+          "question": "Worden mijn kantoormappen naar een server gestuurd?",
+          "answer": "Nee. Alle compressie en het maken van de ZIP gebeuren volledig lokaal in je browser."
+        }
+      ],
+      "conclusion": [
+        "Batchcompressie bespaart veel handwerk bij archieven en e-mailmappen met volledige privacy. Open [Batch PDF-compressie](/batch-compress-pdf) voor je volgende documentenmap."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "ru",
+      "slug": "paketnoe-szhatie-pdf-v-odin-zip",
+      "title": "Пакетное сжатие PDF: оптимизируйте сразу много файлов в один ZIP",
+      "shortTitle": "Пакетное сжатие PDF",
+      "category": "Руководства по оптимизации",
+      "tags": [
+        "Пакетное сжатие PDF",
+        "Сжать много PDF",
+        "Скачать ZIP",
+        "Офис"
+      ],
+      "seoTitle": "Пакетное сжатие PDF бесплатно — оптимизация в один ZIP",
+      "seoDescription": "Добавьте несколько PDF в очередь, выберите режим Без потерь, Рекомендуемый или Максимальный, проверьте экономию и скачайте единый локальный ZIP.",
+      "keywords": [
+        "пакетное сжатие pdf",
+        "сжать несколько pdf бесплатно",
+        "уменьшить размер многих pdf zip",
+        "массовое сжатие pdf"
+      ],
+      "featuredImageAlt": "Пакетное сжатие нескольких PDF-документов в памяти браузера с сохранением в один ZIP",
+      "visualGuideAlt": "Схема пакетного сжатия PDF со сравнением профилей Без потерь, Рекомендуемый и Максимальный",
+      "visualGuideCaption": "Обрабатывайте много PDF локально с проверкой Smart Size Guard для каждого файла и скачивайте один ZIP.",
+      "excerpt": "Сжимать двадцать счетов или сканов по очереди слишком долго. Оптимизируйте всю папку локально и скачайте один аккуратный ZIP.",
+      "intro": [
+        "Сжатие одного файла перед отправкой занимает секунды, но поштучная обработка двадцати пяти квитанций, резюме или брошюр быстро превращается в утомительную рутину.",
+        "С инструментом [Пакетное сжатие PDF](/batch-compress-pdf) можно добавить сразу несколько документов, применить единый профиль, увидеть точную экономию в байтах и скачать один ZIP-архив без загрузки папок в облако."
+      ],
+      "sections": [
+        {
+          "heading": "Какой профиль выбрать: Без потерь, Рекомендуемый или Максимальный",
+          "paragraphs": [
+            "В одной папке часто соседствуют текстовые договоры и брошюры с крупными фотографиями, поэтому выбор профиля определяет баланс чёткости и веса."
+          ],
+          "bullets": [
+            "Без потерь: сохраняет пиксели и векторный текст, удаляя лишние объекты — подходит для договоров.",
+            "Рекомендуемый: аккуратно сжимает крупные фото при чётком шрифте для офисных архивов и почты.",
+            "Максимальный: сильнее уменьшает растровые картинки для жёстких лимитов почты или мессенджеров.",
+            "Smart Size Guard: оставляет исходный файл, если сжатие сделало бы его больше."
+          ],
+          "subsections": [
+            {
+              "heading": "Почему степень сжатия файлов в одной очереди различается",
+              "paragraphs": [
+                "Брошюра на 12 МБ с необработанными фото заметно уменьшится, а текстовый счёт на 45 КБ из Word уже содержит сжатые потоки."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговое сжатие нескольких PDF в один архив ZIP",
+          "paragraphs": [
+            "Оптимизируйте всю стопку документов прямо в оперативной памяти браузера:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Пакетное сжатие PDF](/batch-compress-pdf) и выберите два или более PDF-файла.",
+            "Шаг 2: Укажите профиль Без потерь, Рекомендуемый или Максимальный.",
+            "Шаг 3: Запустите последовательную обработку, которая бережёт память компьютера и смартфона.",
+            "Шаг 4: Проверьте размер до и после по каждому файлу и скачайте ZIP без совпадения имён."
+          ]
+        },
+        {
+          "heading": "Советы по памяти устройства, проверке качества и защите файлов",
+          "paragraphs": [
+            "Бухгалтеры и проектные команды регулярно готовят десятки квартальных счетов перед архивацией в общее хранилище или пересылкой по электронной почте. На старых смартфонах лучше делить тридцать тяжёлых файлов объёмом свыше 20 МБ на партии по восемь–двенадцать штук и закрывать лишние вкладки браузера, чтобы памяти хватало для стабильной работы. После распаковки архива откройте самый маленький текстовый документ и самый насыщенный фотографиями PDF в масштабе 150 процентов, чтобы убедиться в чёткости цифр, кодов, таблиц и сносок перед удалением резервных копий. Если одному файлу требуется строгий лимит в килобайтах, доработайте его отдельно через [Сжатие PDF](/compress-pdf). Защищённые документы сначала откройте со своим паролем в [Разблокировать PDF](/unlock-pdf), а при желании затем объедините архив с помощью [Объединить PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Что будет, если один PDF уже максимально сжат?",
+          "answer": "Smart Size Guard сравнивает байты и возвращает исходную копию, если сжатая оказалась тяжелее."
+        },
+        {
+          "question": "Перезапишутся ли файлы с одинаковым именем внутри ZIP?",
+          "answer": "Нет. Имена автоматически уникализируются, поэтому ни один документ не потеряется."
+        },
+        {
+          "question": "Загружаются ли мои рабочие папки на сервер?",
+          "answer": "Нет. Вся оптимизация и сборка ZIP выполняются исключительно локально в браузере."
+        }
+      ],
+      "conclusion": [
+        "Пакетная локальная оптимизация ускоряет подготовку архивов и сохраняет конфиденциальность. Откройте [Пакетное сжатие PDF](/batch-compress-pdf) для вашей следующей папки."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "ar",
+      "slug": "daght-malafat-pdf-mutaaddida-zip",
+      "title": "ضغط ملفات PDF متعددة دفعة واحدة: حسّن مجلدات كاملة في ملف ZIP",
+      "shortTitle": "ضغط PDF بالدفعات",
+      "category": "أدلة التحسين",
+      "tags": [
+        "ضغط ملفات PDF متعددة",
+        "ضغط بالدفعات",
+        "تنزيل ZIP",
+        "إنتاجية"
+      ],
+      "seoTitle": "ضغط عدة ملفات PDF مجاناً — تحسين دفعة واحدة إلى ZIP",
+      "seoDescription": "أضف عدة ملفات PDF في قائمة واحدة، واختر بدون فقدان أو موصى به أو أقصى ضغط، وتحقق من التوفير لكل ملف ثم حمّل ملف ZIP محلياً.",
+      "keywords": [
+        "ضغط ملفات pdf متعددة",
+        "ضغط pdf دفعة واحدة مجانا",
+        "تصغير حجم عدة ملفات pdf في zip",
+        "ضغط مجلد pdf"
+      ],
+      "featuredImageAlt": "ضغط عدة مستندات PDF دفعة واحدة داخل ذاكرة المتصفح وتصديرها في ملف ZIP منظم",
+      "visualGuideAlt": "دليل مرئي لضغط ملفات PDF بالدفعات مع مقارنة أوضاع بدون فقدان وموصى به وأقصى ضغط",
+      "visualGuideCaption": "حسّن عدة ملفات PDF محلياً مع فحص Smart Size Guard لكل ملف واحفظها كلها في أرشيف ZIP نظيف.",
+      "excerpt": "تصغير عشرين فاتورة أو مستنداً ممسوحاً واحداً تلو الآخر يضيع الكثير من الوقت. حسّنها جميعاً محلياً داخل ملف ZIP واحد.",
+      "intro": [
+        "تصغير ملف PDF واحد قبل الإرسال يستغرق ثواني، لكن تكرار الخطوات نفسها على خمس وعشرين فاتورة ممسوحة ضوئياً أو سيرة ذاتية يتحول سريعاً إلى عمل ممل.",
+        "تتيح لك أداة [ضغط PDF بالدفعات](/batch-compress-pdf) وضع عدة ملفات في قائمة واحدة وتطبيق إعداد موحّد ومراجعة التوفير الفعلي بالبايت ثم تنزيل ملف ZIP محلي دون رفع مجلداتك الحساسة."
+      ],
+      "sections": [
+        {
+          "heading": "اختيار الإعداد المناسب: بدون فقدان أو موصى به أو أقصى ضغط",
+          "paragraphs": [
+            "غالباً ما يضم المجلد الواحد عقوداً نصية وكتيبات مليئة بالصور، لذا فإن اختيار الإعداد المتوازن يحافظ على وضوح القراءة ويقلل الحجم."
+          ],
+          "bullets": [
+            "بدون فقدان: يحتفظ بالبكسلات والنصوص المتجهة مع إزالة الكائنات الزائدة، وهو مثالي للعقود.",
+            "موصى به: يعيد ضغط الصور الكبيرة بذكاء مع إبقاء النص حاداً لأرشفة المكتب والبريد.",
+            "أقصى ضغط: يخفض دقة الصور أكثر لتلبية حدود البريد الصارمة أو النقل عبر الهاتف.",
+            "Smart Size Guard: يحتفظ بالملف الأصلي إذا أدى الضغط إلى زيادة حجمه."
+          ],
+          "subsections": [
+            {
+              "heading": "لماذا تختلف نسبة التوفير داخل الدفعة نفسها",
+              "paragraphs": [
+                "قد ينكمش كتيب بحجم 12 ميجابايت غني بالصور بدرجة كبيرة، بينما فاتورة نصية بحجم 45 كيلوبايت من Word تكون مضغوطة مسبقاً."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات ضغط عدة ملفات PDF في ملف ZIP واحد",
+          "paragraphs": [
+            "حسّن مجموعة مستنداتك مباشرة داخل ذاكرة المتصفح المحلية:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [ضغط PDF بالدفعات](/batch-compress-pdf) وحدد ملفي PDF أو أكثر.",
+            "الخطوة 2: اختر وضع بدون فقدان أو موصى به أو أقصى ضغط حسب أولوية الجودة أو الحجم.",
+            "الخطوة 3: ابدأ المعالجة المتتابعة التي تحمي ذاكرة الحاسوب أو الهاتف من الامتلاء.",
+            "الخطوة 4: راجع الحجم قبل وبعد لكل ملف ثم نزّل ملف ZIP بأسماء فريدة غير متعارضة."
+          ]
+        },
+        {
+          "heading": "نصائح عملية للذاكرة وفحص الجودة والملفات المحمية",
+          "paragraphs": [
+            "تحتاج فرق المحاسبة والإدارة في نهاية كل ربع سنة إلى تصغير عشرات الفواتير قبل أرشفتها في التخزين السحابي أو إرسالها في حزمة بريد واحدة. على الهواتف القديمة يُنصح بتقسيم ثلاثين ملفاً ضخماً تتجاوز عشرين ميجابايت إلى دفعات صغيرة من ثمانية إلى اثني عشر ملفاً مع إغلاق علامات التبويب غير الضرورية لضمان سلاسة المعالجة. بعد فك ضغط أرشيف ZIP، افحص أصغر ملف نصي وأكثر ملف غني بالصور بتكبير مئة وخمسين بالمئة للتأكد من بقاء الأرقام والرموز والهوامش واضحة قبل حذف النسخ الاحتياطية. وإذا تطلب ملف واحد حداً دقيقاً بالكيلوبايت فيمكن ضبطه عبر [ضغط PDF](/compress-pdf). كما يلزم فك الملفات المشفرة أولاً بكلمة المرور المصرح بها داخل [فك قفل PDF](/unlock-pdf)، ويمكن بعدها دمجها عند الحاجة عبر [دمج PDF](/merge-pdf) لإعداد حزمة واحدة خفيفة."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ماذا لو كان أحد الملفات مضغوطاً بالفعل لأقصى درجة؟",
+          "answer": "يقارن Smart Size Guard عدد البايتات ويحتفظ بالنسخة الأصلية إذا كانت النسخة المضغوطة أكبر."
+        },
+        {
+          "question": "هل تُستبدل الملفات المتشابهة في الاسم داخل ZIP؟",
+          "answer": "لا. تتم إزالة تكرار الأسماء تلقائياً حتى لا يُفقد أي مستند داخل الأرشيف."
+        },
+        {
+          "question": "هل تُرفع مجلدات عملي إلى خوادم خارجية؟",
+          "answer": "لا. تجري جميع عمليات الضغط وإنشاء ملف ZIP محلياً بالكامل داخل المتصفح."
+        }
+      ],
+      "conclusion": [
+        "يوفر الضغط بالدفعات داخل المتصفح وقتاً طويلاً عند تجهيز الأرشيفات ومجلدات البريد مع حماية الخصوصية. افتح [ضغط PDF بالدفعات](/batch-compress-pdf) لتحسين مجموعتك التالية."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "zh",
+      "slug": "piliang-yasuo-pdf-wenjian-zip",
+      "title": "批量压缩 PDF：一次优化多个文件并打包为 ZIP 下载",
+      "shortTitle": "批量压缩 PDF 指南",
+      "category": "优化指南",
+      "tags": [
+        "批量压缩 PDF",
+        "多文件压缩",
+        "ZIP 下载",
+        "办公效率"
+      ],
+      "seoTitle": "免费批量压缩 PDF — 多文件一键打包为 ZIP",
+      "seoDescription": "在浏览器本地队列中添加多个 PDF，选择无损、推荐或最大压缩模式，查看每个文件节省的字节数，并一键下载去重命名后的单个 ZIP 压缩包，保护办公文件隐私且无需上传。",
+      "keywords": [
+        "批量压缩 pdf",
+        "免费多文件 pdf 压缩",
+        "多个 pdf 打包 zip 压缩",
+        "本地批量缩小 pdf"
+      ],
+      "featuredImageAlt": "在浏览器内存中批量压缩多个 PDF 文档并打包为有序 ZIP 压缩包",
+      "visualGuideAlt": "批量压缩 PDF 流程图解，对比无损、推荐和最大压缩配置及 ZIP 输出",
+      "visualGuideCaption": "通过 Smart Size Guard 在本地逐文件检测大小变化，将所有优化后的 PDF 打包进同一个干净的 ZIP。",
+      "excerpt": "逐个压缩二十份发票或扫描件非常耗时。学习如何在浏览器本地批量优化多个 PDF 并打包为一个 ZIP。",
+      "intro": [
+        "发送单个文件前压缩 PDF 只需几秒，但如果要逐一处理二十五份扫描回单、简历或产品手册，反复上传、等待、重命名很快就会拖慢整个办公流程。",
+        "使用 [批量压缩 PDF](/batch-compress-pdf) 可以一次加入多个文件，统一选择压缩档位，查看每个文件的精确字节节省比例，并在不上传云端的情况下下载一个干净的 ZIP 压缩包。"
+      ],
+      "sections": [
+        {
+          "heading": "如何选择批量压缩档位：无损、推荐或最大",
+          "paragraphs": [
+            "同一个文件夹里常常同时包含纯文字合同和大量图片手册，选对档位能在清晰度与体积之间取得理想平衡。"
+          ],
+          "bullets": [
+            "无损：保留 100% 原始像素与矢量字体，仅清除冗余对象，适合合同与印前校样。",
+            "推荐：适度重压缩超大图片并保持文字锐利，是日常归档与邮件附件的最佳选择。",
+            "最大：更强力地降低位图分辨率，适合应对严格的邮件上限或移动端传输。",
+            "Smart Size Guard：如果压缩反而变大，则自动保留原始文件字节。"
+          ],
+          "subsections": [
+            {
+              "heading": "为何同一批次内不同文件的压缩率差异很大",
+              "paragraphs": [
+                "塞满原始照片的 12 MB 手册通常会明显瘦身，而由 Word 直接导出的 45 KB 纯文字发票本身已经高度压缩。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步操作：将多个 PDF 批量压缩为一个 ZIP",
+          "paragraphs": [
+            "直接在浏览器本地内存中完成整批文件优化："
+          ],
+          "bullets": [
+            "步骤 1：打开 [批量压缩 PDF](/batch-compress-pdf) 并选择两个或更多 PDF 文件。",
+            "步骤 2：根据画质或体积需求选择无损、推荐或最大模式。",
+            "步骤 3：启动顺序队列处理，防止手机或笔记本内存占用过高。",
+            "步骤 4：核对每个文件的压缩前后大小，下载自动去重命名后的 ZIP 包。"
+          ]
+        },
+        {
+          "heading": "大批量处理内存建议与下载后检查",
+          "paragraphs": [
+            "财务团队每季度需批量整理数十份发票。在旧手机上建议按每批八到十二份处理并关闭多余标签。解压后放大 150% 检查数字清晰度，若需精确 KB 上限可用 [压缩 PDF](/compress-pdf)，加密文件先经 [解锁 PDF](/unlock-pdf) 处理，也可再通过 [合并 PDF](/merge-pdf) 汇总。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "如果某个 PDF 已经压缩得很小怎么办？",
+          "answer": "Smart Size Guard 会逐文件比较字节数，若压缩后变大则自动保留原始字节。"
+        },
+        {
+          "question": "ZIP 包里两个同名文件会被覆盖吗？",
+          "answer": "不会。工具会自动重命名重复文件名，避免任何文档被意外覆盖。"
+        },
+        {
+          "question": "办公文件夹会上传到外部服务器吗？",
+          "answer": "不会。所有 PDF 优化和 ZIP 打包都在本地浏览器内存中完成。"
+        }
+      ],
+      "conclusion": [
+        "本地批量压缩让归档与邮件打包更高效且完全保护隐私。立即打开 [批量压缩 PDF](/batch-compress-pdf) 优化你的下一批文档。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "ja",
+      "slug": "pdf-ikkatsu-asshuku-zip-matome",
+      "title": "PDF一括圧縮ガイド：複数ファイルをまとめて最適化しZIPで保存",
+      "shortTitle": "PDF一括圧縮ガイド",
+      "category": "最適化ガイド",
+      "tags": [
+        "PDF一括圧縮",
+        "複数PDF圧縮",
+        "ZIPダウンロード",
+        "業務効率化"
+      ],
+      "seoTitle": "PDF一括圧縮無料 — 複数PDFをまとめてZIP最適化",
+      "seoDescription": "複数のPDFをブラウザ内でキューに追加し、無劣化・推奨・最大の圧縮プロファイルを一括適用できます。ファイルごとの削減容量を確認し、名前重複のない単一のZIPファイルとして安全にダウンロードできます。",
+      "keywords": [
+        "pdf 一括圧縮",
+        "複数 pdf 圧縮 無料",
+        "pdf まとめ 圧縮 zip",
+        "ローカル pdf 一括軽量化"
+      ],
+      "featuredImageAlt": "ブラウザメモリ内で複数のPDFを一括圧縮して1つのZIPにまとめるイメージ",
+      "visualGuideAlt": "無劣化・推奨・最大プロファイルとZIP出力を比較したPDF一括圧縮図解",
+      "visualGuideCaption": "Smart Size Guardで各ファイルの容量増加を防ぎながら、ローカル処理で整理された1つのZIPに保存します。",
+      "excerpt": "20枚の請求書やスキャンPDFを1つずつ圧縮するのは手間がかかります。ブラウザ上でまとめて最適化しZIPで受け取りましょう。",
+      "intro": [
+        "1つのPDFを小さくするだけなら数秒で済みますが、25枚のスキャン領収書や応募書類、パンフレットを毎回個別にアップロードして保存するのは大きな負担です。",
+        "[PDF一括圧縮](/batch-compress-pdf)なら複数のファイルをまとめてキューに入れ、共通プロファイルで最適化し、正確な削減バイト数を確認して1つのZIPに保存できます。"
+      ],
+      "sections": [
+        {
+          "heading": "プロファイルの選び方：無劣化・推奨・最大",
+          "paragraphs": [
+            "同じフォルダ内にテキスト主体の契約書と写真が多い資料が混ざるため、目的に合わせた設定が大切です。"
+          ],
+          "bullets": [
+            "無劣化：画素やベクターを維持したまま不要オブジェクトを整理。契約書や校正用に向いています。",
+            "推奨：大きすぎる画像を適度に再圧縮し文字を鮮明に保つ、日常アーカイブの標準設定です。",
+            "最大：厳格なメール容量制限やモバイル転送向けに画像を強めに縮小します。",
+            "Smart Size Guard：圧縮後に容量が増える場合は自動で元データを保持します。"
+          ],
+          "subsections": [
+            {
+              "heading": "同じバッチでも削減率がファイルごとに異なる理由",
+              "paragraphs": [
+                "生写真を大量に含む12MBのカタログは大きく軽くなりますが、Wordから出力した45KBの請求書は既に効率よく圧縮されています。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "複数PDFをZIPにまとめる手順",
+          "paragraphs": [
+            "フォルダごとブラウザのメモリ上で安全に軽量化します："
+          ],
+          "bullets": [
+            "手順1：[PDF一括圧縮](/batch-compress-pdf)を開き、2つ以上のPDFファイルを選択します。",
+            "手順2：画質重視か容量重視かに応じて無劣化・推奨・最大を選択します。",
+            "手順3：メモリ負担を抑える順次処理を開始し、進捗を確認します。",
+            "手順4：各ファイルの前後サイズを確認し、重複回避済みのZIPをダウンロードします。"
+          ]
+        },
+        {
+          "heading": "大量処理のメモリ対策・品質確認・保護ファイル",
+          "paragraphs": [
+            "古い端末では8〜12枚ずつ処理し、展開後に数字を確認してください。個別調整は[PDF圧縮](/compress-pdf)を使えます。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "既に十分圧縮されているPDFが混ざっていたら？",
+          "answer": "Smart Size Guardがバイト数を比較し、大きくなる場合は元のファイルをそのまま維持します。"
+        },
+        {
+          "question": "同名のファイルが2つあるとZIP内で上書きされますか？",
+          "answer": "いいえ。ファイル名は自動で重複回避されるため失われません。"
+        },
+        {
+          "question": "会社のフォルダはサーバーに送信されますか？",
+          "answer": "いいえ。最適化とZIP生成はすべてブラウザ内のローカルメモリで完結します。"
+        }
+      ],
+      "conclusion": [
+        "ローカルの一括圧縮は作業時間を大きく短縮しながら機密文書も守ります。次の資料整理には[PDF一括圧縮](/batch-compress-pdf)を活用してください。"
+      ],
+      "readTime": "5分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "ko",
+      "slug": "pdf-ilgwal-apchuk-zip-hangeon",
+      "title": "PDF 일괄 압축: 여러 문서를 한 번에 최적화해 ZIP으로 저장",
+      "shortTitle": "PDF 일괄 압축 가이드",
+      "category": "최적화 가이드",
+      "tags": [
+        "PDF 일괄 압축",
+        "여러 PDF 줄이기",
+        "ZIP 다운로드",
+        "업무 효율"
+      ],
+      "seoTitle": "PDF 일괄 압축 무료 — 여러 PDF를 ZIP으로 최적화",
+      "seoDescription": "여러 PDF를 대기열에 담아 무손실·권장·최대 옵션을 적용하고 파일별 절감 용량을 확인한 뒤 중복 없는 하나의 ZIP으로 내려받으세요.",
+      "keywords": [
+        "pdf 일괄 압축",
+        "여러 pdf 압축 무료",
+        "pdf 대량 압축 zip",
+        "pdf 폴더 용량 줄이기"
+      ],
+      "featuredImageAlt": "브라우저 메모리에서 여러 PDF 문서를 일괄 압축하여 하나의 ZIP 파일로 내보내는 화면",
+      "visualGuideAlt": "무손실·권장·최대 프로필과 ZIP 출력을 비교한 PDF 일괄 압축 시각 가이드",
+      "visualGuideCaption": "Smart Size Guard로 파일별 용량 증가를 막으면서 로컬에서 깔끔한 ZIP 하나로 저장합니다.",
+      "excerpt": "스무 장의 영수증이나 스캔 PDF를 하나씩 줄이는 일은 번거롭습니다. 브라우저에서 한 번에 압축해 하나의 ZIP으로 저장하세요.",
+      "intro": [
+        "문서 한 개를 줄이는 작업은 금방 끝나지만, 스캔한 청구서나 이력서, 제품 안내서 스물다섯 개를 매번 따로 올리고 이름을 바꿔 저장하면 업무 흐름이 금방 느려집니다.",
+        "[PDF 일괄 압축](/batch-compress-pdf)은 여러 파일을 한 대기열에 올린 뒤 동일한 압축 기준을 적용하고, 각 파일의 실제 절감 바이트를 보여 주며, 외부 업로드 없이 정리된 ZIP 파일 하나로 내려받게 해 줍니다."
+      ],
+      "sections": [
+        {
+          "heading": "맞춤 프로필 선택: 무손실, 권장, 최대",
+          "paragraphs": [
+            "한 폴더 안에 텍스트 계약서와 고화질 사진이 많은 브로슈어가 섞여 있으므로 용도에 맞는 프로필 선택이 중요합니다."
+          ],
+          "bullets": [
+            "무손실: 원본 픽셀과 벡터 글꼴을 그대로 지키며 불필요한 PDF 객체만 정리합니다.",
+            "권장: 지나치게 큰 사진을 알맞게 줄이고 본문 글자를 선명하게 유지하는 기본 모드입니다.",
+            "최대: 이메일 첨부 한도나 모바일 전송을 위해 이미지 해상도를 강하게 줄입니다.",
+            "Smart Size Guard: 압축 후 용량이 커지면 자동으로 원본 바이트를 그대로 유지합니다."
+          ],
+          "subsections": [
+            {
+              "heading": "같은 묶음 안에서도 파일마다 절감률이 다른 이유",
+              "paragraphs": [
+                "카메라 사진이 가득한 12MB 브로슈어는 크게 가벼워지지만 Word에서 내보낸 45KB 텍스트 청구서는 이미 압축된 스트림을 쓰므로 변화가 작습니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "여러 PDF를 하나의 ZIP으로 압축하는 단계",
+          "paragraphs": [
+            "문서 폴더 전체를 브라우저 로컬 메모리에서 안전하게 최적화하세요:"
+          ],
+          "bullets": [
+            "1단계: [PDF 일괄 압축](/batch-compress-pdf)을 열고 PDF 파일을 두 개 이상 선택합니다.",
+            "2단계: 화질 보존과 용량 절감 중 우선순위에 맞춰 무손실·권장·최대를 고릅니다.",
+            "3단계: 기기 메모리를 무리하지 않게 쓰는 순차 처리를 시작하고 진행 상태를 확인합니다.",
+            "4단계: 파일별 전후 크기를 비교한 뒤 중복 파일명이 방지된 ZIP을 내려받습니다."
+          ]
+        },
+        {
+          "heading": "대용량 폴더 메모리 관리, 품질 확인 및 암호 파일 팁",
+          "paragraphs": [
+            "회계팀과 행정 담당자는 분기 마감마다 수십 건의 거래명세서와 세금계산서를 공유 드라이브에 올리기 전에 한꺼번에 줄이곤 합니다. 사양이 낮은 스마트폰에서 20MB가 넘는 대용량 파일 서른 개 이상을 한 번에 돌리면 버벅거릴 수 있으므로 여덟 개에서 열두 개씩 나누어 처리하고 불필요한 브라우저 탭을 닫아 여유 메모리를 확보하세요. ZIP 압축을 푼 다음에는 가장 가벼운 텍스트 문서와 사진이 가장 많은 자료를 150퍼센트로 확대해 숫자, 바코드, 각주가 선명한지 점검한 뒤 원본 백업을 정리하세요. 단 하나의 문서만 정확한 KB 한도에 맞춰야 한다면 [PDF 압축](/compress-pdf)에서 개별 조정하고, 암호화된 PDF는 정당한 비밀번호로 [PDF 잠금 해제](/unlock-pdf)를 먼저 실행한 뒤 처리하세요. 압축된 문서를 하나로 묶고 싶을 때는 [PDF 합치기](/merge-pdf)로 바로 이어 갈 수 있습니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "이미 꽉 압축된 PDF가 섞여 있으면 어떻게 되나요?",
+          "answer": "Smart Size Guard가 바이트 크기를 직접 비교해 압축본이 더 커지면 원본을 그대로 유지합니다."
+        },
+        {
+          "question": "이름이 같은 파일 두 개가 ZIP 안에서 덮어써지나요?",
+          "answer": "아니요. 도구에서 자동으로 중복 파일명을 구분해 안전하게 저장합니다."
+        },
+        {
+          "question": "회사 문서 폴더가 클라우드 서버로 전송되나요?",
+          "answer": "아니요. 모든 압축과 ZIP 생성은 로컬 브라우저 메모리에서만 이루어집니다."
+        }
+      ],
+      "conclusion": [
+        "로컬 일괄 압축은 문서 보관과 이메일 묶음 준비 시간을 크게 줄이면서 기밀 파일도 지켜 줍니다. 다음 폴더 정리에는 [PDF 일괄 압축](/batch-compress-pdf)을 이용해 보세요."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "hi",
+      "slug": "kai-pdf-ek-saath-compress-zip-karen",
+      "title": "बैच PDF कंप्रेस करें: कई फ़ाइलें एक साथ ऑप्टिमाइज़ कर ZIP में सेव करें",
+      "shortTitle": "बैच PDF कम्प्रेशन गाइड",
+      "category": "ऑप्टिमाइज़ेशन गाइड",
+      "tags": [
+        "बैच PDF कम्प्रेशन",
+        "कई PDF कंप्रेस",
+        "ZIP डाउनलोड",
+        "ऑफ़िस वर्कफ़्लो"
+      ],
+      "seoTitle": "कई PDF मुफ़्त में कंप्रेस करें — एक साथ ZIP डाउनलोड",
+      "seoDescription": "कई PDF फ़ाइलों को एक कतार में जोड़ें, लॉसलेस, अनुशंसित या अधिकतम प्रोफ़ाइल चुनें, बचत जांचें और एक साफ़ लोकल ZIP डाउनलोड करें।",
+      "keywords": [
+        "बैच pdf कंप्रेस करें",
+        "कई pdf एक साथ कंप्रेस",
+        "pdf फ़ाइलों को zip में घटाएं",
+        "ऑनलाइन बल्क pdf कम्प्रेशन"
+      ],
+      "featuredImageAlt": "ब्राउज़र मेमोरी में कई PDF दस्तावेज़ों का बैच कम्प्रेशन और एक ZIP आर्काइव एक्सपोर्ट",
+      "visualGuideAlt": "लॉसलेस, अनुशंसित और अधिकतम प्रोफ़ाइल दिखाने वाली बैच PDF कम्प्रेशन गाइड",
+      "visualGuideCaption": "Smart Size Guard के साथ हर फ़ाइल की बचत जाँचकर लोकल ब्राउज़र से एक व्यवस्थित ZIP डाउनलोड करें।",
+      "excerpt": "बीस बिल या स्कैन किए गए दस्तावेज़ एक-एक करके छोटे करना बहुत समय लेता है। उन्हें ब्राउज़र में एक साथ कंप्रेस कर ZIP पाएं।",
+      "intro": [
+        "किसी एक PDF को भेजने से पहले कंप्रेस करना कुछ सेकंड का काम है, लेकिन पच्चीस स्कैन किए गए बिल, रिज़्यूमे या ब्रोशर बार-बार अलग से प्रोसेस करना थका देने वाला हो जाता है।",
+        "[बैच PDF कम्प्रेशन](/batch-compress-pdf) में आप कई फ़ाइलें एक साथ जोड़ते हैं, समान प्रोफ़ाइल चुनते हैं, हर फ़ाइल की सटीक बाइट बचत देखते हैं और बिना अपलोड किए एक ZIP डाउनलोड करते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "सही प्रोफ़ाइल चुनें: लॉसलेस, अनुशंसित या अधिकतम",
+          "paragraphs": [
+            "अक्सर एक ही फ़ोल्डर में टेक्स्ट कॉन्ट्रैक्ट और भारी फ़ोटो वाले ब्रोशर साथ होते हैं, इसलिए सही विकल्प चुनना साफ़ पठनीयता बनाए रखता है।"
+          ],
+          "bullets": [
+            "लॉसलेस: मूल पिक्सल और वेक्टर टेक्स्ट सुरक्षित रखकर अतिरिक्त ऑब्जेक्ट हटाता है।",
+            "अनुशंसित: भारी तस्वीरों को संतुलित रूप से घटाता है और टेक्स्ट साफ़ बनाए रखता है।",
+            "अधिकतम: सख्त ईमेल सीमा या मोबाइल ट्रांसफ़र के लिए अधिक संपीड़न लागू करता है।",
+            "Smart Size Guard: यदि कोई फ़ाइल बड़ी होने लगे तो उसकी मूल प्रति सुरक्षित रखता है।"
+          ],
+          "subsections": [
+            {
+              "heading": "एक ही बैच में बचत प्रतिशत अलग-अलग क्यों होता है",
+              "paragraphs": [
+                "फ़ोटो से भरा 12 MB ब्रोशर काफ़ी छोटा हो सकता है, जबकि Word से बनी 45 KB टेक्स्ट फ़ाइल पहले से कॉम्पैक्ट होती है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "कई PDF को एक ZIP में कंप्रेस करने के चरण",
+          "paragraphs": [
+            "पूरे फ़ोल्डर को सीधे अपने ब्राउज़र की लोकल मेमोरी में ऑप्टिमाइज़ करें:"
+          ],
+          "bullets": [
+            "चरण 1: [बैच PDF कम्प्रेशन](/batch-compress-pdf) खोलें और दो या अधिक PDF फ़ाइलें चुनें।",
+            "चरण 2: गुणवत्ता या छोटे आकार की ज़रूरत अनुसार लॉसलेस, अनुशंसित या अधिकतम चुनें।",
+            "चरण 3: क्रमवार प्रोसेसिंग शुरू करें ताकि लैपटॉप या फ़ोन की रैम सुरक्षित रहे।",
+            "चरण 4: हर फ़ाइल का पुराना और नया आकार देखकर डुप्लिकेट-मुक्त ZIP डाउनलोड करें।"
+          ]
+        },
+        {
+          "heading": "बड़े फ़ोल्डर के लिए मेमोरी टिप्स और गुणवत्ता जाँच",
+          "paragraphs": [
+            "लेखा टीमों को तिमाही के अंत में दर्जनों विक्रेता बिल साझा ड्राइव पर सहेजने से पहले छोटे करने पड़ते हैं। पुराने मोबाइल पर 20 MB से बड़ी तीस फ़ाइलों को एक साथ चलाने के बजाय आठ से बारह के समूह में चलाएं और अनावश्यक टैब बंद रखें। ZIP निकालने के बाद सबसे छोटे टेक्स्ट PDF और सबसे भारी फ़ोटो PDF को 150 प्रतिशत ज़ूम करके अंक, कोड और फ़ुटनोट ज़रूर जाँचें। किसी एक फ़ाइल के लिए सटीक KB सीमा चाहिए तो [PDF कंप्रेस](/compress-pdf) में अलग से समायोजित करें। पासवर्ड वाली फ़ाइलें पहले अपने वैध पासवर्ड से [PDF अनलॉक](/unlock-pdf) में खोलें और ज़रूरत होने पर [PDF मर्ज](/merge-pdf) से जोड़ लें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "अगर कोई PDF पहले से बहुत छोटा हो तो क्या होगा?",
+          "answer": "Smart Size Guard सटीक बाइट तुलना करता है और आकार बढ़ने की स्थिति में मूल फ़ाइल लौटा देता है।"
+        },
+        {
+          "question": "क्या ZIP में समान नाम वाली दो फ़ाइलें ओवरराइट हो जाती हैं?",
+          "answer": "नहीं। टूल अपने-आप अलग फ़ाइलनाम देकर हर दस्तावेज़ सुरक्षित रखता है।"
+        },
+        {
+          "question": "क्या मेरे ऑफ़िस फ़ोल्डर किसी सर्वर पर भेजे जाते हैं?",
+          "answer": "नहीं। पूरी प्रक्रिया और ZIP निर्माण लोकल ब्राउज़र मेमोरी में ही पूरा होता है।"
+        }
+      ],
+      "conclusion": [
+        "लोकल बैच कम्प्रेशन समय बचाता है और गोपनीय फ़ाइलों को पूरी तरह सुरक्षित रखता है। अगले फ़ोल्डर के लिए [बैच PDF कम्प्रेशन](/batch-compress-pdf) खोलें।"
+      ],
+      "readTime": "5 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "tr",
+      "slug": "toplu-pdf-sikistirma-tek-zip",
+      "title": "Toplu PDF Sıkıştırma: Birden Fazla Dosyayı Tek ZIP’te Optimize Edin",
+      "shortTitle": "Toplu PDF Sıkıştırma",
+      "category": "Optimizasyon Rehberleri",
+      "tags": [
+        "Toplu PDF Sıkıştırma",
+        "Çoklu PDF Küçültme",
+        "ZIP İndirme",
+        "Ofis"
+      ],
+      "seoTitle": "Toplu PDF Sıkıştırma Ücretsiz — Tek ZIP Olarak İndir",
+      "seoDescription": "Birden çok PDF dosyasını kuyruğa alın, Kayıpsız, Önerilen veya Maksimum mod seçin, tasarrufu inceleyin ve tek bir yerel ZIP olarak indirin.",
+      "keywords": [
+        "toplu pdf sıkıştırma ücretsiz",
+        "birden fazla pdf küçültme",
+        "pdf klasörü sıkıştır zip",
+        "çoklu pdf boyut küçültme"
+      ],
+      "featuredImageAlt": "Tarayıcı belleğinde birden fazla PDF belgesinin toplu sıkıştırılarak tek ZIP olarak dışa aktarılması",
+      "visualGuideAlt": "Kayıpsız, Önerilen ve Maksimum profilleri ile ZIP çıktısını gösteren toplu PDF sıkıştırma rehberi",
+      "visualGuideCaption": "Her dosyada Smart Size Guard kontrolüyle yerel toplu sıkıştırma yapın ve tek düzenli ZIP indirin.",
+      "excerpt": "Yirmi fatura ya da taramayı tek tek küçültmek çok vakit alır. Hepsini tarayıcınızda toplu sıkıştırıp tek ZIP alın.",
+      "intro": [
+        "Tek bir PDF’yi küçültmek saniyeler sürer; ancak yirmi beş taranmış faturayı, özgeçmişi veya ürün broşürünü sırayla yükleyip kaydetmek kısa sürede ciddi bir zaman kaybına dönüşür.",
+        "[Toplu PDF Sıkıştırma](/batch-compress-pdf) aracı birden fazla dosyayı tek kuyrukta işler, seçtiğiniz profili tutarlı biçimde uygular, her dosya için net bayt tasarrufunu gösterir ve dışarıya yükleme yapmadan tek bir ZIP arşivi hazırlar."
+      ],
+      "sections": [
+        {
+          "heading": "Doğru Profili Seçin: Kayıpsız, Önerilen veya Maksimum",
+          "paragraphs": [
+            "Aynı klasörde metin ağırlıklı sözleşmeler ile fotoğraf dolu broşürler bir arada bulunduğunda profil seçimi netlik ve boyut dengesini belirler."
+          ],
+          "bullets": [
+            "Kayıpsız: Orijinal pikselleri ve vektörleri bozmadan gereksiz PDF nesnelerini temizler.",
+            "Önerilen: Büyük görselleri dengeli küçültüp metin netliğini koruyan günlük ofis profilidir.",
+            "Maksimum: Katı e-posta kotaları ve mobil paylaşım için daha güçlü görüntü sıkıştırma uygular.",
+            "Smart Size Guard: Sıkıştırma dosyayı büyütürse orijinal baytları otomatik olarak korur."
+          ],
+          "subsections": [
+            {
+              "heading": "Aynı Toplu İşlemde Tasarruf Oranları Neden Değişir?",
+              "paragraphs": [
+                "Ham fotoğraflarla dolu 12 MB bir katalog önemli ölçüde küçülürken, Word’den aktarılmış 45 KB bir metin faturası zaten sıkıştırılmış akışlar içerdiği için az değişir."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım Birden Fazla PDF’yi Tek ZIP’te Küçültme",
+          "paragraphs": [
+            "Tüm dosya klasörünü doğrudan tarayıcınızın yerel belleğinde optimize edin:"
+          ],
+          "bullets": [
+            "Adım 1: [Toplu PDF Sıkıştırma](/batch-compress-pdf) sayfasını açın ve en az iki PDF dosyası seçin.",
+            "Adım 2: Kalite veya küçük boyut önceliğinize göre Kayıpsız, Önerilen ya da Maksimum seçin.",
+            "Adım 3: Dizüstü veya telefon belleğini yormayan sıralı işlemi başlatıp ilerlemeyi izleyin.",
+            "Adım 4: Dosya bazında önceki/sonraki boyutları kontrol edip çakışmasız ZIP arşivini indirin."
+          ]
+        },
+        {
+          "heading": "Büyük Klasörler İçin Bellek İpuçları, Kalite Kontrolü ve Şifreli Dosyalar",
+          "paragraphs": [
+            "Muhasebe ekipleri ve proje yöneticileri her çeyrek sonunda onlarca tedarikçi faturasını ortak klasöre veya e-posta paketine aktarmadan önce toplu küçültme uygular. Eski bir telefonda 20 MB üzerindeki otuz ağır dosyayı tek seferde işlemek yerine sekiz ila on iki dosyalık küçük gruplara bölün ve kullanmadığınız tarayıcı sekmelerini kapatarak bellek alanı açın. ZIP arşivini çıkardıktan sonra yedekleri silmeden önce en küçük metin PDF’si ile en yoğun görselli kataloğu yüzde 150 yakınlaştırmada açıp rakamların, seri numaralarının ve dipnotların okunaklılığını doğrulayın. Tek bir belgede kesin kilobayt sınırı gerekiyorsa o dosyayı [PDF Sıkıştırma](/compress-pdf) aracında ayrıca ince ayarlayın. Parolalı belgeleri önce yetkili şifrenizle [PDF Kilidi Aç](/unlock-pdf) üzerinden açabilir, işlem bitince isterseniz tümünü [PDF Birleştir](/merge-pdf) ile tek dosya hâline getirebilirsiniz."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Listedeki bir PDF zaten çok küçükse ne olur?",
+          "answer": "Smart Size Guard baytları tek tek karşılaştırır ve büyüyen dosyada orijinal sürümü aynen korur."
+        },
+        {
+          "question": "Aynı adlı iki dosya ZIP içinde birbirinin üzerine yazılır mı?",
+          "answer": "Hayır. Araç yinelenen adları otomatik ayırarak hiçbir dosyanın kaybolmamasını sağlar."
+        },
+        {
+          "question": "Ofis belgelerim bulut sunuculara gönderiliyor mu?",
+          "answer": "Hayır. Tüm optimizasyon ve ZIP oluşturma işlemi tamamen yerel tarayıcı belleğinde gerçekleşir."
+        }
+      ],
+      "conclusion": [
+        "Yerel toplu sıkıştırma, arşiv ve e-posta hazırlığını hızlandırırken gizliliğinizi de korur. Bir sonraki klasörünüz için [Toplu PDF Sıkıştırma](/batch-compress-pdf) aracını kullanın."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "pl",
+      "slug": "zbiorcza-kompresja-pdf-jeden-zip",
+      "title": "Zbiorcza kompresja PDF: Optymalizuj wiele plików naraz do jednego ZIP",
+      "shortTitle": "Zbiorcza kompresja PDF",
+      "category": "Poradniki optymalizacji",
+      "tags": [
+        "Zbiorcza kompresja PDF",
+        "Kompresuj wiele PDF",
+        "Pobierz ZIP",
+        "Biuro"
+      ],
+      "seoTitle": "Zbiorcza kompresja PDF za darmo — Jeden plik ZIP",
+      "seoDescription": "Dodaj wiele plików PDF do kolejki, wybierz tryb Bezstratny, Zalecany lub Maksymalny, sprawdź oszczędność i pobierz jedno lokalne archiwum ZIP.",
+      "keywords": [
+        "zbiorcza kompresja pdf",
+        "kompresuj wiele pdf za darmo",
+        "masowa kompresja pdf do zip",
+        "zmniejsz rozmiar kilku pdf"
+      ],
+      "featuredImageAlt": "Zbiorcza kompresja wielu dokumentów PDF w pamięci przeglądarki z eksportem do jednego archiwum ZIP",
+      "visualGuideAlt": "Wizualny schemat zbiorczej kompresji PDF porównujący profile Bezstratny, Zalecany i Maksymalny",
+      "visualGuideCaption": "Przetwarzaj wiele PDF lokalnie z ochroną Smart Size Guard i zapisuj gotowe pliki w jednym czystym ZIP.",
+      "excerpt": "Zmniejszanie dwudziestu faktur lub skanów pojedynczo marnuje czas. Zoptymalizuj cały folder lokalnie w jednym pliku ZIP.",
+      "intro": [
+        "Kompresja jednego pliku przed wysłaniem trwa sekundy, jednak powtarzanie tego samego procesu dla dwudziestu pięciu skanów, CV lub broszur szybko zamienia się w uciążliwe zajęcie.",
+        "Dzięki [Zbiorczej kompresji PDF](/batch-compress-pdf) wrzucasz wiele dokumentów do jednej kolejki, stosujesz wybrany profil, kontrolujesz dokładną oszczędność w bajtach i pobierasz gotowe archiwum ZIP bez wysyłania plików do chmury."
+      ],
+      "sections": [
+        {
+          "heading": "Wybór profilu: Bezstratny, Zalecany lub Maksymalny",
+          "paragraphs": [
+            "W jednym folderze często mieszają się umowy tekstowe oraz ciężkie katalogi ze zdjęciami, dlatego właściwy tryb chroni czytelność i wagę."
+          ],
+          "bullets": [
+            "Bezstratny: zachowuje oryginalne piksele i wektory, usuwając nadmiarowe obiekty PDF.",
+            "Zalecany: rozsądnie zmniejsza duże zdjęcia przy zachowaniu ostrego tekstu do codziennej pracy.",
+            "Maksymalny: silniej obniża rozdzielczość grafiki rastrowej pod restrykcyjne limity poczty.",
+            "Smart Size Guard: pozostawia oryginał, gdyby kompresja miała zwiększyć wagę pliku."
+          ],
+          "subsections": [
+            {
+              "heading": "Dlaczego stopień kompresji różni się między plikami",
+              "paragraphs": [
+                "Katalog 12 MB pełen surowych fotografii zmniejszy się wyraźnie, natomiast 45 KB faktura tekstowa z Worda jest już fabrycznie mocno spakowana."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak skompresować wiele plików PDF do jednego ZIP",
+          "paragraphs": [
+            "Zoptymalizuj cały stos dokumentów bezpośrednio w pamięci lokalnej przeglądarki:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Zbiorczą kompresję PDF](/batch-compress-pdf) i wybierz co najmniej dwa pliki PDF.",
+            "Krok 2: Wybierz profil Bezstratny, Zalecany lub Maksymalny zależnie od priorytetu.",
+            "Krok 3: Uruchom przetwarzanie sekwencyjne, które nie przeciąża pamięci komputera ani telefonu.",
+            "Krok 4: Sprawdź rozmiary przed i po oraz pobierz archiwum ZIP bez kolizji nazw."
+          ]
+        },
+        {
+          "heading": "Wskazówki pamięciowe, kontrola jakości i pliki chronione hasłem",
+          "paragraphs": [
+            "Zespoły księgowe i administracyjne pod koniec każdego kwartału porządkują dziesiątki faktur kosztowych przed archiwizacją na dysku sieciowym lub wysyłką w zbiorczej wiadomości. Na starszych smartfonach lepiej dzielić trzydzieści bardzo ciężkich dokumentów przekraczających 20 MB na mniejsze partie po osiem do dwunastu sztuk oraz zamykać nieużywane karty przeglądarki, aby zapewnić stabilną rezerwę pamięci RAM. Po rozpakowaniu ZIP powiększ do 150 procent najmniejszy dokument tekstowy i najcięższy plik ze zdjęciami, sprawdzając czytelność kwot, kodów, tabel i przypisów, zanim usuniesz kopie zapasowe. Gdy pojedynczy plik wymaga dokładnego limitu kilobajtów, dopracuj go osobno w [Kompresuj PDF](/compress-pdf). Pliki zaszyfrowane otwórz najpierw swoim autoryzowanym hasłem w [Odblokuj PDF](/unlock-pdf), a w razie potrzeby na końcu połącz paczkę przez [Połącz PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Co jeśli jeden plik PDF jest już maksymalnie spakowany?",
+          "answer": "Smart Size Guard porównuje bajty i zachowuje niezmieniony oryginał, gdy wynik byłby większy."
+        },
+        {
+          "question": "Czy dwa pliki o tej samej nazwie nadpiszą się w ZIP?",
+          "answer": "Nie. Narzędzie automatycznie tworzy unikalne nazwy wewnątrz archiwum."
+        },
+        {
+          "question": "Czy firmowe dokumenty są przesyłane na serwer?",
+          "answer": "Nie. Całe przetwarzanie i budowa ZIP odbywają się lokalnie w pamięci przeglądarki."
+        }
+      ],
+      "conclusion": [
+        "Lokalna kompresja zbiorcza skraca przygotowanie archiwów i chroni poufne dane. Otwórz [Zbiorczą kompresję PDF](/batch-compress-pdf), aby zoptymalizować kolejny folder."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "id",
+      "slug": "kompres-banyak-pdf-sekaligus-zip",
+      "title": "Kompres Banyak PDF Sekaligus: Optimalkan Folder Menjadi Satu ZIP",
+      "shortTitle": "Kompres PDF Massal",
+      "category": "Panduan Optimasi",
+      "tags": [
+        "Kompres banyak PDF",
+        "Kompres massal",
+        "Unduh ZIP",
+        "Produktivitas"
+      ],
+      "seoTitle": "Kompres Banyak PDF Gratis — Optimasi Sekaligus ke ZIP",
+      "seoDescription": "Antrekan beberapa file PDF sekaligus, pilih mode Lossless, Recommended, atau Maximum, cek penghematan tiap file, lalu unduh satu ZIP lokal.",
+      "keywords": [
+        "kompres banyak pdf sekaligus",
+        "kompres pdf massal gratis",
+        "perkecil ukuran beberapa pdf zip",
+        "optimasi folder pdf"
+      ],
+      "featuredImageAlt": "Kompresi massal beberapa dokumen PDF di memori browser menjadi satu arsip ZIP",
+      "visualGuideAlt": "Panduan visual kompresi PDF massal membandingkan profil Lossless, Recommended, dan Maximum",
+      "visualGuideCaption": "Optimalkan banyak PDF secara lokal dengan Smart Size Guard tiap file dalam satu ZIP rapi.",
+      "excerpt": "Mengecilkan dua puluh faktur atau pindaian satu per satu memakan banyak waktu. Optimalkan semuanya sekaligus menjadi satu ZIP.",
+      "intro": [
+        "Mengompres satu file PDF sebelum mengirim hanya butuh beberapa detik, tetapi mengulangi proses untuk dua puluh lima struk pindaian, CV, atau brosur dengan cepat menguras waktu.",
+        "Dengan [Kompres PDF Massal](/batch-compress-pdf), Anda dapat memasukkan banyak dokumen ke satu antrean, memilih satu profil yang konsisten, memantau penghematan byte setiap file, lalu mengunduh satu ZIP tanpa mengunggah file kantor ke server."
+      ],
+      "sections": [
+        {
+          "heading": "Memilih Profil: Lossless, Recommended, atau Maximum",
+          "paragraphs": [
+            "Satu folder sering berisi kontrak teks sekaligus brosur penuh foto, sehingga pemilihan profil menjaga keseimbangan ketajaman dan ukuran."
+          ],
+          "bullets": [
+            "Lossless: menjaga piksel asli dan vektor sambil membersihkan objek PDF berlebihan.",
+            "Recommended: menyeimbangkan ulang ukuran foto besar agar teks tetap tajam untuk arsip harian.",
+            "Maximum: menurunkan resolusi gambar lebih kuat untuk batas email ketat atau kirim cepat.",
+            "Smart Size Guard: mempertahankan file asli bila kompresi justru membuat ukurannya lebih besar."
+          ],
+          "subsections": [
+            {
+              "heading": "Mengapa Persentase Penghematan Tiap File Berbeda",
+              "paragraphs": [
+                "Brosur 12 MB berisi foto mentah bisa menyusut drastis, sementara faktur teks 45 KB dari Word memang sudah ringkas sejak awal."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Kompres Banyak PDF Menjadi Satu ZIP",
+          "paragraphs": [
+            "Optimalkan seluruh koleksi dokumen langsung di memori browser lokal:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Kompres PDF Massal](/batch-compress-pdf) dan pilih dua atau lebih file PDF.",
+            "Langkah 2: Tentukan mode Lossless, Recommended, atau Maximum sesuai prioritas Anda.",
+            "Langkah 3: Jalankan pemrosesan berurutan agar RAM laptop maupun ponsel tetap stabil.",
+            "Langkah 4: Periksa ukuran sebelum dan sesudah lalu unduh ZIP bebas bentrok nama file."
+          ]
+        },
+        {
+          "heading": "Tips Memori Perangkat, Cek Kualitas, dan Dokumen Terkunci",
+          "paragraphs": [
+            "Tim keuangan dan administrasi sering kali perlu meringkas puluhan faktur vendor setiap akhir kuartal sebelum menyimpannya ke folder bersama atau mengirimnya lewat email. Bila memakai ponsel lama dengan tiga puluh file besar di atas 20 MB, bagi pekerjaan menjadi gelombang delapan sampai dua belas file dan tutup tab browser lain agar memori tetap lega. Setelah mengekstrak ZIP, perbesar tampilan ke 150 persen pada file teks terkecil serta brosur paling padat gambar untuk memastikan angka, kode transaksi, tabel, dan catatan kaki masih terbaca jelas sebelum menghapus cadangan asli. Jika satu dokumen memerlukan batas kilobyte yang tepat, atur terpisah di [Kompres PDF](/compress-pdf). Dokumen terenkripsi perlu dibuka terlebih dahulu memakai kata sandi resmi di [Buka Kunci PDF](/unlock-pdf), lalu bisa digabungkan lewat [Gabung PDF](/merge-pdf) bila diperlukan."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bagaimana jika satu PDF sudah sangat terkompresi?",
+          "answer": "Smart Size Guard membandingkan ukuran byte dan mengembalikan file asli apabila hasil kompresi lebih besar."
+        },
+        {
+          "question": "Apakah dua file bernama sama akan tertimpa di dalam ZIP?",
+          "answer": "Tidak. Nama ganda otomatis dibedakan agar tidak ada dokumen yang hilang."
+        },
+        {
+          "question": "Apakah folder pekerjaan saya diunggah ke server?",
+          "answer": "Tidak. Seluruh kompresi dan pembuatan ZIP berlangsung lokal di memori browser Anda."
+        }
+      ],
+      "conclusion": [
+        "Kompresi massal lokal menghemat waktu arsip sekaligus menjaga kerahasiaan dokumen. Buka [Kompres PDF Massal](/batch-compress-pdf) untuk merapikan folder berikutnya."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "th",
+      "slug": "bib-at-pdf-lai-file-zip",
+      "title": "บีบอัด PDF แบบกลุ่ม: ลดขนาดหลายไฟล์พร้อมกันเป็น ZIP เดียว",
+      "shortTitle": "บีบอัด PDF แบบกลุ่ม",
+      "category": "คู่มือการปรับแต่ง",
+      "tags": [
+        "บีบอัด PDF แบบกลุ่ม",
+        "ลดขนาดหลาย PDF",
+        "ดาวน์โหลด ZIP",
+        "งานสำนักงาน"
+      ],
+      "seoTitle": "บีบอัด PDF หลายไฟล์ฟรี — รวมผลลัพธ์เป็น ZIP เดียว",
+      "seoDescription": "นำไฟล์ PDF หลายไฟล์เข้าคิวพร้อมกัน เลือกโหมด Lossless, Recommended หรือ Maximum ดูปริมาณที่ลดได้แต่ละไฟล์ และดาวน์โหลดเป็น ZIP เดียวแบบส่วนตัว",
+      "keywords": [
+        "บีบอัด pdf หลายไฟล์",
+        "ลดขนาด pdf แบบกลุ่ม ฟรี",
+        "รวม pdf ที่บีบอัดเป็น zip",
+        "ย่อไฟล์ pdf พร้อมกัน"
+      ],
+      "featuredImageAlt": "การบีบอัดไฟล์ PDF หลายไฟล์แบบกลุ่มในหน่วยความจำเบราว์เซอร์และส่งออกเป็น ZIP เดียว",
+      "visualGuideAlt": "คู่มือภาพการบีบอัด PDF แบบกลุ่มเปรียบเทียบโหมด Lossless, Recommended และ Maximum",
+      "visualGuideCaption": "ปรับแต่งหลายไฟล์แบบออฟไลน์ในเบราว์เซอร์พร้อม Smart Size Guard และจัดเก็บในไฟล์ ZIP เดียว",
+      "excerpt": "การลดขนาดใบแจ้งหนี้หรือเอกสารสแกนทีละไฟล์เสียเวลามาก มาบีบอัดทั้งหมดพร้อมกันและดาวน์โหลดเป็น ZIP เดียว",
+      "intro": [
+        "การบีบอัดไฟล์เดียวใช้เวลาไม่กี่วินาที แต่การทำซ้ำกับใบเสร็จสแกนหรือโบรชัวร์ยี่สิบห้าไฟล์ทำให้เสียเวลาทำงานอย่างมาก",
+        "ด้วย [บีบอัด PDF แบบกลุ่ม](/batch-compress-pdf) คุณเลือกหลายไฟล์ในคิวเดียว ใช้โปรไฟล์เดียวกัน ตรวจขนาดที่ลดได้จริงเป็นไบต์ และดาวน์โหลด ZIP เดียวโดยไม่อัปโหลดเอกสารสำคัญ"
+      ],
+      "sections": [
+        {
+          "heading": "เลือกโปรไฟล์ให้เหมาะ: Lossless, Recommended หรือ Maximum",
+          "paragraphs": [
+            "ในโฟลเดอร์เดียวมักมีทั้งสัญญาข้อความล้วนและโบรชัวร์รูปภาพ การเลือกโหมดที่เหมาะสมช่วยรักษาความคมชัดและขนาดไฟล์"
+          ],
+          "bullets": [
+            "Lossless: คงพิกเซลต้นฉบับและเวกเตอร์ไว้ทั้งหมดโดยตัดอ็อบเจ็กต์ส่วนเกินออก",
+            "Recommended: บีบอัดภาพขนาดใหญ่ให้พอดีพร้อมรักษาความคมของตัวอักษรสำหรับงานประจำ",
+            "Maximum: ลดความละเอียดภาพมากขึ้นเพื่อให้ผ่านขีดจำกัดอีเมลหรือการส่งผ่านมือถือ",
+            "Smart Size Guard: คงไฟล์ต้นฉบับไว้หากการบีบอัดทำให้ไฟล์ใหญ่ขึ้น"
+          ],
+          "subsections": [
+            {
+              "heading": "เหตุใดอัตราการลดขนาดของแต่ละไฟล์จึงไม่เท่ากัน",
+              "paragraphs": [
+                "โบรชัวร์ 12 MB ที่อัดแน่นด้วยภาพถ่ายจะลดขนาดได้มาก แต่ใบแจ้งหนี้ข้อความ 45 KB จาก Word ถูกบีบอัดมาแล้วจึงเปลี่ยนแปลงเล็กน้อย"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการบีบอัด PDF หลายไฟล์เป็น ZIP",
+          "paragraphs": [
+            "ลดขนาดทั้งโฟลเดอร์ได้โดยตรงในหน่วยความจำของเบราว์เซอร์:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [บีบอัด PDF แบบกลุ่ม](/batch-compress-pdf) และเลือกไฟล์ PDF ตั้งแต่สองไฟล์ขึ้นไป",
+            "ขั้นที่ 2: เลือก Lossless, Recommended หรือ Maximum ตามความต้องการ",
+            "ขั้นที่ 3: เริ่มการประมวลผลทีละไฟล์ตามลำดับเพื่อไม่ให้หน่วยความจำอุปกรณ์เต็ม",
+            "ขั้นที่ 4: ตรวจขนาดก่อนและหลังแล้วดาวน์โหลด ZIP ที่ไม่เขียนทับชื่อไฟล์ซ้ำ"
+          ]
+        },
+        {
+          "heading": "เคล็ดลับหน่วยความจำ การตรวจคุณภาพ และไฟล์มีรหัสผ่าน",
+          "paragraphs": [
+            "ทีมบัญชีมักบีบอัดใบแจ้งหนี้หลายสิบฉบับทุกไตรมาส บนมือถือรุ่นเก่าควรแบ่งทำครั้งละ 8–12 ไฟล์ หลังแตก ZIP ให้ตรวจความคมชัดของตัวเลข หากต้องการกำหนด KB เฉพาะไฟล์ใช้ [บีบอัด PDF](/compress-pdf) ปลดล็อกก่อนด้วย [ปลดล็อก PDF](/unlock-pdf) หรือรวมไฟล์ต่อที่ [รวม PDF](/merge-pdf)"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "หากไฟล์ใดไฟล์หนึ่งถูกบีบอัดเต็มที่แล้วจะเกิดอะไรขึ้น?",
+          "answer": "Smart Size Guard จะเทียบขนาดไบต์จริงและเก็บไฟล์ต้นฉบับไว้หากผลลัพธ์ใหม่มีขนาดใหญ่กว่า"
+        },
+        {
+          "question": "ไฟล์ชื่อซ้ำกันใน ZIP จะถูกเขียนทับหรือไม่?",
+          "answer": "ไม่ ระบบจะตั้งชื่อไม่ให้ซ้ำกันโดยอัตโนมัติเพื่อป้องกันข้อมูลสูญหาย"
+        },
+        {
+          "question": "โฟลเดอร์งานของฉันจะถูกอัปโหลดหรือไม่?",
+          "answer": "ไม่ กระบวนการบีบอัดและสร้าง ZIP ทั้งหมดทำงานภายในเบราว์เซอร์ของคุณเท่านั้น"
+        }
+      ],
+      "conclusion": [
+        "การบีบอัดแบบกลุ่มช่วยประหยัดเวลาจัดเก็บและปกป้องเอกสารสำคัญ เริ่มใช้งาน [บีบอัด PDF แบบกลุ่ม](/batch-compress-pdf) ได้ทันที"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "vi",
+      "slug": "nen-nhieu-pdf-cung-luc-zip",
+      "title": "Nén nhiều PDF cùng lúc: Tối ưu cả thư mục thành một tệp ZIP",
+      "shortTitle": "Nén PDF hàng loạt",
+      "category": "Hướng dẫn tối ưu",
+      "tags": [
+        "Nén nhiều PDF",
+        "Nén hàng loạt",
+        "Tải ZIP",
+        "Văn phòng"
+      ],
+      "seoTitle": "Nén nhiều PDF miễn phí — Tối ưu hàng loạt thành ZIP",
+      "seoDescription": "Xếp hàng nhiều tệp PDF, chọn chế độ Không mất dữ liệu, Khuyên dùng hoặc Tối đa, xem mức giảm từng tệp và tải một ZIP cục bộ.",
+      "keywords": [
+        "nén nhiều pdf cùng lúc",
+        "nén pdf hàng loạt miễn phí",
+        "giảm dung lượng nhiều pdf zip",
+        "tối ưu thư mục pdf"
+      ],
+      "featuredImageAlt": "Nén hàng loạt nhiều tệp PDF trong bộ nhớ trình duyệt và xuất thành một tệp ZIP gọn gàng",
+      "visualGuideAlt": "Hướng dẫn trực quan nén PDF hàng loạt so sánh chế độ Không mất dữ liệu, Khuyên dùng và Tối đa",
+      "visualGuideCaption": "Xử lý nhiều PDF cục bộ với Smart Size Guard và lưu gọn toàn bộ trong một tệp ZIP.",
+      "excerpt": "Giảm dung lượng hai mươi hóa đơn hay bản quét từng cái rất mất thời gian. Hãy nén đồng loạt ngay trong trình duyệt.",
+      "intro": [
+        "Nén một PDF chỉ mất vài giây, nhưng lặp lại cho hai mươi lăm chứng từ khiến quy trình văn phòng chậm hẳn.",
+        "Với [Nén PDF hàng loạt](/batch-compress-pdf), bạn xếp nhiều tệp vào một hàng đợi, chọn cấu hình chung, xem mức giảm theo byte rồi tải một tệp ZIP duy nhất."
+      ],
+      "sections": [
+        {
+          "heading": "Chọn chế độ nén phù hợp",
+          "paragraphs": [
+            "Thư mục thường lẫn hợp đồng chữ với brochure nhiều ảnh, vì vậy cấu hình hợp lý giữ rõ nét."
+          ],
+          "bullets": [
+            "Không mất dữ liệu: giữ nguyên điểm ảnh và vector, chỉ dọn đối tượng dư thừa.",
+            "Khuyên dùng: nén ảnh lớn hợp lý nhưng giữ chữ sắc nét cho lưu trữ hằng ngày.",
+            "Tối đa: giảm mạnh ảnh bitmap để vừa giới hạn email khắt khe.",
+            "Smart Size Guard: giữ nguyên tệp gốc nếu bản nén nặng hơn."
+          ],
+          "subsections": [
+            {
+              "heading": "Vì sao tỷ lệ giảm khác nhau?",
+              "paragraphs": [
+                "Brochure 12 MB giàu ảnh giảm mạnh hơn hóa đơn 45 KB vốn đã tối ưu."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước nén nhiều PDF thành một ZIP",
+          "paragraphs": [
+            "Thực hiện trực tiếp trong RAM trình duyệt:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Nén PDF hàng loạt](/batch-compress-pdf) và chọn từ hai tệp trở lên.",
+            "Bước 2: Chọn Không mất dữ liệu, Khuyên dùng hoặc Tối đa.",
+            "Bước 3: Chạy xử lý tuần tự để tránh quá tải bộ nhớ thiết bị.",
+            "Bước 4: Kiểm tra dung lượng trước/sau và tải tệp ZIP đã chống trùng tên."
+          ]
+        },
+        {
+          "heading": "Mẹo kiểm tra chất lượng và bộ nhớ",
+          "paragraphs": [
+            "Trên điện thoại cũ có nhiều tệp trên 20 MB, hãy chia thành đợt nhỏ tám đến mười tệp. Sau khi giải nén, phóng to 150% kiểm tra chữ số rồi mới xóa bản gốc. Cần giới hạn KB chính xác thì dùng [Nén PDF](/compress-pdf); tệp khóa mật khẩu mở trước bằng [Mở khóa PDF](/unlock-pdf), rồi ghép bằng [Gộp PDF](/merge-pdf) nếu cần.",
+            "Hãy giữ nguyên bản gốc chưa nén trong thư mục sao lưu riêng cho đến khi người nhận xác nhận mọi tệp mở bình thường. Trên máy tính bảng hoặc điện thoại bộ nhớ thấp, đóng bớt các thẻ trình duyệt nặng giúp việc tạo ZIP diễn ra mượt mà và ổn định hơn."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Nếu một tệp đã nén tối đa thì sao?",
+          "answer": "Smart Size Guard giữ nguyên byte gốc nếu bản mới lớn hơn."
+        },
+        {
+          "question": "Tệp trùng tên trong ZIP có bị ghi đè?",
+          "answer": "Không, công cụ tự động đổi tên tránh trùng."
+        },
+        {
+          "question": "Tài liệu có tải lên máy chủ không?",
+          "answer": "Không, toàn bộ xử lý diễn ra cục bộ."
+        }
+      ],
+      "conclusion": [
+        "Nén hàng loạt cục bộ tiết kiệm thời gian và bảo vệ dữ liệu. Mở [Nén PDF hàng loạt](/batch-compress-pdf) ngay."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "sv",
+      "slug": "batchkomprimera-flera-pdf-till-zip",
+      "title": "Batchkomprimera PDF: Optimera flera filer samtidigt till en enda ZIP",
+      "shortTitle": "Batchkomprimera PDF",
+      "category": "Optimeringsguider",
+      "tags": [
+        "Batchkomprimera PDF",
+        "Komprimera flera PDF",
+        "ZIP-nedladdning",
+        "Kontor"
+      ],
+      "seoTitle": "Komprimera flera PDF gratis — Optimera till en ZIP",
+      "seoDescription": "Köa flera PDF-filer, välj Förlustfri, Rekommenderad eller Maximal komprimering, se besparingen per fil och hämta en enda lokal ZIP.",
+      "keywords": [
+        "batchkomprimera pdf",
+        "komprimera flera pdf gratis",
+        "minska storlek flera pdf zip",
+        "optimera pdf mapp"
+      ],
+      "featuredImageAlt": "Batchkomprimering av flera PDF-dokument i webbläsarens minne sparade i en ZIP-fil",
+      "visualGuideAlt": "Visuell guide för PDF-batchkomprimering med profilerna Förlustfri, Rekommenderad och Maximal",
+      "visualGuideCaption": "Optimera flera PDF lokalt med Smart Size Guard per fil och hämta allt i en enda ren ZIP.",
+      "excerpt": "Att krympa tjugo fakturor eller skanningar en i taget tar onödig tid. Optimera hela mappen lokalt i en samlad ZIP.",
+      "intro": [
+        "Att komprimera en enskild PDF inför uppladdning tar sekunder, men att upprepa samma steg för tjugofem skannade kvitton, CV:n eller produktblad blir snabbt tidskrävande.",
+        "Med [Batchkomprimera PDF](/batch-compress-pdf) lägger du flera filer i kö, väljer en enhetlig profil, granskar exakt besparing i byte och laddar ned en enda ZIP utan molnuppladdning."
+      ],
+      "sections": [
+        {
+          "heading": "Välj rätt profil: Förlustfri, Rekommenderad eller Maximal",
+          "paragraphs": [
+            "En mapp blandar ofta textavtal med bildtunga broschyrer, så rätt profil balanserar läsbarhet och filstorlek."
+          ],
+          "bullets": [
+            "Förlustfri: behåller pixlar och vektorer och tar bort överflödiga PDF-objekt.",
+            "Rekommenderad: balanserar stora bilder och håller text skarp för daglig arkivering.",
+            "Maximal: minskar bilders upplösning kraftigare för strikta e-postgränser.",
+            "Smart Size Guard: behåller originalet om komprimeringen skulle göra filen större."
+          ],
+          "subsections": [
+            {
+              "heading": "Varför besparingen varierar inom samma batch",
+              "paragraphs": [
+                "En broschyr på 12 MB med stora foton krymper markant, medan en textfaktura på 45 KB från Word redan är kompakt lagrad."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Komprimera flera PDF till en ZIP",
+          "paragraphs": [
+            "Optimera hela bunten lokalt i webbläsarens arbetsminne:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Batchkomprimera PDF](/batch-compress-pdf) och välj två eller fler PDF-filer.",
+            "Steg 2: Välj Förlustfri, Rekommenderad eller Maximal beroende på ditt mål.",
+            "Steg 3: Starta sekventiell bearbetning som skyddar minnet på dator och mobil.",
+            "Steg 4: Granska storlek före och efter och hämta den dubblettfria ZIP-filen."
+          ]
+        },
+        {
+          "heading": "Praktiska minnestips, kvalitetskontroll och låsta filer",
+          "paragraphs": [
+            "Ekonomiavdelningar och projektteam krymper ofta dussintals leverantörsfakturor varje kvartal innan de arkiveras i gemensamma mappar eller skickas vidare med e-post. På äldre mobiltelefoner fungerar trettio tunga filer över 20 MB smidigast om du kör dem i mindre omgångar om åtta till tolv dokument och stänger tunga flikar som drar arbetsminne. När du packat upp ZIP-arkivet bör du zooma till 150 procent i både den minsta textfilen och den bildrikaste broschyren för att bekräfta att belopp, koder och fotnoter förblir tydliga innan originalen flyttas. Behöver ett enskilt dokument en exakt kilobytegräns kan du finjustera det separat i [Komprimera PDF](/compress-pdf). Krypterade dokument öppnas först med ditt behöriga lösenord i [Lås upp PDF](/unlock-pdf), och vill du sedan samla allt finns [Slå ihop PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Vad händer om en PDF redan är hårt komprimerad?",
+          "answer": "Smart Size Guard jämför byte och behåller originalet om den nya versionen skulle bli större."
+        },
+        {
+          "question": "Skrivs två filer med samma namn över i ZIP-filen?",
+          "answer": "Nej. Verktyget ger automatiskt unika namn så att ingen fil försvinner."
+        },
+        {
+          "question": "Laddas mina jobbmappar upp till någon server?",
+          "answer": "Nej. All optimering och ZIP-paketering sker helt lokalt i webbläsaren."
+        }
+      ],
+      "conclusion": [
+        "Lokal batchkomprimering sparar värdefull tid vid arkivering och skyddar känsliga dokument. Öppna [Batchkomprimera PDF](/batch-compress-pdf) för nästa mapp."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "ca",
+      "slug": "comprimir-diversos-pdf-en-lot-zip",
+      "title": "Comprimir diversos PDF alhora: Optimitza carpetes senceres en un ZIP",
+      "shortTitle": "Compressió PDF per lots",
+      "category": "Guies d’optimització",
+      "tags": [
+        "Comprimir diversos PDF",
+        "Compressió per lots",
+        "Descàrrega ZIP",
+        "Oficina"
+      ],
+      "seoTitle": "Comprimir diversos PDF gratis — Optimització en ZIP",
+      "seoDescription": "Posa diversos PDF en cua, aplica Sense pèrdua, Recomanada o Màxima, revisa l’estalvi exacte i descarrega un únic ZIP local.",
+      "keywords": [
+        "comprimir diversos pdf",
+        "compressió pdf per lots gratis",
+        "reduir mida diversos pdf zip",
+        "optimitzar carpeta pdf"
+      ],
+      "featuredImageAlt": "Compressió per lots de diversos documents PDF a la memòria del navegador exportats en un ZIP",
+      "visualGuideAlt": "Guia visual de compressió PDF per lots comparant Sense pèrdua, Recomanada i Màxima",
+      "visualGuideCaption": "Optimitza diversos PDF localment amb Smart Size Guard per fitxer dins d’un sol ZIP ordenat.",
+      "excerpt": "Reduir vint factures o escaneigs un per un fa perdre massa temps. Optimitza’ls junts al navegador en un únic ZIP.",
+      "intro": [
+        "Comprimir un sol PDF abans d’enviar-lo costa segons, però repetir el procés amb vint-i-cinc rebuts escanejats, currículums o catàlegs alenteix qualsevol oficina.",
+        "Amb [Compressió PDF per lots](/batch-compress-pdf) afegeixes diversos fitxers en cua, tries un perfil homogeni, revises l’estalvi exacte en bytes i descarregues un únic ZIP sense pujar dades confidencials al núvol."
+      ],
+      "sections": [
+        {
+          "heading": "Perfils disponibles: Sense pèrdua, Recomanada i Màxima",
+          "paragraphs": [
+            "Una carpeta barreja sovint contractes de text i fullets plens de fotos; triar el perfil adequat manté la nitidesa i redueix el pes."
+          ],
+          "bullets": [
+            "Sense pèrdua: conserva píxels i vectors eliminant objectes redundants; ideal per a contractes.",
+            "Recomanada: equilibra fotografies pesades mantenint el text nítid per a l’arxiu diari.",
+            "Màxima: redueix més la resolució d’imatge per a límits estrictes de correu electrònic.",
+            "Smart Size Guard: manté l’original si comprimir el PDF el fes més gran."
+          ],
+          "subsections": [
+            {
+              "heading": "Per què el percentatge canvia dins d’un mateix lot",
+              "paragraphs": [
+                "Un catàleg de 12 MB amb fotos grans es redueix molt, mentre que una factura de 45 KB feta amb Word ja ve ben compactada."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per comprimir diversos PDF en un ZIP",
+          "paragraphs": [
+            "Optimitza tota la carpeta directament a la memòria local del navegador:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Compressió PDF per lots](/batch-compress-pdf) i selecciona dos o més PDF.",
+            "Pas 2: Tria Sense pèrdua, Recomanada o Màxima segons prioritzis nitidesa o pes.",
+            "Pas 3: Inicia el procés seqüencial per evitar pics de memòria al portàtil o mòbil.",
+            "Pas 4: Comprova la mida abans i després i descarrega el ZIP sense col·lisions de nom."
+          ]
+        },
+        {
+          "heading": "Consells de memòria, revisió visual i fitxers xifrats",
+          "paragraphs": [
+            "Els equips comptables optimitzen desenes de factures al final de cada trimestre abans de desar-les en carpetes compartides o enviar-les per correu. En mòbils més antics, quan tinguis trenta documents pesants de més de 20 MB, convé processar-los en tandes de vuit a dotze fitxers i tancar pestanyes innecessàries per alliberar memòria. Després de descomprimir el ZIP, amplia al 150 per cent tant el document més lleuger com el més ric en fotos per verificar xifres, codis, taules i notes a peu de pàgina abans d’esborrar còpies originals. Si un sol arxiu necessita un topall exacte en kilobytes, ajusta’l a [Comprimir PDF](/compress-pdf). Desbloqueja primer els PDF protegits amb la teva contrasenya autoritzada a [Desbloquejar PDF](/unlock-pdf), i uneix-los després si cal amb [Combinar PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Què passa si un PDF del lot ja està molt comprimit?",
+          "answer": "Smart Size Guard compara els bytes reals i conserva l’original si la còpia comprimida fos més gran."
+        },
+        {
+          "question": "Es sobreescriuen dos fitxers amb el mateix nom dins el ZIP?",
+          "answer": "No. L’eina diferencia automàticament els noms duplicats perquè no es perdi cap document."
+        },
+        {
+          "question": "S’envien les meves carpetes a cap servidor extern?",
+          "answer": "No. Tota la compressió i creació del ZIP es fa localment dins el navegador."
+        }
+      ],
+      "conclusion": [
+        "La compressió per lots estalvia temps en arxius i enviaments sense comprometre la privadesa. Obre [Compressió PDF per lots](/batch-compress-pdf) per a la pròxima carpeta."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "bg",
+      "slug": "paketno-kompresirane-pdf-v-zip",
+      "title": "Пакетно компресиране на PDF: Оптимизирайте много файлове в един ZIP",
+      "shortTitle": "Пакетно компресиране PDF",
+      "category": "Ръководства за оптимизация",
+      "tags": [
+        "Пакетно компресиране PDF",
+        "Много PDF файлове",
+        "ZIP архив",
+        "Офис"
+      ],
+      "seoTitle": "Пакетно компресиране на PDF безплатно — Един ZIP файл",
+      "seoDescription": "Поставете няколко PDF файла в опашка, изберете Без загуба, Препоръчан или Максимален режим, вижте спестяването и свалете един локален ZIP.",
+      "keywords": [
+        "пакетно компресиране pdf",
+        "компресирай много pdf безплатно",
+        "масово намаляване размер pdf zip",
+        "оптимизирай папка pdf"
+      ],
+      "featuredImageAlt": "Пакетно компресиране на множество PDF документи в паметта на браузъра с експорт в един ZIP",
+      "visualGuideAlt": "Визуално ръководство за пакетно компресиране на PDF с профили Без загуба, Препоръчан и Максимален",
+      "visualGuideCaption": "Обработвайте много PDF локално със Smart Size Guard за всеки файл в един подреден ZIP архив.",
+      "excerpt": "Намаляването на двадесет фактури една по една отнема твърде много време. Оптимизирайте ги наведнъж в един ZIP.",
+      "intro": [
+        "Компресирането на един файл отнема секунди, но повтарянето на същото действие върху двадесет и пет сканирани фактури, автобиографии или брошури бързо се превръща в досадно забавяне.",
+        "С [Пакетно компресиране на PDF](/batch-compress-pdf) добавяте няколко файла в една опашка, избирате общ профил, следите точното спестяване в байтове и изтегляте един ZIP без качване в облак."
+      ],
+      "sections": [
+        {
+          "heading": "Избор на профил: Без загуба, Препоръчан или Максимален",
+          "paragraphs": [
+            "Една папка често смесва текстови договори с тежки каталози, затова подходящият режим пази едновременно яснотата и размера."
+          ],
+          "bullets": [
+            "Без загуба: запазва пиксели и векторни форми, като премахва излишните PDF обекти.",
+            "Препоръчан: балансира големите снимки и поддържа текста остър за ежедневна архивация.",
+            "Максимален: намалява по-силно растерните изображения за строги имейл лимити.",
+            "Smart Size Guard: запазва оригинала, ако компресията направи файла по-голям."
+          ],
+          "subsections": [
+            {
+              "heading": "Защо процентът на намаление е различен за всеки файл",
+              "paragraphs": [
+                "Брошура от 12 MB с необработени снимки се свива осезаемо, докато текстова фактура от 45 KB от Word вече е компактна."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: Компресирайте много PDF в един ZIP",
+          "paragraphs": [
+            "Оптимизирайте цяла папка директно в локалната памет на браузъра:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Пакетно компресиране на PDF](/batch-compress-pdf) и изберете два или повече файла.",
+            "Стъпка 2: Изберете Без загуба, Препоръчан или Максимален според нуждата от качество.",
+            "Стъпка 3: Стартирайте последователната обработка, щадяща паметта на компютър и телефон.",
+            "Стъпка 4: Проверете размерите преди и след и свалете ZIP без дублиращи се имена."
+          ]
+        },
+        {
+          "heading": "Съвети за памет, проверка на качеството и защитени файлове",
+          "paragraphs": [
+            "Счетоводните отдели и проектните екипи често оптимизират десетки фактури в края на всяко тримесечие преди архивиране в общо хранилище или изпращане по електронна поща. На по-стари смартфони е най-добре да разделите тридесет тежки файла над 20 MB на малки групи от осем до дванадесет документа и да затворите излишните раздели, за да осигурите достатъчно работна памет. След разархивирането на ZIP увеличете на 150 процента най-малкия текстов документ и най-наситената със снимки брошура, за да проверите четливостта на сумите, кодовете, таблиците и бележките, преди да изтриете резервните копия. Ако конкретен файл изисква точен лимит в килобайтове, настройте го отделно чрез [Компресирай PDF](/compress-pdf). Заключените документи отворете предварително с парола в [Отключи PDF](/unlock-pdf), а след това при нужда ги съберете с [Обедини PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Какво става, ако един PDF вече е силно компресиран?",
+          "answer": "Smart Size Guard сравнява байтовете и връща оригинала, ако новият файл би станал по-голям."
+        },
+        {
+          "question": "Презаписват ли се два файла с еднакво име в ZIP?",
+          "answer": "Не. Инструментът автоматично създава уникални имена вътре в архива."
+        },
+        {
+          "question": "Качват ли се работните ми папки на сървър?",
+          "answer": "Не. Цялата обработка и генерирането на ZIP се извършват локално в браузъра."
+        }
+      ],
+      "conclusion": [
+        "Локалното пакетно компресиране спестява време и пази поверителната информация. Отворете [Пакетно компресиране на PDF](/batch-compress-pdf) за следващата си папка."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "el",
+      "slug": "maziki-sympiesi-pdf-se-ena-zip",
+      "title": "Μαζική συμπίεση PDF: Βελτιστοποιήστε πολλά αρχεία σε ένα ZIP",
+      "shortTitle": "Μαζική συμπίεση PDF",
+      "category": "Οδηγοί βελτιστοποίησης",
+      "tags": [
+        "Μαζική συμπίεση PDF",
+        "Πολλά PDF",
+        "Λήψη ZIP",
+        "Γραφείο"
+      ],
+      "seoTitle": "Μαζική συμπίεση PDF δωρεάν — Ένα αρχείο ZIP",
+      "seoDescription": "Βάλτε πολλά PDF σε ουρά, επιλέξτε Χωρίς απώλεια, Προτεινόμενη ή Μέγιστη συμπίεση, ελέγξτε την εξοικονόμηση και κατεβάστε ένα τοπικό ZIP.",
+      "keywords": [
+        "μαζική συμπίεση pdf",
+        "συμπίεση πολλών pdf δωρεάν",
+        "μείωση μεγέθους pdf σε zip",
+        "βελτιστοποίηση φακέλου pdf"
+      ],
+      "featuredImageAlt": "Μαζική συμπίεση πολλών εγγράφων PDF στη μνήμη του προγράμματος περιήγησης με εξαγωγή ZIP",
+      "visualGuideAlt": "Οπτικός οδηγός μαζικής συμπίεσης PDF με προφίλ Χωρίς απώλεια, Προτεινόμενη και Μέγιστη",
+      "visualGuideCaption": "Επεξεργαστείτε πολλά PDF τοπικά με Smart Size Guard ανά αρχείο και σώστε τα σε ένα καθαρό ZIP.",
+      "excerpt": "Η μείωση είκοσι τιμολογίων ένα προς ένα κοστίζει χρόνο. Βελτιστοποιήστε τα όλα μαζί τοπικά σε ένα ZIP.",
+      "intro": [
+        "Η συμπίεση ενός PDF πριν από την αποστολή διαρκεί δευτερόλεπτα, αλλά η επανάληψη για είκοσι πέντε σαρωμένες αποδείξεις ή φυλλάδια γίνεται γρήγορα χρονοβόρα διαδικασία.",
+        "Με τη [Μαζική συμπίεση PDF](/batch-compress-pdf) προσθέτετε πολλά αρχεία μαζί, επιλέγετε ενιαίο προφίλ, βλέπετε την ακριβή εξοικονόμηση σε byte και κατεβάζετε ένα ZIP χωρίς μεταφόρτωση σε cloud."
+      ],
+      "sections": [
+        {
+          "heading": "Επιλογή προφίλ: Χωρίς απώλεια, Προτεινόμενη ή Μέγιστη",
+          "paragraphs": [
+            "Όταν ένας φάκελος συνδυάζει συμβόλαια κειμένου με φυλλάδια γεμάτα εικόνες, η σωστή επιλογή προστατεύει την ευκρίνεια."
+          ],
+          "bullets": [
+            "Χωρίς απώλεια: διατηρεί pixel και διανύσματα αφαιρώντας περιττά αντικείμενα PDF.",
+            "Προτεινόμενη: εξισορροπεί μεγάλες φωτογραφίες κρατώντας το κείμενο καθαρό για καθημερινή χρήση.",
+            "Μέγιστη: μειώνει πιο έντονα τις εικόνες για αυστηρά όρια email ή κινητών αποστολών.",
+            "Smart Size Guard: κρατά το πρωτότυπο αν η συμπίεση έκανε το αρχείο μεγαλύτερο."
+          ],
+          "subsections": [
+            {
+              "heading": "Γιατί διαφέρει η εξοικονόμηση μέσα στην ίδια παρτίδα",
+              "paragraphs": [
+                "Ένας κατάλογος 12 MB με πολλές φωτογραφίες μειώνεται αισθητά, ενώ ένα τιμολόγιο κειμένου 45 KB από το Word είναι ήδη συμπαγές."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα για συμπίεση πολλών PDF σε ένα ZIP",
+          "paragraphs": [
+            "Βελτιστοποιήστε ολόκληρο τον φάκελο απευθείας στη μνήμη του προγράμματος περιήγησης:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε τη [Μαζική συμπίεση PDF](/batch-compress-pdf) και επιλέξτε δύο ή περισσότερα PDF.",
+            "Βήμα 2: Ορίστε Χωρίς απώλεια, Προτεινόμενη ή Μέγιστη ανάλογα με την προτεραιότητά σας.",
+            "Βήμα 3: Ξεκινήστε τη σειριακή επεξεργασία για ομαλή χρήση μνήμης σε υπολογιστή και κινητό.",
+            "Βήμα 4: Ελέγξτε τα μεγέθη πριν και μετά και κατεβάστε το ZIP χωρίς συγκρούσεις ονομάτων."
+          ]
+        },
+        {
+          "heading": "Συμβουλές μνήμης, έλεγχος ποιότητας και προστατευμένα αρχεία",
+          "paragraphs": [
+            "Τα λογιστήρια και οι ομάδες έργων συχνά προετοιμάζουν δεκάδες τιμολόγια κάθε τρίμηνο πριν τα αποθηκεύσουν σε κοινόχρηστους φακέλους ή τα στείλουν με email. Σε παλαιότερα κινητά τηλέφωνα προτιμήστε να χωρίζετε τριάντα βαριά αρχεία άνω των 20 MB σε ομάδες οκτώ έως δώδεκα εγγράφων και να κλείνετε περιττές καρτέλες. Μετά την αποσυμπίεση του ZIP, κάντε ζουμ 150 τοις εκατό στο μικρότερο έγγραφο κειμένου και στο πιο πλούσιο σε φωτογραφίες φυλλάδιο, ελέγχοντας αριθμούς, κωδικούς και υποσημειώσεις πριν διαγράψετε τα αντίγραφα ασφαλείας. Αν ένα αρχείο απαιτεί ακριβές όριο kilobyte, προσαρμόστε το στο [Συμπίεση PDF](/compress-pdf). Τα κρυπτογραφημένα έγγραφα ανοίγουν πρώτα με τον έγκυρο κωδικό σας στο [Ξεκλείδωμα PDF](/unlock-pdf) και μετά μπορούν να ενωθούν με [Συγχώνευση PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Τι γίνεται αν ένα PDF είναι ήδη πολύ συμπιεσμένο;",
+          "answer": "Το Smart Size Guard συγκρίνει τα byte και διατηρεί το πρωτότυπο όταν το νέο αρχείο θα ήταν μεγαλύτερο."
+        },
+        {
+          "question": "Θα αντικατασταθούν δύο αρχεία με το ίδιο όνομα στο ZIP;",
+          "answer": "Όχι. Τα διπλότυπα ονόματα διαχωρίζονται αυτόματα ώστε να μη χαθεί κανένα έγγραφο."
+        },
+        {
+          "question": "Ανεβαίνουν οι φάκελοί μου σε εξωτερικό διακομιστή;",
+          "answer": "Όχι. Όλη η βελτιστοποίηση και η δημιουργία ZIP εκτελούνται τοπικά στον browser."
+        }
+      ],
+      "conclusion": [
+        "Η τοπική μαζική συμπίεση εξοικονομεί χρόνο και προστατεύει τα ευαίσθητα αρχεία σας. Δοκιμάστε τη [Μαζική συμπίεση PDF](/batch-compress-pdf) στον επόμενο φάκελό σας."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "uk",
+      "slug": "paketne-stysnennya-pdf-u-zip",
+      "title": "Пакетне стиснення PDF: Оптимізуйте багато файлів одразу в один ZIP",
+      "shortTitle": "Пакетне стиснення PDF",
+      "category": "Посібники з оптимізації",
+      "tags": [
+        "Пакетне стиснення PDF",
+        "Стиснути багато PDF",
+        "Завантажити ZIP",
+        "Офіс"
+      ],
+      "seoTitle": "Пакетне стиснення PDF безкоштовно — Один архів ZIP",
+      "seoDescription": "Додайте кілька PDF у чергу, оберіть Без втрат, Рекомендований або Максимальний режим, перевірте економію та завантажте один локальний ZIP.",
+      "keywords": [
+        "пакетне стиснення pdf",
+        "стиснути кілька pdf безкоштовно",
+        "масове стиснення pdf у zip",
+        "зменшити папку pdf"
+      ],
+      "featuredImageAlt": "Пакетне стиснення багатьох PDF-документів у пам’яті браузера з експортом в один ZIP",
+      "visualGuideAlt": "Наочна схема пакетного стиснення PDF із профілями Без втрат, Рекомендований і Максимальний",
+      "visualGuideCaption": "Оптимізуйте багато PDF локально зі Smart Size Guard і зберігайте все в одному охайному ZIP.",
+      "excerpt": "Стискати двадцять рахунків або сканів по черзі занадто довго. Оптимізуйте всю папку локально в один ZIP.",
+      "intro": [
+        "Стиснення одного файлу перед відправленням займає лічені секунди, але поштучна обробка двадцяти п’яти сканованих квитанцій чи брошур швидко втомлює.",
+        "Завдяки [Пакетному стисненню PDF](/batch-compress-pdf) ви додаєте кілька документів у чергу, обираєте спільний профіль, бачите точну економію в байтах і завантажуєте один ZIP без вивантаження файлів у хмару."
+      ],
+      "sections": [
+        {
+          "heading": "Вибір профілю: Без втрат, Рекомендований або Максимальний",
+          "paragraphs": [
+            "В одній папці часто поєднуються текстові договори та важкі каталоги, тож правильний режим зберігає чіткість і зменшує вагу."
+          ],
+          "bullets": [
+            "Без втрат: зберігає пікселі й вектори та прибирає зайві об’єкти PDF.",
+            "Рекомендований: розумно зменшує великі фото, зберігаючи гостроту тексту.",
+            "Максимальний: сильніше зменшує растрову графіку для жорстких лімітів пошти.",
+            "Smart Size Guard: залишає оригінал, якщо стиснення збільшило б розмір файлу."
+          ],
+          "subsections": [
+            {
+              "heading": "Чому економія в одній черзі буває різною",
+              "paragraphs": [
+                "Брошура на 12 МБ із великими фотографіями відчутно схудне, тоді як текстовий рахунок на 45 КБ з Word уже добре стиснутий."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокове стиснення багатьох PDF в один ZIP",
+          "paragraphs": [
+            "Оптимізуйте всю папку безпосередньо в локальній пам’яті браузера:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Пакетне стиснення PDF](/batch-compress-pdf) і оберіть два або більше PDF.",
+            "Крок 2: Оберіть Без втрат, Рекомендований або Максимальний режим.",
+            "Крок 3: Запустіть послідовну обробку, яка ощадливо використовує оперативну пам’ять.",
+            "Крок 4: Перевірте розмір до і після та завантажте ZIP без конфліктів назв."
+          ]
+        },
+        {
+          "heading": "Поради щодо пам’яті, перевірки якості та зашифрованих файлів",
+          "paragraphs": [
+            "Бухгалтерські відділи та проєктні команди наприкінці кожного кварталу готують десятки рахунків для архіву чи спільної поштової розсилки. На старіших смартфонах варто розділяти тридцять важких документів понад 20 МБ на менші партії по вісім–дванадцять файлів та закривати зайві вкладки браузера, аби уникнути нестачі оперативної пам’яті. Після розпакування ZIP збільште на 150 відсотків найменший текстовий файл і найнасиченішу фотографіями брошуру, перевірте чіткість цифр, кодів, таблиць і виносок перед видаленням резервних копій. Якщо одному файлу потрібен суворий ліміт у кілобайтах, налаштуйте його окремо у [Стиснути PDF](/compress-pdf). Захищені файли спочатку відкрийте авторизованим паролем через [Розблокувати PDF](/unlock-pdf), а за потреби потім з’єднайте в [Об’єднати PDF](/merge-pdf).",
+            "Зберігайте незмінені оригінали в окремій резервній папці, доки одержувачі не підтвердять коректне відкриття кожного документа. Так ви завжди зможете повторно стиснути окремий каталог із вищою якістю без ризику втратити чіткість таблиць, підписів чи дрібних реквізитів у звітності."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Що станеться, якщо один PDF уже максимально стиснуто?",
+          "answer": "Smart Size Guard порівнює байти й повертає оригінал, якщо стиснутий файл виявився більшим."
+        },
+        {
+          "question": "Чи перезапишуться файли з однаковим ім’ям у ZIP?",
+          "answer": "Ні. Назви автоматично отримують унікальні індекси всередині архіву."
+        },
+        {
+          "question": "Чи завантажуються робочі папки на сервер?",
+          "answer": "Ні. Уся оптимізація та пакування ZIP відбуваються локально в браузері."
+        }
+      ],
+      "conclusion": [
+        "Локальне пакетне стиснення економить час і захищає конфіденційні документи. Відкрийте [Пакетне стиснення PDF](/batch-compress-pdf) для наступної папки."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "ms",
+      "slug": "mampat-banyak-pdf-serentak-zip",
+      "title": "Mampat Banyak PDF Serentak: Optimumkan Folder Menjadi Satu ZIP",
+      "shortTitle": "Mampatan PDF Berkelompok",
+      "category": "Panduan Pengoptimuman",
+      "tags": [
+        "Mampat banyak PDF",
+        "Mampatan berkelompok",
+        "Muat turun ZIP",
+        "Pejabat"
+      ],
+      "seoTitle": "Mampat Banyak PDF Percuma — Optimum Serentak ke ZIP",
+      "seoDescription": "Bariskan banyak PDF serentak, pilih mod Lossless, Recommended atau Maximum, semak penjimatan setiap fail dan muat turun satu ZIP tempatan.",
+      "keywords": [
+        "mampat banyak pdf serentak",
+        "mampatan pdf berkelompok percuma",
+        "kecilkan saiz beberapa pdf zip",
+        "optimum folder pdf"
+      ],
+      "featuredImageAlt": "Mampatan berkelompok beberapa dokumen PDF dalam memori pelayar dieksport ke satu ZIP",
+      "visualGuideAlt": "Panduan visual mampatan PDF berkelompok membandingkan profil Lossless, Recommended dan Maximum",
+      "visualGuideCaption": "Optimumkan banyak PDF secara tempatan dengan Smart Size Guard dalam satu ZIP tersusun.",
+      "excerpt": "Mengecilkan dua puluh invois atau imbasan satu demi satu memakan masa. Optimumkan semuanya serentak ke dalam satu ZIP.",
+      "intro": [
+        "Memampatkan satu PDF sebelum dihantar hanya mengambil beberapa saat, tetapi mengulangi langkah yang sama untuk dua puluh lima resit atau brosur cepat melambatkan kerja.",
+        "Dengan [Mampatan PDF Berkelompok](/batch-compress-pdf), anda boleh memasukkan banyak fail dalam satu giliran, memilih profil seragam, menyemak penjimatan bait sebenar dan memuat turun satu ZIP tanpa memuat naik folder ke pelayan."
+      ],
+      "sections": [
+        {
+          "heading": "Memilih Profil: Lossless, Recommended atau Maximum",
+          "paragraphs": [
+            "Satu folder sering mencampurkan kontrak teks dan brosur bergambar, jadi pilihan profil mengekalkan keseimbangan kejelasan dan saiz."
+          ],
+          "bullets": [
+            "Lossless: mengekalkan piksel asal serta vektor sambil membuang objek PDF berlebihan.",
+            "Recommended: menyeimbangkan gambar besar sambil mengekalkan teks tajam untuk arkib harian.",
+            "Maximum: mengurangkan resolusi imej dengan lebih kuat bagi had e-mel ketat.",
+            "Smart Size Guard: mengekalkan fail asal jika mampatan menyebabkan saiz bertambah."
+          ],
+          "subsections": [
+            {
+              "heading": "Mengapa Peratusan Penjimatan Setiap Fail Berbeza",
+              "paragraphs": [
+                "Brosur 12 MB yang dipenuhi gambar kamera mengecil dengan ketara, manakala invois teks 45 KB dari Word sudah pun ringkas."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Memampatkan Banyak PDF ke Satu ZIP",
+          "paragraphs": [
+            "Optimumkan seluruh koleksi fail terus dalam memori pelayar tempatan:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Mampatan PDF Berkelompok](/batch-compress-pdf) dan pilih dua atau lebih fail PDF.",
+            "Langkah 2: Pilih Lossless, Recommended atau Maximum mengikut keutamaan anda.",
+            "Langkah 3: Mulakan pemprosesan berjujukan agar memori komputer atau telefon kekal stabil.",
+            "Langkah 4: Semak saiz sebelum dan selepas kemudian muat turun ZIP tanpa pertindihan nama."
+          ]
+        },
+        {
+          "heading": "Tip Memori Peranti, Semakan Kualiti dan Dokumen Berkunci",
+          "paragraphs": [
+            "Pasukan kewangan dan pentadbiran biasanya perlu mengecilkan puluhan invois vendor pada setiap hujung suku tahun sebelum disimpan di storan kongsi atau dihantar melalui e-mel. Pada telefon pintar lama yang memproses tiga puluh fail berat melebihi 20 MB, bahagikan tugas kepada kelompok lapan hingga dua belas fail dan tutup tab pelayar yang tidak digunakan supaya memori kekal lancar. Selepas mengekstrak fail ZIP, zum kepada 150 peratus pada fail teks paling kecil serta brosur paling sarat foto bagi memastikan angka, kod rujukan, jadual dan nota kaki kekal jelas sebelum memadam salinan asal. Jika satu fail memerlukan had kilobait tepat, laraskannya secara berasingan dalam [Mampat PDF](/compress-pdf). Fail tersulit perlu dibuka dahulu menggunakan kata laluan sah dalam [Nyahkunci PDF](/unlock-pdf), dan boleh digabungkan kemudian melalui [Gabung PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bagaimana jika satu PDF sudah cukup padat?",
+          "answer": "Smart Size Guard membandingkan bait tepat dan menyimpan fail asal jika hasil mampatan menjadi lebih besar."
+        },
+        {
+          "question": "Adakah dua fail bernama sama akan ditulis ganti dalam ZIP?",
+          "answer": "Tidak. Nama pendua dibezakan secara automatik supaya tiada dokumen hilang."
+        },
+        {
+          "question": "Adakah folder pejabat saya dimuat naik ke pelayan?",
+          "answer": "Tidak. Semua pemampatan dan pembungkusan ZIP berlaku secara tempatan dalam pelayar anda."
+        }
+      ],
+      "conclusion": [
+        "Mampatan berkelompok tempatan menjimatkan masa pengarkiban dan melindungi privasi dokumen. Buka [Mampatan PDF Berkelompok](/batch-compress-pdf) untuk folder seterusnya."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "cs",
+      "slug": "hromadna-komprese-pdf-do-zip",
+      "title": "Hromadná komprese PDF: Optimalizujte více souborů najednou do ZIP",
+      "shortTitle": "Hromadná komprese PDF",
+      "category": "Průvodce optimalizací",
+      "tags": [
+        "Hromadná komprese PDF",
+        "Komprimovat více PDF",
+        "Stáhnout ZIP",
+        "Kancelář"
+      ],
+      "seoTitle": "Hromadná komprese PDF zdarma — Jeden archiv ZIP",
+      "seoDescription": "Přidejte více PDF do fronty, vyberte Bezztrátový, Doporučený nebo Maximální profil, ověřte úsporu a stáhněte jeden lokální archiv ZIP.",
+      "keywords": [
+        "hromadná komprese pdf",
+        "komprimovat více pdf zdarma",
+        "zmenšit složku pdf do zip",
+        "dávková komprese pdf"
+      ],
+      "featuredImageAlt": "Hromadná komprese více PDF dokumentů v paměti prohlížeče s uložením do jednoho archivu ZIP",
+      "visualGuideAlt": "Vizuální průvodce hromadnou kompresí PDF s profily Bezztrátový, Doporučený a Maximální",
+      "visualGuideCaption": "Optimalizujte více PDF lokálně se Smart Size Guard pro každý soubor do jednoho čistého ZIP.",
+      "excerpt": "Zmenšovat dvacet faktur nebo skenů jednu po druhé zabírá moc času. Zoptimalizujte celou složku najednou do jednoho ZIP.",
+      "intro": [
+        "Zmenšení jediného PDF před odesláním trvá sekundy, ale opakovat stejný postup u pětadvaceti naskenovaných účtenek, životopisů či brožur rychle zdržuje práci.",
+        "S nástrojem [Hromadná komprese PDF](/batch-compress-pdf) zařadíte více dokumentů do jedné fronty, zvolíte jednotný profil, uvidíte přesnou úsporu v bajtech a stáhnete jeden ZIP bez odesílání složek do cloudu."
+      ],
+      "sections": [
+        {
+          "heading": "Výběr profilu: Bezztrátový, Doporučený nebo Maximální",
+          "paragraphs": [
+            "V jedné složce se často mísí textové smlouvy s těžkými katalogy plnými fotografií, takže správná volba chrání čitelnost i velikost."
+          ],
+          "bullets": [
+            "Bezztrátový: zachová původní pixely a vektory a odstraní jen zbytečné objekty PDF.",
+            "Doporučený: rozumně zmenší velké fotografie při ostrém textu pro běžnou kancelář.",
+            "Maximální: výrazněji sníží rozlišení rastrových obrázků pro přísné limity e-mailu.",
+            "Smart Size Guard: ponechá originál, pokud by komprese soubor zvětšila."
+          ],
+          "subsections": [
+            {
+              "heading": "Proč se úspora u souborů v jedné dávce liší",
+              "paragraphs": [
+                "Katalog o velikosti 12 MB s raw fotografiemi výrazně zhubne, zatímco textová faktura 45 KB z Wordu je už dobře zabalená."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Postup krok za krokem: Více PDF do jednoho ZIP",
+          "paragraphs": [
+            "Zoptimalizujte celou složku přímo v místní paměti vašeho prohlížeče:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Hromadná komprese PDF](/batch-compress-pdf) a vyberte alespoň dva soubory PDF.",
+            "Krok 2: Vyberte Bezztrátový, Doporučený nebo Maximální profil podle svých požadavků.",
+            "Krok 3: Spusťte postupné zpracování, které šetří operační paměť notebooku i mobilu.",
+            "Krok 4: Porovnejte velikosti před a po a stáhněte archiv ZIP bez konfliktů názvů."
+          ]
+        },
+        {
+          "heading": "Tipy pro paměť zařízení, kontrolu kvality a zamčené soubory",
+          "paragraphs": [
+            "Účetní a administrativní týmy na konci každého čtvrtletí běžně zmenšují desítky dodavatelských faktur před uložením na sdílené úložiště nebo rozesláním e-mailem. Na starších telefonech je lepší rozdělit třicet velkých souborů nad 20 MB na menší skupiny po osmi až dvanácti kusech a zavřít nepotřebné panely prohlížeče, aby zůstala dostatečná rezerva paměti RAM. Po rozbalení archivu ZIP si zvětšete na 150 procent nejmenší textový dokument i nejtěžší brožuru s obrázky a ověřte čitelnost čísel, kódů, tabulek a poznámek, než odstraníte zálohy originálů. Potřebuje-li jeden soubor přesný limit v kilobajtech, dolaďte jej v [Komprimovat PDF](/compress-pdf). Zašifrované dokumenty nejdříve otevřete svým heslem v [Odemknout PDF](/unlock-pdf) a poté je můžete spojit přes [Sloučit PDF](/merge-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Co když je jedno PDF už maximálně zkomprimováno?",
+          "answer": "Smart Size Guard porovná přesné bajty a ponechá originál, pokud by nová kopie vyšla větší."
+        },
+        {
+          "question": "Přepíší se dva soubory se stejným názvem v ZIP?",
+          "answer": "Ne. Nástroj automaticky přidělí jedinečné názvy, takže se žádný dokument neztratí."
+        },
+        {
+          "question": "Odesílají se mé pracovní složky na server?",
+          "answer": "Ne. Celá optimalizace i vytvoření ZIP probíhají lokálně v prohlížeči."
+        }
+      ],
+      "conclusion": [
+        "Lokální hromadná komprese šetří čas při archivaci i ochraně soukromých dat. Otevřete [Hromadná komprese PDF](/batch-compress-pdf) pro další složku."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-31",
+      "sourceSlug": "batch-compress-pdf-multiple-files-guide",
+      "locale": "ur",
+      "slug": "ek-saath-kai-pdf-compress-zip-urdu",
+      "title": "ایک ساتھ کئی PDF کمپریس کریں: پورا فولڈر ایک ZIP فائل میں محفوظ کریں",
+      "shortTitle": "بیچ PDF کمپریشن گائیڈ",
+      "category": "بہتری گائیڈز",
+      "tags": [
+        "بیچ PDF کمپریشن",
+        "کئی PDF چھوٹے کریں",
+        "ZIP ڈاؤن لوڈ",
+        "آفس ورک"
+      ],
+      "seoTitle": "کئی PDF مفت کمپریس کریں — ایک ساتھ ZIP ڈاؤن لوڈ",
+      "seoDescription": "متعدد PDF فائلیں ایک قطار میں شامل کریں، Lossless، Recommended یا Maximum پروفائل چنیں، اصل بچت دیکھیں اور ایک لوکل ZIP ڈاؤن لوڈ کریں۔",
+      "keywords": [
+        "ek saath kai pdf compress kaise karen",
+        "batch pdf compression urdu",
+        "pdf zip download free",
+        "kai pdf size kam karne ka tarika"
+      ],
+      "featuredImageAlt": "براؤزر میموری میں کئی PDF فائلوں کی بیچ کمپریشن اور ایک ZIP آرکائیو ایکسپورٹ",
+      "visualGuideAlt": "Lossless، Recommended اور Maximum پروفائل دکھانے والی بیچ PDF کمپریشن گائیڈ",
+      "visualGuideCaption": "Smart Size Guard کے ساتھ ہر فائل کا سائز جانچ کر لوکل براؤزر سے ایک صاف ZIP حاصل کریں۔",
+      "excerpt": "بیس بل یا اسکین شدہ کاغذات ایک ایک کر کے چھوٹے کرنا وقت ضائع کرتا ہے۔ سب کو ایک ساتھ کمپریس کر کے ایک ZIP حاصل کریں۔",
+      "intro": [
+        "ایک PDF کا سائز کم کرنا چند سیکنڈ کا کام ہے لیکن پچیس بل، سی وی یا بروشر باری باری اپ لوڈ کر کے چھوٹے کرنا بہت تھکا دیتا ہے۔ (Kai PDF ek saath compress karne ka asaan tarika.)",
+        "[بیچ PDF کمپریشن](/batch-compress-pdf) میں آپ کئی فائلیں اکٹھی لگاتے ہیں، ایک پروفائل چنتے ہیں، ہر فائل کی بچت بائٹس میں دیکھتے ہیں اور ایک صاف ZIP لوکل میموری میں ڈاؤن لوڈ کرتے ہیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "درست پروفائل چنیں: Lossless، Recommended یا Maximum",
+          "paragraphs": [
+            "ایک ہی فولڈر میں ٹیکسٹ معاہدے اور بھاری تصاویر والے بروشر ساتھ ہوتے ہیں، اس لیے درست موڈ پڑھنے کی صفائی بچاتا ہے۔"
+          ],
+          "bullets": [
+            "Lossless: اصل پکسلز اور ویکٹر متن محفوظ رکھ کر صرف اضافی آبجیکٹ ہٹاتا ہے۔",
+            "Recommended: بڑی تصاویر متوازن طریقے سے کم کر کے ٹیکسٹ صاف رکھتا ہے۔",
+            "Maximum: سخت ای میل حد یا موبائل شیئرنگ کے لیے زیادہ کمپریشن کرتا ہے۔",
+            "Smart Size Guard: اگر کمپریس ہونے سے فائل بڑی ہو جائے تو اصل فائل محفوظ رکھتا ہے۔"
+          ],
+          "subsections": [
+            {
+              "heading": "ایک ہی بیچ میں بچت کا فیصد الگ کیوں ہوتا ہے؟",
+              "paragraphs": [
+                "تصاویر سے بھرا 12 MB بروشر کافی ہلکا ہو جاتا ہے جبکہ Word سے بنی 45 KB ٹیکسٹ فائل پہلے سے ہی کمپریس ہوتی ہے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "کئی PDF ایک ZIP میں کمپریس کرنے کے مراحل",
+          "paragraphs": [
+            "اپنا پورا فولڈر براہِ راست براؤزر کی لوکل ریم میں بہتر بنائیں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [بیچ PDF کمپریشن](/batch-compress-pdf) کھولیں اور دو یا زیادہ PDF فائلیں منتخب کریں۔",
+            "مرحلہ 2: معیار یا کم سائز کی ضرورت کے مطابق Lossless، Recommended یا Maximum چنیں۔",
+            "مرحلہ 3: ترتیب وار پروسیسنگ شروع کریں تاکہ لیپ ٹاپ یا موبائل کی ریم محفوظ رہے۔",
+            "مرحلہ 4: ہر فائل کا پرانا اور نیا سائز دیکھ کر بغیر نام ٹکرائے ZIP ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "میموری بچانے، کوالٹی چیک اور لاک فائلوں کے عملی مشورے",
+          "paragraphs": [
+            "اکاؤنٹس ٹیمیں ہر سہ ماہی درجنوں بل اکٹھے کمپریس کرتی ہیں۔ پرانے موبائل پر آٹھ سے بارہ فائلوں کے بیچ چلائیں اور ZIP کھول کر نمبرز اور فٹ نوٹس 150 فیصد زوم کر کے چیک کریں۔ خاص KB حد کے لیے [Compress PDF](/compress-pdf)، لاک فائلوں کے لیے [Unlock PDF](/unlock-pdf) اور جوڑنے کے لیے [Merge PDF](/merge-pdf) استعمال کریں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "اگر کوئی PDF پہلے ہی بہت چھوٹی ہو تو کیا ہوگا؟",
+          "answer": "Smart Size Guard بائٹس کا موازنہ کرتا ہے اور سائز بڑھنے کی صورت میں اصل فائل برقرار رکھتا ہے۔"
+        },
+        {
+          "question": "کیا ZIP میں ایک جیسے نام کی دو فائلیں ضائع ہو جاتی ہیں؟",
+          "answer": "نہیں، ٹول خودکار طور پر الگ نام دے کر ہر دستاویز محفوظ رکھتا ہے۔"
+        },
+        {
+          "question": "کیا میرا دفتری فولڈر کسی سرور پر اپ لوڈ ہوتا ہے؟",
+          "answer": "نہیں، تمام کمپریشن اور ZIP بنانا مکمل طور پر لوکل براؤزر میں ہوتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "لوکل بیچ کمپریشن وقت بچاتی ہے اور خفیہ دستاویزات کو مکمل محفوظ رکھتی ہے۔ اگلے فولڈر کے لیے [بیچ PDF کمپریشن](/batch-compress-pdf) کھولیں۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}

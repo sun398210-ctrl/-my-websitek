@@ -188,7 +188,7 @@ describe("Duplicate Route Cleanup & Clean XML Sitemap", () => {
     const uniqueUrls = new Set(urls);
 
     expect(uniqueUrls.size).toBe(urls.length);
-    expect(urls).toHaveLength(735);
+    expect(urls).toHaveLength(1255);
     expect(urls.some((u) => /\/(privacy|terms|en\/blog)$/.test(u))).toBe(false);
     expect(urls.some((u) => /\/[a-z]{2}\/blog$/.test(u))).toBe(false);
   });

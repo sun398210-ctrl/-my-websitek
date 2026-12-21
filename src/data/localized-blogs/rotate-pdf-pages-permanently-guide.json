@@ -1,0 +1,2250 @@
+{
+  "sourceId": "art-28",
+  "sourceSlug": "rotate-pdf-pages-permanently-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "es",
+      "slug": "rotar-paginas-pdf-permanentemente-gratis",
+      "title": "Rotar páginas PDF permanentemente: Corrige escaneos girados",
+      "shortTitle": "Rotar páginas PDF",
+      "category": "Guías de organización",
+      "tags": [
+        "Rotar PDF",
+        "Girar páginas",
+        "90 grados",
+        "Escaneos PDF"
+      ],
+      "seoTitle": "Rotar PDF permanentemente gratis — 90°, 180° y 270°",
+      "seoDescription": "Gira todas o solo páginas concretas de un PDF 90°, 180° o 270° de forma permanente con miniaturas en vivo dentro de tu navegador sin perder nitidez.",
+      "keywords": [
+        "rotar PDF permanentemente",
+        "corregir PDF al revés",
+        "girar una sola página PDF",
+        "rotar PDF 90 grados"
+      ],
+      "featuredImageAlt": "Rotación permanente de páginas PDF escaneadas de lado o boca abajo en 90, 180 o 270 grados",
+      "visualGuideAlt": "Guía visual Rotar PDF comparando giro temporal del visor y rotación permanente",
+      "visualGuideCaption": "Actualiza los metadatos /Rotate de forma permanente para que el PDF se abra derecho en cualquier visor.",
+      "excerpt": "El botón girar del lector solo cambia tu vista temporal. Aprende a rotar páginas PDF permanentemente sin perder calidad.",
+      "intro": [
+        "Cualquiera que escanee documentos a doble cara o fotografíe recibos con el móvil se ha encontrado con páginas de lado o boca abajo. Al usar el giro temporal del lector, el destinatario vuelve a abrir el archivo torcido.",
+        "Con [Rotar PDF](/rotate-pdf) de PDF-Converter7 escribes el ángulo permanente (/Rotate) directamente en la memoria del navegador sin recodificar ni perder nitidez."
+      ],
+      "sections": [
+        {
+          "heading": "Rotación temporal del visor frente a rotación permanente",
+          "paragraphs": [
+            "Los visores gratuitos solo cambian cómo se ve la pantalla sin alterar el archivo. La rotación permanente actualiza el diccionario de cada página manteniendo intactos los textos vectoriales, enlaces e imágenes escaneadas."
+          ],
+          "bullets": [
+            "Guarda ángulos permanentes de 90°, 180° o 270° en el propio archivo.",
+            "Permite girar páginas sueltas sin alterar las demás del paquete.",
+            "Cero recompresión ni subida de escaneos personales o DNI."
+          ],
+          "subsections": [
+            {
+              "heading": "Por qué conviene rotar antes de usar OCR",
+              "paragraphs": [
+                "El reconocimiento óptico espera líneas horizontales derechas. Enderezar las páginas primero mejora muchísimo la precisión de [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) y la impresión a doble cara."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: enderezar páginas PDF torcidas",
+          "paragraphs": [
+            "Abre [Rotar PDF](/rotate-pdf) en cualquier navegador moderno:"
+          ],
+          "bullets": [
+            "Paso 1: Arrastra tu archivo PDF al área de trabajo.",
+            "Paso 2: Elige girar todas las páginas o pulsa los controles de cada miniatura.",
+            "Paso 3: Rota 90° o 180° hasta que todas se lean derechas.",
+            "Paso 4: Descarga tu PDF guardado permanentemente sin marcas de agua."
+          ]
+        },
+        {
+          "heading": "Ejemplos reales y errores comunes",
+          "paragraphs": [
+            "Los informes técnicos suelen mezclar texto vertical con tablas horizontales: gira solo los anexos anchos para evitar torcer el resto del documento. Si el escaneo también llegó desordenado, usa [Reordenar páginas PDF](/reorder-pdf-pages) o la guía [Organizar, eliminar y numerar](/blog/organize-delete-number-pdf-pages-guide). Verifica siempre el resultado en una pestaña nueva y en tu móvil antes de enviarlo por correo.",
+            "Cuando imprimes un contrato o expediente a doble cara en la oficina, comprobar previamente la orientación de cada hoja evita desperdiciar papel y tinta en copias al revés. También ayuda guardar el documento corregido con un nombre claro antes de subirlo a portales académicos, bancarios o administrativos, asegurándote de que cada página se abra derecha para cualquier persona en Windows, Mac o móvil."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Las páginas seguirán derechas al enviar el PDF?",
+          "answer": "Sí. El valor permanente /Rotate queda guardado para Chrome, Edge, Adobe Reader, Mac y móvil."
+        },
+        {
+          "question": "¿Puedo girar solo una página en lugar de todo el PDF?",
+          "answer": "Sí. Cada miniatura tiene sus propios botones de giro independiente."
+        },
+        {
+          "question": "¿Rotar reduce la nitidez o aumenta el tamaño?",
+          "answer": "No. Cambiar metadatos de rotación es una operación sin pérdida."
+        }
+      ],
+      "conclusion": [
+        "Corrige escaneos torcidos en segundos de forma permanente y privada. Abre ahora [Rotar PDF](/rotate-pdf) en tu navegador."
+      ],
+      "readTime": "4 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "fr",
+      "slug": "pivoter-pages-pdf-definitivement-gratuit",
+      "title": "Pivoter des pages PDF définitivement : Corrigez les scans inversés",
+      "shortTitle": "Pivoter des pages PDF",
+      "category": "Guides d'organisation",
+      "tags": [
+        "Pivoter PDF",
+        "Tourner pages",
+        "90 degrés",
+        "Scans PDF"
+      ],
+      "seoTitle": "Pivoter PDF définitivement gratuit — 90°, 180° et 270°",
+      "seoDescription": "Faites pivoter toutes les pages ou certaines pages PDF de 90°, 180° ou 270° définitivement avec aperçus miniatures en direct dans votre navigateur.",
+      "keywords": [
+        "pivoter PDF définitivement",
+        "remettre PDF à l'endroit",
+        "tourner une seule page PDF",
+        "pivoter PDF 90 degrés"
+      ],
+      "featuredImageAlt": "Rotation permanente de pages PDF scannées de travers ou à l'envers de 90, 180 ou 270 degrés",
+      "visualGuideAlt": "Guide visuel Pivoter PDF comparant rotation temporaire et permanente",
+      "visualGuideCaption": "Enregistre la métadonnée /Rotate définitivement afin que le PDF s'ouvre droit partout.",
+      "excerpt": "La rotation du lecteur est temporaire. Apprenez à pivoter vos pages PDF définitivement sans perte de qualité.",
+      "intro": [
+        "Après un scan recto verso ou une photo mobile, certaines pages arrivent couchées ou à l'envers. Le bouton pivoter du lecteur n'enregistre rien et votre destinataire voit toujours le document de travers.",
+        "Avec [Pivoter PDF](/rotate-pdf) sur PDF-Converter7, vous gravez l'angle /Rotate définitif localement dans le navigateur sans réencodage ni perte de netteté."
+      ],
+      "sections": [
+        {
+          "heading": "Rotation temporaire du lecteur vs. rotation définitive",
+          "paragraphs": [
+            "Les lecteurs gratuits modifient uniquement votre affichage temporaire. La rotation définitive met à jour le dictionnaire de la page sans altérer textes vectoriels, liens ni images scannées."
+          ],
+          "bullets": [
+            "Applique 90°, 180° ou 270° de manière permanente dans le fichier.",
+            "Permet d'ajuster une seule page sans toucher au reste du dossier.",
+            "Aucune recompression ni envoi de scans d'identité."
+          ],
+          "subsections": [
+            {
+              "heading": "Pourquoi pivoter avant de lancer un OCR",
+              "paragraphs": [
+                "Les moteurs OCR attendent des lignes horizontales droites. Redresser les pages avant améliore fortement la précision de [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) et l'impression recto verso."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour redresser vos pages PDF",
+          "paragraphs": [
+            "Ouvrez [Pivoter PDF](/rotate-pdf) dans votre navigateur :"
+          ],
+          "bullets": [
+            "Étape 1 : Déposez votre PDF dans l'espace de travail.",
+            "Étape 2 : Pivotez tout le document ou cliquez sur une vignette précise.",
+            "Étape 3 : Tournez de 90° ou 180° jusqu'à une lecture droite.",
+            "Étape 4 : Téléchargez votre PDF permanent sans filigrane."
+          ]
+        },
+        {
+          "heading": "Exemples concrets et erreurs à éviter",
+          "paragraphs": [
+            "Les dossiers techniques mêlent souvent pages verticales et tableaux larges : ne tournez que les annexes couchées. Si l'ordre est inversé, passez ensuite par [Réorganiser les pages PDF](/reorder-pdf-pages) ou [Organiser et numéroter](/blog/organize-delete-number-pdf-pages-guide). Vérifiez le fichier dans un nouvel onglet et sur mobile avant tout envoi par e-mail.",
+            "Avant d'imprimer un dossier recto verso au bureau ou de déposer un justificatif sur un portail officiel, prenez quelques secondes pour vérifier que chaque page est bien droite dans les aperçus miniatures. Ce réflexe évite les impressions ratées et les rejets sur les formulaires en ligne. Enregistrez ensuite le fichier sous un nom clair comme `Dossier_Droit.pdf` : grâce au traitement 100 % local dans le navigateur, vos pièces d'identité, factures et contrats ne quittent jamais votre appareil et s'ouvrent proprement chez tous vos destinataires."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Les pages resteront-elles droites chez le destinataire ?",
+          "answer": "Oui. La métadonnée /Rotate est conservée dans Chrome, Edge, Adobe Reader, Mac et mobile."
+        },
+        {
+          "question": "Puis-je pivoter une seule page du PDF ?",
+          "answer": "Oui. Chaque vignette dispose de ses propres boutons de rotation."
+        },
+        {
+          "question": "La rotation réduit-elle la netteté ?",
+          "answer": "Non. Modifier l'angle de page est totalement sans perte."
+        }
+      ],
+      "conclusion": [
+        "Corrigez vos scans inclinés définitivement et en toute confidentialité. Ouvrez [Pivoter PDF](/rotate-pdf) maintenant."
+      ],
+      "readTime": "4 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "de",
+      "slug": "pdf-seiten-dauerhaft-drehen-kostenlos",
+      "title": "PDF-Seiten dauerhaft drehen: Verdrehte Scans richtig ausrichten",
+      "shortTitle": "PDF-Seiten drehen",
+      "category": "Organisationsanleitungen",
+      "tags": [
+        "PDF drehen",
+        "Seiten rotieren",
+        "90 Grad",
+        "Scans korrigieren"
+      ],
+      "seoTitle": "PDF dauerhaft drehen kostenlos — 90°, 180° & 270°",
+      "seoDescription": "Drehen Sie alle oder einzelne PDF-Seiten dauerhaft um 90°, 180° oder 270° mit Live-Vorschau im Browser – ganz ohne Qualitätsverlust oder Upload.",
+      "keywords": [
+        "PDF dauerhaft drehen",
+        "PDF auf dem Kopf korrigieren",
+        "einzelne PDF Seite drehen",
+        "PDF 90 Grad drehen"
+      ],
+      "featuredImageAlt": "Dauerhaftes Drehen seitlich oder verkehrt gescannter PDF-Seiten um 90, 180 oder 270 Grad",
+      "visualGuideAlt": "Visuelle Anleitung PDF drehen: temporäre Ansicht gegen dauerhaftes /Rotate",
+      "visualGuideCaption": "Speichert dauerhafte /Rotate-Metadaten, damit jede Seite in allen Viewern aufrecht öffnet.",
+      "excerpt": "Ansicht drehen im Reader speichert nichts. Richten Sie PDF-Seiten dauerhaft und verlustfrei im Browser auf.",
+      "intro": [
+        "Nach dem Scannen oder Abfotografieren liegen manche PDF-Seiten quer oder stehen auf dem Kopf. Der Drehknopf im PDF-Reader wirkt meist nur kurzzeitig für die eigene Ansicht.",
+        "Mit [PDF drehen](/rotate-pdf) auf PDF-Converter7 schreiben Sie den dauerhaften /Rotate-Winkel lokal im Browser ohne Neukompression in die Datei."
+      ],
+      "sections": [
+        {
+          "heading": "Temporäre Ansichtsdrehung vs. dauerhafte PDF-Drehung",
+          "paragraphs": [
+            "Normale Viewer ändern lediglich das aktuelle Fensterbild. Eine dauerhafte Drehung aktualisiert das Seitenwörterbuch und bewahrt Vektortext, Links und Scan-Schärfe vollständig."
+          ],
+          "bullets": [
+            "Speichert 90°, 180° oder 270° fest im PDF-Dokument.",
+            "Korrigiert einzelne Seiten ohne den Rest zu verdrehen.",
+            "Keine Neuberechnung und kein Upload privater Scans."
+          ],
+          "subsections": [
+            {
+              "heading": "Warum man vor OCR immer zuerst drehen sollte",
+              "paragraphs": [
+                "Texterkennung benötigt waagerechte Zeilen. Aufrechte Seiten steigern die Trefferquote in [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) deutlich und verhindern verdrehte Duplexdrucke."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: Schiefe PDF-Seiten aufrichten",
+          "paragraphs": [
+            "Öffnen Sie [PDF drehen](/rotate-pdf) im Browser:"
+          ],
+          "bullets": [
+            "Schritt 1: Ziehen Sie Ihre PDF-Datei in das Arbeitsfeld.",
+            "Schritt 2: Drehen Sie alle Seiten zusammen oder gezielt einzelne Miniaturen.",
+            "Schritt 3: Wählen Sie 90° oder 180° bis jede Vorschau aufrecht steht.",
+            "Schritt 4: Laden Sie Ihr dauerhaft gespeichertes PDF ohne Wasserzeichen herunter."
+          ]
+        },
+        {
+          "heading": "Praxisbeispiele und häufige Fehler vermeiden",
+          "paragraphs": [
+            "Technische Berichte mischen oft Hochformat-Text mit breiten Querformat-Tabellen: drehen Sie hier nur die betroffenen Anlagen statt blind alle Seiten. Bei vertauschter Reihenfolge hilft danach [PDF-Seiten neu ordnen](/reorder-pdf-pages) oder unser Leitfaden [Organisieren, löschen & nummerieren](/blog/organize-delete-number-pdf-pages-guide). Öffnen Sie die fertige Datei kurz in einem neuen Tab und auf dem Smartphone, bevor Sie sie per E-Mail weiterleiten.",
+            "Bevor Sie einen Vertrag, einen Bauplan oder gescannte Zeugnisse doppelseitig ausdrucken oder in ein Bewerbungsportal hochladen, lohnt sich ein zehnsekündiger Kontrollblick auf alle Miniaturen. So vermeiden Sie Fehldrucke und lästige Rückfragen von Empfängern, die quer liegende Seiten kaum lesen können. Speichern Sie die dauerhaft korrigierte Kopie unter einem eindeutigen Namen wie `Antrag_Gerade.pdf` ab und halten Sie Ihre Originaldatei als Backup bereit. Da sämtliche Drehungen lokal im Arbeitsspeicher Ihres Browsers erfolgen, bleiben Ausweise, Arztberichte und Steuerbelege jederzeit privat auf Ihrem eigenen Gerät, ohne jemals auf fremden Cloud-Servern zu landen.",
+            "So öffnen Kunden, Ämter und Kollegen jedes gescannte Dokument ab sofort auf Anhieb richtig herum."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bleiben die Seiten nach dem Versenden aufrecht?",
+          "answer": "Ja. Der permanente /Rotate-Wert gilt in Chrome, Edge, Adobe Reader, Mac Preview und Mobilgeräten."
+        },
+        {
+          "question": "Kann ich nur eine einzelne Seite drehen?",
+          "answer": "Ja. Jede Miniatur hat eigene Drehknöpfe für unabhängige Korrekturen."
+        },
+        {
+          "question": "Verliert die Datei Schärfe beim Drehen?",
+          "answer": "Nein. Das Anpassen der Rotations-Metadaten arbeitet komplett verlustfrei."
+        }
+      ],
+      "conclusion": [
+        "Richten Sie verdrehte Scans dauerhaft und privat in wenigen Sekunden auf. Starten Sie jetzt [PDF drehen](/rotate-pdf)."
+      ],
+      "readTime": "4 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "it",
+      "slug": "ruotare-pagine-pdf-permanentemente-gratis",
+      "title": "Ruota pagine PDF permanentemente: Correggi scansioni capovolte",
+      "shortTitle": "Ruota pagine PDF",
+      "category": "Guide di organizzazione",
+      "tags": [
+        "Ruota PDF",
+        "Gira pagine",
+        "90 gradi",
+        "Scansioni PDF"
+      ],
+      "seoTitle": "Ruota PDF permanentemente gratis — 90°, 180° e 270°",
+      "seoDescription": "Ruota tutte o singole pagine PDF di 90°, 180° o 270° in modo permanente con anteprime live nel browser senza perdere nitidezza né caricare file.",
+      "keywords": [
+        "ruotare PDF permanentemente",
+        "raddrizzare PDF capovolto",
+        "ruotare singola pagina PDF",
+        "ruotare PDF 90 gradi"
+      ],
+      "featuredImageAlt": "Rotazione permanente di pagine PDF scansionate storte o capovolte di 90, 180 o 270 gradi",
+      "visualGuideAlt": "Guida visiva Ruota PDF tra rotazione temporanea e permanente",
+      "visualGuideCaption": "Salva i metadati /Rotate permanenti così ogni pagina si apre dritta su tutti i lettori.",
+      "excerpt": "Ruotare dal lettore cambia solo la vista momentanea. Salva l'orientamento corretto permanentemente senza perdere nitidezza.",
+      "intro": [
+        "Dopo una scansione fronte-retro o una foto da telefono capita spesso di trovare pagine storte o capovolte. Il comando ruota del visualizzatore non salva la correzione nel file.",
+        "Con [Ruota PDF](/rotate-pdf) di PDF-Converter7 aggiorni l'angolo permanente (/Rotate) localmente nel browser senza ricodifica."
+      ],
+      "sections": [
+        {
+          "heading": "Rotazione temporanea vs. rotazione permanente PDF",
+          "paragraphs": [
+            "I lettori gratuiti cambiano solo la visualizzazione corrente. La rotazione permanente aggiorna i dati interni di pagina mantenendo testi vettoriali, link e risoluzione intatti."
+          ],
+          "bullets": [
+            "Imposta permanentemente 90°, 180° o 270° dentro il documento.",
+            "Corregge singole pagine storte senza alterare le altre.",
+            "Zero ricompressione e nessun caricamento di documenti privati."
+          ],
+          "subsections": [
+            {
+              "heading": "Perché ruotare sempre prima dell'OCR",
+              "paragraphs": [
+                "Il riconoscimento ottico legge meglio righe orizzontali dritte. Raddrizzare i fogli prima migliora nettamente [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) e la stampa fronte-retro."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come ruotare pagine PDF passo dopo passo",
+          "paragraphs": [
+            "Apri [Ruota PDF](/rotate-pdf) nel tuo browser:"
+          ],
+          "bullets": [
+            "Passaggio 1: Trascina il PDF nell'area di lavoro.",
+            "Passaggio 2: Ruota tutto il documento o clicca sulle singole miniature.",
+            "Passaggio 3: Gira di 90° o 180° finché ogni foglio è dritto.",
+            "Passaggio 4: Scarica il PDF salvato permanentemente senza filigrana."
+          ]
+        },
+        {
+          "heading": "Esempi pratici ed errori da evitare",
+          "paragraphs": [
+            "I fascicoli tecnici uniscono spesso testo verticale e tabelle larghe: ruota solo gli allegati ruotati evitando di girare il resto. Se l'ordine è sbagliato usa [Riordina pagine PDF](/reorder-pdf-pages) o la guida [Organizza, elimina e numera](/blog/organize-delete-number-pdf-pages-guide). Controlla il PDF salvato in una nuova scheda e sul telefono prima di inviarlo.",
+            "Prima di stampare fronte-retro un contratto, un fascicolo tecnico o documenti scolastici, dedica dieci secondi a controllare l'orientamento di ogni miniatura. Questo semplice controllo evita ristampe inutili e fastidiose segnalazioni da parte di chi riceve allegati storti o capovolti. Salva poi la copia corretta con un nome chiaro come `Pratica_Dritta.pdf` conservando l'originale come backup. Poiché l'intera rotazione permanente avviene esclusivamente nella memoria locale del tuo browser, carte d'identità, certificati medici e ricevute fiscali non vengono mai caricati su server esterni e si aprono correttamente ovunque.",
+            "In questo modo clienti, uffici e colleghi apriranno ogni scansione subito dal lato giusto senza doverla girare."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Le pagine resteranno dritte quando invio il PDF?",
+          "answer": "Sì. Il valore /Rotate permanente viene letto da Chrome, Edge, Adobe Reader, Mac e smartphone."
+        },
+        {
+          "question": "Posso ruotare una sola pagina invece dell'intero file?",
+          "answer": "Sì. Ogni miniatura ha controlli indipendenti dedicati."
+        },
+        {
+          "question": "Ruotare un PDF peggiora la qualità?",
+          "answer": "No. Modificare i metadati di rotazione è un'operazione senza perdita."
+        }
+      ],
+      "conclusion": [
+        "Raddrizza scansioni storte in pochi secondi in modo permanente e riservato. Apri [Ruota PDF](/rotate-pdf) ora."
+      ],
+      "readTime": "4 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "pt",
+      "slug": "girar-paginas-pdf-permanentemente-gratis",
+      "title": "Girar páginas PDF permanentemente: Corrija digitalizações tortas",
+      "shortTitle": "Girar páginas PDF",
+      "category": "Guias de organização",
+      "tags": [
+        "Girar PDF",
+        "Rotacionar páginas",
+        "90 graus",
+        "PDF escaneado"
+      ],
+      "seoTitle": "Girar PDF permanentemente grátis — 90°, 180° e 270°",
+      "seoDescription": "Gire todas ou páginas individuais de um PDF em 90°, 180° ou 270° permanentemente com miniaturas ao vivo no navegador sem perder qualidade.",
+      "keywords": [
+        "girar PDF permanentemente",
+        "corrigir PDF de cabeça para baixo",
+        "girar só uma página PDF",
+        "rotacionar PDF 90 graus"
+      ],
+      "featuredImageAlt": "Rotação permanente de páginas PDF escaneadas de lado ou invertidas em 90, 180 ou 270 graus",
+      "visualGuideAlt": "Guia visual Girar PDF entre rotação temporária e permanente",
+      "visualGuideCaption": "Grava os metadados /Rotate permanentemente para abrir direito em qualquer leitor.",
+      "excerpt": "Girar na tela do leitor é temporário. Salve páginas PDF na posição certa permanentemente sem perder nitidez.",
+      "intro": [
+        "Ao escanear pilhas frente e verso ou fotografar recibos no celular, algumas páginas ficam de lado ou de cabeça para baixo. O botão girar do leitor não salva a mudança.",
+        "Com [Girar PDF](/rotate-pdf) no PDF-Converter7 você grava o ângulo permanente (/Rotate) direto no navegador sem recompressão."
+      ],
+      "sections": [
+        {
+          "heading": "Rotação temporária do leitor vs. rotação permanente",
+          "paragraphs": [
+            "Leitores gratuitos apenas giram sua visualização momentânea. A rotação permanente atualiza o arquivo preservando textos vetoriais, links e imagens nítidas."
+          ],
+          "bullets": [
+            "Salva 90°, 180° ou 270° definitivamente no PDF.",
+            "Permite corrigir só uma página sem mexer nas outras.",
+            "Zero recompressão e sem envio de documentos pessoais."
+          ],
+          "subsections": [
+            {
+              "heading": "Por que girar sempre antes do OCR",
+              "paragraphs": [
+                "O reconhecimento de texto funciona melhor com linhas horizontais retas. Alinhar primeiro melhora bastante [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) e a impressão frente e verso."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: endireitar páginas PDF",
+          "paragraphs": [
+            "Abra [Girar PDF](/rotate-pdf) no seu navegador:"
+          ],
+          "bullets": [
+            "Passo 1: Carregue seu PDF na área de trabalho.",
+            "Passo 2: Gire todas juntas ou clique nas miniaturas individuais.",
+            "Passo 3: Ajuste 90° ou 180° até todas ficarem em pé.",
+            "Passo 4: Baixe o PDF corrigido permanentemente sem marca d'água."
+          ]
+        },
+        {
+          "heading": "Exemplos práticos e erros comuns",
+          "paragraphs": [
+            "Relatórios costumam misturar texto em retrato com tabelas em paisagem: gire apenas os anexos tortos para não desalinhar o restante. Se a ordem também vier invertida, use [Reordenar páginas PDF](/reorder-pdf-pages) ou nosso guia [Organizar, excluir e numerar](/blog/organize-delete-number-pdf-pages-guide). Confira o PDF em outra aba e no celular antes de enviar.",
+            "Antes de imprimir um contrato frente e verso ou enviar comprovantes escaneados para um portal oficial, dedique dez segundos para revisar todas as miniaturas lado a lado. Esse hábito rápido evita desperdício de papel, impressões invertidas e reclamações de quem recebe anexos de cabeça para baixo. Salve a versão corrigida com um nome claro, como `Documento_Corrigido.pdf`, mantendo o original como cópia de segurança. Como toda a gravação de rotação permanente acontece localmente na memória do seu navegador, documentos pessoais, recibos e contratos nunca são enviados para servidores externos e abrem corretos em qualquer leitor.",
+            "Assim clientes e colegas abrem cada documento sempre no sentido correto sem precisar girar a tela."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "As páginas continuam certas ao enviar por e-mail?",
+          "answer": "Sim. O metadado /Rotate permanente vale no Chrome, Edge, Adobe Reader, Mac e celular."
+        },
+        {
+          "question": "Posso girar só uma página específica?",
+          "answer": "Sim. Cada miniatura traz controles próprios independentes."
+        },
+        {
+          "question": "Girar reduz a nitidez do PDF?",
+          "answer": "Não. Atualizar metadados de rotação não perde qualidade."
+        }
+      ],
+      "conclusion": [
+        "Deixe seus escaneamentos na posição certa de forma permanente e privada. Abra [Girar PDF](/rotate-pdf) agora."
+      ],
+      "readTime": "4 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "nl",
+      "slug": "pdf-paginas-permanent-draaien-gratis",
+      "title": "PDF-pagina's permanent draaien: Zet scheve scans recht",
+      "shortTitle": "PDF-pagina's draaien",
+      "category": "Organisatiegidsen",
+      "tags": [
+        "PDF draaien",
+        "Pagina's roteren",
+        "90 graden",
+        "Scans"
+      ],
+      "seoTitle": "PDF permanent draaien gratis — 90°, 180° & 270°",
+      "seoDescription": "Draai alle of losse PDF-pagina's permanent 90°, 180° of 270° met live miniaturen in je browser zonder kwaliteitsverlies of uploads.",
+      "keywords": [
+        "PDF permanent draaien",
+        "PDF ondersteboven fixen",
+        "enkele PDF pagina draaien",
+        "PDF 90 graden draaien"
+      ],
+      "featuredImageAlt": "Permanent draaien van zijwaartse of omgekeerde PDF-scans met 90, 180 of 270 graden",
+      "visualGuideAlt": "Visuele gids PDF draaien tussen tijdelijke weergave en permanent /Rotate",
+      "visualGuideCaption": "Slaat permanente /Rotate-metadata op zodat elk bestand overal rechtop opent.",
+      "excerpt": "Draaien in een viewer is tijdelijk. Zet PDF-pagina's permanent en verliesvrij recht in je browser.",
+      "intro": [
+        "Na het scannen of fotograferen van bonnen staan PDF-pagina's soms op hun kant of ondersteboven. De draaiknop in een reader slaat die wijziging meestal niet op.",
+        "Met [PDF draaien](/rotate-pdf) op PDF-Converter7 schrijf je de permanente /Rotate-hoek lokaal in je browser zonder kwaliteitsverlies."
+      ],
+      "sections": [
+        {
+          "heading": "Tijdelijke weergaverotatie vs. permanent draaien",
+          "paragraphs": [
+            "Gratis viewers passen alleen jouw huidige scherm aan. Permanent draaien werkt de paginagegevens bij terwijl vectortekst, links en scanresolutie intact blijven."
+          ],
+          "bullets": [
+            "Bewaart 90°, 180° of 270° blijvend in het PDF-bestand.",
+            "Draait losse pagina's zonder de rest van het pakket te verstoren.",
+            "Geen hercompressie of upload van persoonlijke scans."
+          ],
+          "subsections": [
+            {
+              "heading": "Waarom altijd eerst draaien vóór OCR",
+              "paragraphs": [
+                "Tekstherkenning verwacht horizontale regels. Rechtopstaande pagina's verbeteren de nauwkeurigheid in [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) flink en voorkomen scheve dubbelzijdige afdrukken."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: scheve PDF-pagina's rechtop zetten",
+          "paragraphs": [
+            "Open [PDF draaien](/rotate-pdf) in je browser:"
+          ],
+          "bullets": [
+            "Stap 1: Laad je PDF in het werkgebied.",
+            "Stap 2: Draai alle pagina's tegelijk of klik op losse miniaturen.",
+            "Stap 3: Roteer 90° of 180° tot alles rechtop staat.",
+            "Stap 4: Download het blijvend gedraaide PDF zonder watermerk."
+          ]
+        },
+        {
+          "heading": "Praktijkvoorbeelden en veelgemaakte fouten",
+          "paragraphs": [
+            "Technische dossiers combineren staande tekst met brede liggende tabellen: draai alleen de gedraaide bijlagen zodat niets anders scheef gaat. Is de volgorde omgedraaid, gebruik dan [PDF-pagina's herschikken](/reorder-pdf-pages) of [Organiseren, verwijderen & nummeren](/blog/organize-delete-number-pdf-pages-guide). Controleer het bestand in een nieuw tabblad en op mobiel voor verzending.",
+            "Voordat je een contract dubbelzijdig afdrukt of gescande documenten naar een officieel portaal uploadt, loont het om alle miniaturen tien seconden lang langs te lopen. Zo voorkom je misdrukken, verspild papier en irritatie bij ontvangers die scheve bijlagen moeten lezen. Sla de blijvend gecorrigeerde kopie op onder een duidelijke naam zoals `Dossier_Recht.pdf` en bewaar het origineel veilig als back-up. Doordat de permanente rotatie volledig in het lokale geheugen van je browser plaatsvindt, verlaten paspoorten, loonstroken en medische scans nooit jouw apparaat en openen ze overal rechtop.",
+            "Als je de pagina's daarna wilt samenvoegen, nummeren of comprimeren, sluit de juiste draairichting naadloos aan op vervolgbewerkingen zoals OCR PDF, PDF samenvoegen en dubbelzijdig afdrukken op kantoor. Controleer tot slot het eerste en laatste blad in een nieuw browservenster."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Blijven pagina's rechtop staan na verzending?",
+          "answer": "Ja. De permanente /Rotate-waarde werkt in Chrome, Edge, Adobe Reader, Mac Preview en mobiele lezers."
+        },
+        {
+          "question": "Kan ik maar één losse pagina draaien?",
+          "answer": "Ja. Elke miniatuur heeft eigen onafhankelijke draaiknoppen."
+        },
+        {
+          "question": "Wordt de PDF minder scherp door draaien?",
+          "answer": "Nee. Aanpassen van rotatie-metadata is volledig verliesvrij."
+        }
+      ],
+      "conclusion": [
+        "Zet scheve scans snel, blijvend en privé recht. Open [PDF draaien](/rotate-pdf) nu."
+      ],
+      "readTime": "4 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "ru",
+      "slug": "povernut-stranitsy-pdf-navsegda-besplatno",
+      "title": "Повернуть страницы PDF навсегда: исправьте боковые и перевёрнутые сканы",
+      "shortTitle": "Повернуть PDF",
+      "category": "Руководства по организации",
+      "tags": [
+        "Повернуть PDF",
+        "Поворот страниц",
+        "90 градусов",
+        "Сканы PDF"
+      ],
+      "seoTitle": "Повернуть PDF навсегда бесплатно — 90°, 180°, 270°",
+      "seoDescription": "Поверните все или отдельные страницы PDF на 90°, 180° или 270° навсегда с предпросмотром миниатюр прямо в браузере без потери качества и загрузки.",
+      "keywords": [
+        "повернуть PDF навсегда",
+        "исправить перевёрнутый PDF",
+        "повернуть одну страницу PDF",
+        "поворот PDF на 90 градусов"
+      ],
+      "featuredImageAlt": "Постоянный поворот перевёрнутых или боковых сканов PDF на 90, 180 или 270 градусов",
+      "visualGuideAlt": "Наглядная схема Повернуть PDF: временный просмотр против постоянного /Rotate",
+      "visualGuideCaption": "Сохраняет постоянные метаданные /Rotate, чтобы файл открывался прямо в любых просмотрщиках.",
+      "excerpt": "Поворот в просмотрщике действует лишь временно. Сохраните ровную ориентацию страниц навсегда без потерь.",
+      "intro": [
+        "После двустороннего сканирования или съёмки на телефон часть страниц часто лежит на боку или вверх ногами. Кнопка поворота в программе просмотра обычно не сохраняет исправление в файле.",
+        "С инструментом [Повернуть PDF](/rotate-pdf) на PDF-Converter7 вы навсегда записываете угол (/Rotate) локально в браузере без перекодирования."
+      ],
+      "sections": [
+        {
+          "heading": "Временный поворот просмотра против постоянного",
+          "paragraphs": [
+            "Простые просмотрщики меняют лишь картинку на вашем экране. Постоянный поворот обновляет словарь страницы, не трогая векторный текст, ссылки и разрешение изображений."
+          ],
+          "bullets": [
+            "Навсегда записывает углы 90°, 180° или 270° внутрь PDF.",
+            "Позволяет вращать отдельные листы без изменения остальных.",
+            "Без повторного сжатия и без загрузки личных документов."
+          ],
+          "subsections": [
+            {
+              "heading": "Почему важно выровнять страницы до OCR",
+              "paragraphs": [
+                "Системы распознавания ждут ровных горизонтальных строк. Выравнивание заранее резко повышает точность [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) и устраняет ошибки двусторонней печати."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая инструкция: выравнивание страниц PDF",
+          "paragraphs": [
+            "Откройте [Повернуть PDF](/rotate-pdf) в браузере:"
+          ],
+          "bullets": [
+            "Шаг 1: Перетащите файл PDF в рабочую область.",
+            "Шаг 2: Поверните все страницы сразу или кликните по отдельным миниатюрам.",
+            "Шаг 3: Вращайте на 90° или 180°, пока все листы не встанут ровно.",
+            "Шаг 4: Скачайте сохранённый навсегда PDF без водяных знаков."
+          ]
+        },
+        {
+          "heading": "Примеры из практики и частые ошибки",
+          "paragraphs": [
+            "В инженерных отчётах часто сочетаются вертикальный текст и широкие таблицы: вращайте только боковые приложения, не трогая остальные страницы. Если нарушена последовательность листов, используйте [Изменить порядок страниц](/reorder-pdf-pages) или руководство [Организация, удаление и нумерация](/blog/organize-delete-number-pdf-pages-guide). Обязательно проверьте готовый файл в новой вкладке и на смартфоне перед отправкой по почте.",
+            "Перед двусторонней печатью договора, отправкой сканов в банк или загрузкой справки на государственный портал уделите десять секунд проверке всех миниатюр. Эта простая привычка помогает избежать испорченной бумаги и жалоб получателей на перевёрнутые страницы. Сохраните исправленную копию под понятным именем, например `Dokument_Rovno.pdf`, оставив исходный скан как резервную копию. Поскольку запись постоянного угла поворота происходит целиком в локальной памяти вашего браузера, паспорта, выписки и медицинские справки никогда не отправляются на сторонние серверы и одинаково ровно открываются на любом устройстве.",
+            "Если далее нужно объединить, пронумеровать или сжать документ, верная ориентация гарантирует корректную работу OCR и двусторонней печати на любом офисном принтере. Обязательно откройте первый и последний лист в новом окне браузера перед отправкой файла получателю."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Останутся ли страницы ровными после отправки по почте?",
+          "answer": "Да. Постоянный параметр /Rotate читается в Chrome, Edge, Adobe Reader, Mac Preview и мобильных приложениях."
+        },
+        {
+          "question": "Можно ли повернуть только одну страницу?",
+          "answer": "Да. У каждой миниатюры предусмотрены отдельные кнопки независимого поворота."
+        },
+        {
+          "question": "Падает ли чёткость текста при повороте?",
+          "answer": "Нет. Изменение метаданных поворота происходит абсолютно без потерь качества."
+        }
+      ],
+      "conclusion": [
+        "Исправьте перевёрнутые сканы навсегда и конфиденциально за считанные секунды. Откройте [Повернуть PDF](/rotate-pdf) прямо сейчас."
+      ],
+      "readTime": "4 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "ar",
+      "slug": "tadwir-safahat-pdf-daiman-majanan",
+      "title": "تدوير صفحات PDF بشكل دائم: إصلاح الصفحات المائلة والمقلوبة",
+      "shortTitle": "تدوير صفحات PDF",
+      "category": "أدلة التنظيم",
+      "tags": [
+        "تدوير PDF",
+        "لف الصفحات",
+        "90 درجة",
+        "مسح ضوئي"
+      ],
+      "seoTitle": "تدوير PDF بشكل دائم مجاناً — 90 و180 و270 درجة",
+      "seoDescription": "قم بتدوير جميع صفحات PDF أو صفحات محددة بزاوية 90 أو 180 أو 270 درجة بشكل دائم عبر صور مصغرة داخل متصفحك دون فقدان الجودة أو رفع الملفات.",
+      "keywords": [
+        "تدوير PDF بشكل دائم",
+        "تعديل PDF مقلوب",
+        "تدوير صفحة واحدة PDF",
+        "لف PDF 90 درجة"
+      ],
+      "featuredImageAlt": "تدوير دائم لصفحات PDF الممسوحة ضوئياً بالجانب أو مقلوبة بزاوية 90 أو 180 أو 270",
+      "visualGuideAlt": "دليل مرئي لتدوير PDF يوضح الفرق بين العرض المؤقت والتثبيت الدائم",
+      "visualGuideCaption": "يحفظ بيانات التدوير /Rotate دائماً ليظهر الملف معتدلاً على جميع البرامج والطابعات.",
+      "excerpt": "زر التدوير في العارض مؤقت فقط. احفظ اتجاه صفحات PDF معتدلاً بشكل دائم دون فقدان الوضوح.",
+      "intro": [
+        "بعد المسح الضوئي على الوجهين أو التصوير بالهاتف تظهر بعض الصفحات مائلة أو مقلوبة. تدويرها داخل العارض لا يحفظ التعديل داخل الملف نفسه.",
+        "مع أداة [تدوير PDF](/rotate-pdf) على PDF-Converter7 تحفظ الزاوية الدائمة (/Rotate) محلياً داخل المتصفح دون إعادة ضغط أو فقدان للدقة."
+      ],
+      "sections": [
+        {
+          "heading": "التدوير المؤقت للعرض مقابل التدوير الدائم",
+          "paragraphs": [
+            "تغيّر برامج القراءة المجانية شكل العرض على شاشتك فقط، بينما يحدّث التدوير الدائم قاموس كل صفحة مع بقاء النصوص المتجهة والروابط ودقة الصور سليمة."
+          ],
+          "bullets": [
+            "يحفظ زوايا 90 و180 و270 درجة بشكل دائم داخل الملف.",
+            "يعدّل صفحات مفردة دون إفساد بقية الصفحات المعتدلة.",
+            "دون إعادة ضغط ودون رفع مستنداتك الخاصة."
+          ],
+          "subsections": [
+            {
+              "heading": "لماذا يجب التدوير قبل تشغيل OCR",
+              "paragraphs": [
+                "تتطلب برامج التعرف الضوئي سطوراً أفقية معتدلة. تعديل الميلان أولاً يرفع دقة [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) بشكل ملحوظ ويصلح الطباعة على الوجهين."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات تعديل الصفحات المائلة بسهولة",
+          "paragraphs": [
+            "افتح [تدوير PDF](/rotate-pdf) في متصفحك:"
+          ],
+          "bullets": [
+            "الخطوة 1: اسحب ملف PDF إلى مساحة العمل.",
+            "الخطوة 2: دوّر جميع الصفحات معاً أو اضغط على الصور المصغرة المفردة.",
+            "الخطوة 3: لف 90 أو 180 درجة حتى تظهر كل الصفحات معتدلة.",
+            "الخطوة 4: حمّل ملف PDF المعدّل دائماً بدون علامة مائية."
+          ]
+        },
+        {
+          "heading": "أمثلة عملية وتفادي الأخطاء الشائعة",
+          "paragraphs": [
+            "تخلط التقارير الهندسية أحياناً بين صفحات عمودية وجداول أفقية: دوّر الملاحق العريضة فقط بدلاً من تدوير الكل. وإذا اختل ترتيب الأوراق استخدم [إعادة ترتيب صفحات PDF](/reorder-pdf-pages) أو دليل [تنظيم وحذف وترقيم الصفحات](/blog/organize-delete-number-pdf-pages-guide). اختبر فتح الملف في تبويب جديد وعلى هاتفك قبل إرساله.",
+            "قبل طباعة عقد على الوجهين أو رفع مستندات ممسوحة ضوئياً إلى بوابة رسمية أو بنكية، خصص عشر ثوانٍ لفحص جميع الصور المصغرة جنباً إلى جنب. هذه الخطوة البسيطة تمنع إهدار الورق والانطباعات السيئة عند استلام ملفات مائلة أو مقلوبة. احفظ النسخة المصححة باسم واضح مثل `Document_Straight.pdf` مع الاحتفاظ بالأصل كنسخة احتياطية. ولأن حفظ زاوية التدوير الدائمة يتم بالكامل محلياً داخل ذاكرة متصفحك، تبقى الهويات والفواتير والتقارير الطبية خاصة على جهازك دون أي رفع إلى خوادم خارجية وتُفتح معتدلة على جميع البرامج والطابعات.",
+            "وإذا رغبت بعدها في دمج الصفحات أو ترقيمها أو ضغط حجمها، فإن الاتجاه الصحيح يضمن دقة التعرف الضوئي OCR وسلامة الطباعة على الوجهين في أي طابعة مكتبية. راجع الصفحة الأولى والأخيرة في نافذة متصفح جديدة قبل إرسال المستند نهائياً."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل تبقى الصفحات معتدلة بعد إرسال الملف؟",
+          "answer": "نعم. قيمة /Rotate الدائمة تُقرأ في Chrome وEdge وAdobe Reader وMac والهواتف."
+        },
+        {
+          "question": "هل يمكن تدوير صفحة واحدة فقط؟",
+          "answer": "نعم. تحتوي كل صورة مصغرة على أزرار تدوير مستقلة."
+        },
+        {
+          "question": "هل يقلل التدوير من وضوح الملف؟",
+          "answer": "لا. تعديل بيانات التدوير عملية دون فقدان للجودة."
+        }
+      ],
+      "conclusion": [
+        "عدّل الصفحات المائلة بشكل دائم وخاص في ثوانٍ معدودة. افتح [تدوير PDF](/rotate-pdf) الآن."
+      ],
+      "readTime": "4 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "zh",
+      "slug": "yongjiu-xuanzhuan-pdf-yemian-xiufu-dao-zhe",
+      "title": "永久旋转 PDF 页面：彻底修复横躺与倒置扫描件",
+      "shortTitle": "永久旋转 PDF",
+      "category": "页面整理指南",
+      "tags": [
+        "旋转 PDF",
+        "修复倒置",
+        "90 度旋转",
+        "扫描件"
+      ],
+      "seoTitle": "永久旋转 PDF 免费 — 修复 90°/180°/270° 倒页",
+      "seoDescription": "在浏览器本地永久旋转全部或单个 PDF 页面 90°、180° 或 270°，实时缩略图预览，无损保留矢量文字且不上传任何私密扫描件，兼容所有阅读器与打印机。",
+      "keywords": [
+        "永久旋转 PDF",
+        "修复倒置 PDF",
+        "旋转 PDF 单页",
+        "PDF 旋转 90 度"
+      ],
+      "featuredImageAlt": "永久旋转横置或倒置扫描 PDF 页面 90、180 或 270 度",
+      "visualGuideAlt": "旋转 PDF 图解对比临时查看旋转与永久 /Rotate 元数据",
+      "visualGuideCaption": "直接更新 /Rotate 页面元数据，确保在所有浏览器、打印机与 OCR 引擎中正常显示。",
+      "excerpt": "阅读器里的旋转按钮只是临时显示。在浏览器本地永久纠正倾斜或倒置的 PDF 页面且不损失清晰度。",
+      "intro": [
+        "双面扫描仪或手机拍下的文档经常出现横躺或倒置页面。在 PDF 阅读器中点击临时旋转关闭后就会还原，收件人打开依然是歪的。",
+        "使用 [旋转 PDF](/rotate-pdf) 可直接在本地浏览器内存中写入永久 /Rotate 角度，无需重新压缩，完全不降低文字锐利度。"
+      ],
+      "sections": [
+        {
+          "heading": "临时视图旋转与永久 PDF 旋转的区别",
+          "paragraphs": [
+            "免费阅读器里的旋转仅改变当前屏幕显示；永久旋转会修改页面字典元数据，同时完好保留矢量字体、链接与原始分辨率。"
+          ],
+          "bullets": [
+            "将 90°、180° 或 270° 角度永久写入文件。",
+            "支持单独调整歪斜页而不影响其余正常页面。",
+            "零重新压缩，身份证件与税务扫描件不离设备。"
+          ],
+          "subsections": [
+            {
+              "heading": "为何必须先旋转再运行 OCR 识别",
+              "paragraphs": [
+                "光学字符识别依赖水平对齐的文字行。先将倒置或侧躺页面扶正能大幅提高 [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) 的识别率并避免双面打印翻反。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步操作：永久扶正歪斜 PDF 页面",
+          "paragraphs": [
+            "在 Chrome、Edge、Firefox 或 Safari 中打开 [旋转 PDF](/rotate-pdf)："
+          ],
+          "bullets": [
+            "步骤一：拖入待处理的 PDF 文件。",
+            "步骤二：选择全部旋转或点击单张缩略图的旋转按钮。",
+            "步骤三：按 90° 或 180° 调整至每页都正向可读。",
+            "步骤四：下载永久保存且无水印的新 PDF。"
+          ]
+        },
+        {
+          "heading": "实战场景与常见避坑提示",
+          "paragraphs": [
+            "工程和财务报告常混合竖版正文与横版报表，此时切忌误点全部旋转，只需扶正横向附件即可。若页面顺序也乱了，请继续使用 [重排 PDF 页面](/reorder-pdf-pages) 或参阅 [整理、删除与编号指南](/blog/organize-delete-number-pdf-pages-guide)。保存后在电脑与手机各预览一次即可放心外发。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "发给别人后页面还会保持正向吗？",
+          "answer": "会，永久 /Rotate 元数据在 Chrome、Edge、Adobe Reader、Mac 和手机上均一致生效。"
+        },
+        {
+          "question": "可以只旋转其中一页吗？",
+          "answer": "可以，每张缩略图都配有独立的旋转按钮。"
+        },
+        {
+          "question": "旋转会降低清晰度或增大体积吗？",
+          "answer": "不会，修改旋转角度属于完全无损操作。"
+        }
+      ],
+      "conclusion": [
+        "几秒内永久扶正歪斜扫描件且守护隐私。立即打开 [旋转 PDF](/rotate-pdf) 开始处理。"
+      ],
+      "readTime": "4 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "ja",
+      "slug": "pdf-page-kaiten-eikyu-hozon-guide",
+      "title": "PDF ページを永久回転：横向き・逆さまスキャンを修正",
+      "shortTitle": "PDF ページ回転",
+      "category": "整理ガイド",
+      "tags": [
+        "PDF 回転",
+        "逆さま修正",
+        "90 度回転",
+        "スキャン PDF"
+      ],
+      "seoTitle": "PDF を永久回転無料 — 90°・180°・270° 修正",
+      "seoDescription": "ブラウザ内で全ページまたは個別 PDF ページを 90°・180°・270° に永久回転。サムネイル確認で画質劣化やファイル送信なしで修正できます。",
+      "keywords": [
+        "PDF 永久 回転",
+        "PDF 逆さま 修正",
+        "PDF 1ページ 回転",
+        "PDF 90度 回転"
+      ],
+      "featuredImageAlt": "横向きや逆さまにスキャンされた PDF ページを 90・180・270 度永久回転",
+      "visualGuideAlt": "一時回転と永久 /Rotate メタデータの違いを示す PDF 回転図解",
+      "visualGuideCaption": "永久的な /Rotate 情報を書き込み、すべてのビューアーで正しい向きに表示させます。",
+      "excerpt": "ビューアーの表示回転は一時的です。画質を落とさずブラウザ内で PDF の向きを永久保存しましょう。",
+      "intro": [
+        "両面スキャンやスマホ撮影ではページが横向きや逆さまになりがちです。閲覧ソフトの表示回転は保存されないため、送信先ではまた傾いて開いてしまいます。",
+        "[PDF 回転](/rotate-pdf) を使えば、再圧縮なしで永久的な /Rotate 角度をブラウザ内に保存できます。"
+      ],
+      "sections": [
+        {
+          "heading": "一時的な表示回転と永久回転の違い",
+          "paragraphs": [
+            "無料リーダーの回転は今の画面表示だけです。永久回転はページ辞書を更新し、ベクター文字やリンク、解像度をそのまま保持します。"
+          ],
+          "bullets": [
+            "90°・180°・270° の向きをファイルへ永久記録。",
+            "他の正常ページを崩さず個別ページだけ修正可能。",
+            "再圧縮なし・個人スキャンの外部送信なし。"
+          ],
+          "subsections": [
+            {
+              "heading": "OCR 実行前に必ず回転すべき理由",
+              "paragraphs": [
+                "文字認識は水平な行を前提とします。先に向きを整えるだけで [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) の精度が大きく向上し、両面印刷のミスも防げます。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "手順：傾いた PDF ページをまっすぐ保存する",
+          "paragraphs": [
+            "ブラウザで [PDF 回転](/rotate-pdf) を開いて進めます。"
+          ],
+          "bullets": [
+            "手順1：PDF ファイルをワークスペースへ追加。",
+            "手順2：一括回転か各サムネイルの個別ボタンを選択。",
+            "手順3：90° や 180° を押して全ページを正位置へ。",
+            "手順4：透かしなしで永久保存 PDF をダウンロード。"
+          ]
+        },
+        {
+          "heading": "活用例とよくある失敗の回避",
+          "paragraphs": [
+            "技術報告書のように縦文と横表が混在する場合は、誤って一括回転せず該当ページだけ直しましょう。順番も乱れているときは [PDF 並べ替え](/reorder-pdf-pages) や [整理・削除・番号ガイド](/blog/organize-delete-number-pdf-pages-guide) も便利です。送付前に別タブとスマホで向きを最終確認してください。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "メールで送っても正しい向きのままですか？",
+          "answer": "はい、永久 /Rotate 情報は Chrome・Edge・Acrobat・Mac・スマホで維持されます。"
+        },
+        {
+          "question": "1ページだけ回転させることはできますか？",
+          "answer": "はい、各サムネイルに個別の回転ボタンがあります。"
+        },
+        {
+          "question": "回転すると画質は劣化しますか？",
+          "answer": "いいえ、メタデータの更新のみなので完全無劣化です。"
+        }
+      ],
+      "conclusion": [
+        "横向き・逆さまスキャンを安全かつ永久に整えましょう。今すぐ [PDF 回転](/rotate-pdf) を開いてお試しください。"
+      ],
+      "readTime": "4分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "ko",
+      "slug": "pdf-page-hoejeon-yeonggu-jeojang-guide",
+      "title": "PDF 페이지 영구 회전: 옆으로 눕거나 뒤집힌 스캔 바로잡기",
+      "shortTitle": "PDF 페이지 회전",
+      "category": "정리 가이드",
+      "tags": [
+        "PDF 회전",
+        "뒤집힌 PDF 수정",
+        "90도 회전",
+        "스캔 정리"
+      ],
+      "seoTitle": "PDF 영구 회전 무료 — 90°, 180°, 270° 바로잡기",
+      "seoDescription": "실시간 썸네일을 보며 전체 또는 개별 PDF 페이지를 90°, 180°, 270°로 영구 회전하세요. 화질 저하나 서버 업로드 없이 브라우저에서 저장됩니다.",
+      "keywords": [
+        "PDF 영구 회전",
+        "뒤집힌 PDF 수정",
+        "PDF 한 페이지만 회전",
+        "PDF 90도 회전"
+      ],
+      "featuredImageAlt": "옆으로 눕거나 뒤집힌 스캔 PDF 페이지를 90, 180, 270도로 영구 회전",
+      "visualGuideAlt": "임시 뷰어 회전과 영구 /Rotate 메타데이터를 비교하는 PDF 회전 가이드",
+      "visualGuideCaption": "영구 /Rotate 메타데이터를 저장해 모든 뷰어와 프린터에서 바르게 열리게 합니다.",
+      "excerpt": "뷰어의 회전 버튼은 임시일 뿐입니다. 화질 저하 없이 PDF 방향을 브라우저에서 영구 저장해 보세요.",
+      "intro": [
+        "양면 스캐너나 스마트폰 촬영본을 열면 일부 페이지가 옆으로 눕거나 거꾸로 저장될 때가 많습니다. 뷰어에서 화면만 돌려 보면 상대방은 여전히 누운 상태로 파일을 받습니다.",
+        "PDF-Converter7의 [PDF 회전](/rotate-pdf) 도구는 재압축 없이 브라우저 메모리에서 영구 회전 값(/Rotate)을 파일 자체에 저장합니다."
+      ],
+      "sections": [
+        {
+          "heading": "임시 화면 회전 vs. 영구 PDF 회전",
+          "paragraphs": [
+            "무료 뷰어는 현재 화면만 돌리지만 영구 회전은 페이지 메타데이터를 수정해 벡터 글꼴, 하이퍼링크, 원본 해상도를 손상 없이 지켜 줍니다."
+          ],
+          "bullets": [
+            "90°, 180°, 270° 방향을 파일 내부에 영구 저장합니다.",
+            "정상 페이지는 건드리지 않고 삐뚤어진 페이지만 개별 회전합니다.",
+            "재압축과 개인 스캔 파일의 외부 업로드가 전혀 없습니다."
+          ],
+          "subsections": [
+            {
+              "heading": "OCR 실행 전에 항상 회전을 먼저 해야 하는 이유",
+              "paragraphs": [
+                "광학 문자 인식은 반듯한 가로 줄을 기준으로 작동합니다. 먼저 방향을 맞추면 [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) 인식률이 크게 오르고 양면 인쇄 오류도 사라집니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 안내: 누운 PDF 페이지 바로잡기",
+          "paragraphs": [
+            "Chrome, Edge, Firefox 또는 Safari에서 [PDF 회전](/rotate-pdf)을 여세요."
+          ],
+          "bullets": [
+            "1단계: PDF 파일을 작업 영역으로 끌어다 놓습니다.",
+            "2단계: 전체 회전을 쓰거나 개별 썸네일의 회전 버튼을 누릅니다.",
+            "3단계: 모든 썸네일이 똑바로 설 때까지 90° 또는 180° 돌립니다.",
+            "4단계: 워터마크 없이 영구 저장된 PDF를 다운로드합니다."
+          ]
+        },
+        {
+          "heading": "실무 예시와 흔한 실수 예방",
+          "paragraphs": [
+            "기술 보고서에는 세로 본문과 가로 표가 자주 섞이므로 전체 회전 대신 누운 첨부 페이지만 골라 돌려야 합니다. 페이지 순서까지 뒤섞였다면 [PDF 페이지 재정렬](/reorder-pdf-pages)이나 [정리·삭제·번호 매기기 가이드](/blog/organize-delete-number-pdf-pages-guide)를 함께 활용하세요. 마지막으로 새 브라우저 탭과 스마트폰에서 파일을 열어 모든 제목과 서명이 바른 방향으로 보이는지 점검한 뒤 이메일이나 포털에 제출하면 안전합니다.",
+            "계약서나 증빙 서류를 양면 인쇄하거나 은행·대학 포털에 업로드하기 전에 10초만 투자해 모든 썸네일이 반듯하게 서 있는지 확인해 보세요. 이 작은 습관만으로도 종이 낭비, 뒤집힌 인쇄물, 상대방의 재전송 요청을 확실히 줄일 수 있습니다. 저장할 때는 `서류_정방향.pdf`처럼 명확한 파일 이름을 붙여 원본 스캔본과 구분해 보관하는 것이 좋습니다. 특히 모든 영구 회전 메타데이터 업데이트가 서버 업로드 없이 브라우저 메모리 안에서 로컬로 처리되므로 신분증, 급여 명세서, 의료 기록 같은 민감한 문서도 외부 유출 걱정 없이 안전하게 정리할 수 있습니다. 모바일 크롬이나 사파리에서도 썸네일 회전 버튼을 바로 눌러 동일한 결과를 얻을 수 있습니다.",
+            "이후에 문서를 병합하거나 페이지 번호를 넣고 압축해야 할 때도 올바른 방향이 먼저 잡혀 있어야 OCR 인식과 양면 인쇄가 깔끔하게 이어집니다. 이메일이나 포털로 보내기 전 새 브라우저 창에서 첫 페이지와 마지막 페이지를 열어 다시 한번 확인해 보세요."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "메일로 보내도 페이지가 똑바로 열리나요?",
+          "answer": "네. 영구 /Rotate 값이 Chrome, Edge, Adobe Reader, Mac, 모바일 어디에서나 유지됩니다."
+        },
+        {
+          "question": "특정 한 페이지만 따로 회전할 수 있나요?",
+          "answer": "네. 썸네일마다 독립적인 회전 버튼이 마련되어 있습니다."
+        },
+        {
+          "question": "회전하면 화질이 떨어지거나 용량이 커지나요?",
+          "answer": "아니요. 회전 메타데이터만 바꾸는 완전 무손실 작업입니다."
+        }
+      ],
+      "conclusion": [
+        "누운 스캔 문서를 몇 초 만에 영구적이고 안전하게 바로잡아 보세요. 지금 [PDF 회전](/rotate-pdf)을 열어 시작하세요."
+      ],
+      "readTime": "4분 분량"
+    },
+    "hi": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "hi",
+      "slug": "pdf-page-rotate-permanently-kaise-karen",
+      "title": "PDF पेज स्थायी घुमाएँ: टेढ़े और उल्टे स्कैन ठीक करें",
+      "shortTitle": "PDF पेज घुमाएँ",
+      "category": "ऑर्गनाइज़ गाइड",
+      "tags": [
+        "PDF घुमाएँ",
+        "उल्टा PDF ठीक करें",
+        "90 डिग्री",
+        "स्कैन PDF"
+      ],
+      "seoTitle": "PDF स्थायी रूप से घुमाएँ मुफ्त — 90°, 180°, 270°",
+      "seoDescription": "अपने ब्राउज़र में लाइव थंबनेल के साथ सभी या चुने हुए PDF पेज को 90°, 180° या 270° स्थायी रूप से बिना क्वालिटी खोए घुमाएँ।",
+      "keywords": [
+        "PDF स्थायी घुमाएँ",
+        "उल्टा PDF सीधा करें",
+        "एक PDF पेज घुमाएँ",
+        "PDF 90 डिग्री घुमाएँ"
+      ],
+      "featuredImageAlt": "टेढ़े या उल्टे स्कैन किए गए PDF पेजों को 90, 180 या 270 डिग्री स्थायी घुमाना",
+      "visualGuideAlt": "अस्थायी व्यूअर रोटेशन बनाम स्थायी /Rotate का विज़ुअल गाइड",
+      "visualGuideCaption": "स्थायी /Rotate मेटाडेटा सेव करता है ताकि हर व्यूअर में पेज सीधा खुले।",
+      "excerpt": "रीडर में घुमाने से बदलाव सेव नहीं होता। बिना क्वालिटी खोए ब्राउज़र में ही PDF पेज स्थायी सीधा करें।",
+      "intro": [
+        "दोनों तरफ़ स्कैन या मोबाइल फ़ोटो लेने पर कई बार पन्ने टेढ़े या उल्टे आ जाते हैं। व्यूअर का रोटेट बटन फाइल में बदलाव सेव नहीं करता।",
+        "PDF-Converter7 के [Rotate PDF](/rotate-pdf) से आप ब्राउज़र में ही स्थायी /Rotate कोण बिना री-एनकोडिंग सेव कर सकते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "अस्थायी व्यूअर रोटेशन बनाम स्थायी रोटेशन",
+          "paragraphs": [
+            "फ्री रीडर केवल अभी की स्क्रीन बदलते हैं, जबकि स्थायी रोटेशन वेक्टर टेक्स्ट, लिंक और रिज़ॉल्यूशन सुरक्षित रखकर पेज डेटा अपडेट करता है।"
+          ],
+          "bullets": [
+            "फाइल के भीतर 90°, 180° या 270° स्थायी रूप से सेव।",
+            "बाकी पन्ने छेड़े बिना केवल उल्टा पेज सीधा करें।",
+            "कोई री-कम्प्रेशन या निजी स्कैन अपलोड नहीं।"
+          ],
+          "subsections": [
+            {
+              "heading": "OCR से पहले पेज सीधा करना क्यों ज़रूरी है",
+              "paragraphs": [
+                "टेक्स्ट पहचान क्षैतिज पंक्तियों पर निर्भर करती है। पहले सीधा करने से [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) की सटीकता बढ़ती है और प्रिंटिंग सही रहती है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "कदम-दर-कदम: टेढ़े PDF पेज सीधे करें",
+          "paragraphs": [
+            "ब्राउज़र में [Rotate PDF](/rotate-pdf) खोलें:"
+          ],
+          "bullets": [
+            "कदम 1: अपनी PDF फाइल ड्रैग करें।",
+            "कदम 2: सभी पेज या केवल चुनिंदा थंबनेल घुमाएँ।",
+            "कदम 3: 90° या 180° दबाकर सीधा करें।",
+            "कदम 4: बिना वॉटरमार्क स्थायी PDF डाउनलोड करें।"
+          ]
+        },
+        {
+          "heading": "व्यावहारिक उदाहरण और आम गलतियाँ",
+          "paragraphs": [
+            "रिपोर्ट्स में वर्टिकल टेक्स्ट और चौड़ी टेबल साथ हों तो केवल टेढ़े पेज ही घुमाएँ। क्रम बिगड़ा हो तो [Reorder PDF Pages](/reorder-pdf-pages) या [Organize, Delete & Number](/blog/organize-delete-number-pdf-pages-guide) पढ़ें। भेजने से पहले नई टैब और फोन पर अंतिम जाँच ज़रूर कर लें ताकि सभी हस्ताक्षर व हेडिंग सीधे दिखें।",
+            "किसी अनुबंध, मार्कशीट या बैंक दस्तावेज़ को दोनों तरफ़ प्रिंट करने या पोर्टल पर अपलोड करने से पहले दस सेकंड निकालकर सभी थंबनेल सीधे देख लें। इस छोटी सावधानी से कागज़ की बर्बादी और उल्टी फाइल दोबारा भेजने की परेशानी तुरंत खत्म हो जाती है। ठीक की गई कॉपी को स्पष्ट नाम जैसे `Document_Seedha.pdf` से सेव करें और मूल फाइल बैकअप के लिए अलग रखें। चूँकि पूरा स्थायी रोटेशन प्रोसेस बिना किसी अपलोड के आपके ब्राउज़र की लोकल मेमोरी में होता है, इसलिए पहचान पत्र, मेडिकल पर्चे और टैक्स रसीदें हमेशा आपके अपने डिवाइस पर सुरक्षित रहती हैं और हर रीडर पर सीधी खुलती हैं।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या ईमेल भेजने पर भी पेज सीधे रहेंगे?",
+          "answer": "हाँ, स्थायी /Rotate वैल्यू Chrome, Edge, Adobe Reader, Mac और मोबाइल में लागू रहती है।"
+        },
+        {
+          "question": "क्या सिर्फ एक पेज घुमाया जा सकता है?",
+          "answer": "हाँ, हर थंबनेल के अपने अलग रोटेशन बटन हैं।"
+        },
+        {
+          "question": "क्या घुमाने से क्वालिटी कम होती है?",
+          "answer": "नहीं, रोटेशन मेटाडेटा बदलना पूरी तरह लॉसलेस है।"
+        }
+      ],
+      "conclusion": [
+        "टेढ़े स्कैन सेकंडों में स्थायी और निजी रूप से सीधे करें। अभी [Rotate PDF](/rotate-pdf) खोलें।"
+      ],
+      "readTime": "4 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "tr",
+      "slug": "pdf-sayfalari-kalici-dondurme-ucretsiz",
+      "title": "PDF Sayfalarını Kalıcı Döndürme: Yan ve Ters Taramaları Düzeltin",
+      "shortTitle": "PDF Sayfa Döndürme",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF Döndür",
+        "Ters PDF Düzelt",
+        "90 Derece",
+        "Tarama PDF"
+      ],
+      "seoTitle": "PDF Kalıcı Döndürme Ücretsiz — 90°, 180° & 270°",
+      "seoDescription": "Canlı küçük resimlerle tüm veya tekil PDF sayfalarını tarayıcınızda 90°, 180° veya 270° kalıcı olarak döndürün; kalite kaybı ve yükleme yoktur.",
+      "keywords": [
+        "PDF kalıcı döndürme",
+        "ters PDF düzeltme",
+        "tek PDF sayfası döndür",
+        "PDF 90 derece çevir"
+      ],
+      "featuredImageAlt": "Yan veya ters taranmış PDF sayfalarını 90, 180 veya 270 derece kalıcı döndürme",
+      "visualGuideAlt": "Geçici görünüm ve kalıcı /Rotate karşılaştırmalı PDF döndürme rehberi",
+      "visualGuideCaption": "Tüm okuyucularda dik açılması için kalıcı /Rotate meta verisini kaydeder.",
+      "excerpt": "Okuyucudaki döndürme düğmesi geçicidir. PDF sayfalarını netlik kaybetmeden tarayıcınızda kalıcı olarak düzeltin.",
+      "intro": [
+        "Çift taraflı tarama veya telefon çekimi sonrasında sayfalar sıkça yan ya da baş aşağı gelir. Okuyucuda döndürmek değişikliği kaydetmediği için karşı taraf dosyayı yine eğri görür.",
+        "PDF-Converter7 üzerindeki [PDF Döndür](/rotate-pdf) aracı kalıcı /Rotate açısını yeniden kodlama yapmadan yerel tarayıcı belleğinde kaydeder."
+      ],
+      "sections": [
+        {
+          "heading": "Geçici görüntü döndürme vs. kalıcı PDF döndürme",
+          "paragraphs": [
+            "Ücretsiz okuyucular yalnızca o anki ekran görünümünüzü çevirir. Kalıcı döndürme ise vektör metinleri, bağlantıları ve tarama netliğini koruyarak sayfa verilerini günceller."
+          ],
+          "bullets": [
+            "90°, 180° veya 270° açılarını dosyaya kalıcı yazar.",
+            "Diğer sayfaları bozmadan yalnızca eğri tek sayfayı düzeltir.",
+            "Yeniden sıkıştırma ve özel tarama yüklemesi yoktur."
+          ],
+          "subsections": [
+            {
+              "heading": "OCR öncesinde neden mutlaka döndürmelisiniz",
+              "paragraphs": [
+                "Metin tanıma motorları düz yatay satırlarla çalışır. Önce sayfaları doğrultmak [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) doğruluğunu ciddi ölçüde artırır ve çift taraflı baskı hatalarını önler."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım adım: Yan PDF sayfalarını düzeltme",
+          "paragraphs": [
+            "Tarayıcınızda [PDF Döndür](/rotate-pdf) aracını açın:"
+          ],
+          "bullets": [
+            "Adım 1: PDF dosyanızı çalışma alanına sürükleyin.",
+            "Adım 2: Tümünü birlikte veya tek tek küçük resimleri çevirin.",
+            "Adım 3: Tüm sayfalar dik durana kadar 90° veya 180° uygulayın.",
+            "Adım 4: Filigransız kalıcı PDF dosyanızı indirin."
+          ]
+        },
+        {
+          "heading": "Pratik örnekler ve yaygın hatalardan kaçınma",
+          "paragraphs": [
+            "Mühendislik dosyalarında dikey metin ile geniş tablolar karışık olabilir; tümünü döndürmek yerine yalnızca yan ekleri çevirin. Sıra da bozuksa hemen ardından [PDF Sayfalarını Sırala](/reorder-pdf-pages) veya [Düzenle, Sil ve Numaralandır](/blog/organize-delete-number-pdf-pages-guide) rehberine geçin. E-postayla paylaşmadan önce dosyayı yeni sekmede ve telefonda kısa süre kontrol ederseniz tüm başlık ve imzaların dik açıldığından emin olursunuz.",
+            "Bir sözleşmeyi çift taraflı yazdırmadan ya da taranmış evrakları resmi bir portala yüklemeden önce tüm küçük resimleri on saniye boyunca gözden geçirin. Bu basit alışkanlık kâğıt israfını, ters baskıları ve alıcıların eğri dosya şikâyetlerini tamamen önler. Kalıcı olarak düzeltilen kopyayı `Belge_Duz.pdf` gibi açık bir adla kaydedin ve orijinal taramayı yedek olarak saklayın. Tüm kalıcı döndürme işlemi dış sunucuya yükleme yapmadan yalnızca tarayıcı belleğinizde yerel gerçekleştiği için kimlik fotokopileri, faturalar ve sağlık belgeleri cihazınızda güvende kalır ve tüm okuyucularda dik açılır.",
+            "Sonrasında belgeyi birleştirmeniz, numaralandırmanız veya sıkıştırmanız gerektiğinde doğru sayfa yönü OCR tanıma ve çift taraflı ofis baskısının sorunsuz ilerlemesini sağlar. Dosyayı göndermeden önce yeni bir tarayıcı penceresinde ilk ve son sayfayı kısaca açıp doğrulayın."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "E-postayla gönderdiğimde sayfalar dik kalır mı?",
+          "answer": "Evet. Kalıcı /Rotate değeri Chrome, Edge, Adobe Reader, Mac ve telefonda geçerlidir."
+        },
+        {
+          "question": "Sadece tek bir sayfayı döndürebilir miyim?",
+          "answer": "Evet. Her küçük resmin kendine ait bağımsız döndürme düğmesi vardır."
+        },
+        {
+          "question": "Döndürme işlemi kalite kaybı yapar mı?",
+          "answer": "Hayır. Döndürme meta verisini güncellemek tamamen kayıpsızdır."
+        }
+      ],
+      "conclusion": [
+        "Yan ve ters taramaları saniyeler içinde kalıcı ve gizli biçimde düzeltin. Şimdi [PDF Döndür](/rotate-pdf) aracını açın."
+      ],
+      "readTime": "4 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "pl",
+      "slug": "obroc-strony-pdf-na-stale-za-darmo",
+      "title": "Obróć strony PDF na stałe: Napraw przekręcone i odwrócone skany",
+      "shortTitle": "Obróć strony PDF",
+      "category": "Poradniki organizacji",
+      "tags": [
+        "Obróć PDF",
+        "Odwrócony PDF",
+        "90 stopni",
+        "Skany PDF"
+      ],
+      "seoTitle": "Obróć PDF na stałe za darmo — 90°, 180° i 270°",
+      "seoDescription": "Obróć wszystkie lub wybrane strony PDF o 90°, 180° lub 270° na stałe z podglądem miniatur lokalnie w przeglądarce bez utraty jakości i wysyłania plików.",
+      "keywords": [
+        "obróć PDF na stałe",
+        "napraw PDF do góry nogami",
+        "obróć jedną stronę PDF",
+        "obrót PDF 90 stopni"
+      ],
+      "featuredImageAlt": "Trwały obrót bokiem lub odwrotnie zeskanowanych stron PDF o 90, 180 lub 270 stopni",
+      "visualGuideAlt": "Poradnik Obróć PDF porównujący tymczasowy widok i trwałe /Rotate",
+      "visualGuideCaption": "Zapisuje trwałe metadane /Rotate, dzięki czemu każda strona otwiera się prosto we wszystkich czytnikach.",
+      "excerpt": "Obrót w przeglądarce działa tylko tymczasowo. Zapisz właściwą orientację PDF na stałe bez utraty ostrości.",
+      "intro": [
+        "Po skanowaniu dwustronnym lub zdjęciach z telefonu część stron bywa obrócona bokiem albo do góry nogami. Przycisk obrotu w czytniku nie zapisuje zmiany w samym pliku.",
+        "Dzięki [Obróć PDF](/rotate-pdf) na PDF-Converter7 zapisujesz trwały kąt (/Rotate) lokalnie w przeglądarce bez ponownej kompresji."
+      ],
+      "sections": [
+        {
+          "heading": "Tymczasowy obrót widoku vs. trwały obrót PDF",
+          "paragraphs": [
+            "Darmowe czytniki zmieniają wyłącznie chwilowy podgląd ekranu. Trwały obrót aktualizuje strukturę strony, zachowując wektorowy tekst, linki i ostrość skanu."
+          ],
+          "bullets": [
+            "Na stałe zapisuje 90°, 180° lub 270° wewnątrz pliku PDF.",
+            "Poprawia pojedyncze strony bez ruszania pozostałych.",
+            "Zero rekompresji i bez wysyłania prywatnych skanów."
+          ],
+          "subsections": [
+            {
+              "heading": "Dlaczego zawsze obracać przed OCR",
+              "paragraphs": [
+                "Rozpoznawanie tekstu wymaga poziomych wierszy. Wcześniejsze wyprostowanie mocno poprawia dokładność [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) oraz wydruk dwustronny."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: prostowanie krzywych stron PDF",
+          "paragraphs": [
+            "Otwórz [Obróć PDF](/rotate-pdf) w przeglądarce:"
+          ],
+          "bullets": [
+            "Krok 1: Przeciągnij plik PDF do obszaru roboczego.",
+            "Krok 2: Obróć wszystkie razem lub kliknij wybrane miniatury.",
+            "Krok 3: Ustaw 90° albo 180°, aż każda strona stanie prosto.",
+            "Krok 4: Pobierz trwale zapisany PDF bez znaku wodnego."
+          ]
+        },
+        {
+          "heading": "Przykłady użycia i unikanie pomyłek",
+          "paragraphs": [
+            "Raporty techniczne często mieszają tekst pionowy z szerokimi tabelami: obracaj wyłącznie krzywe załączniki. Gdy pomieszała się też kolejność, użyj [Zmień kolejność stron](/reorder-pdf-pages) lub poradnika [Organizuj, usuwaj i numeruj](/blog/organize-delete-number-pdf-pages-guide). Po zapisaniu otwórz plik w nowej karcie i na telefonie, aby potwierdzić prosty układ przed wysyłką mailem.",
+            "Przed dwustronnym wydrukiem umowy lub wysłaniem zeskanowanych zaświadczeń na portal urzędowy poświęć dziesięć sekund na szybkie przejrzenie wszystkich miniatur. Ten prosty nawyk pozwala uniknąć błędnych wydruków, straty papieru i próśb odbiorców o ponowne przesłanie pliku. Zapisz trwale poprawioną kopię pod czytelną nazwą, na przykład `Dokument_Prosto.pdf`, zostawiając oryginał jako kopię zapasową. Ponieważ cały zapis trwałego kąta obrotu odbywa się wyłącznie w lokalnej pamięci przeglądarki, dowody osobiste, rachunki i dokumenty medyczne nigdy nie trafiają na obce serwery i zawsze otwierają się prosto na każdym urządzeniu.",
+            "Gdy później łączysz, numerujesz lub kompresujesz dokument, właściwa orientacja gwarantuje bezbłędną pracę OCR i dwustronnego druku biurowego. Przed wysłaniem otwórz jeszcze pierwszą oraz ostatnią stronę w nowym oknie przeglądarki, aby potwierdzić trwały zapis kąta obrotu.",
+            "Przed wysłaniem zeskanowanego dokumentu do urzędu lub klienta otwórz zapisany plik ponownie na komputerze i telefonie, aby potwierdzić trwałe pionowe ułożenie każdej obróconej strony na różnych urządzeniach."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy strony pozostaną proste po wysłaniu mailem?",
+          "answer": "Tak. Stały parametr /Rotate obsługują Chrome, Edge, Adobe Reader, Mac Preview oraz urządzenia mobilne."
+        },
+        {
+          "question": "Czy obrócę tylko jedną stronę?",
+          "answer": "Tak. Każda miniatura posiada osobne przyciski niezależnego obrotu."
+        },
+        {
+          "question": "Czy obracanie pogarsza ostrość tekstu?",
+          "answer": "Nie. Zmiana metadanych obrotu jest całkowicie bezstratna."
+        }
+      ],
+      "conclusion": [
+        "Wyprostuj krzywe skany na stałe i prywatnie w kilka sekund. Otwórz [Obróć PDF](/rotate-pdf) teraz."
+      ],
+      "readTime": "4 min czytania"
+    },
+    "id": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "id",
+      "slug": "putar-halaman-pdf-permanen-gratis",
+      "title": "Putar Halaman PDF Permanen: Perbaiki Scan Miring & Terbalik",
+      "shortTitle": "Putar Halaman PDF",
+      "category": "Panduan Pengaturan",
+      "tags": [
+        "Putar PDF",
+        "Perbaiki PDF Terbalik",
+        "90 Derajat",
+        "Scan PDF"
+      ],
+      "seoTitle": "Putar PDF Permanen Gratis — 90°, 180° & 270°",
+      "seoDescription": "Putar semua atau halaman tertentu PDF sebesar 90°, 180°, atau 270° secara permanen dengan thumbnail langsung di browser tanpa menurunkan kualitas.",
+      "keywords": [
+        "putar PDF permanen",
+        "perbaiki PDF terbalik",
+        "putar satu halaman PDF",
+        "rotasi PDF 90 derajat"
+      ],
+      "featuredImageAlt": "Memutar halaman scan PDF miring atau terbalik secara permanen 90, 180, atau 270 derajat",
+      "visualGuideAlt": "Panduan visual Putar PDF antara rotasi sementara dan /Rotate permanen",
+      "visualGuideCaption": "Menyimpan metadata /Rotate permanen agar setiap halaman terbuka tegak di semua pembaca.",
+      "excerpt": "Tombol putar di viewer hanya sementara. Simpan posisi tegak halaman PDF secara permanen tanpa buram.",
+      "intro": [
+        "Setelah memindai dokumen bolak-balik atau memotret struk dari ponsel, beberapa halaman sering miring atau terbalik. Fitur putar di pembaca PDF tidak menyimpan perubahan.",
+        "Dengan [Putar PDF](/rotate-pdf) di PDF-Converter7, sudut permanen (/Rotate) langsung disimpan lokal di browser tanpa kompresi ulang."
+      ],
+      "sections": [
+        {
+          "heading": "Rotasi tampilan sementara vs. rotasi permanen PDF",
+          "paragraphs": [
+            "Pembaca gratis hanya memutar layar Anda saat itu saja. Rotasi permanen memperbarui metadata halaman sambil mempertahankan teks vektor, tautan, dan ketajaman scan."
+          ],
+          "bullets": [
+            "Menyimpan sudut 90°, 180°, atau 270° permanen di dalam file.",
+            "Memutar satu halaman miring tanpa mengganggu halaman lain.",
+            "Tanpa kompresi ulang dan tanpa unggah scan pribadi."
+          ],
+          "subsections": [
+            {
+              "heading": "Mengapa harus memutar sebelum menjalankan OCR",
+              "paragraphs": [
+                "Mesin OCR membaca baris teks mendatar. Meluruskan halaman lebih dulu meningkatkan akurasi [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) dan mencegah salah balik saat cetak dupleks."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah mudah meluruskan halaman PDF miring",
+          "paragraphs": [
+            "Buka [Putar PDF](/rotate-pdf) di browser Anda:"
+          ],
+          "bullets": [
+            "Langkah 1: Seret file PDF ke area kerja.",
+            "Langkah 2: Putar semua sekaligus atau klik tombol tiap thumbnail.",
+            "Langkah 3: Putar 90° atau 180° hingga semua terlihat tegak.",
+            "Langkah 4: Unduh PDF permanen tanpa tanda air."
+          ]
+        },
+        {
+          "heading": "Contoh praktis dan kesalahan umum",
+          "paragraphs": [
+            "Laporan teknik sering mencampur halaman tegak dan tabel lebar: putar hanya lampiran yang miring. Jika urutan juga teracak, lanjutkan dengan [Urutkan Halaman PDF](/reorder-pdf-pages) atau panduan [Atur, Hapus & Nomor Halaman](/blog/organize-delete-number-pdf-pages-guide). Cek ulang hasil di tab baru dan ponsel sebelum mengirim via email.",
+            "Sebelum mencetak kontrak secara bolak-balik atau mengunggah dokumen pindaian ke portal resmi maupun bank, luangkan sepuluh detik untuk meninjau semua thumbnail berdampingan. Kebiasaan kecil ini mencegah pemborosan kertas, hasil cetak terbalik, dan keluhan penerima karena lampiran miring. Simpan salinan yang telah diperbaiki permanen dengan nama jelas seperti `Dokumen_Lurus.pdf` sambil menjaga file asli sebagai cadangan. Karena seluruh proses penulisan rotasi permanen berjalan lokal di memori browser Anda, dokumen identitas, bukti gaji, dan catatan medis tetap aman tanpa pernah dikirim ke server luar serta terbuka tegak di mana saja.",
+            "Jika selanjutnya Anda ingin menggabungkan, memberi nomor halaman, atau mengompres file, orientasi yang sudah tegak memastikan proses OCR dan cetak bolak-balik berjalan mulus. Buka halaman pertama dan terakhir di jendela browser baru sebelum mengirim file kepada penerima."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah halaman tetap tegak saat dikirim ke orang lain?",
+          "answer": "Ya. Metadata /Rotate permanen dibaca Chrome, Edge, Adobe Reader, Mac, dan ponsel."
+        },
+        {
+          "question": "Bisakah memutar hanya satu halaman saja?",
+          "answer": "Ya. Setiap thumbnail memiliki tombol putar independen."
+        },
+        {
+          "question": "Apakah memutar PDF menurunkan ketajaman?",
+          "answer": "Tidak. Pembaruan metadata rotasi sepenuhnya tanpa kehilangan kualitas."
+        }
+      ],
+      "conclusion": [
+        "Luruskan hasil scan miring secara permanen dan aman dalam hitungan detik. Buka [Putar PDF](/rotate-pdf) sekarang."
+      ],
+      "readTime": "4 mnt baca"
+    },
+    "th": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "th",
+      "slug": "mun-na-pdf-thawon-kae-na-klaphua-fri",
+      "title": "หมุนหน้า PDF แบบถาวร: แก้เอกสารสแกนเอียงและกลับหัว",
+      "shortTitle": "หมุนหน้า PDF",
+      "category": "คู่มือจัดการหน้า",
+      "tags": [
+        "หมุน PDF",
+        "แก้ PDF กลับหัว",
+        "90 องศา",
+        "ไฟล์สแกน"
+      ],
+      "seoTitle": "หมุน PDF ถาวรฟรี — แก้เอียง 90°, 180° & 270°",
+      "seoDescription": "หมุนทุกหน้าหรือเฉพาะบางหน้าของ PDF เป็น 90°, 180° หรือ 270° แบบถาวรพร้อมภาพตัวอย่างในเบราว์เซอร์ โดยไม่ลดความคมชัดและไม่อัปโหลดไฟล์",
+      "keywords": [
+        "หมุน PDF ถาวร",
+        "แก้ PDF กลับหัว",
+        "หมุนหน้าเดียว PDF",
+        "หมุน PDF 90 องศา"
+      ],
+      "featuredImageAlt": "การหมุนหน้า PDF สแกนที่เอียงหรือกลับหัวแบบถาวร 90, 180 หรือ 270 องศา",
+      "visualGuideAlt": "แผนภาพหมุน PDF เปรียบเทียบการหมุนชั่วคราวกับ /Rotate ถาวร",
+      "visualGuideCaption": "บันทึกข้อมูล /Rotate ถาวรเพื่อให้เอกสารเปิดตรงในทุกโปรแกรมอ่านและเครื่องพิมพ์",
+      "excerpt": "ปุ่มหมุนในโปรแกรมอ่านเป็นแค่ชั่วคราว เรียนรู้วิธีหมุนหน้า PDF แบบถาวรโดยไม่ลดคุณภาพ",
+      "intro": [
+        "หลังสแกนสองหน้าหรือถ่ายรูปใบเสร็จ บางหน้ามักเอียงหรือกลับหัว การกดหมุนในโปรแกรมอ่านไม่ได้บันทึกไว้ในไฟล์จริง",
+        "ด้วย [หมุน PDF](/rotate-pdf) บน PDF-Converter7 คุณบันทึกมุม /Rotate ถาวรได้ในเบราว์เซอร์ทันทีโดยไม่บีบอัดซ้ำ"
+      ],
+      "sections": [
+        {
+          "heading": "หมุนชั่วคราวเทียบกับการหมุนถาวร",
+          "paragraphs": [
+            "ตัวอ่านฟรีเปลี่ยนแค่มุมมองบนหน้าจอคุณ แต่การหมุนถาวรจะอัปเดตข้อมูลหน้าโดยคงข้อความเวกเตอร์ ลิงก์ และความคมชัดเดิมไว้ครบ"
+          ],
+          "bullets": [
+            "บันทึก 90°, 180° หรือ 270° ถาวรลงในไฟล์",
+            "แก้เฉพาะบางหน้าโดยไม่รบกวนหน้าอื่น",
+            "ไม่บีบอัดซ้ำและไม่อัปโหลดเอกสารส่วนตัว"
+          ],
+          "subsections": [
+            {
+              "heading": "เหตุใดควรหมุนก่อนทำ OCR",
+              "paragraphs": [
+                "ระบบอ่านตัวอักษรต้องการบรรทัดแนวนอนที่ตรง การหมุนก่อนช่วยเพิ่มความแม่นยำของ [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) อย่างชัดเจน"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการปรับหน้า PDF ให้ตั้งตรง",
+          "paragraphs": [
+            "เปิด [หมุน PDF](/rotate-pdf) ในเบราว์เซอร์:"
+          ],
+          "bullets": [
+            "ขั้นตอน 1: ลากไฟล์ PDF ลงพื้นที่ทำงาน",
+            "ขั้นตอน 2: หมุนทั้งหมดหรือคลิกเฉพาะภาพตัวอย่างที่เอียง",
+            "ขั้นตอน 3: หมุน 90° หรือ 180° จนทุกหน้าตั้งตรง",
+            "ขั้นตอน 4: ดาวน์โหลด PDF ถาวรไร้ลายน้ำ"
+          ]
+        },
+        {
+          "heading": "ตัวอย่างและข้อควรระวัง",
+          "paragraphs": [
+            "รายงานที่มีทั้งแนวตั้งและตารางแนวนอนควรหมุนเฉพาะหน้าแนวนอน หากลำดับสลับกันให้ต่อด้วย [เรียงหน้า PDF](/reorder-pdf-pages) หรือดูคู่มือ [จัดเรียง ลบ และใส่เลขหน้า](/blog/organize-delete-number-pdf-pages-guide) ตรวจไฟล์ในแท็บใหม่และมือถือก่อนส่งเสมอ",
+            "ก่อนพิมพ์เอกสารแบบสองหน้าหรืออัปโหลดไฟล์สแกนขึ้นพอร์ทัลทางการ ควรสละเวลาสิบวินาทีตรวจดูภาพตัวอย่างทุกหน้าให้ตั้งตรงเสียก่อน วิธีนี้ช่วยป้องกันการพิมพ์ผิดพลาดและลดปัญหาผู้รับเปิดเจอหน้าเอียงหรือกลับหัว บันทึกไฟล์ที่แก้ถาวรแล้วด้วยชื่อชัดเจนเช่น `Document_Straight.pdf` และเก็บต้นฉบับไว้สำรองเสมอ เนื่องจากกระบวนการหมุนถาวรทั้งหมดทำงานในหน่วยความจำเบราว์เซอร์ของคุณโดยตรง เอกสารส่วนตัว บัตรประชาชน และใบเสร็จจึงไม่ถูกอัปโหลดขึ้นเซิร์ฟเวอร์ภายนอก"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ส่งทางอีเมลแล้วหน้าจะยังตั้งตรงไหม",
+          "answer": "ตรงแน่นอน เพราะค่า /Rotate ถาวรทำงานบน Chrome, Edge, Acrobat, Mac และมือถือ"
+        },
+        {
+          "question": "หมุนแค่หน้าเดียวได้หรือไม่",
+          "answer": "ได้ แต่ละภาพตัวอย่างมีปุ่มหมุนแยกอิสระ"
+        },
+        {
+          "question": "การหมุนทำให้ความชัดลดลงไหม",
+          "answer": "ไม่ลดลง เพราะเป็นการแก้ข้อมูลเมตาแบบไม่สูญเสียคุณภาพ"
+        }
+      ],
+      "conclusion": [
+        "แก้หน้าสแกนเอียงแบบถาวรและเป็นส่วนตัวได้ในไม่กี่วินาที เปิด [หมุน PDF](/rotate-pdf) เลย"
+      ],
+      "readTime": "อ่าน 4 นาที"
+    },
+    "vi": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "vi",
+      "slug": "xoay-trang-pdf-vinh-vien-mien-phi",
+      "title": "Xoay trang PDF vĩnh viễn: Sửa bản quét ngang và lộn ngược",
+      "shortTitle": "Xoay trang PDF",
+      "category": "Hướng dẫn sắp xếp",
+      "tags": [
+        "Xoay PDF",
+        "Sửa PDF ngược",
+        "90 độ",
+        "Bản quét PDF"
+      ],
+      "seoTitle": "Xoay PDF vĩnh viễn miễn phí — 90°, 180° & 270°",
+      "seoDescription": "Xoay toàn bộ hoặc từng trang PDF 90°, 180° hoặc 270° vĩnh viễn với ảnh thu nhỏ trực tiếp trên trình duyệt mà không giảm nét hay tải tệp lên.",
+      "keywords": [
+        "xoay PDF vĩnh viễn",
+        "sửa PDF bị ngược",
+        "xoay một trang PDF",
+        "xoay PDF 90 độ"
+      ],
+      "featuredImageAlt": "Xoay vĩnh viễn các trang PDF quét ngang hoặc ngược 90, 180 hoặc 270 độ",
+      "visualGuideAlt": "Sơ đồ Xoay PDF so sánh xoay tạm thời và /Rotate vĩnh viễn",
+      "visualGuideCaption": "Lưu thông số /Rotate vĩnh viễn để mọi trình đọc và máy in đều hiển thị thẳng.",
+      "excerpt": "Nút xoay trong trình đọc chỉ có tác dụng tạm thời. Hãy lưu hướng chuẩn vĩnh viễn cho PDF ngay trên trình duyệt.",
+      "intro": [
+        "Khi quét hai mặt hoặc chụp hóa đơn bằng điện thoại, nhiều trang hay bị nghiêng hoặc ngược đầu. Nút xoay trên trình đọc không lưu lại thay đổi.",
+        "Với [Xoay PDF](/rotate-pdf) trên PDF-Converter7, góc xoay vĩnh viễn (/Rotate) được ghi thẳng trong trình duyệt mà không nén lại."
+      ],
+      "sections": [
+        {
+          "heading": "Xoay tạm trên trình đọc so với xoay vĩnh viễn",
+          "paragraphs": [
+            "Trình đọc miễn phí chỉ đổi góc nhìn trên màn hình bạn. Xoay vĩnh viễn cập nhật dữ liệu trang, giữ nguyên chữ vector, liên kết và độ nét bản quét."
+          ],
+          "bullets": [
+            "Lưu cố định 90°, 180° hoặc 270° ngay trong tệp.",
+            "Chỉnh từng trang lệch mà không ảnh hưởng trang khác.",
+            "Không nén lại và không tải tài liệu riêng tư lên mạng."
+          ],
+          "subsections": [
+            {
+              "heading": "Vì sao luôn nên xoay trước khi chạy OCR",
+              "paragraphs": [
+                "OCR đọc tốt nhất khi dòng chữ nằm ngang thẳng. Chỉnh thẳng trước giúp tăng rõ độ chính xác của [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) và tránh in hai mặt ngược chiều."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước xoay thẳng trang PDF bị lệch",
+          "paragraphs": [
+            "Mở [Xoay PDF](/rotate-pdf) trên trình duyệt:"
+          ],
+          "bullets": [
+            "Bước 1: Kéo thả tệp PDF vào khung làm việc.",
+            "Bước 2: Xoay tất cả hoặc bấm nút trên từng ảnh thu nhỏ.",
+            "Bước 3: Xoay 90° hoặc 180° tới khi mọi trang thẳng đứng.",
+            "Bước 4: Tải tệp PDF đã lưu vĩnh viễn không đóng dấu."
+          ]
+        },
+        {
+          "heading": "Ví dụ thực tế và tránh lỗi thường gặp",
+          "paragraphs": [
+            "Báo cáo kỹ thuật hay trộn trang dọc và bảng ngang: chỉ xoay các phụ lục nghiêng thôi. Nếu thứ tự cũng lộn xộn, tiếp tục với [Sắp xếp lại trang PDF](/reorder-pdf-pages) hoặc bài [Tổ chức, xóa & đánh số trang](/blog/organize-delete-number-pdf-pages-guide). Mở lại tệp ở thẻ mới và điện thoại trước khi gửi.",
+            "Trước khi in hai mặt hợp đồng hoặc tải bản quét lên cổng dịch vụ công, hãy dành mười giây kiểm tra lại toàn bộ ảnh thu nhỏ cho ngay ngắn để tránh in hỏng và bị trả lại hồ sơ. Nên lưu tệp mới với tên rõ ràng như `Tai_Lieu_Thang.pdf` và giữ bản gốc dự phòng. Vì toàn bộ thao tác ghi góc xoay vĩnh viễn đều chạy cục bộ trong bộ nhớ trình duyệt nên giấy tờ tùy thân, hóa đơn và hồ sơ cá nhân hoàn toàn an toàn, không bao giờ tải lên máy chủ ngoài."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Gửi email đi các trang có giữ nguyên thẳng không?",
+          "answer": "Có, giá trị /Rotate vĩnh viễn hoạt động trên Chrome, Edge, Adobe Reader, Mac và di động."
+        },
+        {
+          "question": "Có xoay riêng một trang được không?",
+          "answer": "Có, mỗi ảnh thu nhỏ có nút xoay độc lập riêng."
+        },
+        {
+          "question": "Xoay trang có làm mờ chữ không?",
+          "answer": "Không, cập nhật siêu dữ liệu xoay hoàn toàn không mất nét."
+        }
+      ],
+      "conclusion": [
+        "Chỉnh thẳng bản quét nghiêng vĩnh viễn và an toàn chỉ trong vài giây. Mở [Xoay PDF](/rotate-pdf) ngay."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "sv",
+      "slug": "rotera-pdf-sidor-permanent-gratis",
+      "title": "Rotera PDF-sidor permanent: Rätta skeva och upp-och-ner-skanningar",
+      "shortTitle": "Rotera PDF-sidor",
+      "category": "Organisationsguider",
+      "tags": [
+        "Rotera PDF",
+        "Vänd PDF rätt",
+        "90 grader",
+        "Skannad PDF"
+      ],
+      "seoTitle": "Rotera PDF permanent gratis — 90°, 180° & 270°",
+      "seoDescription": "Rotera alla eller enskilda PDF-sidor 90°, 180° eller 270° permanent med miniatyrer i webbläsaren helt utan kvalitetsförlust eller uppladdning.",
+      "keywords": [
+        "rotera PDF permanent",
+        "vända upp och ner PDF",
+        "rotera en sida i PDF",
+        "rotera PDF 90 grader"
+      ],
+      "featuredImageAlt": "Permanent rotation av liggande eller upp-och-ner-skannade PDF-sidor i 90, 180 eller 270 grader",
+      "visualGuideAlt": "Visuell guide Rotera PDF mellan tillfällig visning och permanent /Rotate",
+      "visualGuideCaption": "Sparar permanenta /Rotate-metadata så att varje sida öppnas upprätt i alla läsare.",
+      "excerpt": "Läsaressans roteringsknapp är bara tillfällig. Spara rätt PDF-riktning permanent utan kvalitetsförlust.",
+      "intro": [
+        "Efter dubbelsidig skanning eller mobilfoton hamnar sidor ofta på sidan eller upp och ner. Visarens roteringsknapp sparar inte ändringen i filen.",
+        "Med [Rotera PDF](/rotate-pdf) på PDF-Converter7 skriver du in den permanenta /Rotate-vinkeln lokalt i webbläsaren utan omkomprimering."
+      ],
+      "sections": [
+        {
+          "heading": "Tillfällig visningsrotation vs. permanent PDF-rotation",
+          "paragraphs": [
+            "Gratis läsare ändrar bara din nuvarande skärmvy. Permanent rotation uppdaterar sidans data med vektortext, länkar och upplösning helt orörda."
+          ],
+          "bullets": [
+            "Sparar 90°, 180° eller 270° permanent i filen.",
+            "Justerar enstaka sidor utan att påverka resten.",
+            "Ingen omkomprimering eller uppladdning av privata skanningar."
+          ],
+          "subsections": [
+            {
+              "heading": "Varför du alltid ska rotera före OCR",
+              "paragraphs": [
+                "Textigenkänning förväntar sig raka horisontella rader. Att räta upp sidorna först höjer träffsäkerheten i [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) rejält och förbättrar dubbelsidig utskrift."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: räta upp skeva PDF-sidor",
+          "paragraphs": [
+            "Öppna [Rotera PDF](/rotate-pdf) i webbläsaren:"
+          ],
+          "bullets": [
+            "Steg 1: Dra in din PDF-fil i arbetsytan.",
+            "Steg 2: Rotera alla ihop eller klicka på enskilda miniatyrer.",
+            "Steg 3: Vrid 90° eller 180° tills varje sida står rakt.",
+            "Steg 4: Ladda ner din permanent sparade PDF utan vattenstämpel."
+          ]
+        },
+        {
+          "heading": "Praktiska exempel och vanliga misstag",
+          "paragraphs": [
+            "Tekniska rapporter blandar ofta stående text med breda tabeller: vrid bara de skeva bilagorna. Om ordningen också är fel, fortsätt med [Ordna om PDF-sidor](/reorder-pdf-pages) eller guiden [Organisera, radera & numrera](/blog/organize-delete-number-pdf-pages-guide). Öppna den sparade filen i en ny flik och i mobilen innan du skickar.",
+            "Innan du skriver ut ett avtal dubbelsidigt eller laddar upp skannade intyg till en myndighetsportal är det värt att ögna igenom alla miniatyrer i tio sekunder. Den enkla vanan sparar både papper och tid och förhindrar att mottagare får sneda eller upp-och-ner-vända bilagor. Spara den permanent justerade kopian under ett tydligt namn som `Dokument_Ratt.pdf` och behåll originalet som säkerhetskopia. Eftersom hela den permanenta rotationen sker lokalt i webbläsarens minne lämnar id-handlingar, kvitton och avtal aldrig din enhet och öppnas upprätt i alla läsare.",
+            "När du sedan vill slå ihop, numrera eller komprimera dokumentet ger rätt riktning både bättre OCR-resultat och problemfri dubbelsidig utskrift. Öppna första och sista sidan i ett nytt webbläsarfönster innan du mejlar filen, så vet du säkert att vridningen sparats permanent."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Förblir sidorna raka när jag mejlar filen?",
+          "answer": "Ja. Den permanenta /Rotate-flaggan läses av Chrome, Edge, Adobe Reader, Mac Preview och mobiler."
+        },
+        {
+          "question": "Kan jag rotera bara en enda sida?",
+          "answer": "Ja. Varje miniatyr har egna oberoende knappar."
+        },
+        {
+          "question": "Försämras skärpan vid rotation?",
+          "answer": "Nej. Uppdatering av rotationsmetadata är helt förlustfri."
+        }
+      ],
+      "conclusion": [
+        "Rätta skeva skanningar permanent och privat på några sekunder. Öppna [Rotera PDF](/rotate-pdf) nu."
+      ],
+      "readTime": "4 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "ca",
+      "slug": "girar-pagines-pdf-permanentment-gratis",
+      "title": "Girar pàgines PDF permanentment: Corregeix escanejos torts",
+      "shortTitle": "Girar pàgines PDF",
+      "category": "Guies d'organització",
+      "tags": [
+        "Girar PDF",
+        "Rotar pàgines",
+        "90 graus",
+        "Escanejos PDF"
+      ],
+      "seoTitle": "Girar PDF permanentment gratis — 90°, 180° i 270°",
+      "seoDescription": "Gira totes o pàgines individuals d'un PDF 90°, 180° o 270° permanentment amb miniatures al navegador sense perdre qualitat ni pujar fitxers.",
+      "keywords": [
+        "girar PDF permanentment",
+        "arreglar PDF cap per avall",
+        "girar una sola pàgina PDF",
+        "rotar PDF 90 graus"
+      ],
+      "featuredImageAlt": "Rotació permanent de pàgines PDF escanejades de costat o al revés en 90, 180 o 270 graus",
+      "visualGuideAlt": "Guia visual Girar PDF entre rotació temporal i permanent",
+      "visualGuideCaption": "Desa metadades /Rotate permanents perquè s'obri dret a qualsevol lector.",
+      "excerpt": "Girar al lector és temporal. Desa la posició correcta del PDF permanentment sense perdre nitidesa.",
+      "intro": [
+        "Després d'escanejar a doble cara o fer fotos amb el mòbil, algunes pàgines queden de costat o cap per avall. El botó girar del lector no desa el canvi.",
+        "Amb [Girar PDF](/rotate-pdf) a PDF-Converter7 deses l'angle permanent (/Rotate) localment al navegador sense recomprimir."
+      ],
+      "sections": [
+        {
+          "heading": "Rotació temporal del lector vs. rotació permanent",
+          "paragraphs": [
+            "Els lectors gratuïts només canvien la vista momentània. La rotació permanent actualitza les dades internes mantenint textos vectorials, enllaços i resolució."
+          ],
+          "bullets": [
+            "Desa 90°, 180° o 270° permanentment dins el PDF.",
+            "Permet corregir una sola pàgina sense tocar les altres.",
+            "Sense recomprimir ni pujar escanejos privats."
+          ],
+          "subsections": [
+            {
+              "heading": "Per què girar sempre abans de fer OCR",
+              "paragraphs": [
+                "El reconeixement de text necessita línies horitzontals dretes. Redreçar primer millora molt [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) i la impressió."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: redreçar pàgines PDF",
+          "paragraphs": [
+            "Obre [Girar PDF](/rotate-pdf) des del navegador:"
+          ],
+          "bullets": [
+            "Pas 1: Carrega el fitxer PDF a l'àrea de treball.",
+            "Pas 2: Gira totes juntes o clica les miniatures individuals.",
+            "Pas 3: Rota 90° o 180° fins que totes quedin dretes.",
+            "Pas 4: Descarrega el PDF permanent sense marques d'aigua."
+          ]
+        },
+        {
+          "heading": "Exemples pràctics i errors habituals",
+          "paragraphs": [
+            "Els informes tècnics barregen text vertical amb taules horitzontals: gira només els annexos torts. Si l'ordre està desendreçat usa [Reordenar pàgines PDF](/reorder-pdf-pages) o [Organitzar, suprimir i numerar](/blog/organize-delete-number-pdf-pages-guide). Comprova el fitxer en una pestanya nova i al mòbil abans d'enviar-lo.",
+            "Abans d'imprimir un contracte a doble cara o pujar documents escanejats a un portal oficial, dedica deu segons a revisar totes les miniatures. Aquest hàbit senzill evita reimpressions innecessàries, malbaratament de paper i incidències amb adjunts torts o cap per avall. Desa la còpia corregida permanentment amb un nom clar com `Document_Dret.pdf` conservant l'original com a còpia de seguretat. Com que tota la gravació de rotació permanent es fa localment dins la memòria del navegador, documents d'identitat, factures i contractes no surten mai del teu dispositiu i s'obren drets a tot arreu.",
+            "Si després vols unir, numerar o comprimir el document, la direcció correcta assegura un OCR precís i una impressió a doble cara sense errors. Obre la primera i última pàgina en una finestra nova abans d'enviar-lo per confirmar el canvi."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Les pàgines seguiran dretes quan enviï el PDF?",
+          "answer": "Sí. El valor /Rotate permanent funciona a Chrome, Edge, Adobe Reader, Mac i mòbil."
+        },
+        {
+          "question": "Puc girar només una pàgina?",
+          "answer": "Sí. Cada miniatura disposa dels seus propis botons."
+        },
+        {
+          "question": "Girar baixa la qualitat del PDF?",
+          "answer": "No. Actualitzar metadades de rotació no perd nitidesa."
+        }
+      ],
+      "conclusion": [
+        "Redreça els escanejos torts permanentment i en privat. Obre ara [Girar PDF](/rotate-pdf)."
+      ],
+      "readTime": "4 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "bg",
+      "slug": "zavartane-pdf-stranitsi-zavinagi-bezplatno",
+      "title": "Завъртане на PDF страници завинаги: оправете обърнати сканове",
+      "shortTitle": "Завъртане на PDF",
+      "category": "Ръководства за организация",
+      "tags": [
+        "Завъртане на PDF",
+        "Обърнат PDF",
+        "90 градуса",
+        "Сканове"
+      ],
+      "seoTitle": "Завъртане на PDF завинаги безплатно — 90°, 180°, 270°",
+      "seoDescription": "Завъртете всички или отделни PDF страници на 90°, 180° или 270° завинаги с преглед на миниатюри в браузъра без загуба на качество и без качване.",
+      "keywords": [
+        "завъртане на PDF завинаги",
+        "оправяне на обърнат PDF",
+        "завъртане една страница PDF",
+        "PDF 90 градуса"
+      ],
+      "featuredImageAlt": "Постоянно завъртане на странични или обърнати сканирани PDF страници на 90, 180 или 270 градуса",
+      "visualGuideAlt": "Визуално ръководство Завъртане на PDF: временен преглед срещу постоянно /Rotate",
+      "visualGuideCaption": "Записва постоянни /Rotate метаданни, за да се отваря файлът изправен навсякъде.",
+      "excerpt": "Бутонът за завъртане в четеца е временен. Запазете правата ориентация на PDF завинаги без загуба.",
+      "intro": [
+        "След двустранно сканиране или снимка от телефон някои страници излизат настрани или обърнати. Завъртането в четеца обикновено не се запазва.",
+        "С [Завърти PDF](/rotate-pdf) на PDF-Converter7 записвате постоянен /Rotate ъгъл локално в браузъра без повторна компресия."
+      ],
+      "sections": [
+        {
+          "heading": "Временно завъртане срещу постоянно завъртане",
+          "paragraphs": [
+            "Безплатните четци променят само текущия екран. Постоянното завъртане обновява данните за страницата, пазейки векторния текст, линковете и яснотата."
+          ],
+          "bullets": [
+            "Записва 90°, 180° или 270° постоянно вътре в файла.",
+            "Коригира отделни страници без да засяга останалите.",
+            "Без прекомпресиране и без качване на лични сканове."
+          ],
+          "subsections": [
+            {
+              "heading": "Защо да завъртате преди OCR",
+              "paragraphs": [
+                "Разпознаването на текст изисква прави хоризонтални редове. Предварителното изправяне силно подобрява точността на [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) и двустранния печат."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: изправяне на PDF страници",
+          "paragraphs": [
+            "Отворете [Завърти PDF](/rotate-pdf) в браузъра си:"
+          ],
+          "bullets": [
+            "Стъпка 1: Плъзнете PDF файла в работната зона.",
+            "Стъпка 2: Завъртете всички заедно или кликнете отделни миниатюри.",
+            "Стъпка 3: Въртете на 90° или 180°, докато всички застанат право.",
+            "Стъпка 4: Изтеглете постоянно запазения PDF без воден знак."
+          ]
+        },
+        {
+          "heading": "Практически примери и чести грешки",
+          "paragraphs": [
+            "Техническите доклади често смесват вертикален текст и широки таблици: въртете само обърнатите приложения. При разместен ред използвайте [Пренареди PDF страници](/reorder-pdf-pages) или [Организирай, изтрий и номерирай](/blog/organize-delete-number-pdf-pages-guide). Проверете готовия файл в нов раздел и на телефон преди изпращане.",
+            "Преди двустранен печат на договор или качване на сканирани документи в официален портал отделете десет секунди, за да прегледате всички миниатюри една до друга. Този лесен навик предотвратява грешни разпечатки, загуба на хартия и оплаквания от получатели заради обърнати страници. Запазете трайно коригираното копие с ясно име като `Dokument_Pravo.pdf`, като пазите оригинала като архив. Тъй като записът на постоянния ъгъл на завъртане става изцяло локално в паметта на браузъра, лични карти, фактури и договори никога не напускат устройството ви и се отварят изправени навсякъде.",
+            "Ако след това обединявате, номерирате или компресирате документа, правилната посока гарантира точно OCR разпознаване и безпроблемен двустранен печат в офиса. Отворете първата и последната страница в нов прозорец на браузъра, за да потвърдите, че завъртането е запазено трайно, преди да изпратите файла.",
+            "Преди да изпратите сканирания документ на институция или колега, отворете запазения файл на компютър и телефон, за да потвърдите, че всяка завъртяна страница остава трайно изправена навсякъде."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ще останат ли страниците прави след изпращане?",
+          "answer": "Да. Постоянната стойност /Rotate работи в Chrome, Edge, Adobe Reader, Mac и мобилни устройства."
+        },
+        {
+          "question": "Мога ли да завъртя само една страница?",
+          "answer": "Да. Всяка миниатюра има отделни независими бутони."
+        },
+        {
+          "question": "Пада ли качеството при завъртане?",
+          "answer": "Не. Обновяването на метаданните за завъртане е напълно без загуба."
+        }
+      ],
+      "conclusion": [
+        "Изправете кривите сканове завинаги и поверително за секунди. Отворете [Завърти PDF](/rotate-pdf) сега."
+      ],
+      "readTime": "4 мин четене"
+    },
+    "el": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "el",
+      "slug": "peristrofi-selidon-pdf-monima-dorean",
+      "title": "Μόνιμη περιστροφή σελίδων PDF: Διορθώστε πλάγιες σαρώσεις",
+      "shortTitle": "Περιστροφή PDF",
+      "category": "Οδηγοί οργάνωσης",
+      "tags": [
+        "Περιστροφή PDF",
+        "Ανάποδο PDF",
+        "90 μοίρες",
+        "Σαρώσεις"
+      ],
+      "seoTitle": "Μόνιμη περιστροφή PDF δωρεάν — 90°, 180°, 270°",
+      "seoDescription": "Περιστρέψτε όλες ή μεμονωμένες σελίδες PDF κατά 90°, 180° ή 270° μόνιμα με μικρογραφίες στον browser χωρίς απώλεια ποιότητας ή μεταφόρτωση.",
+      "keywords": [
+        "μόνιμη περιστροφή PDF",
+        "διόρθωση ανάποδου PDF",
+        "περιστροφή μίας σελίδας PDF",
+        "περιστροφή PDF 90 μοίρες"
+      ],
+      "featuredImageAlt": "Μόνιμη περιστροφή πλάγιων ή ανάποδων σελίδων PDF κατά 90, 180 ή 270 μοίρες",
+      "visualGuideAlt": "Οπτικός οδηγός Περιστροφή PDF μεταξύ προσωρινής και μόνιμης αποθήκευσης",
+      "visualGuideCaption": "Αποθηκεύει μόνιμα μεταδεδομένα /Rotate ώστε κάθε αρχείο να ανοίγει όρθιο παντού.",
+      "excerpt": "Η περιστροφή στον αναγνώστη είναι προσωρινή. Αποθηκεύστε μόνιμα τη σωστή φορά του PDF χωρίς απώλεια.",
+      "intro": [
+        "Μετά από διπλή σάρωση ή φωτογραφία κινητού, κάποιες σελίδες εμφανίζονται πλάγια ή ανάποδα. Η περιστροφή προβολής δεν αποθηκεύεται στο αρχείο.",
+        "Με την [Περιστροφή PDF](/rotate-pdf) στο PDF-Converter7 γράφετε τη μόνιμη γωνία /Rotate τοπικά στον browser χωρίς επανασυμπίεση."
+      ],
+      "sections": [
+        {
+          "heading": "Προσωρινή προβολή vs. μόνιμη περιστροφή PDF",
+          "paragraphs": [
+            "Οι δωρεάν αναγνώστες αλλάζουν μόνο την τρέχουσα οθόνη. Η μόνιμη περιστροφή ενημερώνει τα δεδομένα σελίδας διατηρώντας διανυσματικό κείμενο, συνδέσμους και ευκρίνεια."
+          ],
+          "bullets": [
+            "Αποθηκεύει μόνιμα 90°, 180° ή 270° μέσα στο αρχείο.",
+            "Διορθώνει μεμονωμένες σελίδες χωρίς να επηρεάζει τις άλλες.",
+            "Χωρίς επανασυμπίεση ή αποστολή προσωπικών σαρώσεων."
+          ],
+          "subsections": [
+            {
+              "heading": "Γιατί να περιστρέφετε πάντα πριν από το OCR",
+              "paragraphs": [
+                "Η αναγνώριση κειμένου βασίζεται σε ίσιες οριζόντιες γραμμές. Το ίσιωμα βελτιώνει σημαντικά την ακρίβεια στο [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) και την εκτύπωση."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: ίσιωμα σελίδων PDF",
+          "paragraphs": [
+            "Ανοίξτε την [Περιστροφή PDF](/rotate-pdf) στον browser:"
+          ],
+          "bullets": [
+            "Βήμα 1: Σύρετε το αρχείο PDF στον χώρο εργασίας.",
+            "Βήμα 2: Περιστρέψτε όλες μαζί ή επιλέξτε μεμονωμένες μικρογραφίες.",
+            "Βήμα 3: Γυρίστε 90° ή 180° ώσπου όλες να φαίνονται όρθιες.",
+            "Βήμα 4: Κατεβάστε το μόνιμα αποθηκευμένο PDF χωρίς υδατογράφημα."
+          ]
+        },
+        {
+          "heading": "Πρακτικά παραδείγματα και αποφυγή λαθών",
+          "paragraphs": [
+            "Οι τεχνικές εκθέσεις συχνά συνδυάζουν κάθετο κείμενο με φαρδιούς πίνακες: γυρίστε μόνο τα στραβά παραρτήματα. Αν άλλαξε και η σειρά, χρησιμοποιήστε [Αναδιάταξη σελίδων PDF](/reorder-pdf-pages) ή [Οργάνωση, διαγραφή & αρίθμηση](/blog/organize-delete-number-pdf-pages-guide). Ελέγξτε το αρχείο σε νέα καρτέλα και στο κινητό πριν το στείλετε.",
+            "Πριν εκτυπώσετε διπλής όψης ένα συμβόλαιο ή ανεβάσετε σαρωμένα έγγραφα σε επίσημη πύλη, αφιερώστε δέκα δευτερόλεπτα για να ελέγξετε όλες τις μικρογραφίες. Αυτή η απλή συνήθεια αποτρέπει λανθασμένες εκτυπώσεις, σπατάλη χαρτιού και παράπονα παραληπτών για στραβές σελίδες. Αποθηκεύστε το μόνιμα διορθωμένο αντίγραφο με σαφές όνομα όπως `Document_Orthio.pdf` κρατώντας το πρωτότυπο ως εφεδρικό. Επειδή όλη η μόνιμη ενημέρωση περιστροφής εκτελείται τοπικά στη μνήμη του browser σας, ταυτότητες, τιμολόγια και συμβόλαια δεν φεύγουν ποτέ από τη συσκευή σας και ανοίγουν όρθια παντού.",
+            "Αν στη συνέχεια θέλετε να συγχωνεύσετε, να αριθμήσετε ή να συμπιέσετε το έγγραφο, η σωστή φορά εξασφαλίζει ακριβές OCR και άψογη εκτύπωση διπλής όψης. Ανοίξτε την πρώτη και την τελευταία σελίδα σε νέο παράθυρο browser πριν από την αποστολή για να επιβεβαιώσετε τη μόνιμη αποθήκευση."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Θα μείνουν όρθιες οι σελίδες μετά την αποστολή;",
+          "answer": "Ναι. Η μόνιμη τιμή /Rotate αναγνωρίζεται από Chrome, Edge, Adobe Reader, Mac και κινητά."
+        },
+        {
+          "question": "Μπορώ να περιστρέψω μόνο μία σελίδα;",
+          "answer": "Ναι. Κάθε μικρογραφία έχει ανεξάρτητα κουμπιά περιστροφής."
+        },
+        {
+          "question": "Μειώνεται η ποιότητα με την περιστροφή;",
+          "answer": "Όχι. Η ενημέρωση μεταδεδομένων περιστροφής δεν έχει απώλεια."
+        }
+      ],
+      "conclusion": [
+        "Ισιώστε στραβές σαρώσεις μόνιμα και ιδιωτικά μέσα σε δευτερόλεπτα. Ανοίξτε την [Περιστροφή PDF](/rotate-pdf) τώρα."
+      ],
+      "readTime": "4 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "uk",
+      "slug": "povernuty-storinky-pdf-nazavzhdy-bezkoshtovno",
+      "title": "Повернути сторінки PDF назавжди: виправте бокові й перевернуті скани",
+      "shortTitle": "Повернути PDF",
+      "category": "Посібники з організації",
+      "tags": [
+        "Повернути PDF",
+        "Перевернутий PDF",
+        "90 градусів",
+        "Скани PDF"
+      ],
+      "seoTitle": "Повернути PDF назавжди безкоштовно — 90°, 180°, 270°",
+      "seoDescription": "Поверніть усі або окремі сторінки PDF на 90°, 180° чи 270° назавжди з переглядом мініатюр у браузері без втрати якості й завантаження файлів.",
+      "keywords": [
+        "повернути PDF назавжди",
+        "виправити перевернутий PDF",
+        "повернути одну сторінку PDF",
+        "поворот PDF на 90"
+      ],
+      "featuredImageAlt": "Постійний поворот бокових або перевернутих сканів PDF на 90, 180 або 270 градусів",
+      "visualGuideAlt": "Наочна схема Повернути PDF: тимчасовий перегляд проти постійного /Rotate",
+      "visualGuideCaption": "Зберігає постійні метадані /Rotate, щоб документ відкривався прямо в усіх переглядачах.",
+      "excerpt": "Кнопка повороту в переглядачі діє тимчасово. Збережіть рівну орієнтацію PDF назавжди без втрат.",
+      "intro": [
+        "Після двостороннього сканування або фото з телефона частина аркушів нерідко лежить боком чи догори дриґом. Кнопка перегляду не зберігає поворот у файлі.",
+        "За допомогою [Повернути PDF](/rotate-pdf) на PDF-Converter7 ви назавжди записуєте кут /Rotate локально в браузері без перекодування."
+      ],
+      "sections": [
+        {
+          "heading": "Тимчасовий поворот перегляду проти постійного",
+          "paragraphs": [
+            "Звичайні переглядачі змінюють лише поточне вікно екрана. Постійний поворот оновлює словник сторінки, залишаючи векторний текст, посилання і чіткість недоторканими."
+          ],
+          "bullets": [
+            "Назавжди записує кути 90°, 180° або 270° у файл PDF.",
+            "Виправляє окремі сторінки, не чіпаючи решту пакета.",
+            "Без повторного стиснення та без вивантаження особистих сканів."
+          ],
+          "subsections": [
+            {
+              "heading": "Чому варто вирівняти сторінки до OCR",
+              "paragraphs": [
+                "Розпізнавання тексту потребує рівних горизонтальних рядків. Попереднє вирівнювання помітно покращує точність [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) і двостороннього друку."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Крок за кроком: вирівнювання сторінок PDF",
+          "paragraphs": [
+            "Відкрийте [Повернути PDF](/rotate-pdf) у браузері:"
+          ],
+          "bullets": [
+            "Крок 1: Перетягніть PDF у робочу область.",
+            "Крок 2: Поверніть усі разом або натискайте окремі мініатюри.",
+            "Крок 3: Повертайте на 90° або 180°, доки всі аркуші стануть рівно.",
+            "Крок 4: Завантажте постійно збережений PDF без водяних знаків."
+          ]
+        },
+        {
+          "heading": "Практичні приклади й уникнення помилок",
+          "paragraphs": [
+            "Інженерні звіти часто поєднують вертикальний текст і широкі таблиці: повертайте лише бокові додатки. Якщо також збився порядок, скористайтесь [Змінити порядок сторінок](/reorder-pdf-pages) або посібником [Організація, видалення й нумерація](/blog/organize-delete-number-pdf-pages-guide). Після збереження відкрийте файл у новій вкладці та на смартфоні, щоб переконатися у правильному положенні кожної сторінки перед надсиланням поштою чи завантаженням.",
+            "Перед двостороннім друком договору чи завантаженням сканів на державний або банківський портал приділіть десять секунд перегляду всіх мініатюр. Ця проста звичка рятує від зіпсованого паперу, перевернутих сторінок і повторних запитів від одержувачів. Збережіть постійно виправлену копію під зрозумілою назвою, наприклад `Dokument_Rivno.pdf`, залишивши оригінал як резерв. Оскільки запис постійного кута повороту виконується виключно в локальній пам'яті вашого браузера, паспорти, виписки та медичні довідки ніколи не залишають пристрій і однаково рівно відкриваються у всіх переглядачах.",
+            "Якщо надалі потрібно об'єднати, пронумерувати чи стиснути документ, правильна орієнтація гарантує точну роботу OCR та охайний двосторонній друк на будь-якому принтері. Перед відправленням обов'язково відкрийте першу й останню сторінку в новому вікні браузера, аби переконатися, що кут повороту зберігся назавжди.",
+            "Перед надсиланням відсканованого документа в установу чи клієнту відкрийте збережений файл на комп’ютері та телефоні, щоб підтвердити постійну правильну орієнтацію кожної повернутої сторінки в усіх переглядачах."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи залишаться сторінки рівними після надсилання?",
+          "answer": "Так. Постійний параметр /Rotate підтримують Chrome, Edge, Adobe Reader, Mac Preview та смартфони."
+        },
+        {
+          "question": "Чи можна повернути лише одну сторінку?",
+          "answer": "Так. Кожна мініатюра має незалежні кнопки повороту."
+        },
+        {
+          "question": "Чи падає чіткість після повороту?",
+          "answer": "Ні. Оновлення метаданих повороту виконується без втрат."
+        }
+      ],
+      "conclusion": [
+        "Вирівняйте перевернуті скани назавжди й приватно за кілька секунд. Відкрийте [Повернути PDF](/rotate-pdf) зараз."
+      ],
+      "readTime": "4 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "ms",
+      "slug": "putar-halaman-pdf-kekal-percuma",
+      "title": "Putar Halaman PDF Kekal: Betulkan Imbasan Senget & Terbalik",
+      "shortTitle": "Putar Halaman PDF",
+      "category": "Panduan Penyusunan",
+      "tags": [
+        "Putar PDF",
+        "Betulkan PDF Terbalik",
+        "90 Darjah",
+        "Imbasan PDF"
+      ],
+      "seoTitle": "Putar PDF Kekal Percuma — 90°, 180° & 270°",
+      "seoDescription": "Putar semua atau halaman tertentu PDF sebanyak 90°, 180° atau 270° secara kekal dengan pratonton imej kecil di pelayar tanpa hilang kualiti.",
+      "keywords": [
+        "putar PDF kekal",
+        "betulkan PDF terbalik",
+        "putar satu halaman PDF",
+        "rotasi PDF 90 darjah"
+      ],
+      "featuredImageAlt": "Memutar halaman imbasan PDF senget atau terbalik secara kekal 90, 180 atau 270 darjah",
+      "visualGuideAlt": "Panduan visual Putar PDF antara putaran sementara dan /Rotate kekal",
+      "visualGuideCaption": "Menyimpan metadata /Rotate kekal supaya setiap halaman dibuka tegak pada semua pembaca.",
+      "excerpt": "Butang putar pada pembaca hanya sementara. Simpan arah tegak PDF secara kekal tanpa hilang ketajaman.",
+      "intro": [
+        "Selepas mengimbas dua muka atau mengambil gambar resit, sesetengah halaman kerap senget atau terbalik. Butang putar dalam pembaca tidak menyimpan perubahan.",
+        "Dengan [Putar PDF](/rotate-pdf) di PDF-Converter7, sudut kekal (/Rotate) terus disimpan setempat di pelayar tanpa pemampatan semula."
+      ],
+      "sections": [
+        {
+          "heading": "Putaran paparan sementara berbanding putaran kekal PDF",
+          "paragraphs": [
+            "Pembaca percuma hanya memutar skrin semasa anda. Putaran kekal mengemas kini metadata halaman sambil mengekalkan teks vektor, pautan dan ketajaman asal."
+          ],
+          "bullets": [
+            "Menyimpan sudut 90°, 180° atau 270° kekal dalam fail.",
+            "Memutar satu halaman senget tanpa mengganggu halaman lain.",
+            "Tiada pemampatan semula atau muat naik imbasan peribadi."
+          ],
+          "subsections": [
+            {
+              "heading": "Mengapa perlu putar sebelum menjalankan OCR",
+              "paragraphs": [
+                "Enjin OCR membaca baris mendatar yang lurus. Meluruskan halaman dahulu meningkatkan ketepatan [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) dan mengelakkan cetakan dupleks terbalik."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah mudah meluruskan halaman PDF",
+          "paragraphs": [
+            "Buka [Putar PDF](/rotate-pdf) pada pelayar anda:"
+          ],
+          "bullets": [
+            "Langkah 1: Seret fail PDF ke ruang kerja.",
+            "Langkah 2: Putar semua sekaligus atau klik butang pada setiap imej kecil.",
+            "Langkah 3: Putar 90° atau 180° sehingga semua kelihatan tegak.",
+            "Langkah 4: Muat turun PDF kekal tanpa tera air."
+          ]
+        },
+        {
+          "heading": "Contoh amali dan kesilapan biasa",
+          "paragraphs": [
+            "Laporan teknikal kerap mencampur teks tegak dengan jadual lebar: putar hanya lampiran senget. Jika turutan turut bercampur, sambung dengan [Susun Semula Halaman PDF](/reorder-pdf-pages) atau panduan [Susun, Padam & Nombor](/blog/organize-delete-number-pdf-pages-guide). Semak semula fail dalam tab baharu serta telefon sebelum menghantar melalui e-mel atau portal rasmi.",
+            "Sebelum mencetak kontrak dua muka atau memuat naik imbasan ke portal rasmi, luangkan sepuluh saat menyemak semua imej kecil bersebelahan. Tabiat mudah ini mengelakkan pembaziran kertas, cetakan terbalik dan aduan penerima akibat lampiran senget. Simpan salinan yang telah dibetulkan secara kekal dengan nama jelas seperti `Dokumen_Tegak.pdf` sambil mengekalkan fail asal sebagai sandaran. Oleh kerana semua penulisan rotasi kekal berlaku secara tempatan dalam memori pelayar anda, dokumen pengenalan, resit dan kontrak peribadi tidak pernah dimuat naik ke pelayan luar serta terbuka tegak di mana-mana pembaca.",
+            "Jika selepas ini anda mahu menggabung, menomborkan atau memampatkan dokumen, arah yang betul memastikan OCR tepat serta cetakan dua muka tanpa ralat di pejabat. Buka halaman pertama dan terakhir dalam tetingkap pelayar baharu sebelum menghantar fail untuk mengesahkan putaran kekal."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah halaman kekal tegak apabila dihantar?",
+          "answer": "Ya. Nilai /Rotate kekal dibaca oleh Chrome, Edge, Adobe Reader, Mac dan telefon."
+        },
+        {
+          "question": "Bolehkah saya memutar satu halaman sahaja?",
+          "answer": "Ya. Setiap imej kecil mempunyai butang putar berasingan."
+        },
+        {
+          "question": "Adakah putaran mengurangkan ketajaman?",
+          "answer": "Tidak. Kemas kini metadata putaran berlaku tanpa kehilangan kualiti."
+        }
+      ],
+      "conclusion": [
+        "Luruskan imbasan senget secara kekal dan selamat dalam beberapa saat. Buka [Putar PDF](/rotate-pdf) sekarang."
+      ],
+      "readTime": "4 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "cs",
+      "slug": "otocit-stranky-pdf-trvale-zdarma",
+      "title": "Otočit stránky PDF trvale: Opravte křivé a obrácené skeny",
+      "shortTitle": "Otočit PDF",
+      "category": "Průvodce organizací",
+      "tags": [
+        "Otočit PDF",
+        "Obrácené PDF",
+        "90 stupňů",
+        "Skeny PDF"
+      ],
+      "seoTitle": "Otočit PDF trvale zdarma — 90°, 180° & 270°",
+      "seoDescription": "Otočte všechny nebo jednotlivé stránky PDF trvale o 90°, 180° nebo 270° s živými náhledy v prohlížeči beze ztráty kvality a bez nahrávání souborů.",
+      "keywords": [
+        "otočit PDF trvale",
+        "opravit PDF vzhůru nohama",
+        "otočit jednu stránku PDF",
+        "otočení PDF 90 stupňů"
+      ],
+      "featuredImageAlt": "Trvalé otočení šikmých nebo obrácených skenů PDF o 90, 180 nebo 270 stupňů",
+      "visualGuideAlt": "Vizuální návod Otočit PDF: dočasný pohled versus trvalé /Rotate",
+      "visualGuideCaption": "Ukládá trvalá metadata /Rotate, aby se každý soubor otevřel správně ve všech prohlížečích.",
+      "excerpt": "Otočení v prohlížeči platí jen dočasně. Uložte správnou orientaci PDF trvale beze ztráty ostrosti.",
+      "intro": [
+        "Po oboustranném skenování nebo focení mobilem bývají některé listy bokem či hlavou dolů. Tlačítko otočení ve čtečce změnu do souboru neuloží.",
+        "S nástrojem [Otočit PDF](/rotate-pdf) na PDF-Converter7 zapíšete trvalý úhel /Rotate lokálně v prohlížeči bez opětovné komprese."
+      ],
+      "sections": [
+        {
+          "heading": "Dočasné otočení zobrazení vs. trvalé otočení PDF",
+          "paragraphs": [
+            "Bezplatné prohlížeče mění jen aktuální náhled na monitoru. Trvalé otočení aktualizuje data stránky a zachovává vektorový text, odkazy i rozlišení."
+          ],
+          "bullets": [
+            "Natrvalo uloží 90°, 180° nebo 270° přímo do souboru.",
+            "Upraví jednotlivé listy bez pootočení ostatních.",
+            "Bez rekomprese a bez odesílání soukromých skenů."
+          ],
+          "subsections": [
+            {
+              "heading": "Proč vždy otočit ještě před OCR",
+              "paragraphs": [
+                "Rozpoznávání textu vyžaduje rovné vodorovné řádky. Narovnání předem výrazně zvýší přesnost [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) a správný oboustranný tisk."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: narovnání šikmých stránek PDF",
+          "paragraphs": [
+            "Otevřete [Otočit PDF](/rotate-pdf) v prohlížeči:"
+          ],
+          "bullets": [
+            "Krok 1: Přetáhněte soubor PDF do pracovní plochy.",
+            "Krok 2: Otočte vše najednou nebo klikejte na jednotlivé náhledy.",
+            "Krok 3: Otáčejte o 90° či 180°, dokud všechny listy nestojí rovně.",
+            "Krok 4: Stáhněte trvale uložené PDF bez vodoznaku."
+          ]
+        },
+        {
+          "heading": "Praktické příklady a časté chyby",
+          "paragraphs": [
+            "Technické zprávy mívají svislý text i široké tabulky: otočte jen obrácené přílohy. Při přeházeném pořadí pokračujte na [Změnit pořadí stránek](/reorder-pdf-pages) nebo čtěte [Uspořádat, smazat a číslovat](/blog/organize-delete-number-pdf-pages-guide). Soubor před odesláním krátce ověřte v nové záložce i na mobilu.",
+            "Před oboustranným tiskem smlouvy nebo nahráním naskenovaných dokladů na úřední portál věnujte deset sekund kontrole všech náhledů vedle sebe. Tento jednoduchý zvyk ušetří papír, zabrání chybným tiskům i nepříjemným prosbám o opětovné zaslání souboru. Trvale opravenou kopii uložte pod srozumitelným názvem, například `Dokument_Rovne.pdf`, a originál si ponechte jako zálohu. Protože celý zápis trvalého úhlu otočení probíhá výhradně v lokální paměti vašeho prohlížeče, doklady totožnosti, výpisy a lékařské zprávy nikdy neopustí vaše zařízení a všude se otevřou rovně.",
+            "Pokud dokument následně slučujete, číslujete nebo komprimujete, správná orientace zajistí přesné OCR i bezproblémový oboustranný tisk v kanceláři. Před odesláním si vždy otevřete první a poslední stranu v novém okně prohlížeče, abyste měli jistotu, že otočení zůstalo trvale uloženo v souboru.",
+            "Před odesláním naskenovaného dokumentu na úřad nebo klientovi otevřete uložený soubor na počítači i telefonu, abyste potvrdili, že každá otočená stránka zůstává trvale ve správné svislé poloze."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Zůstanou stránky rovně i po odeslání e-mailem?",
+          "answer": "Ano. Trvalá hodnota /Rotate platí v Chrome, Edge, Adobe Readeru, Mac Preview i na mobilu."
+        },
+        {
+          "question": "Mohu otočit pouze jedinou stránku?",
+          "answer": "Ano. Každý náhled má samostatná tlačítka otočení."
+        },
+        {
+          "question": "Snižuje otočení ostrost textu?",
+          "answer": "Ne. Úprava metadat otočení je zcela bezztrátová."
+        }
+      ],
+      "conclusion": [
+        "Narovnejte šikmé skeny trvale a soukromě během chvilky. Otevřete [Otočit PDF](/rotate-pdf) nyní."
+      ],
+      "readTime": "4 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-28",
+      "sourceSlug": "rotate-pdf-pages-permanently-guide",
+      "locale": "ur",
+      "slug": "pdf-pages-ko-permanently-rotate-kaise-karen",
+      "title": "PDF صفحات مستقل گھمائیں: ٹیڑھے اور الٹے اسکین درست کریں",
+      "shortTitle": "PDF صفحات گھمائیں",
+      "category": "ترتیب گائیڈز",
+      "tags": [
+        "PDF گھمائیں",
+        "الٹا PDF",
+        "90 ڈگری",
+        "اسکین PDF"
+      ],
+      "seoTitle": "PDF مستقل گھمائیں مفت — 90، 180 اور 270 ڈگری",
+      "seoDescription": "براؤزر میں لائیو تھمب نیل کے ساتھ تمام یا انفرادی PDF صفحات کو 90°، 180° یا 270° مستقل گھمائیں بغیر کوالٹی کھوئے یا اپ لوڈ کیے۔",
+      "keywords": [
+        "pdf pages ko permanently rotate kaise karen",
+        "rotate pdf Urdu",
+        "ulta pdf seedha karne ka tarika",
+        "PDF 90 degree rotate"
+      ],
+      "featuredImageAlt": "ٹیڑھے یا الٹے اسکین شدہ PDF صفحات کو 90، 180 یا 270 ڈگری مستقل گھمانا",
+      "visualGuideAlt": "عارضی ویوئر اور مستقل /Rotate کے فرق کی بصری رہنمائی",
+      "visualGuideCaption": "مستقل /Rotate میٹا ڈیٹا محفوظ کرتا ہے تاکہ ہر ڈیوائس پر سیدھا کھلے۔",
+      "excerpt": "ریڈر میں گھمانے سے فائل نہیں بدلتی۔ بغیر کوالٹی کھوئے PDF صفحات کو مستقل سیدھا کریں۔",
+      "intro": [
+        "اسکیننگ یا موبائل تصویر کے بعد بعض صفحات ٹیڑھے یا الٹے ہو جاتے ہیں۔ ویوئر کا روٹیٹ بٹن تبدیلی محفوظ نہیں کرتا۔",
+        "[Rotate PDF](/rotate-pdf) کے ذریعے آپ براؤزر میں ہی مستقل /Rotate زاویہ بغیر دوبارہ کمپریشن کے محفوظ کر سکتے ہیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "عارضی ویوئر روٹیشن بمقابلہ مستقل روٹیشن",
+          "paragraphs": [
+            "فری ریڈرز صرف وقتی اسکرین بدلتے ہیں، جبکہ مستقل روٹیشن ویکٹر ٹیکسٹ، لنکس اور وضاحت محفوظ رکھ کر صفحے کا ڈیٹا اپ ڈیٹ کرتا ہے۔"
+          ],
+          "bullets": [
+            "فائل کے اندر 90°، 180° یا 270° مستقل محفوظ۔",
+            "باقی صفحات بدلے بغیر صرف ٹیڑھا صفحہ سیدھا کریں۔",
+            "کوئی ری کمپریشن یا نجی اسکین اپ لوڈ نہیں۔"
+          ],
+          "subsections": [
+            {
+              "heading": "OCR سے پہلے سیدھا کرنا کیوں ضروری ہے",
+              "paragraphs": [
+                "تحریر کی شناخت سیدھی سطروں پر انحصار کرتی ہے۔ پہلے گھمانے سے [OCR PDF](/blog/ocr-pdf-make-scanned-documents-searchable) کا رزلٹ بہتر ہوتا ہے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "آسان طریقہ: ٹیڑھے PDF صفحات سیدھے کریں",
+          "paragraphs": [
+            "براؤزر میں [Rotate PDF](/rotate-pdf) کھولیں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: اپنی PDF فائل اپ لوڈ ایریا میں ڈالیں۔",
+            "مرحلہ 2: تمام یا صرف الٹے تھمب نیل گھمائیں۔",
+            "مرحلہ 3: 90° یا 180° دبا کر سیدھا کریں۔",
+            "مرحلہ 4: بغیر واٹر مارک مستقل PDF ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "عملی مشورے اور عام غلطیاں",
+          "paragraphs": [
+            "اگر رپورٹ میں سیدھے اور آڑے صفحات مکس ہوں تو صرف ٹیڑھے صفحات گھمائیں۔ ترتیب خراب ہو تو [Reorder PDF Pages](/reorder-pdf-pages) یا [Organize Guide](/blog/organize-delete-number-pdf-pages-guide) دیکھیں۔ بھیجنے سے پہلے موبائل اور نئے ٹیب میں جانچ لیں۔",
+            "کسی معاہدے یا اسکین شدہ کاغذات کو دونوں طرف پرنٹ کرنے یا سرکاری پورٹل پر اپ لوڈ کرنے سے پہلے دس سیکنڈ نکال کر تمام تھمب نیل سیدھے دیکھ لیں۔ اس آسان عادت سے کاغذ کے ضیاع اور الٹی فائل دوبارہ بھیجنے کی پریشانی ختم ہو جاتی ہے۔ درست کی ہوئی کاپی کو واضح نام جیسے `Document_Seedha.pdf` سے محفوظ کریں اور اصل فائل بیک اپ کے لیے رکھیں۔ چونکہ پورا مستقل روٹیشن عمل بغیر اپ لوڈ کے آپ کے براؤزر کی لوکل میموری میں ہوتا ہے اس لیے شناختی کارڈ، بل اور ذاتی ریکارڈ ہمیشہ محفوظ رہتے ہیں اور ہر ریڈر میں سیدھے کھلتے ہیں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا ای میل کے بعد بھی صفحات سیدھے رہیں گے؟",
+          "answer": "جی ہاں، مستقل /Rotate ویلیو Chrome، Edge، Acrobat، Mac اور موبائل پر کام کرتی ہے۔"
+        },
+        {
+          "question": "کیا صرف ایک صفحہ گھمایا جا سکتا ہے؟",
+          "answer": "جی ہاں، ہر تھمب نیل پر الگ بٹن موجود ہیں۔"
+        },
+        {
+          "question": "کیا گھمانے سے کوالٹی کم ہوتی ہے؟",
+          "answer": "نہیں، میٹا ڈیٹا اپ ڈیٹ ہونا بالکل بغیر نقصان ہے۔"
+        }
+      ],
+      "conclusion": [
+        "ٹیڑھے اسکین چند سیکنڈ میں مستقل اور محفوظ طریقے سے سیدھے کریں۔ ابھی [Rotate PDF](/rotate-pdf) کھولیں۔"
+      ],
+      "readTime": "4 منٹ مطالعہ"
+    }
+  }
+}

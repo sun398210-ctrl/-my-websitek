@@ -1,0 +1,2278 @@
+{
+  "sourceId": "art-35",
+  "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "es",
+      "slug": "dibujar-en-pdf-mano-alzada-lapiz",
+      "title": "Dibujar en PDF online: Traza flechas, círculos y notas a mano alzada",
+      "shortTitle": "Dibujar en PDF online",
+      "category": "Guías de edición",
+      "tags": [
+        "Dibujar en PDF",
+        "Lápiz PDF",
+        "Stylus",
+        "Trazos vectoriales"
+      ],
+      "seoTitle": "Dibujar en PDF online gratis — Lápiz libre y stylus",
+      "seoDescription": "Dibuja trazos vectoriales nítidos, círculos, marcas de verificación y notas manuscritas sobre páginas PDF con ratón, dedo o lápiz óptico en el navegador.",
+      "keywords": [
+        "dibujar en pdf online gratis",
+        "lapiz mano alzada pdf",
+        "escribir con stylus en pdf",
+        "marcar pdf con dedo"
+      ],
+      "featuredImageAlt": "Trazos vectoriales libres, círculos, flechas y marcas de verificación sobre una página PDF",
+      "visualGuideAlt": "Flujo de dibujo vectorial en PDF compatible con ratón, pantalla táctil y lápiz óptico",
+      "visualGuideCaption": "Dibuja flechas, círculos y notas a mano alzada con exportación vectorial que conserva nítido el texto original.",
+      "excerpt": "¿Necesitas rodear un fallo en un plano o corregir ejercicios en PDF? Traza tinta vectorial fluida con ratón, dedo o stylus en tu navegador.",
+      "intro": [
+        "Una flecha curva, un círculo rápido o un visto bueno a mano comunican correcciones mucho más rápido que escribir cuadros de texto rígidos.",
+        "Con [Dibujar en PDF](/draw-on-pdf) usas ratón, trackpad, dedo o lápiz óptico con color y grosor ajustables, exportando tinta vectorial nítida sin subir archivos."
+      ],
+      "sections": [
+        {
+          "heading": "Ventajas de la tinta vectorial frente a dibujos rasterizados",
+          "paragraphs": [
+            "Algunas herramientas convierten toda la página PDF en una imagen borrosa al guardar. Exportar trazos vectoriales conserva intacta la tipografía original en cualquier nivel de zoom."
+          ],
+          "bullets": [
+            "Funciona con ratón, trackpad, pantalla táctil y stylus de tableta.",
+            "Colores y grosores ajustables para esquemas finos o círculos llamativos.",
+            "Mantiene nítido el texto base sin rasterizar la página completa.",
+            "Procesamiento privado dentro de la memoria local del navegador."
+          ],
+          "subsections": [
+            {
+              "heading": "Cuándo elegir Dibujar, Firmar o Anotar PDF",
+              "paragraphs": [
+                "Usa [Dibujar en PDF](/draw-on-pdf) para bocetos rápidos y correcciones. Para colocar firmas reutilizables abre [Firmar PDF](/sign-pdf), y para combinar notas adhesivas y resaltados pasa a [Anotar PDF](/annotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cómo dibujar a mano alzada en un PDF paso a paso",
+          "paragraphs": [
+            "Añade trazos claros desde escritorio o móvil:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Dibujar en PDF](/draw-on-pdf) y carga tu documento PDF local.",
+            "Paso 2: Elige color de tinta (rojo para corregir, azul para marcar) y grosor de línea.",
+            "Paso 3: Dibuja círculos, flechas, marcas o breves notas manuscritas sobre la vista previa.",
+            "Paso 4: Descarga el PDF exportado sin marcas de plataforma ni registros."
+          ]
+        },
+        {
+          "heading": "Consejos para trackpad, planos y seguridad",
+          "paragraphs": [
+            "Si dibujas con trackpad, acerca un poco la página para trazar curvas y símbolos matemáticos con comodidad. Guarda siempre una copia en blanco del plano o ficha original antes de corregirla, y comprueba los márgenes en otra pestaña antes de imprimir. Recuerda que tachar datos con tinta negra no es censura segura: para borrar secretos de forma definitiva usa [Censurar PDF](/redact-pdf), y si el archivo escaneado pesa demasiado aligéralo con [Comprimir PDF](/compress-pdf)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Puedo dibujar con el dedo o con lápiz óptico?",
+          "answer": "Sí. Admite ratón, trackpad, toque táctil y stylus tanto en móvil como en escritorio."
+        },
+        {
+          "question": "¿Se puede cambiar el color y el grosor del trazo?",
+          "answer": "Sí. Ajusta el color de tinta y el grosor antes de dibujar en cada página."
+        },
+        {
+          "question": "¿Tachar un número con tinta negra es seguro?",
+          "answer": "No. Los trazos vectoriales pueden retirarse; usa Censurar PDF para borrar datos sensibles de verdad."
+        }
+      ],
+      "conclusion": [
+        "La tinta vectorial une la rapidez del papel con la comodidad digital sin subir archivos. Prueba [Dibujar en PDF](/draw-on-pdf) ahora mismo."
+      ],
+      "readTime": "4 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "fr",
+      "slug": "dessiner-sur-pdf-main-levee-stylet",
+      "title": "Dessiner sur un PDF en ligne : Tracés, flèches et notes à main levée",
+      "shortTitle": "Dessiner sur PDF",
+      "category": "Guides d’édition",
+      "tags": [
+        "Dessiner sur PDF",
+        "Stylo PDF",
+        "Stylet",
+        "Encre vectorielle"
+      ],
+      "seoTitle": "Dessiner sur un PDF gratuit — Stylo libre et stylet",
+      "seoDescription": "Tracez des flèches, cercles, coches et notes manuscrites vectorielles sur vos PDF à la souris, au doigt ou au stylet dans le navigateur.",
+      "keywords": [
+        "dessiner sur pdf en ligne gratuit",
+        "stylo main levée pdf",
+        "écrire au stylet sur pdf",
+        "annoter plan pdf"
+      ],
+      "featuredImageAlt": "Dessin de cercles, flèches et coches à l’encre vectorielle libre sur une page PDF",
+      "visualGuideAlt": "Flux de dessin vectoriel PDF compatible souris, écran tactile et stylet",
+      "visualGuideCaption": "Tracez des flèches et annotations à main levée tout en gardant la typographie PDF parfaitement nette.",
+      "excerpt": "Besoin d’entourer une zone sur un plan ou corriger un devoir ? Tracez à l’encre vectorielle avec souris, doigt ou stylet dans votre navigateur.",
+      "intro": [
+        "Un cercle rapide, une flèche courbée ou une coche tracée à la main communiquent une correction bien plus vite qu’une longue zone de texte.",
+        "Avec [Dessiner sur PDF](/draw-on-pdf), vous utilisez souris, pavé tactile, doigt ou stylet avec couleur et épaisseur réglables sans aucun téléversement."
+      ],
+      "sections": [
+        {
+          "heading": "Pourquoi l’encre vectorielle reste plus nette que le raster",
+          "paragraphs": [
+            "Certains outils transforment toute la page en image floue lors de l’enregistrement. L’export vectoriel préserve les polices originales nettes à tout zoom."
+          ],
+          "bullets": [
+            "Compatible souris, trackpad, tactile et stylets de tablette.",
+            "Couleurs et épaisseurs ajustables pour schémas fins ou repères visibles.",
+            "Garde le texte PDF d’origine intact sans pixellisation.",
+            "Exécution privée dans la mémoire locale du navigateur."
+          ],
+          "subsections": [
+            {
+              "heading": "Dessiner, Signer ou Annoter : que choisir ?",
+              "paragraphs": [
+                "Utilisez [Dessiner sur PDF](/draw-on-pdf) pour croquis et corrections rapides, [Signer PDF](/sign-pdf) pour une signature réutilisable et [Annoter PDF](/annotate-pdf) pour combiner notes et surlignages."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour dessiner à main levée sur un PDF",
+          "paragraphs": [
+            "Ajoutez vos repères depuis un ordinateur ou une tablette :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Dessiner sur PDF](/draw-on-pdf) et chargez votre PDF local.",
+            "Étape 2 : Choisissez la couleur (rouge pour corriger, bleu pour cocher) et l’épaisseur.",
+            "Étape 3 : Tracez cercles, flèches, coches ou brèves notes manuscrites.",
+            "Étape 4 : Téléchargez le PDF sans filigrane ni inscription."
+          ]
+        },
+        {
+          "heading": "Astuces pavé tactile, plans et sécurité",
+          "paragraphs": [
+            "Sur pavé tactile, zoomez légèrement pour tracer courbes et symboles avec précision. Conservez toujours un original vierge avant de corriger un plan ou un exercice, et vérifiez les marges avant impression. N’oubliez pas qu’un gribouillage noir ne supprime jamais un texte secret : utilisez [Caviarder PDF](/redact-pdf) pour une destruction définitive, et [Compresser PDF](/compress-pdf) si le fichier devient lourd.",
+            "Avant d’envoyer un plan annoté ou un devoir corrigé, ouvrez le fichier exporté dans un nouvel onglet afin de vérifier que chaque tracé tombe exactement au bon endroit sur ordinateur comme sur mobile. Conservez toujours la version vierge originale séparée pour toute nouvelle impression ou révision ultérieure."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puis-je dessiner au doigt ou au stylet ?",
+          "answer": "Oui. Souris, pavé tactile, écran tactile et stylet fonctionnent directement dans le navigateur."
+        },
+        {
+          "question": "Peut-on régler couleur et épaisseur ?",
+          "answer": "Oui. Ajustez les deux avant de tracer sur chaque page."
+        },
+        {
+          "question": "Gribouiller en noir efface-t-il une donnée secrète ?",
+          "answer": "Non. L’encre vectorielle reste amovible ; seul Caviarder PDF détruit définitivement la donnée."
+        }
+      ],
+      "conclusion": [
+        "L’encre vectorielle marie naturel du papier et praticité numérique en local. Essayez [Dessiner sur PDF](/draw-on-pdf) dès maintenant."
+      ],
+      "readTime": "4 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "de",
+      "slug": "auf-pdf-zeichnen-freihand-stylus",
+      "title": "Auf PDF zeichnen: Freihandlinien, Pfeile und Notizen mit Maus oder Stift",
+      "shortTitle": "Auf PDF zeichnen",
+      "category": "Bearbeitungs-Ratgeber",
+      "tags": [
+        "Auf PDF zeichnen",
+        "Freihandstift PDF",
+        "Stylus",
+        "Vektortinte"
+      ],
+      "seoTitle": "Auf PDF zeichnen gratis — Freihandstift & Stylus",
+      "seoDescription": "Zeichne gestochen scharfe Vektorlinien, Kreise, Häkchen und handschriftliche Notizen per Maus, Finger oder Stylus direkt im Browser auf PDF-Seiten.",
+      "keywords": [
+        "auf pdf zeichnen kostenlos",
+        "freihandstift pdf browser",
+        "mit stylus auf pdf schreiben",
+        "pdf korrigieren stift"
+      ],
+      "featuredImageAlt": "Freihändiges Zeichnen von Vektorkreisen, Pfeilen und Häkchen auf einer PDF-Seite",
+      "visualGuideAlt": "Vektor-Zeichenworkflow für PDF mit Unterstützung für Maus, Touch und Tablet-Stylus",
+      "visualGuideCaption": "Skizziere Pfeile, Kreise und Korrekturen als Vektorpfade bei gestochen scharfem Originaltext.",
+      "excerpt": "Einen Fehler im Bauplan einkreisen oder Matheaufgaben abhaken? Zeichne flüssige Vektorlinien per Maus, Touch oder Stylus im Browser.",
+      "intro": [
+        "Ein schneller Kreis, ein geschwungener Pfeil oder ein Häkchen erklärt Korrekturen oft schneller als jedes getippte Textfeld.",
+        "Mit [Auf PDF zeichnen](/draw-on-pdf) skizzierst du mit Maus, Trackpad, Finger oder Stylus bei wählbarer Farbe und Strichstärke ganz ohne Datei-Upload."
+      ],
+      "sections": [
+        {
+          "heading": "Warum Vektortinte schärfer bleibt als Rasterzeichnungen",
+          "paragraphs": [
+            "Einfache Zeichenprogramme machen aus der ganzen PDF-Seite ein unscharfes Bild. Vektorpfade lassen die ursprüngliche Schrift in jeder Zoomstufe glasklar."
+          ],
+          "bullets": [
+            "Unterstützt Maus, Trackpad, Touchscreens und Tablet-Stifte flüssig.",
+            "Einstellbare Tintenfarben und Strichstärken für feine Notizen oder grobe Kreise.",
+            "Originaltext bleibt scharf ohne Rasterung der gesamten Seite.",
+            "Verarbeitung komplett lokal im Arbeitsspeicher des Browsers."
+          ],
+          "subsections": [
+            {
+              "heading": "Zeichnen, Unterschreiben oder Kommentieren?",
+              "paragraphs": [
+                "Nutze [Auf PDF zeichnen](/draw-on-pdf) für Skizzen und Korrekturen, [PDF unterschreiben](/sign-pdf) für wiederverwendbare Unterschriften und [PDF kommentieren](/annotate-pdf) für Haftnotizen plus Textmarker."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: Freihandskizzen auf ein PDF setzen",
+          "paragraphs": [
+            "Ergänze handschriftliche Zeichen direkt am Rechner oder Tablet:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [Auf PDF zeichnen](/draw-on-pdf) und lade deine PDF-Datei lokal.",
+            "Schritt 2: Wähle Tintenfarbe (z. B. Rot für Korrekturen, Blau für Haken) und Strichstärke.",
+            "Schritt 3: Zeichne Kreise, Pfeile, Häkchen oder kurze Notizen in die Vorschau.",
+            "Schritt 4: Speichere die fertige Datei ohne Wasserzeichen oder Registrierung."
+          ]
+        },
+        {
+          "heading": "Tipps für Trackpads, Baupläne und echte Sicherheit",
+          "paragraphs": [
+            "Auf einem Laptop-Trackpad hilft leichtes Hineinzoomen, damit kleine Kästchen oder Brüche sauber gelingen. Bewahre vor dem Einzeichnen immer eine unberührte Originalkopie des Plans oder Arbeitsblatts auf und prüfe die Seitenränder vor dem Versand in einem neuen Tab. Wichtig: Schwarze Stiftstriche über geheimen Nummern sind keine echte Schwärzung — zum unwiderruflichen Löschen nutze stets [PDF schwärzen](/redact-pdf), und schwere Scans verkleinerst du anschließend mit [PDF komprimieren](/compress-pdf).",
+            "Öffne das gespeicherte PDF nach dem Zeichnen kurz in einem neuen Tab, um auf Desktop und Smartphone zu prüfen, ob alle Kreise, Pfeile und Notizen genau auf der richtigen Linie sitzen. Bewahre die unbeschriftete Originaldatei stets getrennt auf, damit du später jederzeit sauber neu drucken oder korrigieren kannst. Durch die lokale Vektorverarbeitung im Browser bleiben sowohl Baupläne als auch Schülerarbeiten vollkommen privat."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kann ich mit Finger oder Tablet-Stylus zeichnen?",
+          "answer": "Ja. Maus, Trackpad, Touch und Stylus funktionieren direkt in mobilen und Desktop-Browsern."
+        },
+        {
+          "question": "Lassen sich Stiftfarbe und Dicke anpassen?",
+          "answer": "Ja. Wähle Farbe und Linienstärke frei vor dem Zeichnen auf jeder Seite."
+        },
+        {
+          "question": "Ist schwarzes Übermalen eine sichere Schwärzung?",
+          "answer": "Nein. Vektorstriche liegen nur obenauf; echte Löschung leistet allein PDF schwärzen."
+        }
+      ],
+      "conclusion": [
+        "Vektor-Freihandzeichnen verbindet Papier-Feeling mit digitaler PDF-Schärfe direkt im Browser. Teste [Auf PDF zeichnen](/draw-on-pdf) jetzt.",
+        "Speichern Sie die annotierte Version stets als separate Datei und testen Sie den Zoom im Zielprogramm, damit alle Freihandlinien gestochen scharf erscheinen."
+      ],
+      "readTime": "4 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "it",
+      "slug": "disegnare-su-pdf-mano-libera-pennino",
+      "title": "Disegnare su PDF online: Traccia frecce, cerchi e appunti a mano libera",
+      "shortTitle": "Disegnare su PDF",
+      "category": "Guide di modifica",
+      "tags": [
+        "Disegnare su PDF",
+        "Penna PDF",
+        "Pennino",
+        "Inchiostro vettoriale"
+      ],
+      "seoTitle": "Disegnare su PDF online gratis — Penna e pennino",
+      "seoDescription": "Disegna tratti vettoriali nitidi, cerchi, segni di spunta e appunti scritti a mano sulle pagine PDF con mouse, dito o pennino nel browser.",
+      "keywords": [
+        "disegnare su pdf online gratis",
+        "penna mano libera pdf",
+        "scrivere con pennino su pdf",
+        "schizzare su pdf browser"
+      ],
+      "featuredImageAlt": "Disegno di cerchi, frecce e spunte a inchiostro vettoriale libero su una pagina PDF",
+      "visualGuideAlt": "Flusso di disegno vettoriale PDF compatibile con mouse, touch e pennino per tablet",
+      "visualGuideCaption": "Aggiungi frecce, cerchi e spunte con esportazione vettoriale lasciando nitido il testo originale.",
+      "excerpt": "Devi cerchiare un dettaglio in una planimetria o correggere compiti? Disegna tratti vettoriali con mouse, dito o pennino nel browser.",
+      "intro": [
+        "Un cerchio rapido, una freccia curva o una spunta a mano comunicano correzioni più in fretta di rigide caselle di testo.",
+        "Con [Disegna su PDF](/draw-on-pdf) usi mouse, trackpad, dito o pennino scegliendo colore e spessore senza caricare file su server esterni."
+      ],
+      "sections": [
+        {
+          "heading": "Perché i tratti vettoriali battono il disegno raster",
+          "paragraphs": [
+            "Molte app trasformano la pagina in una foto sfocata al salvataggio. L’esportazione vettoriale mantiene nitidi i caratteri originali a qualsiasi ingrandimento."
+          ],
+          "bullets": [
+            "Supporta mouse, trackpad, schermi touch e pennini su tablet.",
+            "Colori e spessori regolabili per piccoli appunti o cerchi ben visibili.",
+            "Preserva la nitidezza del testo senza rasterizzare le pagine.",
+            "Elaborazione privata interamente nella memoria locale del browser."
+          ],
+          "subsections": [
+            {
+              "heading": "Disegna, Firma o Annota: cosa scegliere?",
+              "paragraphs": [
+                "Scegli [Disegna su PDF](/draw-on-pdf) per schizzi rapidi, [Firma PDF](/sign-pdf) per firme riutilizzabili e [Annota PDF](/annotate-pdf) per unire note adesive ed evidenziatori."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come disegnare a mano libera su un PDF",
+          "paragraphs": [
+            "Aggiungi segni chiari da computer o tablet:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Disegna su PDF](/draw-on-pdf) e carica il file PDF locale.",
+            "Passo 2: Imposta colore (rosso per correzioni, blu per spunte) e spessore.",
+            "Passo 3: Traccia cerchi, frecce, spunte o brevi note sull’anteprima.",
+            "Passo 4: Scarica il PDF salvato senza filigrane né iscrizioni."
+          ]
+        },
+        {
+          "heading": "Consigli per trackpad, planimetrie e sicurezza",
+          "paragraphs": [
+            "Con il trackpad del portatile ingrandisci leggermente la pagina per disegnare curve e frazioni con precisione. Conserva sempre un originale pulito prima di modificare schede o planimetrie e verifica i margini in un’altra scheda prima di inviare. Ricorda che i tratti neri sopra dati sensibili non li eliminano: usa [Oscura PDF](/redact-pdf) per la rimozione definitiva e [Comprimi PDF](/compress-pdf) per alleggerire scansioni pesanti.",
+            "Dopo il salvataggio apri il PDF in una nuova scheda per controllare su computer e smartphone che ogni cerchio, freccia e spunta sia posizionato con precisione sopra la riga corretta. Tieni sempre da parte una copia pulita dell’originale così da poter ristampare o riutilizzare la scheda in futuro senza dover cancellare i segni aggiunti a mano."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso disegnare con il dito o il pennino?",
+          "answer": "Sì. Mouse, trackpad, touch e pennino funzionano subito su browser mobili e desktop."
+        },
+        {
+          "question": "Posso cambiare colore e spessore della penna?",
+          "answer": "Sì. Personalizza colore e tratto prima di disegnare su ogni pagina."
+        },
+        {
+          "question": "Coprire un numero con tratto nero è sicuro?",
+          "answer": "No. L’inchiostro vettoriale si può rimuovere; per eliminare segreti serve Oscura PDF."
+        }
+      ],
+      "conclusion": [
+        "Il disegno vettoriale unisce immediatezza della carta e pulizia digitale nel browser. Prova subito [Disegna su PDF](/draw-on-pdf)."
+      ],
+      "readTime": "4 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "pt",
+      "slug": "desenhar-no-pdf-mao-livre-caneta",
+      "title": "Desenhar no PDF online: Faça setas, círculos e notas à mão livre",
+      "shortTitle": "Desenhar no PDF",
+      "category": "Guias de edição",
+      "tags": [
+        "Desenhar no PDF",
+        "Caneta PDF",
+        "Stylus",
+        "Tinta vetorial"
+      ],
+      "seoTitle": "Desenhar no PDF online grátis — Caneta livre e stylus",
+      "seoDescription": "Desenhe traços vetoriais nítidos, círculos, marcas de seleção e notas manuscritas em páginas PDF usando mouse, dedo ou caneta digital no navegador.",
+      "keywords": [
+        "desenhar no pdf online gratis",
+        "caneta mao livre pdf",
+        "escrever com stylus pdf",
+        "riscar pdf no navegador"
+      ],
+      "featuredImageAlt": "Desenho de círculos, setas e sinais de conferência em tinta vetorial livre sobre página PDF",
+      "visualGuideAlt": "Fluxo de desenho vetorial em PDF compatível com mouse, toque e caneta digital",
+      "visualGuideCaption": "Rabiscar setas, círculos e correções em vetor mantém a tipografia original nítida.",
+      "excerpt": "Precisa circular uma planta baixa ou corrigir tarefas no PDF? Desenhe traços vetoriais com mouse, dedo ou stylus no navegador.",
+      "intro": [
+        "Um círculo rápido, uma seta curva ou um sinal de certo à mão explicam ajustes muito mais depressa do que caixas de texto rígidas.",
+        "Com [Desenhar no PDF](/draw-on-pdf), você usa mouse, trackpad, dedo ou caneta digital ajustando cor e espessura sem enviar arquivos."
+      ],
+      "sections": [
+        {
+          "heading": "Por que tinta vetorial supera desenhos rasterizados",
+          "paragraphs": [
+            "Ferramentas simples transformam a página inteira em imagem borrada ao salvar. A exportação vetorial mantém as letras originais nítidas em qualquer zoom."
+          ],
+          "bullets": [
+            "Suporta mouse, trackpad, telas sensíveis ao toque e canetas de tablet.",
+            "Cores e espessuras ajustáveis para anotações finas ou destaques fortes.",
+            "Preserva o texto original sem transformar a página em foto.",
+            "Processamento privado diretamente na memória local do navegador."
+          ],
+          "subsections": [
+            {
+              "heading": "Desenhar, Assinar ou Anotar: qual usar?",
+              "paragraphs": [
+                "Use [Desenhar no PDF](/draw-on-pdf) para esboços e correções, [Assinar PDF](/sign-pdf) para assinaturas reutilizáveis e [Anotar PDF](/annotate-pdf) para juntar notas e marca-texto."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para desenhar à mão livre em um PDF",
+          "paragraphs": [
+            "Adicione marcas rápidas no computador ou tablet:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Desenhar no PDF](/draw-on-pdf) e carregue o arquivo PDF local.",
+            "Passo 2: Escolha a cor da tinta (vermelho para correção, azul para marcas) e espessura.",
+            "Passo 3: Desenhe círculos, setas, vistos ou notas manuscritas sobre a prévia.",
+            "Passo 4: Baixe o PDF salvo sem marcas d’água nem cadastro."
+          ]
+        },
+        {
+          "heading": "Dicas para trackpad, plantas e segurança real",
+          "paragraphs": [
+            "Ao usar trackpad, dê um pequeno zoom para fazer curvas e frações matemáticas com mais firmeza. Guarde sempre uma cópia limpa do documento ou planta original antes de riscar e confira as margens em outra aba antes de imprimir. Lembre-se: riscos pretos não escondem segredos com segurança — use [Redigir PDF](/redact-pdf) para apagar de vez e [Comprimir PDF](/compress-pdf) caso o arquivo fique pesado.",
+            "Depois de salvar, abra o PDF em outra aba para confirmar no computador e no celular se todos os círculos, setas e vistos ficaram exatamente sobre as linhas corretas. Mantenha sempre uma cópia limpa do arquivo original para reutilizar em futuras revisões ou impressões."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso desenhar com o dedo ou caneta digital?",
+          "answer": "Sim. Mouse, trackpad, toque e stylus funcionam diretamente em navegadores móveis e desktop."
+        },
+        {
+          "question": "Dá para mudar cor e espessura do traço?",
+          "answer": "Sim. Ajuste cor e largura da tinta antes de desenhar em cada página."
+        },
+        {
+          "question": "Rabiscar de preto sobre um dado é redação segura?",
+          "answer": "Não. Traços vetoriais podem ser removidos; use Redigir PDF para destruição definitiva."
+        }
+      ],
+      "conclusion": [
+        "Tinta vetorial une naturalidade do papel e nitidez digital no próprio navegador. Experimente [Desenhar no PDF](/draw-on-pdf) agora."
+      ],
+      "readTime": "4 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "nl",
+      "slug": "tekenen-op-pdf-uit-de-hand-stylus",
+      "title": "Tekenen op PDF online: Pijlen, cirkels en notities met muis of stylus",
+      "shortTitle": "Tekenen op PDF",
+      "category": "Bewerkingsgidsen",
+      "tags": [
+        "Tekenen op PDF",
+        "PDF pen",
+        "Stylus",
+        "Vectorinkt"
+      ],
+      "seoTitle": "Tekenen op PDF online gratis — Pen & stylus tool",
+      "seoDescription": "Schets scherpe vectorlijnen, cirkels, vinkjes en handgeschreven notities rechtstreeks op PDF-pagina’s met muis, vinger of stylus in je browser.",
+      "keywords": [
+        "tekenen op pdf online gratis",
+        "vrije hand pen pdf",
+        "schrijven met stylus pdf",
+        "schetsen op pdf browser"
+      ],
+      "featuredImageAlt": "Tekenen van vrije vectorcirkels, pijlen en vinkjes op een PDF-pagina",
+      "visualGuideAlt": "Vector-tekenworkflow voor PDF met ondersteuning voor muis, touch en tabletstylus",
+      "visualGuideCaption": "Schets pijlen, cirkels en vinkjes als vectorpaden terwijl originele PDF-tekst scherp blijft.",
+      "excerpt": "Een fout op een plattegrond omcirkelen of huiswerk nakijken? Teken vloeiende vectorinkt met muis, vinger of stylus in je browser.",
+      "intro": [
+        "Een snelle cirkel, gebogen pijl of vinkje met de hand communiceert vaak veel sneller dan een getypt tekstvak.",
+        "Met [Tekenen op PDF](/draw-on-pdf) teken je met muis, trackpad, vinger of stylus in instelbare kleuren en diktes zonder bestanden te uploaden."
+      ],
+      "sections": [
+        {
+          "heading": "Waarom vectorinkt scherper is dan rastertekeningen",
+          "paragraphs": [
+            "Basis-apps veranderen de hele PDF-pagina in een vage afbeelding tijdens het opslaan. Vectorexport houdt de oorspronkelijke letters scherp bij elke zoom."
+          ],
+          "bullets": [
+            "Werkt vloeiend met muis, trackpad, touchscreens en tabletstylussen.",
+            "Instelbare inktkleuren en lijndiktes voor fijne notities of dikke cirkels.",
+            "Behoudt originele PDF-tekst haarscherp zonder rastering.",
+            "Volledig privé verwerkt in het lokale browsergeheugen."
+          ],
+          "subsections": [
+            {
+              "heading": "Tekenen, Ondertekenen of Annoteren?",
+              "paragraphs": [
+                "Gebruik [Tekenen op PDF](/draw-on-pdf) voor snelle schetsen en vinkjes, [PDF ondertekenen](/sign-pdf) voor herbruikbare handtekeningen en [PDF annoteren](/annotate-pdf) voor notities met markeringen."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: Uit de hand tekenen op een PDF",
+          "paragraphs": [
+            "Zet handgeschreven aanwijzingen op computer of tablet:"
+          ],
+          "bullets": [
+            "Stap 1: Open [Tekenen op PDF](/draw-on-pdf) en laad je lokale PDF.",
+            "Stap 2: Kies kleur (rood voor correcties, blauw voor vinkjes) en lijndikte.",
+            "Stap 3: Teken cirkels, pijlen, vinkjes of korte handgeschreven notities.",
+            "Stap 4: Download het getekende PDF zonder watermerk of account."
+          ]
+        },
+        {
+          "heading": "Tips voor trackpads, bouwtekeningen en veiligheid",
+          "paragraphs": [
+            "Op een trackpad geeft licht inzoomen veel meer controle over bochten en kleine vakjes. Bewaar vóór het markeren altijd een schone kopie van de originele tekening of opdracht en controleer de marges vóór afdrukken in een nieuw tabblad. Let op: zwarte inkt over gevoelige nummers is geen veilige redactie — gebruik [PDF redigeren](/redact-pdf) om geheimen definitief te verwijderen en [PDF comprimeren](/compress-pdf) voor zware scans.",
+            "Open het opgeslagen PDF na het tekenen even in een nieuw tabblad om op computer en telefoon te zien of elke cirkel, pijl en aantekening precies op de juiste plek staat. Bewaar het onbewerkte origineel altijd apart zodat je een bouwtekening of werkblad later opnieuw schoon kunt afdrukken of delen zonder extra handelingen."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan ik met mijn vinger of stylus tekenen?",
+          "answer": "Ja. Muis, trackpad, touch en stylus werken direct op mobiel en desktop."
+        },
+        {
+          "question": "Kan ik penkleur en dikte aanpassen?",
+          "answer": "Ja. Kies gewenste kleur en lijndikte vóór het tekenen."
+        },
+        {
+          "question": "Is zwart doorkrassen veilige redactie?",
+          "answer": "Nee. Vectorinkt kan worden weggehaald; echte vernietiging doet alleen PDF redigeren."
+        }
+      ],
+      "conclusion": [
+        "Vectortekenen combineert pen-en-papier gemak met digitale scherpte in je browser. Open [Tekenen op PDF](/draw-on-pdf) meteen.",
+        "Bewaar de getekende versie bij voorkeur als apart bestand zodat u altijd kunt terugvallen op het onbewerkte origineel voor latere revisierondes of afdrukken."
+      ],
+      "readTime": "4 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "ru",
+      "slug": "risovat-na-pdf-rukoj-stilus",
+      "title": "Рисовать на PDF онлайн: стрелки, круги и пометки мышью или стилусом",
+      "shortTitle": "Рисовать на PDF",
+      "category": "Руководства по редактированию",
+      "tags": [
+        "Рисовать на PDF",
+        "Перо PDF",
+        "Стилус",
+        "Векторные линии"
+      ],
+      "seoTitle": "Рисовать на PDF онлайн бесплатно — перо и стилус",
+      "seoDescription": "Рисуйте чёткие векторные линии, круги, галочки и рукописные заметки поверх страниц PDF мышью, пальцем или стилусом прямо в браузере.",
+      "keywords": [
+        "рисовать на pdf онлайн бесплатно",
+        "ручка от руки pdf",
+        "писать стилусом на pdf",
+        "отметки на чертеже pdf"
+      ],
+      "featuredImageAlt": "Рисование свободных векторных кругов, стрелок и галочек на странице PDF",
+      "visualGuideAlt": "Схема векторного рисования в PDF с поддержкой мыши, сенсорного экрана и стилуса",
+      "visualGuideCaption": "Рисуйте стрелки и пометки векторными контурами, сохраняя исходный шрифт PDF максимально чётким.",
+      "excerpt": "Нужно обвести деталь на плане или проверить домашнюю работу? Рисуйте плавные векторные линии мышью или стилусом в браузере.",
+      "intro": [
+        "Быстрый круг, изогнутая стрелка или галочка от руки объясняют правку намного быстрее любого печатного текстового блока.",
+        "В [Рисовать на PDF](/draw-on-pdf) вы работаете мышью, тачпадом, пальцем или стилусом с настройкой цвета и толщины без загрузки файлов."
+      ],
+      "sections": [
+        {
+          "heading": "Почему векторные линии чётче растрового рисунка",
+          "paragraphs": [
+            "Простые приложения при сохранении превращают всю страницу PDF в размытую картинку. Векторный экспорт оставляет исходную типографику чёткой при любом масштабе."
+          ],
+          "bullets": [
+            "Поддержка мыши, тачпада, сенсорных экранов и стилусов планшета.",
+            "Настраиваемые цвета и толщина линии для мелких пометок и акцентов.",
+            "Исходный текст PDF остаётся резким без растеризации страниц.",
+            "Приватная обработка целиком в локальной памяти браузера."
+          ],
+          "subsections": [
+            {
+              "heading": "Рисование, Подпись или Аннотации?",
+              "paragraphs": [
+                "Для набросков и галочек выбирайте [Рисовать на PDF](/draw-on-pdf), для многократной подписи — [Подписать PDF](/sign-pdf), а для стикеров и маркера — [Аннотировать PDF](/annotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговое рисование от руки в PDF",
+          "paragraphs": [
+            "Добавляйте рукописные отметки на компьютере или планшете:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Рисовать на PDF](/draw-on-pdf) и загрузите локальный файл.",
+            "Шаг 2: Выберите цвет (красный для правок, синий для галочек) и толщину пера.",
+            "Шаг 3: Обводите ошибки, рисуйте стрелки, ставьте галочки и короткие заметки.",
+            "Шаг 4: Скачайте готовый PDF без водяных знаков и регистрации."
+          ]
+        },
+        {
+          "heading": "Советы для тачпада, чертежей и безопасности",
+          "paragraphs": [
+            "На тачпаде ноутбука слегка увеличьте масштаб страницы, чтобы плавно обводить мелкие клетки или дроби. Всегда сохраняйте чистую копию исходного чертежа или задания отдельно и проверяйте поля перед печатью в новой вкладке. Помните: чёрные линии поверх личных номеров не являются защитой — для безвозвратного удаления используйте [Скрытие/цензуру PDF](/redact-pdf), а тяжёлые сканы сжимайте через [Сжать PDF](/compress-pdf).",
+            "После сохранения откройте готовый файл в новой вкладке и проверьте на компьютере и смартфоне, что все круги, стрелки и галочки точно попали на нужные строки и не выходят за поля печати. Всегда храните чистую исходную копию отдельно, чтобы при необходимости можно было заново распечатать чертёж или учебный лист. Локальная векторная обработка сохраняет приватность любых рабочих и учебных документов прямо в памяти браузера."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Можно ли рисовать пальцем или стилусом?",
+          "answer": "Да. Мышь, тачпад, сенсор и стилус работают прямо в мобильных и настольных браузерах."
+        },
+        {
+          "question": "Меняются ли цвет и толщина пера?",
+          "answer": "Да. Вы свободно задаёте оттенок и ширину линии перед рисованием."
+        },
+        {
+          "question": "Безопасно ли закрашивать номер чёрной ручкой?",
+          "answer": "Нет. Векторный штрих можно снять; надёжно удаляет данные только цензура PDF."
+        }
+      ],
+      "conclusion": [
+        "Векторный рисунок объединяет удобство бумаги и чёткость PDF прямо в браузере. Попробуйте [Рисовать на PDF](/draw-on-pdf) сейчас.",
+        "Сохраняйте версию с рисунками и стрелками под отдельным именем, чтобы исходный чистый PDF всегда оставался под рукой для повторной проверки или печати."
+      ],
+      "readTime": "4 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "ar",
+      "slug": "al-rasm-ala-pdf-online-qalam",
+      "title": "الرسم على PDF أونلاين: أضف أسهماً ودوائر وملاحظات بخط اليد",
+      "shortTitle": "الرسم على PDF",
+      "category": "أدلة التحرير",
+      "tags": [
+        "الرسم على PDF",
+        "قلم PDF",
+        "قلم رقمي",
+        "حبر متجه"
+      ],
+      "seoTitle": "الرسم على PDF أونلاين مجاناً — قلم حر وستايليس",
+      "seoDescription": "ارسم خطوطاً متجهة واضحة ودوائر وعلامات صح وملاحظات بخط اليد فوق صفحات PDF باستخدام الفأرة أو الإصبع أو القلم الرقمي داخل المتصفح.",
+      "keywords": [
+        "الرسم على pdf اونلاين مجانا",
+        "قلم حر على pdf",
+        "الكتابة بالقلم الرقمي pdf",
+        "التعليم على مخطط pdf"
+      ],
+      "featuredImageAlt": "رسم دوائر وأسهم وعلامات صح بحبر متجه حر فوق صفحة PDF",
+      "visualGuideAlt": "مخطط الرسم المتجه في PDF مع دعم الفأرة واللمس والقلم الرقمي",
+      "visualGuideCaption": "ارسم الأسهم والدوائر والملاحظات كمسارات متجهة مع إبقاء خط النص الأصلي واضحاً.",
+      "excerpt": "تريد تحديد خطأ في مخطط أو تصحيح واجب؟ ارسم حبر متجه سلساً بالفأرة أو الإصبع أو القلم داخل متصفحك.",
+      "intro": [
+        "دائرة سريعة أو سهم منحنٍ أو علامة صح بخط اليد توصل الفكرة أسرع بكثير من مربعات النص الجامدة.",
+        "في أداة [الرسم على PDF](/draw-on-pdf) ترسم بالفأرة أو لوحة اللمس أو الإصبع أو القلم الرقمي بألوان وسماكات قابلة للضبط دون رفع الملفات."
+      ],
+      "sections": [
+        {
+          "heading": "لماذا يتفوق الحبر المتجه على الرسم النقطي؟",
+          "paragraphs": [
+            "تحوّل بعض التطبيقات الصفحة كاملةً إلى صورة ضبابية عند الحفظ. أما التصدير المتجه فيحافظ على دقة الخطوط الأصلية عند أي تكبير."
+          ],
+          "bullets": [
+            "يدعم الفأرة ولوحة اللمس والشاشات اللمسية والأقلام الرقمية بسلاسة.",
+            "ألوان وسماكات متعددة للملاحظات الدقيقة أو التحديد العريض.",
+            "يبقي نص PDF الأصلي حاداً دون تحويل الصفحات لصور.",
+            "معالجة خاصة بالكامل داخل ذاكرة المتصفح المحلية."
+          ],
+          "subsections": [
+            {
+              "heading": "الرسم أم التوقيع أم التعليق؟",
+              "paragraphs": [
+                "استخدم [الرسم على PDF](/draw-on-pdf) للتخطيط السريع والتصحيح، و[توقيع PDF](/sign-pdf) للتواقيع القابلة لإعادة الاستخدام، و[التعليق على PDF](/annotate-pdf) لجمع الملاحظات والتظليل."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات الرسم الحر على ملف PDF",
+          "paragraphs": [
+            "أضف علامات بخط اليد على الحاسوب أو الجهاز اللوحي:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [الرسم على PDF](/draw-on-pdf) وحمّل ملف PDF المحلي.",
+            "الخطوة 2: اختر اللون (الأحمر للتصحيح أو الأزرق للعلامات) وسماكة الخط.",
+            "الخطوة 3: ارسم الدوائر أو الأسهم أو علامات الصح والملاحظات فوق المعاينة.",
+            "الخطوة 4: نزّل الملف المحفوظ دون علامات مائية أو تسجيل."
+          ]
+        },
+        {
+          "heading": "نصائح للوحة اللمس والمخططات والأمان",
+          "paragraphs": [
+            "عند الرسم بلوحة اللمس كبّر الصفحة قليلاً لترسم المنحنيات والكسور بسهولة أكبر. احتفظ دائماً بنسخة نظيفة من المخطط أو الواجب الأصلي وراجع الهوامش في تبويب جديد قبل الطباعة. وتذكّر أن الشطب الأسود فوق البيانات السرية ليس تنقيحاً آمناً — استخدم [تنقيح PDF](/redact-pdf) للحذف الدائم، وصغّر المسوحات الكبيرة عبر [ضغط PDF](/compress-pdf).",
+            "بعد الحفظ افتح ملف PDF في تبويب جديد للتأكد على الحاسوب والهاتف من دقة موضع كل دائرة وسهم وعلامة صح فوق السطر الصحيح دون خروج عن الهوامش. واحتفظ دائماً بنسخة نظيفة من المخطط أو الواجب الأصلي منفصلة لتسهيل الطباعة أو التعديل مجدداً مستقبلاً مع بقاء ملفاتك خاصة داخل متصفحك."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يمكنني الرسم بالإصبع أو القلم الرقمي؟",
+          "answer": "نعم. الفأرة ولوحة اللمس واللمس والقلم الرقمي تعمل مباشرة في متصفحات الهاتف والحاسوب."
+        },
+        {
+          "question": "هل أستطيع تغيير لون القلم وسماكته؟",
+          "answer": "نعم. اضبط اللون والسماكة بحرية قبل الرسم على كل صفحة."
+        },
+        {
+          "question": "هل تغطية رقم بحبر أسود تعد تنقيحاً آمناً؟",
+          "answer": "لا. يمكن إزالة الخطوط المتجهة؛ الحذف الحقيقي يتم عبر أداة تنقيح PDF فقط."
+        }
+      ],
+      "conclusion": [
+        "يجمع الرسم المتجه مرونة الورق مع وضوح PDF داخل متصفحك. جرّب [الرسم على PDF](/draw-on-pdf) الآن.",
+        "احتفظ بالنسخة التي تحتوي على الرسوم تحت اسم ملف مستقل حتى يظل المستند الأصلي النظيف متاحًا في أي وقت للمراجعة اللاحقة أو الطباعة.",
+        "تُعد هذه الميزة مفيدة أيضًا لتصحيح الواجبات المدرسية ووضع علامات سريعة على المخططات الهندسية مباشرة من الهاتف أو الجهاز اللوحي دون الحاجة إلى طباعة الصفحات."
+      ],
+      "readTime": "4 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "zh",
+      "slug": "pdf-shouxie-huitu-jiantou-chuwu",
+      "title": "在线在 PDF 上画图：用鼠标或触控笔手绘箭头、圆圈与批改符号",
+      "shortTitle": "PDF 自由绘图",
+      "category": "编辑指南",
+      "tags": [
+        "PDF 绘图",
+        "自由画笔",
+        "触控笔",
+        "矢量墨迹"
+      ],
+      "seoTitle": "免费在线在 PDF 上画图 — 自由画笔与触控笔",
+      "seoDescription": "在浏览器中用鼠标、手指或手写笔直接在 PDF 页面上绘制清晰矢量线条、圆圈、对勾、箭头与手写批注，全程本地处理不上传文件且导出无水印并完整保留原有排版。",
+      "keywords": [
+        "pdf 上画图免费",
+        "pdf 自由画笔",
+        "触控笔批改 pdf",
+        "矢量墨迹 pdf"
+      ],
+      "featuredImageAlt": "使用自由矢量墨迹在 PDF 页面上绘制圆圈、箭头与对勾批改符号",
+      "visualGuideAlt": "支持鼠标、触控与手写笔的 PDF 矢量绘图流程说明",
+      "visualGuideCaption": "以矢量路径导出箭头和圆圈，原始 PDF 排版在任意缩放下依然锐利。",
+      "excerpt": "想在图纸上圈出问题或批改作业？直接用鼠标、手指或触控笔在浏览器里绘制流畅矢量线条。",
+      "intro": [
+        "一个随手画出的圆圈、曲线箭头或对勾，往往比输入僵硬的文本框更直观快速。",
+        "使用 [在 PDF 上绘图](/draw-on-pdf) 可调颜色与笔触粗细，支持触控笔且全程本地运行。"
+      ],
+      "sections": [
+        {
+          "heading": "为什么矢量墨迹比位图涂鸦更清晰",
+          "paragraphs": [
+            "普通绘图工具保存时会把整页压成模糊图片，而矢量路径能让原始文字在任何放大倍数下保持锋利。"
+          ],
+          "bullets": [
+            "兼容鼠标、触控板、触屏与平板手写笔。",
+            "颜色与线宽可调，兼顾细小批注与醒目圈注。",
+            "不栅格化原页面，文字始终锐利。",
+            "全程在浏览器本地内存中处理。"
+          ],
+          "subsections": [
+            {
+              "heading": "绘图、签名还是批注？",
+              "paragraphs": [
+                "快速草图选 [在 PDF 上绘图](/draw-on-pdf)，复用签名选 [签署 PDF](/sign-pdf)，需要便签与高亮组合选 [PDF 批注](/annotate-pdf)。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步在 PDF 上自由手绘",
+          "paragraphs": [
+            "在电脑或平板上轻松添加手绘标记："
+          ],
+          "bullets": [
+            "步骤 1：打开 [在 PDF 上绘图](/draw-on-pdf) 并加载本地 PDF。",
+            "步骤 2：挑选墨色（红笔批改、蓝笔打勾）和笔触粗细。",
+            "步骤 3：直接在预览上画圆圈、箭头、对勾或简短批注。",
+            "步骤 4：下载无水印 PDF，无需注册账号。"
+          ]
+        },
+        {
+          "heading": "触控板技巧与安全提醒",
+          "paragraphs": [
+            "用笔记本触控板画图时适当放大页面会更稳。涂改图纸前保留空白原稿；记住黑笔涂抹不能安全脱敏，彻底销毁须使用 [密文涂黑 PDF](/redact-pdf)，文件太大可用 [压缩 PDF](/compress-pdf)。",
+            "保存后建议在新标签页打开成品，核对电脑和手机上的圆圈、箭头与对勾是否准确落在目标位置且未超出页边。另外务必单独保留一份空白原稿，方便今后重新打印图纸或试卷时直接使用，同时全程保障文档在浏览器本地的隐私安全。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "支持手指或平板手写笔吗？",
+          "answer": "支持。鼠标、触控板、触屏和手写笔都能流畅使用。"
+        },
+        {
+          "question": "可以调整颜色和线条粗细吗？",
+          "answer": "可以，绘制前自由设定即可。"
+        },
+        {
+          "question": "用黑笔涂掉敏感数字安全吗？",
+          "answer": "不安全。矢量线条可被移开，请使用密文涂黑彻底销毁。"
+        }
+      ],
+      "conclusion": [
+        "矢量手绘兼具纸笔速度与数字清晰度，立即在本地打开 [在 PDF 上绘图](/draw-on-pdf)。"
+      ],
+      "readTime": "4 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "ja",
+      "slug": "pdf-tegaki-byoga-pen-stylus",
+      "title": "PDFに手書きで描く方法：マウスやスタイラスで矢印・丸・添削",
+      "shortTitle": "PDF手書き描画ガイド",
+      "category": "編集ガイド",
+      "tags": [
+        "PDFに描画",
+        "手書きペン",
+        "スタイラス",
+        "ベクター描画"
+      ],
+      "seoTitle": "PDFに手書き描画無料 — ペン・スタイラス対応",
+      "seoDescription": "マウス・指・スタイラスペンでPDFページ上に鮮明なベクターの丸・矢印・チェック・手書きメモを直接描け、ブラウザ内ローカル処理のため送信不要で透かしなし保存できます。",
+      "keywords": [
+        "pdf 手書き 描画 無料",
+        "pdf ペン ブラウザ",
+        "スタイラス pdf 添削",
+        "図面 手書き pdf"
+      ],
+      "featuredImageAlt": "PDFページに自由なベクターインクで丸・矢印・チェックを描くイメージ",
+      "visualGuideAlt": "マウス・タッチ・タブレットスタイラス対応のPDFベクター描画図解",
+      "visualGuideCaption": "ベクターパスで書き出すため、元のPDF文字も拡大時にくっきり残ります。",
+      "excerpt": "図面の修正箇所を丸で囲んだり課題を採点したり。ブラウザ上で滑らかなベクター線を直接描けます。",
+      "intro": [
+        "テキストボックスを並べるより、手書きの丸や矢印・チェックの方が素早く直感的に意図が伝わります。",
+        "[PDFに描画](/draw-on-pdf)なら色や太さを調整し、外部送信なしでローカル保存できます。"
+      ],
+      "sections": [
+        {
+          "heading": "ベクターインクが画像化描画より美しい理由",
+          "paragraphs": [
+            "ページ全体を画像にしてしまうと文字が滲みますが、ベクター出力なら元の文字も線も拡大に強いままです。"
+          ],
+          "bullets": [
+            "マウス・トラックパッド・タッチ・スタイラスに対応。",
+            "色と太さを自由に調整でき細かなメモにも最適。",
+            "ページ全体をラスタライズせず文字の鮮明さを維持。",
+            "ブラウザのローカルメモリ内で完結処理。"
+          ],
+          "subsections": [
+            {
+              "heading": "描画・署名・注釈の使い分け",
+              "paragraphs": [
+                "スケッチや添削は[PDFに描画](/draw-on-pdf)、再利用できる署名は[PDF署名](/sign-pdf)、付箋とマーカー併用は[PDF注釈](/annotate-pdf)が向いています。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDFに手書きで描く手順",
+          "paragraphs": [
+            "PCでもタブレットでも手軽に書き込めます："
+          ],
+          "bullets": [
+            "手順1：[PDFに描画](/draw-on-pdf)を開きPDFを読み込みます。",
+            "手順2：インク色と線の太さを選択します。",
+            "手順3：丸・矢印・チェック・短いメモを描きます。",
+            "手順4：透かしなしでそのままダウンロードします。"
+          ]
+        },
+        {
+          "heading": "トラックパッド操作と安全上の注意",
+          "paragraphs": [
+            "細かい箇所はズームすると描きやすくなります。図面原本は別保存してください。なお黒ペンで塗りつぶしても機密は消せないため必ず[PDF墨消し](/redact-pdf)を使い、重い資料は[PDF圧縮](/compress-pdf)で整えましょう。",
+            "保存したPDFを別タブで開き、パソコンとスマホで丸や矢印、チェックが正しい位置に収まり余白切れがないか確認してください。空白の原本も別保管しておけば、後から再印刷や再編集をする際にそのまま再利用できます。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "指やスタイラスで描けますか？",
+          "answer": "はい。スマホやタブレットでも滑らかに描画できます。"
+        },
+        {
+          "question": "色や太さは変更できますか？",
+          "answer": "はい。ページごとに好きな設定で描き込めます。"
+        },
+        {
+          "question": "黒ペンで消せば安全ですか？",
+          "answer": "いいえ。ベクター線は剥がせるため完全消去にはPDF墨消しが必要です。"
+        }
+      ],
+      "conclusion": [
+        "紙の手軽さとデジタルの鮮明さをブラウザで両立。[PDFに描画](/draw-on-pdf)を試してみましょう。"
+      ],
+      "readTime": "4分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "ko",
+      "slug": "pdf-geurigi-songeulssi-stylus",
+      "title": "PDF에 그리기: 마우스·손가락·스타일러스로 자유 필기와 화살표 추가",
+      "shortTitle": "PDF 그리기 가이드",
+      "category": "편집 가이드",
+      "tags": [
+        "PDF 그리기",
+        "자유 펜",
+        "스타일러스",
+        "벡터 잉크"
+      ],
+      "seoTitle": "PDF에 그리기 무료 — 자유 펜·스타일러스 필기",
+      "seoDescription": "브라우저에서 마우스, 터치, 태블릿 스타일러스로 PDF 위에 선명한 벡터 동그라미, 화살표, 체크 표시, 손글씨 메모를 그리세요.",
+      "keywords": [
+        "pdf 그리기 무료",
+        "pdf 자유 펜 브라우저",
+        "스타일러스 pdf 필기",
+        "pdf 채점 표시"
+      ],
+      "featuredImageAlt": "PDF 페이지 위에 자유 벡터 잉크로 원, 화살표, 체크 표시를 그리는 화면",
+      "visualGuideAlt": "마우스, 터치, 스타일러스 입력을 지원하는 PDF 벡터 그리기 가이드",
+      "visualGuideCaption": "벡터 경로 내보내기로 원본 PDF 글자의 선명함을 그대로 유지하며 펜 표시를 더합니다.",
+      "excerpt": "도면에 오류를 동그라미 치거나 과제를 채점해야 하나요? 브라우저에서 선명한 벡터 잉크로 바로 그려 보세요.",
+      "intro": [
+        "텍스트 상자를 일일이 배치하는 것보다 손으로 쓱 그린 동그라미나 화살표, 체크 표시가 훨씬 빠르고 직관적입니다.",
+        "[PDF 그리기](/draw-on-pdf)는 마우스, 트랙패드, 손가락, 스타일러스로 색상과 굵기를 조절해 업로드 없이 로컬로 저장합니다."
+      ],
+      "sections": [
+        {
+          "heading": "벡터 잉크가 래스터 그리기보다 선명한 이유",
+          "paragraphs": [
+            "일반 스케치 앱은 저장할 때 페이지 전체를 흐린 사진으로 바꾸기도 합니다. 벡터 방식은 확대해도 글자와 잉크 선이 모두 또렷합니다."
+          ],
+          "bullets": [
+            "마우스, 트랙패드, 터치스크린, 태블릿 스타일러스 모두 지원.",
+            "세밀한 필기부터 굵은 표시까지 색상과 선 굵기 조절 가능.",
+            "원본 페이지를 사진으로 뭉개지 않고 선명함 유지.",
+            "모든 작업을 브라우저 로컬 메모리에서 비공개 처리."
+          ],
+          "subsections": [
+            {
+              "heading": "그리기·서명·주석 도구 선택 기준",
+              "paragraphs": [
+                "빠른 스케치와 채점은 [PDF 그리기](/draw-on-pdf), 재사용 가능한 서명은 [PDF 서명](/sign-pdf), 메모와 형광펜 조합은 [PDF 주석](/annotate-pdf)을 선택하세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "브라우저에서 PDF 위에 자유롭게 그리는 단계",
+          "paragraphs": [
+            "데스크톱과 태블릿에서 바로 손글씨 표시를 추가하세요:"
+          ],
+          "bullets": [
+            "1단계: [PDF 그리기](/draw-on-pdf)를 열고 로컬 PDF 파일을 불러옵니다.",
+            "2단계: 잉크 색(첨삭은 빨강, 확인은 파랑)과 선 굵기를 정합니다.",
+            "3단계: 미리 보기 위에 원, 화살표, 체크, 짧은 메모를 그립니다.",
+            "4단계: 워터마크와 로그인 없이 깔끔한 파일을 내려받습니다."
+          ]
+        },
+        {
+          "heading": "트랙패드 사용 팁, 도면 보관 및 보안 주의사항",
+          "paragraphs": [
+            "노트북 트랙패드로 곡선을 그릴 때는 화면을 살짝 확대하면 훨씬 매끄럽게 그려집니다. 원본 도면이나 학습지는 따로 백업해 두고 저장 후 새 탭에서 여백을 점검하세요. 특히 검은색 펜으로 주민번호나 계좌를 덧칠하는 것은 안전한 삭제가 아닙니다. 기밀 정보를 영구 제거할 때는 반드시 [PDF 민감정보 가리기](/redact-pdf)를 사용하고, 스캔본 용량이 크면 [PDF 압축](/compress-pdf)으로 가볍게 정리하세요.",
+            "저장 후에는 완성된 PDF를 새 탭에서 한 번 열어 PC와 스마트폰 모두에서 동그라미, 화살표, 체크 표시가 정확한 위치에 놓이고 여백 밖으로 잘리지 않았는지 확인하세요. 원본 도면이나 학습지는 별도 폴더에 깨끗하게 보관해 두어야 추후 다시 인쇄하거나 수정할 때 편리하게 재사용할 수 있습니다. 모든 작업이 로컬 브라우저에서 처리되므로 수업 과제와 내부 설계도도 외부 유출 걱정 없이 안전합니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "손가락이나 태블릿 스타일러스로 그릴 수 있나요?",
+          "answer": "네. 모바일과 데스크톱 브라우저에서 마우스, 터치, 스타일러스를 모두 지원합니다."
+        },
+        {
+          "question": "펜 색상과 굵기를 바꿀 수 있나요?",
+          "answer": "네. 각 페이지에 그리기 전 원하는 색과 두께를 자유롭게 고릅니다."
+        },
+        {
+          "question": "검은 펜으로 가리면 안전한 삭제가 되나요?",
+          "answer": "아니요. 벡터 선은 제거할 수 있으므로 영구 삭제는 민감정보 가리기 도구를 써야 합니다."
+        }
+      ],
+      "conclusion": [
+        "벡터 자유 그리기는 종이 필기의 자연스러움과 디지털 선명함을 동시에 제공합니다. 지금 [PDF 그리기](/draw-on-pdf)를 열어 보세요.",
+        "손글씨나 도형을 추가한 PDF는 항상 별도 이름으로 저장해 원본을 보존하세요. 태블릿 화면에서 확대해 선 굵기와 가독성을 미리 점검하면, 인쇄하거나 상대방에게 보낼 때 표시가 겹치거나 흐릿하게 보이는 실수를 깔끔하게 예방할 수 있으며 수정 작업도 훨씬 편해집니다.",
+        "스마트폰이나 태블릿에서 바로 시험지 채점, 도면 체크 표시, 서류 검토 메모를 남길 수 있어 종이로 인쇄하고 다시 스캔하는 번거로움이 완전히 사라집니다. 작업 중간마다 색상을 바꿔 강조할 부분을 구분해 두면 팀원들이 어떤 지점을 먼저 수정해야 하는지 즉시 파악할 수 있습니다."
+      ],
+      "readTime": "4분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "hi",
+      "slug": "pdf-par-draw-karen-pen-stylus",
+      "title": "PDF पर ड्राइंग करें: माउस या स्टाइलस से तीर, गोले और हस्तलिखित नोट्स",
+      "shortTitle": "PDF पर ड्राइंग",
+      "category": "संपादन गाइड",
+      "tags": [
+        "PDF पर ड्राइंग",
+        "फ़्रीहैंड पेन",
+        "स्टाइलस",
+        "वेक्टर इंक"
+      ],
+      "seoTitle": "PDF पर मुफ़्त ड्राइंग करें — पेन और स्टाइलस टूल",
+      "seoDescription": "माउस, उंगली या स्टाइलस से सीधे ब्राउज़र में PDF पन्नों पर साफ़ वेक्टर लाइनें, गोले, सही के निशान और हाथ से नोट्स बनाएं।",
+      "keywords": [
+        "pdf पर ड्राइंग करें",
+        "मुफ़्त pdf पेन टूल",
+        "स्टाइलस से pdf पर लिखें",
+        "pdf में निशान लगाएं"
+      ],
+      "featuredImageAlt": "PDF पेज पर फ़्रीहैंड वेक्टर इंक से गोले, तीर और सही के निशान बनाने का दृश्य",
+      "visualGuideAlt": "माउस, टच और टैबलेट स्टाइलस समर्थन दिखाने वाला PDF वेक्टर ड्राइंग वर्कफ़्लो",
+      "visualGuideCaption": "वेक्टर पाथ एक्सपोर्ट से मूल PDF अक्षर हर ज़ूम पर एकदम साफ़ बने रहते हैं।",
+      "excerpt": "किसी नक्शे पर गलती घेरनी हो या होमवर्क जाँचना हो? ब्राउज़र में माउस, उंगली या स्टाइलस से साफ़ वेक्टर लाइनें खींचें।",
+      "intro": [
+        "टाइप किए बॉक्स बनाने के बजाय हाथ से लगाया एक तेज़ गोला, तीर या टिक का निशान ज़्यादा जल्दी और साफ़ बात समझाता है।",
+        "[PDF पर ड्रा करें](/draw-on-pdf) से आप रंग और मोटाई बदलकर बिना अपलोड लोकल ब्राउज़र में ही रेखाचित्र बना सकते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "वेक्टर इंक रास्टर ड्राइंग से बेहतर क्यों दिखती है",
+          "paragraphs": [
+            "सामान्य टूल सेव करते समय पूरे पेज को धुंधली तस्वीर में बदल देते हैं। वेक्टर एक्सपोर्ट हर ज़ूम स्तर पर मूल टेक्स्ट और लाइनों को साफ़ रखता है।"
+          ],
+          "bullets": [
+            "माउस, ट्रैकपैड, टचस्क्रीन और टैबलेट स्टाइलस सभी में सहज।",
+            "बारीक नोट्स या मोटे गोलों के लिए समायोज्य रंग और मोटाई।",
+            "पेज को फोटो बनाए बिना मूल अक्षरों की स्पष्टता सुरक्षित।",
+            "पूरी प्रक्रिया लोकल ब्राउज़र रैम में निजी रूप से पूरी।"
+          ],
+          "subsections": [
+            {
+              "heading": "ड्राइंग, साइन या एनोटेट में से क्या चुनें",
+              "paragraphs": [
+                "त्वरित निशान के लिए [PDF पर ड्रा करें](/draw-on-pdf), पुनः उपयोग होने वाले हस्ताक्षर हेतु [PDF साइन करें](/sign-pdf) और नोट्स व हाइलाइट के लिए [PDF एनोटेट करें](/annotate-pdf) चुनें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ब्राउज़र में PDF पर फ़्रीहैंड बनाने के चरण",
+          "paragraphs": [
+            "लैपटॉप या टैबलेट से सीधे हाथ के निशान जोड़ें:"
+          ],
+          "bullets": [
+            "चरण 1: [PDF पर ड्रा करें](/draw-on-pdf) खोलें और अपनी लोकल PDF लोड करें।",
+            "चरण 2: स्याही का रंग (जाँच के लिए लाल, टिक हेतु नीला) और मोटाई चुनें।",
+            "चरण 3: प्रीव्यू पर गोले, तीर, सही के निशान या छोटे नोट्स बनाएं।",
+            "चरण 4: बिना वॉटरमार्क और लॉगिन के तैयार फ़ाइल डाउनलोड करें।"
+          ]
+        },
+        {
+          "heading": "ट्रैकपैड टिप्स, नक्शे और सुरक्षा सावधानी",
+          "paragraphs": [
+            "ट्रैकपैड से बनाते समय थोड़ा ज़ूम इन करने से घुमाव और गणित के निशान सफ़ाई से बनते हैं। किसी भी नक्शे या वर्कशीट की साफ़ मूल प्रति अलग सुरक्षित रखें और भेजने से पहले हाशिए जांच लें। ध्यान रखें: काले पेन से निजी नंबर काटना सुरक्षित रिडक्शन नहीं है — स्थायी मिटाने हेतु [PDF रिडैक्ट](/redact-pdf) और भारी स्कैन हेतु [PDF कंप्रेस](/compress-pdf) अपनाएं।",
+            "सेव करने के बाद फ़ाइल को नए टैब में खोलकर जाँच लें कि सभी निशान सही जगह पर हैं और मार्जिन से बाहर नहीं कटते।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या मैं उंगली या टैबलेट स्टाइलस से बना सकता हूँ?",
+          "answer": "हाँ। मोबाइल और डेस्कटॉप ब्राउज़र में माउस, टच और स्टाइलस सभी काम करते हैं।"
+        },
+        {
+          "question": "क्या पेन का रंग और मोटाई बदल सकते हैं?",
+          "answer": "हाँ। प्रत्येक पेज पर लिखने से पहले दोनों विकल्प अपने अनुसार सेट करें।"
+        },
+        {
+          "question": "क्या काले पेन से छुपाना सुरक्षित रिडक्शन है?",
+          "answer": "नहीं। वेक्टर लाइन हटाई जा सकती है; पक्का मिटाने के लिए PDF रिडैक्ट ही इस्तेमाल करें।"
+        }
+      ],
+      "conclusion": [
+        "वेक्टर ड्राइंग कागज़ की सहजता और डिजिटल स्पष्टता दोनों देती है। अभी [PDF पर ड्रा करें](/draw-on-pdf) खोलें।"
+      ],
+      "readTime": "4 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "tr",
+      "slug": "pdf-uzerine-cizim-serbest-kalem-stylus",
+      "title": "PDF Üzerine Çizim Yapma: Fare veya Kalemle Ok, Daire ve Not Çizin",
+      "shortTitle": "PDF Üzerine Çizim",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF Çizim",
+        "Serbest Kalem",
+        "Stylus",
+        "Vektör Mürekkep"
+      ],
+      "seoTitle": "PDF Üzerine Çizim Ücretsiz — Serbest Kalem ve Stylus",
+      "seoDescription": "Tarayıcıda fare, parmak veya tablet kalemiyle PDF sayfalarına net vektör çizgiler, daireler, onay işaretleri ve el yazısı notlar ekleyin.",
+      "keywords": [
+        "pdf üzerine çizim ücretsiz",
+        "pdf serbest kalem aracı",
+        "stylus ile pdf not alma",
+        "pdf proje işaretleme"
+      ],
+      "featuredImageAlt": "Bir PDF sayfasında serbest vektör mürekkeple çizilen daireler, oklar ve onay işaretleri",
+      "visualGuideAlt": "Fare, dokunmatik ve tablet kalemi destekleyen vektör PDF çizim akışı",
+      "visualGuideCaption": "Vektör yol dışa aktarımı sayesinde özgün PDF yazıları her yakınlaştırmada keskin kalır.",
+      "excerpt": "Bir plandaki hatayı daire içine almak ya da ödev kontrol etmek mi gerekiyor? Tarayıcıda akıcı vektör çizgilerle doğrudan çizin.",
+      "intro": [
+        "Metin kutuları yerleştirmek yerine elle çizilen hızlı bir daire, ok veya onay işareti düzeltmeleri çok daha çabuk anlatır.",
+        "[PDF Üzerine Çiz](/draw-on-pdf) aracı fare, trackpad, parmak veya kalemle renk ve kalınlık seçmenizi sağlar ve dosya yüklemeden kaydeder."
+      ],
+      "sections": [
+        {
+          "heading": "Vektör Mürekkep Neden Piksel Çizimden Daha Nettir?",
+          "paragraphs": [
+            "Basit uygulamalar kayıt sırasında tüm sayfayı bulanık bir resme çevirir. Vektör dışa aktarım ise özgün yazı tipini her büyütmede keskin tutar."
+          ],
+          "bullets": [
+            "Fare, trackpad, dokunmatik ekran ve tablet kalemleriyle akıcı çalışır.",
+            "İnce el yazısı veya belirgin daireler için ayarlanabilir renk ve kalınlık.",
+            "Sayfayı resme çevirmeden orijinal PDF netliğini korur.",
+            "Tamamen yerel tarayıcı belleğinde gizli işleme."
+          ],
+          "subsections": [
+            {
+              "heading": "Çizim, İmza veya Not Ekleme Seçimi",
+              "paragraphs": [
+                "Hızlı eskiz ve kontrol için [PDF Üzerine Çiz](/draw-on-pdf), tekrar kullanılacak imzalar için [PDF İmzala](/sign-pdf) ve not ile vurgu birleşimi için [PDF Not ve Yorum](/annotate-pdf) tercih edin."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım PDF Üzerinde Serbest Çizim",
+          "paragraphs": [
+            "Bilgisayar veya tabletten el yazısı işaretleri saniyeler içinde ekleyin:"
+          ],
+          "bullets": [
+            "Adım 1: [PDF Üzerine Çiz](/draw-on-pdf) sayfasını açıp yerel PDF’yi yükleyin.",
+            "Adım 2: Mürekkep rengini (düzeltme için kırmızı, onay için mavi) ve çizgi kalınlığını seçin.",
+            "Adım 3: Önizleme üstünde daire, ok, onay işareti veya kısa notlar çizin.",
+            "Adım 4: Filigransız ve kayıtsız biçimde tamamlanmış dosyayı indirin."
+          ]
+        },
+        {
+          "heading": "Trackpad İpuçları, Proje Yedekleri ve Güvenlik Uyarısı",
+          "paragraphs": [
+            "Dizüstü trackpad’iyle eğri ve kesir çizerken sayfayı biraz yakınlaştırmak kontrolü belirgin şekilde artırır. Düzenleme öncesinde temiz ana plan veya çalışma kâğıdını ayrı klasörde saklayın ve yazdırmadan önce kenar boşluklarını yeni sekmede kontrol edin. Siyah kalemle gizli numaraların üstünü karalamak güvenli silme değildir — kalıcı yok etme için [PDF Karart](/redact-pdf) kullanın ve ağır taramaları [PDF Sıkıştırma](/compress-pdf) ile hafifletin.",
+            "Kaydettikten sonra dosyayı yeni sekmede açarak bilgisayar ve telefonda tüm daire, ok ve onay işaretlerinin doğru satırda durduğunu ve kenardan kesilmediğini doğrulayın. İleride temiz baskı alabilmek veya yeniden düzenleyebilmek için işaretsiz orijinal kopyayı her zaman ayrı bir klasörde saklayın. Yerel vektör işleme sayesinde hem teknik çizimler hem de öğrenci ödevleri cihazınızda gizli kalır."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Parmağım veya tablet kalemimle çizebilir miyim?",
+          "answer": "Evet. Mobil ve masaüstü tarayıcılarda fare, dokunma ve kalem girdisi desteklenir."
+        },
+        {
+          "question": "Kalem rengi ve kalınlığı değişir mi?",
+          "answer": "Evet. Her sayfada çizim öncesi renk ve kalınlığı özgürce belirleyebilirsiniz."
+        },
+        {
+          "question": "Siyah kalemle karalamak güvenli sansür müdür?",
+          "answer": "Hayır. Vektör çizgiler kaldırılabilir; kalıcı silme yalnızca PDF Karart ile yapılır."
+        }
+      ],
+      "conclusion": [
+        "Vektör serbest çizim kâğıt doğallığını dijital netlikle tarayıcınıza getirir. Hemen [PDF Üzerine Çiz](/draw-on-pdf) aracını deneyin.",
+        "Çizim ve el yazısı eklediğiniz belgeyi farklı bir adla kaydederek temiz orijinali koruyun ve göndermeden önce mobil ekranda çizgilerin okunaklılığını kısaca kontrol edin."
+      ],
+      "readTime": "4 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "pl",
+      "slug": "rysowanie-po-pdf-odreczne-rysik",
+      "title": "Rysowanie po PDF online: Strzałki, kółka i notatki myszą lub rysikiem",
+      "shortTitle": "Rysuj po PDF online",
+      "category": "Poradniki edycji",
+      "tags": [
+        "Rysuj po PDF",
+        "Pióro PDF",
+        "Rysik",
+        "Atrament wektorowy"
+      ],
+      "seoTitle": "Rysowanie po PDF za darmo — Pióro i rysik online",
+      "seoDescription": "Szkicuj ostre wektorowe linie, kółka, haczyki i odręczne uwagi bezpośrednio na stronach PDF myszą, palcem lub rysikiem w przeglądarce.",
+      "keywords": [
+        "rysowanie po pdf za darmo",
+        "pióro odręczne pdf",
+        "pisanie rysikiem po pdf",
+        "sprawdzanie zadań pdf"
+      ],
+      "featuredImageAlt": "Rysowanie odręcznych wektorowych kółek, strzałek i haczyków na stronie PDF",
+      "visualGuideAlt": "Schemat wektorowego rysowania po PDF z obsługą myszy, dotyku i rysika",
+      "visualGuideCaption": "Eksport ścieżek wektorowych zachowuje idealną ostrość oryginalnych czcionek PDF.",
+      "excerpt": "Chcesz zakreślić błąd na planie lub poprawić zadania? Rysuj płynne linie wektorowe myszą, palcem lub rysikiem w przeglądarce.",
+      "intro": [
+        "Szybkie kółko, zakrzywiona strzałka albo odręczny haczyk przekazują poprawki znacznie szybciej niż sztywne ramki tekstowe.",
+        "Dzięki [Rysuj po PDF](/draw-on-pdf) szkicujesz myszą, gładzikiem, palcem lub rysikiem z wyborem koloru i grubości bez wysyłania plików."
+      ],
+      "sections": [
+        {
+          "heading": "Dlaczego linie wektorowe są ostrzejsze od rysunku rastrowego",
+          "paragraphs": [
+            "Proste programy podczas zapisu spłaszczają całą stronę do rozmytego zdjęcia. Eksport wektorowy utrzymuje oryginalny tekst wyraźnym w każdym powiększeniu."
+          ],
+          "bullets": [
+            "Płynna obsługa myszy, gładzika, ekranu dotykowego i rysika tabletu.",
+            "Regulowane kolory i grubości linii do drobnych notatek i wyraźnych obrysów.",
+            "Brak rasteryzacji stron — czcionki PDF pozostają ostre.",
+            "Prywatne przetwarzanie całkowicie w lokalnej pamięci przeglądarki."
+          ],
+          "subsections": [
+            {
+              "heading": "Rysowanie, Podpis czy Adnotacje?",
+              "paragraphs": [
+                "Wybierz [Rysuj po PDF](/draw-on-pdf) do szybkich szkiców, [Podpisz PDF](/sign-pdf) do podpisów wielokrotnego użytku i [Adnotacje w PDF](/annotate-pdf) do karteczek z zakreślaczem."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak rysować odręcznie po pliku PDF",
+          "paragraphs": [
+            "Dodaj odręczne znaki na komputerze albo tablecie:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Rysuj po PDF](/draw-on-pdf) i wczytaj lokalny dokument PDF.",
+            "Krok 2: Wybierz kolor (czerwony na poprawki, niebieski na ptaszki) i grubość.",
+            "Krok 3: Rysuj kółka, strzałki, haczyki lub krótkie odręczne komentarze.",
+            "Krok 4: Pobierz gotowy plik bez znaku wodnego i rejestracji."
+          ]
+        },
+        {
+          "heading": "Wskazówki dla gładzika, planów i bezpieczeństwa",
+          "paragraphs": [
+            "Na gładziku laptopa delikatne powiększenie strony ułatwia rysowanie łuków i małych ułamków. Zawsze zostawiaj czystą kopię zapasową planu lub karty pracy przed nanoszeniem uwag i skontroluj marginesy na nowej karcie przed drukiem. Pamiętaj: czarne kreski na tajnych danych nie są cenzurą — do trwałego usuwania służy wyłącznie [Cenzura PDF](/redact-pdf), a ciężkie skany zmniejszysz w [Kompresuj PDF](/compress-pdf).",
+            "Po zapisaniu otwórz gotowy PDF w nowej karcie i sprawdź na komputerze oraz telefonie, czy wszystkie kółka, strzałki i haczyki leżą dokładnie na właściwym miejscu i nie wychodzą poza marginesy. Czysty plik źródłowy trzymaj osobno, aby w razie potrzeby łatwo ponownie wydrukować rysunek albo kartę pracy bez usuwania odręcznych uwag."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy mogę rysować palcem lub rysikiem?",
+          "answer": "Tak. Mysz, gładzik, dotyk i rysik działają od razu w przeglądarkach mobilnych i desktopowych."
+        },
+        {
+          "question": "Czy da się zmienić kolor i grubość pióra?",
+          "answer": "Tak. Ustaw obie wartości dowolnie przed rysowaniem na każdej stronie."
+        },
+        {
+          "question": "Czy zamazanie czarnym tuszem jest bezpieczną cenzurą?",
+          "answer": "Nie. Ścieżki wektorowe można zdjąć; trwałe wymazanie zapewnia tylko Cenzura PDF."
+        }
+      ],
+      "conclusion": [
+        "Rysowanie wektorowe łączy swobodę papieru z cyfrową ostrością w Twojej przeglądarce. Otwórz [Rysuj po PDF](/draw-on-pdf) teraz.",
+        "Zapisuj wersję z odręcznymi oznaczeniami pod nową nazwą pliku, aby czysty oryginał pozostał nietknięty, i przed wysłaniem sprawdź czytelność linii przy większym powiększeniu.",
+        "To wygodny sposób na szybkie poprawki w materiałach dydaktycznych, planach technicznych lub prezentacjach bez konieczności drukowania kartek i ich ponownego skanowania."
+      ],
+      "readTime": "4 min czytania"
+    },
+    "id": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "id",
+      "slug": "gambar-coretan-di-pdf-stylus-online",
+      "title": "Gambar di PDF Online: Buat Panah, Lingkaran, dan Catatan Tangan",
+      "shortTitle": "Gambar di PDF",
+      "category": "Panduan Edit",
+      "tags": [
+        "Gambar di PDF",
+        "Pena PDF",
+        "Stylus",
+        "Tinta vektor"
+      ],
+      "seoTitle": "Gambar di PDF Online Gratis — Pena & Stylus",
+      "seoDescription": "Sketsa garis vektor tajam, lingkaran, centang, dan catatan tulisan tangan langsung pada halaman PDF memakai mouse, jari, atau stylus di browser.",
+      "keywords": [
+        "gambar di pdf online gratis",
+        "pena bebas pdf",
+        "tulis stylus di pdf",
+        "coret tugas pdf browser"
+      ],
+      "featuredImageAlt": "Menggambar lingkaran vektor bebas, panah, dan tanda centang di atas halaman PDF",
+      "visualGuideAlt": "Alur gambar vektor PDF dengan dukungan mouse, layar sentuh, dan stylus tablet",
+      "visualGuideCaption": "Ekspor jalur vektor menjaga ketajaman huruf asli PDF meski diperbesar.",
+      "excerpt": "Perlu melingkari kesalahan denah atau mengoreksi PR? Gambar garis vektor mulus memakai mouse, jari, atau stylus di browser.",
+      "intro": [
+        "Lingkaran cepat, panah melengkung, atau centang tangan menyampaikan revisi jauh lebih gesit daripada mengetik kotak teks kaku.",
+        "Dengan [Gambar di PDF](/draw-on-pdf), Anda menggambar memakai mouse, trackpad, jari, atau stylus dengan warna dan ketebalan fleksibel tanpa unggah file."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Tinta Vektor Lebih Tajam dari Gambar Raster",
+          "paragraphs": [
+            "Aplikasi sederhana sering mengubah seluruh halaman menjadi gambar buram saat disimpan. Ekspor vektor menjaga huruf asli tetap tajam pada setiap tingkat zoom."
+          ],
+          "bullets": [
+            "Mendukung mouse, trackpad, layar sentuh, dan stylus tablet dengan lancar.",
+            "Warna dan ketebalan garis dapat diatur untuk catatan halus atau tanda tebal.",
+            "Teks PDF asli tidak berubah kabur karena tidak dirasterisasi.",
+            "Diproses secara privat seluruhnya di memori RAM browser lokal."
+          ],
+          "subsections": [
+            {
+              "heading": "Gambar, Tanda Tangan, atau Anotasi?",
+              "paragraphs": [
+                "Pakai [Gambar di PDF](/draw-on-pdf) untuk sketsa dan koreksi cepat, [Tanda Tangan PDF](/sign-pdf) untuk tanda tangan siap pakai ulang, dan [Anotasi PDF](/annotate-pdf) untuk gabungan catatan dan stabilo."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Menggambar Bebas di Atas PDF",
+          "paragraphs": [
+            "Tambahkan coretan jelas langsung dari laptop atau tablet:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Gambar di PDF](/draw-on-pdf) dan muat PDF lokal Anda.",
+            "Langkah 2: Pilih warna tinta (merah untuk koreksi, biru untuk centang) serta ketebalan.",
+            "Langkah 3: Gambar lingkaran, panah, centang, atau catatan singkat di pratinjau.",
+            "Langkah 4: Unduh PDF bersih tanpa watermark maupun akun wajib."
+          ]
+        },
+        {
+          "heading": "Tips Trackpad, Denah, dan Keamanan Data",
+          "paragraphs": [
+            "Saat memakai trackpad laptop, perbesar sedikit tampilan agar lengkungan dan pecahan kecil lebih rapi. Simpan selalu salinan master polos sebelum mencoret denah atau lembar soal, lalu cek margin di tab baru sebelum dicetak. Ingat bahwa tinta hitam di atas data rahasia bukan redaksi aman — gunakan [Redaksi PDF](/redact-pdf) untuk penghapusan permanen dan [Kompres PDF](/compress-pdf) jika ukuran scan membesar.",
+            "Setelah menyimpan, buka PDF hasil coretan di tab baru untuk memastikan setiap lingkaran, panah, dan centang berada tepat di posisi yang dimaksud pada layar laptop maupun ponsel. Simpan selalu salinan polos asli secara terpisah agar mudah dicetak ulang atau direvisi kembali di kemudian hari tanpa menghapus coretan satu per satu."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bisakah menggambar dengan jari atau stylus?",
+          "answer": "Ya. Mouse, trackpad, sentuhan, dan stylus didukung langsung di browser seluler maupun desktop."
+        },
+        {
+          "question": "Apakah warna dan ketebalan pena bisa diubah?",
+          "answer": "Ya. Sesuaikan warna serta lebar garis sebelum menggambar di tiap halaman."
+        },
+        {
+          "question": "Apakah mencoret hitam aman untuk menyembunyikan angka?",
+          "answer": "Tidak. Goresan vektor dapat diangkat; pemusnahan permanen hanya melalui Redaksi PDF."
+        }
+      ],
+      "conclusion": [
+        "Sketsa vektor memadukan kenyamanan pena kertas dengan ketajaman PDF digital langsung di browser. Buka [Gambar di PDF](/draw-on-pdf) sekarang.",
+        "Simpan versi PDF yang sudah dicoret dengan nama berkas berbeda agar salinan asli tetap bersih dan mudah dipakai ulang bila ada revisi baru."
+      ],
+      "readTime": "4 menit baca"
+    },
+    "th": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "th",
+      "slug": "waad-bon-pdf-pakka-stylus-online",
+      "title": "วาดบน PDF ออนไลน์: เขียนลูกศร วงกลม และโน้ตลายมือด้วยเมาส์หรือสไตลัส",
+      "shortTitle": "วาดบน PDF ออนไลน์",
+      "category": "คู่มือการแก้ไข",
+      "tags": [
+        "วาดบน PDF",
+        "ปากกา PDF",
+        "สไตลัส",
+        "เส้นเวกเตอร์"
+      ],
+      "seoTitle": "วาดบน PDF ออนไลน์ฟรี — ปากกาอิสระและสไตลัส",
+      "seoDescription": "วาดเส้นเวกเตอร์คมชัด วงกลม เครื่องหมายถูก และโน้ตลายมือลงบนหน้า PDF ด้วยเมาส์ นิ้ว หรือสไตลัสในเบราว์เซอร์โดยไม่อัปโหลด",
+      "keywords": [
+        "วาดบน pdf ออนไลน์ ฟรี",
+        "ปากกาเขียน pdf",
+        "ใช้สไตลัสเขียน pdf",
+        "ตรวจการบ้าน pdf"
+      ],
+      "featuredImageAlt": "การวาดวงกลม ลูกศร และเครื่องหมายถูกด้วยหมึกเวกเตอร์อิสระบนหน้า PDF",
+      "visualGuideAlt": "ขั้นตอนวาดเวกเตอร์บน PDF ที่รองรับเมาส์ สัมผัส และสไตลัสแท็บเล็ต",
+      "visualGuideCaption": "ส่งออกเป็นเส้นเวกเตอร์ทำให้ตัวอักษร PDF ต้นฉบับยังคงคมชัดทุกระดับซูม",
+      "excerpt": "อยากวงจุดแก้ในแบบแปลนหรือตรวจการบ้านใช่ไหม วาดเส้นเวกเตอร์ลื่นไหลด้วยเมาส์ นิ้ว หรือสไตลัสได้ทันทีในเบราว์เซอร์",
+      "intro": [
+        "วงกลมเร็วๆ ลูกศรโค้ง หรือเครื่องหมายถูกด้วยมือสื่อสารจุดแก้ได้ไวกว่าการพิมพ์กล่องข้อความหลายเท่า",
+        "ด้วย [วาดบน PDF](/draw-on-pdf) คุณปรับสีและความหนาเส้นได้ตามใจและบันทึกในเครื่องโดยไม่อัปโหลดไฟล์"
+      ],
+      "sections": [
+        {
+          "heading": "ทำไมเส้นเวกเตอร์จึงคมกว่าภาพวาดทั่วไป",
+          "paragraphs": [
+            "แอปง่ายๆ มักแปลงทั้งหน้าเป็นภาพเบลอเมื่อบันทึก แต่การส่งออกเวกเตอร์รักษาความคมชัดของตัวอักษรเดิมไว้ทั้งหมด"
+          ],
+          "bullets": [
+            "รองรับเมาส์ ทัชแพด หน้าจอสัมผัส และสไตลัสอย่างลื่นไหล",
+            "ปรับสีและความหนาเส้นได้ทั้งโน้ตเล็กและวงกลมเด่น",
+            "ไม่ลดคุณภาพหน้าเอกสารเป็นภาพพิกเซล",
+            "ทำงานส่วนตัวในหน่วยความจำเบราว์เซอร์"
+          ],
+          "subsections": [
+            {
+              "heading": "เลือกระหว่างวาด เซ็น หรือคำอธิบายประกอบ",
+              "paragraphs": [
+                "งานสเก็ตช์เร็วใช้ [วาดบน PDF](/draw-on-pdf) ลายเซ็นใช้ซ้ำใช้ [เซ็น PDF](/sign-pdf) และโน้ตผสมไฮไลต์ใช้ [คำอธิบายประกอบ PDF](/annotate-pdf)"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการวาดอิสระลงบน PDF",
+          "paragraphs": [
+            "เติมรอยปากกาได้ทันทีทั้งคอมพิวเตอร์และแท็บเล็ต:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [วาดบน PDF](/draw-on-pdf) แล้วเลือกไฟล์ PDF ในเครื่อง",
+            "ขั้นที่ 2: เลือกสีหมึก (แดงตรวจแก้ น้ำเงินทำเครื่องหมาย) และความหนา",
+            "ขั้นที่ 3: วาดวงกลม ลูกศร เครื่องหมายถูก หรือโน้ตสั้นบนตัวอย่างหน้า",
+            "ขั้นที่ 4: ดาวน์โหลดไฟล์สะอาดไร้ลายน้ำโดยไม่ต้องสมัคร"
+          ]
+        },
+        {
+          "heading": "เคล็ดลับทัชแพดและข้อควรระวังด้านความปลอดภัย",
+          "paragraphs": [
+            "หากใช้ทัชแพดให้ซูมเข้าเล็กน้อยเพื่อลากเส้นโค้งแม่นขึ้น ควรเก็บต้นฉบับเปล่าแยกไว้เสมอ จำไว้ว่าหมึกดำทับตัวเลขลับไม่ใช่การปิดบังที่ปลอดภัย ต้องใช้ [ปิดบังข้อมูล PDF](/redact-pdf) เท่านั้น และหากไฟล์ใหญ่ให้ใช้ [บีบอัด PDF](/compress-pdf)",
+            "หลังบันทึกให้เปิดไฟล์ในแท็บใหม่เพื่อตรวจว่าวงกลมและลูกศรอยู่ตรงตำแหน่งพอดี และเก็บต้นฉบับเปล่าไว้เสมอ"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "วาดด้วยนิ้วหรือสไตลัสได้ไหม?",
+          "answer": "ได้ รองรับเมาส์ สัมผัส และสไตลัสทั้งบนมือถือและคอมพิวเตอร์"
+        },
+        {
+          "question": "เปลี่ยนสีและความหนาปากกาได้หรือไม่?",
+          "answer": "ได้ ปรับก่อนวาดบนแต่ละหน้าได้อิสระ"
+        },
+        {
+          "question": "ขีดหมึกดำทับข้อมูลลับปลอดภัยไหม?",
+          "answer": "ไม่ปลอดภัย เส้นเวกเตอร์ถูกเปิดออกได้ ต้องใช้เครื่องมือปิดบังข้อมูลถาวร"
+        }
+      ],
+      "conclusion": [
+        "การวาดเวกเตอร์ผสานความถนัดของปากกากับความคมชัดดิจิทัลไว้ในเบราว์เซอร์ เปิด [วาดบน PDF](/draw-on-pdf) ได้เลย"
+      ],
+      "readTime": "4 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "vi",
+      "slug": "ve-tren-pdf-but-tu-do-stylus",
+      "title": "Vẽ trên PDF online: Phác mũi tên, vòng tròn và ghi chú bằng bút cảm ứng",
+      "shortTitle": "Vẽ trên PDF online",
+      "category": "Hướng dẫn chỉnh sửa",
+      "tags": [
+        "Vẽ trên PDF",
+        "Bút tự do PDF",
+        "Stylus",
+        "Nét vector"
+      ],
+      "seoTitle": "Vẽ trên PDF online miễn phí — Bút & stylus",
+      "seoDescription": "Vẽ đường vector sắc nét, vòng tròn, dấu tích và chữ viết tay trực tiếp lên trang PDF bằng chuột, ngón tay hoặc bút cảm ứng trong trình duyệt.",
+      "keywords": [
+        "vẽ trên pdf online miễn phí",
+        "bút tự do trên pdf",
+        "viết bằng stylus pdf",
+        "chấm bài trên pdf"
+      ],
+      "featuredImageAlt": "Vẽ vòng tròn, mũi tên và dấu tích bằng mực vector tự do trên trang PDF",
+      "visualGuideAlt": "Quy trình vẽ vector trên PDF hỗ trợ chuột, cảm ứng và bút stylus",
+      "visualGuideCaption": "Xuất đường vector giúp chữ PDF gốc vẫn sắc nét ở mọi mức phóng to.",
+      "excerpt": "Cần khoanh lỗi trên bản vẽ hay chấm bài tập? Vẽ nét vector mượt bằng chuột, ngón tay hoặc bút stylus ngay trong trình duyệt.",
+      "intro": [
+        "Một vòng tròn nhanh, mũi tên cong hay dấu tích bằng tay truyền đạt nhanh hơn nhiều so với gõ hộp chữ.",
+        "Với [Vẽ trên PDF](/draw-on-pdf), bạn chỉnh màu và độ dày nét vẽ rồi lưu cục bộ không cần tải tệp lên."
+      ],
+      "sections": [
+        {
+          "heading": "Vì sao mực vector nét hơn ảnh vẽ thường?",
+          "paragraphs": [
+            "Nhiều công cụ biến cả trang thành ảnh mờ khi lưu. Xuất vector giữ chữ gốc sắc nét khi phóng to."
+          ],
+          "bullets": [
+            "Hỗ trợ chuột, bàn di chuột, cảm ứng và bút stylus.",
+            "Tùy chỉnh màu sắc và độ dày cho mọi ghi chú.",
+            "Không làm nhòe trang văn bản gốc.",
+            "Xử lý riêng tư ngay trong RAM trình duyệt."
+          ],
+          "subsections": [
+            {
+              "heading": "Chọn Vẽ, Ký hay Chú thích?",
+              "paragraphs": [
+                "Dùng [Vẽ trên PDF](/draw-on-pdf) để phác thảo nhanh, [Ký PDF](/sign-pdf) cho chữ ký tái sử dụng và [Chú thích PDF](/annotate-pdf) khi kết hợp ghi chú và tô sáng."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước vẽ tự do trên PDF",
+          "paragraphs": [
+            "Thêm nét vẽ rõ ràng trên máy tính hoặc máy tính bảng:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Vẽ trên PDF](/draw-on-pdf) và nạp PDF cục bộ.",
+            "Bước 2: Chọn màu mực và độ dày nét.",
+            "Bước 3: Vẽ vòng tròn, mũi tên, dấu tích hoặc ghi chú ngắn.",
+            "Bước 4: Tải xuống bản PDF sạch không dấu mờ."
+          ]
+        },
+        {
+          "heading": "Mẹo dùng bàn di chuột và lưu ý bảo mật",
+          "paragraphs": [
+            "Phóng nhẹ trang giúp vẽ đường cong mượt hơn bằng trackpad. Hãy lưu bản gốc sạch trước khi khoanh bản vẽ và nhớ mực đen không xóa vĩnh viễn dữ liệu mật — hãy dùng [Che/Xóa nhạy cảm](/redact-pdf) và [Nén PDF](/compress-pdf) nếu tệp nặng.",
+            "Sau khi lưu, mở lại tệp trong tab mới để kiểm tra nét vẽ đúng vị trí trên cả máy tính và điện thoại. Hãy luôn giữ riêng bản gốc sạch để tái sử dụng hoặc in lại khi cần."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có vẽ bằng ngón tay hay bút stylus được không?",
+          "answer": "Có, hỗ trợ mượt trên cả điện thoại và máy tính."
+        },
+        {
+          "question": "Có đổi được màu và độ dày nét?",
+          "answer": "Có, chỉnh trước khi vẽ trên từng trang."
+        },
+        {
+          "question": "Gạch mực đen có ẩn mật an toàn không?",
+          "answer": "Không, nét vector có thể gỡ; phải dùng công cụ xóa vĩnh viễn."
+        }
+      ],
+      "conclusion": [
+        "Nét vẽ vector kết hợp sự tự nhiên của giấy bút với độ sắc nét số. Mở [Vẽ trên PDF](/draw-on-pdf) ngay.",
+        "Hãy lưu bản PDF đã vẽ chú thích bằng tên tệp mới để giữ nguyên bản gốc sạch sẽ, đồng thời phóng to kiểm tra độ nét của từng nét bút."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "sv",
+      "slug": "rita-pa-pdf-frihand-stylus-online",
+      "title": "Rita på PDF online: Skissa pilar, cirklar och notiser med mus eller penna",
+      "shortTitle": "Rita på PDF online",
+      "category": "Redigeringsguider",
+      "tags": [
+        "Rita på PDF",
+        "Frihandspenna",
+        "Stylus",
+        "Vektorbläck"
+      ],
+      "seoTitle": "Rita på PDF online gratis — Frihandspenna & stylus",
+      "seoDescription": "Skissa skarpa vektorlinjer, cirklar, bockar och handskrivna notiser direkt på PDF-sidor med mus, finger eller stylus i webbläsaren.",
+      "keywords": [
+        "rita på pdf online gratis",
+        "frihandspenna pdf",
+        "skriva med stylus pdf",
+        "rätta uppgifter pdf"
+      ],
+      "featuredImageAlt": "Ritning av fria vektorcirklar, pilar och bockar på en PDF-sida",
+      "visualGuideAlt": "Arbetsflöde för vektorritning i PDF med stöd för mus, touch och stylus",
+      "visualGuideCaption": "Vektorexport håller ursprunglig PDF-typografi knivskarp även vid kraftig inzoomning.",
+      "excerpt": "Behöver du ringa in en detalj på en ritning eller rätta läxor? Rita följsamma vektorstreck med mus, finger eller penna i webbläsaren.",
+      "intro": [
+        "En snabb cirkel, böjd pil eller bock för hand förmedlar rättningar mycket snabbare än stela textrutor.",
+        "Med [Rita på PDF](/draw-on-pdf) använder du mus, styrplatta, finger eller stylus med valbar färg och tjocklek utan uppladdning."
+      ],
+      "sections": [
+        {
+          "heading": "Varför vektorbläck är skarpare än rasterritning",
+          "paragraphs": [
+            "Enklare appar plattar ofta ut hela sidan till en suddig bild vid sparning. Vektorexport bevarar originaltexten skarp i alla zoomnivåer."
+          ],
+          "bullets": [
+            "Stöder mus, styrplatta, pekskärm och surfplattans penna smidigt.",
+            "Anpassningsbara färger och linjetjocklekar för fina anteckningar eller tydliga ringar.",
+            "Originaltext förblir knivskarp utan bildkonvertering.",
+            "All bearbetning körs privat i webbläsarens lokala minne."
+          ],
+          "subsections": [
+            {
+              "heading": "Rita, Signera eller Kommentera?",
+              "paragraphs": [
+                "Välj [Rita på PDF](/draw-on-pdf) för skisser och bockar, [Signera PDF](/sign-pdf) för återanvändbara signaturer och [Kommentera PDF](/annotate-pdf) för lappar plus överstrykning."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Rita på frihand på en PDF",
+          "paragraphs": [
+            "Lägg till handgjorda markeringar på dator eller surfplatta:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Rita på PDF](/draw-on-pdf) och ladda din lokala PDF.",
+            "Steg 2: Välj bläckfärg (rött för rättning, blått för bockar) och tjocklek.",
+            "Steg 3: Rita cirklar, pilar, bockar eller korta handskrivna notiser.",
+            "Steg 4: Hämta färdig PDF utan vattenstämpel eller konto."
+          ]
+        },
+        {
+          "heading": "Tips för styrplatta, ritningar och äkta säkerhet",
+          "paragraphs": [
+            "Zooma in något när du ritar med bärbar styrplatta så blir kurvor och bråk betydligt jämnare. Spara alltid en ren originalkopia före märkning och kontrollera marginalerna i ny flik före utskrift. Kom ihåg att svart bläck över hemliga nummer inte är säker maskering — använd [Maskera PDF](/redact-pdf) för permanent radering och [Komprimera PDF](/compress-pdf) för tunga skanningar.",
+            "Öppna den sparade PDF-filen i en ny flik efteråt för att bekräfta på dator och mobil att alla cirklar, pilar och bockar hamnar rätt utan att kapas i marginalen. Spara alltid en ren originalkopia separat så att du enkelt kan skriva ut ritningen eller arbetsbladet igen vid behov utan att radera tidigare streck."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan jag rita med fingret eller styluspenna?",
+          "answer": "Ja. Mus, styrplatta, touch och stylus fungerar direkt i mobil och dator."
+        },
+        {
+          "question": "Går det att ändra pennfärg och tjocklek?",
+          "answer": "Ja. Justera färg och bredd innan du ritar på respektive sida."
+        },
+        {
+          "question": "Är svart överstrykning säker maskering?",
+          "answer": "Nej. Vektorstreck kan lyftas bort; verklig radering sker bara i Maskera PDF."
+        }
+      ],
+      "conclusion": [
+        "Frihandsritning i vektor förenar papperskänsla med digital skärpa i webbläsaren. Testa [Rita på PDF](/draw-on-pdf) nu.",
+        "Spara alltid kopian med frihandsmarkeringar under ett eget filnamn så att originalet bevaras oförändrat, och zooma in kort för att kontrollera linjernas skärpa före delning.",
+        "Funktionen passar lika bra för att rätta uppgifter, märka ut detaljer i ritningar och ringa in ändringar på surfplattan utan att behöva skriva ut papperskopior."
+      ],
+      "readTime": "4 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "ca",
+      "slug": "dibuixar-en-pdf-ma-alcada-llapis",
+      "title": "Dibuixar en PDF online: Fes fletxes, cercles i notes a mà alçada",
+      "shortTitle": "Dibuixar en PDF",
+      "category": "Guies d’edició",
+      "tags": [
+        "Dibuixar en PDF",
+        "Llapis PDF",
+        "Stylus",
+        "Tinta vectorial"
+      ],
+      "seoTitle": "Dibuixar en PDF online gratis — Llapis i stylus",
+      "seoDescription": "Dibuixa traços vectorials nítids, cercles, marques de verificació i notes manuscrites en pàgines PDF amb ratolí, dit o llapis òptic al navegador.",
+      "keywords": [
+        "dibuixar en pdf online gratis",
+        "llapis ma alcada pdf",
+        "escriure amb stylus pdf",
+        "corregir deures pdf"
+      ],
+      "featuredImageAlt": "Dibuix de cercles vectorials lliures, fletxes i marques de verificació en una pàgina PDF",
+      "visualGuideAlt": "Flux de dibuix vectorial PDF compatible amb ratolí, pantalla tàctil i llapis digital",
+      "visualGuideCaption": "L’exportació vectorial manté intacta i nítida la tipografia original del PDF.",
+      "excerpt": "Necessites encerclar un error en un plànol o corregir exercicis? Dibuixa tinta vectorial fluida amb ratolí, dit o stylus al navegador.",
+      "intro": [
+        "Un cercle ràpid, una fletxa corba o una marca de vist a mà comuniquen correccions molt més de pressa que quadres de text rígids.",
+        "Amb [Dibuixar en PDF](/draw-on-pdf) utilitzes ratolí, trackpad, dit o llapis òptic amb color i gruix regulables sense pujar fitxers."
+      ],
+      "sections": [
+        {
+          "heading": "Per què la tinta vectorial supera el dibuix rasteritzat",
+          "paragraphs": [
+            "Les eines senzilles converteixen tota la pàgina en una imatge borrosa en desar. L’exportació vectorial manté el text original nítid a qualsevol zoom."
+          ],
+          "bullets": [
+            "Funciona amb ratolí, trackpad, pantalla tàctil i llapis de tauleta.",
+            "Colors i gruixos ajustables per a notes fines o cercles destacats.",
+            "Conserva la nitidesa base sense rasteritzar la pàgina.",
+            "Processament privat dins la memòria local del navegador."
+          ],
+          "subsections": [
+            {
+              "heading": "Dibuixar, Signar o Anotar?",
+              "paragraphs": [
+                "Fes servir [Dibuixar en PDF](/draw-on-pdf) per a esbossos i marques ràpides, [Signar PDF](/sign-pdf) per a signatures reutilitzables i [Anotar PDF](/annotate-pdf) per a notes i ressaltats."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per dibuixar a mà alçada en un PDF",
+          "paragraphs": [
+            "Afegeix traços clars des de l’ordinador o la tauleta:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Dibuixar en PDF](/draw-on-pdf) i carrega el PDF local.",
+            "Pas 2: Tria el color de tinta (vermell per corregir, blau per marcar) i el gruix.",
+            "Pas 3: Dibuixa cercles, fletxes, marques o breus notes manuscrites.",
+            "Pas 4: Descarrega el PDF final sense marques d’aigua ni compte."
+          ]
+        },
+        {
+          "heading": "Consells per a trackpad, plànols i seguretat",
+          "paragraphs": [
+            "Amb el trackpad d’un portàtil ampliar lleugerament ajuda a traçar corbes i fraccions amb més precisió. Guarda sempre una còpia neta del plànol o fitxa abans de marcar i revisa els marges en una pestanya nova. Recorda que ratllar en negre no és censura segura: fes servir [Censurar PDF](/redact-pdf) per esborrar dades definitivament i [Comprimir PDF](/compress-pdf) per reduir escaneigs pesants.",
+            "Després de desar, obre el PDF en una pestanya nova per confirmar a l’ordinador i al mòbil que tots els cercles, fletxes i marques cauen al lloc exacte sense retallar marges. Guarda sempre una còpia neta de l’original apart per reutilitzar-la fàcilment en futures impressions."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puc dibuixar amb el dit o llapis òptic?",
+          "answer": "Sí. Ratolí, trackpad, tàctil i stylus funcionen tant en mòbil com en escriptori."
+        },
+        {
+          "question": "Es poden canviar color i gruix del traç?",
+          "answer": "Sí. Ajusta color i amplada abans de dibuixar a cada pàgina."
+        },
+        {
+          "question": "Ratllar en negre amaga secrets de forma segura?",
+          "answer": "No. Els traços vectorials es poden treure; la destrucció real la fa Censurar PDF."
+        }
+      ],
+      "conclusion": [
+        "El dibuix vectorial combina naturalitat del paper i nitidesa digital al navegador. Prova [Dibuixar en PDF](/draw-on-pdf) ara mateix."
+      ],
+      "readTime": "4 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "bg",
+      "slug": "risuvane-varhu-pdf-online-stilus",
+      "title": "Рисуване върху PDF онлайн: стрелки, кръгове и бележки с мишка или стилус",
+      "shortTitle": "Рисуване върху PDF",
+      "category": "Ръководства за редакция",
+      "tags": [
+        "Рисуване в PDF",
+        "Писалка PDF",
+        "Стилус",
+        "Векторно мастило"
+      ],
+      "seoTitle": "Рисуване върху PDF безплатно — писалка и стилус",
+      "seoDescription": "Чертайте ясни векторни линии, кръгове, отметки и ръкописни бележки върху PDF страници с мишка, пръст или стилус в браузъра.",
+      "keywords": [
+        "рисуване върху pdf безплатно",
+        "свободна писалка pdf",
+        "писане със стилус pdf",
+        "маркиране чертеж pdf"
+      ],
+      "featuredImageAlt": "Рисуване на свободни векторни кръгове, стрелки и отметки върху PDF страница",
+      "visualGuideAlt": "Схема на векторно рисуване в PDF с поддръжка на мишка, докосване и стилус",
+      "visualGuideCaption": "Векторният експорт запазва оригиналния шрифт на PDF остър при всяко увеличение.",
+      "excerpt": "Трябва да оградите грешка в чертеж или да проверите домашно? Рисувайте плавни векторни линии с мишка или стилус в браузъра.",
+      "intro": [
+        "Бърз кръг, извита стрелка или ръчна отметка показват корекцията много по-бързо от твърдо текстово поле.",
+        "С [Рисуване върху PDF](/draw-on-pdf) използвате мишка, тъчпад, пръст или стилус с избор на цвят и дебелина без качване на файлове."
+      ],
+      "sections": [
+        {
+          "heading": "Защо векторното мастило е по-остро от растерното",
+          "paragraphs": [
+            "Простите приложения превръщат цялата страница в размазана снимка при запазване. Векторният експорт пази буквите чисти при всяко увеличение."
+          ],
+          "bullets": [
+            "Поддържа мишка, тъчпад, сензорен екран и таблетен стилус.",
+            "Регулируеми цветове и дебелина за дребни бележки и дебели кръгове.",
+            "Не растеризира страниците — текстът остава остър.",
+            "Лична обработка изцяло в локалната памет на браузъра."
+          ],
+          "subsections": [
+            {
+              "heading": "Рисуване, Подпис или Анотации?",
+              "paragraphs": [
+                "Използвайте [Рисуване върху PDF](/draw-on-pdf) за скици и проверки, [Подпиши PDF](/sign-pdf) за многократен подпис и [Анотиране на PDF](/annotate-pdf) за бележки с маркер."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпки за свободно рисуване върху PDF",
+          "paragraphs": [
+            "Добавяйте ръчни знаци на компютър или таблет:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Рисуване върху PDF](/draw-on-pdf) и заредете локалния PDF.",
+            "Стъпка 2: Изберете цвят (червено за поправки, синьо за отметки) и дебелина.",
+            "Стъпка 3: Начертайте кръгове, стрелки, отметки или кратки бележки.",
+            "Стъпка 4: Изтеглете готовия PDF без водни знаци и регистрация."
+          ]
+        },
+        {
+          "heading": "Съвети за тъчпад, чертежи и сигурност",
+          "paragraphs": [
+            "При работа с тъчпад лекото увеличение улеснява плавните криви и малките кутийки. Винаги пазете чисто копие на оригиналния чертеж или тест и проверете полетата преди печат в нов раздел. Черното задраскване не е сигурна цензура — за трайно изтриване използвайте [Цензурирай PDF](/redact-pdf), а тежки сканове намалете чрез [Компресирай PDF](/compress-pdf).",
+            "След запазване отворете файла в нов раздел и проверете на компютър и телефон дали всички кръгове, стрелки и отметки стоят на правилното място извън границите на рязане. Винаги пазете чисто копие на оригинала отделно, за да можете по-късно да разпечатате отново чертежа или работния лист без да триете старите бележки."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Мога ли да рисувам с пръст или стилус?",
+          "answer": "Да. Мишка, тъчпад, докосване и стилус работят в мобилни и настолни браузъри."
+        },
+        {
+          "question": "Сменят ли се цветът и дебелината?",
+          "answer": "Да. Настройте ги свободно преди рисуване върху всяка страница."
+        },
+        {
+          "question": "Безопасно ли е задраскването с черно?",
+          "answer": "Не. Векторните линии се махат; трайното изтриване става само с цензуриране на PDF."
+        }
+      ],
+      "conclusion": [
+        "Векторното рисуване съчетава свободата на хартията с цифрова яснота в браузъра. Отворете [Рисуване върху PDF](/draw-on-pdf) сега.",
+        "Винаги запазвайте файла с ръчните рисунки и стрелки под ново име, за да пазите чистия оригинал, и увеличете страницата, за да проверите яснотата на линиите преди изпращане.",
+        "Този подход е особено практичен за проверка на домашни, бележки върху схеми и бързи корекции по договори направо от таблет, без излишно принтиране и повторно сканиране."
+      ],
+      "readTime": "4 мин четене"
+    },
+    "el": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "el",
+      "slug": "sxediasi-se-pdf-elefthero-xeri-grafida",
+      "title": "Σχεδίαση σε PDF online: Βέλη, κύκλοι και σημειώσεις με ποντίκι ή γραφίδα",
+      "shortTitle": "Σχεδίαση σε PDF",
+      "category": "Οδηγοί επεξεργασίας",
+      "tags": [
+        "Σχεδίαση σε PDF",
+        "Πένα PDF",
+        "Γραφίδα",
+        "Διανυσματικό μελάνι"
+      ],
+      "seoTitle": "Σχεδίαση σε PDF δωρεάν — Ελεύθερη πένα & γραφίδα",
+      "seoDescription": "Σχεδιάστε ευκρινείς διανυσματικές γραμμές, κύκλους, τικ και χειρόγραφες σημειώσεις πάνω σε σελίδες PDF με ποντίκι, δάχτυλο ή γραφίδα στον browser.",
+      "keywords": [
+        "σχεδίαση σε pdf δωρεάν",
+        "πένα ελεύθερο χέρι pdf",
+        "γραφή με γραφίδα pdf",
+        "διόρθωση σχεδίου pdf"
+      ],
+      "featuredImageAlt": "Σχεδίαση ελεύθερων διανυσματικών κύκλων, βελών και τικ πάνω σε σελίδα PDF",
+      "visualGuideAlt": "Ροή διανυσματικής σχεδίασης PDF με υποστήριξη ποντικιού, αφής και γραφίδας",
+      "visualGuideCaption": "Η διανυσματική εξαγωγή διατηρεί το πρωτότυπο κείμενο PDF απολύτως ευκρινές σε κάθε ζουμ.",
+      "excerpt": "Θέλετε να κυκλώσετε ένα λάθος σε κάτοψη ή να διορθώσετε ασκήσεις; Σχεδιάστε ομαλές διανυσματικές γραμμές απευθείας στον browser.",
+      "intro": [
+        "Ένας γρήγορος κύκλος, ένα καμπύλο βέλος ή ένα χειρόγραφο τικ εξηγούν τη διόρθωση ταχύτερα από ένα πλαίσιο κειμένου.",
+        "Με τη [Σχεδίαση σε PDF](/draw-on-pdf) χρησιμοποιείτε ποντίκι, touchpad, δάχτυλο ή γραφίδα με ρυθμιζόμενο χρώμα και πάχος χωρίς μεταφόρτωση."
+      ],
+      "sections": [
+        {
+          "heading": "Γιατί το διανυσματικό μελάνι υπερέχει από τη raster σχεδίαση",
+          "paragraphs": [
+            "Απλά εργαλεία μετατρέπουν όλη τη σελίδα σε θολή εικόνα κατά την αποθήκευση. Η διανυσματική εξαγωγή κρατά τα γράμματα καθαρά σε κάθε μεγέθυνση."
+          ],
+          "bullets": [
+            "Υποστηρίζει ομαλά ποντίκι, touchpad, αφή και γραφίδα tablet.",
+            "Ρυθμιζόμενα χρώματα και πάχη για λεπτές σημειώσεις ή έντονους κύκλους.",
+            "Δεν μετατρέπει τη σελίδα σε εικόνα, κρατώντας οξύ το κείμενο.",
+            "Ιδιωτική επεξεργασία στη μνήμη του προγράμματος περιήγησης."
+          ],
+          "subsections": [
+            {
+              "heading": "Σχεδίαση, Υπογραφή ή Σχολιασμός;",
+              "paragraphs": [
+                "Επιλέξτε [Σχεδίαση σε PDF](/draw-on-pdf) για σκίτσα και τικ, [Υπογραφή PDF](/sign-pdf) για επαναχρησιμοποιήσιμες υπογραφές και [Σχολιασμός PDF](/annotate-pdf) για σημειώσεις με επισήμανση."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα για ελεύθερη σχεδίαση σε PDF",
+          "paragraphs": [
+            "Προσθέστε χειρόγραφα σημάδια από υπολογιστή ή tablet:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε τη [Σχεδίαση σε PDF](/draw-on-pdf) και φορτώστε το τοπικό PDF.",
+            "Βήμα 2: Επιλέξτε χρώμα (κόκκινο για διόρθωση, μπλε για τικ) και πάχος γραμμής.",
+            "Βήμα 3: Σχεδιάστε κύκλους, βέλη, τικ ή σύντομες σημειώσεις.",
+            "Βήμα 4: Κατεβάστε καθαρό PDF χωρίς υδατογράφημα και εγγραφή."
+          ]
+        },
+        {
+          "heading": "Συμβουλές για touchpad, σχέδια και ασφάλεια",
+          "paragraphs": [
+            "Στο touchpad του φορητού υπολογιστή ένα μικρό ζουμ βοηθά σε πιο σταθερές καμπύλες. Κρατάτε πάντα καθαρό αντίγραφο του αρχικού σχεδίου και ελέγξτε τα περιθώρια σε νέα καρτέλα πριν εκτυπώσετε. Το μαύρο μουντζούρωμα δεν είναι ασφαλής απόκρυψη — για μόνιμη διαγραφή χρησιμοποιήστε [Απόκρυψη PDF](/redact-pdf) και για βαριά σαρώματα [Συμπίεση PDF](/compress-pdf).",
+            "Μετά την αποθήκευση ανοίξτε το PDF σε νέα καρτέλα για να επιβεβαιώσετε σε υπολογιστή και κινητό ότι όλοι οι κύκλοι, τα βέλη και τα τικ βρίσκονται στο σωστό σημείο χωρίς κοπή περιθωρίων. Φυλάξτε πάντα ένα καθαρό πρωτότυπο χωριστά για εύκολη επανεκτύπωση ή μελλοντικές διορθώσεις."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Μπορώ να σχεδιάσω με δάχτυλο ή γραφίδα;",
+          "answer": "Ναι. Ποντίκι, touchpad, αφή και γραφίδα δουλεύουν σε κινητό και υπολογιστή."
+        },
+        {
+          "question": "Αλλάζουν το χρώμα και το πάχος πένας;",
+          "answer": "Ναι. Ρυθμίστε τα ελεύθερα πριν σχεδιάσετε σε κάθε σελίδα."
+        },
+        {
+          "question": "Είναι ασφαλές να σκεπάσω αριθμό με μαύρο μελάνι;",
+          "answer": "Όχι. Οι γραμμές αφαιρούνται· η μόνιμη διαγραφή γίνεται μόνο με απόκρυψη PDF."
+        }
+      ],
+      "conclusion": [
+        "Η διανυσματική σχεδίαση ενώνει την αμεσότητα του χαρτιού με την ψηφιακή ευκρίνεια στον browser. Δοκιμάστε τη [Σχεδίαση σε PDF](/draw-on-pdf).",
+        "Αποθηκεύετε πάντα το αντίγραφο με τα ελεύθερα σχέδια με νέο όνομα αρχείου ώστε να μένει ανέπαφο το πρωτότυπο και ελέγξτε με ζουμ τη σαφήνεια κάθε γραμμής.",
+        "Η ίδια διαδικασία διευκολύνει τη διόρθωση εργασιών, τη σήμανση τεχνικών σχεδίων και την προσθήκη πρόχειρων σχολίων από τάμπλετ χωρίς εκτύπωση και εκ νέου σάρωση."
+      ],
+      "readTime": "4 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "uk",
+      "slug": "malyuvaty-na-pdf-online-stilus",
+      "title": "Малювати на PDF онлайн: стрілки, кола й нотатки мишею або стилусом",
+      "shortTitle": "Малювати на PDF",
+      "category": "Посібники з редагування",
+      "tags": [
+        "Малювати на PDF",
+        "Перо PDF",
+        "Стилус",
+        "Векторні лінії"
+      ],
+      "seoTitle": "Малювати на PDF онлайн безкоштовно — перо і стилус",
+      "seoDescription": "Малюйте чіткі векторні лінії, кола, галочки та рукописні позначки на сторінках PDF мишею, пальцем або стилусом прямо в браузері.",
+      "keywords": [
+        "малювати на pdf безкоштовно",
+        "ручка від руки pdf",
+        "писати стилусом на pdf",
+        "позначки на кресленні pdf"
+      ],
+      "featuredImageAlt": "Малювання вільних векторних кіл, стрілок і галочок на сторінці PDF",
+      "visualGuideAlt": "Схема векторного малювання в PDF із підтримкою миші, дотику та стилуса",
+      "visualGuideCaption": "Векторний експорт залишає вихідну типографіку PDF максимально чіткою під будь-яким збільшенням.",
+      "excerpt": "Треба обвести деталь на плані чи перевірити завдання? Малюйте плавні векторні лінії мишею чи стилусом у браузері.",
+      "intro": [
+        "Швидке коло, вигнута стрілка або галочка від руки пояснюють правку набагато швидше за друковане текстове поле.",
+        "У [Малювати на PDF](/draw-on-pdf) ви працюєте мишею, тачпадом, пальцем або стилусом із вибором кольору й товщини без вивантаження файлів."
+      ],
+      "sections": [
+        {
+          "heading": "Чому векторне чорнило чіткіше за растровий малюнок",
+          "paragraphs": [
+            "Прості сервіси під час збереження перетворюють усю сторінку на розмите фото. Векторний експорт тримає шрифти гострими при будь-якому масштабі."
+          ],
+          "bullets": [
+            "Підтримка миші, тачпада, сенсорних екранів і стилусів планшета.",
+            "Налаштовувані кольори та товщина ліній для дрібних нотаток і акцентів.",
+            "Текст PDF залишається різким без растеризації сторінки.",
+            "Приватна обробка повністю в локальній пам’яті браузера."
+          ],
+          "subsections": [
+            {
+              "heading": "Малювання, Підпис чи Анотації?",
+              "paragraphs": [
+                "Для швидких ескізів обирайте [Малювати на PDF](/draw-on-pdf), для багаторазового підпису — [Підписати PDF](/sign-pdf), а для стікерів із маркером — [Анотувати PDF](/annotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокове малювання від руки в PDF",
+          "paragraphs": [
+            "Додавайте рукописні позначки на комп’ютері або планшеті:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Малювати на PDF](/draw-on-pdf) і завантажте локальний PDF.",
+            "Крок 2: Оберіть колір (червоний для правок, синій для галочок) і товщину.",
+            "Крок 3: Малюйте кола, стрілки, галочки чи короткі нотатки на попередньому перегляді.",
+            "Крок 4: Завантажте готовий файл без водяних знаків і реєстрації."
+          ]
+        },
+        {
+          "heading": "Поради для тачпада, креслень і безпеки",
+          "paragraphs": [
+            "На тачпаді ноутбука трохи збільште масштаб, щоб плавно обводити дрібні дроби та клітинки. Завжди зберігайте чисту копію креслення чи аркуша окремо та перевіряйте поля в новій вкладці перед друком. Чорні лінії поверх особистих номерів не є безпечною цензурою — незворотно дані видаляє лише [Цензура PDF](/redact-pdf), а важкі скани зменшуйте у [Стиснути PDF](/compress-pdf).",
+            "Після збереження відкрийте готовий PDF у новій вкладці й переконайтеся на комп’ютері та телефоні, що всі кола, стрілки й галочки розташовані точно на потрібних рядках і не обрізаються полями. Чистий оригінал завжди зберігайте окремо, аби пізніше без клопоту перепечатати креслення чи аркуш завдань. Локальна векторна обробка гарантує приватність усіх документів просто в браузері."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи можна малювати пальцем або стилусом?",
+          "answer": "Так. Миша, тачпад, дотик і стилус працюють одразу на мобільних і настільних браузерах."
+        },
+        {
+          "question": "Чи змінюються колір і товщина пера?",
+          "answer": "Так. Вільно налаштовуйте обидва параметри перед малюванням."
+        },
+        {
+          "question": "Чи безпечно замалювати номер чорним?",
+          "answer": "Ні. Векторні штрихи можна зняти; повне видалення дає тільки Цензура PDF."
+        }
+      ],
+      "conclusion": [
+        "Векторний малюнок поєднує легкість паперу з цифровою чіткістю у браузері. Спробуйте [Малювати на PDF](/draw-on-pdf) просто зараз.",
+        "Завжди зберігайте PDF із намальованими позначками під новою назвою, щоб чистий оригінал лишався незмінним, і перевірте чіткість ліній при масштабуванні перед надсиланням.",
+        "Такий спосіб також чудово підходить для перевірки конспектів, позначок на кресленнях і швидких правок із планшета без зайвого друку та повторного сканування аркушів."
+      ],
+      "readTime": "4 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "ms",
+      "slug": "lukis-pada-pdf-online-stylus",
+      "title": "Lukis pada PDF Online: Lakar Anak Panah, Bulatan dan Nota Tangan",
+      "shortTitle": "Lukis pada PDF",
+      "category": "Panduan Suntingan",
+      "tags": [
+        "Lukis pada PDF",
+        "Pen PDF",
+        "Stylus",
+        "Dakwat vektor"
+      ],
+      "seoTitle": "Lukis pada PDF Online Percuma — Pen & Stylus",
+      "seoDescription": "Lakar garisan vektor tajam, bulatan, tanda semak dan nota tulisan tangan terus pada halaman PDF dengan tetikus, jari atau stylus dalam pelayar.",
+      "keywords": [
+        "lukis pada pdf online percuma",
+        "pen bebas pdf",
+        "tulis dengan stylus pdf",
+        "tanda pelan pdf pelayar"
+      ],
+      "featuredImageAlt": "Melukis bulatan vektor bebas, anak panah dan tanda semak di atas halaman PDF",
+      "visualGuideAlt": "Aliran lukisan vektor PDF menyokong tetikus, skrin sentuh dan stylus tablet",
+      "visualGuideCaption": "Eksport laluan vektor mengekalkan ketajaman fon asal PDF walaupun dizum tinggi.",
+      "excerpt": "Perlu membulatkan ralat pada pelan atau menyemak latihan? Lukis garisan vektor lancar dengan tetikus, jari atau stylus dalam pelayar.",
+      "intro": [
+        "Bulatan pantas, anak panah melengkung atau tanda semak tangan menyampaikan pembetulan lebih cepat daripada menaip kotak teks kaku.",
+        "Dengan [Lukis pada PDF](/draw-on-pdf), anda melukis memakai tetikus, pad jejak, jari atau stylus dengan warna serta ketebalan boleh laras tanpa muat naik."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Dakwat Vektor Lebih Tajam daripada Lukisan Raster",
+          "paragraphs": [
+            "Aplikasi ringkas menukar keseluruhan halaman menjadi gambar kabur ketika disimpan. Eksport vektor mengekalkan huruf asal sentiasa tajam."
+          ],
+          "bullets": [
+            "Menyokong tetikus, pad jejak, skrin sentuh dan stylus tablet dengan lancar.",
+            "Warna dan ketebalan boleh laras untuk nota halus atau bulatan tebal.",
+            "Teks PDF asal tidak menjadi kabur kerana tidak dirasterkan.",
+            "Pemprosesan peribadi sepenuhnya dalam memori RAM pelayar tempatan."
+          ],
+          "subsections": [
+            {
+              "heading": "Lukis, Tandatangan atau Anotasi?",
+              "paragraphs": [
+                "Pilih [Lukis pada PDF](/draw-on-pdf) untuk lakaran dan semakan pantas, [Tandatangan PDF](/sign-pdf) untuk tandatangan guna semula dan [Anotasi PDF](/annotate-pdf) untuk nota dengan serlahan."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Melukis Bebas di Atas PDF",
+          "paragraphs": [
+            "Tambah tanda tangan bebas terus dari komputer atau tablet:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Lukis pada PDF](/draw-on-pdf) dan muatkan PDF tempatan.",
+            "Langkah 2: Pilih warna dakwat (merah untuk pembetulan, biru untuk tanda) dan ketebalan.",
+            "Langkah 3: Lukis bulatan, anak panah, tanda semak atau nota ringkas pada pratonton.",
+            "Langkah 4: Muat turun PDF bersih tanpa tera air atau pendaftaran."
+          ]
+        },
+        {
+          "heading": "Tip Pad Jejak, Pelan dan Keselamatan",
+          "paragraphs": [
+            "Apabila menggunakan pad jejak komputer riba, zum masuk sedikit supaya lengkung dan pecahan lebih kemas. Simpan selalu salinan asal kosong sebelum menanda pelan atau lembaran kerja dan semak jidar pada tab baharu sebelum mencetak. Ingat bahawa dakwat hitam di atas nombor rahsia bukan redaksi selamat — guna [Redaksi PDF](/redact-pdf) untuk pemadaman kekal dan [Mampat PDF](/compress-pdf) jika imbasan berat.",
+            "Selepas menyimpan, buka PDF dalam tab baharu untuk memastikan semua bulatan, anak panah dan tanda semak berada tepat pada kedudukan betul di skrin komputer dan telefon. Sentiasa simpan salinan asal yang kosong secara berasingan supaya pelan atau lembaran kerja mudah dicetak semula pada masa depan tanpa memadam garisan lama."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bolehkah melukis dengan jari atau stylus?",
+          "answer": "Ya. Tetikus, pad jejak, sentuhan dan stylus disokong terus pada pelayar mudah alih dan desktop."
+        },
+        {
+          "question": "Bolehkah warna dan ketebalan pen ditukar?",
+          "answer": "Ya. Laraskan kedua-duanya dengan bebas sebelum melukis pada setiap halaman."
+        },
+        {
+          "question": "Adakah contengan hitam selamat untuk menyembunyikan data?",
+          "answer": "Tidak. Garisan vektor boleh dialihkan; pemusnahan kekal hanya melalui Redaksi PDF."
+        }
+      ],
+      "conclusion": [
+        "Lakaraan vektor menggabungkan keselesaan pen kertas dengan ketajaman PDF digital dalam pelayar. Buka [Lukis pada PDF](/draw-on-pdf) sekarang.",
+        "Simpan salinan PDF yang telah dilukis dengan nama fail baharu supaya dokumen asal kekal bersih, kemudian zum seketika untuk memastikan semua garisan jelas dibaca."
+      ],
+      "readTime": "4 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "cs",
+      "slug": "kresleni-do-pdf-online-stylus",
+      "title": "Kreslení do PDF online: Šipky, kroužky a poznámky myší nebo stylusem",
+      "shortTitle": "Kreslit do PDF",
+      "category": "Průvodce úpravami",
+      "tags": [
+        "Kreslit do PDF",
+        "Volné pero",
+        "Stylus",
+        "Vektorový inkoust"
+      ],
+      "seoTitle": "Kreslení do PDF online zdarma — Pero a stylus",
+      "seoDescription": "Kreslete ostré vektorové čáry, kroužky, fajfky a ruční poznámky přímo na stránky PDF myší, prstem nebo stylusem v prohlížeči.",
+      "keywords": [
+        "kreslení do pdf zdarma",
+        "volné pero pdf",
+        "psaní stylusem do pdf",
+        "oprava úkolů pdf"
+      ],
+      "featuredImageAlt": "Kreslení volných vektorových kroužků, šipek a fajfek na stránku PDF",
+      "visualGuideAlt": "Pracovní postup vektorového kreslení v PDF s podporou myši, dotyku a stylusu",
+      "visualGuideCaption": "Export vektorových cest uchovává původní typografii PDF dokonale ostrou při každém zvětšení.",
+      "excerpt": "Potřebujete zakroužkovat chybu ve výkresu nebo opravit domácí úkol? Kreslete plynulé vektorové čáry myší, prstem nebo stylusem.",
+      "intro": [
+        "Rychlý kroužek, oblouková šipka nebo ruční fajfka vysvětlí opravu mnohem rychleji než strnulá textová pole.",
+        "S nástrojem [Kreslit do PDF](/draw-on-pdf) kreslíte myší, touchpadem, prstem nebo stylusem s nastavitelnou barvou a tloušťkou bez nahrávání souborů."
+      ],
+      "sections": [
+        {
+          "heading": "Proč vektorový inkoust překoná rastrovou kresbu",
+          "paragraphs": [
+            "Jednoduché aplikace při uložení převedou celou stránku na rozmazaný obrázek. Vektorový export drží původní text ostrý při jakémkoli přiblížení."
+          ],
+          "bullets": [
+            "Plynulá podpora myši, touchpadu, dotykových obrazovek i stylusu.",
+            "Nastavitelné barvy a šířka tahů pro drobné poznámky i výrazné kroužky.",
+            "Bez rastrování stránek — písmo PDF zůstává dokonale čitelné.",
+            "Soukromé zpracování výhradně v lokální paměti prohlížeče."
+          ],
+          "subsections": [
+            {
+              "heading": "Kreslení, Podpis nebo Anotace?",
+              "paragraphs": [
+                "Zvolte [Kreslit do PDF](/draw-on-pdf) pro rychlé náčrtky, [Podepsat PDF](/sign-pdf) pro znovupoužitelný podpis a [Anotace v PDF](/annotate-pdf) pro lístky se zvýrazněním."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak kreslit od ruky do PDF krok za krokem",
+          "paragraphs": [
+            "Přidejte ruční značky přímo na počítači či tabletu:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Kreslit do PDF](/draw-on-pdf) a načtěte lokální PDF.",
+            "Krok 2: Zvolte barvu inkoustu (červená na opravy, modrá na fajfky) a tloušťku.",
+            "Krok 3: Kreslete kroužky, šipky, fajfky nebo krátké poznámky.",
+            "Krok 4: Stáhněte hotové PDF bez vodoznaku a registrace."
+          ]
+        },
+        {
+          "heading": "Tipy pro touchpad, výkresy a bezpečnost",
+          "paragraphs": [
+            "Na touchpadu notebooku mírné přiblížení usnadní plynulé oblouky a zlomky. Vždy uchovejte čistou kopii výkresu nebo pracovního listu před kreslením a zkontrolujte okraje na nové kartě před tiskem. Černé čáry přes osobní čísla nejsou bezpečným začerněním — pro trvalé smazání použijte [Začernit PDF](/redact-pdf) a velké skeny zmenšete v [Komprimovat PDF](/compress-pdf).",
+            "Po uložení otevřete hotový soubor na nové kartě a ověřte na počítači i telefonu, že všechny kroužky, šipky a fajfky sedí přesně na správném místě a nezasahují mimo okraje tisku. Čistý originál si vždy ponechejte zvlášť, abyste mohli výkres či pracovní list kdykoli znovu čistě vytisknout bez mazání starých tahů."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mohu kreslit prstem nebo stylusem?",
+          "answer": "Ano. Myš, touchpad, dotyk i stylus fungují na mobilu i počítači."
+        },
+        {
+          "question": "Lze měnit barvu a tloušťku pera?",
+          "answer": "Ano. Obě hodnoty si nastavíte před kreslením na každé stránce."
+        },
+        {
+          "question": "Je černé přeškrtání bezpečné začernění?",
+          "answer": "Ne. Vektorové tahy lze odstranit; trvalé smazání provádí jen Začernit PDF."
+        }
+      ],
+      "conclusion": [
+        "Vektorové kreslení spojuje přirozenost papíru s digitální ostrostí přímo v prohlížeči. Otevřete [Kreslit do PDF](/draw-on-pdf) hned.",
+        "Uložte verzi s ručními náčrty a šipkami pod novým názvem souboru, aby zůstal čistý originál zachován, a před odesláním zkontrolujte ostrost čar při větším přiblížení.",
+        "Stejně prakticky lze opravovat pracovní listy, kroužkovat detaily na výkresech nebo zapisovat rychlé poznámky na tabletu bez nutnosti dokument tisknout a znovu skenovat."
+      ],
+      "readTime": "4 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-35",
+      "sourceSlug": "draw-on-pdf-freehand-stylus-guide",
+      "locale": "ur",
+      "slug": "pdf-par-draw-kaise-karen-pen-stylus",
+      "title": "PDF پر ہاتھ سے ڈرا کریں: ماؤس یا اسٹائلس سے تیر، دائرے اور نوٹس",
+      "shortTitle": "PDF پر ڈرائنگ گائیڈ",
+      "category": "ایڈیٹنگ گائیڈز",
+      "tags": [
+        "PDF ڈرائنگ",
+        "فری ہینڈ پین",
+        "اسٹائلس",
+        "ویکٹر انک"
+      ],
+      "seoTitle": "PDF پر مفت ڈرائنگ کریں — پین اور اسٹائلس",
+      "seoDescription": "براؤزر میں ماؤس، انگلی یا اسٹائلس سے PDF صفحات پر صاف ویکٹر لکیریں، دائرے، ٹک کے نشان اور ہاتھ سے نوٹس بنائیں۔",
+      "keywords": [
+        "pdf par draw kaise karen",
+        "freehand pen pdf urdu",
+        "stylus se pdf likhne ka tarika",
+        "pdf checking marks free"
+      ],
+      "featuredImageAlt": "ویکٹر انک کے ساتھ PDF صفحے پر دائرے، تیر اور صحیح کے نشان بنانے کا منظر",
+      "visualGuideAlt": "ماؤس، ٹچ اور اسٹائلس سپورٹ دکھانے والی PDF ویکٹر ڈرائنگ گائیڈ",
+      "visualGuideCaption": "ویکٹر پاتھ ایکسپورٹ سے اصل PDF تحریر ہر زوم پر بالکل صاف رہتی ہے۔",
+      "excerpt": "نقشے پر غلطی گھیرنی ہو یا ہوم ورک چیک کرنا ہو؟ براؤزر میں ماؤس، انگلی یا اسٹائلس سے صاف ویکٹر لائنیں بنائیں۔",
+      "intro": [
+        "ٹیکسٹ باکس لگانے کے مقابلے میں ہاتھ سے بنایا ہوا دائرہ، تیر یا صحیح کا نشان زیادہ تیزی سے بات سمجھاتا ہے۔ (PDF mein hath se draw karne ka asaan tarika.)",
+        "[PDF پر ڈرا کریں](/draw-on-pdf) میں رنگ اور موٹائی چن کر بغیر اپ لوڈ لوکل براؤزر میں ہی ویکٹر نشان بنائیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "ویکٹر انک عام تصویر والی ڈرائنگ سے بہتر کیوں ہے؟",
+          "paragraphs": [
+            "سادہ ایپس سیو کرتے وقت پورے صفحے کو دھندلی تصویر بنا دیتی ہیں۔ ویکٹر ایکسپورٹ ہر زوم پر اصل الفاظ صاف رکھتا ہے۔"
+          ],
+          "bullets": [
+            "ماؤس، ٹریک پیڈ، ٹچ اسکرین اور اسٹائلس سب پر ہموار کام۔",
+            "رنگ اور لائن کی موٹائی اپنی مرضی سے سیٹ کریں۔",
+            "اصل PDF صفحے کو دھندلا کیے بغیر صاف تحریر محفوظ۔",
+            "تمام پروسیسنگ لوکل براؤزر ریم میں مکمل نجی۔"
+          ],
+          "subsections": [
+            {
+              "heading": "ڈرائنگ، سائن یا اینوٹیشن؟",
+              "paragraphs": [
+                "تیز نشانات کے لیے [Draw on PDF](/draw-on-pdf)، بار بار استعمال ہونے والے دستخط کے لیے [Sign PDF](/sign-pdf) اور نوٹس کے لیے [Annotate PDF](/annotate-pdf) چنیں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "براؤزر میں PDF پر ڈرائنگ کے مراحل",
+          "paragraphs": [
+            "لیپ ٹاپ یا ٹیبلٹ سے سیدھا ہاتھ کے نشان لگائیں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [PDF پر ڈرا کریں](/draw-on-pdf) کھولیں اور لوکل فائل لوڈ کریں۔",
+            "مرحلہ 2: سیاہی کا رنگ (چیکنگ کے لیے لال، ٹک کے لیے نیلا) اور موٹائی چنیں۔",
+            "مرحلہ 3: دائرے، تیر، ٹک یا مختصر نوٹ صفحے پر بنائیں۔",
+            "مرحلہ 4: بغیر واٹر مارک اور لاگ ان صاف PDF ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "ٹریک پیڈ مشورہ اور اہم حفاظتی احتیاط",
+          "paragraphs": [
+            "ٹریک پیڈ پر بناتے وقت صفحہ تھوڑا زوم کریں تاکہ گولائیاں صاف آئیں۔ اصل نقشہ یا ورک شیٹ الگ محفوظ رکھیں۔ یاد رکھیں کالے پین سے خفیہ نمبر کاٹنا محفوظ نہیں — مستقل مٹانے کے لیے [Redact PDF](/redact-pdf) اور بھاری اسکین کے لیے [Compress PDF](/compress-pdf) استعمال کریں۔",
+            "سیو کرنے کے بعد فائل کو نئے ٹیب میں کھول کر چیک کریں کہ ہر دائرہ، تیر اور ٹک درست جگہ پر موجود ہے اور پرنٹ مارجن کے اندر ہے، نیز اصل صاف کاپی ہمیشہ الگ محفوظ رکھیں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا انگلی یا اسٹائلس سے بنا سکتے ہیں؟",
+          "answer": "جی ہاں، موبائل اور کمپیوٹر پر ماؤس، ٹچ اور اسٹائلس سب سپورٹ ہیں۔"
+        },
+        {
+          "question": "کیا رنگ اور موٹائی بدلی جا سکتی ہے؟",
+          "answer": "جی ہاں، ہر صفحے پر اپنی مرضی کی سیٹنگ رکھیں۔"
+        },
+        {
+          "question": "کیا کالے پین سے چھپانا محفوظ ہے؟",
+          "answer": "نہیں، ویکٹر لائن ہٹائی جا سکتی ہے۔ مستقل حذف صرف Redact PDF کرتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "ویکٹر ڈرائنگ کاغذ جیسی آسانی اور ڈیجیٹل صفائی دونوں دیتی ہے۔ ابھی [PDF پر ڈرا کریں](/draw-on-pdf) کھولیں۔"
+      ],
+      "readTime": "4 منٹ مطالعہ"
+    }
+  }
+}

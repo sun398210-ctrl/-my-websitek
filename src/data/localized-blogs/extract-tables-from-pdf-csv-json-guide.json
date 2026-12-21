@@ -1,0 +1,2269 @@
+{
+  "sourceId": "art-41",
+  "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "es",
+      "slug": "extraer-tablas-pdf-csv-xlsx-json",
+      "title": "Extraer tablas de PDF: Previsualiza y exporta CSV, XLSX, JSON o Markdown",
+      "shortTitle": "Extraer tablas de PDF",
+      "category": "Guías de IA y OCR",
+      "tags": [
+        "Extraer tablas PDF",
+        "PDF a JSON",
+        "PDF a CSV",
+        "Tablas PDF"
+      ],
+      "seoTitle": "Extraer tablas de PDF gratis — XLSX, CSV, JSON y MD",
+      "seoDescription": "Detecta tablas en columnas dentro de tu PDF, previsualiza cada fila en el navegador y exporta Excel (.xlsx), CSV, JSON o Markdown limpios en local.",
+      "keywords": [
+        "extraer tablas de pdf gratis",
+        "extractor tablas pdf online",
+        "tabla pdf a json csv markdown",
+        "copiar tabla pdf sin romper columnas"
+      ],
+      "featuredImageAlt": "Inspección visual de tablas detectadas en PDF y exportación a XLSX, CSV, JSON o Markdown",
+      "visualGuideAlt": "Guía multiformato para extraer tablas de PDF tras previsualizar filas y columnas en local",
+      "visualGuideCaption": "Revisa visualmente las filas detectadas en memoria local antes de exportar datos estructurados a XLSX, CSV, JSON o Markdown.",
+      "excerpt": "¿Necesitas tablas PDF en JSON para una app, Markdown para docs, CSV para análisis o XLSX? Previsualiza y exporta localmente.",
+      "intro": [
+        "Copiar y pegar tablas desde un PDF hacia Excel o un editor de código suele juntar todas las columnas en un solo bloque desordenado, provocando errores silenciosos en cifras y totales.",
+        "Con [Extraer tablas de PDF](/extract-tables-from-pdf) detectas filas y columnas por coordenadas espaciales en memoria del navegador, inspeccionas la vista previa y exportas XLSX, CSV, JSON o Markdown sin subir datos confidenciales."
+      ],
+      "sections": [
+        {
+          "heading": "Extraer tablas de PDF frente a PDF a Excel",
+          "paragraphs": [
+            "Ambas herramientas funcionan 100 % en local, pero resuelven flujos distintos según el formato final:"
+          ],
+          "bullets": [
+            "Extraer tablas de PDF: ideal para inspeccionar visualmente las celdas detectadas y exportar formatos flexibles como JSON, Markdown, CSV o XLSX.",
+            "PDF a Excel: la mejor opción cuando tu objetivo final es directamente un libro contable listo para fórmulas (ver [PDF a Excel](/pdf-to-excel)).",
+            "Detección espacial: alinea columnas según su posición exacta x/y dentro del PDF.",
+            "Privacidad local: facturas, nóminas y tarifas nunca salen de tu dispositivo."
+          ],
+          "subsections": [
+            {
+              "heading": "Cuándo elegir JSON, CSV o Markdown",
+              "paragraphs": [
+                "Elige CSV para Google Sheets o Python, JSON para APIs y aplicaciones web, Markdown para README y documentación en GitHub/Notion, y XLSX para fórmulas y tablas dinámicas."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cómo detectar, previsualizar y exportar tablas PDF",
+          "paragraphs": [
+            "Convierte facturas, especificaciones e informes en datos limpios en cuatro pasos:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Extraer tablas de PDF](/extract-tables-from-pdf) y carga tu archivo localmente.",
+            "Paso 2: Espera el análisis espacial de filas horizontales y límites verticales.",
+            "Paso 3: Revisa la vista previa interactiva para validar encabezados, celdas y decimales.",
+            "Paso 4: Elige XLSX, CSV, JSON o Markdown y descarga al instante."
+          ]
+        },
+        {
+          "heading": "Tablas multipágina, decimales y verificación previa",
+          "paragraphs": [
+            "Los extractos bancarios suelen repartir una sola tabla en varias páginas repitiendo encabezados. Revisa la primera y última fila para evitar duplicar subtotales y comprueba si el documento usa coma decimal europea (1.250,50) o punto anglosajón (1,250.50). Si la tabla proviene de un escaneo plano en papel, procésalo primero con [OCR PDF](/ocr-pdf) o revísalo con [Análisis de documentos PDF](/pdf-document-analysis); para archivos enormes extrae antes solo las páginas con tabla usando [Extraer páginas PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Qué formatos de exportación admite?",
+          "answer": "Permite previsualizar las tablas y descargarlas como Excel (.xlsx), CSV, JSON o Markdown."
+        },
+        {
+          "question": "¿Puedo revisar las filas antes de descargar?",
+          "answer": "Sí. La vista previa interactiva muestra columnas y valores para detectar desajustes antes de exportar."
+        },
+        {
+          "question": "¿Se suben mis facturas o extractos a algún servidor?",
+          "answer": "No. Tanto la detección como la exportación ocurren 100 % localmente en el navegador."
+        }
+      ],
+      "conclusion": [
+        "Previsualizar las tablas antes de exportar ahorra horas de limpieza manual protegiendo datos sensibles. Abre [Extraer tablas de PDF](/extract-tables-from-pdf) ahora."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "fr",
+      "slug": "extraire-tableaux-pdf-csv-xlsx-json",
+      "title": "Extraire des tableaux d’un PDF : Aperçu et export CSV, XLSX, JSON ou Markdown",
+      "shortTitle": "Extraire tableaux PDF",
+      "category": "Guides IA et OCR",
+      "tags": [
+        "Extraire tableaux PDF",
+        "PDF vers JSON",
+        "PDF vers CSV",
+        "Données structurées"
+      ],
+      "seoTitle": "Extraire des tableaux PDF gratuit — XLSX, CSV, JSON",
+      "seoDescription": "Détectez les tableaux en colonnes d’un PDF, prévisualisez chaque ligne dans le navigateur et exportez proprement en Excel (.xlsx), CSV, JSON ou Markdown.",
+      "keywords": [
+        "extraire tableaux pdf gratuit",
+        "extracteur tableau pdf",
+        "tableau pdf vers json csv markdown",
+        "copier tableau pdf sans décalage"
+      ],
+      "featuredImageAlt": "Inspection visuelle des tableaux détectés dans un PDF et export vers XLSX, CSV, JSON ou Markdown",
+      "visualGuideAlt": "Guide multi-formats d’extraction de tableaux PDF avec aperçu interactif local",
+      "visualGuideCaption": "Vérifiez visuellement chaque ligne en mémoire locale avant d’exporter en XLSX, CSV, JSON ou Markdown.",
+      "excerpt": "Besoin d’un tableau PDF en JSON pour une app, Markdown pour vos docs, CSV ou XLSX ? Prévisualisez et exportez localement.",
+      "intro": [
+        "Copier-coller un tableau depuis un PDF vers un tableur casse presque toujours les colonnes en un bloc illisible, au risque d’introduire des erreurs de calcul.",
+        "Avec [Extraire des tableaux PDF](/extract-tables-from-pdf), l’outil repère lignes et colonnes dans votre navigateur, affiche un aperçu interactif et exporte en XLSX, CSV, JSON ou Markdown sans téléversement."
+      ],
+      "sections": [
+        {
+          "heading": "Extraire des tableaux PDF ou utiliser PDF vers Excel ?",
+          "paragraphs": [
+            "Les deux outils restent 100 % locaux mais visent des besoins légèrement différents :"
+          ],
+          "bullets": [
+            "Extraire des tableaux PDF : parfait pour inspecter les grilles détectées et exporter JSON, Markdown, CSV ou XLSX.",
+            "PDF vers Excel : idéal quand vous souhaitez directement un classeur prêt pour les formules (voir [PDF vers Excel](/pdf-to-excel)).",
+            "Détection spatiale : aligne les colonnes à partir de leurs coordonnées x/y exactes.",
+            "Confidentialité locale : factures, fiches de paie et tarifs ne quittent jamais votre appareil."
+          ],
+          "subsections": [
+            {
+              "heading": "Choisir entre JSON, CSV et Markdown",
+              "paragraphs": [
+                "Optez pour CSV pour Google Sheets ou Python, JSON pour les API et applications web, Markdown pour la documentation GitHub/Notion, et XLSX pour les tableaux croisés."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour détecter, vérifier et exporter un tableau PDF",
+          "paragraphs": [
+            "Récupérez des données propres en quatre étapes simples :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Extraire des tableaux PDF](/extract-tables-from-pdf) et chargez le PDF local.",
+            "Étape 2 : Laissez l’analyse spatiale repérer les lignes et colonnes.",
+            "Étape 3 : Contrôlez l’aperçu interactif pour vérifier en-têtes, cellules vides et décimales.",
+            "Étape 4 : Choisissez XLSX, CSV, JSON ou Markdown puis téléchargez aussitôt."
+          ]
+        },
+        {
+          "heading": "Tableaux multipages, séparateurs décimaux et contrôles",
+          "paragraphs": [
+            "Les relevés bancaires coupent souvent un tableau sur plusieurs pages en répétant l’en-tête. Vérifiez la première et la dernière ligne afin d’éviter de compter deux fois un sous-total, et contrôlez la virgule décimale (1 250,50) avant l’import dans vos scripts. Pour un tableau scanné sur papier, passez d’abord par [OCR PDF](/ocr-pdf) ou [Analyse de document PDF](/pdf-document-analysis) ; sur un gros rapport, isolez les bonnes pages via [Extraire des pages PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quels formats d’export sont pris en charge ?",
+          "answer": "Prévisualisez les tableaux puis exportez en Excel (.xlsx), CSV, JSON ou Markdown."
+        },
+        {
+          "question": "Puis-je contrôler les lignes avant le téléchargement ?",
+          "answer": "Oui. L’aperçu interactif affiche colonnes et valeurs pour vérifier chaque alignement."
+        },
+        {
+          "question": "Mes factures sont-elles envoyées sur un serveur ?",
+          "answer": "Non. Détection et export se font à 100 % dans la mémoire locale de votre navigateur."
+        }
+      ],
+      "conclusion": [
+        "Vérifier vos tableaux avant export élimine des heures de saisie manuelle en protégeant vos chiffres. Ouvrez [Extraire des tableaux PDF](/extract-tables-from-pdf)."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "de": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "de",
+      "slug": "tabellen-aus-pdf-extrahieren-csv-xlsx-json",
+      "title": "Tabellen aus PDF extrahieren: Vorschau & Export als CSV, XLSX, JSON oder MD",
+      "shortTitle": "Tabellen aus PDF",
+      "category": "KI- & OCR-Ratgeber",
+      "tags": [
+        "Tabellen aus PDF",
+        "PDF zu JSON",
+        "PDF zu CSV",
+        "Datenextraktion"
+      ],
+      "seoTitle": "Tabellen aus PDF gratis — XLSX, CSV, JSON & MD",
+      "seoDescription": "Erkenne spaltenweise PDF-Tabellen, prüfe jede Zeile visuell im Browser und exportiere saubere Excel- (.xlsx), CSV-, JSON- oder Markdown-Dateien lokal.",
+      "keywords": [
+        "tabellen aus pdf extrahieren kostenlos",
+        "pdf tabellen extraktor",
+        "pdf tabelle zu json csv markdown",
+        "tabelle aus pdf kopieren"
+      ],
+      "featuredImageAlt": "Visuelle Prüfung erkannter PDF-Tabellen und Export nach XLSX, CSV, JSON oder Markdown",
+      "visualGuideAlt": "Multiformat-Anleitung zum Extrahieren von PDF-Tabellen mit lokaler Vorschau",
+      "visualGuideCaption": "Prüfe erkannte Zeilen lokal im Browser vor dem Export als XLSX, CSV, JSON oder Markdown.",
+      "excerpt": "PDF-Tabellen als JSON für Apps, Markdown für Doku, CSV für Analysen oder XLSX? Prüfe jede Zeile vorab lokal im Browser.",
+      "intro": [
+        "Tabellen per Kopieren und Einfügen aus einem PDF zu holen zerlegt Spalten fast immer in unbrauchbaren Fließtext und begünstigt leise Zahlenfehler.",
+        "Mit [Tabellen aus PDF extrahieren](/extract-tables-from-pdf) werden Zeilen und Spalten per Koordinaten im Browser erkannt, visuell geprüft und ohne Cloud-Upload exportiert."
+      ],
+      "sections": [
+        {
+          "heading": "Tabellen aus PDF extrahieren versus PDF zu Excel",
+          "paragraphs": [
+            "Beide Tools laufen 100 % lokal, decken aber leicht unterschiedliche Arbeitsabläufe ab:"
+          ],
+          "bullets": [
+            "Tabellen aus PDF extrahieren: ideal zur visuellen Kontrolle und für Entwicklerformate wie JSON, Markdown, CSV oder XLSX.",
+            "PDF zu Excel: perfekt, wenn du direkt eine bearbeitbare Arbeitsmappe für Formeln willst (siehe [PDF zu Excel](/pdf-to-excel)).",
+            "Räumliche Erkennung: richtet Spalten anhand exakter x/y-Textkoordinaten aus.",
+            "Lokaler Datenschutz: Rechnungen, Gehaltslisten und Preise verlassen dein Gerät nicht."
+          ],
+          "subsections": [
+            {
+              "heading": "Wann JSON, CSV oder Markdown wählen?",
+              "paragraphs": [
+                "CSV eignet sich für Google Sheets oder Python-Skripte, JSON für APIs und Web-Apps, Markdown für GitHub-READMEs und Notion, XLSX für Formeln und Pivot-Tabellen."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: PDF-Tabellen erkennen und exportieren",
+          "paragraphs": [
+            "Gewinne saubere Daten aus Rechnungen, Datenblättern und Studien in vier Schritten:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne [Tabellen aus PDF extrahieren](/extract-tables-from-pdf) und lade dein PDF lokal.",
+            "Schritt 2: Warte kurz, bis die räumliche Analyse Zeilen und Spalten trennt.",
+            "Schritt 3: Prüfe Spaltenköpfe, leere Zellen und Zahlen in der interaktiven Vorschau.",
+            "Schritt 4: Wähle XLSX, CSV, JSON oder Markdown und lade sofort herunter."
+          ]
+        },
+        {
+          "heading": "Mehrseitige Tabellen, Dezimaltrennzeichen und Prüfhinweise",
+          "paragraphs": [
+            "Kontoauszüge verteilen Tabellen oft über mehrere Seiten mit wiederholten Überschriften. Prüfe erste und letzte Zeile gegen doppelte Zwischensummen und achte auf deutsche Kommas (1.250,50) gegenüber englischen Punkten (1,250.50). Gescannte Papiertabellen müssen vorab durch [OCR PDF](/ocr-pdf), prüfe die Datei gern mit [PDF-Dokumentanalyse](/pdf-document-analysis) und isoliere relevante Seiten aus dicken Berichten vorher über [PDF-Seiten extrahieren](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welche Exportformate stehen zur Verfügung?",
+          "answer": "Vorschau und Export sind als Excel (.xlsx), CSV, JSON und Markdown verfügbar."
+        },
+        {
+          "question": "Kann ich die Tabelle vor dem Download prüfen?",
+          "answer": "Ja. Die interaktive Browser-Vorschau zeigt jede erkannte Spalte und Zeile vorab an."
+        },
+        {
+          "question": "Werden Rechnungen oder Auszüge hochgeladen?",
+          "answer": "Nein. Erkennung und Export laufen vollständig lokal im Browser-Speicher."
+        }
+      ],
+      "conclusion": [
+        "Visuelle Vorschau und direkter Export ersparen stundenlange Nacharbeit bei voller Datensicherheit. Öffne [Tabellen aus PDF extrahieren](/extract-tables-from-pdf) jetzt.",
+        "Prüfen Sie nach dem Import in Excel, Google Sheets oder eine Datenbank grundsätzlich Spaltenanzahl, Dezimaltrennzeichen, führende Nullen bei Postleitzahlen sowie Summenzeilen gegen das Ausgangs-PDF. Gerade bei länderübergreifenden Finanzberichten verhindert ein kurzer Blick auf negative Beträge in Klammern und Datumsformate stille Rechenfehler. Speichern Sie CSV-Exporte in UTF-8, damit Umlaute und Sonderzeichen sauber erhalten bleiben.",
+        "Bewahren Sie die ursprüngliche PDF-Datei stets zusammen mit dem exportierten Datensatz im selben Projektordner auf, damit Herkunft und Prüfsummen jederzeit nachvollziehbar bleiben."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "it",
+      "slug": "estrarre-tabelle-da-pdf-csv-xlsx-json",
+      "title": "Estrarre tabelle da PDF: Anteprima ed esportazione CSV, XLSX, JSON o MD",
+      "shortTitle": "Estrarre tabelle da PDF",
+      "category": "Guide IA e OCR",
+      "tags": [
+        "Estrarre tabelle PDF",
+        "PDF in JSON",
+        "PDF in CSV",
+        "Dati tabellari"
+      ],
+      "seoTitle": "Estrarre tabelle da PDF gratis — XLSX, CSV, JSON",
+      "seoDescription": "Rileva automaticamente tabelle PDF in colonne, controlla ogni riga nel browser ed esporta file Excel (.xlsx), CSV, JSON o Markdown puliti in locale.",
+      "keywords": [
+        "estrarre tabelle da pdf gratis",
+        "estrattore tabelle pdf",
+        "tabella pdf in json csv markdown",
+        "copiare tabella pdf senza errori"
+      ],
+      "featuredImageAlt": "Ispezione visiva delle tabelle rilevate in PDF ed esportazione in XLSX, CSV, JSON o Markdown",
+      "visualGuideAlt": "Guida multiformato per estrarre tabelle PDF con anteprima interattiva locale",
+      "visualGuideCaption": "Controlla le righe rilevate in memoria locale prima di esportare dati in XLSX, CSV, JSON o Markdown.",
+      "excerpt": "Ti servono tabelle PDF in JSON, Markdown, CSV o XLSX? Visualizza l’anteprima delle righe ed esporta localmente nel browser.",
+      "intro": [
+        "Fare copia-incolla di una tabella da PDF a Excel trasforma quasi sempre le colonne in testo disordinato, introducendo errori silenziosi sui numeri.",
+        "Con [Estrai tabelle da PDF](/extract-tables-from-pdf) il browser allinea righe e colonne via coordinate spaziali, mostra l’anteprima ed esporta XLSX, CSV, JSON o Markdown senza caricare file."
+      ],
+      "sections": [
+        {
+          "heading": "Estrai tabelle da PDF rispetto a PDF in Excel",
+          "paragraphs": [
+            "Entrambi gli strumenti girano in locale ma si adattano a finalità diverse:"
+          ],
+          "bullets": [
+            "Estrai tabelle da PDF: ottimo per verificare visivamente la griglia ed esportare JSON, Markdown, CSV o XLSX.",
+            "PDF in Excel: indicato quando cerchi subito una cartella pronta per formule (vedi [PDF in Excel](/pdf-to-excel)).",
+            "Analisi spaziale: allinea colonne partendo dalle coordinate x/y esatte nel PDF.",
+            "Privacy locale: fatture, listini e stipendi restano solo sul tuo dispositivo."
+          ],
+          "subsections": [
+            {
+              "heading": "Quando scegliere JSON, CSV o Markdown",
+              "paragraphs": [
+                "Scegli CSV per fogli Google o Python, JSON per API e app web, Markdown per documentazione GitHub/Notion e XLSX per formule e tabelle pivot."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Come rilevare, verificare ed esportare tabelle PDF",
+          "paragraphs": [
+            "Estrai dati puliti da fatture, schede tecniche e report in quattro passaggi:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Estrai tabelle da PDF](/extract-tables-from-pdf) e carica il file localmente.",
+            "Passo 2: Attendi l’analisi spaziale delle righe e dei bordi colonna.",
+            "Passo 3: Controlla intestazioni, celle vuote e decimali nell’anteprima interattiva.",
+            "Passo 4: Scegli XLSX, CSV, JSON o Markdown e scarica immediatamente."
+          ]
+        },
+        {
+          "heading": "Tabelle multipagina, separatori decimali e verifiche",
+          "paragraphs": [
+            "Gli estratti conto dividono spesso la stessa tabella su più pagine ripetendo i titoli. Esamina prima e ultima riga per evitare doppi conteggi e controlla virgole decimali europee (1.250,50) rispetto ai punti anglosassoni (1,250.50). Per tabelle scansionate usa prima [OCR PDF](/ocr-pdf) o verifica la struttura in [Analisi documenti PDF](/pdf-document-analysis); su report lunghi estrai prima solo le pagine utili con [Estrai pagine PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quali formati di esportazione sono supportati?",
+          "answer": "Puoi vedere l’anteprima e scaricare Excel (.xlsx), CSV, JSON o Markdown."
+        },
+        {
+          "question": "Posso controllare le righe prima di scaricare?",
+          "answer": "Sì. L’anteprima interattiva mostra colonne e valori per correggere eventuali sviste."
+        },
+        {
+          "question": "Le mie fatture vengono inviate a server esterni?",
+          "answer": "No. Rilevamento ed esportazione avvengono al 100 % localmente nel browser."
+        }
+      ],
+      "conclusion": [
+        "L’anteprima diretta evita ore di correzione manuale tutelando i dati riservati. Apri [Estrai tabelle da PDF](/extract-tables-from-pdf) subito.",
+        "Una volta importata la tabella in Excel o in un foglio di calcolo, controlla subito il separatore decimale, gli zeri iniziali dei codici e i totali finali confrontandoli con il PDF di partenza per evitare errori nei calcoli."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "pt",
+      "slug": "extrair-tabelas-pdf-csv-xlsx-json",
+      "title": "Extrair tabelas de PDF: Pré-visualize e exporte CSV, XLSX, JSON ou MD",
+      "shortTitle": "Extrair tabelas de PDF",
+      "category": "Guias de IA e OCR",
+      "tags": [
+        "Extrair tabelas PDF",
+        "PDF para JSON",
+        "PDF para CSV",
+        "Dados estruturados"
+      ],
+      "seoTitle": "Extrair tabelas de PDF grátis — XLSX, CSV, JSON e MD",
+      "seoDescription": "Detecte tabelas em colunas no PDF, visualize cada linha no navegador e exporte arquivos limpos em Excel (.xlsx), CSV, JSON ou Markdown localmente.",
+      "keywords": [
+        "extrair tabelas de pdf gratis",
+        "extrator tabela pdf",
+        "tabela pdf para json csv markdown",
+        "copiar tabela pdf sem quebrar"
+      ],
+      "featuredImageAlt": "Inspeção visual de tabelas detectadas em PDF e exportação para XLSX, CSV, JSON ou Markdown",
+      "visualGuideAlt": "Guia multiformato para extrair tabelas PDF com prévia interativa local",
+      "visualGuideCaption": "Confira visualmente as linhas detectadas no navegador antes de exportar para XLSX, CSV, JSON ou Markdown.",
+      "excerpt": "Precisa de tabelas PDF em JSON para um app, Markdown para docs, CSV ou XLSX? Pré-visualize e exporte localmente.",
+      "intro": [
+        "Copiar e colar tabelas de PDF para planilhas costuma misturar colunas inteiras em uma linha confusa, gerando erros silenciosos em somas e valores.",
+        "Com [Extrair tabelas de PDF](/extract-tables-from-pdf), linhas e colunas são detectadas via coordenadas no navegador com prévia interativa e exportação em XLSX, CSV, JSON ou Markdown sem upload."
+      ],
+      "sections": [
+        {
+          "heading": "Extrair tabelas de PDF versus PDF para Excel",
+          "paragraphs": [
+            "Ambas funcionam 100 % em local, mas atendem objetivos ligeiramente diferentes:"
+          ],
+          "bullets": [
+            "Extrair tabelas de PDF: ótimo para inspecionar grades visualmente e exportar JSON, Markdown, CSV ou XLSX.",
+            "PDF para Excel: ideal quando o alvo é direto uma pasta de trabalho com fórmulas (veja [PDF para Excel](/pdf-to-excel)).",
+            "Detecção espacial: alinha colunas usando as coordenadas x/y exatas do PDF.",
+            "Privacidade local: faturas, folhas e tabelas de preço nunca saem do dispositivo."
+          ],
+          "subsections": [
+            {
+              "heading": "Quando optar por JSON, CSV ou Markdown",
+              "paragraphs": [
+                "Escolha CSV para Planilhas Google ou Python, JSON para APIs e apps web, Markdown para README e Notion, e XLSX para fórmulas e tabelas dinâmicas."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: Detectar, revisar e exportar tabelas PDF",
+          "paragraphs": [
+            "Extraia dados limpos de faturas, especificações e relatórios em quatro etapas:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Extrair tabelas de PDF](/extract-tables-from-pdf) e carregue o PDF localmente.",
+            "Passo 2: Aguarde a análise espacial separar linhas e limites de coluna.",
+            "Passo 3: Confira cabeçalhos, células vazias e decimais na prévia interativa.",
+            "Passo 4: Escolha XLSX, CSV, JSON ou Markdown e baixe na hora."
+          ]
+        },
+        {
+          "heading": "Tabelas multipágina, decimais e cuidados de conferência",
+          "paragraphs": [
+            "Extratos bancários dividem tabelas em várias páginas repetindo cabeçalhos. Confira a primeira e última linha para evitar duplicar subtotais e observe vírgula decimal (1.250,50) versus ponto americano (1,250.50). Se a tabela estiver em scan, rode [OCR PDF](/ocr-pdf) antes ou analise em [Análise de documentos PDF](/pdf-document-analysis); em arquivos gigantes separe só as páginas úteis com [Extrair páginas PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quais formatos de exportação são aceitos?",
+          "answer": "Visualize a grade e exporte como Excel (.xlsx), CSV, JSON ou Markdown."
+        },
+        {
+          "question": "Posso inspecionar as linhas antes do download?",
+          "answer": "Sim. A prévia interativa exibe colunas e números para conferência antes de baixar."
+        },
+        {
+          "question": "Meus extratos ou faturas são enviados online?",
+          "answer": "Não. Detecção e exportação ocorrem 100 % na memória local do navegador."
+        }
+      ],
+      "conclusion": [
+        "Conferir grades antes de exportar poupa horas de limpeza manual mantendo seus dados seguros. Abra [Extrair tabelas de PDF](/extract-tables-from-pdf).",
+        "Depois de abrir o CSV ou XLSX na planilha, confira separadores decimais, zeros à esquerda em códigos postais e linhas de total frente ao PDF original para evitar distorções financeiras silenciosas."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "nl",
+      "slug": "tabellen-uit-pdf-halen-csv-xlsx-json",
+      "title": "Tabellen uit PDF halen: Bekijk & exporteer CSV, XLSX, JSON of Markdown",
+      "shortTitle": "Tabellen uit PDF",
+      "category": "AI- & OCR-gidsen",
+      "tags": [
+        "Tabellen uit PDF",
+        "PDF naar JSON",
+        "PDF naar CSV",
+        "Data-extractie"
+      ],
+      "seoTitle": "Tabellen uit PDF gratis — XLSX, CSV, JSON & MD",
+      "seoDescription": "Herken PDF-tabellen in kolommen, bekijk elke rij vooraf in je browser en exporteer lokaal schone Excel- (.xlsx), CSV-, JSON- of Markdown-bestanden.",
+      "keywords": [
+        "tabellen uit pdf halen gratis",
+        "pdf tabel extractor",
+        "pdf tabel naar json csv markdown",
+        "tabel uit pdf kopiëren"
+      ],
+      "featuredImageAlt": "Visuele inspectie van herkende PDF-tabellen met export naar XLSX, CSV, JSON of Markdown",
+      "visualGuideAlt": "Multiformaatgids voor het extraheren van PDF-tabellen met lokale preview",
+      "visualGuideCaption": "Controleer rijen visueel in het browsergeheugen voordat je exporteert naar XLSX, CSV, JSON of Markdown.",
+      "excerpt": "PDF-tabellen nodig als JSON voor een app, Markdown voor docs, CSV of XLSX? Bekijk vooraf en exporteer lokaal.",
+      "intro": [
+        "Tabellen uit een PDF knippen en plakken naar een spreadsheet schuift kolommen vrijwel altijd door elkaar, met stille rekenfouten als gevolg.",
+        "Met [Tabellen uit PDF halen](/extract-tables-from-pdf) herkent je browser rijen en kolommen op coördinaten, toont een interactief voorbeeld en exporteert XLSX, CSV, JSON of Markdown zonder upload."
+      ],
+      "sections": [
+        {
+          "heading": "Tabellen uit PDF halen versus PDF naar Excel",
+          "paragraphs": [
+            "Beide tools werken 100 % lokaal, maar bedienen net andere workflows:"
+          ],
+          "bullets": [
+            "Tabellen uit PDF halen: perfect om het raster te controleren en JSON, Markdown, CSV of XLSX te kiezen.",
+            "PDF naar Excel: handig als je direct een werkmap voor formules nodig hebt (zie [PDF naar Excel](/pdf-to-excel)).",
+            "Ruimtelijke detectie: lijnt kolommen uit op exacte x/y-coördinaten in de PDF.",
+            "Lokale privacy: facturen, salarislijsten en tarieven verlaten je toestel nooit."
+          ],
+          "subsections": [
+            {
+              "heading": "Wanneer JSON, CSV of Markdown gebruiken?",
+              "paragraphs": [
+                "Kies CSV voor Google Sheets of Python, JSON voor API’s en webapps, Markdown voor README’s en Notion, en XLSX voor formules en draaitabellen."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: PDF-tabellen herkennen en exporteren",
+          "paragraphs": [
+            "Haal gestructureerde gegevens uit facturen, datasheets en rapporten in vier stappen:"
+          ],
+          "bullets": [
+            "Stap 1: Open [Tabellen uit PDF halen](/extract-tables-from-pdf) en laad de PDF lokaal.",
+            "Stap 2: Wacht tot de ruimtelijke analyse rijen en kolommen scheidt.",
+            "Stap 3: Controleer kopteksten, lege cellen en decimalen in de preview.",
+            "Stap 4: Kies XLSX, CSV, JSON of Markdown en download direct."
+          ]
+        },
+        {
+          "heading": "Meerdere pagina’s, decimalen en kwaliteitscontrole",
+          "paragraphs": [
+            "Bankafschriften splitsen één tabel vaak over meerdere pagina’s met herhaalde koppen. Check eerste en laatste rij tegen dubbele subtotalen en let op komma’s (1.250,50) versus punten (1,250.50). Gescande tabellen gaan eerst door [OCR PDF](/ocr-pdf) of controle via [PDF-documentanalyse](/pdf-document-analysis); haal bij dikke rapporten eerst de juiste pagina’s los met [PDF-pagina’s extraheren](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welke exportformaten worden ondersteund?",
+          "answer": "Bekijk tabellen vooraf en download ze als Excel (.xlsx), CSV, JSON of Markdown."
+        },
+        {
+          "question": "Kan ik de rijen vóór download controleren?",
+          "answer": "Ja. De interactieve preview toont alle herkende kolommen en waarden."
+        },
+        {
+          "question": "Worden facturen naar een server geüpload?",
+          "answer": "Nee. Detectie en export draaien volledig lokaal in je browser."
+        }
+      ],
+      "conclusion": [
+        "Vooraf controleren scheelt uren handmatig opschonen met maximale privacy. Open [Tabellen uit PDF halen](/extract-tables-from-pdf) nu.",
+        "Controleer na het importeren van CSV of Excel altijd meteen het aantal kolommen, eventuele voorloopnullen in artikelcodes, datumnotaties en de juiste decimaalscheiding. Vergelijk minimaal één subtotaal en het eindtotaal met de oorspronkelijke PDF-tabel, zodat verschoven cellen of tekstueel opgeslagen negatieve bedragen tussen haakjes direct opvallen voordat u formules of grafieken opbouwt.",
+        "Bewaar het originele PDF-bestand altijd naast de geëxporteerde spreadsheet of JSON in dezelfde projectmap, zodat iedere collega de herkomst van cijfers moeiteloos kan controleren."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "ru",
+      "slug": "izvlech-tablicy-iz-pdf-csv-xlsx-json",
+      "title": "Извлечение таблиц из PDF: предпросмотр и экспорт в CSV, XLSX, JSON или MD",
+      "shortTitle": "Таблицы из PDF",
+      "category": "Руководства по ИИ и OCR",
+      "tags": [
+        "Таблицы из PDF",
+        "PDF в JSON",
+        "PDF в CSV",
+        "Извлечение данных"
+      ],
+      "seoTitle": "Извлечь таблицы из PDF бесплатно — XLSX, CSV, JSON",
+      "seoDescription": "Находите столбчатые таблицы в PDF, проверяйте каждую строку в браузере и локально экспортируйте чистые файлы Excel (.xlsx), CSV, JSON или Markdown.",
+      "keywords": [
+        "извлечь таблицы из pdf бесплатно",
+        "парсер таблиц pdf",
+        "таблица pdf в json csv markdown",
+        "скопировать таблицу из pdf"
+      ],
+      "featuredImageAlt": "Визуальная проверка найденных таблиц PDF и экспорт в XLSX, CSV, JSON или Markdown",
+      "visualGuideAlt": "Мультиформатная схема извлечения таблиц из PDF с локальным предпросмотром",
+      "visualGuideCaption": "Проверяйте строки локально в браузере до экспорта данных в XLSX, CSV, JSON или Markdown.",
+      "excerpt": "Нужна таблица из PDF в JSON для приложения, Markdown для документации, CSV или XLSX? Проверьте и выгрузите локально.",
+      "intro": [
+        "Копирование таблицы из PDF в Excel почти всегда превращает столбцы в сплошную строку и вызывает незаметные ошибки в суммах.",
+        "С [Извлечь таблицы из PDF](/extract-tables-from-pdf) строки и столбцы определяются по координатам в браузере с предпросмотром и экспортом без загрузки файлов."
+      ],
+      "sections": [
+        {
+          "heading": "Извлечь таблицы из PDF или PDF в Excel?",
+          "paragraphs": [
+            "Оба инструмента работают полностью локально, но решают разные задачи:"
+          ],
+          "bullets": [
+            "Извлечь таблицы из PDF: идеально для визуальной проверки сетки и форматов JSON, Markdown, CSV, XLSX.",
+            "PDF в Excel: лучше, когда сразу нужна книга Excel для формул (см. [PDF в Excel](/pdf-to-excel)).",
+            "Координатный анализ: выравнивает столбцы по точным позициям x/y.",
+            "Приватность в браузере: счета, выписки и прайсы не покидают устройство."
+          ],
+          "subsections": [
+            {
+              "heading": "Когда выбрать JSON, CSV или Markdown",
+              "paragraphs": [
+                "CSV подойдёт для Google Таблиц и Python, JSON — для API и веб-сервисов, Markdown — для README и Notion, а XLSX — для формул и сводных таблиц."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Как найти, проверить и экспортировать таблицы PDF",
+          "paragraphs": [
+            "Получите чистые данные из счетов и отчётов за четыре шага:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Извлечь таблицы из PDF](/extract-tables-from-pdf) и загрузите файл локально.",
+            "Шаг 2: Дождитесь анализа горизонтальных строк и границ столбцов.",
+            "Шаг 3: Проверьте заголовки, пустые ячейки и десятичные знаки в предпросмотре.",
+            "Шаг 4: Выберите XLSX, CSV, JSON или Markdown и скачайте результат."
+          ]
+        },
+        {
+          "heading": "Многостраничные таблицы, разделители и контроль",
+          "paragraphs": [
+            "Банковские выписки часто делят одну таблицу на несколько листов с повтором шапки. Сверьте первую и последнюю строки, чтобы не удвоить итоги, и проверьте запятую (1.250,50) или точку (1,250.50). Для сканированных таблиц сначала запустите [OCR PDF](/ocr-pdf) или проверьте файл в [Анализ PDF](/pdf-document-analysis), а нужные страницы из длинного отчёта выделите через [Извлечь страницы PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Какие форматы экспорта поддерживаются?",
+          "answer": "Доступны предпросмотр и выгрузка в Excel (.xlsx), CSV, JSON и Markdown."
+        },
+        {
+          "question": "Можно ли проверить строки до скачивания?",
+          "answer": "Да. Интерактивная таблица показывает столбцы и значения перед сохранением."
+        },
+        {
+          "question": "Загружаются ли счета на внешний сервер?",
+          "answer": "Нет. Поиск и экспорт работают 100 % локально в памяти браузера."
+        }
+      ],
+      "conclusion": [
+        "Визуальная проверка до экспорта экономит часы ручной чистки и сохраняет тайну цифр. Откройте [Извлечь таблицы из PDF](/extract-tables-from-pdf).",
+        "После открытия выгруженной таблицы в Excel или Google Таблицах обязательно проверьте количество столбцов, разделитель дробной части, ведущие нули в кодах и контрольные суммы по исходному PDF. В финансовых отчётах обращайте особое внимание на отрицательные числа в скобках и склеенные заголовки, чтобы избежать скрытых ошибок в формулах. Сохранение CSV в кодировке UTF-8 также сохранит кириллицу и специальные символы без искажений при обмене данными с коллегами.",
+        "Храните исходный PDF рядом с выгруженной таблицей в одной папке проекта, чтобы любой коллега мог легко перепроверить происхождение цифр и итоговые суммы."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "ar",
+      "slug": "istikhraj-jadwal-pdf-csv-xlsx-json",
+      "title": "استخراج الجداول من PDF: معاينة وتصدير CSV وXLSX وJSON وMarkdown",
+      "shortTitle": "استخراج جداول PDF",
+      "category": "أدلة الذكاء وOCR",
+      "tags": [
+        "استخراج جداول PDF",
+        "PDF إلى JSON",
+        "PDF إلى CSV",
+        "تحليل بيانات"
+      ],
+      "seoTitle": "استخراج الجداول من PDF مجاناً — XLSX وCSV وJSON",
+      "seoDescription": "اكتشف الجداول المنظمة داخل PDF وعاين كل صف داخل المتصفح ثم صدّر ملفات Excel (.xlsx) أو CSV أو JSON أو Markdown نظيفة محلياً.",
+      "keywords": [
+        "استخراج الجداول من pdf مجانا",
+        "مستخرج جداول pdf",
+        "تحويل جدول pdf إلى json csv",
+        "نسخ جدول pdf دون خلل"
+      ],
+      "featuredImageAlt": "فحص مرئي للجداول المكتشفة في PDF وتصديرها إلى XLSX أو CSV أو JSON أو Markdown",
+      "visualGuideAlt": "دليل متعدد الصيغ لاستخراج جداول PDF مع معاينة تفاعلية محلية",
+      "visualGuideCaption": "تحقق من الصفوف المكتشفة داخل ذاكرة المتصفح قبل التصدير إلى XLSX أو CSV أو JSON أو Markdown.",
+      "excerpt": "هل تحتاج جدول PDF بصيغة JSON لتطبيق أو Markdown للتوثيق أو CSV أو XLSX؟ عاينه وصدّره محلياً.",
+      "intro": [
+        "نسخ جدول ولصقه من PDF إلى Excel يدمج الأعمدة غالباً في نص متشابك ويسبب أخطاء رقمية صامتة.",
+        "عبر [استخراج الجداول من PDF](/extract-tables-from-pdf) تُكتشف الصفوف والأعمدة بالإحداثيات داخل المتصفح مع معاينة تفاعلية وتصدير دون رفع الملفات."
+      ],
+      "sections": [
+        {
+          "heading": "استخراج الجداول من PDF مقابل PDF إلى Excel",
+          "paragraphs": [
+            "تعمل الأداتان محلياً بالكامل لكن لكل منهما هدف مختلف:"
+          ],
+          "bullets": [
+            "استخراج الجداول من PDF: مثالي لفحص الشبكة بصرياً وتصدير JSON وMarkdown وCSV وXLSX.",
+            "PDF إلى Excel: الأنسب إن كان هدفك مصنفاً جاهزاً للمعادلات (انظر [PDF إلى Excel](/pdf-to-excel)).",
+            "تحليل مكاني: يحاذي الأعمدة اعتماداً على مواقع x/y الدقيقة داخل PDF.",
+            "خصوصية محلية: الفواتير والرواتب وقوائم الأسعار لا تغادر جهازك."
+          ],
+          "subsections": [
+            {
+              "heading": "متى تختار JSON أو CSV أو Markdown؟",
+              "paragraphs": [
+                "اختر CSV لـ Google Sheets وPython، وJSON لواجهات API والتطبيقات، وMarkdown للتوثيق وNotion، وXLSX للصيغ الحسابية والجداول المحورية."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات اكتشاف ومعاينة وتصدير جداول PDF",
+          "paragraphs": [
+            "حوّل الفواتير والمواصفات إلى بيانات منظمة في أربع خطوات:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [استخراج الجداول من PDF](/extract-tables-from-pdf) وحمّل الملف محلياً.",
+            "الخطوة 2: انتظر التحليل المكاني لتمييز الصفوف وحدود الأعمدة.",
+            "الخطوة 3: افحص العناوين والخلايا الفارغة والكسور العشرية في المعاينة.",
+            "الخطوة 4: اختر XLSX أو CSV أو JSON أو Markdown ونزّل فوراً."
+          ]
+        },
+        {
+          "heading": "الجداول متعددة الصفحات والفواصل العشرية والتحقق",
+          "paragraphs": [
+            "تقسّم كشوف الحسابات الجدول على عدة صفحات مع تكرار الترويسة. افحص أول وآخر صف لمنع تكرار المجاميع الفرعية وانتبه للفواصل العشرية (1.250,50 مقابل 1,250.50). للجداول الممسوحة استخدم أولاً [OCR PDF](/ocr-pdf) أو افحص البنية عبر [تحليل مستندات PDF](/pdf-document-analysis)، وفي التقارير الضخمة افصل الصفحات المطلوبة عبر [استخراج صفحات PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ما صيغ التصدير المتاحة؟",
+          "answer": "معاينة وتنزيل بصيغ Excel (.xlsx) وCSV وJSON وMarkdown."
+        },
+        {
+          "question": "هل يمكن فحص الصفوف قبل التنزيل؟",
+          "answer": "نعم. تعرض المعاينة التفاعلية جميع الأعمدة والقيم المكتشفة."
+        },
+        {
+          "question": "هل تُرفع فواتيري إلى خوادم خارجية؟",
+          "answer": "لا. الاكتشاف والتصدير يحدثان محلياً بالكامل داخل المتصفح."
+        }
+      ],
+      "conclusion": [
+        "المعاينة المسبقة توفر ساعات من التصحيح اليدوي مع حماية الأرقام السرية. افتح [استخراج الجداول من PDF](/extract-tables-from-pdf) الآن.",
+        "بعد فتح ملف CSV أو Excel في برنامج الجداول، تحقّق فورًا من عدد الأعمدة والفاصل العشري والأصفار البادئة في الرموز البريدية أو أرقام الفواتير، وقارن إجمالي الصفوف بالجدول الأصلي داخل PDF. يساعدك الانتباه إلى الأرقام السالبة المكتوبة بين قوسين وخلايا العناوين المدمجة على منع أخطاء المعادلات الصامتة قبل مشاركة التقارير المالية مع الإدارة أو الفريق، مع حفظ ملفات CSV بترميز UTF-8 لدعم النص العربي بسلامة.",
+        "يفضّل حفظ ملف PDF الأصلي بجانب ملف الجدول أو JSON داخل المجلد نفسه حتى يتمكن أي مراجع في الفريق من تتبّع مصدر الأرقام والتأكد من مطابقة الإجماليات بسهولة. كما يتيح لك الاحتفاظ بنسخة JSON منظمة إعادة استيراد البيانات لاحقًا إلى لوحات المؤشرات أو أنظمة التحليل دون إعادة استخراج الجدول من البداية."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "zh",
+      "slug": "pdf-tiqu-biaoge-csv-xlsx-json",
+      "title": "从 PDF 提取表格：可视化预览并导出 CSV、XLSX、JSON 或 Markdown",
+      "shortTitle": "提取 PDF 表格",
+      "category": "AI 与 OCR 指南",
+      "tags": [
+        "提取 PDF 表格",
+        "PDF 转 JSON",
+        "PDF 转 CSV",
+        "表格提取"
+      ],
+      "seoTitle": "免费提取 PDF 表格 — XLSX、CSV、JSON 与 MD",
+      "seoDescription": "在浏览器本地自动识别 PDF 分栏表格，交互式预览每一行并导出干净的 Excel (.xlsx)、CSV、JSON 或 Markdown，不上传任何财务发票数据。",
+      "keywords": [
+        "提取 pdf 表格免费",
+        "pdf 表格提取器",
+        "pdf 表格转 json csv markdown",
+        "复制 pdf 表格不乱序"
+      ],
+      "featuredImageAlt": "可视化检查识别到的 PDF 表格网格并导出为 XLSX、CSV、JSON 或 Markdown",
+      "visualGuideAlt": "本地预览后多格式导出 PDF 表格的工作流说明",
+      "visualGuideCaption": "在浏览器内存预览识别结果后再导出为结构化 XLSX、CSV、JSON 或 Markdown。",
+      "excerpt": "需要把 PDF 表格转为 JSON、Markdown、CSV 或 XLSX？在本地浏览器预览行列并一键导出。",
+      "intro": [
+        "直接复制粘贴 PDF 表格常把整列挤成乱序文本，极易引发数字错位。",
+        "[从 PDF 提取表格](/extract-tables-from-pdf) 按坐标检测行列并提供交互预览，不上传原件即可导出多格式。"
+      ],
+      "sections": [
+        {
+          "heading": "提取 PDF 表格与 PDF 转 Excel 怎么选",
+          "paragraphs": [
+            "两者均 100% 本地运行，侧重不同："
+          ],
+          "bullets": [
+            "提取 PDF 表格：适合先预览网格并导出 JSON、Markdown、CSV 或 XLSX。",
+            "PDF 转 Excel：适合直接获取可写公式的工作簿（见 [PDF 转 Excel](/pdf-to-excel)）。",
+            "空间坐标对齐：依据 x/y 位置精确还原列边界。",
+            "本地隐私：发票与对账单绝不离开设备。"
+          ],
+          "subsections": [
+            {
+              "heading": "JSON、CSV 与 Markdown 适用场景",
+              "paragraphs": [
+                "数据分析用 CSV，接口开发用 JSON，文档与 Notion 用 Markdown，公式统计用 XLSX。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步识别、预览并导出表格",
+          "paragraphs": [
+            "四步提取干净结构化数据："
+          ],
+          "bullets": [
+            "步骤 1：打开 [从 PDF 提取表格](/extract-tables-from-pdf) 本地加载文件。",
+            "步骤 2：等待空间分析划分行列。",
+            "步骤 3：在预览中核对表头、空单元格和小数位。",
+            "步骤 4：选择 XLSX、CSV、JSON 或 Markdown 下载。"
+          ]
+        },
+        {
+          "heading": "跨页表格与小数格式提醒",
+          "paragraphs": [
+            "跨页账单要注意重复表头避免重复计入小计，并留意逗号与小数点差异。扫描件需先经 [OCR PDF](/ocr-pdf)，也可搭配 [PDF 文档分析](/pdf-document-analysis) 或 [提取 PDF 页面](/extract-pdf-pages) 预处理。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "支持导出哪些格式？",
+          "answer": "支持 Excel (.xlsx)、CSV、JSON 与 Markdown。"
+        },
+        {
+          "question": "下载前能预览吗？",
+          "answer": "可以，交互式预览可核对所有列和数字。"
+        },
+        {
+          "question": "发票会上传到服务器吗？",
+          "answer": "不会，全部在浏览器本地完成。"
+        }
+      ],
+      "conclusion": [
+        "先预览后导出大幅省去手动整理时间且保护财务隐私。立即打开 [从 PDF 提取表格](/extract-tables-from-pdf)。",
+        "将提取出来的表格导入 Excel、WPS 或数据库后，请第一时间核对列数是否对齐、小数点与千分位分隔符是否识别为真实数字、邮编和编号前导零是否完整保留，以及末行合计是否与原始 PDF 完全一致。面对财务报表时，要重点检查括号表示的负数与跨页表头是否意外合并，避免后续求和函数出现隐蔽偏差。如需跨系统交换数据，建议优先导出 UTF-8 编码的 CSV 或结构清晰的 JSON 文件。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "ja",
+      "slug": "pdf-hyo-chushutsu-csv-xlsx-json",
+      "title": "PDFから表を抽出：プレビュー後にCSV・XLSX・JSON・Markdown出力",
+      "shortTitle": "PDF表抽出ガイド",
+      "category": "AI・OCRガイド",
+      "tags": [
+        "PDF表抽出",
+        "PDF JSON変換",
+        "PDF CSV変換",
+        "データ抽出"
+      ],
+      "seoTitle": "PDF表抽出無料 — XLSX・CSV・JSON・MD対応",
+      "seoDescription": "ブラウザ内でPDFの表を自動検出し、行と列をプレビュー確認したうえでExcel(.xlsx)・CSV・JSON・Markdownへ安全にローカル出力できます。",
+      "keywords": [
+        "pdf 表 抽出 無料",
+        "pdf テーブル 抽出",
+        "pdf 表 json csv markdown",
+        "pdf 表 コピー 崩れる"
+      ],
+      "featuredImageAlt": "PDF内の表をプレビュー確認しXLSX・CSV・JSON・Markdownへ書き出す図",
+      "visualGuideAlt": "ローカルプレビュー後に複数形式で表を出力するPDF表抽出ガイド",
+      "visualGuideCaption": "ブラウザメモリ内で列構造を確認してからXLSX・CSV・JSON・Markdownへ保存します。",
+      "excerpt": "PDFの表をアプリ用JSONや資料用Markdown、CSV、XLSXへ。プレビュー確認後にローカル出力できます。",
+      "intro": [
+        "PDFの表を手動コピペすると列が崩れて数値ミスにつながりやすくなります。",
+        "[PDFから表を抽出](/extract-tables-from-pdf)なら座標解析とプレビューを備え、送信なしで出力できます。"
+      ],
+      "sections": [
+        {
+          "heading": "表抽出とPDF Excel変換の使い分け",
+          "paragraphs": [
+            "用途に応じて選びましょう："
+          ],
+          "bullets": [
+            "PDFから表を抽出：プレビュー確認とJSON・MD・CSV・XLSX出力向け。",
+            "PDFからExcel：そのまま計算用ブックが欲しい場合（[PDFからExcel](/pdf-to-excel)）。",
+            "座標ベース解析で列境界を正確に検出。",
+            "請求書や明細書を外部送信せずローカル処理。"
+          ],
+          "subsections": [
+            {
+              "heading": "出力形式の選び方",
+              "paragraphs": [
+                "分析にはCSV、API開発にはJSON、ドキュメントにはMarkdown、数式にはXLSXが便利です。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDFの表を検出・出力する手順",
+          "paragraphs": [
+            "4ステップで整ったデータを得られます："
+          ],
+          "bullets": [
+            "手順1：[PDFから表を抽出](/extract-tables-from-pdf)でPDFを読込。",
+            "手順2：座標解析の完了を待ちます。",
+            "手順3：プレビューで見出しや空セルを確認。",
+            "手順4：XLSX・CSV・JSON・Markdownを選んで保存。"
+          ]
+        },
+        {
+          "heading": "複数ページ表や小数点の確認",
+          "paragraphs": [
+            "繰り返し見出しや小計の二重計上に注意し、スキャン表は事前に[OCR PDF](/ocr-pdf)や[PDF文書解析](/pdf-document-analysis)、対象ページの[PDFページ抽出](/extract-pdf-pages)を併用しましょう。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "どの形式で出力できますか？",
+          "answer": "Excel(.xlsx)・CSV・JSON・Markdownに対応します。"
+        },
+        {
+          "question": "保存前に中身を確認できますか？",
+          "answer": "はい、対話プレビューで行と列を確認できます。"
+        },
+        {
+          "question": "請求書は送信されますか？",
+          "answer": "いいえ、ブラウザ内だけで処理されます。"
+        }
+      ],
+      "conclusion": [
+        "事前プレビューで手直し時間を大幅に減らせます。[PDFから表を抽出](/extract-tables-from-pdf)をお試しください。",
+        "抽出した表をExcelやスプレッドシート、データベースへ取り込んだ直後に、列数・小数点や桁区切り・郵便番号などの先頭ゼロ・合計行の数値が元のPDFと一致するか必ず照合してください。財務資料では括弧書きのマイナス金額やページをまたぐ見出し行のズレに注意すると、後続の集計ミスを未然に防げます。文字化けを避けるためCSVはUTF-8形式で保管しておくと共有時も安心です。"
+      ],
+      "readTime": "5分で読めます"
+    },
+    "ko": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "ko",
+      "slug": "pdf-pyo-chuchul-csv-xlsx-json",
+      "title": "PDF 표 추출: 미리 보기 후 CSV·XLSX·JSON·Markdown으로 내보내기",
+      "shortTitle": "PDF 표 추출",
+      "category": "AI 및 OCR 가이드",
+      "tags": [
+        "PDF 표 추출",
+        "PDF JSON 변환",
+        "PDF CSV 변환",
+        "데이터 추출"
+      ],
+      "seoTitle": "PDF 표 추출 무료 — XLSX·CSV·JSON·MD 내보내기",
+      "seoDescription": "브라우저에서 PDF의 열 구분 표를 자동 감지하고 각 행을 시각적으로 미리 본 뒤 Excel(.xlsx), CSV, JSON, Markdown으로 로컬 저장하세요.",
+      "keywords": [
+        "pdf 표 추출 무료",
+        "pdf 테이블 추출기",
+        "pdf 표 json csv markdown",
+        "pdf 표 안 깨지게 복사"
+      ],
+      "featuredImageAlt": "감지된 PDF 표 격자를 미리 보고 XLSX, CSV, JSON, Markdown으로 내보내는 모습",
+      "visualGuideAlt": "로컬 미리 보기 후 다중 형식으로 PDF 표를 추출하는 워크플로 가이드",
+      "visualGuideCaption": "브라우저 메모리에서 감지된 행과 열을 눈으로 확인한 뒤 원하는 형식으로 저장합니다.",
+      "excerpt": "PDF 표를 앱용 JSON, 문서용 Markdown, CSV, XLSX로 꺼내야 하나요? 브라우저에서 미리 보고 로컬로 내보내세요.",
+      "intro": [
+        "PDF 표를 그대로 복사해 붙여 넣으면 열이 한 줄로 뒤엉켜 합계나 소수점에 조용한 오류가 생기기 쉽습니다.",
+        "[PDF 표 추출](/extract-tables-from-pdf)은 좌표 분석으로 행과 열을 찾고 미리 보기를 제공하며 파일 업로드 없이 XLSX·CSV·JSON·Markdown으로 저장합니다."
+      ],
+      "sections": [
+        {
+          "heading": "PDF 표 추출과 PDF Excel 변환의 차이",
+          "paragraphs": [
+            "두 도구 모두 100% 로컬로 작동하지만 최종 용도가 조금 다릅니다:"
+          ],
+          "bullets": [
+            "PDF 표 추출: 격자를 눈으로 점검하고 JSON, Markdown, CSV, XLSX를 고를 때 적합.",
+            "PDF → Excel: 바로 수식 작업용 통합 문서가 필요할 때 유리([PDF → Excel](/pdf-to-excel)).",
+            "공간 좌표 정렬: x/y 위치를 바탕으로 열 경계를 정확히 유지.",
+            "로컬 개인정보 보호: 청구서, 급여표, 단가표가 기기 밖으로 나가지 않음."
+          ],
+          "subsections": [
+            {
+              "heading": "JSON·CSV·Markdown 선택 기준",
+              "paragraphs": [
+                "데이터 분석·구글 시트에는 CSV, API와 웹 앱에는 JSON, GitHub·Notion 문서에는 Markdown, 수식·피벗에는 XLSX가 가장 편합니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF 표를 감지·미리 보기·내보내는 단계",
+          "paragraphs": [
+            "네 단계만으로 청구서와 사양표를 깔끔한 데이터로 바꾸세요:"
+          ],
+          "bullets": [
+            "1단계: [PDF 표 추출](/extract-tables-from-pdf)을 열고 PDF 파일을 로컬로 불러옵니다.",
+            "2단계: 공간 분석이 행과 열 경계를 나눌 때까지 잠시 기다립니다.",
+            "3단계: 대화형 미리 보기에서 머리글, 빈 칸, 소수점을 점검합니다.",
+            "4단계: XLSX, CSV, JSON, Markdown 중 선택해 즉시 내려받습니다."
+          ]
+        },
+        {
+          "heading": "다중 페이지 표, 소수점 구분자 및 확인 사항",
+          "paragraphs": [
+            "은행 명세서는 하나의 표가 여러 페이지에 나뉘며 머리글이 반복되곤 합니다. 소계가 중복 집계되지 않도록 첫 행과 마지막 행을 점검하고 쉼표 소수점과 마침표 소수점 차이를 확인하세요. 스캔본 표는 먼저 [OCR PDF](/ocr-pdf)를 거치고 [PDF 문서 분석](/pdf-document-analysis)으로 구조를 살피거나 [PDF 페이지 추출](/extract-pdf-pages)로 표 페이지만 추려 작업하면 정확합니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "어떤 내보내기 형식을 지원하나요?",
+          "answer": "미리 보기 후 Excel(.xlsx), CSV, JSON, Markdown으로 내려받을 수 있습니다."
+        },
+        {
+          "question": "저장 전에 표 행을 확인할 수 있나요?",
+          "answer": "네. 대화형 미리 보기에서 모든 열과 값을 눈으로 점검합니다."
+        },
+        {
+          "question": "청구서나 명세서가 서버에 올라가나요?",
+          "answer": "아니요. 감지와 내보내기 모두 로컬 브라우저 메모리에서 처리됩니다."
+        }
+      ],
+      "conclusion": [
+        "미리 보기 후 바로 내보내면 수작업 정리 시간을 줄이면서 기밀 숫자를 지킬 수 있습니다. 지금 [PDF 표 추출](/extract-tables-from-pdf)을 열어 보세요.",
+        "추출한 표를 엑셀, 구글 시트, 데이터베이스에 불러온 직후에는 열 개수와 정렬 상태, 소수점과 천 단위 구분자, 우편번호나 상품코드의 앞자리 0, 합계 행의 숫자가 원본 PDF와 정확히 일치하는지 바로 검산하세요. 재무제표처럼 괄호로 표시된 음수나 여러 페이지에 걸쳐 나뉘어진 머리글이 있는 경우 작은 밀림만으로도 수식 결과가 달라질 수 있으므로, UTF-8 인코딩 CSV 또는 JSON 원본을 함께 보관해 두면 문제 추적과 재가공이 훨씬 수월합니다.",
+        "원본 PDF 파일과 추출된 Excel, CSV, JSON 결과물을 같은 프로젝트 폴더에 나란히 보관해 두세요. 이렇게 관리하면 팀원 누구나 숫자의 출처와 합계 기준을 몇 초 만에 감사할 수 있고, 추후 대시보드나 데이터베이스에 값을 다시 불러올 때도 처음부터 표 추출을 반복하지 않아도 됩니다. 특히 회계 결산이나 연구 데이터처럼 정확성이 중요한 작업에서는 날짜별 버전 이름을 함께 붙여 두는 습관이 실수를 예방해 줍니다."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "hi",
+      "slug": "pdf-se-table-extract-csv-xlsx-json",
+      "title": "PDF से तालिका निकालें: प्रीव्यू कर CSV, XLSX, JSON या Markdown पाएं",
+      "shortTitle": "PDF से तालिका निकालें",
+      "category": "AI और OCR गाइड",
+      "tags": [
+        "PDF तालिका एक्सट्रैक्ट",
+        "PDF से JSON",
+        "PDF से CSV",
+        "डेटा एक्सट्रैक्शन"
+      ],
+      "seoTitle": "मुफ़्त PDF तालिका एक्सट्रैक्टर — XLSX, CSV, JSON",
+      "seoDescription": "ब्राउज़र में PDF की कॉलम वाली तालिकाओं को पहचानें, हर पंक्ति का प्रीव्यू देखें और साफ़ Excel (.xlsx), CSV, JSON या Markdown लोकल डाउनलोड करें।",
+      "keywords": [
+        "pdf से तालिका कैसे निकालें",
+        "मुफ़्त pdf टेबल एक्सट्रैक्टर",
+        "pdf तालिका से json csv",
+        "बिना टूटे pdf तालिका कॉपी"
+      ],
+      "featuredImageAlt": "PDF में पहचानी गई तालिकाओं का प्रीव्यू और XLSX, CSV, JSON या Markdown में एक्सपोर्ट",
+      "visualGuideAlt": "लोकल प्रीव्यू के बाद मल्टी-फ़ॉर्मेट PDF तालिका एक्सट्रैक्शन की विज़ुअल गाइड",
+      "visualGuideCaption": "XLSX, CSV, JSON या Markdown डाउनलोड करने से पहले ब्राउज़र मेमोरी में पंक्तियाँ और कॉलम जाँच लें।",
+      "excerpt": "PDF तालिका को ऐप के लिए JSON, डॉक्स के लिए Markdown, CSV या XLSX चाहिए? ब्राउज़र में प्रीव्यू देखें और लोकल एक्सपोर्ट करें।",
+      "intro": [
+        "PDF से तालिका कॉपी-पेस्ट करने पर अक्सर सारे कॉलम बिगड़कर एक लाइन में मिल जाते हैं जिससे संख्याओं में चुपचाप गलतियाँ हो जाती हैं।",
+        "[PDF से तालिका निकालें](/extract-tables-from-pdf) निर्देशांकों से पंक्तियाँ-कॉलम पहचानकर प्रीव्यू दिखाता है और बिना अपलोड XLSX, CSV, JSON या Markdown देता है।"
+      ],
+      "sections": [
+        {
+          "heading": "PDF से तालिका निकालें बनाम PDF से Excel",
+          "paragraphs": [
+            "दोनों टूल 100% लोकल हैं लेकिन अलग ज़रूरतों के लिए बेहतर हैं:"
+          ],
+          "bullets": [
+            "PDF से तालिका निकालें: प्रीव्यू जाँचने और JSON, Markdown, CSV या XLSX चुनने हेतु।",
+            "PDF से Excel: सीधे फ़ॉर्मूलों के लिए Excel वर्कबुक चाहिए तो बेहतर ([PDF से Excel](/pdf-to-excel))।",
+            "स्थानिक पहचान: सटीक x/y स्थान के आधार पर कॉलम संरेखित करता है।",
+            "लोकल गोपनीयता: बिल, वेतन और मूल्य सूची डिवाइस से बाहर नहीं जाती।"
+          ],
+          "subsections": [
+            {
+              "heading": "JSON, CSV या Markdown कब चुनें?",
+              "paragraphs": [
+                "विश्लेषण व Google Sheets के लिए CSV, API व वेब ऐप हेतु JSON, दस्तावेज़ व Notion के लिए Markdown और फ़ॉर्मूलों हेतु XLSX सबसे बढ़िया है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF तालिका पहचानने और एक्सपोर्ट करने के चरण",
+          "paragraphs": [
+            "बिल और रिपोर्ट से चार चरणों में साफ़ डेटा निकालें:"
+          ],
+          "bullets": [
+            "चरण 1: [PDF से तालिका निकालें](/extract-tables-from-pdf) खोलें और लोकल PDF लोड करें।",
+            "चरण 2: पंक्तियों और कॉलम की स्थानिक पहचान पूरी होने दें।",
+            "चरण 3: इंटरैक्टिव प्रीव्यू में शीर्षक, खाली सेल और दशमलव जाँच लें।",
+            "चरण 4: XLSX, CSV, JSON या Markdown चुनें और तुरंत डाउनलोड करें।"
+          ]
+        },
+        {
+          "heading": "कई पेजों की तालिकाएं, दशमलव और जाँच टिप्स",
+          "paragraphs": [
+            "बैंक स्टेटमेंट अक्सर एक तालिका को कई पन्नों में बांटकर शीर्षक दोहराते हैं। उप-योग दो बार गिनने से बचने के लिए पहली-आख़िरी पंक्ति जाँचें और दशमलव बिंदु/कॉमा का ध्यान रखें। स्कैन तालिकाओं के लिए पहले [OCR PDF](/ocr-pdf) या [PDF डॉक्यूमेंट विश्लेषण](/pdf-document-analysis) चलाएं और बड़ी रिपोर्ट से ज़रूरी पेज [PDF पेज एक्सट्रैक्ट](/extract-pdf-pages) से अलग कर लें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "कौन-से एक्सपोर्ट फ़ॉर्मेट मिलते हैं?",
+          "answer": "प्रीव्यू के साथ Excel (.xlsx), CSV, JSON और Markdown चारों उपलब्ध हैं।"
+        },
+        {
+          "question": "क्या डाउनलोड से पहले पंक्तियाँ देख सकते हैं?",
+          "answer": "हाँ, इंटरैक्टिव प्रीव्यू में हर कॉलम और संख्या साफ़ दिखती है।"
+        },
+        {
+          "question": "क्या मेरे बिल सर्वर पर अपलोड होते हैं?",
+          "answer": "नहीं, पहचान और एक्सपोर्ट 100% आपके ब्राउज़र में लोकल होते हैं।"
+        }
+      ],
+      "conclusion": [
+        "डाउनलोड से पहले प्रीव्यू जाँचने से घंटों की सफाई बचती है और वित्तीय गोपनीयता बनी रहती है। अभी [PDF से तालिका निकालें](/extract-tables-from-pdf) खोलें।",
+        "CSV या Excel फ़ाइल खोलने के बाद कॉलम संख्या, दशमलव चिह्न, कोड के शुरुआती शून्य और कुल योग को मूल PDF से तुरंत मिलाकर देखें ताकि गणना में कोई छिपी गलती न रह जाए।"
+      ],
+      "readTime": "5 मिनट पढ़ें"
+    },
+    "tr": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "tr",
+      "slug": "pdf-tablo-cikarma-csv-xlsx-json",
+      "title": "PDF’den Tablo Çıkarma: Önizle ve CSV, XLSX, JSON veya Markdown İndir",
+      "shortTitle": "PDF Tablo Çıkarma",
+      "category": "AI ve OCR Rehberleri",
+      "tags": [
+        "PDF Tablo Çıkarma",
+        "PDF’den JSON",
+        "PDF’den CSV",
+        "Veri Çıkarma"
+      ],
+      "seoTitle": "PDF’den Tablo Çıkarma Ücretsiz — XLSX, CSV, JSON",
+      "seoDescription": "Tarayıcıda sütunlu PDF tablolarını otomatik algılayın, her satırı görsel olarak önizleyin ve Excel (.xlsx), CSV, JSON ya da Markdown’ı yerel dışa aktarın.",
+      "keywords": [
+        "pdf tablo çıkarma ücretsiz",
+        "pdf tablo çıkarıcı",
+        "pdf tablo json csv markdown",
+        "pdf tablo bozulmadan kopyala"
+      ],
+      "featuredImageAlt": "Algılanan PDF tablo ızgaralarını önizleyip XLSX, CSV, JSON veya Markdown’a aktarma",
+      "visualGuideAlt": "Yerel önizlemeli çok biçimli PDF tablo çıkarma akış rehberi",
+      "visualGuideCaption": "Yapılandırılmış XLSX, CSV, JSON veya Markdown dışa aktarmadan önce satırları tarayıcıda kontrol edin.",
+      "excerpt": "PDF tablolarını uygulama için JSON, doküman için Markdown, CSV veya XLSX mi gerekiyor? Önizleyip yerel dışa aktarın.",
+      "intro": [
+        "PDF’den tablo kopyalayıp Excel’e yapıştırmak çoğu zaman sütunları tek bir karışık satıra yıkar ve sessiz sayı hatalarına yol açar.",
+        "[PDF’den Tablo Çıkarma](/extract-tables-from-pdf) koordinat analiziyle satır ve sütunları tarayıcıda algılar, önizleme sunar ve yüklemesiz dışa aktarır."
+      ],
+      "sections": [
+        {
+          "heading": "PDF’den Tablo Çıkarma ve PDF’den Excel’e Farkı",
+          "paragraphs": [
+            "İkisi de yüzde 100 yerel çalışır ancak farklı çıktı ihtiyaçlarına odaklanır:"
+          ],
+          "bullets": [
+            "PDF’den Tablo Çıkarma: ızgarayı görsel inceleyip JSON, Markdown, CSV veya XLSX almak için ideal.",
+            "PDF’den Excel’e: doğrudan formül yazılacak çalışma kitabı gerektiğinde öne çıkar ([PDF’den Excel’e](/pdf-to-excel)).",
+            "Uzamsal algılama: kesin x/y koordinatlarıyla sütun sınırlarını hizalar.",
+            "Yerel gizlilik: faturalar, bordrolar ve fiyat listeleri cihazınızdan çıkmaz."
+          ],
+          "subsections": [
+            {
+              "heading": "JSON, CSV veya Markdown Ne Zaman Seçilmeli?",
+              "paragraphs": [
+                "Analiz ve Google E-Tablolar için CSV, API ve web uygulamaları için JSON, GitHub/Notion için Markdown ve formüller için XLSX tercih edilir."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım PDF Tablosu Algılama ve Dışa Aktarma",
+          "paragraphs": [
+            "Fatura ve raporlardan dört adımda temiz veri alın:"
+          ],
+          "bullets": [
+            "Adım 1: [PDF’den Tablo Çıkarma](/extract-tables-from-pdf) aracını açıp PDF’yi yerel yükleyin.",
+            "Adım 2: Uzamsal analizin satır ve sütun sınırlarını ayırmasını bekleyin.",
+            "Adım 3: Etkileşimli önizlemede başlık, boş hücre ve ondalık ayrımını inceleyin.",
+            "Adım 4: XLSX, CSV, JSON veya Markdown seçip hemen indirin."
+          ]
+        },
+        {
+          "heading": "Çok Sayfalı Tablolar, Ondalık Ayracı ve Kontrol",
+          "paragraphs": [
+            "Banka dökümleri tek bir tabloyu sayfalara bölüp başlıkları tekrarlayabilir. Ara toplamları çift saymamak için ilk ve son satırı inceleyin, virgül (1.250,50) ile nokta (1,250.50) farkına dikkat edin. Taranmış tablolarda önce [OCR PDF](/ocr-pdf) çalıştırın veya [PDF Belge Analizi](/pdf-document-analysis) ile bakın; büyük raporlardan ilgili sayfaları [PDF Sayfa Çıkarma](/extract-pdf-pages) ile ayırabilirsiniz."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Hangi dışa aktarım biçimleri destekleniyor?",
+          "answer": "Önizleme sonrası Excel (.xlsx), CSV, JSON veya Markdown olarak indirebilirsiniz."
+        },
+        {
+          "question": "İndirmeden önce satırları kontrol edebilir miyim?",
+          "answer": "Evet. Etkileşimli önizleme tüm algılanan sütun ve değerleri gösterir."
+        },
+        {
+          "question": "Faturalarım harici sunucuya gidiyor mu?",
+          "answer": "Hayır. Algılama ve dışa aktarım yüzde 100 yerel tarayıcı belleğinde gerçekleşir."
+        }
+      ],
+      "conclusion": [
+        "Önizleme sonrası dışa aktarım saatlerce elle düzeltmeyi önler ve rakamlarınızı gizli tutar. Hemen [PDF’den Tablo Çıkarma](/extract-tables-from-pdf) açın.",
+        "Çıkarılan tabloyu Excel, Google E-Tablolar veya bir veritabanına aktardıktan sonra sütun sayısını, ondalık ayırıcıyı, posta kodlarındaki baştaki sıfırları ve toplam satırlarını mutlaka orijinal PDF ile karşılaştırın. Özellikle mali raporlarda parantez içindeki eksi tutarlar ve sayfa sonlarında bölünen başlık satırları sessiz formül hatalarına yol açabilir. Türkçe karakterlerin bozulmaması için CSV dosyalarını UTF-8 kodlamasıyla saklayıp ekip içinde güvenle paylaşabilirsiniz.",
+        "Orijinal PDF dosyasını dışa aktarılan Excel, CSV veya JSON çıktısıyla aynı proje klasöründe saklamak, ekip içindeki herkesin sayıların kaynağını ve toplam kontrollerini saniyeler içinde doğrulamasını sağlar. Ayrıca düzenli sürüm adları kullanarak veri yenileme sırasında eski tablo sürümlerinin yanlışlıkla karışmasını kolayca önleyebilirsiniz."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "pl",
+      "slug": "wyodrebnianie-tabel-z-pdf-csv-xlsx-json",
+      "title": "Wyodrębnianie tabel z PDF: Podgląd i eksport CSV, XLSX, JSON lub Markdown",
+      "shortTitle": "Tabele z PDF",
+      "category": "Poradniki AI i OCR",
+      "tags": [
+        "Tabele z PDF",
+        "PDF do JSON",
+        "PDF do CSV",
+        "Ekstrakcja danych"
+      ],
+      "seoTitle": "Wyodrębnij tabele z PDF za darmo — XLSX, CSV, JSON",
+      "seoDescription": "Automatycznie wykrywaj kolumnowe tabele PDF, przeglądaj wiersze w przeglądarce i lokalnie eksportuj czysty Excel (.xlsx), CSV, JSON lub Markdown.",
+      "keywords": [
+        "wyodrębnianie tabel z pdf za darmo",
+        "ekstraktor tabel pdf",
+        "tabela pdf do json csv markdown",
+        "kopiowanie tabeli z pdf"
+      ],
+      "featuredImageAlt": "Podgląd wykrytych tabel PDF i eksport wierszy do XLSX, CSV, JSON lub Markdown",
+      "visualGuideAlt": "Wielofomatowy przewodnik ekstrakcji tabel z PDF z lokalnym podglądem",
+      "visualGuideCaption": "Sprawdź wykryte wiersze w pamięci lokalnej przed eksportem do XLSX, CSV, JSON lub Markdown.",
+      "excerpt": "Potrzebujesz tabeli z PDF jako JSON dla aplikacji, Markdown dla dokumentacji, CSV albo XLSX? Sprawdź podgląd i pobierz lokalnie.",
+      "intro": [
+        "Kopiowanie tabeli z PDF prosto do arkusza prawie zawsze miesza kolumny w jedną linię i powoduje trudne do wykrycia błędy liczbowe.",
+        "Dzięki [Wyodrębnij tabele z PDF](/extract-tables-from-pdf) układ wierszy i kolumn wykrywany jest lokalnie według współrzędnych, z podglądem i eksportem bez wysyłania plików."
+      ],
+      "sections": [
+        {
+          "heading": "Wyodrębnij tabele z PDF a PDF do Excela",
+          "paragraphs": [
+            "Oba narzędzia działają w 100 % lokalnie, lecz służą nieco innym celom:"
+          ],
+          "bullets": [
+            "Wyodrębnij tabele z PDF: idealne do podglądu siatki i eksportu JSON, Markdown, CSV lub XLSX.",
+            "PDF do Excela: najlepsze, gdy od razu chcesz skoroszyt pod formuły (zobacz [PDF do Excela](/pdf-to-excel)).",
+            "Analiza przestrzenna: wyrównuje kolumny po dokładnych pozycjach x/y.",
+            "Prywatność lokalna: faktury, płace i cenniki nigdy nie opuszczają urządzenia."
+          ],
+          "subsections": [
+            {
+              "heading": "Kiedy wybrać JSON, CSV lub Markdown?",
+              "paragraphs": [
+                "CSV sprawdza się w Arkuszach Google i Pythonie, JSON w API i aplikacjach, Markdown w README i Notion, a XLSX w formułach i tabelach przestawnych."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak wykryć, sprawdzić i wyeksportować tabele PDF",
+          "paragraphs": [
+            "Pobierz czyste dane z faktur i raportów w czterech krokach:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Wyodrębnij tabele z PDF](/extract-tables-from-pdf) i wczytaj PDF lokalnie.",
+            "Krok 2: Poczekaj na analizę przestrzenną wierszy i granic kolumn.",
+            "Krok 3: Zweryfikuj nagłówki, puste komórki i ułamki w podglądzie interaktywnym.",
+            "Krok 4: Wybierz XLSX, CSV, JSON albo Markdown i natychmiast pobierz."
+          ]
+        },
+        {
+          "heading": "Tabele wielostronicowe, separatory i kontrola",
+          "paragraphs": [
+            "Wyciągi bankowe często dzielą jedną tabelę na kilka stron z powtórzonym nagłówkiem. Sprawdź pierwszy i ostatni wiersz, aby nie zliczyć sum pośrednich podwójnie, i zwróć uwagę na przecinek (1.250,50) kontra kropkę (1,250.50). Dla skanów użyj najpierw [OCR PDF](/ocr-pdf) albo sprawdź strukturę w [Analiza dokumentu PDF](/pdf-document-analysis); z długich plików wytnij strony tabel przez [Wyodrębnij strony PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jakie formaty eksportu są dostępne?",
+          "answer": "Podgląd oraz zapis w Excel (.xlsx), CSV, JSON i Markdown."
+        },
+        {
+          "question": "Czy zobaczę wiersze przed pobraniem?",
+          "answer": "Tak. Interaktywny podgląd pokazuje wszystkie wykryte kolumny i wartości."
+        },
+        {
+          "question": "Czy faktury są wysyłane na serwer?",
+          "answer": "Nie. Wykrywanie i eksport działają w 100 % lokalnie w pamięci przeglądarki."
+        }
+      ],
+      "conclusion": [
+        "Podgląd przed eksportem oszczędza godziny ręcznego poprawiania i chroni wrażliwe liczby. Otwórz [Wyodrębnij tabele z PDF](/extract-tables-from-pdf).",
+        "Po zaimportowaniu tabeli do Excela, Arkuszy Google lub bazy danych sprawdź liczbę kolumn, separator dziesiętny, wiodące zera w kodach pocztowych oraz zgodność wierszy sumy z oryginalnym plikiem PDF. W zestawieniach finansowych zwróć szczególną uwagę na wartości ujemne w nawiasach oraz nagłówki dzielone między stronami, aby uniknąć cichych błędów w formułach. Zapisywanie eksportu CSV w kodowaniu UTF-8 skutecznie chroni polskie znaki przed przekłamaniem.",
+        "Przechowuj oryginalny plik PDF w tym samym folderze co wyeksportowana tabela, aby każdy członek zespołu mógł łatwo zweryfikować źródło danych."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "id",
+      "slug": "ekstrak-tabel-dari-pdf-csv-xlsx-json",
+      "title": "Ekstrak Tabel dari PDF: Pratinjau & Ekspor CSV, XLSX, JSON, atau MD",
+      "shortTitle": "Ekstrak Tabel PDF",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "Ekstrak tabel PDF",
+        "PDF ke JSON",
+        "PDF ke CSV",
+        "Data terstruktur"
+      ],
+      "seoTitle": "Ekstrak Tabel PDF Gratis — XLSX, CSV, JSON & MD",
+      "seoDescription": "Deteksi otomatis tabel kolom PDF, pratinjau tiap baris secara visual di browser, lalu ekspor file bersih Excel (.xlsx), CSV, JSON, atau Markdown lokal.",
+      "keywords": [
+        "ekstrak tabel dari pdf gratis",
+        "ekstraktor tabel pdf",
+        "tabel pdf ke json csv markdown",
+        "salin tabel pdf rapi"
+      ],
+      "featuredImageAlt": "Memeriksa kisi tabel PDF yang terdeteksi lalu mengekspor ke XLSX, CSV, JSON, atau Markdown",
+      "visualGuideAlt": "Panduan multiformat ekstrak tabel PDF dengan pratinjau interaktif lokal",
+      "visualGuideCaption": "Periksa baris terdeteksi di RAM browser sebelum mengekspor data terstruktur ke XLSX, CSV, JSON, atau Markdown.",
+      "excerpt": "Butuh tabel PDF dalam format JSON, Markdown, CSV, atau XLSX? Pratinjau barisnya dulu lalu ekspor lokal di browser.",
+      "intro": [
+        "Salin-tempel tabel dari PDF ke spreadsheet hampir selalu menumpuk kolom jadi satu baris kacau dan menimbulkan salah hitung diam-diam.",
+        "Lewat [Ekstrak Tabel dari PDF](/extract-tables-from-pdf), baris dan kolom dikenali dari koordinat di browser dengan pratinjau interaktif tanpa unggah file."
+      ],
+      "sections": [
+        {
+          "heading": "Ekstrak Tabel dari PDF versus PDF ke Excel",
+          "paragraphs": [
+            "Keduanya berjalan 100 % lokal tetapi cocok untuk tujuan sedikit berbeda:"
+          ],
+          "bullets": [
+            "Ekstrak Tabel dari PDF: ideal untuk memeriksa kisi dan memilih JSON, Markdown, CSV, atau XLSX.",
+            "PDF ke Excel: tepat jika hasil akhirnya langsung workbook Excel siap rumus (lihat [PDF ke Excel](/pdf-to-excel)).",
+            "Deteksi spasial: meluruskan kolom dari koordinat x/y akurat dalam PDF.",
+            "Privasi lokal: faktur, gaji, dan daftar harga tidak pernah keluar dari perangkat."
+          ],
+          "subsections": [
+            {
+              "heading": "Kapan Memilih JSON, CSV, atau Markdown?",
+              "paragraphs": [
+                "Pakai CSV untuk Google Sheets atau Python, JSON untuk API dan aplikasi web, Markdown untuk README dan Notion, serta XLSX untuk rumus dan tabel pivot."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Mendeteksi, Melihat, dan Mengekspor Tabel PDF",
+          "paragraphs": [
+            "Ambil data bersih dari faktur dan laporan dalam empat langkah:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Ekstrak Tabel dari PDF](/extract-tables-from-pdf) lalu muat PDF lokal.",
+            "Langkah 2: Tunggu analisis spasial memisahkan baris dan batas kolom.",
+            "Langkah 3: Cek judul kolom, sel kosong, dan desimal di pratinjau interaktif.",
+            "Langkah 4: Pilih XLSX, CSV, JSON, atau Markdown lalu unduh seketika."
+          ]
+        },
+        {
+          "heading": "Tabel Banyak Halaman, Pemisah Desimal, dan Pemeriksaan",
+          "paragraphs": [
+            "Rekening koran kerap memecah satu tabel ke beberapa halaman sambil mengulang judul. Cek baris pertama dan terakhir agar subtotal tidak terhitung dua kali serta perhatikan koma desimal (1.250,50) versus titik (1,250.50). Untuk tabel scan jalankan [OCR PDF](/ocr-pdf) lebih dulu atau periksa lewat [Analisis Dokumen PDF](/pdf-document-analysis); ambil halaman khusus tabel memakai [Ekstrak Halaman PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Format ekspor apa saja yang didukung?",
+          "answer": "Pratinjau dan ekspor tersedia dalam Excel (.xlsx), CSV, JSON, dan Markdown."
+        },
+        {
+          "question": "Bisakah memeriksa baris sebelum mengunduh?",
+          "answer": "Ya. Pratinjau interaktif menampilkan seluruh kolom dan nilai."
+        },
+        {
+          "question": "Apakah faktur saya diunggah ke server?",
+          "answer": "Tidak. Deteksi dan ekspor berjalan 100 persen lokal di browser."
+        }
+      ],
+      "conclusion": [
+        "Pratinjau sebelum ekspor menghemat berjam-jam pembersihan manual sambil menjaga kerahasiaan angka. Buka [Ekstrak Tabel dari PDF](/extract-tables-from-pdf).",
+        "Begitu berkas CSV atau Excel terbuka di aplikasi spreadsheet, periksa jumlah kolom, pemisah desimal, angka nol di awal kode produk, serta baris total dibandingkan tabel PDF asli. Pada laporan keuangan, cermati angka negatif dalam tanda kurung dan judul kolom yang terpotong antarhalaman agar rumus penjumlahan tidak meleset. Simpan pula berkas CSV memakai penyandian UTF-8 supaya karakter khusus tetap terbaca rapi di sistem lain.",
+        "Simpan pula berkas PDF sumber di folder yang sama dengan hasil ekspor supaya siapa pun mudah melacak asal angka dan riwayat pembaruan."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "th",
+      "slug": "dueng-tarang-jak-pdf-csv-xlsx-json",
+      "title": "ดึงตารางจาก PDF: ดูตัวอย่างและส่งออก CSV, XLSX, JSON หรือ Markdown",
+      "shortTitle": "ดึงตารางจาก PDF",
+      "category": "คู่มือ AI และ OCR",
+      "tags": [
+        "ดึงตาราง PDF",
+        "PDF เป็น JSON",
+        "PDF เป็น CSV",
+        "สกัดข้อมูล"
+      ],
+      "seoTitle": "ดึงตารางจาก PDF ฟรี — XLSX, CSV, JSON และ MD",
+      "seoDescription": "ตรวจจับตารางคอลัมน์ใน PDF อัตโนมัติ ดูตัวอย่างทุกแถวบนเบราว์เซอร์ และส่งออกไฟล์ Excel (.xlsx), CSV, JSON หรือ Markdown แบบส่วนตัวในเครื่อง",
+      "keywords": [
+        "ดึงตารางจาก pdf ฟรี",
+        "ตัวดึงตาราง pdf",
+        "แปลงตาราง pdf เป็น json csv",
+        "คัดลอกตาราง pdf ไม่เพี้ยน"
+      ],
+      "featuredImageAlt": "การตรวจตารางที่ตรวจพบใน PDF และส่งออกเป็น XLSX, CSV, JSON หรือ Markdown",
+      "visualGuideAlt": "คู่มือหลายรูปแบบสำหรับดึงตารางจาก PDF พร้อมดูตัวอย่างในเครื่อง",
+      "visualGuideCaption": "ตรวจดูแถวที่ตรวจพบในหน่วยความจำเบราว์เซอร์ก่อนส่งออกเป็น XLSX, CSV, JSON หรือ Markdown",
+      "excerpt": "ต้องการข้อมูลตาราง PDF เป็น JSON, Markdown, CSV หรือ XLSX ใช่ไหม ดูตัวอย่างและส่งออกได้ในเครื่อง",
+      "intro": [
+        "การคัดลอกตารางจาก PDF ไปวางใน Excel มักทำให้คอลัมน์รวมกันยุ่งเหยิงและเกิดความคลาดเคลื่อนของตัวเลข",
+        "[ดึงตารางจาก PDF](/extract-tables-from-pdf) ตรวจหาแถวและคอลัมน์จากพิกัดในเบราว์เซอร์พร้อมหน้าต่างดูตัวอย่างโดยไม่อัปโหลดไฟล์"
+      ],
+      "sections": [
+        {
+          "heading": "ความต่างระหว่างดึงตารางจาก PDF กับ PDF เป็น Excel",
+          "paragraphs": [
+            "ทั้งสองทำงานในเครื่อง 100% แต่เหมาะกับเป้าหมายต่างกัน:"
+          ],
+          "bullets": [
+            "ดึงตารางจาก PDF: เหมาะสำหรับตรวจตารางและเลือกส่งออก JSON, Markdown, CSV หรือ XLSX",
+            "PDF เป็น Excel: เหมาะเมื่อต้องการไฟล์คำนวณสูตรทันที (ดู [PDF เป็น Excel](/pdf-to-excel))",
+            "วิเคราะห์พิกัด x/y จัดแนวคอลัมน์แม่นยำ",
+            "ความเป็นส่วนตัวในเครื่อง ข้อมูลใบแจ้งหนี้ไม่ออกจากอุปกรณ์"
+          ],
+          "subsections": [
+            {
+              "heading": "เมื่อใดควรเลือก JSON, CSV หรือ Markdown",
+              "paragraphs": [
+                "วิเคราะห์ข้อมูลใช้ CSV งาน API ใช้ JSON งานเอกสารใช้ Markdown และงานสูตรคำนวณใช้ XLSX"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการตรวจจับและส่งออกตาราง PDF",
+          "paragraphs": [
+            "ดึงข้อมูลสะอาดจากใบแจ้งหนี้และรายงานใน 4 ขั้นตอน:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด [ดึงตารางจาก PDF](/extract-tables-from-pdf) และโหลดไฟล์ในเครื่อง",
+            "ขั้นที่ 2: รอการวิเคราะห์พิกัดแถวและเส้นแบ่งคอลัมน์",
+            "ขั้นที่ 3: ตรวจหัวตาราง ช่องว่าง และจุดทศนิยมในตัวอย่าง",
+            "ขั้นที่ 4: เลือก XLSX, CSV, JSON หรือ Markdown แล้วดาวน์โหลด"
+          ]
+        },
+        {
+          "heading": "ตารางหลายหน้าและไฟล์สแกน",
+          "paragraphs": [
+            "สเตทเมนต์หลายหน้ามักซ้ำหัวตาราง ควรเช็กไม่ให้บวกยอดซ้ำ หากเป็นสแกนให้ใช้ [OCR PDF](/ocr-pdf) หรือตรวจด้วย [วิเคราะห์เอกสาร PDF](/pdf-document-analysis) และดึงหน้าที่มีตารางก่อนด้วย [แยกหน้า PDF](/extract-pdf-pages)"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "รองรับการส่งออกรูปแบบใดบ้าง?",
+          "answer": "ดูตัวอย่างและส่งออกได้ทั้ง Excel (.xlsx), CSV, JSON และ Markdown"
+        },
+        {
+          "question": "ดูตัวอย่างแถวก่อนดาวน์โหลดได้ไหม?",
+          "answer": "ได้ ระบบแสดงตารางโต้ตอบให้ตรวจก่อนบันทึก"
+        },
+        {
+          "question": "ใบแจ้งหนี้ถูกอัปโหลดไปเซิร์ฟเวอร์ไหม?",
+          "answer": "ไม่ ทุกขั้นตอนทำงานในเบราว์เซอร์ของคุณเท่านั้น"
+        }
+      ],
+      "conclusion": [
+        "การตรวจตัวอย่างก่อนส่งออกช่วยประหยัดเวลาจัดตารางและปกป้องข้อมูลตัวเลข เปิด [ดึงตารางจาก PDF](/extract-tables-from-pdf) ได้ทันที",
+        "เมื่อนำไฟล์ CSV หรือ Excel เข้าสู่โปรแกรมตารางคำนวณหรือฐานข้อมูล ควรตรวจสอบจำนวนคอลัมน์ ตัวคั่นทศนิยม เลขศูนย์นำหน้าในรหัสไปรษณีย์ และแถวผลรวมให้ตรงกับตารางในไฟล์ PDF ต้นฉบับทันที โดยเฉพาะงบการเงินที่มีตัวเลขติดลบในวงเล็บหรือหัวตารางข้ามหน้า เพื่อป้องกันความคลาดเคลื่อนในสูตรคำนวณ และควรบันทึก CSV แบบ UTF-8 เพื่อให้ตัวอักษรภาษาไทยแสดงผลถูกต้องเสมอ"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "vi",
+      "slug": "trich-xuat-bang-pdf-csv-xlsx-json",
+      "title": "Trích xuất bảng từ PDF: Xem trước & xuất CSV, XLSX, JSON, Markdown",
+      "shortTitle": "Trích xuất bảng PDF",
+      "category": "Hướng dẫn AI & OCR",
+      "tags": [
+        "Trích xuất bảng PDF",
+        "PDF sang JSON",
+        "PDF sang CSV",
+        "Dữ liệu bảng"
+      ],
+      "seoTitle": "Trích xuất bảng PDF miễn phí — XLSX, CSV, JSON",
+      "seoDescription": "Tự động phát hiện bảng cột trong PDF, xem trước từng hàng ngay trên trình duyệt và xuất sạch Excel (.xlsx), CSV, JSON hoặc Markdown cục bộ.",
+      "keywords": [
+        "trích xuất bảng pdf miễn phí",
+        "công cụ tách bảng pdf",
+        "bảng pdf sang json csv markdown",
+        "copy bảng pdf không vỡ cột"
+      ],
+      "featuredImageAlt": "Kiểm tra trực quan bảng PDF đã phát hiện và xuất ra XLSX, CSV, JSON hoặc Markdown",
+      "visualGuideAlt": "Hướng dẫn đa định dạng trích xuất bảng PDF kèm xem trước cục bộ",
+      "visualGuideCaption": "Kiểm tra hàng cột ngay trong RAM trình duyệt trước khi xuất ra XLSX, CSV, JSON hay Markdown.",
+      "excerpt": "Cần bảng PDF dạng JSON cho app, Markdown cho tài liệu, CSV hay XLSX? Xem trước và xuất ngay trên trình duyệt.",
+      "intro": [
+        "Sao chép bảng trực tiếp từ PDF sang Excel rất dễ làm lệch cột và sai lệch số liệu.",
+        "[Trích xuất bảng từ PDF](/extract-tables-from-pdf) nhận diện theo tọa độ ngay trong trình duyệt, cho xem trước và xuất đa định dạng không tải lên."
+      ],
+      "sections": [
+        {
+          "heading": "So sánh Trích xuất bảng PDF và PDF sang Excel",
+          "paragraphs": [
+            "Cả hai chạy cục bộ 100% nhưng khác mục đích cuối:"
+          ],
+          "bullets": [
+            "Trích xuất bảng từ PDF: xem trước lưới và chọn JSON, Markdown, CSV hoặc XLSX.",
+            "PDF sang Excel: phù hợp khi cần ngay sổ tính cho công thức ([PDF sang Excel](/pdf-to-excel)).",
+            "Căn cột bằng tọa độ x/y chính xác.",
+            "Bảo mật cục bộ: hóa đơn, bảng lương không rời khỏi máy."
+          ],
+          "subsections": [
+            {
+              "heading": "Chọn JSON, CSV hay Markdown?",
+              "paragraphs": [
+                "Dùng CSV cho Google Sheets/Python, JSON cho API, Markdown cho Notion/GitHub và XLSX cho công thức."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước phát hiện và xuất bảng PDF",
+          "paragraphs": [
+            "Lấy dữ liệu sạch trong 4 bước:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Trích xuất bảng từ PDF](/extract-tables-from-pdf) và nạp PDF.",
+            "Bước 2: Chờ phân tích tọa độ dòng và cột.",
+            "Bước 3: Xem trước tiêu đề, ô trống và dấu thập phân.",
+            "Bước 4: Chọn XLSX, CSV, JSON hay Markdown để tải."
+          ]
+        },
+        {
+          "heading": "Bảng nhiều trang và bản quét",
+          "paragraphs": [
+            "Cẩn thận tiêu đề lặp ở sao kê nhiều trang để tránh cộng trùng. Bản quét cần chạy [OCR PDF](/ocr-pdf) hoặc kiểm tra bằng [Phân tích PDF](/pdf-document-analysis), và tách trang bảng bằng [Trích xuất trang PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Hỗ trợ những định dạng xuất nào?",
+          "answer": "Xuất sạch sang Excel (.xlsx), CSV, JSON và Markdown."
+        },
+        {
+          "question": "Có xem trước hàng trước khi tải không?",
+          "answer": "Có, bảng tương tác hiển thị đầy đủ để kiểm tra."
+        },
+        {
+          "question": "Hóa đơn có bị gửi lên máy chủ không?",
+          "answer": "Không, toàn bộ chạy cục bộ trong trình duyệt."
+        }
+      ],
+      "conclusion": [
+        "Xem trước trước khi xuất giúp tiết kiệm hàng giờ chỉnh tay và bảo vệ số liệu mật. Mở [Trích xuất bảng từ PDF](/extract-tables-from-pdf) ngay.",
+        "Ngay sau khi mở tệp CSV hoặc XLSX trong Excel, Google Trang tính hay cơ sở dữ liệu, hãy rà soát lại số cột, dấu thập phân, số 0 đứng đầu mã sản phẩm và dòng tổng cộng so với bảng PDF gốc. Với báo cáo tài chính, cần chú ý đặc biệt đến số âm đặt trong ngoặc đơn và tiêu đề bảng bị tách qua nhiều trang để tránh sai lệch âm thầm trong công thức. Lưu CSV theo chuẩn mã hóa UTF-8 giúp tiếng Việt luôn hiển thị chính xác."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "sv",
+      "slug": "extrahera-tabeller-fran-pdf-csv-xlsx-json",
+      "title": "Extrahera tabeller från PDF: Förhandsgranska & exportera CSV, XLSX, JSON",
+      "shortTitle": "Extrahera tabeller PDF",
+      "category": "AI- och OCR-guider",
+      "tags": [
+        "Extrahera tabeller PDF",
+        "PDF till JSON",
+        "PDF till CSV",
+        "Dataexport"
+      ],
+      "seoTitle": "Extrahera tabeller ur PDF gratis — XLSX, CSV, JSON",
+      "seoDescription": "Identifiera kolumnbaserade PDF-tabeller, förhandsgranska varje rad i webbläsaren och exportera rena Excel- (.xlsx), CSV-, JSON- eller Markdown-filer lokalt.",
+      "keywords": [
+        "extrahera tabeller från pdf gratis",
+        "pdf tabellextraktor",
+        "pdf tabell till json csv markdown",
+        "kopiera tabell från pdf"
+      ],
+      "featuredImageAlt": "Visuell kontroll av identifierade PDF-tabeller och export till XLSX, CSV, JSON eller Markdown",
+      "visualGuideAlt": "Flerformatsguide för att extrahera PDF-tabeller med lokal förhandsgranskning",
+      "visualGuideCaption": "Kontrollera rader lokalt i webbläsarens minne innan du exporterar till XLSX, CSV, JSON eller Markdown.",
+      "excerpt": "Behöver du PDF-tabeller som JSON, Markdown, CSV eller XLSX? Förhandsgranska raderna och exportera lokalt i webbläsaren.",
+      "intro": [
+        "Att kopiera och klistra in tabeller från PDF till kalkylblad kastar nästan alltid om kolumner och skapar dolda sifferfel.",
+        "Med [Extrahera tabeller från PDF](/extract-tables-from-pdf) identifieras rader och kolumner med koordinater i webbläsaren, komplett med förhandsgranskning och export utan uppladdning."
+      ],
+      "sections": [
+        {
+          "heading": "Extrahera tabeller från PDF jämfört med PDF till Excel",
+          "paragraphs": [
+            "Båda körs 100 % lokalt men passar lite olika arbetsflöden:"
+          ],
+          "bullets": [
+            "Extrahera tabeller från PDF: bäst för att inspektera rutnätet och välja JSON, Markdown, CSV eller XLSX.",
+            "PDF till Excel: perfekt när målet direkt är en arbetsbok för formler (se [PDF till Excel](/pdf-to-excel)).",
+            "Koordinatbaserad analys: riktar in kolumner efter exakta x/y-positioner.",
+            "Lokal integritet: fakturor, löner och prislistor lämnar aldrig din enhet."
+          ],
+          "subsections": [
+            {
+              "heading": "När ska du välja JSON, CSV eller Markdown?",
+              "paragraphs": [
+                "Välj CSV för Google Kalkylark eller Python, JSON för API:er och appar, Markdown för README och Notion samt XLSX för formler och pivottabeller."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: Upptäck, granska och exportera PDF-tabeller",
+          "paragraphs": [
+            "Hämta ren strukturerad data ur fakturor och rapporter i fyra steg:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Extrahera tabeller från PDF](/extract-tables-from-pdf) och ladda PDF:en lokalt.",
+            "Steg 2: Vänta medan analysen skiljer rader och kolumngränser åt.",
+            "Steg 3: Kontrollera rubriker, tomma celler och decimaler i förhandsgranskningen.",
+            "Steg 4: Välj XLSX, CSV, JSON eller Markdown och hämta direkt."
+          ]
+        },
+        {
+          "heading": "Flersidiga tabeller, decimaltecken och kontroll",
+          "paragraphs": [
+            "Kontoutdrag delar ofta upp en tabell över flera sidor med upprepade rubriker. Kontrollera första och sista raden mot dubbelräknade delsummor och se upp för kommatecken (1.250,50) kontra punkt (1,250.50). Skannade tabeller bör köras genom [OCR PDF](/ocr-pdf) först eller kontrolleras i [PDF-dokumentanalys](/pdf-document-analysis); ta ut rätt sidor ur tjocka rapporter via [Extrahera PDF-sidor](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Vilka exportformat stöds?",
+          "answer": "Förhandsgranska och hämta som Excel (.xlsx), CSV, JSON eller Markdown."
+        },
+        {
+          "question": "Kan jag granska raderna före nedladdning?",
+          "answer": "Ja. Den interaktiva förhandsgranskningen visar alla upptäckta kolumner och värden."
+        },
+        {
+          "question": "Laddas mina fakturor upp till en server?",
+          "answer": "Nej. Detektion och export körs 100 procent lokalt i webbläsaren."
+        }
+      ],
+      "conclusion": [
+        "Förhandsgranskning före export sparar timmar av manuell städning med full sekretess. Öppna [Extrahera tabeller från PDF](/extract-tables-from-pdf) nu.",
+        "Kontrollera alltid antal kolumner, decimaltecken, inledande nollor i postnummer och summor direkt mot original-PDF:en när du öppnar en exporterad CSV- eller Excel-fil. I ekonomirapporter är det extra viktigt att granska negativa belopp inom parentes samt sidbrytningar mitt i rubrikrader, så att dolda fel inte följer med in i formler och diagram. Spara gärna CSV i UTF-8-format så att å, ä och ö bevaras korrekt vid delning.",
+        "Förvara alltid original-PDF:en i samma mapp som den exporterade kalkylfilen så att hela teamet enkelt kan spåra och verifiera varje siffra vid framtida granskningar."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "ca",
+      "slug": "extreure-taules-pdf-csv-xlsx-json",
+      "title": "Extreure taules de PDF: Previsualitza i exporta CSV, XLSX, JSON o MD",
+      "shortTitle": "Extreure taules PDF",
+      "category": "Guies d’IA i OCR",
+      "tags": [
+        "Extreure taules PDF",
+        "PDF a JSON",
+        "PDF a CSV",
+        "Dades estructurades"
+      ],
+      "seoTitle": "Extreure taules de PDF gratis — XLSX, CSV, JSON i MD",
+      "seoDescription": "Detecta taules en columnes dins un PDF, previsualitza cada fila al navegador i exporta localment fitxers nets Excel (.xlsx), CSV, JSON o Markdown.",
+      "keywords": [
+        "extreure taules de pdf gratis",
+        "extractor taules pdf",
+        "taula pdf a json csv markdown",
+        "copiar taula pdf sense errors"
+      ],
+      "featuredImageAlt": "Inspecció visual de taules detectades en PDF i exportació a XLSX, CSV, JSON o Markdown",
+      "visualGuideAlt": "Guia multiformat per extreure taules PDF amb previsualització interactiva local",
+      "visualGuideCaption": "Revisa les files detectades en memòria local abans d’exportar a XLSX, CSV, JSON o Markdown.",
+      "excerpt": "Necessites taules PDF en JSON, Markdown, CSV o XLSX? Previsualitza les files i exporta localment des del navegador.",
+      "intro": [
+        "Copiar i enganxar taules d’un PDF a un full de càlcul gairebé sempre barreja columnes en una sola línia i provoca errors silenciosos.",
+        "Amb [Extreure taules de PDF](/extract-tables-from-pdf) el navegador detecta files i columnes per coordenades, mostra una vista prèvia i exporta XLSX, CSV, JSON o Markdown sense pujar fitxers."
+      ],
+      "sections": [
+        {
+          "heading": "Extreure taules de PDF enfront de PDF a Excel",
+          "paragraphs": [
+            "Totes dues eines funcionen 100 % en local, però resolen fluxos diferents:"
+          ],
+          "bullets": [
+            "Extreure taules de PDF: perfecte per inspeccionar graelles i triar JSON, Markdown, CSV o XLSX.",
+            "PDF a Excel: ideal quan busques directament un llibre per a fórmules (veu [PDF a Excel](/pdf-to-excel)).",
+            "Detecció espacial: alinea columnes segons coordenades x/y exactes.",
+            "Privadesa local: factures, nòmines i tarifes no surten mai del dispositiu."
+          ],
+          "subsections": [
+            {
+              "heading": "Quan triar JSON, CSV o Markdown",
+              "paragraphs": [
+                "CSV per a Google Sheets o Python, JSON per a API i aplicacions web, Markdown per a README i Notion, i XLSX per a fórmules i taules dinàmiques."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos per detectar, revisar i exportar taules PDF",
+          "paragraphs": [
+            "Converteix factures i informes en dades netes en quatre passos:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Extreure taules de PDF](/extract-tables-from-pdf) i carrega el PDF localment.",
+            "Pas 2: Espera que l’anàlisi espacial separi files i límits de columna.",
+            "Pas 3: Comprova capçaleres, cel·les buides i decimals a la vista prèvia.",
+            "Pas 4: Tria XLSX, CSV, JSON o Markdown i descarrega al moment."
+          ]
+        },
+        {
+          "heading": "Taules multipàgina, decimals i comprovació",
+          "paragraphs": [
+            "Els extractes bancaris reparteixen sovint una taula en diverses pàgines repetint capçaleres. Revisa primera i darrera fila per evitar duplicar subtotals i fixa’t en coma decimal (1.250,50) enfront de punt (1,250.50). Si la taula prové d’un escaneig passa primer per [OCR PDF](/ocr-pdf) o [Anàlisi de documents PDF](/pdf-document-analysis), i aïlla pàgines amb taules via [Extreure pàgines PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quins formats d’exportació s’admeten?",
+          "answer": "Vista prèvia i descàrrega en Excel (.xlsx), CSV, JSON o Markdown."
+        },
+        {
+          "question": "Puc revisar les files abans de descarregar?",
+          "answer": "Sí. La vista prèvia interactiva ensenya columnes i valors detectats."
+        },
+        {
+          "question": "Les factures s’envien a cap servidor?",
+          "answer": "No. Detecció i exportació es fan 100 % en local al navegador."
+        }
+      ],
+      "conclusion": [
+        "Previsualitzar abans d’exportar estalvia hores de neteja manual protegint dades sensibles. Obre [Extreure taules de PDF](/extract-tables-from-pdf).",
+        "Després d'importar el fitxer CSV o XLSX al full de càlcul, revisa columnes, decimals, zeros inicials i totals respecte al PDF original.",
+        "Desa sempre el PDF original a la mateixa carpeta que el fitxer CSV o XLSX per facilitar la comprovació posterior de cada xifra i total."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "bg",
+      "slug": "izvlichane-tablici-ot-pdf-csv-xlsx-json",
+      "title": "Извличане на таблици от PDF: преглед и експорт в CSV, XLSX, JSON или MD",
+      "shortTitle": "Таблици от PDF",
+      "category": "Ръководства за ИИ и OCR",
+      "tags": [
+        "Таблици от PDF",
+        "PDF към JSON",
+        "PDF към CSV",
+        "Данни"
+      ],
+      "seoTitle": "Извличане на таблици от PDF безплатно — XLSX, CSV, JSON",
+      "seoDescription": "Откривайте колонни PDF таблици, преглеждайте всеки ред в браузъра и локално експортирайте чисти Excel (.xlsx), CSV, JSON или Markdown файлове.",
+      "keywords": [
+        "извличане на таблици от pdf безплатно",
+        "екстрактор таблици pdf",
+        "таблица pdf към json csv",
+        "копирай таблица от pdf"
+      ],
+      "featuredImageAlt": "Визуална проверка на открити PDF таблици и експорт в XLSX, CSV, JSON или Markdown",
+      "visualGuideAlt": "Многоформатно ръководство за извличане на PDF таблици с локален преглед",
+      "visualGuideCaption": "Проверете откритите редове в паметта на браузъра преди експорт в XLSX, CSV, JSON или Markdown.",
+      "excerpt": "Трябва ви PDF таблица като JSON, Markdown, CSV или XLSX? Прегледайте редовете и експортирайте локално.",
+      "intro": [
+        "Копирането на таблица от PDF в Excel почти винаги разбърква колоните и внася незабележими числови грешки.",
+        "С [Извличане на таблици от PDF](/extract-tables-from-pdf) редовете и колоните се разпознават по координати в браузъра с интерактивен преглед и без качване."
+      ],
+      "sections": [
+        {
+          "heading": "Извличане на таблици от PDF срещу PDF към Excel",
+          "paragraphs": [
+            "Двата инструмента работят 100 % локално, но обслужват различни задачи:"
+          ],
+          "bullets": [
+            "Извличане на таблици от PDF: удобно за визуален преглед и JSON, Markdown, CSV или XLSX.",
+            "PDF към Excel: по-подходящо, когато искате директно работна книга за формули (виж [PDF към Excel](/pdf-to-excel)).",
+            "Координатен анализ: подравнява колоните по точни x/y позиции.",
+            "Локална поверителност: фактури и заплати не напускат устройството."
+          ],
+          "subsections": [
+            {
+              "heading": "Кога да изберете JSON, CSV или Markdown",
+              "paragraphs": [
+                "CSV е подходящ за Google Таблици и Python, JSON — за API и приложения, Markdown — за README и Notion, а XLSX — за формули."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпки за откриване, преглед и експорт на таблици",
+          "paragraphs": [
+            "Получете подредени данни от фактури и отчети в четири стъпки:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Извличане на таблици от PDF](/extract-tables-from-pdf) и заредете файла локално.",
+            "Стъпка 2: Изчакайте пространствения анализ на редовете и колоните.",
+            "Стъпка 3: Проверете заглавията, празните клетки и десетичните знаци в прегледа.",
+            "Стъпка 4: Изберете XLSX, CSV, JSON или Markdown и изтеглете веднага."
+          ]
+        },
+        {
+          "heading": "Многостранични таблици, разделители и контрол",
+          "paragraphs": [
+            "Банковите извлечения често делят една таблица на няколко страници с повтаряща се шапка. Проверете първия и последния ред против двойни междинни суми и внимавайте за десетичната запетая (1.250,50) спрямо точка (1,250.50). За сканове минете първо през [OCR PDF](/ocr-pdf) или [Анализ на PDF документи](/pdf-document-analysis), а нужните страници отделете чрез [Извличане на PDF страници](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Кои формати за експорт се поддържат?",
+          "answer": "Преглед и изтегляне в Excel (.xlsx), CSV, JSON и Markdown."
+        },
+        {
+          "question": "Мога ли да проверя редовете преди сваляне?",
+          "answer": "Да. Интерактивният преглед показва всички открити колони и стойности."
+        },
+        {
+          "question": "Качват ли се фактурите ми на сървър?",
+          "answer": "Не. Разпознаването и експортът работят 100 % локално в браузъра."
+        }
+      ],
+      "conclusion": [
+        "Прегледът преди експорт спестява часове ръчно чистене и пази числата ви поверителни. Отворете [Извличане на таблици от PDF](/extract-tables-from-pdf).",
+        "Веднага след като отворите експортирания CSV или Excel файл, проверете броя колони, десетичния разделител, водещите нули в кодовете и контролните суми спрямо оригиналния PDF. При финансови отчети обърнете внимание на отрицателните стойности в скоби и заглавията, прекъснати между страници, за да избегнете скрити грешки във формулите. Съхранявайте CSV в кодиране UTF-8, за да останат кирилските букви напълно четими.",
+        "Пазете оригиналния PDF файл в същата папка като експортираната таблица или JSON файл, за да може всеки колега бързо да проследи източника на числата и контролните суми."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "el",
+      "slug": "exagogi-pinakon-apo-pdf-csv-xlsx-json",
+      "title": "Εξαγωγή πινάκων από PDF: Προεπισκόπηση & εξαγωγή CSV, XLSX, JSON",
+      "shortTitle": "Πίνακες από PDF",
+      "category": "Οδηγοί AI και OCR",
+      "tags": [
+        "Πίνακες από PDF",
+        "PDF σε JSON",
+        "PDF σε CSV",
+        "Εξαγωγή δεδομένων"
+      ],
+      "seoTitle": "Εξαγωγή πινάκων PDF δωρεάν — XLSX, CSV, JSON",
+      "seoDescription": "Εντοπίστε αυτόματα πίνακες PDF, δείτε κάθε γραμμή στον browser και εξάγετε τοπικά καθαρά αρχεία Excel (.xlsx), CSV, JSON ή Markdown.",
+      "keywords": [
+        "εξαγωγή πινάκων από pdf δωρεάν",
+        "εργαλείο εξαγωγής πίνακα pdf",
+        "πίνακας pdf σε json csv",
+        "αντιγραφή πίνακα pdf"
+      ],
+      "featuredImageAlt": "Οπτικός έλεγχος εντοπισμένων πινάκων PDF και εξαγωγή σε XLSX, CSV, JSON ή Markdown",
+      "visualGuideAlt": "Οδηγός πολλαπλών μορφών εξαγωγής πινάκων PDF με τοπική προεπισκόπηση",
+      "visualGuideCaption": "Ελέγξτε τις γραμμές στη μνήμη του browser πριν εξάγετε σε XLSX, CSV, JSON ή Markdown.",
+      "excerpt": "Χρειάζεστε πίνακες PDF σε JSON, Markdown, CSV ή XLSX; Δείτε προεπισκόπηση και εξάγετε τοπικά στον browser.",
+      "intro": [
+        "Η αντιγραφή-επικόλληση πίνακα από PDF σε Excel συχνά μπλέκει τις στήλες και δημιουργεί σιωπηλά αριθμητικά λάθη.",
+        "Με την [Εξαγωγή πινάκων από PDF](/extract-tables-from-pdf) γραμμές και στήλες ανιχνεύονται με συντεταγμένες στον browser με προεπισκόπηση χωρίς μεταφόρτωση."
+      ],
+      "sections": [
+        {
+          "heading": "Εξαγωγή πινάκων PDF έναντι PDF σε Excel",
+          "paragraphs": [
+            "Και τα δύο εργαλεία εκτελούνται 100 % τοπικά αλλά εξυπηρετούν διαφορετικούς σκοπούς:"
+          ],
+          "bullets": [
+            "Εξαγωγή πινάκων από PDF: ιδανική για οπτικό έλεγχο πλέγματος και JSON, Markdown, CSV ή XLSX.",
+            "PDF σε Excel: καλύτερη όταν θέλετε απευθείας βιβλίο για τύπους (δείτε [PDF σε Excel](/pdf-to-excel)).",
+            "Χωρική ανάλυση: ευθυγραμμίζει στήλες από ακριβείς θέσεις x/y.",
+            "Τοπικό απόρρητο: τιμολόγια και μισθοδοσίες δεν φεύγουν από τη συσκευή."
+          ],
+          "subsections": [
+            {
+              "heading": "Πότε να επιλέξετε JSON, CSV ή Markdown",
+              "paragraphs": [
+                "CSV για Google Sheets/Python, JSON για API και εφαρμογές, Markdown για README και Notion, και XLSX για τύπους και συγκεντρωτικούς πίνακες."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήματα εντοπισμού, ελέγχου και εξαγωγής πινάκων",
+          "paragraphs": [
+            "Πάρτε καθαρά δεδομένα από τιμολόγια και αναφορές σε τέσσερα βήματα:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε την [Εξαγωγή πινάκων από PDF](/extract-tables-from-pdf) και φορτώστε το PDF τοπικά.",
+            "Βήμα 2: Περιμένετε τη χωρική ανάλυση γραμμών και στηλών.",
+            "Βήμα 3: Ελέγξτε επικεφαλίδες, κενά κελιά και δεκαδικά στην προεπισκόπηση.",
+            "Βήμα 4: Επιλέξτε XLSX, CSV, JSON ή Markdown και κατεβάστε αμέσως."
+          ]
+        },
+        {
+          "heading": "Πολυσέλιδοι πίνακες, δεκαδικά και έλεγχος",
+          "paragraphs": [
+            "Οι κινήσεις τραπεζών χωρίζουν συχνά έναν πίνακα σε πολλές σελίδες επαναλαμβάνοντας κεφαλίδες. Ελέγξτε πρώτη και τελευταία γραμμή για διπλά υποσύνολα και προσέξτε κόμμα (1.250,50) έναντι τελείας (1,250.50). Σε σαρωμένους πίνακες περάστε πρώτα από [OCR PDF](/ocr-pdf) ή [Ανάλυση εγγράφου PDF](/pdf-document-analysis) και ξεχωρίστε σελίδες με [Εξαγωγή σελίδων PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ποιες μορφές εξαγωγής υποστηρίζονται;",
+          "answer": "Προεπισκόπηση και λήψη σε Excel (.xlsx), CSV, JSON και Markdown."
+        },
+        {
+          "question": "Μπορώ να ελέγξω τις γραμμές πριν τη λήψη;",
+          "answer": "Ναι. Η διαδραστική προεπισκόπηση δείχνει όλες τις στήλες και τιμές."
+        },
+        {
+          "question": "Ανεβαίνουν τα τιμολόγια σε διακομιστή;",
+          "answer": "Όχι. Ανίχνευση και εξαγωγή εκτελούνται 100 % τοπικά στον browser."
+        }
+      ],
+      "conclusion": [
+        "Η προεπισκόπηση πριν την εξαγωγή γλιτώνει ώρες χειροκίνητης διόρθωσης και προστατεύει τα νούμερά σας. Ανοίξτε την [Εξαγωγή πινάκων από PDF](/extract-tables-from-pdf).",
+        "Μόλις ανοίξετε το εξαγόμενο αρχείο CSV ή Excel σε υπολογιστικό φύλλο, ελέγξτε τον αριθμό στηλών, το δεκαδικό διαχωριστικό, τα αρχικά μηδενικά στους κωδικούς και τα σύνολα σε σχέση με το αρχικό PDF. Σε οικονομικούς πίνακες προσέξτε ιδιαίτερα τους αρνητικούς αριθμούς σε παρενθέσεις και τις κεφαλίδες που κόβονται ανάμεσα σε σελίδες, ώστε να αποφύγετε σιωπηλά λάθη στους τύπους. Η αποθήκευση CSV σε UTF-8 διατηρεί σωστά τους ελληνικούς χαρακτήρες.",
+        "Κρατήστε το αρχικό PDF στον ίδιο φάκελο με το εξαγόμενο αρχείο πίνακα ή JSON ώστε κάθε συνεργάτης να μπορεί να επιβεβαιώσει εύκολα την προέλευση των αριθμών."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "uk",
+      "slug": "vytyag-tablyc-z-pdf-csv-xlsx-json",
+      "title": "Витягти таблиці з PDF: перегляд і експорт CSV, XLSX, JSON або MD",
+      "shortTitle": "Таблиці з PDF",
+      "category": "Посібники з ШІ та OCR",
+      "tags": [
+        "Таблиці з PDF",
+        "PDF у JSON",
+        "PDF у CSV",
+        "Дані"
+      ],
+      "seoTitle": "Витягти таблиці з PDF безкоштовно — XLSX, CSV, JSON",
+      "seoDescription": "Знаходьте колонкові таблиці PDF, переглядайте кожен рядок у браузері та локально експортуйте чисті файли Excel (.xlsx), CSV, JSON або Markdown.",
+      "keywords": [
+        "витягти таблиці з pdf безкоштовно",
+        "екстрактор таблиць pdf",
+        "таблиця pdf у json csv",
+        "скопіювати таблицю з pdf"
+      ],
+      "featuredImageAlt": "Візуальна перевірка знайдених таблиць PDF та експорт у XLSX, CSV, JSON або Markdown",
+      "visualGuideAlt": "Мультиформатний посібник вилучення таблиць із PDF із локальним переглядом",
+      "visualGuideCaption": "Перевірте знайдені рядки в пам’яті браузера перед експортом у XLSX, CSV, JSON або Markdown.",
+      "excerpt": "Потрібна таблиця з PDF як JSON, Markdown, CSV чи XLSX? Перегляньте рядки та експортуйте локально.",
+      "intro": [
+        "Копіювання таблиці з PDF в Excel майже завжди збиває стовпці в один рядок і призводить до непомітних числових помилок.",
+        "У [Витягти таблиці з PDF](/extract-tables-from-pdf) рядки й стовпці розпізнаються за координатами в браузері з переглядом і експортом без вивантаження."
+      ],
+      "sections": [
+        {
+          "heading": "Витягти таблиці з PDF проти PDF в Excel",
+          "paragraphs": [
+            "Обидва інструменти працюють 100 % локально, але вирішують трохи різні завдання:"
+          ],
+          "bullets": [
+            "Витягти таблиці з PDF: зручно для перевірки сітки та JSON, Markdown, CSV чи XLSX.",
+            "PDF в Excel: краще, коли одразу потрібна книга для формул (див. [PDF в Excel](/pdf-to-excel)).",
+            "Координатний аналіз: вирівнює стовпці за точними x/y позиціями.",
+            "Локальна приватність: рахунки й зарплати не залишають пристрій."
+          ],
+          "subsections": [
+            {
+              "heading": "Коли обрати JSON, CSV або Markdown",
+              "paragraphs": [
+                "CSV — для Google Таблиць і Python, JSON — для API і застосунків, Markdown — для README і Notion, XLSX — для формул."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Кроки пошуку, перевірки та експорту таблиць",
+          "paragraphs": [
+            "Отримайте чисті дані з рахунків і звітів у чотири кроки:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Витягти таблиці з PDF](/extract-tables-from-pdf) і завантажте файл локально.",
+            "Крок 2: Дочекайтеся просторового аналізу рядків і стовпців.",
+            "Крок 3: Перевірте заголовки, порожні клітинки й десяткові знаки в перегляді.",
+            "Крок 4: Оберіть XLSX, CSV, JSON чи Markdown і скачайте миттєво."
+          ]
+        },
+        {
+          "heading": "Багатосторінкові таблиці, роздільники й контроль",
+          "paragraphs": [
+            "Банківські виписки часто ділять таблицю на кілька аркушів із повтором шапки. Перевірте перший і останній рядки проти подвійних підсумків і зважайте на кому (1.250,50) проти крапки (1,250.50). Для сканів спершу пропустіть файл через [OCR PDF](/ocr-pdf) чи [Аналіз документів PDF](/pdf-document-analysis), а потрібні сторінки виділіть у [Витягти сторінки PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Які формати експорту підтримуються?",
+          "answer": "Перегляд і збереження в Excel (.xlsx), CSV, JSON і Markdown."
+        },
+        {
+          "question": "Чи можна перевірити рядки перед завантаженням?",
+          "answer": "Так. Інтерактивний перегляд показує всі стовпці та значення."
+        },
+        {
+          "question": "Чи надсилаються рахунки на сервер?",
+          "answer": "Ні. Виявлення та експорт відбуваються 100 % локально в браузері."
+        }
+      ],
+      "conclusion": [
+        "Перегляд перед експортом береже години ручної правки та приватність цифр. Відкрийте [Витягти таблиці з PDF](/extract-tables-from-pdf).",
+        "Одразу після імпорту CSV або XLSX у табличний редактор чи базу даних перевірте кількість стовпців, десятковий роздільник, початкові нулі в кодах і підсумкові рядки відносно оригінального PDF. У фінансових звітах звертайте особливу увагу на від’ємні суми в дужках та заголовки, розірвані між сторінками, аби уникнути прихованих помилок у формулах. Зберігайте CSV у кодуванні UTF-8 для бездоганного відображення кирилиці та спецсимволів.",
+        "Зберігайте початковий PDF в одній папці з експортованою таблицею або JSON-файлом, аби будь-хто з команди міг швидко звірити походження чисел і контрольні суми. Додавання дати до назви версії також захистить від плутанини під час повторного оновлення фінансових чи аналітичних звітів."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "ms",
+      "slug": "ekstrak-jadual-dari-pdf-csv-xlsx-json",
+      "title": "Ekstrak Jadual daripada PDF: Pratonton & Eksport CSV, XLSX, JSON, MD",
+      "shortTitle": "Ekstrak Jadual PDF",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "Ekstrak jadual PDF",
+        "PDF ke JSON",
+        "PDF ke CSV",
+        "Data berstruktur"
+      ],
+      "seoTitle": "Ekstrak Jadual PDF Percuma — XLSX, CSV, JSON & MD",
+      "seoDescription": "Kesan automatik jadual lajur PDF, pratonton setiap baris dalam pelayar dan eksport fail bersih Excel (.xlsx), CSV, JSON atau Markdown tempatan.",
+      "keywords": [
+        "ekstrak jadual dari pdf percuma",
+        "pengekstrak jadual pdf",
+        "jadual pdf ke json csv markdown",
+        "salin jadual pdf kemas"
+      ],
+      "featuredImageAlt": "Semakan visual grid jadual PDF yang dikesan dan eksport ke XLSX, CSV, JSON atau Markdown",
+      "visualGuideAlt": "Panduan pelbagai format ekstrak jadual PDF dengan pratonton interaktif tempatan",
+      "visualGuideCaption": "Periksa baris dikesan dalam memori pelayar sebelum mengeksport ke XLSX, CSV, JSON atau Markdown.",
+      "excerpt": "Perlukan jadual PDF sebagai JSON, Markdown, CSV atau XLSX? Pratonton baris dahulu lalu eksport secara tempatan.",
+      "intro": [
+        "Salin-tampal jadual daripada PDF ke hamparan hampir selalu mencampurkan lajur menjadi satu baris kucar-kacir dan mengundang ralat angka.",
+        "Dengan [Ekstrak Jadual dari PDF](/extract-tables-from-pdf), baris dan lajur dikenal pasti melalui koordinat di pelayar bersama pratonton tanpa muat naik."
+      ],
+      "sections": [
+        {
+          "heading": "Ekstrak Jadual dari PDF berbanding PDF ke Excel",
+          "paragraphs": [
+            "Kedua-duanya berjalan 100 % tempatan tetapi sesuai bagi aliran kerja sedikit berbeza:"
+          ],
+          "bullets": [
+            "Ekstrak Jadual dari PDF: ideal untuk menyemak grid dan memilih JSON, Markdown, CSV atau XLSX.",
+            "PDF ke Excel: tepat jika hasil akhir ialah buku kerja siap formula (lihat [PDF ke Excel](/pdf-to-excel)).",
+            "Pengesanan ruang: menyelaraskan lajur berdasarkan koordinat x/y tepat.",
+            "Privasi tempatan: invois, gaji dan senarai harga tidak pernah meninggalkan peranti."
+          ],
+          "subsections": [
+            {
+              "heading": "Bila Memilih JSON, CSV atau Markdown?",
+              "paragraphs": [
+                "Guna CSV bagi Google Sheets atau Python, JSON untuk API dan aplikasi web, Markdown bagi README dan Notion serta XLSX untuk formula dan jadual pangsi."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Mengesan, Menyemak dan Mengeksport Jadual PDF",
+          "paragraphs": [
+            "Dapatkan data kemas daripada invois dan laporan dalam empat langkah:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Ekstrak Jadual dari PDF](/extract-tables-from-pdf) lalu muatkan PDF tempatan.",
+            "Langkah 2: Tunggu analisis ruang memisahkan baris dan sempadan lajur.",
+            "Langkah 3: Semak tajuk lajur, sel kosong dan perpuluhan pada pratonton.",
+            "Langkah 4: Pilih XLSX, CSV, JSON atau Markdown dan muat turun segera."
+          ]
+        },
+        {
+          "heading": "Jadual Pelbagai Halaman, Perpuluhan dan Semakan",
+          "paragraphs": [
+            "Penyata bank sering membahagikan satu jadual kepada beberapa halaman dengan tajuk berulang. Semak baris pertama dan terakhir supaya jumlah kecil tidak dikira dua kali serta perhatikan koma perpuluhan (1.250,50) berbanding titik (1,250.50). Bagi jadual imbasan jalankan [OCR PDF](/ocr-pdf) dahulu atau semak di [Analisis Dokumen PDF](/pdf-document-analysis); asingkan halaman jadual guna [Ekstrak Halaman PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Format eksport manakah disokong?",
+          "answer": "Pratonton dan eksport tersedia sebagai Excel (.xlsx), CSV, JSON dan Markdown."
+        },
+        {
+          "question": "Bolehkah menyemak baris sebelum muat turun?",
+          "answer": "Ya. Pratonton interaktif memaparkan semua lajur dan nilai."
+        },
+        {
+          "question": "Adakah invois saya dimuat naik ke pelayan?",
+          "answer": "Tidak. Pengesanan dan eksport berlaku 100 peratus tempatan dalam pelayar."
+        }
+      ],
+      "conclusion": [
+        "Pratonton sebelum eksport menjimatkan masa pembersihan manual serta melindungi angka sulit. Buka [Ekstrak Jadual dari PDF](/extract-tables-from-pdf).",
+        "Sejurus membuka fail CSV atau XLSX dalam hamparan atau pangkalan data, semak bilangan lajur, pemisah perpuluhan, sifar di hadapan kod serta baris jumlah berbanding jadual PDF asal. Bagi laporan kewangan, perhatikan nombor negatif dalam kurungan dan tajuk lajur yang terpisah antara halaman supaya formula tidak tersilap kira. Simpan CSV menggunakan pengekodan UTF-8 agar aksara khas kekal kemas apabila dikongsi.",
+        "Simpan fail PDF asal bersama fail hamparan atau JSON yang dieksport dalam folder projek yang sama supaya setiap ahli pasukan mudah menjejak sumber angka dan menyemak semula jumlah."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "cs",
+      "slug": "extrakce-tabulek-z-pdf-csv-xlsx-json",
+      "title": "Extrakce tabulek z PDF: Náhled a export CSV, XLSX, JSON nebo Markdown",
+      "shortTitle": "Tabulky z PDF",
+      "category": "Průvodce AI a OCR",
+      "tags": [
+        "Tabulky z PDF",
+        "PDF do JSON",
+        "PDF do CSV",
+        "Extrakce dat"
+      ],
+      "seoTitle": "Extrakce tabulek z PDF zdarma — XLSX, CSV, JSON",
+      "seoDescription": "Automaticky detekujte sloupcové tabulky PDF, zkontrolujte každý řádek v prohlížeči a lokálně exportujte čistý Excel (.xlsx), CSV, JSON nebo Markdown.",
+      "keywords": [
+        "extrakce tabulek z pdf zdarma",
+        "extraktor tabulek pdf",
+        "tabulka pdf do json csv",
+        "zkopírovat tabulku z pdf"
+      ],
+      "featuredImageAlt": "Vizuální kontrola detekovaných PDF tabulek a export do XLSX, CSV, JSON nebo Markdownu",
+      "visualGuideAlt": "Víceformátový průvodce extrakcí tabulek z PDF s lokálním náhledem",
+      "visualGuideCaption": "Ověřte detekované řádky v paměti prohlížeče před exportem do XLSX, CSV, JSON či Markdownu.",
+      "excerpt": "Potřebujete tabulky z PDF jako JSON, Markdown, CSV nebo XLSX? Zkontrolujte náhled a exportujte lokálně.",
+      "intro": [
+        "Kopírování tabulky z PDF do tabulkového procesoru téměř vždy spojí sloupce do nepřehledného řádku a způsobí skryté číselné chyby.",
+        "S nástrojem [Extrahovat tabulky z PDF](/extract-tables-from-pdf) se řádky a sloupce rozpoznají podle souřadnic v prohlížeči s náhledem a bez nahrávání."
+      ],
+      "sections": [
+        {
+          "heading": "Extrahovat tabulky z PDF oproti PDF do Excelu",
+          "paragraphs": [
+            "Oba nástroje běží 100 % lokálně, ale hodí se pro mírně odlišné cíle:"
+          ],
+          "bullets": [
+            "Extrahovat tabulky z PDF: ideální pro kontrolu mřížky a export JSON, Markdown, CSV či XLSX.",
+            "PDF do Excelu: lepší, když hned potřebujete sešit pro vzorce (viz [PDF do Excelu](/pdf-to-excel)).",
+            "Prostorová detekce: zarovnává sloupce podle přesných x/y pozic.",
+            "Lokální soukromí: faktury, výplaty a ceníky neopustí vaše zařízení."
+          ],
+          "subsections": [
+            {
+              "heading": "Kdy zvolit JSON, CSV nebo Markdown",
+              "paragraphs": [
+                "CSV je vhodné pro Tabulky Google a Python, JSON pro API a webové aplikace, Markdown pro README a Notion, XLSX pro vzorce a kontingenční tabulky."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jak detekovat, zkontrolovat a exportovat tabulky PDF",
+          "paragraphs": [
+            "Získejte čistá data z faktur a zpráv ve čtyřech krocích:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Extrahovat tabulky z PDF](/extract-tables-from-pdf) a načtěte PDF lokálně.",
+            "Krok 2: Počkejte na prostorovou analýzu řádků a hranic sloupců.",
+            "Krok 3: Zkontrolujte záhlaví, prázdné buňky a desetinná místa v náhledu.",
+            "Krok 4: Zvolte XLSX, CSV, JSON nebo Markdown a ihned stáhněte."
+          ]
+        },
+        {
+          "heading": "Vícestránkové tabulky, oddělovače a kontrola",
+          "paragraphs": [
+            "Bankovní výpisy často dělí jednu tabulku přes více stran s opakovanou hlavičkou. Zkontrolujte první a poslední řádek proti zdvojeným mezisoučtům a dejte pozor na čárku (1.250,50) proti tečce (1,250.50). Pro skeny nejdříve použijte [OCR PDF](/ocr-pdf) nebo [Analýza dokumentu PDF](/pdf-document-analysis) a potřebné stránky vyberte v [Extrahovat stránky PDF](/extract-pdf-pages)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jaké formáty exportu jsou podporovány?",
+          "answer": "Náhled a stažení v Excel (.xlsx), CSV, JSON a Markdown."
+        },
+        {
+          "question": "Mohu řádky zkontrolovat před stažením?",
+          "answer": "Ano. Interaktivní náhled zobrazí všechny rozpoznané sloupce i hodnoty."
+        },
+        {
+          "question": "Nahrávají se faktury na server?",
+          "answer": "Ne. Detekce i export probíhají 100 % lokálně v paměti prohlížeče."
+        }
+      ],
+      "conclusion": [
+        "Náhled před exportem šetří hodiny ruční práce a drží citlivá čísla v bezpečí. Otevřete [Extrahovat tabulky z PDF](/extract-tables-from-pdf).",
+        "Ihned po otevření souboru CSV nebo XLSX v tabulkovém editoru zkontrolujte počet sloupců, desetinný oddělovač, úvodní nuly v kódech i součtové řádky vůči původnímu PDF. U finančních výkazů sledujte zejména záporné částky v závorkách a hlavičky rozdělené přes konec stránky, aby nevznikaly skryté chyby ve vzorcích. Uložení CSV v kódování UTF-8 zároveň spolehlivě zachová českou diakritiku.",
+        "Uchovávejte původní PDF ve stejné složce jako exportovaný soubor CSV, XLSX nebo JSON, aby mohl kdokoli z týmu snadno ověřit původ dat i kontrolní součty."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-41",
+      "sourceSlug": "extract-tables-from-pdf-csv-json-guide",
+      "locale": "ur",
+      "slug": "pdf-table-extract-csv-xlsx-json-urdu",
+      "title": "PDF سے ٹیبل نکالیں: پریویو کر کے CSV، XLSX، JSON یا Markdown بنائیں",
+      "shortTitle": "PDF ٹیبل ایکسٹریکٹر",
+      "category": "AI اور OCR گائیڈز",
+      "tags": [
+        "PDF ٹیبل نکالیں",
+        "PDF to JSON",
+        "PDF to CSV",
+        "ڈیٹا ایکسٹریکشن"
+      ],
+      "seoTitle": "مفت PDF ٹیبل ایکسٹریکٹر — XLSX، CSV، JSON اور MD",
+      "seoDescription": "براؤزر میں PDF کے کالم والے ٹیبل پہچانیں، ہر قطار کا پریویو دیکھیں اور صاف Excel (.xlsx)، CSV، JSON یا Markdown لوکل ڈاؤن لوڈ کریں۔",
+      "keywords": [
+        "pdf se table kaise nikalen",
+        "pdf table extractor urdu",
+        "pdf table to json csv free",
+        "extract table from pdf"
+      ],
+      "featuredImageAlt": "PDF میں پہچانے گئے ٹیبل کا بصری پریویو اور XLSX، CSV، JSON یا Markdown ایکسپورٹ",
+      "visualGuideAlt": "لوکل پریویو کے بعد کئی فارمیٹس میں PDF ٹیبل نکالنے کا بصری خاکہ",
+      "visualGuideCaption": "XLSX، CSV، JSON یا Markdown ڈاؤن لوڈ سے پہلے براؤزر میموری میں قطاریں اور کالم چیک کریں۔",
+      "excerpt": "PDF ٹیبل کو JSON، Markdown، CSV یا XLSX میں بدلنا ہے؟ براؤزر میں پریویو دیکھیں اور لوکل محفوظ کریں۔",
+      "intro": [
+        "PDF سے ٹیبل کاپی پیسٹ کرنے پر کالم گڈ مڈ ہو جاتے ہیں اور اعداد میں غلطیاں آ جاتی ہیں۔ (PDF se table nikalne ka asaan tarika.)",
+        "[Extract Tables From PDF](/extract-tables-from-pdf) کوآرڈینیٹس سے قطاریں اور کالم پہچان کر پریویو دکھاتا ہے اور بغیر اپ لوڈ متعدد فارمیٹس دیتا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "Extract Tables From PDF بمقابلہ PDF to Excel",
+          "paragraphs": [
+            "دونوں ٹول 100 فیصد لوکل ہیں مگر الگ ضرورتوں کے کام آتے ہیں:"
+          ],
+          "bullets": [
+            "Extract Tables From PDF: گرڈ کا پریویو دیکھنے اور JSON، Markdown، CSV یا XLSX نکالنے کے لیے۔",
+            "PDF to Excel: براہِ راست فارمولوں والی ورک بک کے لیے ([PDF to Excel](/pdf-to-excel))۔",
+            "مکانی تجزیہ: درست x/y مقام سے کالم سیدھے رکھتا ہے۔",
+            "مکمل لوکل پرائیویسی: بل اور تنخواہ شیٹس ڈیوائس سے باہر نہیں جاتیں۔"
+          ],
+          "subsections": [
+            {
+              "heading": "JSON، CSV یا Markdown کب منتخب کریں؟",
+              "paragraphs": [
+                "تجزیے کے لیے CSV، ایپس اور API کے لیے JSON، دستاویزات کے لیے Markdown اور فارمولوں کے لیے XLSX بہتر ہے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF ٹیبل پہچاننے اور ایکسپورٹ کے مراحل",
+          "paragraphs": [
+            "بل اور رپورٹس سے چار مراحل میں صاف ڈیٹا نکالیں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [Extract Tables From PDF](/extract-tables-from-pdf) کھولیں اور لوکل PDF لوڈ کریں۔",
+            "مرحلہ 2: قطاروں اور کالم حدود کے تجزیے کا انتظار کریں۔",
+            "مرحلہ 3: انٹرایکٹو پریویو میں ہیڈر، خالی سیل اور اعشاریہ چیک کریں۔",
+            "مرحلہ 4: XLSX، CSV، JSON یا Markdown چن کر فوراً ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "کثیر صفحاتی ٹیبل اور اسکین فائل کا مشورہ",
+          "paragraphs": [
+            "بینک اسٹیٹمنٹ میں بار بار دہرائے ہیڈر چیک کریں تاکہ کل رقم دو بار شمار نہ ہو۔ اگر ٹیبل اسکین شدہ ہو تو پہلے [OCR PDF](/ocr-pdf) یا [PDF Document Analysis](/pdf-document-analysis) چلائیں اور صرف ٹیبل والے صفحات [Extract PDF Pages](/extract-pdf-pages) سے الگ کریں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کون سے ایکسپورٹ فارمیٹس ملتے ہیں؟",
+          "answer": "پریویو کے ساتھ Excel (.xlsx)، CSV، JSON اور Markdown سب دستیاب ہیں۔"
+        },
+        {
+          "question": "کیا ڈاؤن لوڈ سے پہلے قطاریں دیکھ سکتے ہیں؟",
+          "answer": "جی ہاں، انٹرایکٹو پریویو میں تمام کالم اور اعداد صاف دکھتے ہیں۔"
+        },
+        {
+          "question": "کیا میرے بل سرور پر جاتے ہیں؟",
+          "answer": "نہیں، تمام عمل آپ کے لوکل براؤزر میں ہوتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "پریویو کے بعد ایکسپورٹ وقت بچاتا ہے اور مالی اعداد محفوظ رکھتا ہے۔ ابھی [Extract Tables From PDF](/extract-tables-from-pdf) کھولیں۔",
+        "ایکسپورٹ کی گئی CSV یا Excel فائل کھولتے ہی کالموں کی تعداد، اعشاریہ کی علامت، کوڈز کے شروع میں لگنے والے صفر اور کل رقم کا اصل پی ڈی ایف سے فوری موازنہ کریں۔ مالیاتی رپورٹس میں بریکٹ کے اندر منفی اعداد اور صفحات کے درمیان کٹنے والے عنوانات پر خاص توجہ دیں تاکہ فارمولوں میں کوئی غلطی نہ رہے اور UTF-8 فارمیٹ میں ڈیٹا ہمیشہ درست دکھائی دے۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}
