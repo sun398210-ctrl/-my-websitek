@@ -72,7 +72,7 @@ export default async function LocalizedBlogArticlePage({
     notFound();
   }
 
-  const { post, source } = resolved;
+  const { entry, post, source } = resolved;
   const localePosts = getLocalizedPostsForLocale(locale);
   const languageLinks = getBlogLanguageLinks(source.slug, locale);
 
@@ -83,6 +83,9 @@ export default async function LocalizedBlogArticlePage({
       locale={locale}
       languageLinks={languageLinks}
       baseBlogPath={`/${locale}/blog`}
+      sourceSlug={source.slug}
+      visualGuideAlt={entry.visualGuideAlt}
+      visualGuideCaption={entry.visualGuideCaption}
     />
   );
 }

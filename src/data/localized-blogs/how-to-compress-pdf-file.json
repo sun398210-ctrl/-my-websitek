@@ -1,0 +1,2587 @@
+{
+  "sourceId": "art-04",
+  "sourceSlug": "how-to-compress-pdf-file",
+  "translations": {
+    "es": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "es",
+      "slug": "comprimir-pdf-reducir-tamano-sin-perder-calidad",
+      "title": "Comprimir PDF: cómo reducir el tamaño sin perder legibilidad",
+      "shortTitle": "Comprimir PDF sin borrosidad",
+      "category": "Guías de optimización",
+      "tags": [
+        "Comprimir PDF",
+        "Optimizar PDF",
+        "Tamaño de archivo",
+        "Correo electrónico"
+      ],
+      "seoTitle": "Comprimir PDF: reducir tamaño sin perder nitidez",
+      "seoDescription": "Descubre por qué pesan tanto los PDF y cómo comprimirlos en el navegador sin texto borroso usando compactación sin pérdida y presets inteligentes.",
+      "keywords": [
+        "comprimir PDF",
+        "reducir tamaño PDF",
+        "comprimir PDF sin perder calidad",
+        "optimizar PDF online",
+        "bajar peso PDF gratis"
+      ],
+      "featuredImageAlt": "Reducción limpia del tamaño de un archivo PDF con ajustes inteligentes en PDF-Converter7",
+      "visualGuideAlt": "Comparativa antes y después al comprimir un PDF de fotos de 54 KB a 35 KB (35% menos) con límites de portal",
+      "visualGuideCaption": "Compresión verificada (54 KB a 35 KB, 35% ahorrado) con optimización vectorial, topes de 100 KB a 2 MB y Smart Size Guard.",
+      "excerpt": "¿Te bloquea un límite de 2 MB o 5 MB? Conoce qué infla un PDF y cómo aligerarlo conservando la nitidez del texto.",
+      "readTime": "3 min",
+      "intro": [
+        "Nada estresa más antes de una entrega que leer «El archivo supera los 2 MB» en un portal. El correo también rechaza adjuntos pesados.",
+        "Comprimir mal emborrona el texto. Esta guía muestra cómo reducir PDF en tu navegador sin perder nitidez."
+      ],
+      "sections": [
+        {
+          "heading": "Por qué pesan tanto algunos archivos PDF",
+          "paragraphs": [
+            "El peso excesivo viene de fotos sin comprimir, fuentes duplicadas y metadatos. Un texto de Word pesa 30–200 KB; cinco fotos superan 15 MB."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard e higiene de metadatos",
+              "paragraphs": [
+                "Muchos compresores en línea rasterizan PDF vectoriales de 50 KB en imágenes JPEG y multiplican su tamaño por cuatro. Smart Size Guard compara el peso real entre métodos y garantiza que el resultado nunca sea mayor. El modo sin pérdida también elimina nombres de autor y fechas innecesarias."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso para comprimir un PDF en PDF-Converter7",
+          "paragraphs": [
+            "Optimiza un archivo o lotes completos en segundos directamente desde el navegador:"
+          ],
+          "bullets": [
+            "Abre Comprimir PDF o la compresión por lotes si necesitas reducir dos o más archivos en un ZIP.",
+            "Sube tu PDF pesado o arrastra varios documentos a la zona de carga.",
+            "Elige Sin pérdida para preservar píxeles y texto vectorial, Recomendado para un equilibrio 1.35x o Máximo para topes muy estrictos.",
+            "Pulsa Comprimir PDF ahora, revisa el tamaño original, el comprimido y el porcentaje ahorrado antes de descargar."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Casos prácticos y límites de carga habituales",
+          "paragraphs": [
+            "Las universidades piden 2–5 MB y visados 500 KB–1 MB. El modo Recomendado aligera escaneos manteniendo cifras claras."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Compresión local en navegador frente a la nube",
+              "paragraphs": [
+                "Los servidores remotos con Ghostscript resultan útiles para catálogos de imprenta de 200 MB, pero obligan a subir extractos privados y esperar colas. En documentos de oficina de 1 MB a 50 MB, procesar en tu navegador es inmediato y privado."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Qué hacer cuando un PDF apenas reduce tamaño",
+          "paragraphs": [
+            "Si un PDF vectorial de 90 KB sigue igual, ya utiliza flujos Flate optimizados y carece de imágenes pesadas. Elimina páginas sobrantes o divídelo por capítulos con Split PDF. En escaneos móviles, recorta fondos oscuros antes de crear el archivo con JPG to PDF. Si tiene contraseña, desbloquéalo primero con Unlock PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Qué ajuste mantiene el texto más nítido?",
+          "answer": "El modo Sin pérdida conserva intactas las fuentes vectoriales. El modo Recomendado equilibra una fuerte reducción de imagen con excelente legibilidad en documentos escaneados."
+        },
+        {
+          "question": "¿Puedo comprimir varios PDF a la vez?",
+          "answer": "Sí. Arrastra múltiples archivos en Comprimir PDF o usa Batch PDF Compression para descargar todos los PDF optimizados dentro de un único archivo ZIP."
+        },
+        {
+          "question": "¿Puede el archivo comprimido acabar pesando más?",
+          "answer": "No. Smart Size Guard verifica los bytes generados en cada método y entrega siempre el PDF válido más pequeño sin empeorar innecesariamente los vectores."
+        }
+      ],
+      "conclusion": [
+        "Reducir PDF pesados ya no implica elegir entre límites de subida fallidos o texto ilegible. Prueba ahora la herramienta [Comprimir PDF](/compress-pdf) en PDF-Converter7 para comprobar el ahorro exacto de forma privada en tu navegador."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "fr",
+      "slug": "compresser-pdf-reduire-taille-sans-perte",
+      "title": "Compresser un PDF : réduire la taille sans perdre en lisibilité",
+      "shortTitle": "Compresser PDF sans flou",
+      "category": "Guides d'optimisation",
+      "tags": [
+        "Compresser PDF",
+        "Optimiser PDF",
+        "Taille de fichier",
+        "Pièces jointes"
+      ],
+      "seoTitle": "Compresser PDF : réduire la taille sans flou",
+      "seoDescription": "Comprenez pourquoi les PDF grossissent et compressez-les dans le navigateur sans texte flou grâce à la compaction sans perte et aux préréglages intelligents.",
+      "keywords": [
+        "compresser PDF",
+        "réduire taille PDF",
+        "compresser PDF sans perte de qualité",
+        "optimiser PDF en ligne",
+        "alléger fichier PDF gratuit"
+      ],
+      "featuredImageAlt": "Réduction propre de la taille d'un fichier PDF avec les réglages intelligents de PDF-Converter7",
+      "visualGuideAlt": "Comparaison avant et après compressant un PDF photo de 54 Ko à 35 Ko (35 % économisés) avec paliers de portail",
+      "visualGuideCaption": "Compression vérifiée (54 Ko à 35 Ko, 35 % gagnés) avec optimisation vectorielle, limites de 100 Ko à 2 Mo et Smart Size Guard.",
+      "excerpt": "Bloqué par une limite de 2 Mo ou 5 Mo ? Découvrez ce qui alourdit vos PDF et comment les réduire en gardant un texte net.",
+      "readTime": "3 min",
+      "intro": [
+        "Lire « Fichier supérieur à 2 Mo » avant une échéance est stressant, et les messageries bloquent souvent les pièces lourdes.",
+        "Une compression trop forte floute les notes. Ce guide explique comment alléger un PDF sans perte de lisibilité."
+      ],
+      "sections": [
+        {
+          "heading": "Pourquoi un fichier PDF devient-il si volumineux ?",
+          "paragraphs": [
+            "Le poids provient des scans lourds, des polices dupliquées et des métadonnées. Un texte Word pèse 30–200 Ko contre 15 Mo pour cinq photos."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard et nettoyage des métadonnées",
+              "paragraphs": [
+                "Certains outils en ligne convertissent aveuglément des PDF vectoriels de 50 Ko en JPEG, multipliant leur poids par quatre. Smart Size Guard compare chaque méthode et garantit un fichier jamais plus lourd. Le mode sans perte retire aussi les noms d'auteur et historiques superflus."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour compresser un PDF avec PDF-Converter7",
+          "paragraphs": [
+            "Optimisez un fichier unique ou un lot entier directement dans votre navigateur :"
+          ],
+          "bullets": [
+            "Ouvrez Compresser PDF, ou la compression par lot pour traiter plusieurs fichiers dans une archive ZIP.",
+            "Déposez votre document volumineux ou plusieurs PDF dans la zone dédiée.",
+            "Choisissez Sans perte pour des vecteurs intacts, Recommandé pour un équilibre 1,35x ou Maximum pour des plafonds stricts.",
+            "Cliquez sur Compresser PDF maintenant, puis vérifiez la taille initiale, le poids final et le gain avant de télécharger."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples concrets et limites des portails",
+          "paragraphs": [
+            "Les universités limitent à 2–5 Mo et les visas à 500 Ko–1 Mo. Le mode Recommandé garde les chiffres nets."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Compression locale vs compresseurs cloud",
+              "paragraphs": [
+                "Les serveurs Ghostscript conviennent aux catalogues d'imprimerie de 200 Mo, mais exposent vos relevés confidentiels sur internet avec un temps d'attente. Pour des dossiers courants de 1 Mo à 50 Mo, le traitement local est immédiat et confidentiel."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Solutions lorsqu'un PDF ne rétrécit presque pas",
+          "paragraphs": [
+            "Si un PDF vectoriel de 90 Ko reste stable, il utilise déjà des flux Flate optimisés sans images lourdes. Retirez les pages inutiles ou découpez le dossier avec Split PDF. Recadrez les bords sombres de vos photos avant JPG to PDF. Pour un fichier protégé, utilisez d'abord Unlock PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quel réglage garde le texte le plus net ?",
+          "answer": "Le mode Sans perte laisse les polices vectorielles intactes. Le mode Recommandé maintient une excellente lisibilité sur les scans tout en réduisant nettement le poids des images."
+        },
+        {
+          "question": "Puis-je compresser plusieurs PDF en même temps ?",
+          "answer": "Oui. Déposez plusieurs fichiers dans Compresser PDF ou lancez Batch PDF Compression pour récupérer l'ensemble des PDF optimisés dans un seul fichier ZIP."
+        },
+        {
+          "question": "Le PDF compressé risque-t-il de devenir plus lourd ?",
+          "answer": "Non. Smart Size Guard mesure la taille exacte de chaque sortie et conserve systématiquement le PDF valide le plus compact sans dégrader les vecteurs."
+        }
+      ],
+      "conclusion": [
+        "Alléger un PDF lourd ne vous force plus à choisir entre un refus de portail et un texte illisible. Essayez dès maintenant [Compresser PDF](/compress-pdf) sur PDF-Converter7 pour mesurer vos gains exacts localement."
+      ]
+    },
+    "de": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "de",
+      "slug": "pdf-komprimieren-dateigroesse-verkleinern",
+      "title": "PDF komprimieren: Dateigröße ohne Qualitätsverlust verkleinern",
+      "shortTitle": "PDF ohne Unschärfe komprimieren",
+      "category": "Optimierungsratgeber",
+      "tags": [
+        "PDF komprimieren",
+        "PDF optimieren",
+        "Dateigröße",
+        "E-Mail-Anhang"
+      ],
+      "seoTitle": "PDF komprimieren: Dateigröße sauber verkleinern",
+      "seoDescription": "Erfahre, warum PDFs so groß werden, und komprimiere PDF-Dateien direkt im Browser ohne unscharfen Text dank verlustfreier Optimierung und Presets.",
+      "keywords": [
+        "PDF komprimieren",
+        "PDF Dateigröße verkleinern",
+        "PDF verkleinern ohne Qualitätsverlust",
+        "PDF online optimieren",
+        "PDF kleiner machen kostenlos"
+      ],
+      "featuredImageAlt": "Sauberes Verkleinern einer PDF-Datei mit intelligenten Komprimierungsstufen in PDF-Converter7",
+      "visualGuideAlt": "Vorher-nachher-Vergleich beim PDF-Komprimieren von 54 KB auf 35 KB (35 % kleiner) mit Portal-Grenzen",
+      "visualGuideCaption": "Geprüfte Beispielkomprimierung (54 KB auf 35 KB, 35 % gespart) mit Vektorschutz, 100 KB–2 MB-Grenzen und Smart Size Guard.",
+      "excerpt": "Blockiert ein Portal-Limit von 2 MB oder 5 MB den Upload? So schrumpfst du große PDFs deutlich, ohne dass kleiner Text unscharf wird.",
+      "readTime": "3 min",
+      "intro": [
+        "Die Meldung „Datei größer als 2 MB“ sorgt kurz vor Fristen für Stress. Auch E-Mail-Postfächer blockieren schwere Anhänge.",
+        "Dieser Leitfaden zeigt, wie Sie PDFs lokal im Browser verkleinern, ohne Fußnoten oder Zahlen unscharf zu machen."
+      ],
+      "sections": [
+        {
+          "heading": "Warum PDF-Dateien überhaupt so groß werden",
+          "paragraphs": [
+            "Hohe Dateigrößen entstehen meist durch unkomprimierte Fotos oder Scans, doppelt eingebettete Schriftarten nach mehreren Bearbeitungsschritten und umfangreiche Metadaten. Reine Text-PDFs aus Word wiegen oft nur 30 KB bis 200 KB. Fünf Seiten aus unkomprimierten 12-Megapixel-Smartphone-Fotos erreichen dagegen mühelos über 15 MB im Versand."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard und bereinigte Metadaten",
+              "paragraphs": [
+                "Viele einfache Online-Tools wandeln winzige 50-KB-Vektor-PDFs blind in JPEG-Bilder um und vervierfachen so das Dateivolumen. Smart Size Guard misst die Byte-Länge jeder Methode und garantiert, dass die Ausgabe niemals größer wird als das Original. Verlustfreie Kompression entfernt zudem unnötige Autorenangaben und Bearbeitungsdaten lokal."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: PDF in PDF-Converter7 komprimieren",
+          "paragraphs": [
+            "Optimiere einzelne Dokumente oder ganze Stapel in wenigen Sekunden direkt im Browser:"
+          ],
+          "bullets": [
+            "Öffne PDF komprimieren oder die Stapelkomprimierung, um mehrere Dateien gemeinsam als ZIP-Archiv zu speichern.",
+            "Lade dein zu großes PDF hoch oder ziehe gleich mehrere Dokumente in den Upload-Bereich.",
+            "Wähle Verlustfrei für unveränderte Vektoren, Empfohlen für ausgewogene 1,35x-Optimierung oder Maximum für strenge Portal-Grenzen.",
+            "Starte den Vorgang und prüfe Originalgröße, neue Größe sowie die genaue Ersparnis vor dem Download."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Typische Anwendungsfälle und Upload-Grenzen",
+          "paragraphs": [
+            "Universitäten begrenzen Zeugnisse und Portfolios meist auf 2 MB bis 5 MB. Behördenportale für Visa fordern häufig 500 KB bis 1 MB, während Gmail und Outlook Anhänge bei etwa 20 MB bis 25 MB kappen. Der Modus Empfohlen verkleinert Scans und Kataloge deutlich und hält Nummern gestochen scharf."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Lokale Browser-Komprimierung versus Cloud-Dienste",
+              "paragraphs": [
+                "Cloud-Server mit Ghostscript sind bei 200-MB-Druckvorstufen stark, verlangen aber das Hochladen vertraulicher Kontoauszüge und Ausweiskopien samt Warteschlange. Für typische Bürodateien von 1 MB bis 50 MB arbeitet die lokale Browser-Optimierung sofort, kostenlos und ohne Übertragung an fremde Server."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Was tun, wenn ein PDF kaum kleiner wird?",
+          "paragraphs": [
+            "Bleibt ein 90-KB-Textdokument unverändert, nutzt es bereits Flate-Streams ohne schwere Rasterbilder. Entferne überflüssige Seiten oder teile dicke Anhänge mit Split PDF in kompakte Kapitel auf. Schneide dunkle Tischränder vor JPG to PDF weg, um unnötige Pixel zu vermeiden. Geschützte Dateien entsperrst du zuvor mit Unlock PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welche Stufe hält Text am schärfsten?",
+          "answer": "Verlustfrei lässt sämtliche Vektorschriften und Seitenpixel komplett unverändert. Empfohlen reduziert Bilddaten deutlich, erhält aber eine hohe Lesbarkeit auf gescannten Formularen und Ausweisen."
+        },
+        {
+          "question": "Kann ich mehrere PDFs gleichzeitig komprimieren?",
+          "answer": "Ja. Ziehe mehrere Dateien direkt in PDF komprimieren oder nutze Batch PDF Compression, um jedes optimierte Dokument übersichtlich in einer gemeinsamen ZIP-Datei herunterzuladen."
+        },
+        {
+          "question": "Wird meine komprimierte Datei garantiert nicht größer?",
+          "answer": "Ja. Unser Smart Size Guard vergleicht alle Ergebnisse bytegenau und liefert ausschließlich das kleinste gültige PDF zurück, ohne saubere Vektorgrafiken unnötig zu verschlechtern."
+        }
+      ],
+      "conclusion": [
+        "Große PDF-Dateien zu schrumpfen bedeutet nicht mehr, zwischen Upload-Fehlern und unscharfem Text wählen zu müssen. Teste jetzt [PDF komprimieren](/compress-pdf) auf PDF-Converter7 und prüfe deine genaue Ersparnis direkt und privat im eigenen Browser."
+      ]
+    },
+    "it": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "it",
+      "slug": "comprimere-pdf-ridurre-dimensioni-senza-perdita",
+      "title": "Comprimere PDF: come ridurre le dimensioni senza perdere leggibilità",
+      "shortTitle": "Comprimere PDF senza sfocature",
+      "category": "Guide all'ottimizzazione",
+      "tags": [
+        "Comprimere PDF",
+        "Ottimizzare PDF",
+        "Dimensione file",
+        "Allegati email"
+      ],
+      "seoTitle": "Comprimere PDF: riduci le dimensioni senza sfocature",
+      "seoDescription": "Scopri perché i PDF diventano pesanti e comprimili nel browser senza testo sfocato grazie a compattazione senza perdita e preset intelligenti.",
+      "keywords": [
+        "comprimere PDF",
+        "ridurre dimensioni PDF",
+        "comprimere PDF senza perdere qualità",
+        "ottimizzare PDF online",
+        "alleggerire PDF gratis"
+      ],
+      "featuredImageAlt": "Riduzione pulita delle dimensioni di un PDF con impostazioni intelligenti in PDF-Converter7",
+      "visualGuideAlt": "Confronto prima e dopo che riduce un PDF fotografico da 54 KB a 35 KB (35% in meno) con limiti di portale",
+      "visualGuideCaption": "Compressione verificata (54 KB a 35 KB, 35% risparmiato) con tutela vettoriale, soglie da 100 KB a 2 MB e Smart Size Guard.",
+      "excerpt": "Bloccato da un limite di 2 MB o 5 MB? Scopri cosa appesantisce i PDF e come ridurli mantenendo il testo nitido.",
+      "readTime": "3 min",
+      "intro": [
+        "Vedere «Il file supera 2 MB» prima di una scadenza blocca invii universitari e visti, mentre le email rifiutano allegati pesanti.",
+        "Questa guida mostra come ridurre un PDF nel browser mantenendo testi e cifre nitidi."
+      ],
+      "sections": [
+        {
+          "heading": "Perché alcuni file PDF diventano così pesanti",
+          "paragraphs": [
+            "Il peso nasce da foto non compresse, font duplicati e metadati. Un PDF Word pesa 30–200 KB; cinque foto superano 15 MB."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard e pulizia dei metadati",
+              "paragraphs": [
+                "Molti servizi online trasformano piccoli PDF vettoriali da 50 KB in JPEG, quadruplicando la dimensione finale. Smart Size Guard confronta i byte di ogni metodo e garantisce un file mai più grande dell'originale. La modalità senza perdita rimuove anche nomi autore e cronologie superflue."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Guida passo passo per comprimere un PDF su PDF-Converter7",
+          "paragraphs": [
+            "Ottimizza singoli file o interi gruppi direttamente dal browser in pochi secondi:"
+          ],
+          "bullets": [
+            "Apri Comprimi PDF oppure la compressione batch per gestire più documenti in un solo archivio ZIP.",
+            "Carica il PDF pesante o trascina più file nell'area di lavoro.",
+            "Scegli Senza perdita per vettori invariati, Consigliato per un equilibrio 1.35x oppure Massimo per limiti molto rigidi.",
+            "Avvia la compressione e controlla dimensione iniziale, dimensione finale e percentuale risparmiata prima del download."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Esempi concreti e limiti dei portali",
+          "paragraphs": [
+            "Molte università limitano gli allegati a 2 MB o 5 MB, i portali per i visti richiedono 500 KB–1 MB, mentre Gmail e Outlook arrivano a 20–25 MB. La modalità Consigliato riduce nettamente scansioni e cataloghi mantenendo codici e cifre leggibili, perfetta anche dopo un'unione."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Compressione locale nel browser contro servizi cloud",
+              "paragraphs": [
+                "I server cloud con Ghostscript gestiscono bene cataloghi tipografici da 200 MB, ma impongono l'upload di documenti sensibili e code d'attesa. Per file d'ufficio da 1 MB a 50 MB l'elaborazione locale è immediata e tutela pienamente la privacy."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cosa fare se un PDF si riduce pochissimo",
+          "paragraphs": [
+            "Se un PDF vettoriale da 90 KB non cala, usa già flussi Flate compatti senza immagini pesanti. Elimina pagine superflue o dividilo per capitoli con Split PDF. Ritaglia i bordi scuri delle foto prima di usare JPG to PDF. Se protetto da password, sbloccalo prima con Unlock PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quale preset mantiene il testo più nitido?",
+          "answer": "Senza perdita conserva intatti i font vettoriali originali. Consigliato garantisce ottima leggibilità sulle scansioni riducendo sensibilmente il peso delle immagini integrate."
+        },
+        {
+          "question": "Posso comprimere più PDF contemporaneamente?",
+          "answer": "Sì. Trascina più file dentro Comprimi PDF o usa Batch PDF Compression per scaricare tutti i documenti ottimizzati in un unico file ZIP."
+        },
+        {
+          "question": "Il file compresso può risultare più grande?",
+          "answer": "No. Smart Size Guard misura la dimensione effettiva di ogni uscita e consegna sempre il PDF valido più leggero senza deteriorare i vettori."
+        }
+      ],
+      "conclusion": [
+        "Ridurre PDF voluminosi non costringe più a scegliere tra limiti di caricamento falliti e testi sfocati. Prova subito [Comprimi PDF](/compress-pdf) su PDF-Converter7 per verificare il risparmio esatto in locale."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "pt",
+      "slug": "comprimir-pdf-reduzir-tamanho-sem-perder-qualidade",
+      "title": "Comprimir PDF: como reduzir o tamanho sem perder legibilidade",
+      "shortTitle": "Comprimir PDF sem borrão",
+      "category": "Guias de otimização",
+      "tags": [
+        "Comprimir PDF",
+        "Otimizar PDF",
+        "Tamanho de arquivo",
+        "Anexos de e-mail"
+      ],
+      "seoTitle": "Comprimir PDF: reduza o tamanho sem perder nitidez",
+      "seoDescription": "Saiba por que os PDFs ficam pesados e como comprimir PDF no navegador sem texto borrado usando compactação sem perdas e presets inteligentes.",
+      "keywords": [
+        "comprimir PDF",
+        "reduzir tamanho PDF",
+        "diminuir PDF sem perder qualidade",
+        "otimizar PDF online",
+        "compactar PDF grátis"
+      ],
+      "featuredImageAlt": "Redução limpa do tamanho de um arquivo PDF com ajustes inteligentes no PDF-Converter7",
+      "visualGuideAlt": "Comparação antes e depois reduzindo um PDF de fotos de 54 KB para 35 KB (35% menor) com limites de portal",
+      "visualGuideCaption": "Compressão verificada (54 KB para 35 KB, 35% economizados) com preservação vetorial, limites de 100 KB a 2 MB e Smart Size Guard.",
+      "excerpt": "Travado num limite de 2 MB ou 5 MB? Veja o que aumenta o peso de um PDF e como reduzi-lo mantendo o texto nítido.",
+      "readTime": "3 min",
+      "intro": [
+        "Ver «O arquivo excede 2 MB» antes do prazo estressa, e e-mails recusam anexos grandes.",
+        "Este guia mostra como comprimir PDF no navegador mantendo textos e números legíveis."
+      ],
+      "sections": [
+        {
+          "heading": "Por que arquivos PDF ficam tão grandes",
+          "paragraphs": [
+            "O excesso geralmente vem de fotos ou digitalizações em alta resolução sem compactação, fontes duplicadas após edições e metadados extensos. Um PDF de texto do Word pesa 30 KB–200 KB, enquanto cinco páginas de fotos de 12 megapixels ultrapassam facilmente 15 MB."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard e limpeza de metadados",
+              "paragraphs": [
+                "Muitos compressores online transformam PDFs vetoriais de 50 KB em imagens JPEG e quadruplicam o tamanho. O Smart Size Guard compara os bytes de cada método e garante saída nunca maior que o original. O modo sem perdas ainda remove dados de autor e datas supérfluas."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para comprimir PDF no PDF-Converter7",
+          "paragraphs": [
+            "Otimize arquivos únicos ou lotes inteiros diretamente no seu navegador:"
+          ],
+          "bullets": [
+            "Abra Comprimir PDF ou a compressão em lote para reduzir dois ou mais arquivos em um ZIP.",
+            "Envie seu PDF grande ou arraste vários documentos para a área indicada.",
+            "Escolha Sem perdas para vetores intactos, Recomendado para equilíbrio 1.35x ou Máximo para limites rígidos.",
+            "Clique para comprimir e confira tamanho original, tamanho final e percentual economizado antes de baixar."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemplos reais e limites comuns de portais",
+          "paragraphs": [
+            "Portais acadêmicos costumam limitar envios a 2 MB ou 5 MB, sistemas de visto pedem 500 KB–1 MB e o Gmail ou Outlook ficam perto de 20–25 MB. O modo Recomendado enxuga digitalizações e catálogos mantendo números legíveis, ótimo logo após juntar documentos."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Compressão local no navegador versus nuvem",
+              "paragraphs": [
+                "Ferramentas em nuvem com Ghostscript atendem bem catálogos gráficos de 200 MB, mas exigem enviar extratos confidenciais para servidores externos e aguardar filas. Para documentos de 1 MB a 50 MB, o processamento local é instantâneo e privado."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "O que fazer quando o PDF quase não reduz",
+          "paragraphs": [
+            "Se um documento vetorial de 90 KB permanece igual, ele já usa fluxos Flate compactos sem fotos pesadas. Remova páginas extras ou separe capítulos com Split PDF. Recorte fundos escuros das fotos antes de usar JPG to PDF. Se houver senha, desbloqueie antes com Unlock PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Qual modo mantém o texto mais nítido?",
+          "answer": "Sem perdas preserva fontes vetoriais intactas. Recomendado mantém ótima leitura em documentos digitalizados enquanto reduz bastante o peso das imagens."
+        },
+        {
+          "question": "Posso comprimir vários PDFs de uma vez?",
+          "answer": "Sim. Solte vários arquivos em Comprimir PDF ou abra Batch PDF Compression para baixar todos os PDFs otimizados em um único pacote ZIP."
+        },
+        {
+          "question": "Existe risco de o arquivo comprimido ficar maior?",
+          "answer": "Não. O Smart Size Guard compara os tamanhos finais e entrega sempre o menor PDF válido sem degradar vetores desnecessariamente."
+        }
+      ],
+      "conclusion": [
+        "Encolher PDFs pesados não exige mais escolher entre erro de envio e texto borrado. Use agora a ferramenta [Comprimir PDF](/compress-pdf) no PDF-Converter7 para conferir a economia exata direto no navegador."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "nl",
+      "slug": "pdf-comprimeren-bestandsgrootte-verkleinen",
+      "title": "PDF comprimeren: bestandsgrootte verkleinen zonder onscherpte",
+      "shortTitle": "PDF comprimeren zonder verlies",
+      "category": "Optimalisatiegidsen",
+      "tags": [
+        "PDF comprimeren",
+        "PDF optimaliseren",
+        "Bestandsgrootte",
+        "E-mailbijlagen"
+      ],
+      "seoTitle": "PDF comprimeren: bestandsgrootte scherp verkleinen",
+      "seoDescription": "Lees waarom PDF-bestanden groot worden en comprimeer ze direct in je browser zonder wazige tekst met verliesvrije optimalisatie en slimme presets.",
+      "keywords": [
+        "PDF comprimeren",
+        "PDF bestandsgrootte verkleinen",
+        "PDF verkleinen zonder kwaliteitsverlies",
+        "PDF online optimaliseren",
+        "PDF kleiner maken gratis"
+      ],
+      "featuredImageAlt": "Bestandsgrootte van een PDF netjes verkleinen met slimme compressie-instellingen in PDF-Converter7",
+      "visualGuideAlt": "Voor-en-navergelijking waarbij een foto-PDF daalt van 54 KB naar 35 KB (35% kleiner) met portaallimieten",
+      "visualGuideCaption": "Gecontroleerde compressie (54 KB naar 35 KB, 35% bespaard) met vectorbehoud, limieten van 100 KB–2 MB en Smart Size Guard.",
+      "excerpt": "Loop je vast op een limiet van 2 MB of 5 MB? Ontdek wat een PDF groot maakt en hoe je hem verkleint met haarscherpe tekst.",
+      "readTime": "3 min",
+      "intro": [
+        "Weinig digitale meldingen geven vlak voor een deadline zoveel stress als ‘Bestand overschrijdt de maximale uploadgrootte (2 MB)’ op een studie-, visum- of sollicitatieportaal. E-mailservers weigeren bijlagen boven 20 MB ook regelmatig.",
+        "Te zware compressie maakt voetnoten en cijfers wazig. Deze gids legt uit waarom PDF’s zo groot worden, hoe de lokale presets in PDF-Converter7 werken en wat je doet wanneer een bestand nauwelijks krimpt."
+      ],
+      "sections": [
+        {
+          "heading": "Waarom PDF-bestanden zo groot worden",
+          "paragraphs": [
+            "Overbodige megabytes komen meestal door ongecomprimeerde foto’s of scans, dubbele lettertypes na meerdere bewerkingen en uitgebreide metadata. Een tekst-PDF uit Word weegt vaak 30 KB tot 200 KB, terwijl vijf pagina’s uit 12-megapixelfoto’s moeiteloos voorbij 15 MB schieten."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard en schone metadata",
+              "paragraphs": [
+                "Veel eenvoudige webtools zetten kleine vector-PDF’s van 50 KB blind om naar JPEG, waardoor het bestand vier keer groter wordt. Smart Size Guard vergelijkt elke methode en levert nooit een groter bestand af. Verliesvrij verwijdert bovendien auteursnamen en bewerkingsgeschiedenis."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: een PDF comprimeren op PDF-Converter7",
+          "paragraphs": [
+            "Optimaliseer één bestand of een hele stapel binnen enkele seconden in je browser:"
+          ],
+          "bullets": [
+            "Open PDF comprimeren of gebruik batchcompressie om meerdere bestanden tegelijk als ZIP op te slaan.",
+            "Upload je grote PDF of sleep meerdere documenten direct in het vak.",
+            "Kies Verliesvrij voor ongewijzigde vectoren, Aanbevolen voor een evenwichtige 1,35x-optimalisatie of Maximaal voor strenge uploadlimieten.",
+            "Start de compressie en bekijk originele grootte, nieuwe grootte en het bespaarde percentage voordat je downloadt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktische voorbeelden en veelvoorkomende uploadlimieten",
+          "paragraphs": [
+            "Universiteiten hanteren vaak limieten van 2 MB tot 5 MB, visumportalen vragen soms 500 KB tot 1 MB en Gmail of Outlook begrenzen bijlagen rond 20 MB tot 25 MB. Aanbevolen verkleint gescande documenten en portfolio’s sterk terwijl nummers leesbaar blijven."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Lokale browsercompressie versus cloudservices",
+              "paragraphs": [
+                "Cloudtools met Ghostscript zijn geschikt voor drukwerkcatalogi van 200 MB, maar dwingen tot het uploaden van privéstukken en wachten in wachtrijen. Voor kantoorbestanden van 1 MB tot 50 MB werkt lokale browsercompressie direct en volledig privé."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Wat je doet als een PDF nauwelijks kleiner wordt",
+          "paragraphs": [
+            "Blijft een vectorbestand van 90 KB vrijwel gelijk, dan gebruikt het al Flate-streams zonder zware foto’s. Verwijder overbodige pagina’s of splits grote bijlagen in hoofdstukken met Split PDF. Snijd donkere tafelranden weg vóór JPG to PDF. Beveiligde bestanden ontgrendel je eerst via Unlock PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welke instelling houdt tekst het scherpst?",
+          "answer": "Verliesvrij laat alle vectorlettertypes en pixels ongemoeid. Aanbevolen behoudt uitstekende leesbaarheid bij scans terwijl de afbeeldingsgrootte fors daalt."
+        },
+        {
+          "question": "Kan ik meerdere PDF-bestanden tegelijk comprimeren?",
+          "answer": "Ja. Sleep meerdere bestanden in PDF comprimeren of gebruik Batch PDF Compression om elk geoptimaliseerd document samen in één ZIP-bestand te downloaden."
+        },
+        {
+          "question": "Kan mijn gecomprimeerde PDF groter uitvallen?",
+          "answer": "Nee. Smart Size Guard vergelijkt het exacte aantal bytes van iedere uitvoer en levert altijd de kleinste geldige PDF terug zonder onnodig kwaliteitsverlies."
+        }
+      ],
+      "conclusion": [
+        "Grote PDF’s verkleinen hoeft niet langer te leiden tot mislukte uploads of wazige letters. Probeer nu [PDF comprimeren](/compress-pdf) op PDF-Converter7 en zie meteen hoeveel bytes je lokaal en veilig bespaart."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "ru",
+      "slug": "szhat-pdf-umenshit-razmer-bez-poteri-kachestva",
+      "title": "Сжать PDF: как уменьшить размер файла без потери читаемости",
+      "shortTitle": "Сжать PDF без размытия",
+      "category": "Руководства по оптимизации",
+      "tags": [
+        "Сжать PDF",
+        "Оптимизация PDF",
+        "Размер файла",
+        "Вложения для почты"
+      ],
+      "seoTitle": "Сжать PDF: уменьшить размер файла без потери чёткости",
+      "seoDescription": "Узнайте, почему файлы PDF становятся огромными и как сжать PDF прямо в браузере без размытия текста с помощью умных пресетов и защиты размера.",
+      "keywords": [
+        "сжать PDF",
+        "уменьшить размер PDF",
+        "сжать PDF без потери качества",
+        "оптимизировать PDF онлайн",
+        "уменьшить вес PDF бесплатно"
+      ],
+      "featuredImageAlt": "Аккуратное уменьшение размера PDF-файла с помощью умных пресетов сжатия в PDF-Converter7",
+      "visualGuideAlt": "Сравнение до и после сжатия фото-PDF с 54 КБ до 35 КБ (экономия 35%) с лимитами порталов",
+      "visualGuideCaption": "Проверенное сжатие (54 КБ в 35 КБ, минус 35%) с сохранением векторов, лимитами 100 КБ–2 МБ и Smart Size Guard.",
+      "excerpt": "Упёрлись в ограничение портала 2 МБ или 5 МБ? Разбираем причины большого веса PDF и способы аккуратно уменьшить файл с чётким текстом.",
+      "readTime": "3 мин",
+      "intro": [
+        "Перед самым дедлайном мало что раздражает сильнее сообщения «Файл превышает допустимый размер 2 МБ» на визовом, учебном или рабочем портале. Почтовые серверы также часто отклоняют вложения тяжелее 20 МБ или 25 МБ.",
+        "Грубое сжатие превращает мелкие сноски и цифры в размытые пятна. В этом руководстве мы разберём причины раздувания PDF, покажем режимы сжатия в PDF-Converter7 и подскажем, что делать, если файл почти не уменьшается."
+      ],
+      "sections": [
+        {
+          "heading": "Почему PDF-файлы становятся такими большими",
+          "paragraphs": [
+            "Лишние мегабайты чаще всего дают несжатые фотографии и сканы высокого разрешения, дублирующиеся подмножества шрифтов после правок и объёмные метаданные. Текстовый PDF из Word обычно весит 30–200 КБ, а пять страниц из 12-мегапиксельных фото с телефона легко достигают 15 МБ и более."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard и очистка метаданных",
+              "paragraphs": [
+                "Многие простые сервисы слепо переводят векторный PDF размером 50 КБ в JPEG-картинки, увеличивая файл вчетверо. Механизм Smart Size Guard сравнивает байты всех методов и гарантирует, что итог не станет больше исходника. Режим без потерь заодно удаляет имена авторов и лишнюю историю правок."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая инструкция по сжатию PDF в PDF-Converter7",
+          "paragraphs": [
+            "Оптимизируйте один документ или сразу целую серию файлов локально в браузере:"
+          ],
+          "bullets": [
+            "Откройте Сжать PDF либо пакетное сжатие, если нужно уменьшить два и более файлов и скачать их единым ZIP-архивом.",
+            "Загрузите тяжёлый PDF или перетащите несколько документов в рабочую область.",
+            "Выберите Без потерь для неизменных векторов, Рекомендуемый для сбалансированной оптимизации 1.35x или Максимум для самых жёстких ограничений.",
+            "Нажмите кнопку сжатия и проверьте исходный вес, итоговый размер и точный процент экономии перед скачиванием."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Реальные примеры и лимиты популярных порталов",
+          "paragraphs": [
+            "Университеты обычно ограничивают загрузку 2–5 МБ, визовые порталы требуют 500 КБ–1 МБ, а Gmail и Outlook пропускают вложения примерно до 20–25 МБ. Режим Рекомендуемый заметно облегчает сканы документов и презентации, сохраняя чёткость цифр, особенно после объединения файлов."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Локальное сжатие в браузере против облака",
+              "paragraphs": [
+                "Облачные утилиты с Ghostscript подходят для типографских каталогов на 200 МБ, но требуют загрузки приватных выписок на чужие серверы и ожидания очереди. Для офисных документов размером 1–50 МБ обработка в браузере выполняется мгновенно и без утечки данных."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Что делать, если PDF почти не сжимается",
+          "paragraphs": [
+            "Если векторный документ на 90 КБ не уменьшается, он уже упакован потоками Flate без тяжёлых фото. Удалите лишние страницы или разбейте большой пакет на части через Split PDF. Обрезайте тёмные края стола перед JPG to PDF. Защищённый паролем файл сначала откройте в Unlock PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Какой режим сохраняет текст максимально чётким?",
+          "answer": "Режим Без потерь оставляет исходные векторные шрифты и пиксели нетронутыми. Рекомендуемый существенно снижает вес изображений, сохраняя отличную читаемость сканов и мелких цифр."
+        },
+        {
+          "question": "Можно ли сжать сразу несколько PDF-файлов?",
+          "answer": "Да. Перетащите несколько документов в инструмент сжатия или откройте Batch PDF Compression, чтобы получить все оптимизированные PDF внутри одного удобного ZIP-архива."
+        },
+        {
+          "question": "Может ли сжатый файл случайно стать больше исходного?",
+          "answer": "Нет. Наш механизм Smart Size Guard сверяет точный объём каждого варианта и всегда отдаёт самый компактный корректный PDF без лишнего ухудшения графики."
+        }
+      ],
+      "conclusion": [
+        "Уменьшать тяжёлые документы больше не значит выбирать между отказом портала и размытым текстом. Откройте [Сжать PDF](/compress-pdf) на PDF-Converter7 прямо сейчас, чтобы мгновенно и приватно оценить точную экономию размера в своём браузере."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "ar",
+      "slug": "daght-malaf-pdf-taqlil-alhajm-bidun-faqd-aljawda",
+      "title": "ضغط ملف PDF: كيف تقلّل حجم الملف دون فقدان وضوح النص",
+      "shortTitle": "ضغط PDF دون ضبابية",
+      "category": "أدلة التحسين",
+      "tags": [
+        "ضغط PDF",
+        "تحسين PDF",
+        "حجم الملف",
+        "مرفقات البريد"
+      ],
+      "seoTitle": "ضغط PDF: تقليل حجم الملف مع الحفاظ على الوضوح",
+      "seoDescription": "تعرّف على أسباب تضخّم ملفات PDF وكيفية ضغطها محلياً في المتصفح دون تشويش النص عبر الضغط بدون فقدان وخيارات التحسين الذكية.",
+      "keywords": [
+        "ضغط PDF",
+        "تقليل حجم ملف PDF",
+        "تصغير PDF بدون فقدان الجودة",
+        "تحسين PDF أونلاين",
+        "ضغط ملفات PDF مجانا"
+      ],
+      "featuredImageAlt": "تقليل حجم ملف PDF بشكل نظيف باستخدام إعدادات الضغط الذكية في PDF-Converter7",
+      "visualGuideAlt": "مقارنة قبل وبعد لضغط ملف PDF مصوّر من 54 كيلوبايت إلى 35 كيلوبايت بنسبة توفير 35%",
+      "visualGuideCaption": "ضغط موثّق للعينة (54 إلى 35 كيلوبايت، توفير 35%) مع حفظ المتجهات وحدود البوابات من 100 كيلوبايت إلى 2 ميجابايت وحماية الحجم الذكية.",
+      "excerpt": "هل أوقفك حد 2 ميجابايت أو 5 ميجابايت؟ تعرّف على ما يضخّم ملفات PDF وكيف تقلّل حجمها بحدة مع بقاء النصوص واضحة تماماً.",
+      "readTime": "3 دقائق",
+      "intro": [
+        "رسالة «تجاوز الحد الأقصى 2 ميجابايت» قبل الموعد مزعجة للغاية، كما يرفض البريد المرفقات الكبيرة.",
+        "يوضّح الدليل كيف تضغط PDF محلياً في المتصفح دون تشويش الأرقام والخطوط الصغيرة."
+      ],
+      "sections": [
+        {
+          "heading": "لماذا تصبح ملفات PDF كبيرة الحجم أصلاً؟",
+          "paragraphs": [
+            "ينتج التضخّم غالباً عن صور أو عمليات مسح ضوئي غير مضغوطة بدقة عالية، وخطوط مكرّرة بعد التعديلات المتتالية، وبيانات وصفية ضخمة. يزن مستند النص المصدّر من Word بين 30 و200 كيلوبايت فقط، بينما تتجاوز خمس صفحات من صور هاتف بدقة 12 ميجابكسل حاجز 15 ميجابايت بسهولة."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "حماية Smart Size Guard وتنظيف البيانات الوصفية",
+              "paragraphs": [
+                "تحوّل أدوات عديدة ملفات المتجهات الصغيرة بحجم 50 كيلوبايت إلى صور JPEG، فتضاعف حجمها أربع مرات. يقارن نظام Smart Size Guard عدد البايتات بين الطرق المتاحة ويضمن عدم كِبَر الملف النهائي مطلقاً. كما يزيل وضع بدون فقدان أسماء المؤلفين وتواريخ التعديل الزائدة."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات ضغط ملف PDF عبر PDF-Converter7",
+          "paragraphs": [
+            "يمكنك تحسين ملف واحد أو دفعة كاملة خلال ثوانٍ مباشرة داخل متصفحك:"
+          ],
+          "bullets": [
+            "افتح أداة ضغط PDF، أو الضغط الدفعي لتقليص عدة ملفات معاً داخل أرشيف ZIP.",
+            "ارفع الملف الكبير أو اسحب عدة مستندات دفعة واحدة إلى مساحة العمل.",
+            "اختر بدون فقدان لحفظ المتجهات، أو موصى به لتوازن 1.35x، أو أقصى ضغط للحدود الصارمة جداً.",
+            "اضغط زر البدء وراجع الحجم الأصلي والحجم الجديد ونسبة التوفير الدقيقة قبل التنزيل."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "أمثلة عملية وحدود الرفع الشائعة في البوابات",
+          "paragraphs": [
+            "تحدد معظم الجامعات حجماً أقصى بين 2 و5 ميجابايت، وتفرض بوابات التأشيرات غالباً ما بين 500 كيلوبايت و1 ميجابايت، بينما تسمح Gmail وOutlook بنحو 20 إلى 25 ميجابايت. يخفّض الوضع الموصى به مسوح الهويات والكتالوجات بسرعة مع بقاء الأرقام واضحة للغاية."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "الضغط المحلي في المتصفح مقابل الخدمات السحابية",
+              "paragraphs": [
+                "تفيد الخوادم السحابية المعتمدة على Ghostscript مع ملفات الطباعة الضخمة بحجم 200 ميجابايت، لكنها تتطلب رفع بياناتك المالية والانتظار في طوابير. أما ملفات المكتب من 1 إلى 50 ميجابايت فتُعالَج محلياً فوراً وبخصوصية كاملة."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ماذا تفعل عندما لا يصغر الملف إلا قليلاً؟",
+          "paragraphs": [
+            "إذا بقي ملف متجهي بحجم 90 كيلوبايت ثابتاً، فهو مضغوط مسبقاً عبر تدفقات Flate ولا يحتوي صوراً ثقيلة. احذف الصفحات غير اللازمة أو قسّم الفصول عبر Split PDF، واقطع حواف المكتب الداكنة قبل تحويل الصور عبر JPG to PDF، وفكّ حماية الملفات المقفلة أولاً باستخدام Unlock PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "أي وضع ضغط يحافظ على أعلى حدّة للنصوص؟",
+          "answer": "يحفظ وضع بدون فقدان الخطوط المتجهية الأصلية دون أي تغيير في البكسلات. أما الوضع الموصى به فيحافظ على وضوح ممتاز للمسوحات الضوئية مع خفض وزن الصور بدرجة كبيرة."
+        },
+        {
+          "question": "هل يمكنني ضغط عدة ملفات PDF في وقت واحد؟",
+          "answer": "نعم. اسحب عدة ملفات مباشرة إلى أداة الضغط أو استخدم Batch PDF Compression لتنزيل جميع الملفات المحسّنة معاً داخل ملف ZIP واحد منظّم."
+        },
+        {
+          "question": "هل يضمن الموقع ألا يكبر حجم الملف بعد الضغط؟",
+          "answer": "نعم. يفحص نظام Smart Size Guard أطوال البايتات في كل طريقة ويعيد دائماً أصغر ملف PDF صالح متاح دون إضعاف المتجهات بلا داعٍ."
+        }
+      ],
+      "conclusion": [
+        "لم يعد تصغير ملفات PDF الضخمة يعني التضحية بوضوح القراءة أو مواجهة رفض البوابات. جرّب الآن أداة [ضغط PDF](/compress-pdf) في PDF-Converter7 وتحقّق من نسبة التوفير الفعلية محلياً داخل متصفحك بأمان."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "zh",
+      "slug": "yasuo-pdf-wenjian-da-xiao-bao-chi-qing-xi",
+      "title": "压缩 PDF：如何在不损失可读性的前提下减小文件体积",
+      "shortTitle": "清晰无糊压缩 PDF",
+      "category": "优化指南",
+      "tags": [
+        "压缩 PDF",
+        "优化 PDF",
+        "文件大小",
+        "邮件附件"
+      ],
+      "seoTitle": "压缩 PDF：在线减小文件体积且保持文字清晰",
+      "seoDescription": "了解 PDF 文件变大的原因，掌握在浏览器本地无损压缩与智能图片优化方法，轻松满足 200KB、500KB 或 2MB 上传限制并保持文字清晰。",
+      "keywords": [
+        "压缩 PDF",
+        "减小 PDF 文件大小",
+        "无损压缩 PDF",
+        "在线优化 PDF",
+        "PDF 体积变小免费"
+      ],
+      "featuredImageAlt": "在 PDF-Converter7 中使用智能压缩预设干净地减小 PDF 文件体积",
+      "visualGuideAlt": "压缩 PDF 前后对比示意图，将 54 KB 图片 PDF 缩小 35% 至 35 KB 并标注上传上限",
+      "visualGuideCaption": "实测样本压缩效果（54 KB 降至 35 KB，节省 35%），结合矢量保留、100 KB–2 MB 门户上限与 Smart Size Guard。",
+      "excerpt": "遇到 2 MB 或 5 MB 的上传大小限制？本文说明 PDF 体积膨胀的原因，教你快速瘦身同时保证文字锐利清晰。",
+      "readTime": "3 分钟",
+      "intro": [
+        "截止日期前最常见的问题是网站提示超过 2 MB 限制，邮箱也常拒收大附件。",
+        "掌握无损压缩与智能图片优化，即可在浏览器中缩小 PDF 并保持文字清晰。"
+      ],
+      "sections": [
+        {
+          "heading": "PDF 体积变大的原因",
+          "paragraphs": [
+            "体积膨胀通常源于三个主要原因：未经压缩的高分辨率相机照片或扫描件、多次保存编辑后残留的重复字体子集，以及冗长的创作元数据和未整理的对象流结构。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "纯文字与扫描件的差异",
+              "paragraphs": [
+                "Word 导出的文字 PDF 往往不足 200 KB，但多张高清照片可轻易超过 15 MB。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "在浏览器分步压缩 PDF",
+          "paragraphs": [
+            "全程在浏览器本地完成无水印压缩，无需担心敏感证件上传至陌生服务器："
+          ],
+          "bullets": [
+            "第一步：打开压缩 PDF 工具并拖入文件。",
+            "第二步：选择推荐、极限或目标大小预设。",
+            "第三步：执行压缩并查看前后体积对比。",
+            "第四步：确认文字清晰后下载结果。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "常见门户限制与建议",
+          "paragraphs": [
+            "绝大多数高校录取平台将成绩单限制在 2 到 5 MB，政府签证系统常见 500 KB 到 1 MB 上限，邮箱通常在 20 MB 左右。推荐模式可兼顾体积与清晰度。"
+          ],
+          "bullets": [
+            "多文件可切换批量压缩打包 ZIP。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "为什么部分文件无法继续缩小",
+          "paragraphs": [
+            "若 90 KB 的纯矢量文档压缩后体积不变，说明它已采用紧凑编码且没有大位图。可改用删除空白页或拆分 PDF 减重，扫描件则可尝试目标大小模式。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "智能防膨胀保护",
+              "paragraphs": [
+                "若压缩后反而变大，工具会自动保留更小的原始文件。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "压缩会上传文件吗？",
+          "answer": "不会，所有压缩与图片优化均在浏览器本地内存中完成，护照、成绩单和合同绝不会上传到远程服务器。"
+        },
+        {
+          "question": "如何满足 200KB 或 500KB 限制？",
+          "answer": "在预设中选择目标大小模式并输入 200 KB 或 500 KB 上限，工具会自动调整分辨率并在下载前供你检查文字清晰度。"
+        },
+        {
+          "question": "能一次压缩多个 PDF 吗？",
+          "answer": "可以，只需切换到批量压缩 PDF 工具即可一次处理多份文档，并在完成后一键打包下载为 ZIP 文件。"
+        }
+      ],
+      "conclusion": [
+        "缩小超大 PDF 再也不必在上传失败与文字模糊之间妥协。立即打开 [压缩 PDF](/compress-pdf) 在浏览器中安全查看精确节省量。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "ja",
+      "slug": "pdf-asshuku-yoryo-sagen-gashitsu-iji",
+      "title": "PDF を圧縮する方法：読みやすさを保ちながらファイル容量を削減",
+      "shortTitle": "くっきり PDF 圧縮ガイド",
+      "category": "最適化ガイド",
+      "tags": [
+        "PDF 圧縮",
+        "PDF 最適化",
+        "ファイル容量",
+        "メール添付"
+      ],
+      "seoTitle": "PDF 圧縮：文字のにじみを防ぎ容量を減らす方法",
+      "seoDescription": "PDF が重くなる原因と、ブラウザ内で文字をくっきり保ったまま圧縮する手順を解説。可逆圧縮・目標サイズ・バッチ ZIP まで網羅しています。",
+      "keywords": [
+        "PDF 圧縮",
+        "PDF 容量を減らす",
+        "PDF 軽量化 画質維持",
+        "PDF 最適化 オンライン",
+        "PDF サイズ縮小 無料"
+      ],
+      "featuredImageAlt": "PDF-Converter7 のスマート圧縮プリセットで PDF の容量をきれいに縮小するイメージ",
+      "visualGuideAlt": "写真 PDF を 54 KB から 35 KB へ 35% 削減する圧縮前後比較と容量制限プリセット図解",
+      "visualGuideCaption": "検証済み圧縮例（54 KB から 35 KB、35% 削減）。ベクター保持、100 KB〜2 MB の上限目安、Smart Size Guard を併記。",
+      "excerpt": "2 MB や 5 MB のアップロード上限に困っていませんか？PDF が重くなる原因と、文字を鮮明に保ったまま軽量化する方法を紹介します。",
+      "readTime": "3 分",
+      "intro": [
+        "締切直前に「2 MB 上限を超えています」と出たり、メール添付が弾かれたりしがちです。",
+        "この記事はブラウザで文字をにじませず PDF を縮小する方法を紹介します。"
+      ],
+      "sections": [
+        {
+          "heading": "PDF が肥大化する主な原因",
+          "paragraphs": [
+            "PDF が大きくなる主な原因は、未圧縮の高解像度写真やスキャン画像、繰り返しの編集で残る重複フォント、さらに冗長なメタデータや未整理のオブジェクト構造です。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "テキスト中心と写真 PDF の違い",
+              "paragraphs": [
+                "Word 文書は 30〜200 KB でも、スマホ写真 5 枚で 15 MB を超えます。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ブラウザで PDF を圧縮する手順",
+          "paragraphs": [
+            "機密書類を外部へ送信せず、ブラウザ内ローカルで透かしなし圧縮が行えます："
+          ],
+          "bullets": [
+            "手順1：PDF 圧縮を開きファイルを追加。",
+            "手順2：推奨・最大・目標サイズから選択。",
+            "手順3：圧縮を実行し削減量を確認。",
+            "手順4：文字を確認してダウンロード。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "提出上限とおすすめ設定",
+          "paragraphs": [
+            "大学出願は 2〜5 MB、ビザ申請は 500 KB〜1 MB、メールは 20 MB 前後が一般的です。推奨モードなら身分証の数字をくっきり残したまま軽量化できます。"
+          ],
+          "bullets": [
+            "複数ファイルはバッチ圧縮で ZIP 化できます。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "縮まないファイルの対処法",
+          "paragraphs": [
+            "90 KB 程度のベクター文書が縮まない場合は既に最適化済みです。不要ページの削除や PDF 分割、またはスキャン向けの目標サイズ指定を活用してください。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "サイズ増加防止ガード",
+              "paragraphs": [
+                "圧縮後に大きくなった場合は元の小さいファイルを自動保持します。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ファイルはサーバーへ送られますか？",
+          "answer": "いいえ、圧縮と画像最適化はすべてお使いのブラウザ内メモリだけで完結し、書類がサーバーへ送信されることはありません。"
+        },
+        {
+          "question": "500 KB や 200 KB 以下にできますか？",
+          "answer": "目標サイズ指定モードで 200 KB や 500 KB を入力すれば自動で画質を調整でき、ダウンロード前に読みやすさも確認可能です。"
+        },
+        {
+          "question": "複数 PDF をまとめて圧縮できますか？",
+          "answer": "はい、バッチ PDF 圧縮で ZIP 保存できます。"
+        }
+      ],
+      "conclusion": [
+        "今すぐ [PDF 圧縮](/compress-pdf) を試して、安全に容量を削減しましょう。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "ko",
+      "slug": "pdf-apchuk-yongnyang-juligi-hwajil-yuji",
+      "title": "PDF 압축: 가독성을 잃지 않고 파일 용량을 줄이는 방법",
+      "shortTitle": "선명한 PDF 압축 가이드",
+      "category": "최적화 가이드",
+      "tags": [
+        "PDF 압축",
+        "PDF 최적화",
+        "파일 용량",
+        "이메일 첨부"
+      ],
+      "seoTitle": "PDF 압축: 글자 번짐 없이 용량 줄이는 방법",
+      "seoDescription": "PDF 파일이 커지는 원인을 알아보고 무손실 압축과 스마트 이미지 최적화로 브라우저에서 선명하게 용량을 줄이는 방법을 확인하세요.",
+      "keywords": [
+        "PDF 압축",
+        "PDF 용량 줄이기",
+        "PDF 화질 유지 압축",
+        "PDF 온라인 최적화",
+        "PDF 파일 크기 줄이기 무료"
+      ],
+      "featuredImageAlt": "PDF-Converter7의 스마트 압축 프리셋으로 PDF 파일 크기를 깔끔하게 줄이는 화면",
+      "visualGuideAlt": "54 KB 사진 PDF를 35 KB로 35% 줄인 전후 비교와 포털 용량 제한 안내 다이어그램",
+      "visualGuideCaption": "검증된 압축 예시(54 KB에서 35 KB, 35% 절감): 벡터 보존, 100 KB–2 MB 포털 제한 및 Smart Size Guard 적용.",
+      "excerpt": "2 MB 또는 5 MB 업로드 제한에 막히셨나요? PDF가 무거워지는 이유와 글자를 또렷하게 유지하며 용량을 크게 줄이는 법을 알려드립니다.",
+      "readTime": "3분",
+      "intro": [
+        "마감 직전에 대학 입학, 비자 신청, 채용 사이트에서 '파일 크기가 최대 허용 용량(2 MB)을 초과했습니다'라는 안내를 보면 크게 당황하게 됩니다. 이메일 서버 역시 20 MB 또는 25 MB를 넘는 첨부 파일을 자주 반송합니다.",
+        "지나치게 강한 압축은 작은 각주와 숫자를 흐릿하게 만듭니다. 이 가이드는 PDF 용량이 커지는 원인과 PDF-Converter7의 브라우저 압축 프리셋, 잘 줄어들지 않는 파일의 현실적인 해결법을 정리했습니다."
+      ],
+      "sections": [
+        {
+          "heading": "PDF 파일 크기가 유독 커지는 이유",
+          "paragraphs": [
+            "PDF 용량이 불어나는 핵심 원인은 압축되지 않은 고해상도 사진과 스캔본, 여러 번 편집하며 중복 저장된 글꼴, 그리고 긴 메타데이터와 비효율적 구조입니다. Word에서 바로 내보낸 텍스트 PDF는 보통 30 KB~200 KB 수준이지만, 1200만 화소 스마트폰 사진 5장을 합치면 15 MB를 쉽게 넘어갑니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard와 메타데이터 정리",
+              "paragraphs": [
+                "일부 단순한 온라인 도구는 50 KB짜리 작은 벡터 PDF까지 무작정 JPEG 이미지로 바꿔 용량을 네 배로 키웁니다. Smart Size Guard는 각 방식의 실제 바이트를 비교해 원본보다 커지지 않도록 보장하며, 무손실 모드는 불필요한 작성자 정보와 수정 이력까지 로컬에서 깔끔하게 지웁니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF-Converter7에서 단계별로 PDF 압축하기",
+          "paragraphs": [
+            "별도 프로그램 설치 없이 브라우저 안에서 단일 파일이나 여러 문서를 몇 초 만에 최적화할 수 있습니다."
+          ],
+          "bullets": [
+            "PDF 압축 도구를 열거나, 2개 이상의 파일을 ZIP으로 묶어 줄이려면 일괄 압축 기능을 선택하세요.",
+            "용량이 큰 PDF를 업로드하거나 여러 파일을 작업 영역으로 끌어다 놓으세요.",
+            "픽셀 손실이 없는 무손실, 균형 잡힌 1.35x 권장, 엄격한 제한에 맞춘 최대 중 원하는 프리셋을 고르세요.",
+            "압축 시작 후 원본 크기, 압축 크기, 절감 비율을 확인한 다음 안전하게 다운로드하세요."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "실제 활용 사례와 포털별 업로드 제한",
+          "paragraphs": [
+            "대부분의 대학 포털은 성적표와 포트폴리오를 2 MB~5 MB로 제한하며, 비자 신청 사이트는 500 KB~1 MB처럼 엄격한 기준을 적용합니다. Gmail과 Outlook은 보통 20 MB~25 MB 안팎입니다. 권장 모드는 신분증 스캔과 홍보 자료의 용량을 크게 줄이면서도 숫자와 글씨를 또렷하게 유지합니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "로컬 브라우저 압축과 클라우드 압축 비교",
+              "paragraphs": [
+                "원격 서버에서 Ghostscript를 돌리는 클라우드 서비스는 200 MB 인쇄용 카탈로그에는 강하지만 민감한 금융 서류를 외부로 전송하고 대기해야 합니다. 일반적인 1 MB~50 MB 업무 문서는 브라우저 로컬 처리가 즉시 끝나며 보안에도 유리합니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF 용량이 거의 줄어들지 않을 때 해결법",
+          "paragraphs": [
+            "90 KB 벡터 문서가 그대로 유지된다면 이미 Flate 압축과 객체 스트림이 적용된 상태입니다. 불필요한 페이지를 삭제하거나 Split PDF로 챕터별 분할하는 편이 가장 효과적입니다. 사진 PDF는 JPG to PDF 전에 어두운 여백을 먼저 자르고, 암호가 걸린 파일은 Unlock PDF로 해제한 뒤 압축하세요."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "글자를 가장 선명하게 유지하는 압축 모드는 무엇인가요?",
+          "answer": "무손실 모드는 원본 벡터 글꼴과 픽셀을 전혀 건드리지 않습니다. 권장 모드는 스캔 이미지 용량을 크게 낮추면서도 뛰어난 가독성을 지켜 줍니다."
+        },
+        {
+          "question": "여러 개의 PDF 파일을 한꺼번에 압축할 수 있나요?",
+          "answer": "네, 가능합니다. 여러 파일을 직접 끌어다 놓거나 Batch PDF Compression을 열어 최적화된 모든 PDF를 하나의 ZIP 파일로 묶어 내려받을 수 있습니다."
+        },
+        {
+          "question": "압축한 PDF가 원본보다 더 커질 일은 없나요?",
+          "answer": "전혀 없습니다. Smart Size Guard가 모든 처리 결과의 바이트 길이를 비교해 항상 가장 작은 정상 PDF 파일만 제공합니다."
+        }
+      ],
+      "conclusion": [
+        "이제 무거운 PDF를 줄이려고 업로드 실패와 흐릿한 글씨 사이에서 고민할 필요가 없습니다. 지금 PDF-Converter7의 [PDF 압축](/compress-pdf) 도구를 실행해 브라우저 로컬에서 안전하게 정확한 용량 절감 결과를 확인해 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "hi",
+      "slug": "pdf-compress-kaise-kare-size-kam-bina-dhundhlepan",
+      "title": "PDF कंप्रेस करें: पठनीयता खोए बिना फ़ाइल साइज कैसे कम करें",
+      "shortTitle": "साफ़ PDF कंप्रेस गाइड",
+      "category": "ऑप्टिमाइज़ेशन गाइड",
+      "tags": [
+        "PDF कंप्रेस",
+        "PDF ऑप्टिमाइज़",
+        "फ़ाइल साइज",
+        "ईमेल अटैचमेंट"
+      ],
+      "seoTitle": "PDF कंप्रेस: बिना धुंधलेपन फ़ाइल साइज कम करें",
+      "seoDescription": "जानें कि PDF फ़ाइलें बड़ी क्यों हो जाती हैं और बिना अक्षर धुंधले किए ब्राउज़र में लॉसलेस व स्मार्ट प्रीसेट से PDF साइज कैसे कम करें।",
+      "keywords": [
+        "PDF कंप्रेस",
+        "PDF साइज कम करें",
+        "बिना क्वालिटी खोए PDF कंप्रेस",
+        "PDF ऑनलाइन ऑप्टिमाइज़",
+        "PDF छोटा करें फ्री"
+      ],
+      "featuredImageAlt": "PDF-Converter7 के स्मार्ट प्रीसेट से PDF फ़ाइल साइज साफ़ तरीके से कम करने का दृश्य",
+      "visualGuideAlt": "54 KB फोटो PDF को 35% घटाकर 35 KB करने की पहले और बाद की तुलना व पोर्टल साइज सीमाएँ",
+      "visualGuideCaption": "सत्यापित सैंपल संपीड़न (54 KB से 35 KB, 35% बचत): वेक्टर सुरक्षा, 100 KB–2 MB पोर्टल सीमाएँ और Smart Size Guard।",
+      "excerpt": "क्या 2 MB या 5 MB की अपलोड सीमा परेशान कर रही है? जानिए PDF भारी क्यों होती है और साफ़ टेक्स्ट रखते हुए इसे कैसे छोटा करें।",
+      "readTime": "3 मिनट",
+      "intro": [
+        "डेडलाइन पर 'फ़ाइल 2 MB से बड़ी है' का एरर तनाव देता है। ईमेल भी भारी अटैचमेंट रोकते हैं।",
+        "यह गाइड बताती है कि बिना टेक्स्ट धुंधला किए ब्राउज़र में PDF साइज कैसे कम करें।"
+      ],
+      "sections": [
+        {
+          "heading": "PDF फ़ाइलें इतनी बड़ी क्यों हो जाती हैं",
+          "paragraphs": [
+            "भारी फ़oto, डुप्लिकेट फ़ॉन्ट और मेटाडेटा PDF का साइज बढ़ाते हैं। Word PDF 30–200 KB की होती है, पाँच फ़ोटो 15 MB तक।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard और मेटाडेटा की सफ़ाई",
+              "paragraphs": [
+                "कई साधारण ऑनलाइन टूल 50 KB की छोटी वेक्टर PDF को JPEG चित्र बना देते हैं, जिससे उसका आकार चार गुना बढ़ जाता है। Smart Size Guard सभी तरीकों के बाइट्स मापता है और आउटपुट को कभी बड़ा नहीं होने देता। लॉसलेस मोड अनावश्यक लेखक नाम व तारीख़ें भी हटा देता है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF-Converter7 पर PDF कंप्रेस करने के चरण",
+          "paragraphs": [
+            "ब्राउज़र के भीतर ही कुछ सेकंड में एक या अनेक फ़ाइलों का आकार आसानी से घटाएँ:"
+          ],
+          "bullets": [
+            "PDF कंप्रेस खोलें, या दो से अधिक फ़ाइलों को ZIP में घटाने के लिए बैच संपीड़न चुनें।",
+            "अपनी बड़ी PDF अपलोड करें या कई फ़ाइलें सीधे ड्रॉपज़ोन में डालें।",
+            "वेक्टर सुरक्षित रखने हेतु लॉसलेस, संतुलित 1.35x के लिए अनुशंसित, या सख़्त सीमाओं हेतु अधिकतम मोड चुनें।",
+            "संपीड़न चलाकर मूल आकार, नया आकार और प्रतिशत बचत जाँचने के बाद सुरक्षित डाउनलोड करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "व्यावहारिक उदाहरण और सामान्य पोर्टल सीमाएँ",
+          "paragraphs": [
+            "यूनिवर्सिटी 2–5 MB और वीज़ा पोर्टल 500 KB–1 MB माँगते हैं। अनुशंसित मोड अंक साफ़ रखता है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ब्राउज़र संपीड़न बनाम क्लाउड टूल",
+              "paragraphs": [
+                "Ghostscript आधारित क्लाउड सर्वर 200 MB प्रिंट कैटलॉग के लिए उपयुक्त हैं, पर उनमें निजी दस्तावेज़ बाहर अपलोड कर प्रतीक्षा करनी पड़ती है। सामान्य 1 MB से 50 MB दफ़्तरी फ़ाइलों के लिए स्थानीय ब्राउज़र प्रोसेसिंग तेज़ और गोपनीय रहती है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "जब PDF मुश्किल से कम हो तो क्या करें",
+          "paragraphs": [
+            "90 KB की टेक्स्ट फ़ाइल पहले से संपीड़ित है। फ़ालतू पेज हटाएँ या Split PDF से बाँटें। लॉक फ़ाइल पहले Unlock PDF से खोलें।"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "कौन-सा मोड टेक्स्ट को सबसे साफ़ रखता है?",
+          "answer": "लॉसलेस मोड मूल वेक्टर फ़ॉन्ट और पिक्सल बिल्कुल अपरिवर्तित रखता है। अनुशंसित मोड स्कैन की छवि का वजन तेज़ी से घटाते हुए बढ़िया पठनीयता बनाए रखता है।"
+        },
+        {
+          "question": "क्या मैं एक साथ कई PDF कंप्रेस कर सकता हूँ?",
+          "answer": "जी हाँ। कई फ़ाइलें एक साथ डालें या Batch PDF Compression चुनकर सभी ऑप्टिमाइज़्ड PDF को एक ही ZIP पैकेज में डाउनलोड करें।"
+        },
+        {
+          "question": "क्या कंप्रेस करने से फ़ाइल बड़ी हो सकती है?",
+          "answer": "बिल्कुल नहीं। Smart Size Guard हर विधि के आउटपुट बाइट की तुलना करके हमेशा सबसे छोटी वैध PDF फ़ाइल ही प्रदान करता है।"
+        }
+      ],
+      "conclusion": [
+        "अब भारी PDF को छोटा करने के लिए खराब क्वालिटी या अपलोड एरर चुनने की ज़रूरत नहीं। आज ही PDF-Converter7 पर [PDF कंप्रेस](/compress-pdf) खोलें और ब्राउज़र में सुरक्षित रूप से सटीक साइज बचत देखें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "tr",
+      "slug": "pdf-sikistirma-boyut-kucultme-kalite-bozulmadan",
+      "title": "PDF Sıkıştırma: Okunabilirliği Bozmadan Dosya Boyutunu Küçültme",
+      "shortTitle": "Net PDF Sıkıştırma Rehberi",
+      "category": "Optimizasyon Rehberleri",
+      "tags": [
+        "PDF Sıkıştırma",
+        "PDF Optimizasyonu",
+        "Dosya Boyutu",
+        "E-posta Ekleri"
+      ],
+      "seoTitle": "PDF Sıkıştırma: Bulanıklaşmadan Boyut Küçültün",
+      "seoDescription": "PDF dosyalarının neden büyüdüğünü öğrenin ve kayıpsız sıkıştırma ile akıllı ön ayarlar sayesinde tarayıcıda net şekilde PDF boyutunu küçültün.",
+      "keywords": [
+        "PDF sıkıştırma",
+        "PDF boyut küçültme",
+        "kalite bozulmadan PDF küçültme",
+        "PDF optimize et online",
+        "ücretsiz PDF sıkıştır"
+      ],
+      "featuredImageAlt": "PDF-Converter7 akıllı sıkıştırma ön ayarlarıyla PDF dosya boyutunu temiz şekilde küçültme",
+      "visualGuideAlt": "54 KB fotoğraflı PDF dosyasını %35 küçülterek 35 KB yapan önce ve sonra karşılaştırması ve portal sınırları",
+      "visualGuideCaption": "Doğrulanmış örnek sıkıştırma (54 KB'den 35 KB'ye, %35 tasarruf): vektör koruma, 100 KB–2 MB sınırları ve Smart Size Guard.",
+      "excerpt": "2 MB veya 5 MB yükleme sınırına mı takıldınız? PDF'lerin neden şiştiğini ve metni bulanıklaştırmadan nasıl küçülteceğinizi öğrenin.",
+      "readTime": "3 dk",
+      "intro": [
+        "Son teslim tarihinden hemen önce burs, vize veya iş başvuru sitesinde 'Dosya maksimum yükleme boyutunu (2 MB) aşıyor' uyarısı görmek oldukça streslidir. E-posta sunucuları da 20 MB ile 25 MB üzerindeki ekleri sıkça reddeder.",
+        "Aşırı sert sıkıştırma küçük dipnotları ve rakamları okunaksız hale getirir. Bu rehber PDF'lerin neden büyüdüğünü, PDF-Converter7 üzerindeki yerel seçenekleri ve dosya küçülmediğinde işe yarayan pratik çözümleri anlatır."
+      ],
+      "sections": [
+        {
+          "heading": "PDF Dosyaları Neden Bu Kadar Büyür?",
+          "paragraphs": [
+            "Şişkin boyut genellikle sıkıştırılmamış yüksek çözünürlüklü fotoğraf ve taramalardan, tekrarlanan düzenlemelerle çoğalan yazı tipi alt kümelerinden ve uzun meta verilerden kaynaklanır. Word çıktısı metin PDF'leri 30 KB–200 KB iken beş adet 12 megapiksel telefon fotoğrafı kolayca 15 MB üzerine çıkar."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard ve Meta Veri Temizliği",
+              "paragraphs": [
+                "Basit çevrimiçi araçların çoğu 50 KB'lik vektör PDF'leri körü körüne JPEG görsele çevirip dört kat büyütür. Smart Size Guard her yöntemin bayt uzunluğunu karşılaştırır ve çıktının asla daha büyük olmamasını sağlar. Kayıpsız mod ayrıca gereksiz yazar adlarını ve tarihleri yerelde temizler."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF-Converter7 ile Adım Adım PDF Sıkıştırma",
+          "paragraphs": [
+            "Tek dosyayı veya tüm toplu listeyi tarayıcınızda saniyeler içinde optimize edin:"
+          ],
+          "bullets": [
+            "PDF Sıkıştırma aracını açın veya birden çok dosyayı ZIP olarak almak için toplu sıkıştırmayı seçin.",
+            "Büyük PDF dosyanızı yükleyin ya da birden fazla belgeyi sürükleyip bırakın.",
+            "Sıfır piksel kaybı için Kayıpsız, dengeli 1.35x optimizasyon için Önerilen veya katı sınırlar için Maksimum seçeneğini belirleyin.",
+            "Sıkıştırmayı başlatın; indirmeden önce eski boyutu, yeni boyutu ve tasarruf yüzdesini kontrol edin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Gerçek Kullanım Örnekleri ve Portal Sınırları",
+          "paragraphs": [
+            "Üniversiteler çoğunlukla 2 MB ile 5 MB sınırı koyar, vize portalları sıkça 500 KB–1 MB ister, Gmail ve Outlook ise yaklaşık 20 MB–25 MB sınırında durur. Önerilen mod kimlik taramaları ve katalogları hafifletirken rakamları ve ince yazıları net tutar."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Yerel Tarayıcı Sıkıştırması ve Bulut Araçları Farkı",
+              "paragraphs": [
+                "Ghostscript çalıştıran bulut sunucuları 200 MB baskı kataloglarında güçlüdür ancak özel ekstreleri internete yükleyip kuyruk bekletir. Günlük 1 MB–50 MB ofis dosyaları için tarayıcıda yerel sıkıştırma anında tamamlanır ve gizliliği korur."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bir PDF Neredeyse Hiç Küçülmüyorsa Ne Yapmalı?",
+          "paragraphs": [
+            "90 KB boyutundaki vektör dosya değişmiyorsa zaten Flate akışlarıyla sıkıştırılmıştır. Gereksiz sayfaları silin veya büyük ekleri Split PDF ile bölümlere ayırın. Telefon fotoğraflarında koyu kenarları JPG to PDF öncesinde kırpın. Parolalı belgeleri önce Unlock PDF ile açın."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Metni en keskin tutan sıkıştırma modu hangisidir?",
+          "answer": "Kayıpsız mod orijinal vektör yazı tiplerini hiç bozmadan korur. Önerilen mod ise tarama görüntülerinin ağırlığını önemli ölçüde düşürürken yüksek okunabilirlik sunar."
+        },
+        {
+          "question": "Birden fazla PDF dosyasını aynı anda sıkıştırabilir miyim?",
+          "answer": "Evet. Birden fazla dosyayı doğrudan bırakın veya Batch PDF Compression ile tüm optimize edilmiş PDF'leri tek ZIP paketi olarak indirin."
+        },
+        {
+          "question": "Sıkıştırılan dosya orijinalinden daha büyük olabilir mi?",
+          "answer": "Hayır. Smart Size Guard her çıktının gerçek bayt sayısını karşılaştırır ve her zaman en küçük geçerli PDF dosyasını teslim eder."
+        }
+      ],
+      "conclusion": [
+        "Büyük PDF dosyalarını küçültmek artık yükleme hatasıyla bulanık yazı arasında seçim yapmak anlamına gelmiyor. Şimdi PDF-Converter7 üzerindeki [PDF Sıkıştır](/compress-pdf) aracını deneyin ve gerçek tasarrufu tarayıcınızda güvenle görün."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "pl",
+      "slug": "kompresja-pdf-zmniejsz-rozmiar-bez-utraty-jakosci",
+      "title": "Kompresja PDF: jak zmniejszyć rozmiar pliku bez utraty czytelności",
+      "shortTitle": "Kompresja PDF bez rozmycia",
+      "category": "Poradniki optymalizacji",
+      "tags": [
+        "Kompresja PDF",
+        "Optymalizacja PDF",
+        "Rozmiar pliku",
+        "Załączniki e-mail"
+      ],
+      "seoTitle": "Kompresja PDF: zmniejsz rozmiar pliku bez rozmycia",
+      "seoDescription": "Sprawdź, dlaczego pliki PDF tak bardzo rosną i jak kompresować je w przeglądarce bez rozmytego tekstu dzięki trybowi bezstratnemu i Smart Size Guard.",
+      "keywords": [
+        "kompresja PDF",
+        "zmniejsz rozmiar PDF",
+        "kompresja PDF bez utraty jakości",
+        "optymalizacja PDF online",
+        "odchudź plik PDF za darmo"
+      ],
+      "featuredImageAlt": "Czyste zmniejszenie rozmiaru pliku PDF dzięki inteligentnym profilom kompresji w PDF-Converter7",
+      "visualGuideAlt": "Porównanie przed i po zmniejszające PDF ze zdjęciami z 54 KB do 35 KB (35% mniej) wraz z limitami portali",
+      "visualGuideCaption": "Zweryfikowana kompresja próbki (54 KB do 35 KB, 35% mniej): ochrona wektorów, limity 100 KB–2 MB i Smart Size Guard.",
+      "excerpt": "Blokuje Cię limit 2 MB lub 5 MB? Dowiedz się, co powiększa PDF i jak mocno go zmniejszyć przy zachowaniu ostrego tekstu.",
+      "readTime": "3 min",
+      "intro": [
+        "Tuż przed terminem mało co stresuje tak jak komunikat „Plik przekracza maksymalny rozmiar (2 MB)” w portalu uczelni, wizy lub rekrutacji. Serwery pocztowe również często odrzucają załączniki cięższe niż 20 MB lub 25 MB.",
+        "Zbyt agresywna kompresja zamienia drobne przypisy i cyfry w nieczytelną plamę. W tym poradniku wyjaśniamy źródło dużych plików PDF, opisujemy tryby w PDF-Converter7 i pokazujemy skuteczne rozwiązania, gdy dokument nie chce się zmniejszyć."
+      ],
+      "sections": [
+        {
+          "heading": "Dlaczego pliki PDF stają się tak duże",
+          "paragraphs": [
+            "Nadmiar megabajtów wynika zwykle z nieskompresowanych zdjęć i skanów wysokiej rozdzielczości, powielonych podzbiorów czcionek po wielu poprawkach oraz rozbudowanych metadanych. Tekstowy PDF z Worda waży 30–200 KB, natomiast pięć stron ze zdjęć 12 megapikseli łatwo przekracza 15 MB."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard i usuwanie metadanych",
+              "paragraphs": [
+                "Proste kompresory online bezmyślnie zamieniają mały wektorowy PDF 50 KB w obrazy JPEG, zwiększając wagę nawet czterokrotnie. Smart Size Guard porównuje bajty każdej metody i gwarantuje, że plik wynikowy nie będzie większy. Tryb bezstratny lokalnie usuwa także zbędne nazwiska autorów i daty edycji."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: kompresja PDF w PDF-Converter7",
+          "paragraphs": [
+            "Zoptymalizuj pojedynczy dokument lub całą serię plików w przeglądarce w kilka sekund:"
+          ],
+          "bullets": [
+            "Otwórz Kompresuj PDF albo kompresję wsadową, aby zmniejszyć kilka plików jednocześnie do archiwum ZIP.",
+            "Prześlij ciężki plik PDF lub przeciągnij wiele dokumentów do obszaru roboczego.",
+            "Wybierz Bezstratny dla nietkniętych wektorów, Zalecany dla balansu 1.35x lub Maksymalny przy bardzo rygorystycznych limitach.",
+            "Uruchom kompresję i przed pobraniem sprawdź rozmiar początkowy, końcowy oraz dokładny procent oszczędności."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktyczne przykłady i częste limity portali",
+          "paragraphs": [
+            "Uczelnie zwykle ustalają limity 2–5 MB, portale wizowe wymagają nieraz 500 KB–1 MB, a Gmail czy Outlook zatrzymują załączniki w okolicy 20–25 MB. Tryb Zalecany wyraźnie odchudza skany dokumentów i katalogi, zachowując pełną ostrość numerów i drobnego druku."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kompresja lokalna w przeglądarce kontra chmura",
+              "paragraphs": [
+                "Usługi chmurowe z Ghostscript sprawdzają się przy 200 MB katalogach do druku, lecz wymuszają wysyłanie poufnych wyciągów i czekanie w kolejce. Dla typowych dokumentów biurowych 1–50 MB lokalna kompresja działa natychmiast i zapewnia pełną prywatność."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Co zrobić, gdy plik PDF prawie się nie zmniejsza",
+          "paragraphs": [
+            "Jeśli wektorowy dokument 90 KB pozostaje bez zmian, używa już strumieni Flate bez ciężkich obrazów. Usuń zbędne strony lub podziel załącznik na rozdziały narzędziem Split PDF. Przed użyciem JPG to PDF przytnij ciemne tło wokół zdjęcia. Zaszyfrowane pliki najpierw otwórz w Unlock PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Który profil zapewnia najostrzejszy tekst?",
+          "answer": "Tryb Bezstratny nie zmienia oryginalnych czcionek wektorowych ani pikseli. Zalecany znacząco zmniejsza wagę skanowanych obrazów, zachowując doskonałą czytelność tekstu."
+        },
+        {
+          "question": "Czy mogę skompresować kilka plików PDF naraz?",
+          "answer": "Tak. Upuść wiele dokumentów jednocześnie albo wybierz Batch PDF Compression, aby pobrać wszystkie zoptymalizowane pliki w jednym archiwum ZIP."
+        },
+        {
+          "question": "Czy skompresowany PDF może stać się większy od oryginału?",
+          "answer": "Nie. Smart Size Guard porównuje długość każdego wyniku w bajtach i zawsze zwraca najmniejszy poprawny plik PDF bez zbędnej straty jakości."
+        }
+      ],
+      "conclusion": [
+        "Zmniejszanie dużych plików PDF nie oznacza już wyboru między błędem wysyłki a rozmytym tekstem. Uruchom teraz [Kompresuj PDF](/compress-pdf) w PDF-Converter7 i sprawdź dokładną oszczędność rozmiaru prywatnie w przeglądarce."
+      ]
+    },
+    "id": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "id",
+      "slug": "kompres-pdf-kecilkan-ukuran-tanpa-buram",
+      "title": "Kompres PDF: Cara Mengecilkan Ukuran File Tanpa Mengurangi Keterbacaan",
+      "shortTitle": "Kompres PDF Tetap Tajam",
+      "category": "Panduan Optimasi",
+      "tags": [
+        "Kompres PDF",
+        "Optimasi PDF",
+        "Ukuran File",
+        "Lampiran Email"
+      ],
+      "seoTitle": "Kompres PDF: Perkecil Ukuran Tanpa Teks Buram",
+      "seoDescription": "Pelajari alasan file PDF membengkak dan cara mengompres PDF di browser tanpa teks buram memakai mode tanpa hilang kualitas dan preset cerdas.",
+      "keywords": [
+        "kompres PDF",
+        "perkecil ukuran PDF",
+        "kompres PDF tanpa mengurangi kualitas",
+        "optimasi PDF online",
+        "kecilkan file PDF gratis"
+      ],
+      "featuredImageAlt": "Mengecilkan ukuran file PDF secara rapi memakai preset kompresi cerdas di PDF-Converter7",
+      "visualGuideAlt": "Perbandingan sebelum dan sesudah kompres PDF foto dari 54 KB menjadi 35 KB (hemat 35%) beserta batas portal",
+      "visualGuideCaption": "Hasil kompresi terverifikasi (54 KB ke 35 KB, hemat 35%) dengan perlindungan vektor, batas 100 KB–2 MB, dan Smart Size Guard.",
+      "excerpt": "Terhalang batas unggahan 2 MB atau 5 MB? Kenali penyebab PDF membesar dan cara mengecilkannya dengan teks tetap tajam.",
+      "readTime": "3 mnt",
+      "intro": [
+        "Menjelang tenggat waktu, pesan 'File melebihi batas unggahan maksimal (2 MB)' di portal kampus, visa, atau lowongan kerja sangat membuat panik. Server email pun sering menolak lampiran di atas 20 MB hingga 25 MB.",
+        "Kompresi kasar membuat catatan kaki dan angka menjadi kabur. Panduan ini membahas penyebab ukuran PDF membengkak, preset lokal PDF-Converter7, serta solusi praktis ketika file sulit diperkecil."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa File PDF Bisa Menjadi Sangat Besar",
+          "paragraphs": [
+            "Ukuran bengkak biasanya berasal dari foto atau pindaian resolusi tinggi tanpa kompresi, subset font ganda akibat suntingan berulang, serta metadata panjang. PDF teks murni dari Word umumnya 30 KB–200 KB, sedangkan lima halaman foto ponsel 12 megapiksel mudah menembus 15 MB."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard dan Kebersihan Metadata",
+              "paragraphs": [
+                "Banyak kompresor daring memaksa PDF vektor 50 KB menjadi gambar JPEG sehingga ukurannya malah membengkak empat kali lipat. Smart Size Guard membandingkan panjang byte tiap metode agar hasil tidak pernah lebih besar dari aslinya. Mode tanpa hilang juga membersihkan nama penulis dan riwayat edit."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Kompres PDF di PDF-Converter7",
+          "paragraphs": [
+            "Optimalkan satu dokumen atau sekumpulan file langsung di browser dalam hitungan detik:"
+          ],
+          "bullets": [
+            "Buka Kompres PDF, atau pilih kompresi massal bila ingin mengecilkan banyak file menjadi satu ZIP.",
+            "Unggah PDF berukuran besar atau seret beberapa dokumen ke area unggahan.",
+            "Pilih Tanpa hilang untuk vektor murni, Direkomendasikan untuk keseimbangan 1.35x, atau Maksimum bagi batas portal ketat.",
+            "Jalankan kompresi lalu periksa ukuran awal, ukuran akhir, dan persentase penghematan sebelum mengunduh."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Kasus dan Batas Unggahan Portal Umum",
+          "paragraphs": [
+            "Portal universitas kerap membatasi file di 2 MB hingga 5 MB, portal visa menetapkan 500 KB–1 MB, sedangkan Gmail dan Outlook membatasi sekitar 20 MB–25 MB. Mode Direkomendasikan menekan ukuran pindaian identitas dan katalog sambil menjaga angka tetap sangat jelas terbaca."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kompresi Lokal Browser vs Layanan Cloud",
+              "paragraphs": [
+                "Layanan cloud berbasis Ghostscript cocok untuk katalog cetak 200 MB, tetapi mengharuskan Anda mengunggah berkas sensitif dan menunggu antrean. Untuk file kerja 1 MB–50 MB, pemrosesan lokal di browser berlangsung instan dan tetap rahasia."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Solusi Saat PDF Hampir Tidak Bisa Mengecil",
+          "paragraphs": [
+            "Bila dokumen vektor 90 KB tidak menyusut, berarti isinya sudah terkompresi Flate tanpa gambar berat. Hapus halaman tidak penting atau pecah bab memakai Split PDF. Potong tepi meja gelap sebelum membuat PDF lewat JPG to PDF. Jika terkunci sandi, buka dulu memakai Unlock PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Preset mana yang menjaga teks paling tajam?",
+          "answer": "Mode Tanpa hilang mempertahankan font vektor asli tanpa mengubah piksel. Mode Direkomendasikan menekan ukuran foto pindaian dengan tetap menjaga keterbacaan sangat baik."
+        },
+        {
+          "question": "Bisakah mengompres beberapa file PDF sekaligus?",
+          "answer": "Ya. Seret banyak PDF sekaligus atau gunakan Batch PDF Compression untuk mengunduh semua dokumen hasil optimasi dalam satu paket ZIP."
+        },
+        {
+          "question": "Apakah file hasil kompresi bisa menjadi lebih besar?",
+          "answer": "Tidak. Smart Size Guard membandingkan ukuran byte dari setiap metode dan selalu memilih file PDF valid paling kecil tanpa merusak vektor."
+        }
+      ],
+      "conclusion": [
+        "Mengecilkan PDF besar kini tidak lagi memaksa Anda memilih antara gagal unggah atau teks buram. Buka [Kompres PDF](/compress-pdf) di PDF-Converter7 sekarang untuk melihat penghematan byte secara akurat dan aman langsung di browser."
+      ]
+    },
+    "th": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "th",
+      "slug": "biib-at-pdf-lot-khanat-mai-loe",
+      "title": "บีบอัด PDF: วิธีลดขนาดไฟล์ PDF โดยไม่สูญเสียความคมชัด",
+      "shortTitle": "คู่มือบีบอัดไฟล์ PDF ให้คมชัด",
+      "category": "คู่มือปรับขนาดไฟล์",
+      "tags": [
+        "บีบอัด PDF",
+        "ลดขนาด PDF",
+        "ไฟล์ขนาดเล็ก",
+        "แนบอีเมล"
+      ],
+      "seoTitle": "บีบอัด PDF: ลดขนาดไฟล์โดยไม่เบลอ ฟรีออนไลน์",
+      "seoDescription": "เรียนรู้สาเหตุที่ไฟล์ PDF ใหญ่เกินไป และวิธีบีบอัดไฟล์ PDF ให้เล็กลงอย่างคมชัดด้วยโหมดไม่สูญเสียคุณภาพและการปรับภาพอัจฉริยะในเบราว์เซอร์",
+      "keywords": [
+        "บีบอัด PDF ฟรีออนไลน์",
+        "ลดขนาดไฟล์ PDF ไม่เบลอ",
+        "ย่อขนาด PDF ส่งอีเมล",
+        "ปรับขนาด PDF 200KB",
+        "บีบอัด PDF หลายไฟล์ ZIP"
+      ],
+      "featuredImageAlt": "ลดขนาดไฟล์ PDF อย่างคมชัดด้วยค่าตั้งการบีบอัดอัจฉริยะใน PDF-Converter7",
+      "visualGuideAlt": "เปรียบเทียบไฟล์ก่อนและหลังบีบอัด PDF จาก 54 KB เหลือ 35 KB พร้อมปุ่มจำกัดขนาดพอร์ทัล",
+      "visualGuideCaption": "ผลการทดสอบจริงช่วยลดขนาด PDF ภาพถ่ายจาก 54 KB เหลือ 35 KB (ประหยัด 35%) พร้อมโหมดจำกัดขนาด 100 KB ถึง 2 MB และระบบป้องกันไฟล์ขยายใหญ่",
+      "excerpt": "ติดขีดจำกัดอัปโหลด 2 MB หรือ 5 MB ก่อนเดดไลน์ใช่ไหม เรียนรู้สาเหตุที่ PDF ใหญ่และวิธีลดขนาดไฟล์โดยที่ตัวอักษรยังอ่านง่ายคมชัด",
+      "readTime": "3 นาที",
+      "intro": [
+        "ก่อนถึงกำหนดส่งงานมักเจอแจ้งเตือนไฟล์เกิน 2 MB และอีเมลตีกลับไฟล์แนบใหญ่",
+        "คู่มือนี้สอนวิธีบีบอัด PDF ในเบราว์เซอร์ให้เล็กลงโดยยังอ่านง่ายชัดเจน"
+      ],
+      "sections": [
+        {
+          "heading": "สาเหตุที่ไฟล์ PDF มีขนาดใหญ่",
+          "paragraphs": [
+            "ขนาดไฟล์ PDF พองโตจากสามสาเหตุหลัก ได้แก่ ภาพถ่ายความละเอียดสูงหรือเอกสารสแกนที่ยังไม่บีบอัด ชุดฟอนต์ซ้ำซ้อนจากการแก้ไขหลายรอบ และข้อมูลเมตาเดตาเกินจำเป็นที่ฝังอยู่ในโครงสร้างไฟล์"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ไฟล์ข้อความต่างจากไฟล์ภาพอย่างไร",
+              "paragraphs": [
+                "PDF จาก Word เล็กกว่า 200 KB แต่ภาพถ่ายมือถือไม่กี่ใบอาจเกิน 15 MB"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนบีบอัด PDF ในเบราว์เซอร์",
+          "paragraphs": [
+            "ทำงานบนเบราว์เซอร์ภายในเครื่อง 100% ปลอดภัยและไม่มีลายน้ำติดเอกสาร:"
+          ],
+          "bullets": [
+            "ขั้น 1: เปิดเครื่องมือบีบอัดแล้ววางไฟล์ PDF",
+            "ขั้น 2: เลือกโหมดแนะนำ สูงสุด หรือกำหนดขนาดเป้าหมาย",
+            "ขั้น 3: กดบีบอัดและตรวจดูเปอร์เซ็นต์ที่ลดได้",
+            "ขั้น 4: ตรวจตัวอักษรแล้วดาวน์โหลด"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ข้อจำกัดของพอร์ทัลยอดนิยม",
+          "paragraphs": [
+            "เว็บไซต์มหาวิทยาลัยมักจำกัดขนาดไฟล์ 2–5 MB และระบบขอวีซ่ากำหนด 500 KB–1 MB ส่วนอีเมลอยู่ที่ราว 20 MB โหมดแนะนำช่วยลดขนาดภาพสแกนโดยยังรักษาความคมชัดของตัวเลขได้เป็นอย่างดี"
+          ],
+          "bullets": [
+            "มีหลายไฟล์ใช้โหมดบีบอัดเป็นชุดและโหลด ZIP"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "เมื่อไฟล์ลดขนาดต่อไม่ได้",
+          "paragraphs": [
+            "หากเอกสารข้อความขนาด 90 KB ลดขนาดต่อไม่ได้ แสดงว่าถูกบีบอัดอย่างมีประสิทธิภาพอยู่แล้ว ให้ใช้เครื่องมือลบหน้าที่ไม่จำเป็นหรือ Split PDF แยกไฟล์เป็นส่วน ๆ แทน"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ระบบกันไฟล์ใหญ่ขึ้น",
+              "paragraphs": [
+                "หากผลลัพธ์ใหญ่กว่าต้นฉบับ ระบบจะคืนไฟล์เดิมที่เล็กกว่าอัตโนมัติ"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ไฟล์ถูกอัปโหลดขึ้นเซิร์ฟเวอร์ไหม",
+          "answer": "ไม่ ทุกขั้นตอนการบีบอัดทำงานภายในหน่วยความจำเบราว์เซอร์บนเครื่องของคุณโดยตรง เอกสารสำคัญไม่ถูกอัปโหลดขึ้นเซิร์ฟเวอร์"
+        },
+        {
+          "question": "ลดให้ต่ำกว่า 200 KB หรือ 500 KB ได้ไหม",
+          "answer": "ได้ เลือกโหมดกำหนดขนาดเป้าหมายแล้วระบุ 200 KB หรือ 500 KB ระบบจะปรับสมดุลความคมชัดให้และให้ตรวจก่อนดาวน์โหลด"
+        },
+        {
+          "question": "บีบอัดหลายไฟล์พร้อมกันได้ไหม",
+          "answer": "ได้ ด้วยเครื่องมือบีบอัดเป็นชุดพร้อมดาวน์โหลด ZIP"
+        }
+      ],
+      "conclusion": [
+        "การลดขนาด PDF ไม่จำเป็นต้องแลกกับตัวอักษรเบลอหรือเสี่ยงข้อมูลรั่ว ลองใช้ [บีบอัด PDF](/compress-pdf) บน PDF-Converter7 เพื่อดูจำนวนไบต์ที่ประหยัดได้จริงทันที"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "vi",
+      "slug": "nen-pdf-giam-dung-luong-khong-mo",
+      "title": "Nén PDF: Cách giảm dung lượng file PDF mà vẫn rõ nét",
+      "shortTitle": "Hướng dẫn nén PDF không bị mờ",
+      "category": "Hướng dẫn tối ưu hóa",
+      "tags": [
+        "Nén PDF",
+        "Giảm dung lượng",
+        "Tối ưu PDF",
+        "Đính kèm email"
+      ],
+      "seoTitle": "Nén PDF: Giảm dung lượng file PDF không mờ miễn phí",
+      "seoDescription": "Tìm hiểu vì sao file PDF nặng và cách nén PDF gọn nhẹ giữ chữ sắc nét bằng nén không mất dữ liệu và tối ưu ảnh ngay trong trình duyệt.",
+      "keywords": [
+        "nén PDF miễn phí online",
+        "giảm dung lượng PDF không mờ",
+        "tối ưu PDF gửi email",
+        "nén PDF dưới 200KB",
+        "nén nhiều file PDF ZIP"
+      ],
+      "featuredImageAlt": "Giảm dung lượng file PDF sắc nét bằng các mức nén thông minh trên PDF-Converter7",
+      "visualGuideAlt": "So sánh trước và sau khi nén PDF từ 54 KB xuống 35 KB cùng các mức giới hạn cổng nộp",
+      "visualGuideCaption": "Thử nghiệm thực tế giảm PDF ảnh từ 54 KB xuống 35 KB (tiết kiệm 35%) với các mức 100 KB đến 2 MB và cơ chế chặn phình dung lượng.",
+      "excerpt": "Bị chặn bởi giới hạn tải lên 2 MB hoặc 5 MB sát hạn nộp? Khám phá nguyên nhân file PDF nặng và cách nén gọn giữ chữ dễ đọc.",
+      "readTime": "3 phút",
+      "intro": [
+        "Thông báo lỗi tệp vượt 2 MB sát hạn nộp hồ sơ luôn gây áp lực lớn và email dễ từ chối tệp nặng.",
+        "Hướng dẫn này chỉ cách nén PDF thông minh ngay trong trình duyệt mà vẫn giữ chữ rõ nét."
+      ],
+      "sections": [
+        {
+          "heading": "Vì sao file PDF thường có dung lượng lớn",
+          "paragraphs": [
+            "PDF nặng do ảnh scan, phông trùng và siêu dữ liệu.",
+            "File văn bản xuất từ Word thường chỉ nặng 30 KB đến 200 KB, nhưng năm trang chụp bằng điện thoại 12 MP dễ vượt quá 15 MB."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Các bước nén PDF ngay trên PDF-Converter7",
+          "paragraphs": [
+            "Tối ưu một file hoặc cả hàng đợi nhiều tài liệu trực tiếp trên thiết bị mà không cần tải lên máy chủ:"
+          ],
+          "bullets": [
+            "Mở công cụ Nén PDF hoặc chọn Batch PDF Compression khi cần nén nhiều file thành một gói ZIP.",
+            "Thả file PDF dung lượng lớn vào vùng tải tệp trên trình duyệt.",
+            "Chọn chế độ phù hợp: Không mất dữ liệu, Đề xuất hoặc Tối đa tùy theo giới hạn cổng nộp hồ sơ.",
+            "Xem dung lượng gốc, dung lượng sau nén và phần trăm tiết kiệm trước khi nhấn tải xuống."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Tình huống thực tế và cơ chế Smart Size Guard",
+          "paragraphs": [
+            "Cổng visa hay giới hạn 500 KB hoặc 2 MB. Chế độ Đề xuất giữ chữ rõ."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard ngăn file lớn hơn bản gốc",
+              "paragraphs": [
+                "Một số trang nén kém chất lượng tự động biến PDF chữ thành ảnh JPEG làm file phình gấp bốn lần. Hệ thống Smart Size Guard luôn đo byte thực tế và giữ lại phiên bản nhỏ nhất hợp lệ."
+              ]
+            },
+            {
+              "heading": "Bảo mật và xóa siêu dữ liệu thừa",
+              "paragraphs": [
+                "Chế độ Không mất dữ liệu dọn bỏ tên tác giả và lịch sử chỉnh sửa ẩn ngay trong bộ nhớ RAM trình duyệt, không lưu bản sao nào trên máy chủ bên ngoài."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Khắc phục khi file PDF gần như không giảm thêm",
+          "paragraphs": [
+            "File thuần chữ 90 KB đã nén tối ưu. Hãy xóa trang thừa bằng Delete PDF Pages hoặc tách chương bằng Split PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Chế độ nén nào giữ chữ sắc nét nhất",
+          "answer": "Không mất dữ liệu giữ nguyên phông vector gốc. Đề xuất cân bằng tốt giữa độ rõ bản scan và dung lượng nhẹ."
+        },
+        {
+          "question": "Có thể nén nhiều file PDF cùng lúc không",
+          "answer": "Có. Bạn có thể thả nhiều file vào Nén PDF hoặc dùng Batch PDF Compression để tải toàn bộ trong một file ZIP."
+        },
+        {
+          "question": "File nén xong có bị nặng hơn file ban đầu không",
+          "answer": "Không. Smart Size Guard so sánh kích thước byte và luôn trả về bản PDF nhỏ nhất hợp lệ."
+        }
+      ],
+      "conclusion": [
+        "Mở ngay [Nén PDF](/compress-pdf) trên PDF-Converter7 để xem mức giảm thực tế."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "sv",
+      "slug": "komprimera-pdf-minska-filstorlek-skarpt",
+      "title": "Komprimera PDF: minska filstorleken utan suddig text",
+      "shortTitle": "Guide: Komprimera PDF utan skärpeförlust",
+      "category": "Optimeringsguider",
+      "tags": [
+        "Komprimera PDF",
+        "Optimera PDF",
+        "Filstorlek",
+        "E-postbilagor"
+      ],
+      "seoTitle": "Komprimera PDF: minska filstorlek utan suddig text",
+      "seoDescription": "Lär dig varför PDF-filer blir stora och hur du komprimerar dem säkert i webbläsaren med förlustfri packning och smart bildoptimering utan suddig text.",
+      "keywords": [
+        "komprimera PDF gratis online",
+        "minska PDF filstorlek",
+        "göra PDF mindre utan kvalitetsförlust",
+        "optimera PDF för e-post",
+        "komprimera flera PDF till ZIP"
+      ],
+      "featuredImageAlt": "Minska filstorleken på en PDF-fil med smarta komprimeringslägen i PDF-Converter7",
+      "visualGuideAlt": "Jämförelse före och efter PDF-komprimering från 54 KB till 35 KB med målstorlekar",
+      "visualGuideCaption": "Verifierat exempel minskar en bildtung PDF från 54 KB till 35 KB (35 % mindre) med målvärden på 100 KB–2 MB och skydd mot större filer.",
+      "excerpt": "Stoppad av en uppladdningsgräns på 2 MB eller 5 MB? Se varför PDF-filer sväller och hur du krymper dem skarpt direkt i webbläsaren.",
+      "readTime": "3 min",
+      "intro": [
+        "Få saker är mer stressande strax före en deadline än felmeddelandet om att en fil överskrider 2 MB eller 5 MB på en ansökningsportal. E-postservrar nekar dessutom ofta tunga bilagor i sista stund.",
+        "Grov komprimering kan göra små fotnoter oläsliga. Den här guiden förklarar hur förlustfri strömpackning och smart bildoptimering fungerar lokalt i PDF-Converter7 så att filerna krymper rejält utan suddig typografi."
+      ],
+      "sections": [
+        {
+          "heading": "Varför PDF-filer blir så stora från början",
+          "paragraphs": [
+            "Stora PDF-filer beror oftast på tre saker: okomprimerade högupplösta foton eller skanningar, duplicerade typsnitt efter upprepade redigeringar samt överflödiga metadata och oorganiserade objekt.",
+            "En ren text-PDF från Word väger ofta bara 30–200 KB, medan fem sidor med råa mobilfoton lätt kan nå över 15 MB."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Steg för steg: komprimera PDF i PDF-Converter7",
+          "paragraphs": [
+            "Optimera enstaka dokument eller hela köer på några sekunder direkt i webbläsaren:"
+          ],
+          "bullets": [
+            "Öppna verktyget Komprimera PDF eller Batch PDF Compression för att packa flera filer i en ZIP-fil.",
+            "Dra och släpp din tunga PDF-fil i uppladdningsytan.",
+            "Välj läge: Förlustfri, Rekommenderad eller Maximal beroende på portalens gräns.",
+            "Granska originalstorlek, ny storlek och sparad procent innan du laddar ner filen."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktiska exempel och Smart Size Guard",
+          "paragraphs": [
+            "Myndigheter och visumportaler har ofta tak på 500 KB eller 2 MB. Läget Rekommenderad krymper skannade ID-handlingar markant medan siffror och finstilt förblir tydliga."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Så förhindrar Smart Size Guard större filer",
+              "paragraphs": [
+                "Enkla verktyg konverterar ibland små vektor-PDF:er till JPEG-bilder vilket gör dem större. Smart Size Guard jämför byteantalet och väljer alltid den minsta giltiga filen."
+              ]
+            },
+            {
+              "heading": "Integritet och rensning av metadata",
+              "paragraphs": [
+                "Förlustfri packning tar bort dolda författarnamn och redigeringshistorik direkt i enhetens RAM-minne utan att några filer skickas till externa servrar."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Felsökning när en PDF knappt krymper",
+          "paragraphs": [
+            "Om ett rent textdokument på 90 KB förblir oförändrat är det redan optimerat och saknar tunga bilder. Ta bort överflödiga sidor med Delete PDF Pages eller dela upp det med Split PDF. För mycket tunga skanningar kan du välja Maximal och granska siffrorna innan uppladdning."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Vilket läge håller texten skarpast?",
+          "answer": "Förlustfri bevarar vektortypsnitt helt orörda. Rekommenderad ger tydlig läsbarhet på skanningar och rejält mindre filstorlek."
+        },
+        {
+          "question": "Kan jag komprimera flera PDF-filer samtidigt?",
+          "answer": "Ja, släpp flera filer direkt eller använd Batch PDF Compression för att hämta alla i en ZIP-fil."
+        },
+        {
+          "question": "Kan den komprimerade filen bli större än originalet?",
+          "answer": "Nej. Smart Size Guard mäter resultatet och levererar alltid den minsta giltiga PDF-filen."
+        }
+      ],
+      "conclusion": [
+        "Att minska stora PDF-filer kräver varken suddig text eller osäkra molnuppladdningar. Prova vårt kostnadsfria verktyg [Komprimera PDF](/compress-pdf) på PDF-Converter7 nu och se exakt hur mycket utrymme du sparar lokalt."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "ca",
+      "slug": "comprimir-pdf-reduir-mida-sense-perdre",
+      "title": "Comprimir PDF: com reduir la mida sense perdre nitidesa",
+      "shortTitle": "Guia per comprimir PDF sense difuminar",
+      "category": "Guies d'optimització",
+      "tags": [
+        "Comprimir PDF",
+        "Optimitzar PDF",
+        "Mida fitxer",
+        "Correu"
+      ],
+      "seoTitle": "Comprimir PDF: redueix la mida sense perdre nitidesa",
+      "seoDescription": "Aprèn per què pesen tant els PDF i com comprimir-los sense text borrós amb compactació sense pèrdua i optimització intel·ligent des del navegador.",
+      "keywords": [
+        "comprimir PDF gratis online",
+        "reduir mida PDF sense perdre qualitat",
+        "optimitzar PDF per correu electrònic",
+        "comprimir PDF sota 200KB",
+        "comprimir diversos PDF en ZIP"
+      ],
+      "featuredImageAlt": "Reducció neta de la mida d'un fitxer PDF amb perfils intel·ligents a PDF-Converter7",
+      "visualGuideAlt": "Comparativa abans i després de comprimir un PDF de 54 KB a 35 KB amb límits de portal",
+      "visualGuideCaption": "Prova real que redueix un PDF de fotos de 54 KB a 35 KB (35 % d'estalvi) amb objectius de 100 KB a 2 MB i protecció contra inflat.",
+      "excerpt": "T'ha frenat un límit de 2 MB o 5 MB en un portal? Descobreix per què creixen els PDF i com reduir-los mantenint el text nítid.",
+      "readTime": "3 min",
+      "intro": [
+        "Pocs entrebancs són tan feixucs abans d'un termini com l'avís de fitxer massa gran en un portal de beques, visats o feina. Els servidors de correu també retornen sovint adjunts massa pesants.",
+        "Una compressió brusca pot deixar les notes a peu de pàgina il·legibles. Aquesta guia explica com la compactació sense pèrdua i l'optimització intel·ligent funcionen dins PDF-Converter7 per reduir pes amb text nítid i privadesa total."
+      ],
+      "sections": [
+        {
+          "heading": "Per què els fitxers PDF ocupen tant d'espai",
+          "paragraphs": [
+            "L'excés de pes prové normalment de tres factors: fotografies o escanejos d'alta resolució sense comprimir, subconjunts de fonts duplicats després d'edicions i metadades extenses o objectes desordenats.",
+            "Un PDF només de text des de Word sol ocupar entre 30 KB i 200 KB, mentre que cinc pàgines de fotos de mòbil superen fàcilment els 15 MB."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Pas a pas: comprimir un PDF a PDF-Converter7",
+          "paragraphs": [
+            "Optimitza un document individual o diversos fitxers alhora directament al navegador:"
+          ],
+          "bullets": [
+            "Obre Comprimir PDF o Batch PDF Compression per reduir diversos fitxers dins un ZIP.",
+            "Arrossega el teu PDF pesant fins a l'àrea de selecció.",
+            "Tria el mode: Sense pèrdua, Recomanat o Màxim segons el límit del portal.",
+            "Comprova la mida original, la comprimida i el percentatge estalviat abans de descarregar."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pràctics i Smart Size Guard",
+          "paragraphs": [
+            "Molts tràmits oficials limiten els adjunts a 500 KB o 2 MB. El mode Recomanat redueix notablement els escanejos mantenint números i lletra petita llegibles."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard evita que el PDF creixi",
+              "paragraphs": [
+                "Alguns compressors bàsics converteixen PDF petits de text en imatges JPEG i els fan més grans. Smart Size Guard compara bytes reals i lliura sempre la versió més lleugera."
+              ]
+            },
+            {
+              "heading": "Privadesa i neteja de metadades",
+              "paragraphs": [
+                "El mode Sense pèrdua elimina noms d'autor i historials ocults dins la memòria RAM del dispositiu sense enviar cap document a servidors externs."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Què fer si el fitxer gairebé no es redueix",
+          "paragraphs": [
+            "Si un PDF de text pur de 90 KB no baixa més, ja està compactat eficientment i no conté imatges pesants. Elimina pàgines innecessàries amb Delete PDF Pages o divideix-lo amb Split PDF. Per a escanejos molt pesants, prova el mode Màxim i revisa la nitidesa dels números."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quin perfil conserva millor la nitidesa del text?",
+          "answer": "Sense pèrdua manté intactes les fonts vectorials. Recomanat conserva una gran claredat en escanejos reduint molt el pes."
+        },
+        {
+          "question": "Puc comprimir diversos PDF alhora?",
+          "answer": "Sí, afegeix diversos fitxers directament o usa Batch PDF Compression per baixar-los junts en un fitxer ZIP."
+        },
+        {
+          "question": "El PDF comprimit pot acabar pesant més que l'original?",
+          "answer": "No. Smart Size Guard compara les mides en bytes i retorna sempre el PDF vàlid més petit."
+        }
+      ],
+      "conclusion": [
+        "Reduir PDF massa grans no obliga a acceptar text borrós ni pujar arxius sensibles a núvols desconeguts. Obre ara l'eina gratuïta [Comprimir PDF](/compress-pdf) a PDF-Converter7 i verifica l'estalvi exacte al teu navegador."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "bg",
+      "slug": "kompresirane-na-pdf-namalyavane-razmer",
+      "title": "Компресиране на PDF: намалете размера без загуба на яснота",
+      "shortTitle": "Ръководство за компресиране на PDF",
+      "category": "Ръководства за оптимизация",
+      "tags": [
+        "Компресиране PDF",
+        "Оптимизация",
+        "Размер файл",
+        "Имейл"
+      ],
+      "seoTitle": "Компресиране на PDF: смалете файла без размазване",
+      "seoDescription": "Разберете защо PDF файловете стават големи и как да ги компресирате чисто без размазан текст чрез оптимизация без загуби директно в браузъра.",
+      "keywords": [
+        "компресиране на PDF безплатно",
+        "намаляване размер на PDF без загуба",
+        "оптимизиране на PDF за имейл",
+        "смаляване на PDF до 200KB",
+        "групово компресиране PDF ZIP"
+      ],
+      "featuredImageAlt": "Намаляване размера на PDF файл с интелигентни профили за компресия в PDF-Converter7",
+      "visualGuideAlt": "Сравнение преди и след компресиране на PDF от 54 KB до 35 KB с ограничения за портали",
+      "visualGuideCaption": "Реален тест намалява PDF със снимки от 54 KB до 35 KB (35% по-малък) с цели 100 KB–2 MB и защита срещу уголемяване.",
+      "excerpt": "Ограничение от 2 MB или 5 MB ви спира пред крайния срок? Научете какво надува PDF файловете и как да ги смалите без размазване.",
+      "readTime": "3 мин",
+      "intro": [
+        "Малко неща са толкова неприятни преди краен срок, колкото съобщението, че файлът надхвърля лимита от 2 MB или 5 MB в портал за кандидатстване. Пощенските сървъри също често връщат прекалено големи прикачени файлове.",
+        "Грубото компресиране превръща дребните бележки в размазани пиксели. Това ръководство показва как оптимизацията на обекти и изображения в PDF-Converter7 смалява файловете чисто и поверително в браузъра."
+      ],
+      "sections": [
+        {
+          "heading": "Защо PDF файловете стават толкова големи",
+          "paragraphs": [
+            "Големият обем обикновено идва от три причини: некомпресирани снимки или сканирания с висока резолюция, дублирани шрифтове след редакции и излишни метаданни или неподредени вътрешни обекти.",
+            "Текстов PDF от Word обикновено тежи 30–200 KB, докато пет страници със снимки от телефон лесно достигат над 15 MB."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Стъпка по стъпка: компресиране на PDF в PDF-Converter7",
+          "paragraphs": [
+            "Оптимизирайте отделни файлове или цели групи за секунди без качване на сървър:"
+          ],
+          "bullets": [
+            "Отворете Компресиране на PDF или Batch PDF Compression за едновременно смаляване на много файлове в ZIP.",
+            "Пуснете големия PDF документ в зоната за качване.",
+            "Изберете режим: Без загуба, Препоръчителен или Максимален според ограничението на портала.",
+            "Проверете оригиналния размер, новия размер и спестените проценти преди изтегляне."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практически примери и Smart Size Guard",
+          "paragraphs": [
+            "Държавните и визовите портали често поставят таван от 500 KB или 2 MB. Препоръчителният режим смалява сканираните документи, като пази номерата и дребния шрифт ясни."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Как Smart Size Guard предотвратява уголемяване",
+              "paragraphs": [
+                "Елементарни сайтове превръщат малки текстови PDF в JPEG и ги правят по-големи. Smart Size Guard сравнява точните байтове и винаги връща най-малкия валиден файл."
+              ]
+            },
+            {
+              "heading": "Поверителност и почистване на метаданни",
+              "paragraphs": [
+                "Режимът Без загуба изтрива скрити имена на автори и история на редакции локално в RAM паметта, без копия на външни сървъри."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Какво да направите, ако PDF почти не се смали",
+          "paragraphs": [
+            "Ако текстов файл от 90 KB остане същият, той вече е добре оптимизиран и не съдържа тежки снимки. Премахнете ненужни страници чрез Delete PDF Pages или го разделете със Split PDF. При много тежки сканирания опитайте Максимален режим и проверете четимостта на цифрите."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Кой режим запазва текста най-остър?",
+          "answer": "Режимът Без загуба оставя векторните шрифтове непокътнати. Препоръчителният пази отлична четливост при сканирания със значително намален размер."
+        },
+        {
+          "question": "Мога ли да компресирам няколко PDF файла наведнъж?",
+          "answer": "Да, пуснете няколко файла директно или използвайте Batch PDF Compression за общ ZIP архив."
+        },
+        {
+          "question": "Може ли компресираният файл да стане по-голям от оригинала?",
+          "answer": "Не. Smart Size Guard проверява байтовете и винаги предоставя най-малкия валиден PDF документ."
+        }
+      ],
+      "conclusion": [
+        "Смаляването на големи PDF файлове вече не изисква компромис с четимостта или качване на лични документи в облака. Изпробвайте безплатния инструмент [Компресиране на PDF](/compress-pdf) в PDF-Converter7 сега и вижте реалната икономия на място локално."
+      ]
+    },
+    "el": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "el",
+      "slug": "sympiesi-pdf-meiosi-megethous-kathara",
+      "title": "Συμπίεση PDF: μείωση μεγέθους χωρίς θολό κείμενο",
+      "shortTitle": "Οδηγός συμπίεσης PDF χωρίς απώλεια",
+      "category": "Οδηγοί βελτιστοποίησης",
+      "tags": [
+        "Συμπίεση PDF",
+        "Βελτιστοποίηση",
+        "Μέγεθος αρχείου",
+        "Email"
+      ],
+      "seoTitle": "Συμπίεση PDF: μειώστε το μέγεθος χωρίς θόλωμα",
+      "seoDescription": "Μάθετε γιατί μεγαλώνουν τα PDF και πώς να τα συμπιέσετε καθαρά χωρίς θολό κείμενο με έξυπνη βελτιστοποίηση απευθείας στον browser.",
+      "keywords": [
+        "συμπίεση PDF δωρεάν online",
+        "μείωση μεγέθους PDF χωρίς απώλεια",
+        "βελτιστοποίηση PDF για email",
+        "συμπίεση PDF κάτω από 200KB",
+        "μαζική συμπίεση PDF ZIP"
+      ],
+      "featuredImageAlt": "Καθαρή μείωση μεγέθους αρχείου PDF με έξυπνες ρυθμίσεις συμπίεσης στο PDF-Converter7",
+      "visualGuideAlt": "Σύγκριση πριν και μετά τη συμπίεση PDF από 54 KB σε 35 KB με προεπιλογές πύλης",
+      "visualGuideCaption": "Πραγματική δοκιμή μειώνει PDF φωτογραφιών από 54 KB σε 35 KB (35% εξοικονόμηση) με όρια 100 KB–2 MB και προστασία μεγέθους.",
+      "excerpt": "Συναντήσατε όριο 2 MB ή 5 MB πριν από μια προθεσμία; Δείτε τι φουσκώνει τα PDF και πώς να τα μικρύνετε διατηρώντας καθαρό κείμενο.",
+      "readTime": "3 λεπτά",
+      "intro": [
+        "Λίγα εμπόδια προκαλούν τόσο άγχος πριν από μια προθεσμία όσο το μήνυμα ότι το αρχείο ξεπερνά τα 2 MB ή 5 MB σε μια πύλη αιτήσεων. Οι διακομιστές email επιστρέφουν επίσης συχνά βαριά συνημμένα.",
+        "Η απότομη συμπίεση μπορεί να θολώσει τα μικρά γράμματα. Αυτός ο οδηγός εξηγεί πώς η συμπίεση χωρίς απώλειες και η έξυπνη βελτιστοποίηση εικόνων στο PDF-Converter7 μειώνουν τον όγκο με ασφάλεια μέσα στον browser."
+      ],
+      "sections": [
+        {
+          "heading": "Γιατί τα αρχεία PDF γίνονται τόσο μεγάλα",
+          "paragraphs": [
+            "Ο μεγάλος όγκος προέρχεται συνήθως από τρεις αιτίες: ασυμπίεστες φωτογραφίες ή σαρώσεις υψηλής ανάλυσης, διπλές γραμματοσειρές μετά από επεξεργασίες και περιττά μεταδεδομένα ή αταξινόμητα εσωτερικά αντικείμενα.",
+            "Ένα PDF μόνο με κείμενο από Word ζυγίζει 30–200 KB, ενώ πέντε σελίδες με φωτογραφίες κινητού ξεπερνούν εύκολα τα 15 MB."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Βήμα προς βήμα: συμπίεση PDF στο PDF-Converter7",
+          "paragraphs": [
+            "Βελτιστοποιήστε μεμονωμένα αρχεία ή ολόκληρες ουρές σε δευτερόλεπτα χωρίς μεταφόρτωση:"
+          ],
+          "bullets": [
+            "Ανοίξτε τη Συμπίεση PDF ή το Batch PDF Compression για πολλαπλά αρχεία σε ένα ZIP.",
+            "Σύρετε το μεγάλο PDF στην περιοχή επιλογής αρχείου.",
+            "Επιλέξτε λειτουργία: Χωρίς απώλειες, Προτεινόμενη ή Μέγιστη ανάλογα με το όριο της πλατφόρμας.",
+            "Ελέγξτε το αρχικό μέγεθος, το τελικό και το ποσοστό εξοικονόμησης πριν από τη λήψη."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Πρακτικά παραδείγματα και Smart Size Guard",
+          "paragraphs": [
+            "Πολλές κρατικές και φοιτητικές πύλες επιβάλλουν όρια 500 KB ή 2 MB. Η Προτεινόμενη λειτουργία συρρικνώνει τις σαρώσεις κρατώντας αριθμούς και υποσημειώσεις ευανάγνωστες."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Πώς το Smart Size Guard αποτρέπει το φούσκωμα",
+              "paragraphs": [
+                "Ορισμένα απλά εργαλεία μετατρέπουν μικρά PDF κειμένου σε JPEG και τα κάνουν μεγαλύτερα. Το Smart Size Guard συγκρίνει τα bytes και δίνει πάντα το μικρότερο έγκυρο αρχείο."
+              ]
+            },
+            {
+              "heading": "Ιδιωτικότητα και καθαρισμός μεταδεδομένων",
+              "paragraphs": [
+                "Η λειτουργία Χωρίς απώλειες αφαιρεί κρυφά ονόματα συντακτών και ιστορικό επεξεργασίας στη μνήμη RAM της συσκευής χωρίς αντίγραφα σε εξωτερικούς διακομιστές."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Τι να κάνετε αν το PDF δεν μικραίνει άλλο",
+          "paragraphs": [
+            "Αν ένα κειμενικό έγγραφο 90 KB παραμένει ίδιο, είναι ήδη βελτιστοποιημένο και δεν περιέχει βαριές εικόνες. Διαγράψτε περιττές σελίδες με Delete PDF Pages ή χωρίστε το με Split PDF. Σε βαριές σαρώσεις επιλέξτε Μέγιστη και ελέγξτε τη σαφήνεια των αριθμών."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ποια λειτουργία κρατά το κείμενο πιο ευκρινές;",
+          "answer": "Η λειτουργία Χωρίς απώλειες διατηρεί τις διανυσματικές γραμματοσειρές ανέπαφες. Η Προτεινόμενη κρατά καθαρή ανάγνωση στις σαρώσεις με αισθητά μικρότερο όγκο."
+        },
+        {
+          "question": "Μπορώ να συμπιέσω πολλά PDF μαζί;",
+          "answer": "Ναι, σύρετε πολλαπλά αρχεία ή χρησιμοποιήστε το Batch PDF Compression για λήψη όλων σε ένα ZIP."
+        },
+        {
+          "question": "Υπάρχει περίπτωση το αρχείο να βγει μεγαλύτερο;",
+          "answer": "Όχι. Το Smart Size Guard μετράει τα bytes και αποδίδει πάντα το μικρότερο έγκυρο PDF."
+        }
+      ],
+      "conclusion": [
+        "Η μείωση μεγάλων PDF δεν χρειάζεται να θυσιάζει την ευκρίνεια ή την ιδιωτικότητα των αρχείων σας. Ανοίξτε τώρα το δωρεάν εργαλείο [Συμπίεση PDF](/compress-pdf) στο PDF-Converter7 και δείτε την πραγματική εξοικονόμηση τοπικά."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "uk",
+      "slug": "stysnennia-pdf-zmenshyty-rozmir-bez-vtraty",
+      "title": "Стиснення PDF: як зменшити розмір без втрати чіткості",
+      "shortTitle": "Гайд зі стиснення PDF без розмиття",
+      "category": "Гайди з оптимізації",
+      "tags": [
+        "Стиснення PDF",
+        "Оптимізація",
+        "Розмір файлу",
+        "Пошта"
+      ],
+      "seoTitle": "Стиснення PDF: зменште розмір без розмиття онлайн",
+      "seoDescription": "Дізнайтеся, чому PDF стають великими та як чисто зменшити їхній розмір без розмиття тексту локально у браузері завдяки розумній оптимізації.",
+      "keywords": [
+        "стиснути PDF безкоштовно онлайн",
+        "зменшити розмір PDF без втрати якості",
+        "оптимізація PDF для пошти",
+        "стиснути PDF до 200KB",
+        "пакетне стиснення PDF ZIP"
+      ],
+      "featuredImageAlt": "Акуратне зменшення розміру PDF-файлу за допомогою розумних режимів у PDF-Converter7",
+      "visualGuideAlt": "Порівняння до і після стиснення PDF з 54 KB до 35 KB та обмежень порталів",
+      "visualGuideCaption": "Реальний тест зменшує PDF із фото з 54 KB до 35 KB (35% економії) із пресетами 100 KB–2 MB і захистом від збільшення.",
+      "excerpt": "Спіткнулися об ліміт 2 MB або 5 MB перед дедлайном? Дізнайтеся, чому PDF ростуть, і як стиснути їх із чітким текстом.",
+      "readTime": "3 хв",
+      "intro": [
+        "Мало що так напружує перед дедлайном, як повідомлення про перевищення ліміту 2 MB або 5 MB на порталі стипендій чи подання документів. Поштові сервери також часто відхиляють занадто важкі вкладення.",
+        "Грубе стиснення перетворює дрібні примітки та номери на нечитабельні пікселі. Цей гайд пояснює, як стиснення без втрат та розумна оптимізація зображень у PDF-Converter7 зменшують вагу файлів локально у вашому браузері."
+      ],
+      "sections": [
+        {
+          "heading": "Чому файли PDF стають такими великими",
+          "paragraphs": [
+            "Зайва вага зазвичай виникає з трьох причин: нестиснутих фото високої роздільності чи сканів, дубльованих шрифтів після редагувань і зайвих метаданих або невпорядкованих об'єктів.",
+            "Текстовий PDF із Word зазвичай важить 30–200 KB, тоді як п'ять сторінок зі знімками смартфона легко перевищують 15 MB."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Покроково: стиснення PDF у PDF-Converter7",
+          "paragraphs": [
+            "Оптимізуйте окремі документи або цілу чергу файлів за секунди без завантаження на сервер:"
+          ],
+          "bullets": [
+            "Відкрийте Стиснення PDF або Batch PDF Compression, щоб обробити багато файлів у ZIP.",
+            "Перетягніть важкий PDF-документ у поле вибору.",
+            "Оберіть режим: Без втрат, Рекомендований або Максимальний під ліміт порталу.",
+            "Перевірте початковий розмір, стиснений розмір і відсоток економії перед завантаженням."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практичні приклади та Smart Size Guard",
+          "paragraphs": [
+            "Державні та візові сайти часто ставлять обмеження 500 KB або 2 MB. Рекомендований режим помітно зменшує скани, залишаючи номери документів і дрібний шрифт чіткими."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Як Smart Size Guard запобігає роздуванню файлів",
+              "paragraphs": [
+                "Слабкі онлайн-сервіси перетворюють маленькі текстові PDF на JPEG і збільшують їх. Smart Size Guard вимірює реальні байти й завжди віддає найменший коректний файл."
+              ]
+            },
+            {
+              "heading": "Приватність та очищення метаданих",
+              "paragraphs": [
+                "Режим Без втрат видаляє приховані імена авторів та історію змін прямо в оперативній пам'яті без жодних копій на сторонніх серверах."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Що робити, якщо PDF майже не зменшився",
+          "paragraphs": [
+            "Якщо текстовий файл на 90 KB залишився таким самим, він уже ефективно стиснений і не містить важких фото. Приберіть зайві сторінки через Delete PDF Pages або поділіть документ через Split PDF. Для важких сканів спробуйте Максимальний режим та обов’язково перевірте чіткість цифр."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Який режим зберігає текст найчіткішим?",
+          "answer": "Режим Без втрат зберігає векторні шрифти недоторканими. Рекомендований забезпечує гарну читабельність сканів за помітно меншого розміру."
+        },
+        {
+          "question": "Чи можна стиснути кілька PDF одночасно?",
+          "answer": "Так, додайте декілька файлів напряму або використайте Batch PDF Compression для завантаження одним ZIP."
+        },
+        {
+          "question": "Чи може стиснений файл стати більшим за оригінал?",
+          "answer": "Ні. Smart Size Guard порівнює розмір у байтах і завжди видає найменший дійсний PDF."
+        }
+      ],
+      "conclusion": [
+        "Зменшення великих PDF не потребує жертвувати чіткістю тексту чи завантажувати конфіденційні документи на сторонні сервери. Спробуйте безкоштовний інструмент [Стиснення PDF](/compress-pdf) у PDF-Converter7 прямо зараз і перевірте точну економію локально у своєму браузері."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "ms",
+      "slug": "mampatkan-pdf-kecilkan-saiz-jelas",
+      "title": "Mampatkan PDF: kecilkan saiz fail tanpa mengaburkan teks",
+      "shortTitle": "Panduan Mampatkan PDF Kekal Tajam",
+      "category": "Panduan Pengoptimuman",
+      "tags": [
+        "Mampatkan PDF",
+        "Optimumkan PDF",
+        "Saiz Fail",
+        "E-mel"
+      ],
+      "seoTitle": "Mampatkan PDF: kecilkan saiz tanpa kabur percuma",
+      "seoDescription": "Ketahui punca fail PDF menjadi besar dan cara memampatkannya dengan tajam tanpa teks kabur terus dalam pelayar secara peribadi.",
+      "keywords": [
+        "mampatkan PDF percuma online",
+        "kecilkan saiz PDF tanpa hilang kualiti",
+        "optimumkan PDF untuk e-mel",
+        "kecilkan PDF bawah 200KB",
+        "mampatkan banyak PDF ke ZIP"
+      ],
+      "featuredImageAlt": "Mengurangkan saiz fail PDF dengan kemas menggunakan pratetap mampatan pintar di PDF-Converter7",
+      "visualGuideAlt": "Perbandingan sebelum dan selepas mampatan PDF daripada 54 KB ke 35 KB dengan had portal",
+      "visualGuideCaption": "Ujian sebenar mengecilkan PDF bergambar daripada 54 KB ke 35 KB (jimat 35%) dengan sasaran 100 KB–2 MB dan pengawal saiz pintar.",
+      "excerpt": "Tersekat pada had muat naik 2 MB atau 5 MB? Fahami punca fail PDF menjadi besar dan cara mengecilkannya dengan teks yang kekal jelas.",
+      "readTime": "3 min",
+      "intro": [
+        "Menghadapi ralat fail melebihi had 2 MB atau 5 MB pada portal biasiswa, visa atau pekerjaan menjelang tarikh akhir amat menekan. Pelayan e-mel juga sering menolak lampiran terlalu berat.",
+        "Pemampatan kasar mudah menyebabkan nota kaki kecil menjadi kabur dan sukar dibaca. Panduan ini menerangkan bagaimana pemampatan tanpa hilang kualiti dan pengoptimuman imej pintar di PDF-Converter7 berfungsi secara tempatan dalam pelayar."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Fail PDF Menjadi Sangat Besar",
+          "paragraphs": [
+            "Fail PDF menjadi berat akibat tiga punca utama: foto beresolusi tinggi atau imbasan tanpa mampatan, subset fon berulang selepas beberapa kali suntingan serta metadata berlebihan dan struktur objek tidak teratur.",
+            "PDF teks sahaja dari Word biasanya bersaiz 30–200 KB, sedangkan lima halaman gambar kamera telefon pintar mudah mencecah lebih 15 MB."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Langkah demi Langkah: Mampatkan PDF di PDF-Converter7",
+          "paragraphs": [
+            "Optimumkan satu fail atau kumpulan dokumen dalam beberapa saat tanpa memuat naik ke pelayan:"
+          ],
+          "bullets": [
+            "Buka Mampatkan PDF atau Batch PDF Compression untuk memampatkan banyak fail ke dalam satu ZIP.",
+            "Seret fail PDF besar anda ke ruang muat naik pelayar.",
+            "Pilih mod: Tanpa Hilang Kualiti, Disyorkan atau Maksimum mengikut had portal.",
+            "Semak saiz asal, saiz baharu dan peratus penjimatan sebenar sebelum memuat turun."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktikal dan Smart Size Guard",
+          "paragraphs": [
+            "Portal kerajaan dan permohonan visa kerap mengehadkan fail kepada 500 KB atau 2 MB. Mod Disyorkan mengecilkan imbasan kad pengenalan sambil memastikan nombor dan cetakan halus kekal jelas."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Cara Smart Size Guard Mengelak Fail Membesar",
+              "paragraphs": [
+                "Alat asas kadang menukar PDF teks kecil menjadi imej JPEG sehingga saiz berganda. Smart Size Guard membandingkan bait sebenar dan sentiasa memilih fail sah paling kecil."
+              ]
+            },
+            {
+              "heading": "Privasi dan Kebersihan Metadata",
+              "paragraphs": [
+                "Mod Tanpa Hilang Kualiti membuang nama pengarang tersembunyi serta sejarah suntingan terus dalam RAM peranti tanpa menyimpan salinan di pelayan luar."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Penyelesaian Jika Fail PDF Hampir Tidak Mengecil",
+          "paragraphs": [
+            "Jika PDF teks 90 KB kekal sama, ia sudah dipadatkan dengan baik dan tiada gambar berat. Buang halaman tidak perlu menggunakan Delete PDF Pages atau asingkan melalui Split PDF. Bagi imbasan sangat besar, pilih mod Maksimum dan periksa ketajaman nombor sebelum menghantar."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Pratetap manakah mengekalkan teks paling tajam?",
+          "answer": "Tanpa Hilang Kualiti memelihara fon vektor sepenuhnya. Disyorkan mengekalkan kejelasan imbasan sambil menjimatkan saiz dengan ketara."
+        },
+        {
+          "question": "Bolehkah saya memampatkan banyak PDF serentak?",
+          "answer": "Ya, seret beberapa fail terus atau gunakan Batch PDF Compression untuk memuat turun semua dalam satu arkib ZIP."
+        },
+        {
+          "question": "Adakah fail termampat boleh menjadi lebih besar?",
+          "answer": "Tidak. Smart Size Guard membandingkan jumlah bait dan sentiasa memberikan PDF sah terkecil."
+        }
+      ],
+      "conclusion": [
+        "Mengecilkan PDF besar tidak bermakna anda perlu menerima teks kabur atau mengambil risiko memuat naik dokumen sulit ke awan. Cuba alat percuma [Mampatkan PDF](/compress-pdf) di PDF-Converter7 sekarang dan lihat penjimatan sebenar secara tempatan."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "cs",
+      "slug": "komprese-pdf-zmensit-velikost-ostro",
+      "title": "Komprese PDF: jak zmenšit soubor bez rozmazaného textu",
+      "shortTitle": "Návod na kompresi PDF bez ztráty čitelnosti",
+      "category": "Návody k optimalizaci",
+      "tags": [
+        "Komprese PDF",
+        "Optimalizace PDF",
+        "Velikost souboru",
+        "E-mail"
+      ],
+      "seoTitle": "Komprese PDF: zmenšete velikost bez rozmazání zdarma",
+      "seoDescription": "Zjistěte, proč jsou PDF soubory obří a jak je zmenšit bez rozmazání textu pomocí bezztrátové komprese a chytré optimalizace přímo v prohlížeči.",
+      "keywords": [
+        "komprese PDF zdarma online",
+        "zmenšit velikost PDF bez ztráty kvality",
+        "optimalizace PDF pro e-mail",
+        "zmenšit PDF pod 200KB",
+        "hromadná komprese PDF ZIP"
+      ],
+      "featuredImageAlt": "Čisté zmenšení velikosti PDF souboru pomocí chytrých režimů komprese v PDF-Converter7",
+      "visualGuideAlt": "Srovnání před a po kompresi PDF z 54 KB na 35 KB s limity pro portály",
+      "visualGuideCaption": "Skutečný test zmenší fotkami nabité PDF z 54 KB na 35 KB (35% úspora) s limity 100 KB–2 MB a ochranou proti zvětšení.",
+      "excerpt": "Brzdí vás limit nahrávání 2 MB nebo 5 MB před uzávěrkou? Zjistěte, proč PDF bobtnají, a zmenšete je se zachováním ostrého textu.",
+      "readTime": "3 min",
+      "intro": [
+        "Máloco je těsně před termínem tak stresující jako chyba o překročení limitu 2 MB nebo 5 MB na portálu stipendií, víz či zaměstnání. Poštovní servery navíc často vracejí příliš velké přílohy.",
+        "Hrubá komprese dokáže rozmazat poznámky pod čarou i čísla do nečitelnosti. Tento návod ukazuje, jak bezztrátové zhuštění a chytrá optimalizace obrázků v PDF-Converter7 bezpečně zmenší soubory přímo v prohlížeči."
+      ],
+      "sections": [
+        {
+          "heading": "Proč bývají soubory PDF tak velké",
+          "paragraphs": [
+            "Velký objem mívá tři příčiny: nekomprimované fotografie nebo skeny s vysokým rozlišením, duplikovaná písma po opakovaných úpravách a přebytečná metadata či neuspořádané objekty.",
+            "Čistě textové PDF z Wordu váží často 30–200 KB, zatímco pět stránek fotek z mobilu snadno překročí 15 MB."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Krok za krokem: komprese PDF v PDF-Converter7",
+          "paragraphs": [
+            "Optimalizujte jeden dokument nebo celou frontu souborů během chvilky bez nahrávání na server:"
+          ],
+          "bullets": [
+            "Otevřete Kompresi PDF nebo Batch PDF Compression pro hromadné zmenšení do jednoho ZIP.",
+            "Přetáhněte objemný soubor PDF do oblasti nahrávání.",
+            "Zvolte režim: Bezztrátový, Doporučený nebo Maximální podle limitu portálu.",
+            "Před stažením zkontrolujte původní velikost, novou velikost a skutečnou procentní úsporu."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktické ukázky a Smart Size Guard",
+          "paragraphs": [
+            "Úřady a vízové portály často omezují přílohy na 500 KB nebo 2 MB. Doporučený režim výrazně zmenší skeny dokladů a zachová čísla i drobné písmo ostré."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Jak Smart Size Guard brání zvětšení souboru",
+              "paragraphs": [
+                "Jednoduché nástroje někdy převádějí malá textová PDF na obrázky JPEG, čímž je zvětší. Smart Size Guard měří skutečné bajty a vždy vrací nejmenší platný soubor."
+              ]
+            },
+            {
+              "heading": "Soukromí a čištění metadat",
+              "paragraphs": [
+                "Bezztrátový režim maže skrytá jména autorů a historii úprav lokálně v paměti RAM bez vytváření kopií na vzdálených serverech."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Co dělat, když se PDF téměř nezmenší",
+          "paragraphs": [
+            "Pokud textové PDF o velikosti 90 KB zůstane stejné, je již dobře optimalizované a neobsahuje těžké obrázky. Smažte nepotřebné stránky přes Delete PDF Pages nebo jej rozdělte v Split PDF. U velkých skenů zvolte Maximální režim a zkontrolujte čitelnost čísel."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Který režim uchová text nejostřejší?",
+          "answer": "Bezztrátový zachová vektorová písma nedotčená. Doporučený udržuje výbornou čitelnost skenů při znatelně menší velikosti."
+        },
+        {
+          "question": "Mohu komprimovat více PDF najednou?",
+          "answer": "Ano, nahrajte více souborů přímo nebo použijte Batch PDF Compression pro společný ZIP archiv."
+        },
+        {
+          "question": "Může být komprimovaný soubor větší než originál?",
+          "answer": "Ne. Smart Size Guard porovnává bajty a vždy poskytne nejmenší platné PDF."
+        }
+      ],
+      "conclusion": [
+        "Zmenšení velkých PDF nemusí znamenat rozmazaný text ani nahrávání soukromých souborů na cizí servery. Vyzkoušejte nyní bezplatný nástroj [Komprese PDF](/compress-pdf) v PDF-Converter7 a okamžitě zjistěte přesnou úsporu bezpečně přímo v prohlížeči. Vše běží zdarma bez vodoznaku a registrace."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-04",
+      "sourceSlug": "how-to-compress-pdf-file",
+      "locale": "ur",
+      "slug": "pdf-ko-compress-kaise-karen-size-kam",
+      "title": "PDF کمپریس کریں: کوالٹی خراب کیے بغیر فائل سائز کم کریں",
+      "shortTitle": "PDF سائز کم کرنے کی گائیڈ",
+      "category": "آپٹیمائزیشن گائیڈز",
+      "tags": [
+        "PDF کمپریس",
+        "سائز کم کریں",
+        "پورٹل لمٹ",
+        "ای میل"
+      ],
+      "seoTitle": "PDF ko Compress Kaise Karen — 200KB Size Guide",
+      "seoDescription": "PDF file ka size bina text blur kiye 200KB, 500KB ya 2MB portal limit mein kaise kam karen. Smart browser compression aur batch ZIP Urdu guide.",
+      "keywords": [
+        "PDF ko compress kaise karen",
+        "PDF file size kam karne ka tarika",
+        "compress PDF 200KB Urdu",
+        "bina blur kiye PDF size kam karna",
+        "پی ڈی ایف کا سائز کم کرنا"
+      ],
+      "featuredImageAlt": "PDF-Converter7 میں اسمارٹ کمپریشن موڈز کے ذریعے PDF فائل سائز کم کرنے کا منظر",
+      "visualGuideAlt": "PDF کمپریشن سے پہلے اور بعد کا موازنہ 54 KB سے 35 KB اور پورٹل KB پری سیٹس",
+      "visualGuideCaption": "تصدیق شدہ ٹیسٹ میں تصویری PDF 54 KB سے 35 KB (35% بچت) تک کم ہوئی، ساتھ 100 KB سے 2 MB پورٹل لمٹ پری سیٹس موجود ہیں۔",
+      "excerpt": "2 MB یا 5 MB پورٹل لمٹ کی وجہ سے اپ لوڈ رک رہا ہے؟ جانیں PDF بھاری کیوں ہوتی ہے اور بغیر دھندلے متن کے سائز کیسے کم کریں۔",
+      "readTime": "3 منٹ",
+      "intro": [
+        "FPSC، PPSC یا یونیورسٹی پورٹل پر 2 MB حد کا ایرر پریشان کرتا ہے۔ جانیں PDF ko compress kaise karen۔",
+        "PDF-Converter7 براؤزر میں تحریر محفوظ رکھتے ہوئے تصاویر کا سائز کم کرتا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "PDF فائلیں اتنی بڑی کیوں ہو جاتی ہیں؟",
+          "paragraphs": [
+            "بھاری کیمرہ تصاویر، دوہرے فونٹس اور غیر ضروری میٹا ڈیٹا فائل سائز بڑھاتے ہیں۔",
+            "Word کی صرف متن والی PDF عام طور پر 30 KB سے 200 KB تک ہوتی ہے، جبکہ موبائل کیمرے کی پانچ تصاویر 15 MB سے تجاوز کر جاتی ہیں۔"
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "PDF-Converter7 پر PDF کمپریس کرنے کا طریقہ",
+          "paragraphs": [
+            "بغیر سرور اپ لوڈ کیے ایک یا متعدد فائلیں سیکنڈوں میں آپٹیمائز کریں:"
+          ],
+          "bullets": [
+            "Compress PDF کھولیں یا ایک سے زیادہ فائلوں کو ZIP میں کم کرنے کے لیے Batch PDF Compression منتخب کریں۔",
+            "اپنی بھاری PDF فائل اپ لوڈ ایریا میں ڈراپ کریں۔",
+            "مناسب موڈ چنیں: Lossless، Recommended یا سخت پورٹل لمٹ کے لیے Maximum۔",
+            "ڈاؤن لوڈ سے پہلے اصل سائز، نیا سائز اور فیصد بچت دیکھیں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "عملی مثالیں اور Smart Size Guard",
+          "paragraphs": [
+            "حکومتی اور یونیورسٹی فارمز پر عموماً 200 KB، 500 KB یا 2 MB کی حد ہوتی ہے۔ Recommended موڈ اسکین کیے گئے شناختی کارڈ اور مارک شیٹ کے اعداد کو صاف رکھتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Smart Size Guard فائل کو بڑا ہونے سے روکتا ہے",
+              "paragraphs": [
+                "بعض سادہ ٹولز چھوٹی ٹیکسٹ PDF کو JPEG میں بدل کر بڑا کر دیتے ہیں۔ ہمارا گارڈ حقیقی بائٹس ناپ کر ہمیشہ سب سے چھوٹی درست فائل فراہم کرتا ہے۔"
+              ]
+            },
+            {
+              "heading": "پرائیویسی اور میٹا ڈیٹا کی صفائی",
+              "paragraphs": [
+                "Lossless موڈ پوشیدہ مصنف کے نام اور ترمیم کی تاریخ براؤزر RAM میں ہی صاف کرتا ہے اور کوئی فائل سرور پر نہیں جاتی۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "اگر PDF کا سائز بمشکل کم ہو تو کیا کریں؟",
+          "paragraphs": [
+            "90 KB کی ٹیکسٹ PDF پہلے ہی کمپریسڈ ہے۔ فالتو صفحات Split PDF سے ہٹائیں اور بھاری اسکینز پر Target File Size آزمائیں۔"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کون سا موڈ تحریر کو سب سے زیادہ صاف رکھتا ہے؟",
+          "answer": "Lossless اصل ویکٹر فونٹس کو جوں کا توں محفوظ رکھتا ہے، جبکہ Recommended اسکینز کی واضحیت کے ساتھ سائز نمایاں کم کرتا ہے۔"
+        },
+        {
+          "question": "کیا ایک ساتھ کئی PDF فائلیں کمپریس ہو سکتی ہیں؟",
+          "answer": "جی ہاں، متعدد فائلیں ڈراپ کریں یا Batch PDF Compression کے ذریعے سب کو ایک ZIP میں ڈاؤن لوڈ کریں۔"
+        },
+        {
+          "question": "کیا کمپریس شدہ فائل اصل سے بڑی ہو سکتی ہے؟",
+          "answer": "نہیں، Smart Size Guard بائٹس کا موازنہ کر کے ہمیشہ سب سے چھوٹی درست PDF فراہم کرتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "اب آپ کو اچھی طرح معلوم ہے کہ PDF ko compress kaise karen بغیر تحریر خراب کیے۔ اپنی فائل کا حقیقی سائز فوراً کم کرنے کے لیے ابھی PDF-Converter7 کا مفت [Compress PDF](/compress-pdf) ٹول آزمائیں اور بغیر واٹرمارک محفوظ نتیجہ حاصل کریں۔"
+      ]
+    }
+  }
+}

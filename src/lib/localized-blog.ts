@@ -86,7 +86,10 @@ export function countLocalizedWords(
     ...entry.faqs.flatMap((f) => [f.question, f.answer]),
     ...entry.conclusion,
   ];
-  const joined = parts.join(" ").trim();
+  const joined = parts
+    .join(" ")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .trim();
   if (!joined) return 0;
 
   if (!NON_SPACE_LOCALES.has(locale)) {
@@ -155,6 +158,10 @@ export function evaluateLocalizedBlogQuality(
   };
 }
 
+export function isLocalizedBlogReady(entry?: LocalizedBlogEntry): entry is LocalizedBlogEntry {
+  return Boolean(entry && evaluateLocalizedBlogQuality(entry).passed);
+}
+
 function mergeWithSourcePost(
   entry: LocalizedBlogEntry,
   source: BlogPost
@@ -186,7 +193,7 @@ export function getLocalizedEntryByLocaleAndSlug(
 ): { entry: LocalizedBlogEntry; source: BlogPost; post: BlogPost } | undefined {
   for (const file of loadAllLocalizedFiles()) {
     const entry = file.translations?.[locale];
-    if (!entry || entry.slug !== slug) continue;
+    if (!isLocalizedBlogReady(entry) || entry.slug !== slug) continue;
     const source = BLOG_POSTS.find((p) => p.slug === file.sourceSlug);
     if (!source) continue;
     return { entry, source, post: mergeWithSourcePost(entry, source) };
@@ -199,7 +206,7 @@ export function getLocalizedPostsForLocale(locale: AppLocale): BlogPost[] {
   for (const source of BLOG_POSTS) {
     const file = getLocalizedBlogFileBySourceSlug(source.slug);
     const entry = file?.translations?.[locale];
-    if (entry) {
+    if (isLocalizedBlogReady(entry)) {
       results.push(mergeWithSourcePost(entry, source));
     }
   }
@@ -228,7 +235,7 @@ export function getAllLocalizedBlogEntries(): {
     if (!file) continue;
     for (const loc of NON_ENGLISH_LOCALES) {
       const entry = file.translations?.[loc];
-      if (!entry?.slug) continue;
+      if (!isLocalizedBlogReady(entry)) continue;
       items.push({
         locale: loc,
         slug: entry.slug,
@@ -246,7 +253,7 @@ export function getActiveLocalizedLocales(): AppLocale[] {
   const present = new Set<AppLocale>();
   for (const file of loadAllLocalizedFiles()) {
     for (const loc of NON_ENGLISH_LOCALES) {
-      if (file.translations?.[loc]?.slug) present.add(loc);
+      if (isLocalizedBlogReady(file.translations?.[loc])) present.add(loc);
     }
   }
   return NON_ENGLISH_LOCALES.filter((l) => present.has(l));
@@ -265,7 +272,7 @@ export function getBlogLanguageAlternates(
   if (file?.translations) {
     for (const loc of NON_ENGLISH_LOCALES) {
       const entry = file.translations[loc];
-      if (entry?.slug) {
+      if (isLocalizedBlogReady(entry)) {
         alternates[loc] = `${SITE_URL}/${loc}/blog/${entry.slug}`;
         hasLocalized = true;
       }
@@ -300,7 +307,7 @@ export function getBlogLanguageLinks(
 
   for (const info of ordered) {
     const entry = file.translations[info.code];
-    if (!entry?.slug) continue;
+    if (!isLocalizedBlogReady(entry)) continue;
     links.push({
       locale: info.code,
       englishName: info.englishName,

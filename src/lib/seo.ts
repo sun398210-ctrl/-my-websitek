@@ -228,20 +228,21 @@ export function buildBlogPostingSchema({
   keywords?: string[];
   category?: string;
   wordCount?: number;
-  imagePath?: string;
+  imagePath?: string | string[];
   inLanguage?: string;
 }) {
   const fullUrl = `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
-  const fullImage = imagePath.startsWith("http")
-    ? imagePath
-    : `${SITE_URL}${imagePath}`;
+  const rawImages = Array.isArray(imagePath) ? imagePath : [imagePath];
+  const resolvedImages = rawImages
+    .filter(Boolean)
+    .map((img) => (img.startsWith("http") ? img : `${SITE_URL}${img}`));
 
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: title,
     description,
-    image: fullImage,
+    image: resolvedImages.length === 1 ? resolvedImages[0] : resolvedImages,
     url: fullUrl,
     inLanguage,
     mainEntityOfPage: {
@@ -254,7 +255,7 @@ export function buildBlogPostingSchema({
     ...(keywords && keywords.length > 0 ? { keywords: keywords.join(", ") } : {}),
     ...(wordCount ? { wordCount } : {}),
     author: {
-      "@type": "Person",
+      "@type": /desk|team/i.test(authorName) ? "Organization" : "Person",
       name: authorName,
       url: authorUrl || `${SITE_URL}/about`,
     },

@@ -7,6 +7,7 @@ import { countPostWords } from "@/lib/blog";
 import { getBlogUiLabels } from "@/lib/blog-ui-labels";
 import { readStore } from "@/lib/db/store";
 import {
+  getBlogIndexLanguageAlternates,
   getBlogIndexLanguageLinks,
 } from "@/lib/localized-blog";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
@@ -28,6 +29,7 @@ export function generateMetadata() {
       "PDF security tips",
     ],
     locale: "en",
+    languageAlternates: getBlogIndexLanguageAlternates(),
   });
 }
 
@@ -58,6 +60,8 @@ export default async function BlogIndexPage({ searchParams }: BlogPageProps) {
       excerpt: p.excerpt,
       relatedToolSlug: p.relatedToolSlug,
       relatedToolName: p.relatedToolName,
+      featuredImage: p.featuredImage,
+      featuredImageAlt: p.featuredImageAlt,
       wordCount: countPostWords(p),
       isCoreSeoArticle: Boolean(p.isCoreSeoArticle),
     }));

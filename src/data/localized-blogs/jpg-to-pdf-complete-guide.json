@@ -1,0 +1,2660 @@
+{
+  "sourceId": "art-07",
+  "sourceSlug": "jpg-to-pdf-complete-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "es",
+      "slug": "convertir-jpg-a-pdf-combinar-fotos",
+      "title": "JPG a PDF: cómo combinar varias fotos JPG en un PDF",
+      "shortTitle": "Guía completa de JPG a PDF",
+      "category": "Guías de conversión",
+      "tags": [
+        "JPG a PDF",
+        "Fotos a PDF",
+        "Formato A4",
+        "Móvil"
+      ],
+      "seoTitle": "JPG a PDF: Convierte varias fotos en un solo PDF",
+      "seoDescription": "Combina una o decenas de fotos JPG en un PDF ordenado con tamaño A4, Carta o Ajustar, orientación automática y sin subir archivos a servidores.",
+      "keywords": [
+        "JPG a PDF",
+        "convertir varios JPG a un PDF",
+        "JPEG a PDF online gratis",
+        "combinar fotos en PDF",
+        "juntar imágenes JPG en A4"
+      ],
+      "featuredImageAlt": "Combinación de varias imágenes JPG en un único documento PDF multipágina",
+      "visualGuideAlt": "Flujo JPG a PDF con orientación automática que convierte fotos verticales y horizontales en PDF A4 o Carta",
+      "visualGuideCaption": "La detección automática vertical y horizontal ajusta la proporción de la cámara antes de crear PDF A4, Carta o Ajustar sin márgenes.",
+      "excerpt": "Envía expedientes PDF ordenados en lugar de fotos sueltas. Aprende sobre tamaños de página, márgenes y consejos de escaneo móvil.",
+      "readTime": "3 min",
+      "intro": [
+        "La cámara del móvil sustituye hoy al escáner para apuntes, recibos y documentos de identidad, pero casi todos los portales oficiales rechazan archivos .jpg sueltos y exigen un único PDF.",
+        "Aprende a unir varias fotos JPG en un PDF ordenado con tamaño A4, Carta o Ajustar desde tu navegador, sin aplicaciones ni subidas externas."
+      ],
+      "sections": [
+        {
+          "heading": "Por qué se prefiere un PDF único frente a JPG sueltos",
+          "paragraphs": [
+            "Las fotos sueltas llegan desordenadas y mezclan resoluciones (como 4000×3000 y 1080×1920), complicando la impresión. Un PDF fija la secuencia, unifica el papel e incrusta el JPEG nativo sin perder nitidez."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Orientación automática vertical y horizontal",
+              "paragraphs": [
+                "Con A4 o Carta, PDF-Converter7 detecta la proporción de cada imagen y rota la página a horizontal cuando la foto es más ancha, evitando gráficos diminutos."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: combinar JPG en PDF en PDF-Converter7",
+          "paragraphs": [
+            "Convierte imágenes desde ordenador, iPhone o Android sin marcas de agua:"
+          ],
+          "bullets": [
+            "Paso 1: Abre la herramienta y arrastra tus archivos .jpg o .jpeg (o usa el JPG de muestra).",
+            "Paso 2: Reordena la lista numerada con las flechas arriba o abajo.",
+            "Paso 3: Elige A4 (estándar ISO), Carta (Norteamérica) o Ajustar sin bordes.",
+            "Paso 4: Selecciona margen (Ninguno, Pequeño o Mediano), convierte y descarga tu PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ejemplos prácticos y errores comunes en móvil",
+          "paragraphs": [
+            "Sirve para tareas escolares, comprobantes de viaje, bocetos, garantías o ambos lados del pasaporte en un solo archivo."
+          ],
+          "bullets": [
+            "Evita el flash: fotografía junto a una ventana y paralelo al papel.",
+            "Recorta el fondo de la mesa antes de cargar la foto.",
+            "Cinco fotos de 12 MP pesan 8–15 MB; diez pueden rondar 50 MB."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidad local y optimización posterior",
+          "paragraphs": [
+            "Todo se genera en la RAM local con pdf-lib y HTML5 Canvas; tus documentos jamás salen del equipo. Después puedes reducir el peso con Comprimir PDF (ajuste Recomendado), cifrarlo con Proteger PDF o unirlo mediante Unir PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG a PDF frente a cuadrículas en Imagen a PDF",
+              "paragraphs": [
+                "JPG a PDF coloca una foto por página. Para mezclar PNG, WebP, GIF, BMP o SVG, o agrupar 2 o 4 fotos por hoja, usa Imagen a PDF Studio."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Elijo tamaño A4, Carta o Ajustar?",
+          "answer": "Usa A4 o Carta para trámites oficiales e impresión; elige Ajustar para fotos o láminas sin márgenes blancos."
+        },
+        {
+          "question": "¿Puedo mezclar fotos verticales y horizontales?",
+          "answer": "Sí. PDF-Converter7 adapta cada página automáticamente según la proporción original de la imagen."
+        },
+        {
+          "question": "¿Se suben mis fotos o puedo unir otro PDF después?",
+          "answer": "No se sube nada. Luego puedes combinar el PDF resultante con otros archivos usando Unir PDF."
+        }
+      ],
+      "conclusion": [
+        "Reunir fotos móviles en un expediente profesional tarda menos de un minuto y protege tu privacidad. Abre [JPG a PDF en PDF-Converter7](/jpg-to-pdf) y combina tus imágenes gratis en el navegador."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "fr",
+      "slug": "convertir-jpg-en-pdf-assembler-photos",
+      "title": "JPG en PDF : réunir plusieurs photos JPG en un PDF",
+      "shortTitle": "Guide complet JPG en PDF",
+      "category": "Guides de conversion",
+      "tags": [
+        "JPG en PDF",
+        "Photos en PDF",
+        "Format A4",
+        "Mobile"
+      ],
+      "seoTitle": "JPG en PDF : Assembler plusieurs photos en un PDF",
+      "seoDescription": "Transformez une ou plusieurs photos JPG en un PDF ordonné aux formats A4, Lettre US ou Ajusté avec orientation automatique et confidentialité totale.",
+      "keywords": [
+        "JPG en PDF",
+        "convertir plusieurs JPG en PDF",
+        "JPEG en PDF gratuit",
+        "assembler photos en PDF",
+        "fusionner images JPG A4"
+      ],
+      "featuredImageAlt": "Assemblage de plusieurs images JPG en un document PDF multipage unique",
+      "visualGuideAlt": "Flux JPG en PDF à orientation automatique convertissant des photos portrait et paysage en PDF A4 ou Lettre",
+      "visualGuideCaption": "La détection portrait/paysage adapte automatiquement les proportions de la caméra avant de créer un PDF A4, Lettre US ou Ajusté.",
+      "excerpt": "Envoyez des dossiers PDF propres plutôt que des photos éparses. Maîtrisez les formats de page, les marges et la numérisation mobile.",
+      "readTime": "3 min",
+      "intro": [
+        "Les smartphones remplacent le scanner pour les devoirs, reçus et pièces d’identité, mais les portails bancaires, universitaires ou administratifs refusent les fichiers .jpg isolés et exigent un PDF unique.",
+        "Découvrez comment assembler plusieurs photos JPG en un PDF net aux formats A4, Lettre US ou Ajusté dans votre navigateur, sans appli ni transfert serveur."
+      ],
+      "sections": [
+        {
+          "heading": "Pourquoi un PDF unique surpasse les JPG séparés",
+          "paragraphs": [
+            "Des photos isolées arrivent en désordre avec des résolutions disparates (4000×3000 contre 1080×1920), faussant l’impression. Le PDF verrouille l’ordre, normalise le format et intègre le flux JPEG natif sans dégrader la netteté."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Orientation automatique portrait et paysage",
+              "paragraphs": [
+                "En A4 ou Lettre US, PDF-Converter7 mesure le ratio de chaque image et bascule la page en paysage pour les photos larges afin d’éviter des graphiques minuscules."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour convertir vos JPG sur PDF-Converter7",
+          "paragraphs": [
+            "Rassemblez vos photos sur ordinateur, iPhone ou Android sans filigrane :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez l’outil et déposez vos images .jpg ou .jpeg (ou l’exemple fourni).",
+            "Étape 2 : Classez la liste numérotée avec les flèches haut et bas.",
+            "Étape 3 : Choisissez A4 (norme ISO), Lettre US ou Ajusté sans marges.",
+            "Étape 4 : Réglez la marge (Aucune, Petite, Moyenne), convertissez puis téléchargez le PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Cas concrets et conseils photo sur mobile",
+          "paragraphs": [
+            "Idéal pour rendre des exercices, compiler des justificatifs de frais, archiver des garanties ou réunir le recto-verso d’une carte d’identité."
+          ],
+          "bullets": [
+            "Évitez le flash : photographiez près d’une fenêtre, parallèle à la feuille.",
+            "Recadrez la table dans la galerie avant l’importation.",
+            "Cinq clichés de 12 MP pèsent 8 à 15 Mo ; dix atteignent parfois 50 Mo."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Confidentialité locale et formats d’image mixtes",
+          "paragraphs": [
+            "Le PDF est créé en mémoire locale via pdf-lib et HTML5 Canvas : aucune photo ne quitte votre appareil. Allégez ensuite le poids avec Compresser PDF (profil Recommandé), ajoutez un mot de passe avec Protéger PDF ou assemblez avec Fusionner PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG en PDF face aux grilles Image en PDF",
+              "paragraphs": [
+                "JPG en PDF place une photo par page. Pour mélanger PNG, WebP, GIF, BMP ou SVG, ou créer des planches 2 ou 4 images, passez à Image en PDF Studio."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Faut-il choisir A4, Lettre US ou Ajusté ?",
+          "answer": "Prenez A4 ou Lettre US pour imprimer ou déposer un dossier ; Ajusté convient aux images plein cadre sans marges."
+        },
+        {
+          "question": "Peut-on mêler photos portrait et paysage ?",
+          "answer": "Oui. L’outil adapte automatiquement chaque page à l’orientation d’origine de la photo."
+        },
+        {
+          "question": "Mes photos sont-elles envoyées sur un serveur ?",
+          "answer": "Non, tout reste dans votre navigateur. Vous pouvez ensuite joindre ce fichier à un autre grâce à Fusionner PDF."
+        }
+      ],
+      "conclusion": [
+        "Transformer vos photos mobiles en PDF soigné prend moins d’une minute en toute confidentialité. Lancez [JPG en PDF sur PDF-Converter7](/jpg-to-pdf) pour combiner vos images gratuitement."
+      ]
+    },
+    "de": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "de",
+      "slug": "jpg-in-pdf-umwandeln-fotos-verbinden",
+      "title": "JPG in PDF: Mehrere JPG-Fotos zu einem PDF verbinden",
+      "shortTitle": "JPG in PDF Komplettanleitung",
+      "category": "Konvertierungs-Guides",
+      "tags": [
+        "JPG in PDF",
+        "Fotos in PDF",
+        "A4-Format",
+        "Mobil"
+      ],
+      "seoTitle": "JPG in PDF: Mehrere Fotos kostenlos in ein PDF",
+      "seoDescription": "Verbinde einzelne oder viele JPG-Fotos zu einem geordneten PDF mit A4-, Letter- oder Anpassen-Größe, automatischer Ausrichtung und vollem Datenschutz.",
+      "keywords": [
+        "JPG in PDF umwandeln",
+        "mehrere JPG in ein PDF",
+        "JPEG in PDF kostenlos",
+        "Fotos zu PDF verbinden",
+        "JPG Bilder in A4 PDF"
+      ],
+      "featuredImageAlt": "Zusammenführen mehrerer JPG-Bilder zu einem mehrseitigen PDF-Dokument",
+      "visualGuideAlt": "JPG-in-PDF-Ablauf mit automatischer Ausrichtung für Hoch- und Querformat-Fotos in A4 oder Letter",
+      "visualGuideCaption": "Automatische Hoch- und Querformat-Erkennung passt jedes Kamera-Seitenverhältnis an A4, US Letter oder randlose PDF-Seiten an.",
+      "excerpt": "Reiche saubere PDF-Pakete statt loser Handyfotos ein. Alles zu Seitengrößen, Rändern, Ausrichtung und Tipps für mobile Scans.",
+      "readTime": "3 min",
+      "intro": [
+        "Smartphones ersetzen heute den Scanner für Notizen, Belege, Ausweise und Verträge. Doch fast alle Hochschulen, Behörden und Bankportale lehnen einzelne .jpg-Dateien ab und verlangen ein kombiniertes PDF.",
+        "Hier erfährst du, wie du mehrere JPG-Fotos direkt im Browser in ein geordnetes A4-, Letter- oder randloses PDF umwandelst – ganz ohne App oder Upload."
+      ],
+      "sections": [
+        {
+          "heading": "Warum Portale ein PDF statt loser JPGs verlangen",
+          "paragraphs": [
+            "Einzelne Fotos kommen oft unsortiert an und mischen Auflösungen wie 4000×3000 mit 1080×1920 Pixeln, was beim Drucken stört. Ein PDF fixiert die Reihenfolge, vereinheitlicht das Papierformat und bettet JPEG-Daten verlustfrei ein."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Automatische Hoch- und Querformat-Erkennung",
+              "paragraphs": [
+                "Bei A4 oder Letter prüft PDF-Converter7 das Seitenverhältnis jedes Bildes und dreht breite Fotos automatisch ins Querformat, damit Diagramme gut lesbar bleiben."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: JPG in PDF auf PDF-Converter7",
+          "paragraphs": [
+            "Erstelle dein PDF am PC, iPhone oder Android ohne Wasserzeichen:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne das Tool und füge .jpg- oder .jpeg-Dateien hinzu (oder nutze das Beispielbild).",
+            "Schritt 2: Sortiere die nummerierte Liste per Pfeiltasten exakt nach Wunsch.",
+            "Schritt 3: Wähle A4 (ISO-Standard), Letter (Nordamerika) oder Anpassen ohne weißen Rand.",
+            "Schritt 4: Setze den Rand (Keiner, Klein oder Mittel), starte die Konvertierung und lade das PDF herunter."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praxisbeispiele und Tipps gegen typische Fotofehler",
+          "paragraphs": [
+            "Perfekt für Hausaufgaben, Reisekostenbelege, Garantiekarten, Skizzen oder Vorder- und Rückseite eines Ausweises in einer Datei."
+          ],
+          "bullets": [
+            "Kein Blitzlicht: Nutze Fensterlicht und halte die Kamera parallel zum Blatt.",
+            "Schneide störende Tischkanten vorher in der Galerie zu.",
+            "Fünf 12-MP-Fotos ergeben 8–15 MB; zehn Fotos erreichen schnell 50 MB."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokaler Datenschutz und Nachbearbeitung im Browser",
+          "paragraphs": [
+            "Die Erstellung läuft lokal im Arbeitsspeicher über pdf-lib und HTML5 Canvas; kein Foto verlässt dein Gerät. Verkleinere große Dateien mit PDF komprimieren (Empfohlen), sperre sie mit PDF schützen oder hänge sie über PDF zusammenfügen an."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG in PDF vs. Raster in Bild zu PDF",
+              "paragraphs": [
+                "JPG in PDF setzt ein Bild pro Seite. Für gemischte PNG-, WebP-, GIF-, BMP- oder SVG-Dateien sowie 2er- oder 4er-Raster eignet sich Bild zu PDF Studio."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Sollte ich A4, Letter oder Anpassen wählen?",
+          "answer": "Wähle A4 oder Letter für Druck und offizielle Portale. Anpassen eignet sich für randlose Fotos oder Grafiken."
+        },
+        {
+          "question": "Kann ich Hoch- und Querformat-JPGs mischen?",
+          "answer": "Ja. PDF-Converter7 richtet jede PDF-Seite automatisch passend zum jeweiligen Bildformat aus."
+        },
+        {
+          "question": "Werden meine Fotos hochgeladen?",
+          "answer": "Nein. Die Verarbeitung bleibt komplett im Browser. Anschließend kannst du das Ergebnis mit PDF zusammenfügen erweitern."
+        }
+      ],
+      "conclusion": [
+        "Aus verstreuten Handyfotos entsteht in unter einer Minute ein sauberes, privates PDF. Starte jetzt [JPG in PDF auf PDF-Converter7](/jpg-to-pdf) und verbinde deine Bilder direkt im Browser."
+      ]
+    },
+    "it": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "it",
+      "slug": "convertire-jpg-in-pdf-unire-foto",
+      "title": "JPG in PDF: come unire più foto JPG in un solo PDF",
+      "shortTitle": "Guida completa JPG in PDF",
+      "category": "Guide alla conversione",
+      "tags": [
+        "JPG in PDF",
+        "Foto in PDF",
+        "Formato A4",
+        "Mobile"
+      ],
+      "seoTitle": "JPG in PDF: Unisci più foto in un unico PDF",
+      "seoDescription": "Trasforma una o più foto JPG in un PDF ordinato in formato A4, Letter o Adatta, con orientamento automatico e massima privacy nel browser.",
+      "keywords": [
+        "JPG in PDF",
+        "convertire più JPG in PDF",
+        "JPEG in PDF gratis",
+        "unire foto in PDF",
+        "immagini JPG in A4 PDF"
+      ],
+      "featuredImageAlt": "Unione di più immagini JPG in un unico documento PDF multipagina",
+      "visualGuideAlt": "Flusso JPG in PDF con orientamento automatico per foto verticali e orizzontali in A4 o Letter",
+      "visualGuideCaption": "Il rilevamento automatico verticale/orizzontale adatta le proporzioni delle foto prima di generare PDF A4, Letter o Adatta senza margini.",
+      "excerpt": "Invia fascicoli PDF ordinati invece di foto sparse. Scopri formati pagina, margini e trucchi per scansioni nitide da smartphone.",
+      "readTime": "3 min",
+      "intro": [
+        "Lo smartphone ha sostituito lo scanner per appunti, ricevute e documenti d’identità, ma quasi tutti i portali bancari, universitari e pubblici rifiutano file .jpg sparsi e chiedono un unico PDF.",
+        "Questa guida mostra come combinare più foto JPG in un PDF ordinato A4, Letter o Adatta direttamente nel browser, senza app né caricamenti esterni."
+      ],
+      "sections": [
+        {
+          "heading": "Perché i portali preferiscono un PDF ai JPG separati",
+          "paragraphs": [
+            "Le foto singole arrivano fuori ordine e mescolano risoluzioni diverse (4000×3000 e 1080×1920), rendendo imprevedibile la stampa. Un PDF blocca la sequenza, uniforma il foglio e incorpora il flusso JPEG nativo senza perdere nitidezza."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Orientamento automatico verticale e orizzontale",
+              "paragraphs": [
+                "Scegliendo A4 o Letter, PDF-Converter7 controlla il rapporto di ogni immagine e ruota automaticamente in orizzontale le foto più larghe per evitare grafici rimpiccioliti."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Guida passo passo su PDF-Converter7",
+          "paragraphs": [
+            "Crea il tuo PDF da computer, iPhone o Android senza filigrane:"
+          ],
+          "bullets": [
+            "Passo 1: Apri lo strumento e aggiungi una o più immagini .jpg o .jpeg (o il file di esempio).",
+            "Passo 2: Ordina l’elenco numerato usando le frecce su e giù.",
+            "Passo 3: Seleziona A4 (standard ISO), Letter (Nord America) o Adatta senza bordi.",
+            "Passo 4: Imposta il margine (Nessuno, Piccolo o Medio), converti e scarica il PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Esempi pratici ed errori comuni da smartphone",
+          "paragraphs": [
+            "Ottimo per compiti, note spese, garanzie, bozzetti o fronte e retro di passaporto e carta d’identità in un solo file."
+          ],
+          "bullets": [
+            "Evita il flash: scatta vicino a una finestra, parallelo al foglio.",
+            "Ritaglia i bordi della scrivania prima di importare la foto.",
+            "Cinque foto da 12 MP pesano 8–15 MB; dieci possono toccare 50 MB."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacy locale e gestione di altri formati",
+          "paragraphs": [
+            "Tutto avviene nella RAM locale con pdf-lib e HTML5 Canvas: nessuna foto lascia il dispositivo. Riduci il peso con Comprimi PDF (modalità Consigliata), aggiungi password con Proteggi PDF o collega file con Unisci PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG in PDF rispetto alle griglie Immagine in PDF",
+              "paragraphs": [
+                "JPG in PDF inserisce una foto per pagina. Per mischiare PNG, WebP, GIF, BMP o SVG, o creare griglie da 2 o 4 immagini, usa Immagine in PDF Studio."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Meglio scegliere A4, Letter o Adatta?",
+          "answer": "Usa A4 o Letter per stampe e portali ufficiali; Adatta è ideale per foto digitali a pieno formato senza margini."
+        },
+        {
+          "question": "Posso mescolare foto verticali e orizzontali?",
+          "answer": "Sì. Ogni pagina PDF si adatta automaticamente all’orientamento della foto originale."
+        },
+        {
+          "question": "Le mie immagini vengono caricate online?",
+          "answer": "No, restano nel tuo browser. Poi puoi abbinare il file a un altro documento tramite Unisci PDF."
+        }
+      ],
+      "conclusion": [
+        "Trasformare le foto del telefono in un PDF pulito richiede meno di un minuto e tutela i tuoi dati. Apri [JPG in PDF su PDF-Converter7](/jpg-to-pdf) per unire le tue immagini gratuitamente."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "pt",
+      "slug": "converter-jpg-para-pdf-juntar-fotos",
+      "title": "JPG para PDF: como juntar várias fotos JPG em um PDF",
+      "shortTitle": "Guia completo de JPG para PDF",
+      "category": "Guias de conversão",
+      "tags": [
+        "JPG para PDF",
+        "Fotos em PDF",
+        "Formato A4",
+        "Celular"
+      ],
+      "seoTitle": "JPG para PDF: Junte várias fotos em um só PDF",
+      "seoDescription": "Converta uma ou dezenas de fotos JPG em um único PDF organizado com tamanho A4, Carta ou Ajustar, orientação automática e total privacidade.",
+      "keywords": [
+        "JPG para PDF",
+        "converter vários JPG em PDF",
+        "JPEG para PDF grátis",
+        "juntar fotos em PDF",
+        "imagens JPG em folha A4"
+      ],
+      "featuredImageAlt": "Junção de várias imagens JPG em um único documento PDF multipáginas",
+      "visualGuideAlt": "Fluxo JPG para PDF com orientação automática transformando fotos retrato e paisagem em PDF A4 ou Carta",
+      "visualGuideCaption": "A detecção automática retrato/paisagem ajusta a proporção da câmera antes de montar PDFs A4, Carta ou Ajustar sem margens.",
+      "excerpt": "Envie arquivos PDF organizados em vez de fotos soltas. Aprenda tamanhos de página, margens e dicas práticas para digitalizar pelo celular.",
+      "readTime": "3 min",
+      "intro": [
+        "A câmera do celular já substituiu o scanner para tarefas, recibos e documentos, mas quase todos os portais universitários, bancários e públicos recusam vários .jpg soltos e exigem um único PDF.",
+        "Veja como converter várias fotos JPG em um PDF limpo nos formatos A4, Carta ou Ajustar direto no navegador, sem aplicativos nem envio para servidores."
+      ],
+      "sections": [
+        {
+          "heading": "Por que os portais preferem um PDF a JPGs soltos",
+          "paragraphs": [
+            "Fotos separadas chegam fora de ordem e misturam resoluções diferentes (4000×3000 e 1080×1920), prejudicando a impressão. O PDF trava a sequência, padroniza o papel e incorpora os fluxos JPEG nativos sem perda de nitidez."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Orientação automática retrato e paisagem",
+              "paragraphs": [
+                "Com A4 ou Carta, o PDF-Converter7 analisa a proporção de cada imagem e gira automaticamente a página para paisagem quando a foto é mais larga, evitando gráficos pequenos."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para juntar JPGs no PDF-Converter7",
+          "paragraphs": [
+            "Monte seu documento no computador, iPhone ou Android sem marcas d’água:"
+          ],
+          "bullets": [
+            "Passo 1: Abra a ferramenta e selecione imagens .jpg ou .jpeg (ou teste o JPG de exemplo).",
+            "Passo 2: Organize a lista numerada com as setas para cima e para baixo.",
+            "Passo 3: Escolha A4 (padrão ISO), Carta (América do Norte) ou Ajustar sem bordas.",
+            "Passo 4: Defina a margem (Nenhuma, Pequena ou Média), converta e baixe seu PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemplos práticos e cuidados ao fotografar no celular",
+          "paragraphs": [
+            "Ótimo para trabalhos escolares, comprovantes de viagem, garantias, croquis ou frente e verso do documento de identidade em um único arquivo."
+          ],
+          "bullets": [
+            "Desative o flash: fotografe perto da janela e paralelo ao papel.",
+            "Recorte sobras da mesa na galeria antes de enviar.",
+            "Cinco fotos de 12 MP geram 8–15 MB; dez podem atingir 50 MB."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidade local e outros formatos de imagem",
+          "paragraphs": [
+            "O PDF nasce na memória local via pdf-lib e HTML5 Canvas: suas fotos nunca saem do aparelho. Depois, diminua o tamanho em Comprimir PDF (modo Recomendado), adicione senha em Proteger PDF ou combine em Juntar PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG para PDF versus grades em Imagem para PDF",
+              "paragraphs": [
+                "JPG para PDF coloca uma foto por página. Para misturar PNG, WebP, GIF, BMP ou SVG, ou montar grades de 2 ou 4 fotos, use o Imagem para PDF Studio."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Devo escolher A4, Carta ou Ajustar?",
+          "answer": "Use A4 ou Carta para impressão e envios oficiais. Escolha Ajustar para fotos ou artes sem margens brancas."
+        },
+        {
+          "question": "Posso misturar fotos verticais e horizontais?",
+          "answer": "Sim. Cada página PDF se adapta automaticamente à orientação original da imagem."
+        },
+        {
+          "question": "As fotos são enviadas para a internet?",
+          "answer": "Não, tudo ocorre no navegador. Depois você pode unir esse arquivo a outros usando Juntar PDF."
+        }
+      ],
+      "conclusion": [
+        "Transformar fotos do celular em um PDF bem ordenado leva menos de um minuto e protege sua privacidade. Abra [JPG para PDF no PDF-Converter7](/jpg-to-pdf) e junte suas imagens grátis."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "nl",
+      "slug": "jpg-naar-pdf-omzetten-fotos-samenvoegen",
+      "title": "JPG naar PDF: meerdere JPG-foto’s samenvoegen tot één PDF",
+      "shortTitle": "Complete gids JPG naar PDF",
+      "category": "Conversiegidsen",
+      "tags": [
+        "JPG naar PDF",
+        "Foto’s naar PDF",
+        "A4-formaat",
+        "Mobiel"
+      ],
+      "seoTitle": "JPG naar PDF: Meerdere foto’s gratis in één PDF",
+      "seoDescription": "Zet één of meerdere JPG-foto’s om in een overzichtelijke PDF met A4-, Letter- of Aanpassen-formaat, automatische oriëntatie en volledige privacy.",
+      "keywords": [
+        "JPG naar PDF",
+        "meerdere JPG naar één PDF",
+        "JPEG naar PDF gratis",
+        "foto’s samenvoegen tot PDF",
+        "JPG afbeeldingen A4 PDF"
+      ],
+      "featuredImageAlt": "Meerdere JPG-afbeeldingen samenvoegen tot één PDF-document met meerdere pagina’s",
+      "visualGuideAlt": "JPG-naar-PDF-workflow met automatische oriëntatie voor staande en liggende foto’s in A4 of Letter",
+      "visualGuideCaption": "Automatische detectie van staand en liggend past elk fotoformaat aan voor A4, US Letter of randloze PDF-pagina’s.",
+      "excerpt": "Stuur nette PDF-bundels in plaats van losse smartphonefoto’s. Leer alles over paginaformaten, marges, automatische oriëntatie en mobiele scantips.",
+      "readTime": "3 min",
+      "intro": [
+        "De smartphonecamera vervangt de scanner voor notities, bonnetjes en identiteitsbewijzen. Toch weigeren vrijwel alle scholen, banken en overheidsportalen losse .jpg-bestanden en vragen zij om één overzichtelijk PDF-document.",
+        "In deze gids leer je hoe je meerdere JPG-foto’s in de browser samenvoegt tot één strakke A4-, Letter- of randloze PDF zonder apps of uploads naar externe servers."
+      ],
+      "sections": [
+        {
+          "heading": "Waarom portalen één PDF verkiezen boven losse JPG’s",
+          "paragraphs": [
+            "Losse foto’s komen vaak in verkeerde volgorde aan en mengen resoluties zoals 4000×3000 en 1080×1920 pixels, waardoor afdrukken mislukken. Een PDF legt de paginavolgorde vast, standaardiseert het papierformaat en sluit de originele JPEG-gegevens zonder kwaliteitsverlies in."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Automatische staande en liggende oriëntatie",
+              "paragraphs": [
+                "Bij A4 of Letter controleert PDF-Converter7 de beeldverhouding van elke foto en draait brede foto’s automatisch naar liggend formaat, zodat tabellen en schema’s goed leesbaar blijven."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: JPG omzetten naar PDF op PDF-Converter7",
+          "paragraphs": [
+            "Combineer afbeeldingen snel op computer, iPhone of Android zonder watermerk:"
+          ],
+          "bullets": [
+            "Stap 1: Open de tool en sleep je .jpg- of .jpeg-foto’s erin (of test met de voorbeeldfoto).",
+            "Stap 2: Zet de genummerde lijst in de juiste volgorde met de pijlen omhoog en omlaag.",
+            "Stap 3: Kies A4 (ISO-standaard), Letter (Noord-Amerika) of Aanpassen zonder witte rand.",
+            "Stap 4: Selecteer een marge (Geen, Klein of Gemiddeld), converteer en download je PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktijkvoorbeelden en veelgemaakte fouten op mobiel",
+          "paragraphs": [
+            "Handig voor huiswerk, declaratiebonnen, garantiebewijzen, schetsen of de voor- en achterkant van een paspoort in één net bestand."
+          ],
+          "bullets": [
+            "Gebruik geen flitser: fotografeer bij een raam en houd de telefoon parallel aan het papier.",
+            "Snijd storende tafelranden vooraf weg in de fotogalerij.",
+            "Vijf foto’s van 12 MP wegen 8–15 MB; tien foto’s halen soms 50 MB."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokale privacy en slimme nabewerking in de browser",
+          "paragraphs": [
+            "Alles draait lokaal in het browsergeheugen via pdf-lib en HTML5 Canvas: jouw foto’s verlaten het apparaat nooit. Maak zware bundels daarna kleiner met PDF comprimeren (Aanbevolen), beveilig met PDF beveiligen of voeg samen via PDF samenvoegen."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG naar PDF versus rasters in Afbeelding naar PDF",
+              "paragraphs": [
+                "JPG naar PDF plaatst één foto per pagina. Wil je PNG, WebP, GIF, BMP of SVG mengen, of 2 of 4 foto’s op één vel plaatsen, kies dan Afbeelding naar PDF Studio."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kies ik A4, Letter of Aanpassen?",
+          "answer": "Kies A4 of Letter voor printen en officiële portals. Gebruik Aanpassen voor randloze foto’s of digitale illustraties."
+        },
+        {
+          "question": "Kan ik staande en liggende foto’s combineren?",
+          "answer": "Ja. PDF-Converter7 past elke PDF-pagina automatisch aan op basis van de oorspronkelijke beeldverhouding."
+        },
+        {
+          "question": "Worden mijn foto’s geüpload naar een server?",
+          "answer": "Nee, alles blijft lokaal in de browser. Daarna kun je de PDF eenvoudig koppelen via PDF samenvoegen."
+        }
+      ],
+      "conclusion": [
+        "Van losse telefoonfoto’s een nette PDF maken kost minder dan een minuut en blijft volledig privé. Open [JPG naar PDF op PDF-Converter7](/jpg-to-pdf) en voeg je afbeeldingen direct gratis samen."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "ru",
+      "slug": "konvertirovat-jpg-v-pdf-obedinit-foto",
+      "title": "JPG в PDF: как объединить несколько фото JPG в один PDF",
+      "shortTitle": "Руководство по JPG в PDF",
+      "category": "Руководства по конвертации",
+      "tags": [
+        "JPG в PDF",
+        "Фото в PDF",
+        "Формат A4",
+        "Мобильный"
+      ],
+      "seoTitle": "JPG в PDF: Объединить несколько фото в один PDF",
+      "seoDescription": "Превратите одно или десятки фото JPG в аккуратный PDF формата A4, Letter или по размеру изображения с автоориентацией и без загрузки на сервер.",
+      "keywords": [
+        "JPG в PDF",
+        "объединить JPG в один PDF",
+        "JPEG в PDF бесплатно",
+        "конвертировать фото в PDF",
+        "сделать PDF из фото A4"
+      ],
+      "featuredImageAlt": "Объединение нескольких изображений JPG в один многостраничный PDF-документ",
+      "visualGuideAlt": "Схема JPG в PDF с автоматической ориентацией книжных и альбомных фото для A4 и Letter",
+      "visualGuideCaption": "Автоопределение книжной и альбомной ориентации подгоняет пропорции камеры перед сборкой PDF A4, Letter или без полей.",
+      "excerpt": "Отправляйте аккуратные PDF вместо разрозненных снимков с телефона. Узнайте о форматах страниц, полях и советах по мобильной съёмке.",
+      "readTime": "3 мин",
+      "intro": [
+        "Камера смартфона давно заменила сканер для конспектов, чеков, квитанций и паспортов. Однако почти все учебные, банковские и государственные порталы отклоняют отдельные файлы .jpg и требуют один общий PDF-документ.",
+        "В этом руководстве разобрано, как объединить несколько фотографий JPG в упорядоченный PDF формата A4, Letter или без полей прямо в браузере, без установки приложений и отправки файлов на сервер."
+      ],
+      "sections": [
+        {
+          "heading": "Почему порталы требуют один PDF вместо отдельных JPG",
+          "paragraphs": [
+            "Разрозненные фотографии часто открываются не по порядку и имеют разные разрешения — например 4000×3000 пикселей рядом со скриншотами 1080×1920, что ломает печать. Формат PDF фиксирует последовательность страниц, выравнивает размер бумаги и встраивает потоки JPEG напрямую без повторного сжатия и потери чёткости."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Автоматическая книжная и альбомная ориентация",
+              "paragraphs": [
+                "При выборе A4 или Letter сервис PDF-Converter7 проверяет пропорции каждого снимка и автоматически поворачивает страницу в альбомный режим для широких кадров, чтобы таблицы и графики не сжимались в узкую полоску."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая инструкция в PDF-Converter7",
+          "paragraphs": [
+            "Соберите готовый документ с компьютера, iPhone или Android без водяных знаков:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте инструмент и перетащите файлы .jpg или .jpeg (либо проверьте на примере).",
+            "Шаг 2: Проверьте нумерацию и стрелками вверх и вниз выстройте нужный порядок страниц.",
+            "Шаг 3: Выберите формат A4 (ISO), Letter (США и Канада) или По размеру фото.",
+            "Шаг 4: Укажите поля (Нет, Маленькие или Средние), запустите сборку и скачайте PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Примеры использования и советы по фото со смартфона",
+          "paragraphs": [
+            "Подходит для отправки домашних заданий, отчётов по командировкам, гарантийных талонов, эскизов и разворотов документов в одном файле для загрузки на порталы."
+          ],
+          "bullets": [
+            "Снимайте без вспышки у окна, удерживая камеру параллельно листу бумаги.",
+            "Обрежьте лишний край стола в галерее смартфона до добавления фото.",
+            "Пять снимков 12 МП весят 8–15 МБ, а десять могут достигать 50 МБ."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локальная конфиденциальность и дальнейшая обработка",
+          "paragraphs": [
+            "Файл создаётся в оперативной памяти браузера через pdf-lib и HTML5 Canvas, поэтому фотографии не покидают устройство. При необходимости уменьшите объём через Сжать PDF (режим Рекомендуемый), добавьте пароль в Защитить PDF или объедините документы с помощью Объединить PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG в PDF и сетки в Изображение в PDF",
+              "paragraphs": [
+                "Обычный JPG в PDF размещает одно фото на страницу. Если нужно смешать PNG, WebP, GIF, BMP или SVG, либо разместить 2 или 4 кадра на одном листе, откройте студию Изображение в PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Что выбрать: A4, Letter или По размеру изображения?",
+          "answer": "Для печати и официальных заявок берите A4 или Letter. Режим По размеру подходит для фотографий без белых полей."
+        },
+        {
+          "question": "Можно ли смешать вертикальные и горизонтальные снимки?",
+          "answer": "Да. PDF-Converter7 автоматически подбирает книжную или альбомную ориентацию страницы для каждого фото."
+        },
+        {
+          "question": "Загружаются ли мои фотографии на сервер?",
+          "answer": "Нет, обработка полностью локальная. Готовый PDF потом легко соединить с другими файлами через Объединить PDF."
+        }
+      ],
+      "conclusion": [
+        "Превратить стопку снимков с телефона в аккуратный и безопасный PDF можно меньше чем за минуту без лишних программ. Откройте [JPG в PDF на PDF-Converter7](/jpg-to-pdf) и объедините изображения бесплатно прямо в браузере."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "ar",
+      "slug": "tahwil-jpg-ila-pdf-damj-suwar",
+      "title": "تحويل JPG إلى PDF: دمج عدة صور في ملف PDF واحد",
+      "shortTitle": "دليل تحويل JPG إلى PDF",
+      "category": "أدلة التحويل",
+      "tags": [
+        "JPG إلى PDF",
+        "تحويل الصور إلى PDF",
+        "مقاس A4",
+        "الهاتف"
+      ],
+      "seoTitle": "تحويل JPG إلى PDF: دمج عدة صور في ملف واحد مجاناً",
+      "seoDescription": "حوّل صورة واحدة أو عشرات الصور بصيغة JPG إلى ملف PDF منظم بمقاس A4 أو Letter أو ملائم للصورة مع اتجاه تلقائي وخصوصية كاملة داخل المتصفح.",
+      "keywords": [
+        "تحويل JPG إلى PDF",
+        "دمج صور JPG في ملف PDF واحد",
+        "تحويل JPEG إلى PDF مجاناً",
+        "جمع الصور في PDF",
+        "تحويل صور الجوال إلى PDF A4"
+      ],
+      "featuredImageAlt": "دمج عدة صور بصيغة JPG في مستند PDF واحد متعدد الصفحات",
+      "visualGuideAlt": "مخطط تحويل JPG إلى PDF مع الضبط التلقائي للاتجاه العمودي والأفقي بمقاس A4 أو Letter",
+      "visualGuideCaption": "يكتشف النظام تلقائياً الاتجاه العمودي والأفقي لمطابقة أبعاد الكاميرا قبل إنشاء ملف PDF بمقاس A4 أو Letter أو بدون هوامش.",
+      "excerpt": "أرسل ملفات PDF مرتبة بدلاً من الصور المبعثرة. تعرّف على مقاسات الصفحات والهوامش ونصائح التصوير بالجوال قبل التحويل.",
+      "readTime": "3 دقائق",
+      "intro": [
+        "أصبحت كاميرا الهاتف بديلاً للماسح الضوئي لتصوير الواجبات والفواتير والعقود، لكن معظم الجامعات والبنوك تطلب ملف PDF واحداً بدلاً من صور .jpg متفرقة.",
+        "يشرح هذا الدليل دمج عدة صور JPG في PDF مرتب بمقاس A4 أو Letter مباشرة في المتصفح دون تطبيقات أو خوادم."
+      ],
+      "sections": [
+        {
+          "heading": "لماذا تفضل البوابات ملف PDF واحداً على الصور المتفرقة؟",
+          "paragraphs": [
+            "قد تصل صور JPEG المنفصلة بترتيب عشوائي وأبعاد متباينة تربك الطباعة. يوحّد ملف PDF المقاس ويثبت التسلسل ويدمج الصور الأصلية دون فقدان الوضوح."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "المطابقة التلقائية للاتجاه العمودي والأفقي",
+              "paragraphs": [
+                "عند اختيار A4 أو Letter يفحص PDF-Converter7 نسبة أبعاد كل صورة ويحوّل الصفحة تلقائياً إلى الوضع الأفقي عندما تكون الصورة أعرض من ارتفاعها حتى لا تنكمش الجداول والرسوم البيانية."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات تحويل JPG إلى PDF في PDF-Converter7",
+          "paragraphs": [
+            "نفّذ هذه الخطوات السريعة من الحاسوب أو آيفون أو أندرويد دون علامة مائية:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح الأداة واسحب صور .jpg أو .jpeg أو اختر ملف التجربة الجاهز.",
+            "الخطوة 2: راجع القائمة المرقمة واستخدم الأسهم للأعلى والأسفل لضبط الترتيب الصحيح.",
+            "الخطوة 3: اختر مقاس A4 العالمي أو Letter لأمريكا الشمالية أو خيار ملاءمة الصورة بلا هوامش.",
+            "الخطوة 4: حدد الهامش (بدون أو صغير أو متوسط) ثم اضغط للتحويل ونزّل ملف PDF فوراً."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "أمثلة عملية ونصائح لتصوير الأوراق بالهاتف",
+          "paragraphs": [
+            "تناسب الأداة تسليم الواجبات الدراسية وتجميع فواتير السفر وحفظ الضمانات ودمج وجهي الهوية أو جواز السفر والرسومات الهندسية في ملف موحد."
+          ],
+          "bullets": [
+            "أوقف الفلاش وصوّر قرب النافذة مع إبقاء الهاتف موازياً لسطح الورقة لتجنب الظلال.",
+            "اقتص حواف الطاولة الزائدة من معرض الصور قبل إضافة اللقطات إلى الأداة.",
+            "خمس صور بدقة 12 ميغابكسل تنتج ملفاً بحجم 8 إلى 15 ميغابايت، وعشر صور قد تقارب 50 ميغابايت."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "حماية الخصوصية المحلية وتحسين حجم الملف",
+          "paragraphs": [
+            "ينشئ المتصفح ملف PDF محلياً في الذاكرة عبر pdf-lib وHTML5 Canvas، فلا تغادر صورك جهازك مطلقاً. بعد التجميع يمكنك تصغير الحجم بأداة ضغط PDF (الوضع الموصى به) أو قفله بكلمة مرور عبر حماية PDF أو دمجه مع مستند آخر باستخدام دمج PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "الفرق بين JPG إلى PDF وشبكة الصور في PDF",
+              "paragraphs": [
+                "تضع أداة JPG إلى PDF صورة واضحة واحدة في كل صفحة. أما إذا أردت خلط صيغ PNG وWebP وGIF وBMP وSVG أو وضع صورتين أو أربع صور في صفحة واحدة فاستخدم استوديو تحويل الصور إلى PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل أختار مقاس A4 أم Letter أم ملاءمة الصورة؟",
+          "answer": "اختر A4 أو Letter للطباعة والمعاملات الرسمية، بينما يناسب خيار الملاءمة الصور والرسومات الرقمية بدون هوامش بيضاء."
+        },
+        {
+          "question": "هل يمكن خلط الصور العمودية والأفقية في ملف واحد؟",
+          "answer": "نعم، يضبط PDF-Converter7 اتجاه كل صفحة تلقائياً ليطابق نسبة طول وعرض الصورة الأصلية بدقة."
+        },
+        {
+          "question": "هل تُرفع صوري إلى خوادم خارجية أثناء التحويل؟",
+          "answer": "لا، تتم المعالجة بالكامل داخل متصفحك. ويمكنك لاحقاً إلحاق الملف بمستندات أخرى عبر أداة دمج PDF."
+        }
+      ],
+      "conclusion": [
+        "تحويل مجموعة صور الهاتف إلى ملف PDF أنيق ومرتب يستغرق أقل من دقيقة ويحافظ على سرية مستنداتك الحساسة. افتح أداة [تحويل JPG إلى PDF على PDF-Converter7](/jpg-to-pdf) وادمج صورك مجاناً وبأمان داخل المتصفح."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "zh",
+      "slug": "jpg-zhuan-pdf-hebing-zhaopian-zhinan",
+      "title": "JPG 转 PDF：如何将多张 JPG 照片合并为一个 PDF 文件",
+      "shortTitle": "JPG 转 PDF 完整指南",
+      "category": "格式转换指南",
+      "tags": [
+        "JPG 转 PDF",
+        "照片转 PDF",
+        "A4 排版",
+        "手机办公"
+      ],
+      "seoTitle": "JPG 转 PDF：多张照片免费合并为一个 PDF",
+      "seoDescription": "将单张或多张 JPG 照片快速合并为有序的 PDF 文档，支持 A4、Letter 与自适应尺寸、自动识别横竖版方向，全程在浏览器本地内存完成处理，安全保护隐私不上传。",
+      "keywords": [
+        "JPG 转 PDF",
+        "多张 JPG 合并成一个 PDF",
+        "JPEG 转 PDF 免费在线",
+        "照片合成 PDF 文件",
+        "手机图片转 A4 PDF"
+      ],
+      "featuredImageAlt": "将多张 JPG 图片按顺序合并为一份多页 PDF 文档的示意图",
+      "visualGuideAlt": "JPG 转 PDF 自动方向识别流程图，展示竖拍和横拍照片自动适配 A4 或 Letter 页面",
+      "visualGuideCaption": "自动识别横版与竖版相机比例，无损封装为 A4、US Letter 或零边距自适应 PDF 页面。",
+      "excerpt": "用整洁的多页 PDF 取代零散手机照片。了解尺寸、边距、方向匹配与拍摄技巧。",
+      "readTime": "3 分钟",
+      "intro": [
+        "手机拍照常用于记录手写作业、报销发票和重要合同，但大多数高校和企业门户拒收零散 .jpg 图片，只接受单个按顺序排好版的多页 PDF 文件。",
+        "本指南教你如何在浏览器中把多张 JPG 照片免费合并成清晰有序的 PDF，无需安装任何扫描应用，也无需担心隐私照片被上传到外部服务器。"
+      ],
+      "sections": [
+        {
+          "heading": "为何系统偏好单个 PDF 而非零散图片",
+          "paragraphs": [
+            "单独发送的 JPEG 图片往往顺序错乱，并且混杂不同分辨率（例如 4000×3000 与 1080×1920），直接打印容易缩放失真。PDF 可固定页序、统一 A4 或 Letter 尺寸，并保留原始画质。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "自动横竖版方向匹配",
+              "paragraphs": [
+                "PDF-Converter7 会检测图片宽高比，遇到横图自动旋转为横向页面，避免表格被缩小。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步合并多张 JPG",
+          "paragraphs": [
+            "在电脑或手机浏览器即可免费操作，无水印："
+          ],
+          "bullets": [
+            "第一步：打开工具，拖入 .jpg 或 .jpeg 图片。",
+            "第二步：使用上下箭头调整最终页序。",
+            "第三步：选择 A4、Letter 或自适应尺寸。",
+            "第四步：选好边距，点击转换并下载 PDF。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "常见用途与拍摄技巧",
+          "paragraphs": [
+            "适合把五页课堂笔记合成作业、将出差酒店和餐饮小票整理成报销单，或者把身份证正反面与保修卡归档到同一文件中。"
+          ],
+          "bullets": [
+            "关闭闪光灯，自然光下保持手机与纸面平行。",
+            "上传前先裁剪多余桌面背景。",
+            "多张高清照片体积过大时，可用压缩 PDF 瘦身。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "本地隐私安全与格式扩展",
+          "paragraphs": [
+            "文件全程通过 pdf-lib 与 Canvas 在浏览器本地处理，照片绝不上传。完成后可用加密 PDF 加密码，或用合并 PDF 拼接文档。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "与图片转 PDF 拼版的区别",
+              "paragraphs": [
+                "如需混排 PNG、WebP 或在一页放置二至四张照片，请改用图片转 PDF 工作室。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "选 A4、Letter 还是自适应？",
+          "answer": "打印或正式提交选 A4 或 Letter；无白边相册选自适应。"
+        },
+        {
+          "question": "能混放横图和竖图吗？",
+          "answer": "可以，工具会自动匹配横竖页面方向。"
+        },
+        {
+          "question": "照片会上传云端吗？",
+          "answer": "不会，全部转换在你的浏览器本地完成。"
+        }
+      ],
+      "conclusion": [
+        "不到一分钟即可将手机照片合并成整洁 PDF。打开 [JPG 转 PDF 工具](/jpg-to-pdf) 立即安全转换。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "ja",
+      "slug": "jpg-pdf-henkan-shashin-matomeru-gaido",
+      "title": "JPG を PDF に変換：複数の JPG 写真を 1 つの PDF にまとめる方法",
+      "shortTitle": "JPG から PDF 変換完全ガイド",
+      "category": "変換ガイド",
+      "tags": [
+        "JPG PDF 変換",
+        "写真を PDF に",
+        "A4 サイズ",
+        "スマホ対応"
+      ],
+      "seoTitle": "JPGをPDFに変換：複数の写真を1つのPDFに無料結合",
+      "seoDescription": "1枚または複数のJPG写真をA4・Letter・元画像フィット形式で1つのPDFに結合。縦横の自動判定とブラウザ内処理でプライバシーも安心。",
+      "keywords": [
+        "JPG PDF 変換",
+        "複数 JPG を 1 つの PDF",
+        "JPEG PDF 無料",
+        "写真を PDF にまとめる",
+        "スマホ画像 A4 PDF"
+      ],
+      "featuredImageAlt": "複数の JPG 画像を順番に 1 つの複数ページ PDF にまとめるイメージ",
+      "visualGuideAlt": "縦向きと横向きのカメラ写真を A4 や Letter の PDF へ自動調整する JPG PDF 変換フロー",
+      "visualGuideCaption": "カメラ写真の縦横比を自動判定し、A4・US Letter・余白なしのフィット形式で美しくPDF化します。",
+      "excerpt": "バラバラなスマホ写真の代わりに整った PDF を提出しましょう。用紙サイズや余白設定、自動回転、きれいに撮るコツを解説します。",
+      "readTime": "3 分",
+      "intro": [
+        "メモや領収書、身分証の提出で複数の .jpg を別々に送れず、1 つの PDF を求められる場面が増えています。",
+        "このガイドでは、アプリ不要・ブラウザ内処理で JPG 写真を A4・Letter・フィット PDF に結合する手順を紹介します。"
+      ],
+      "sections": [
+        {
+          "heading": "バラバラの JPG より 1 つの PDF が選ばれる理由",
+          "paragraphs": [
+            "個別 JPEG は順番が崩れやすく、解像度の違いで印刷サイズもばらつきます。PDF はページ順と用紙規格を固定し、元の画質を保ちます。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "縦向きと横向きの自動判定",
+              "paragraphs": [
+                "PDF-Converter7 が各画像の比率を見て、横長の表や写真は自動で横向きページに設定します。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "JPG を PDF に変換する手順",
+          "paragraphs": [
+            "PC・iPhone・Android のブラウザで透かしなしですぐ変換できます。"
+          ],
+          "bullets": [
+            "手順1：.jpg や .jpeg 画像を追加します。",
+            "手順2：上下ボタンでページ順を並べ替えます。",
+            "手順3：A4・Letter・フィットから選びます。",
+            "手順4：余白を設定し、PDF をダウンロードします。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "実用例とスマホ撮影のコツ",
+          "paragraphs": [
+            "課題ノート、出張領収書、身分証の表裏結合に便利です。"
+          ],
+          "bullets": [
+            "フラッシュを消し、自然光で紙面と平行に撮影します。",
+            "不要な机の端は事前にトリミングします。",
+            "サイズが大きい時は PDF 圧縮で軽量化できます。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ローカル処理の安全性と連携機能",
+          "paragraphs": [
+            "pdf-lib と Canvas によりブラウザ内だけで作成するため、写真は送信されません。必要なら PDF 保護や PDF 結合も使えます。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "画像レイアウト結合との違い",
+              "paragraphs": [
+                "PNG・WebP の混在や 1 枚に 2〜4 枚並べる配置は「画像を PDF に変換」を使ってください。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "A4・Letter・フィットのどれを選ぶ？",
+          "answer": "印刷や公式提出は A4・Letter、余白なし写真集はフィットが最適です。"
+        },
+        {
+          "question": "縦向きと横向きの混在は可能？",
+          "answer": "はい。各写真の比率に合わせて自動で向きを調整します。"
+        },
+        {
+          "question": "写真はサーバーに送られますか？",
+          "answer": "いいえ。すべてブラウザ内だけで安全に処理されます。"
+        }
+      ],
+      "conclusion": [
+        "大量の写真も 1 分未満で整った PDF にまとまります。[JPG から PDF](/jpg-to-pdf) を開いてお試しください。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "ko",
+      "slug": "jpg-pdf-byeonhwan-sajin-hapchigi",
+      "title": "JPG PDF 변환: 여러 JPG 사진을 하나의 PDF로 합치는 방법",
+      "shortTitle": "JPG PDF 변환 완벽 가이드",
+      "category": "변환 가이드",
+      "tags": [
+        "JPG PDF 변환",
+        "사진 PDF",
+        "A4 규격",
+        "모바일"
+      ],
+      "seoTitle": "JPG PDF 변환: 여러 JPG 사진을 하나의 PDF로 병합",
+      "seoDescription": "한 장 또는 수십 장의 JPG 사진을 A4, Letter, 이미지 맞춤 크기와 자동 방향 설정으로 깔끔한 단일 PDF 파일로 무료 병합하세요.",
+      "keywords": [
+        "JPG PDF 변환",
+        "여러 JPG 하나로 합치기",
+        "JPEG PDF 무료 변환",
+        "사진 PDF 만들기",
+        "모바일 사진 PDF 병합"
+      ],
+      "featuredImageAlt": "여러 장의 JPG 이미지를 하나의 다중 페이지 PDF 문서로 결합하는 화면",
+      "visualGuideAlt": "세로 및 가로 카메라 사진을 A4 또는 Letter PDF로 자동 정렬하는 JPG PDF 변환 흐름",
+      "visualGuideCaption": "자동 세로 및 가로 감지를 통해 카메라 비율에 맞춘 뒤 A4, Letter 또는 여백 없는 맞춤 PDF를 생성합니다.",
+      "excerpt": "흩어진 사진 대신 정리된 다중 페이지 PDF를 제출하세요. 페이지 크기, 여백, 모바일 촬영 팁을 안내합니다.",
+      "readTime": "3분",
+      "intro": [
+        "스마트폰 카메라가 일상 스캐너를 대체했지만, 대부분의 대학, 관공서, 은행, 인사 포털은 여러 개의 .jpg 파일을 거부하고 단일 PDF 문서를 요구합니다.",
+        "이 가이드에서는 별도 앱 설치나 외부 서버 업로드 없이 브라우저에서 여러 JPG 사진을 깔끔한 PDF로 합치는 방법, 페이지 규격 선택, 흔한 촬영 실수 예방법을 자세히 설명합니다."
+      ],
+      "sections": [
+        {
+          "heading": "포털에서 낱장 JPG 대신 단일 PDF를 요구하는 이유",
+          "paragraphs": [
+            "낱장 JPEG 사진은 순서가 뒤섞이고 4000×3000 사진과 1080×1920 스크린샷이 혼재해 인쇄 크기가 제각각입니다. PDF는 페이지 순서를 고정하고 A4나 Letter 같은 인쇄 규격을 통일하며 JPEG 원본 스트림을 재압축 없이 담아 선명함을 유지합니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "자동 가로 및 세로 방향 맞춤",
+              "paragraphs": [
+                "A4 또는 Letter를 선택하면 PDF-Converter7이 각 이미지의 종횡비를 자동 확인해 가로로 넓은 사진은 가로 페이지로 회전시킵니다. 덕분에 넓은 도표나 문서가 세로 용지 가운데 작게 축소되는 문제를 방지할 수 있습니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 안내: PDF-Converter7에서 JPG를 PDF로 합치기",
+          "paragraphs": [
+            "PC, iPhone, Android 브라우저에서 워터마크 없이 바로 변환하세요:"
+          ],
+          "bullets": [
+            "1단계: JPG to PDF 변환기를 열고 .jpg 또는 .jpeg 이미지를 추가합니다 (샘플 JPG로 먼저 테스트 가능).",
+            "2단계: 위·아래 화살표 버튼으로 제출할 정확한 페이지 순서대로 정렬합니다.",
+            "3단계: A4(국제 표준), Letter(북미), 이미지 맞춤(여백 없이 이미지 크기에 밀착) 중 페이지 크기를 선택합니다.",
+            "4단계: 여백(없음, 작게, 보통)을 고르고 변환 버튼을 눌러 다중 페이지 PDF를 다운로드합니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "실전 활용 사례와 모바일 촬영 팁",
+          "paragraphs": [
+            "과제 및 경비 정산: 노트 필기 5장을 밝은 조명에서 순서대로 촬영해 A4 작은 여백으로 묶거나, 출장 영수증을 하나의 PDF로 합쳐 제출하세요. 신분증 앞·뒷면 스캔이나 계약서 증빙 정리에도 매우 유용합니다.",
+            "흔한 실수와 해결: 플래시는 글자를 번지게 하므로 창가나 천장 조명 아래에서 종이와 수평으로 촬영하세요. 책상 배경은 갤러리에서 미리 자르는 것이 깔끔합니다. 1200만 화소 사진 여러 장으로 10MB가 넘었다면 Compress PDF로 용량을 줄일 수 있습니다."
+          ],
+          "bullets": [
+            "PNG, WebP, SVG가 섞여 있거나 한 장에 2~4장을 배치하려면 Image to PDF를 사용하세요."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "민감한 신분증과 금융 스캔본의 개인정보 보호",
+          "paragraphs": [
+            "운전면허증, 여권, 처방전, 영수증은 외부 서버 업로드 시 유출 위험이 있습니다. PDF-Converter7은 pdf-lib와 HTML5 Canvas로 모든 작업을 기기 내 브라우저 메모리에서만 처리합니다. 완성된 PDF는 Protect PDF로 비밀번호를 걸거나 Merge PDF로 다른 문서와 이어 붙일 수 있습니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "최종 제출 전 품질 점검",
+              "paragraphs": [
+                "다운로드한 PDF의 첫 페이지부터 마지막 페이지까지 방향과 글자 선명도를 확인하고, 포털 용량 제한에 맞춰 압축한 뒤 제출하세요."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "A4, Letter, 이미지 맞춤 중 무엇을 선택해야 하나요?",
+          "answer": "인쇄나 공식 제출에는 A4(한국 및 대부분 국가) 또는 Letter(북미)를 고르고, 여백 없는 사진 모음에는 이미지 맞춤을 선택하세요."
+        },
+        {
+          "question": "세로 사진과 가로 사진을 한 PDF에 섞을 수 있나요?",
+          "answer": "네. 이미지 비율을 자동 감지하여 넓은 사진에는 가로 페이지, 긴 사진에는 세로 페이지를 적용합니다."
+        },
+        {
+          "question": "JPG PDF 변환 시 내 사진이 서버에 업로드되나요?",
+          "answer": "아니요. 모든 변환이 브라우저 내부에서 로컬로 처리되므로 사진이 기기를 떠나지 않습니다."
+        }
+      ],
+      "conclusion": [
+        "여러 장의 모바일 사진을 순서와 크기가 완벽한 PDF 한 파일로 묶으면 별도 스캐너 앱 없이도 공식 제출 준비가 몇 초 만에 끝납니다. 용량 제한이 있다면 압축 기능과 함께 [JPG PDF 변환기 열기](/jpg-to-pdf)로 지금 안전하게 시작하세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "hi",
+      "slug": "jpg-se-pdf-kaise-banaye-photo-jode",
+      "title": "JPG से PDF: कई JPG फ़ोटो को एक PDF में कैसे जोड़ें",
+      "shortTitle": "JPG से PDF पूरी गाइड",
+      "category": "कन्वर्ज़न गाइड",
+      "tags": [
+        "JPG से PDF",
+        "फ़ोटो PDF",
+        "A4 साइज",
+        "मोबाइल"
+      ],
+      "seoTitle": "JPG से PDF: कई फ़ोटो को एक PDF फ़ाइल में बदलें",
+      "seoDescription": "एक या कई JPG फ़ोटो को A4, Letter या Fit-to-Image साइज और ऑटो ओरिएंटेशन के साथ बिना सर्वर अपलोड एक सुरक्षित PDF में जोड़ें।",
+      "keywords": [
+        "JPG से PDF",
+        "कई JPG को एक PDF बनाएं",
+        "JPEG से PDF ऑनलाइन फ्री",
+        "फ़ोटो से PDF कैसे बनाएं",
+        "मोबाइल फोटो PDF जोड़ें"
+      ],
+      "featuredImageAlt": "कई JPG इमेज को एक मल्टी-पेज PDF दस्तावेज़ में जोड़ते हुए प्रीव्यू",
+      "visualGuideAlt": "पोर्ट्रेट और लैंडस्केप कैमरा फ़ोटो को A4 या Letter PDF में बदलने वाला JPG से PDF वर्कफ़्लो",
+      "visualGuideCaption": "ऑटो पोर्ट्रेट/लैंडस्केप पहचान कैमरा अनुपात को सही से मिलाती है और A4, Letter या बिना मार्जिन Fit PDF बनाती है।",
+      "excerpt": "बिखरी फ़ोटो की जगह एक साफ़ मल्टी-पेज PDF जमा करें। पेज साइज, मार्जिन और मोबाइल स्कैनिंग टिप्स जानें।",
+      "readTime": "3 मिनट",
+      "intro": [
+        "फ़ोन कैमरे ने अब स्कैनर की जगह ले ली है, लेकिन ज़्यादातर सरकारी, कॉलेज और बैंक पोर्टल अलग-अलग .jpg फ़ोटो नहीं स्वीकारते और केवल एक संयुक्त PDF माँगते हैं।",
+        "यहाँ जानें कि बिना ऐप या सर्वर अपलोड के सीधे ब्राउज़र में कई JPG फ़ोटो को सही क्रम और A4 साइज वाली एक प्रोफ़ेशनल PDF में कैसे बदलें।"
+      ],
+      "sections": [
+        {
+          "heading": "पोर्टल अलग JPG की जगह एक PDF क्यों माँगते हैं",
+          "paragraphs": [
+            "अलग-अलग JPG फ़ोटो अक्सर गलत क्रम और भिन्न रिज़ॉल्यूशन में पहुँचती हैं, जिससे प्रिंटिंग बिगड़ती है। PDF पेज क्रम लॉक करता है, A4 या Letter साइज तय करता है और मूल JPEG स्ट्रीम को बिना अतिरिक्त गुणवत्ता हानि के सुरक्षित रखता है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ऑटो पोर्ट्रेट और लैंडस्केप ओरिएंटेशन",
+              "paragraphs": [
+                "A4 या Letter चुनने पर PDF-Converter7 हर फ़ोटो के अनुपात की जाँच कर चौड़ी फ़ोटो को स्वतः लैंडस्केप पेज पर घुमाता है ताकि चार्ट या रसीदें छोटी न दिखें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: JPG से PDF बनाने का तरीका",
+          "paragraphs": [
+            "कंप्यूटर, iPhone या Android पर बिना वॉटरमार्क ऐसे कन्वर्ट करें:"
+          ],
+          "bullets": [
+            "चरण 1: JPG to PDF टूल खोलें और अपनी .jpg या .jpeg फ़ोटो चुनें या खींचें।",
+            "चरण 2: ऊपर-नीचे तीरों से फ़ोटो को सही पेज क्रम में लगाएँ।",
+            "चरण 3: A4 (भारत/विश्व), Letter (US/कनाडा) या Fit-to-Image साइज चुनें।",
+            "चरण 4: मार्जिन (None, Small, Medium) तय करें, कन्वर्ट करें और PDF डाउनलोड करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "उपयोगी उदाहरण और मोबाइल फ़ोटो की आम गलतियाँ",
+          "paragraphs": [
+            "असाइनमेंट, आईडी कार्ड और बिल जमा करने के लिए यह तरीका बेहद तेज़ है। फ़्लैश से बचें और खिड़की या बल्ब की रोशनी में कैमरा समानांतर रखें। फ़ाइल अपलोड से पहले अतिरिक्त मेज़ का हिस्सा क्रॉप करें। बड़ी 12MP फ़ोटो से PDF भारी बने तो Compress PDF चलाएँ।"
+          ],
+          "bullets": [
+            "PNG, WebP या एक पेज पर 2-अप/4-अप ग्रिड के लिए Image to PDF टूल चुनें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "पहचान पत्र और बैंक दस्तावेज़ों की प्राइवेसी",
+          "paragraphs": [
+            "आधार, पासपोर्ट या रसीदों की फ़ोटो अनजान वेबसाइटों पर भेजना असुरक्षित है। PDF-Converter7 pdf-lib और HTML5 Canvas से पूरा प्रोसेस आपके ब्राउज़र में ही करता है। बाद में Protect PDF से पासवर्ड लगाएँ या Merge PDF से अन्य दस्तावेज़ जोड़ें।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "अपलोड से पहले जाँच",
+              "paragraphs": [
+                "डाउनलोड की गई PDF खोलकर क्रम, अक्षरों की स्पष्टता और पोर्टल की KB/MB सीमा ज़रूर देख लें।"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "A4, Letter और Fit में क्या चुनें?",
+          "answer": "प्रिंट या आधिकारिक फॉर्म के लिए A4 या Letter चुनें। बिना सफ़ेद बॉर्डर की फ़ोटो के लिए Fit बेहतर रहता है।"
+        },
+        {
+          "question": "क्या पोर्ट्रेट और लैंडस्केप फ़ोटो एक साथ जुड़ सकती हैं?",
+          "answer": "हाँ। टूल चौड़ी फ़ोटो के लिए लैंडस्केप और लंबी फ़ोटो के लिए पोर्ट्रेट पेज अपने आप चुनता है।"
+        },
+        {
+          "question": "क्या मेरी फ़ोटो किसी सर्वर पर अपलोड होती हैं?",
+          "answer": "नहीं। पूरा काम सीधे आपके ब्राउज़र मेमोरी में लोकली होता है।"
+        }
+      ],
+      "conclusion": [
+        "अपनी मोबाइल फ़ोटो को एक साफ़ और व्यवस्थित PDF में बदलना अब सेकंडों का काम है—बिना ऐप और बिना प्राइवेसी जोखिम के। अभी [JPG से PDF कन्वर्टर](/jpg-to-pdf) खोलें और अपनी फ़ोटो सुरक्षित रूप से जोड़ें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "tr",
+      "slug": "jpg-pdf-cevirme-coklu-fotograf-birlestirme",
+      "title": "JPG PDF Çevirme: Birden Fazla JPG Fotoğrafı Tek PDF Yapma",
+      "shortTitle": "JPG PDF Çevirme Rehberi",
+      "category": "Dönüştürme Rehberleri",
+      "tags": [
+        "JPG PDF Çevirme",
+        "Fotoğraf PDF",
+        "A4 Boyutu",
+        "Mobil"
+      ],
+      "seoTitle": "JPG PDF Çevirme: Birden Fazla Fotoğrafı Tek PDF Yap",
+      "seoDescription": "Bir veya onlarca JPG fotoğrafını A4, Letter veya Sığdır boyutu ve otomatik yön eşleşmesiyle sunucuya yüklemeden tek bir PDF dosyasına dönüştürün.",
+      "keywords": [
+        "JPG PDF çevirme",
+        "birden fazla JPG tek PDF",
+        "JPEG PDF dönüştürücü ücretsiz",
+        "fotoğrafları PDF yapma",
+        "mobil tarama PDF birleştirme"
+      ],
+      "featuredImageAlt": "Birden fazla JPG görüntüsünün tek bir çok sayfalı PDF belgesinde birleştirilmesi",
+      "visualGuideAlt": "Dikey ve yatay kamera fotoğraflarını A4 veya Letter PDF sayfasına uyarlayan JPG PDF akışı",
+      "visualGuideCaption": "Otomatik dikey/yatay algılama kamera oranlarını koruyarak A4, US Letter veya kenar boşluksuz Sığdır PDF dosyaları üretir.",
+      "excerpt": "Dağınık kamera fotoğrafları yerine düzenli çok sayfalı PDF dosyaları gönderin. Sayfa boyutu, kenar boşluğu ve mobil çekim ipuçlarını öğrenin.",
+      "readTime": "3 dk",
+      "intro": [
+        "Akıllı telefon kameraları ödev, makbuz ve kimlik taramada tarayıcının yerini aldı. Ancak çoğu üniversite ve banka ayrı .jpg dosyalarını reddedip tek bir PDF belgesi istiyor.",
+        "Bu rehberde uygulama kurmadan tarayıcıda JPG fotoğraflarını düzenli bir PDF belgesine nasıl dönüştüreceğinizi adım adım bulabilirsiniz."
+      ],
+      "sections": [
+        {
+          "heading": "Portallar Neden Ayrı JPG Yerine Tek PDF İster?",
+          "paragraphs": [
+            "Ayrı JPEG dosyaları çoğu zaman sırasız ulaşır ve 4000×3000 kamera fotoğraflarıyla 1080×1920 ekran görüntülerini karıştırarak yazdırma düzenini bozar. Fotoğrafları PDF içinde toplamak A4 veya Letter standardını sabitler, sayfa sırasını kilitler ve her görüntüleyicide aynı biçimde açılmasını sağlar. PDF-Converter7 ham JPEG akışlarını yeniden bozmadan gömdüğü için görüntüler netliğini korur."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Otomatik Yatay ve Dikey Yön Eşleştirme",
+              "paragraphs": [
+                "A4 veya Letter seçtiğinizde araç her fotoğrafın en-boy oranını inceler. Fotoğraf enine genişse sayfayı otomatik olarak yatay çevirir; böylece geniş tablolar ve çizimler dikey sayfanın ortasında küçülüp okunmaz hale gelmez."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: PDF-Converter7 ile JPG Fotoğrafları Birleştirme",
+          "paragraphs": [
+            "Bilgisayar, iPhone veya Android tarayıcınızda filigransız dönüştürme yapın:"
+          ],
+          "bullets": [
+            "Adım 1: JPG to PDF aracını açın ve .jpg ya da .jpeg dosyalarınızı sürükleyin (örnek JPG ile deneyebilirsiniz).",
+            "Adım 2: Numaralı listede yukarı veya aşağı oklarla istediğiniz sayfa sırasını ayarlayın.",
+            "Adım 3: Sayfa boyutu olarak A4 (uluslararası standart), Letter (Kuzey Amerika) veya Sığdır seçeneğini belirleyin.",
+            "Adım 4: Kenar boşluğunu (Yok, Küçük, Orta) seçin, dönüştürme düğmesine tıklayın ve çok sayfalı PDF belgenizi indirin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Günlük Örnekler ve Sık Yapılan Mobil Hatalar",
+          "paragraphs": [
+            "Ödev ve harcama raporları: Beş defter sayfasını veya seyahat fişlerini sırayla fotoğraflayın, A4 ve Küçük kenar boşluğuyla tek dosyada toplayın. Kimlik kartlarının ön ve arka yüzünü tek doğrulama dosyasında birleştirmek de birkaç saniye sürer.",
+            "Parlama ve dosya boyutu hataları: Telefon flaşı mürekkebi parlatır; pencere ışığında kamerayı kâğıda paralel tutun. Masa kenarlarını yüklemeden önce kırpın. Beş adet 12 MP fotoğraf 10 MB üzeri PDF üretirse sonucu Compress PDF ile 2 MB altına rahatça indirebilirsiniz."
+          ],
+          "bullets": [
+            "PNG, WebP veya SVG dosyalarını karıştırmak ya da tek sayfaya 2 veya 4 fotoğraf dizmek için Image to PDF aracını tercih edin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Kimlik ve Finansal Taramalar İçin Gizlilik",
+          "paragraphs": [
+            "Ehliyet, pasaport, reçete ve makbuz fotoğrafları güvenilmeyen yükleme sitelerinde risk oluşturur. PDF-Converter7, pdf-lib ve HTML5 Canvas ile tüm birleştirmeyi doğrudan yerel tarayıcı belleğinde yürütür; hiçbir fotoğrafınız cihazınızdan çıkmaz. İsterseniz oluşan PDF dosyasını Protect PDF ile şifreleyebilir veya Merge PDF ile başka belgelerle birleştirebilirsiniz."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Göndermeden Önce Son Kontrol",
+              "paragraphs": [
+                "İndirdiğiniz PDF belgesini açarak sayfa sırasını, küçük yazıların okunaklılığını ve hedef portalın boyut sınırını kısaca doğrulayın."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "A4, Letter ve Sığdır arasında hangisini seçmeliyim?",
+          "answer": "Resmi başvuru ve yazdırma için A4 veya Letter seçin. Kenar boşluğu istemediğiniz tam ekran fotoğraflarda Sığdır seçeneği idealdir."
+        },
+        {
+          "question": "Dikey ve yatay JPG dosyalarını aynı PDF içinde birleştirebilir miyim?",
+          "answer": "Evet. Sistem geniş fotoğrafları yatay, uzun fotoğrafları dikey sayfalarla otomatik olarak eşleştirir."
+        },
+        {
+          "question": "Dönüştürme sırasında fotoğraflarım sunucuya yükleniyor mu?",
+          "answer": "Hayır. Tüm işlemler cihazınızın tarayıcı belleğinde tamamen yerel olarak gerçekleştirilir."
+        }
+      ],
+      "conclusion": [
+        "Dağınık telefon fotoğraflarını saniyeler içinde düzenli, net ve yazdırmaya hazır tek bir PDF belgesine dönüştürebilirsiniz. Ek uygulama kurmadan hemen [JPG PDF dönüştürücüyü açın](/jpg-to-pdf) ve dosyalarınızı güvenle birleştirin."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "pl",
+      "slug": "konwertuj-jpg-na-pdf-laczenie-zdjec",
+      "title": "JPG na PDF: jak połączyć wiele zdjęć JPG w jeden PDF",
+      "shortTitle": "Poradnik JPG na PDF",
+      "category": "Poradniki konwersji",
+      "tags": [
+        "JPG na PDF",
+        "Zdjęcia do PDF",
+        "Format A4",
+        "Telefon"
+      ],
+      "seoTitle": "JPG na PDF: Połącz wiele zdjęć JPG w jeden plik PDF",
+      "seoDescription": "Połącz jedno lub dziesiątki zdjęć JPG w uporządkowany dokument PDF w formacie A4, Letter lub Dopasuj z automatyczną orientacją bez wysyłania na serwer.",
+      "keywords": [
+        "JPG na PDF",
+        "połącz wiele JPG w jeden PDF",
+        "JPEG na PDF za darmo",
+        "zdjęcia do PDF online",
+        "skany z telefonu PDF"
+      ],
+      "featuredImageAlt": "Łączenie wielu obrazów JPG w jeden wielostronicowy dokument PDF",
+      "visualGuideAlt": "Schemat konwersji JPG na PDF z automatycznym doborem orientacji pionowej i poziomej A4 lub Letter",
+      "visualGuideCaption": "Automatyczne rozpoznawanie orientacji dopasowuje proporcje zdjęć przed zapisaniem pliku A4, Letter lub Dopasuj bez marginesów.",
+      "excerpt": "Zamiast luźnych zdjęć wysyłaj schludne pakiety PDF. Poznaj dobór formatu strony, marginesy i wskazówki skanowania telefonem.",
+      "readTime": "3 min",
+      "intro": [
+        "Aparaty w smartfonach zastąpiły skanery przy notatkach, paragonach i dokumentach. Niestety większość uczelni i banków odrzuca osobne pliki .jpg i wymaga jednego PDF.",
+        "Pokażemy, jak bez aplikacji i wysyłania na serwery połączyć wiele zdjęć JPG w czytelny PDF prosto w przeglądarce."
+      ],
+      "sections": [
+        {
+          "heading": "Dlaczego portale wymagają jednego PDF zamiast luźnych JPG",
+          "paragraphs": [
+            "Pojedyncze pliki JPEG mieszają rozdzielczości (np. 4000×3000 i 1080×1920) i gubią kolejność. PDF utrwala układ stron, ujednolica format papieru i zachowuje ostrość."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Automatyczna orientacja pionowa i pozioma",
+              "paragraphs": [
+                "Po wyborze formatu A4 lub Letter narzędzie sprawdza proporcje każdego obrazu i automatycznie obraca stronę na poziomą, gdy zdjęcie jest szersze niż wyższe. Dzięki temu szerokie wykresy i dokumenty nie kurczą się do małego paska."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: łączenie JPG w PDF w PDF-Converter7",
+          "paragraphs": [
+            "Wykonaj konwersję na komputerze, iPhonie lub telefonie z Androidem bez znaków wodnych:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz konwerter JPG to PDF i przeciągnij pliki .jpg lub .jpeg (możesz użyć przykładowego zdjęcia).",
+            "Krok 2: Za pomocą strzałek w górę i w dół ustaw dokładnie pożądaną kolejność stron.",
+            "Krok 3: Wybierz rozmiar strony: A4 (standard międzynarodowy), Letter (Ameryka Północna) lub Dopasuj do obrazu.",
+            "Krok 4: Dobierz margines (Brak, Mały lub Średni), uruchom konwersję i pobierz gotowy wielostronicowy PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Przykłady użycia i najczęstsze błędy przy zdjęciach z telefonu",
+          "paragraphs": [
+            "Prace domowe i rozliczenia delegacji: sfotografuj kolejne strony zeszytu lub paragony, ustaw kolejność i zapisz jako jeden plik A4 z małym marginesem. W ten sam sposób połączysz przód i tył dokumentu tożsamości do weryfikacji.",
+            "Jak uniknąć odblasków i za dużych plików: wyłącz lampę błyskową i rób zdjęcia przy świetle dziennym, trzymając telefon równolegle do kartki. Przytnij tło biurka przed wysłaniem. Gdy pięć zdjęć 12 MP stworzy PDF powyżej 10 MB, zmniejsz jego wagę narzędziem Compress PDF."
+          ],
+          "bullets": [
+            "Aby mieszać pliki PNG, WebP i SVG lub ułożyć 2 albo 4 obrazy na jednej stronie, przełącz się na Image to PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Prywatność skanów dokumentów i finansów",
+          "paragraphs": [
+            "Zdjęcia dowodów, paszportów czy recept nie powinny trafiać na przypadkowe serwery w chmurze. PDF-Converter7 składa PDF lokalnie w pamięci przeglądarki przez pdf-lib i HTML5 Canvas, więc pliki nie opuszczają urządzenia. Gotowy plik możesz zabezpieczyć hasłem w Protect PDF lub połączyć z innym dokumentem w Merge PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Szybka kontrola przed wysyłką",
+              "paragraphs": [
+                "Otwórz pobrany PDF i sprawdź kolejność stron, czytelność drobnego tekstu oraz limit megabajtów wymagany przez formularz."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy wybrać A4, Letter czy Dopasuj do obrazu?",
+          "answer": "Do druku i oficjalnych formularzy wybierz A4 lub Letter. Opcja Dopasuj sprawdza się najlepiej przy zdjęciach bez białych marginesów."
+        },
+        {
+          "question": "Czy mogę połączyć pionowe i poziome zdjęcia w jednym pliku?",
+          "answer": "Tak. Narzędzie automatycznie dopasowuje poziomą stronę do szerokich zdjęć i pionową do wysokich."
+        },
+        {
+          "question": "Czy konwersja wysyła moje zdjęcia na zewnętrzny serwer?",
+          "answer": "Nie. Cały proces odbywa się lokalnie w pamięci Twojej przeglądarki."
+        }
+      ],
+      "conclusion": [
+        "Zamiana stosu zdjęć z telefonu w schludny, uporządkowany dokument PDF zajmuje mniej niż minutę i nie wymaga dodatkowych aplikacji. Przejdź teraz do [konwertera JPG na PDF](/jpg-to-pdf) i bezpiecznie połącz swoje obrazy."
+      ]
+    },
+    "id": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "id",
+      "slug": "cara-ubah-jpg-ke-pdf-gabung-foto",
+      "title": "JPG ke PDF: Cara Menggabungkan Banyak Foto JPG ke Satu PDF",
+      "shortTitle": "Panduan Lengkap JPG ke PDF",
+      "category": "Panduan Konversi",
+      "tags": [
+        "JPG ke PDF",
+        "Foto ke PDF",
+        "Ukuran A4",
+        "Ponsel"
+      ],
+      "seoTitle": "JPG ke PDF: Gabungkan Banyak Foto JPG Jadi Satu PDF",
+      "seoDescription": "Ubah satu atau puluhan foto JPG menjadi satu PDF rapi dengan ukuran A4, Letter, atau Fit-to-Image serta orientasi otomatis tanpa unggah ke server.",
+      "keywords": [
+        "JPG ke PDF",
+        "gabung banyak JPG ke satu PDF",
+        "JPEG ke PDF online gratis",
+        "ubah foto jadi PDF",
+        "scan foto HP ke PDF"
+      ],
+      "featuredImageAlt": "Menggabungkan beberapa gambar JPG menjadi satu dokumen PDF banyak halaman",
+      "visualGuideAlt": "Alur kerja orientasi otomatis JPG ke PDF yang mengubah foto potret dan lanskap menjadi PDF A4 atau Letter",
+      "visualGuideCaption": "Deteksi otomatis potret dan lanskap menyesuaikan rasio kamera sebelum menyusun PDF A4, Letter, atau Fit tanpa margin.",
+      "excerpt": "Kirim satu berkas PDF rapi sebagai pengganti foto terpisah. Pelajari ukuran halaman, margin, dan tips memotret dokumen dari ponsel.",
+      "readTime": "3 menit",
+      "intro": [
+        "Kamera ponsel kini menggantikan pemindai untuk tugas, struk, dan kartu identitas. Namun hampir semua portal kampus dan bank menolak file .jpg terpisah dan meminta satu PDF.",
+        "Panduan ini menjelaskan cara menggabungkan foto JPG menjadi satu PDF rapi langsung di peramban tanpa aplikasi atau unggahan server."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Portal Memilih Satu PDF Dibanding JPG Terpisah",
+          "paragraphs": [
+            "Foto JPEG terpisah sering tidak berurutan dan berbeda dimensi sehingga hasil cetaknya kacau. PDF mengunci urutan halaman, menyeragamkan A4 atau Letter, serta mempertahankan ketajaman asli."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Orientasi Otomatis Potret dan Lanskap",
+              "paragraphs": [
+                "Saat Anda memilih A4 atau Letter, alat ini memeriksa rasio setiap gambar dan otomatis memutar halaman ke lanskap bila foto lebih lebar dari tingginya agar grafik atau tabel tetap jelas terbaca."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Menggabungkan JPG di PDF-Converter7",
+          "paragraphs": [
+            "Ubah foto dari komputer, iPhone, atau Android tanpa tanda air:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka alat JPG to PDF lalu pilih atau seret file .jpg maupun .jpeg (atau coba dengan contoh JPG).",
+            "Langkah 2: Gunakan panah naik dan turun untuk mengatur urutan halaman sesuai kebutuhan.",
+            "Langkah 3: Tentukan ukuran halaman: A4 (standar internasional), Letter (Amerika Utara), atau Fit sesuai dimensi foto.",
+            "Langkah 4: Atur margin (None, Small, atau Medium), jalankan konversi, lalu unduh PDF gabungan Anda."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktis dan Kesalahan Umum Foto Ponsel",
+          "paragraphs": [
+            "Tugas kuliah dan laporan biaya: potret beberapa halaman catatan atau struk perjalanan secara berurutan, lalu satukan dengan format A4 bermargin kecil. Anda juga dapat menggabungkan foto depan dan belakang KTP atau paspor dalam satu file verifikasi.",
+            "Hindari kilat kamera agar tinta tidak silau dan pegang ponsel sejajar dengan kertas di dekat sumber cahaya terang. Potong latar meja yang berlebihan sebelum mengunggah. Jika lima foto 12 MP menghasilkan PDF terlalu besar, kecilkan lewat Compress PDF agar ramah batas unggahan portal."
+          ],
+          "bullets": [
+            "Bila perlu mencampur PNG, WebP, atau SVG maupun menyusun 2 hingga 4 foto dalam satu halaman, gunakan Image to PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Perlindungan Privasi untuk Kartu Identitas dan Dokumen Keuangan",
+          "paragraphs": [
+            "Foto SIM, paspor, resep, dan bukti transaksi rawan disalahgunakan bila diunggah ke situs asing. PDF-Converter7 merakit PDF sepenuhnya di RAM peramban lokal memakai pdf-lib dan HTML5 Canvas. Setelah selesai, Anda bisa menambahkan sandi lewat Protect PDF atau menggabungkannya dengan dokumen lain di Merge PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Pemeriksaan Akhir Sebelum Mengirim",
+              "paragraphs": [
+                "Buka PDF hasil unduhan untuk memastikan urutan halaman benar, teks kecil terbaca tajam, dan ukuran file sesuai syarat portal tujuan."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Sebaiknya memilih A4, Letter, atau Fit-to-Image?",
+          "answer": "Pilih A4 atau Letter untuk dokumen resmi dan pencetakan. Gunakan Fit bila ingin foto tampil penuh tanpa bingkai putih."
+        },
+        {
+          "question": "Bisakah menggabungkan foto potret dan lanskap dalam satu PDF?",
+          "answer": "Bisa. Alat ini otomatis menyesuaikan halaman lanskap untuk foto lebar dan potret untuk foto tinggi."
+        },
+        {
+          "question": "Apakah foto saya diunggah ke server saat konversi?",
+          "answer": "Tidak. Seluruh proses berjalan secara lokal di dalam peramban perangkat Anda."
+        }
+      ],
+      "conclusion": [
+        "Mengubah tumpukan foto ponsel menjadi satu PDF rapi kini hanya membutuhkan hitungan detik tanpa aplikasi tambahan. Buka [konverter JPG ke PDF](/jpg-to-pdf) sekarang untuk menyatukan gambar Anda secara aman dan pribadi."
+      ]
+    },
+    "th": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "th",
+      "slug": "plaeng-jpg-pen-pdf-ruam-rup",
+      "title": "JPG เป็น PDF: วิธีรวมรูปภาพ JPG เป็นไฟล์ PDF เดียว",
+      "shortTitle": "คู่มือแปลง JPG เป็น PDF",
+      "category": "คู่มือการแปลงไฟล์",
+      "tags": [
+        "JPG เป็น PDF",
+        "รูปภาพเป็น PDF",
+        "ขนาด A4",
+        "มือถือ"
+      ],
+      "seoTitle": "JPG เป็น PDF: รวมรูปหลายใบเป็นไฟล์ PDF เดียวฟรี",
+      "seoDescription": "รวมรูป JPG หลายใบเป็น PDF ไฟล์เดียว เลือกขนาด A4, Letter หรือพอดีภาพพร้อมหมุนหน้าอัตโนมัติ ทำงานในเบราว์เซอร์โดยไม่อัปโหลดไฟล์ขึ้นเซิร์ฟเวอร์",
+      "keywords": [
+        "JPG เป็น PDF",
+        "รวม JPG เป็น PDF",
+        "แปลง JPEG เป็น PDF ฟรี",
+        "ทำรูปเป็น PDF มือถือ"
+      ],
+      "featuredImageAlt": "การรวมรูปภาพ JPG หลายรูปเป็นเอกสาร PDF หลายหน้า",
+      "visualGuideAlt": "ขั้นตอนแปลง JPG เป็น PDF พร้อมปรับแนวตั้งและแนวนอนอัตโนมัติสำหรับ A4 หรือ Letter",
+      "visualGuideCaption": "ตรวจจับแนวภาพอัตโนมัติก่อนสร้าง PDF ขนาด A4, Letter หรือแบบไร้ขอบ",
+      "excerpt": "รวมภาพถ่ายจากมือถือเป็นไฟล์ PDF เดียวที่เป็นระเบียบ พร้อมคำแนะนำขนาดหน้าและขอบกระดาษ",
+      "readTime": "3 นาที",
+      "intro": [
+        "กล้องมือถือใช้แทนสแกนเนอร์ได้ดีสำหรับงานบ้าน ใบเสร็จ และเอกสารสำคัญ แต่พอร์ทัลงานและมหาวิทยาลัยมักรับเฉพาะไฟล์ PDF เดียว แทนไฟล์ .jpg แยกกัน",
+        "คู่มือนี้สอนวิธีรวมรูป JPG หลายใบเป็น PDF ไฟล์เดียวในเบราว์เซอร์อย่างปลอดภัย ไม่ต้องติดตั้งแอปหรืออัปโหลดขึ้นเซิร์ฟเวอร์"
+      ],
+      "sections": [
+        {
+          "heading": "ทำไมจึงควรส่ง PDF เดียวแทน JPG แยกไฟล์",
+          "paragraphs": [
+            "รูปแยกมักสลับลำดับและมีขนาดต่างกัน PDF ช่วยล็อกลำดับหน้า จัดขนาด A4 หรือ Letter และฝัง JPEG เดิมโดยไม่ลดความคมชัด"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ปรับแนวตั้งและแนวนอนอัตโนมัติ",
+              "paragraphs": [
+                "PDF-Converter7 ตรวจสัดส่วนรูปแล้วหมุนหน้าเป็นแนวนอนให้ภาพกว้างอัตโนมัติ ทำให้ตารางหรือสลิปไม่ถูกย่อเล็ก"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "วิธีรวม JPG เป็น PDF ทีละขั้น",
+          "paragraphs": [
+            "ทำได้ทันทีบนคอมพิวเตอร์ iPhone และ Android ไม่มีลายน้ำ:"
+          ],
+          "bullets": [
+            "ขั้น 1: เปิดเครื่องมือแล้วเลือกไฟล์ .jpg หรือ .jpeg",
+            "ขั้น 2: กดลูกศรขึ้นลงเพื่อเรียงลำดับหน้า",
+            "ขั้น 3: เลือกขนาด A4, Letter หรือ Fit ตามภาพ",
+            "ขั้น 4: ตั้งระยะขอบ แปลงไฟล์ และดาวน์โหลด PDF"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ตัวอย่างและข้อควรระวังในการถ่ายภาพ",
+          "paragraphs": [
+            "เหมาะกับงานบ้าน ใบเสร็จ ค่าเดินทาง และสำเนาบัตรหน้าหลัง หลีกเลี่ยงแฟลชและครอบขอบโต๊ะก่อนอัปโหลด หากไฟล์ใหญ่เกินไปให้ใช้ Compress PDF ช่วยย่อขนาดให้พอดีก่อนส่ง"
+          ],
+          "bullets": [
+            "หากมี PNG หรือ WebP หรือต้องการจัด 2–4 รูปต่อหน้า ให้ใช้ Image to PDF"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ความเป็นส่วนตัวสำหรับเอกสารสำคัญ",
+          "paragraphs": [
+            "ทุกขั้นตอนทำงานใน RAM ของเบราว์เซอร์ด้วย pdf-lib และ Canvas ภาพถ่ายบัตรหรือเอกสารการเงินจึงไม่ออกจากเครื่อง คุณสามารถตั้งรหัสผ่านเพิ่มด้วย Protect PDF ได้"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ตรวจทานก่อนส่ง",
+              "paragraphs": [
+                "เปิดไฟล์ PDF เพื่อเช็กลำดับหน้า ความชัด และขนาดไฟล์ตามข้อกำหนด"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ควรเลือก A4, Letter หรือ Fit",
+          "answer": "เลือก A4 หรือ Letter เมื่อพิมพ์หรือยื่นเอกสาร และเลือก Fit สำหรับภาพเต็มหน้าไร้ขอบขาว"
+        },
+        {
+          "question": "ผสมภาพแนวตั้งและแนวนอนได้ไหม",
+          "answer": "ได้ ระบบปรับแนวหน้าให้ตรงกับสัดส่วนรูปแต่ละใบอัตโนมัติ"
+        },
+        {
+          "question": "มีการอัปโหลดรูปขึ้นเซิร์ฟเวอร์ไหม",
+          "answer": "ไม่มี การแปลงทำงานภายในเบราว์เซอร์บนเครื่องของคุณเท่านั้น"
+        }
+      ],
+      "conclusion": [
+        "รวมภาพถ่ายมือถือเป็น PDF ที่คมชัดและเป็นระเบียบได้ในไม่กี่วินาที ลองใช้ [ตัวแปลง JPG เป็น PDF](/jpg-to-pdf) ได้ทันทีโดยปลอดภัย"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "vi",
+      "slug": "chuyen-jpg-sang-pdf-ghep-nhieu-anh",
+      "title": "JPG sang PDF: Cách ghép nhiều ảnh JPG thành một PDF",
+      "shortTitle": "Hướng dẫn JPG sang PDF",
+      "category": "Hướng dẫn chuyển đổi",
+      "tags": [
+        "JPG sang PDF",
+        "Ảnh sang PDF",
+        "Khổ A4",
+        "Di động"
+      ],
+      "seoTitle": "JPG sang PDF: Ghép nhiều ảnh JPG thành một tệp PDF",
+      "seoDescription": "Gộp một hoặc nhiều ảnh JPG thành một PDF gọn gàng với khổ A4, Letter hoặc Vừa ảnh, tự xoay chiều ngay trên trình duyệt, không tải lên máy chủ.",
+      "keywords": [
+        "JPG sang PDF",
+        "ghép nhiều JPG thành PDF",
+        "chuyển JPEG sang PDF miễn phí",
+        "tạo PDF từ ảnh điện thoại"
+      ],
+      "featuredImageAlt": "Ghép nhiều hình ảnh JPG thành một tài liệu PDF nhiều trang",
+      "visualGuideAlt": "Quy trình JPG sang PDF tự động chọn hướng dọc ngang cho khổ A4 hoặc Letter",
+      "visualGuideCaption": "Tự động nhận diện dọc ngang giúp giữ đúng tỉ lệ ảnh trước khi xuất PDF A4, Letter hoặc vừa ảnh.",
+      "excerpt": "Nộp một tệp PDF gọn gàng thay vì ảnh rời. Xem cách chọn khổ giấy, lề và mẹo chụp tài liệu bằng điện thoại.",
+      "readTime": "3 phút",
+      "intro": [
+        "Camera điện thoại giúp chụp bài vở, hóa đơn và giấy tờ rất nhanh, nhưng hầu hết cổng nộp hồ sơ chỉ nhận một tệp PDF thay vì nhiều file .jpg rời rạc.",
+        "Hướng dẫn này chỉ cách ghép nhiều ảnh JPG thành một PDF chuẩn ngay trên trình duyệt, không cần cài ứng dụng hay tải ảnh lên máy chủ."
+      ],
+      "sections": [
+        {
+          "heading": "Vì sao nên dùng một PDF thay cho ảnh rời",
+          "paragraphs": [
+            "Ảnh JPEG rời dễ sai thứ tự và lệch kích thước khi in. Đóng gói vào PDF giúp khóa thứ tự trang, đồng bộ khổ A4 hoặc Letter và giữ nguyên độ nét gốc."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Tự động khớp hướng dọc và ngang",
+              "paragraphs": [
+                "PDF-Converter7 kiểm tra tỉ lệ từng ảnh và tự xoay trang ngang cho ảnh rộng để biểu đồ không bị thu nhỏ."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước ghép JPG sang PDF trên PDF-Converter7",
+          "paragraphs": [
+            "Thực hiện miễn phí, không hình mờ trên máy tính và điện thoại:"
+          ],
+          "bullets": [
+            "Bước 1: Mở JPG to PDF và chọn hoặc kéo ảnh .jpg, .jpeg.",
+            "Bước 2: Dùng mũi tên lên xuống để sắp xếp đúng thứ tự trang.",
+            "Bước 3: Chọn khổ A4, Letter hoặc Fit theo kích thước ảnh.",
+            "Bước 4: Chọn lề, bấm chuyển đổi và tải tệp PDF về máy."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ví dụ thực tế và mẹo chụp bằng điện thoại",
+          "paragraphs": [
+            "Gộp bài tập, hóa đơn công tác hoặc hai mặt giấy tờ tùy thân rất tiện. Hãy tắt đèn flash, chụp song song mặt giấy và cắt bớt viền bàn. Nếu PDF quá nặng, dùng Compress PDF để giảm dung lượng."
+          ],
+          "bullets": [
+            "Cần trộn PNG, WebP hoặc xếp 2–4 ảnh mỗi trang hãy dùng Image to PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Bảo mật riêng tư cho giấy tờ nhạy cảm",
+          "paragraphs": [
+            "Mọi thao tác chạy bằng pdf-lib và Canvas ngay trong bộ nhớ trình duyệt, ảnh không rời khỏi thiết bị. Bạn có thể đặt mật khẩu thêm bằng Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kiểm tra trước khi gửi",
+              "paragraphs": [
+                "Mở lại tệp PDF để rà soát thứ tự, độ rõ chữ và dung lượng yêu cầu."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Nên chọn A4, Letter hay Fit?",
+          "answer": "Chọn A4 hoặc Letter khi in và nộp hồ sơ. Chọn Fit nếu muốn ảnh tràn viền không khung trắng."
+        },
+        {
+          "question": "Có thể ghép lẫn ảnh dọc và ngang không?",
+          "answer": "Có. Công cụ tự động khớp hướng trang ngang cho ảnh rộng và dọc cho ảnh cao."
+        },
+        {
+          "question": "Ảnh có bị tải lên máy chủ không?",
+          "answer": "Không. Toàn bộ quá trình chạy cục bộ ngay trên trình duyệt."
+        }
+      ],
+      "conclusion": [
+        "Biến nhiều ảnh điện thoại thành một tệp PDF sạch sẽ chỉ mất vài giây. Mở ngay [công cụ chuyển JPG sang PDF](/jpg-to-pdf) để ghép ảnh an toàn."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "sv",
+      "slug": "konvertera-jpg-till-pdf-sla-ihop-bilder",
+      "title": "JPG till PDF: så kombinerar du flera JPG-foton till en PDF",
+      "shortTitle": "Komplett guide för JPG till PDF",
+      "category": "Konverteringsguider",
+      "tags": [
+        "JPG till PDF",
+        "Foton till PDF",
+        "A4-format",
+        "Mobil"
+      ],
+      "seoTitle": "JPG till PDF: Slå ihop flera JPG-bilder till en PDF",
+      "seoDescription": "Samla ett eller dussintals JPG-foton i en ordnad PDF med A4, Letter eller Anpassa och automatisk orientering helt lokalt utan uppladdning.",
+      "keywords": [
+        "JPG till PDF",
+        "slå ihop flera JPG till PDF",
+        "JPEG till PDF gratis online",
+        "kombinera foton till PDF",
+        "skanna kvitton till PDF"
+      ],
+      "featuredImageAlt": "Flera JPG-bilder kombinerade till ett flersidigt PDF-dokument",
+      "visualGuideAlt": "Arbetsflöde för JPG till PDF med automatisk stående och liggande orientering för A4 eller Letter",
+      "visualGuideCaption": "Automatisk orientering anpassar kamerans proportioner innan PDF-filen byggs i A4, Letter eller marginalfritt Anpassa-läge.",
+      "excerpt": "Skicka en snygg flersidig PDF i stället för lösa bilder. Lär dig sidstorlek, marginaler och smarta mobiltips.",
+      "readTime": "3 min",
+      "intro": [
+        "Mobilkameran har ersatt bordsskannern för anteckningar, kvitton, ID-kort och avtal. Ändå avvisar nästan alla universitet, myndigheter och banker lösa .jpg-mappar och kräver en enda kombinerad PDF-fil.",
+        "Den här guiden visar hur du slår ihop flera JPG-foton till en ren, rättvänd PDF direkt i webbläsaren utan extra appar eller osäkra serveruppladdningar."
+      ],
+      "sections": [
+        {
+          "heading": "Varför portaler föredrar en PDF framför lösa JPG-filer",
+          "paragraphs": [
+            "Separata JPEG-foton kommer ofta i fel ordning och blandar upplösningar som 4000×3000 med 1080×1920, vilket ger oförutsägbara utskrifter. En PDF låser sidordningen och standardiserar pappersmåtten A4 eller Letter. PDF-Converter7 bäddar in originalbilderna utan ny förstörande komprimering så skärpan behålls."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Automatisk stående och liggande orientering",
+              "paragraphs": [
+                "När du väljer A4 eller Letter kontrollerar verktyget bildens proportioner och roterar sidan automatiskt till liggande format för breda foton, så tabeller och diagram slipper krympas."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: slå ihop JPG till PDF i PDF-Converter7",
+          "paragraphs": [
+            "Skapa vattenstämpelfria PDF-filer på dator, iPhone eller Android:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna JPG to PDF och välj eller dra in dina .jpg- eller .jpeg-bilder (testa gärna med exempelbilden).",
+            "Steg 2: Ordna sidorna i exakt följd med upp- och nedpilarna i listan.",
+            "Steg 3: Välj sidstorlek: A4 (internationell standard), Letter (Nordamerika) eller Anpassa efter bilden.",
+            "Steg 4: Välj marginal (Ingen, Liten eller Mellan), konvertera och hämta din färdiga PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktiska exempel och vanliga mobilmisstag",
+          "paragraphs": [
+            "Hemuppgifter och utlägg: fotografera anteckningsblad eller resekvitton i ordning och spara dem som en enda A4-fil med liten marginal. Fram- och baksida av pass eller ID-kort hamnar snyggt i samma verifieringsfil.",
+            "Undvik blixt och tunga filer: fotografera i dagsljus parallellt med pappret och beskär bordsytan först. Om fem 12 MP-foton skapar en PDF över 10 MB kan du enkelt krympa den med Compress PDF."
+          ],
+          "bullets": [
+            "Behöver du blanda PNG, WebP och SVG eller lägga 2 eller 4 bilder per sida väljer du Image to PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Integritet för ID-handlingar och ekonomiska foton",
+          "paragraphs": [
+            "Körkort, pass, recept och kvitton bör aldrig laddas upp till okända webbplatser. PDF-Converter7 bygger filen helt lokalt i webbläsarens RAM-minne via pdf-lib och HTML5 Canvas. Efteråt kan du lägga till lösenord i Protect PDF eller slå ihop fler bilagor i Merge PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Snabbkontroll före inskick",
+              "paragraphs": [
+                "Öppna den nedladdade PDF-filen och verifiera sidordningen, läsbarheten på små siffror och portalens maxgräns för filstorlek."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ska jag välja A4, Letter eller Anpassa?",
+          "answer": "Välj A4 eller Letter för utskrift och officiella ansökningar. Anpassa passar bäst när du vill slippa vita marginaler."
+        },
+        {
+          "question": "Kan jag blanda stående och liggande foton i samma PDF?",
+          "answer": "Ja. Verktyget ger automatiskt liggande sidor åt breda bilder och stående åt höga."
+        },
+        {
+          "question": "Laddas mina bilder upp till en server?",
+          "answer": "Nej. Hela konverteringen körs lokalt direkt i din webbläsare."
+        }
+      ],
+      "conclusion": [
+        "Att förvandla en bunt mobilbilder till en prydlig och ordnad PDF tar mindre än en minut utan appar eller molnuppladdning. Öppna [JPG till PDF-konverteraren](/jpg-to-pdf) nu och kombinera dina bilder säkert."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "ca",
+      "slug": "convertir-jpg-a-pdf-combinar-fotos",
+      "title": "JPG a PDF: com combinar diverses fotos JPG en un sol PDF",
+      "shortTitle": "Guia completa de JPG a PDF",
+      "category": "Guies de conversió",
+      "tags": [
+        "JPG a PDF",
+        "Fotos a PDF",
+        "Format A4",
+        "Mòbil"
+      ],
+      "seoTitle": "JPG a PDF: Combina diverses fotos JPG en un sol PDF",
+      "seoDescription": "Uneix una o desenes de fotos JPG en un PDF ordenat amb mida A4, Carta o Ajustar i orientació automàtica sense pujar arxius a cap servidor.",
+      "keywords": [
+        "JPG a PDF",
+        "combinar diversos JPG en PDF",
+        "JPEG a PDF gratis online",
+        "convertir fotos a PDF",
+        "escanejar rebuts a PDF"
+      ],
+      "featuredImageAlt": "Combinació de diverses imatges JPG en un únic document PDF multipàgina",
+      "visualGuideAlt": "Flux JPG a PDF amb orientació automàtica que converteix fotos verticals i horitzontals en PDF A4 o Carta",
+      "visualGuideCaption": "La detecció automàtica vertical i horitzontal ajusta la proporció abans de muntar arxius PDF A4, Carta o Ajustar sense marges.",
+      "excerpt": "Envia expedients PDF ordenats en lloc de fotos soltes. Aprèn mides de pàgina, marges i consells mòbils.",
+      "readTime": "3 min",
+      "intro": [
+        "La càmera del mòbil substitueix sovint l'escàner per a apunts, rebuts, documents d'identitat i contractes. Tot i això, la majoria de portals universitaris, bancaris i públics rebutgen fitxers .jpg solts i demanen un únic document PDF.",
+        "En aquesta guia aprendràs a unir diverses fotos JPG en un PDF ben ordenat directament al navegador, sense aplicacions externes ni enviaments a servidors."
+      ],
+      "sections": [
+        {
+          "heading": "Per què els portals prefereixen un sol PDF",
+          "paragraphs": [
+            "Les fotos JPEG separades arriben desordenades i barregen mides com 4000×3000 i 1080×1920, cosa que dificulta la impressió. Un PDF fixa la seqüència, unifica el paper A4 o Carta i incrusta el flux JPEG original sense tornar a comprimir-lo."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Orientació automàtica vertical i horitzontal",
+              "paragraphs": [
+                "En triar A4 o Carta, PDF-Converter7 comprova la proporció de cada imatge i gira automàticament la pàgina a horitzontal quan la foto és ampla, evitant que gràfics o taules quedin minúsculs."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: unir fotos JPG a PDF-Converter7",
+          "paragraphs": [
+            "Converteix des d'ordinador, iPhone o Android sense marques d'aigua:"
+          ],
+          "bullets": [
+            "Pas 1: Obre JPG to PDF i selecciona o arrossega els arxius .jpg o .jpeg (pots provar el JPG de mostra).",
+            "Pas 2: Ordena la llista amb les fletxes amunt i avall segons la seqüència desitjada.",
+            "Pas 3: Tria A4 (estàndard internacional), Carta o Ajustar a la imatge.",
+            "Pas 4: Selecciona el marge (Cap, Petit o Mitjà), converteix i descarrega el PDF final."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pràctics i errors habituals amb el mòbil",
+          "paragraphs": [
+            "Deures i despeses: fotografia pàgines de quadern o tiquets de viatge i agrupa'ls en A4 amb marge petit. També pots unir davant i darrere del DNI o passaport en un sol fitxer.",
+            "Evita el flaix i els arxius massa pesants: dispara amb llum natural paral·lel al paper i retalla la taula abans de pujar. Si cinc fotos de 12 MP superen els 10 MB, passa el resultat per Compress PDF."
+          ],
+          "bullets": [
+            "Per barrejar PNG, WebP i SVG o posar 2 o 4 fotos en una sola pàgina, fes servir Image to PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privadesa per a documents d'identitat i rebuts",
+          "paragraphs": [
+            "Els documents personals no s'han de pujar a webs desconegudes. PDF-Converter7 genera el PDF localment a la memòria del navegador mitjançant pdf-lib i HTML5 Canvas. Després pots afegir contrasenya amb Protect PDF o unir-lo amb altres arxius a Merge PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Revisió abans d'enviar",
+              "paragraphs": [
+                "Obre el PDF descarregat per comprovar l'ordre, la nitidesa dels números petits i el límit de pes del portal."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "He de triar A4, Carta o Ajustar?",
+          "answer": "Tria A4 o Carta per imprimir i presentar documents oficials. Ajustar és ideal per a fotos sense marges blancs."
+        },
+        {
+          "question": "Puc barrejar fotos verticals i horitzontals?",
+          "answer": "Sí. L'eina adapta automàticament cada pàgina a la proporció exacta de la foto."
+        },
+        {
+          "question": "Les meves fotos es pugen a cap servidor?",
+          "answer": "No. Tot s'executa localment dins del teu propi navegador."
+        }
+      ],
+      "conclusion": [
+        "Convertir un munt de fotos del mòbil en un PDF net i ordenat costa menys d'un minut i no requereix aplicacions. Obre el [convertidor JPG a PDF](/jpg-to-pdf) i combina les imatges amb seguretat."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "bg",
+      "slug": "konvertirane-jpg-v-pdf-obedinjavane-snimki",
+      "title": "JPG в PDF: как да обедините няколко JPG снимки в един PDF",
+      "shortTitle": "Ръководство за JPG в PDF",
+      "category": "Ръководства за конвертиране",
+      "tags": [
+        "JPG в PDF",
+        "Снимки в PDF",
+        "Формат A4",
+        "Мобилен"
+      ],
+      "seoTitle": "JPG в PDF: Обединете няколко снимки в един PDF файл",
+      "seoDescription": "Комбинирайте една или десетки JPG снимки в подреден PDF с размер A4, Letter или Побиране и автоматична ориентация локално без качване на сървър.",
+      "keywords": [
+        "JPG в PDF",
+        "обединяване на JPG в PDF",
+        "JPEG в PDF безплатно",
+        "снимки в PDF онлайн",
+        "сканиране от телефон в PDF"
+      ],
+      "featuredImageAlt": "Обединяване на няколко JPG изображения в един многостраничен PDF документ",
+      "visualGuideAlt": "Процес JPG в PDF с автоматично завъртане на вертикални и хоризонтални снимки за A4 или Letter",
+      "visualGuideCaption": "Автоматичното разпознаване на ориентацията запазва пропорциите преди сглобяването на A4, Letter или PDF без полета.",
+      "excerpt": "Изпращайте подреден PDF пакет вместо разпръснати снимки. Научете за размерите, полетата и съветите за мобилно снимане.",
+      "readTime": "3 мин",
+      "intro": [
+        "Камерата на смартфона замени скенера за записки, бележки, лични карти и договори. Повечето университети, институции и банки обаче отхвърлят отделни .jpg файлове и изискват един общ PDF документ.",
+        "Това ръководство показва как да обедините няколко JPG снимки в чист и подреден PDF директно в браузъра, без допълнителни приложения и без качване на външни сървъри."
+      ],
+      "sections": [
+        {
+          "heading": "Защо порталите предпочитат един PDF пред отделни снимки",
+          "paragraphs": [
+            "Отделните JPEG файлове често пристигат разбъркано и смесват размери като 4000×3000 и 1080×1920, което разваля печата. PDF фиксира реда, стандартизира хартията A4 или Letter и вгражда оригиналния JPEG поток без допълнителна загуба на качество."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Автоматична портретна и пейзажна ориентация",
+              "paragraphs": [
+                "При избор на A4 или Letter инструментът проверява пропорциите на всяка снимка и автоматично завърта страницата хоризонтално за широки изображения, за да не се смаляват таблиците и графиките."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: обединяване на JPG в PDF-Converter7",
+          "paragraphs": [
+            "Конвертирайте от компютър, iPhone или Android без водни знаци:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете JPG to PDF и добавете файлове .jpg или .jpeg (може и примерната снимка).",
+            "Стъпка 2: Подредете страниците в точния ред със стрелките нагоре и надолу.",
+            "Стъпка 3: Изберете размер A4 (международен стандарт), Letter или Побиране по снимката.",
+            "Стъпка 4: Задайте поле (Без, Малко или Средно), конвертирайте и изтеглете готовия PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практически примери и чести грешки при снимане с телефон",
+          "paragraphs": [
+            "Домашни и отчети за разходи: снимайте страниците от тетрадка или касови бележки поред и ги обединете в A4 с малко поле. Предната и задната страна на лична карта също стават един чист файл.",
+            "Избягвайте светкавица и големи файлове: снимайте на дневна светлина успоредно на листа и изрежете масата предварително. Ако пет 12 MP снимки направят PDF над 10 MB, намалете размера с Compress PDF."
+          ],
+          "bullets": [
+            "За смесване на PNG, WebP и SVG или подреждане на 2 до 4 снимки на страница използвайте Image to PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Поверителност за лични документи и фактури",
+          "paragraphs": [
+            "Лични карти, паспорти и финансови бележки не бива да се качват на непознати сайтове. PDF-Converter7 сглобява файла изцяло в паметта на браузъра чрез pdf-lib и HTML5 Canvas. После можете да добавите парола с Protect PDF или да го обедините в Merge PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Бърза проверка преди изпращане",
+              "paragraphs": [
+                "Отворете изтегления PDF, за да проверите реда на страниците, четливостта на дребния текст и ограничението за размер."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "A4, Letter или Побиране да избера?",
+          "answer": "Изберете A4 или Letter за печат и официални формуляри. Побиране е най-добро за снимки без бели полета."
+        },
+        {
+          "question": "Мога ли да смеся вертикални и хоризонтални снимки?",
+          "answer": "Да. Инструментът автоматично избира пейзажна страница за широките и портретна за високите снимки."
+        },
+        {
+          "question": "Качват ли се снимките ми на сървър?",
+          "answer": "Не. Цялата обработка се извършва локално във вашия браузър."
+        }
+      ],
+      "conclusion": [
+        "Превръщането на мобилни снимки в подреден PDF отнема секунди без приложения и външни качвания. Отворете [конвертора JPG в PDF](/jpg-to-pdf) сега и обединете изображенията си сигурно."
+      ]
+    },
+    "el": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "el",
+      "slug": "metatropi-jpg-se-pdf-enosi-fotografion",
+      "title": "JPG σε PDF: πώς να ενώσετε πολλές φωτογραφίες JPG σε ένα PDF",
+      "shortTitle": "Οδηγός JPG σε PDF",
+      "category": "Οδηγοί μετατροπής",
+      "tags": [
+        "JPG σε PDF",
+        "Φωτογραφίες σε PDF",
+        "Μέγεθος A4",
+        "Κινητό"
+      ],
+      "seoTitle": "JPG σε PDF: Ενώστε πολλές φωτογραφίες JPG σε ένα PDF",
+      "seoDescription": "Συνδυάστε μία ή δεκάδες φωτογραφίες JPG σε ένα τακτοποιημένο PDF μεγέθους A4, Letter ή Προσαρμογής με αυτόματο προσανατολισμό χωρίς μεταφόρτωση.",
+      "keywords": [
+        "JPG σε PDF",
+        "ένωση πολλών JPG σε PDF",
+        "JPEG σε PDF δωρεάν",
+        "φωτογραφίες σε PDF online",
+        "σάρωση αποδείξεων σε PDF"
+      ],
+      "featuredImageAlt": "Συνδυασμός πολλών εικόνων JPG σε ένα πολυσέλιδο έγγραφο PDF",
+      "visualGuideAlt": "Διαδικασία JPG σε PDF με αυτόματο κατακόρυφο και οριζόντιο προσανατολισμό για A4 ή Letter",
+      "visualGuideCaption": "Ο αυτόματος εντοπισμός προσανατολισμού προσαρμόζει τις αναλογίες της κάμερας πριν τη δημιουργία PDF A4, Letter ή χωρίς περιθώρια.",
+      "excerpt": "Στείλτε ένα καθαρό πολυσέλιδο PDF αντί για διάσπαρτες φωτογραφίες. Μάθετε για μεγέθη σελίδας, περιθώρια και συμβουλές κινητού.",
+      "readTime": "3 λεπτά",
+      "intro": [
+        "Η κάμερα του κινητού αντικατέστησε τον σαρωτή για σημειώσεις, αποδείξεις, ταυτότητες και συμβόλαια. Ωστόσο, σχεδόν κάθε πανεπιστήμιο, δημόσια πύλη και τράπεζα απορρίπτει ξεχωριστά αρχεία .jpg και ζητά ένα ενιαίο PDF.",
+        "Αυτός ο οδηγός εξηγεί πώς να ενώσετε πολλές φωτογραφίες JPG σε ένα καλοσχηματισμένο PDF απευθείας στον browser σας, χωρίς εφαρμογές και χωρίς αποστολή αρχείων σε εξωτερικούς διακομιστές."
+      ],
+      "sections": [
+        {
+          "heading": "Γιατί οι πύλες προτιμούν ένα PDF από μεμονωμένες JPG",
+          "paragraphs": [
+            "Οι ξεχωριστές εικόνες JPEG φτάνουν συχνά εκτός σειράς και αναμειγνύουν διαστάσεις όπως 4000×3000 και 1080×1920, δυσκολεύοντας την εκτύπωση. Το PDF κλειδώνει τη σειρά, ομοιογενοποιεί το χαρτί A4 ή Letter και ενσωματώνει το αρχικό JPEG χωρίς επιπλέον απώλεια ποιότητας."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Αυτόματος κατακόρυφος και οριζόντιος προσανατολισμός",
+              "paragraphs": [
+                "Όταν επιλέγετε A4 ή Letter, το PDF-Converter7 ελέγχει τις αναλογίες κάθε φωτογραφίας και γυρίζει αυτόματα τη σελίδα σε οριζόντια για πλατιές εικόνες, ώστε πίνακες και διαγράμματα να μένουν ευανάγνωστα."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: ένωση JPG σε PDF στο PDF-Converter7",
+          "paragraphs": [
+            "Μετατρέψτε από υπολογιστή, iPhone ή Android χωρίς υδατογραφήματα:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το JPG to PDF και προσθέστε αρχεία .jpg ή .jpeg (δοκιμάστε και το δείγμα JPG).",
+            "Βήμα 2: Χρησιμοποιήστε τα βέλη πάνω και κάτω για να ορίσετε τη σωστή σειρά σελίδων.",
+            "Βήμα 3: Επιλέξτε μέγεθος A4 (διεθνές πρότυπο), Letter ή Προσαρμογή στην εικόνα.",
+            "Βήμα 4: Ορίστε περιθώριο (Κανένα, Μικρό ή Μεσαίο), μετατρέψτε και κατεβάστε το ενιαίο PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Πρακτικά παραδείγματα και συχνά λάθη από κινητό",
+          "paragraphs": [
+            "Εργασίες και αποδείξεις: φωτογραφίστε σελίδες τετραδίου ή ταξιδιωτικές αποδείξεις και ενώστε τες σε A4 με μικρό περιθώριο. Μπορείτε επίσης να ενώσετε την μπροστινή και πίσω όψη ταυτότητας σε ένα αρχείο.",
+            "Αποφύγετε φλας και βαριά αρχεία: τραβήξτε με φυσικό φως παράλληλα στο χαρτί και κόψτε το περιττό τραπέζι. Αν πέντε φωτογραφίες 12 MP ξεπεράσουν τα 10 MB, μειώστε το μέγεθος με το Compress PDF."
+          ],
+          "bullets": [
+            "Για ανάμειξη PNG, WebP και SVG ή 2 έως 4 εικόνες ανά σελίδα χρησιμοποιήστε το Image to PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Προστασία απορρήτου για ταυτότητες και οικονομικά έγγραφα",
+          "paragraphs": [
+            "Ταυτότητες, διαβατήρια και ιατρικές συνταγές δεν πρέπει να ανεβαίνουν σε άγνωστους ιστότοπους. Το PDF-Converter7 δημιουργεί το PDF τοπικά στη μνήμη του browser με pdf-lib και HTML5 Canvas. Έπειτα μπορείτε να βάλετε κωδικό με το Protect PDF ή να το ενώσετε με άλλα αρχεία στο Merge PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Τελικός έλεγχος πριν την υποβολή",
+              "paragraphs": [
+                "Ανοίξτε το τελικό PDF για να επιβεβαιώσετε τη σειρά, την ευκρίνεια των μικρών γραμμάτων και το όριο μεγέθους της πύλης."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Να επιλέξω A4, Letter ή Προσαρμογή;",
+          "answer": "Επιλέξτε A4 ή Letter για εκτύπωση και επίσημες αιτήσεις. Η Προσαρμογή ταιριάζει σε φωτογραφίες χωρίς λευκά περιθώρια."
+        },
+        {
+          "question": "Μπορώ να αναμείξω κατακόρυφες και οριζόντιες φωτογραφίες;",
+          "answer": "Ναι. Το εργαλείο ταιριάζει αυτόματα οριζόντιες σελίδες σε πλατιές εικόνες και κατακόρυφες σε ψηλές."
+        },
+        {
+          "question": "Ανεβαίνουν οι φωτογραφίες μου σε διακομιστή;",
+          "answer": "Όχι. Όλη η επεξεργασία γίνεται τοπικά μέσα στον browser σας."
+        }
+      ],
+      "conclusion": [
+        "Η μετατροπή φωτογραφιών κινητού σε ένα καθαρό, τακτοποιημένο PDF διαρκεί δευτερόλεπτα χωρίς εφαρμογές. Ανοίξτε τώρα τον [μετατροπέα JPG σε PDF](/jpg-to-pdf) και ενώστε τις εικόνες σας με ασφάλεια."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "uk",
+      "slug": "konvertuvaty-jpg-u-pdf-obyednaty-foto",
+      "title": "JPG у PDF: як об’єднати кілька фото JPG в один файл PDF",
+      "shortTitle": "Посібник JPG у PDF",
+      "category": "Посібники з конвертації",
+      "tags": [
+        "JPG у PDF",
+        "Фото в PDF",
+        "Формат A4",
+        "Смартфон"
+      ],
+      "seoTitle": "JPG у PDF: Об’єднайте кілька фото JPG в один PDF",
+      "seoDescription": "Об’єднайте одне або десятки фото JPG в акуратний PDF у форматі A4, Letter або За розміром з автоматичною орієнтацією локально без завантаження.",
+      "keywords": [
+        "JPG у PDF",
+        "об’єднати кілька JPG в PDF",
+        "JPEG у PDF безкоштовно",
+        "фото у PDF онлайн",
+        "скани з телефону в PDF"
+      ],
+      "featuredImageAlt": "Об’єднання кількох зображень JPG в один багатосторінковий документ PDF",
+      "visualGuideAlt": "Схема JPG у PDF з автоматичною портретною та альбомною орієнтацією для A4 або Letter",
+      "visualGuideCaption": "Автоматичне визначення орієнтації зберігає пропорції фото перед створенням PDF A4, Letter або без полів.",
+      "excerpt": "Надсилайте охайний багатосторінковий PDF замість розрізнених знімків. Дізнайтеся про формати, поля та поради для мобільної зйомки.",
+      "readTime": "3 хв",
+      "intro": [
+        "Камера смартфона давно замінила настільний сканер для конспектів, чеків, паспортів і підписаних договорів. Проте більшість університетів, держпорталів і банків відхиляють окремі файли .jpg і вимагають один об’єднаний PDF.",
+        "У цьому посібнику ви дізнаєтеся, як перетворити кілька фотографій JPG на охайний PDF прямо у браузері — без сторонніх додатків і без передачі документів на сервери, із правильним форматом аркуша і без втрати чіткості."
+      ],
+      "sections": [
+        {
+          "heading": "Чому портали вимагають один PDF замість окремих JPG",
+          "paragraphs": [
+            "Окремі зображення JPEG часто приходять не по порядку та поєднують різні розміри (наприклад, 4000×3000 і 1080×1920), через що непередбачувано друкуються. PDF фіксує послідовність сторінок, уніфікує формат A4 або Letter та вбудовує оригінальний JPEG без повторного стиснення."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Автоматична портретна та альбомна орієнтація",
+              "paragraphs": [
+                "Коли обрано A4 або Letter, PDF-Converter7 перевіряє пропорції кожного знімка й автоматично повертає сторінку в альбомну орієнтацію для широких фотографій. Завдяки цьому таблиці та графіки залишаються великими й зручними для читання."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Крок за кроком: об’єднання JPG у PDF-Converter7",
+          "paragraphs": [
+            "Конвертуйте фото з комп’ютера, iPhone або Android без водяних знаків:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте інструмент JPG to PDF і перетягніть файли .jpg або .jpeg (або випробуйте зразок JPG).",
+            "Крок 2: Стрілками вгору та вниз розташуйте знімки в точній послідовності сторінок.",
+            "Крок 3: Оберіть розмір: A4 (міжнародний стандарт), Letter (Північна Америка) або За розміром фото.",
+            "Крок 4: Вкажіть поля (Без полів, Малі або Середні), запустіть конвертацію та завантажте готовий PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практичні приклади та типові помилки мобільної зйомки",
+          "paragraphs": [
+            "Домашні завдання й звіти про витрати: сфотографуйте сторінки зошита або чеки по черзі, упорядкуйте та збережіть у форматі A4 з малими полями. Лицьовий і зворотний бік документа також легко поєднати в одному файлі перевірки.",
+            "Уникайте спалаху та завеликих файлів: фотографуйте при денному світлі паралельно до аркуша й обріжте зайвий стіл до завантаження. Якщо п’ять фото по 12 МП дають PDF понад 10 МБ, зменшіть вагу через Compress PDF."
+          ],
+          "bullets": [
+            "Щоб змішати PNG, WebP і SVG або розмістити 2 чи 4 знімки на одному аркуші, скористайтеся Image to PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Конфіденційність для документів і фінансових сканів",
+          "paragraphs": [
+            "Паспорти, водійські посвідчення, рецепти та банківські квитанції небезпечно вантажити на невідомі сайти. PDF-Converter7 формує PDF повністю в оперативній пам’яті браузера за допомогою pdf-lib і HTML5 Canvas. Потім файл можна захистити паролем у Protect PDF або поєднати з іншим документом у Merge PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Перевірка перед відправкою",
+              "paragraphs": [
+                "Відкрийте завантажений PDF і перевірте порядок сторінок, чіткість дрібних цифр і відповідність ліміту розміру порталу."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Що обрати: A4, Letter чи За розміром фото?",
+          "answer": "Для друку й офіційних заяв обирайте A4 або Letter. Режим За розміром підходить для фото без білих полів."
+        },
+        {
+          "question": "Чи можна поєднати вертикальні й горизонтальні фото разом?",
+          "answer": "Так. Інструмент автоматично підбирає альбомну сторінку для широких знімків і портретну для високих."
+        },
+        {
+          "question": "Чи завантажуються мої фото на сервер?",
+          "answer": "Ні. Уся обробка виконується локально безпосередньо у вашому браузері."
+        }
+      ],
+      "conclusion": [
+        "Перетворити стос фотографій із телефону на охайний PDF можна за лічені секунди без програм і ризикованих завантажень. Відкрийте [конвертер JPG у PDF](/jpg-to-pdf) та безпечно об’єднайте знімки."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "ms",
+      "slug": "tukar-jpg-ke-pdf-gabung-gambar",
+      "title": "JPG ke PDF: Cara Menggabungkan Banyak Foto JPG ke Satu PDF",
+      "shortTitle": "Panduan Lengkap JPG ke PDF",
+      "category": "Panduan Penukaran",
+      "tags": [
+        "JPG ke PDF",
+        "Foto ke PDF",
+        "Saiz A4",
+        "Telefon"
+      ],
+      "seoTitle": "JPG ke PDF: Gabung Banyak Foto JPG Jadi Satu PDF",
+      "seoDescription": "Gabungkan satu atau puluhan foto JPG menjadi satu PDF kemas bersaiz A4, Letter atau Fit-to-Image dengan orientasi automatik tanpa muat naik ke pelayan.",
+      "keywords": [
+        "JPG ke PDF",
+        "gabung banyak JPG ke satu PDF",
+        "JPEG ke PDF percuma",
+        "tukar gambar jadi PDF",
+        "imbas resit ke PDF"
+      ],
+      "featuredImageAlt": "Menggabungkan beberapa imej JPG menjadi satu dokumen PDF berbilang halaman",
+      "visualGuideAlt": "Aliran kerja orientasi automatik JPG ke PDF yang menukar foto potret dan landskap kepada PDF A4 atau Letter",
+      "visualGuideCaption": "Pengesanan automatik potret dan landskap melaraskan nisbah kamera sebelum menyusun PDF A4, Letter atau Fit tanpa jidar.",
+      "excerpt": "Hantar satu fail PDF kemas dan bukannya gambar berasingan. Ketahui saiz halaman, jidar dan tip gambar telefon.",
+      "readTime": "3 min",
+      "intro": [
+        "Kamera telefon pintar kini menggantikan pengimbas meja untuk nota, resit, kad pengenalan dan kontrak. Namun kebanyakan portal universiti, kerajaan, HR dan bank menolak fail .jpg berasingan serta meminta satu dokumen PDF.",
+        "Panduan ini menerangkan cara menggabungkan beberapa foto JPG menjadi satu PDF tersusun terus di pelayar tanpa aplikasi tambahan atau muat naik ke pelayan luar."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Portal Memilih Satu PDF Berbanding JPG Berasingan",
+          "paragraphs": [
+            "Foto JPEG berasingan mudah tersusun salah dan mencampur dimensi seperti 4000×3000 dan 1080×1920 sehingga cetakan tidak sekata. PDF mengunci turutan halaman, menyeragamkan saiz A4 atau Letter dan membenam aliran JPEG asal tanpa mengurangkan ketajaman."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Orientasi Automatik Potret dan Landskap",
+              "paragraphs": [
+                "Apabila A4 atau Letter dipilih, alat ini menyemak nisbah setiap gambar dan memutar halaman ke landskap secara automatik bagi foto lebar supaya jadual dan carta kekal jelas."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Gabung JPG di PDF-Converter7",
+          "paragraphs": [
+            "Tukar gambar dari komputer, iPhone atau Android tanpa tera air:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka JPG to PDF dan pilih atau seret fail .jpg atau .jpeg (atau cuba contoh JPG).",
+            "Langkah 2: Gunakan anak panah naik dan turun untuk menyusun urutan halaman.",
+            "Langkah 3: Pilih saiz A4 (piawaian antarabangsa), Letter atau Fit mengikut saiz gambar.",
+            "Langkah 4: Pilih jidar (Tiada, Kecil atau Sederhana), tukar dan muat turun PDF gabungan."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktikal dan Kesilapan Biasa Foto Telefon",
+          "paragraphs": [
+            "Tugasan dan tuntutan perbelanjaan: ambil gambar halaman nota atau resit perjalanan mengikut urutan dan gabung dalam saiz A4 berjidar kecil. Bahagian depan dan belakang kad pengenalan juga boleh disatukan dalam satu fail pengesahan.",
+            "Elakkan lampu kilat agar dakwat tidak silau dan pegang telefon selari dengan kertas berhampiran cahaya terang. Potong latar meja sebelum memuat naik. Jika lima gambar 12 MP menghasilkan PDF melebihi 10 MB, kecilkan menggunakan Compress PDF."
+          ],
+          "bullets": [
+            "Untuk mencampur PNG, WebP dan SVG atau menyusun 2 atau 4 gambar pada satu halaman, gunakan Image to PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi untuk Kad Pengenalan dan Dokumen Kewangan",
+          "paragraphs": [
+            "Lesen memandu, pasport, preskripsi dan resit berisiko jika dimuat naik ke laman meragukan. PDF-Converter7 membina PDF sepenuhnya dalam memori pelayar tempatan melalui pdf-lib dan HTML5 Canvas. Selepas itu, anda boleh menambah kata laluan dengan Protect PDF atau menggabungkan lagi di Merge PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Semakan Akhir Sebelum Menghantar",
+              "paragraphs": [
+                "Buka PDF yang dimuat turun untuk menyemak turutan halaman, kejelasan tulisan kecil dan had saiz portal."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Patutkah saya pilih A4, Letter atau Fit?",
+          "answer": "Pilih A4 atau Letter untuk cetakan dan dokumen rasmi. Gunakan Fit untuk foto penuh tanpa bingkai putih."
+        },
+        {
+          "question": "Bolehkah mencampur foto potret dan landskap dalam satu PDF?",
+          "answer": "Ya. Alat ini secara automatik memadankan halaman landskap bagi foto lebar dan potret bagi foto tinggi."
+        },
+        {
+          "question": "Adakah foto saya dimuat naik ke pelayan?",
+          "answer": "Tidak. Keseluruhan proses berjalan secara tempatan di dalam pelayar anda."
+        }
+      ],
+      "conclusion": [
+        "Menukar himpunan foto telefon menjadi satu PDF kemas hanya mengambil masa beberapa saat tanpa aplikasi tambahan. Buka [penukar JPG ke PDF](/jpg-to-pdf) sekarang dan gabungkan gambar anda dengan selamat."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "cs",
+      "slug": "prevod-jpg-do-pdf-slouceni-fotek",
+      "title": "JPG do PDF: jak sloučit více fotografií JPG do jednoho PDF",
+      "shortTitle": "Průvodce JPG do PDF",
+      "category": "Průvodce převodem",
+      "tags": [
+        "JPG do PDF",
+        "Fotky do PDF",
+        "Formát A4",
+        "Mobil"
+      ],
+      "seoTitle": "JPG do PDF: Sloučení více fotek JPG do jednoho PDF",
+      "seoDescription": "Spojte jednu nebo desítky fotografií JPG do přehledného PDF ve formátu A4, Letter nebo Přizpůsobit s automatickou orientací bez nahrávání na server.",
+      "keywords": [
+        "JPG do PDF",
+        "sloučit více JPG do PDF",
+        "JPEG do PDF zdarma",
+        "fotky do PDF online",
+        "skenování účtenek do PDF"
+      ],
+      "featuredImageAlt": "Spojení více obrázků JPG do jednoho vícestránkového dokumentu PDF",
+      "visualGuideAlt": "Postup JPG do PDF s automatickou orientací na výšku a šířku pro formát A4 nebo Letter",
+      "visualGuideCaption": "Automatické rozpoznání orientace zachová poměr stran fotek před sestavením PDF A4, Letter nebo bez okrajů.",
+      "excerpt": "Odesílejte přehledný vícestránkový soubor PDF místo samostatných fotek. Naučte se volbu formátu, okrajů a tipy pro focení mobilem.",
+      "readTime": "3 min",
+      "intro": [
+        "Fotoaparát telefonu dnes nahrazuje stolní skener pro zápisky, účtenky, doklady totožnosti i podepsané smlouvy. Většina univerzitních, úředních a bankovních portálů však odmítá jednotlivé soubory .jpg a vyžaduje jeden sloučený dokument PDF.",
+        "V tomto průvodci se naučíte spojit více fotografií JPG do čistého, správně seřazeného PDF přímo v prohlížeči bez instalace dalších aplikací a bez odesílání citlivých snímků na cizí servery."
+      ],
+      "sections": [
+        {
+          "heading": "Proč portály preferují jedno PDF před volnými JPG",
+          "paragraphs": [
+            "Jednotlivé soubory JPEG často dorazí ve špatném pořadí a kombinují různá rozlišení jako 4000×3000 a 1080×1920, takže se při tisku chovají nepředvídatelně. Vložení do PDF uzamkne pořadí stránek, sjednotí formát A4 nebo Letter a zachová původní tok JPEG bez další ztráty ostrosti."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Automatická orientace na výšku a na šířku",
+              "paragraphs": [
+                "Při volbě A4 nebo Letter nástroj zkontroluje poměr stran každého obrázku a automaticky otočí stránku na šířku u širokých fotek. Díky tomu se široké tabulky a grafy nezmenší na nečitelný proužek."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: sloučení JPG do PDF v PDF-Converter7",
+          "paragraphs": [
+            "Převádějte na počítači, iPhonu i Androidu zcela bez vodoznaků:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete nástroj JPG to PDF a přidejte soubory .jpg nebo .jpeg (nebo vyzkoušejte ukázkový snímek).",
+            "Krok 2: Pomocí šipek nahoru a dolů nastavte přesné pořadí stránek podle potřeby.",
+            "Krok 3: Zvolte velikost stránky: A4 (mezinárodní standard), Letter nebo Přizpůsobit obrázku.",
+            "Krok 4: Vyberte okraj (Žádný, Malý nebo Střední), spusťte převod a stáhněte hotové PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktické příklady a časté chyby při focení mobilem",
+          "paragraphs": [
+            "Domácí úkoly a cestovní účtenky: vyfoťte postupně stránky sešitu nebo doklady a uložte je jako jeden soubor A4 s malým okrajem. Stejně snadno sloučíte přední a zadní stranu občanského průkazu nebo pasu do jednoho ověřovacího souboru.",
+            "Vyhněte se blesku a velkým souborům: foťte při denním světle rovnoběžně s papírem a ořízněte pozadí stolu ještě před nahráním. Pokud pět 12 MP fotek vytvoří PDF přes 10 MB, zmenšete ho pomocí Compress PDF."
+          ],
+          "bullets": [
+            "Chcete-li míchat PNG, WebP a SVG nebo umístit 2 či 4 snímky na jednu stránku, přejděte na Image to PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Soukromí pro doklady totožnosti a finanční skeny",
+          "paragraphs": [
+            "Řidičské průkazy, pasy, lékařské předpisy i účtenky by neměly putovat na neznámé cloudové servery. PDF-Converter7 sestavuje soubor čistě v paměti prohlížeče pomocí pdf-lib a HTML5 Canvas. Výsledek můžete dodatečně zamknout heslem v Protect PDF nebo spojit s dalším dokumentem v Merge PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Rychlá kontrola před odesláním",
+              "paragraphs": [
+                "Otevřete stažené PDF a ověřte pořadí stránek, čitelnost drobného textu a maximální povolenou velikost souboru na cílovém portálu."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mám vybrat A4, Letter nebo Přizpůsobit?",
+          "answer": "Pro tisk a úřední formuláře vyberte A4 nebo Letter. Volba Přizpůsobit se hodí pro fotky bez bílých okrajů."
+        },
+        {
+          "question": "Mohu kombinovat fotky na výšku a na šířku v jednom PDF?",
+          "answer": "Ano. Nástroj automaticky přiřadí stránku na šířku širokým fotkám a na výšku vysokým."
+        },
+        {
+          "question": "Nahrávají se moje fotky při převodu na server?",
+          "answer": "Ne. Veškeré zpracování probíhá lokálně přímo ve vašem prohlížeči."
+        }
+      ],
+      "conclusion": [
+        "Převod hromady fotek z mobilu do čistého, seřazeného souboru PDF zabere jen pár sekund bez instalace aplikací. Otevřete [převodník JPG do PDF](/jpg-to-pdf) a bezpečně spojte své obrázky."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-07",
+      "sourceSlug": "jpg-to-pdf-complete-guide",
+      "locale": "ur",
+      "slug": "jpg-se-pdf-kaise-banayen-photos-merge",
+      "title": "JPG سے PDF: متعدد JPG تصاویر کو ایک PDF میں کیسے جوڑیں",
+      "shortTitle": "JPG سے PDF مکمل گائیڈ",
+      "category": "کنورژن گائیڈز",
+      "tags": [
+        "JPG سے PDF",
+        "تصاویر PDF",
+        "A4 سائز",
+        "موبائل"
+      ],
+      "seoTitle": "JPG سے PDF: کئی تصاویر کو ایک PDF فائل میں جوڑیں",
+      "seoDescription": "موبائل یا کمپیوٹر کی JPG تصاویر کو A4، Letter یا Fit سائز اور خودکار اورینٹیشن کے ساتھ بغیر سرور اپ لوڈ ایک محفوظ PDF میں تبدیل کریں۔",
+      "keywords": [
+        "JPG to PDF kaise banayen",
+        "JPG سے PDF اردو",
+        "kai photos se ek PDF",
+        "JPEG PDF online free",
+        "mobile scan PDF tarika"
+      ],
+      "featuredImageAlt": "متعدد JPG تصاویر کو ایک ملٹی پیج PDF دستاویز میں جوڑنے کا منظر",
+      "visualGuideAlt": "عمودی اور افقی کیمرہ تصاویر کو A4 یا Letter PDF میں بدلنے والا JPG سے PDF ورک فلو",
+      "visualGuideCaption": "آٹو پورٹریٹ اور لینڈ اسکیپ شناخت کیمرے کے تناسب کو درست رکھتے ہوئے A4، Letter یا بغیر مارجن Fit PDF بناتی ہے۔",
+      "excerpt": "الگ الگ تصاویر بھیجنے کے بجائے ایک صاف ملٹی پیج PDF جمع کروائیں۔ پیج سائز، مارجن اور موبائل اسکیننگ کا آسان طریقہ سیکھیں۔",
+      "readTime": "3 منٹ",
+      "intro": [
+        "اسمارٹ فون کیمرے نے اب اسکینر کی جگہ لے لی ہے، لیکن زیادہ تر پورٹل الگ .jpg فائلیں قبول نہیں کرتے اور ایک ہی PDF مانگتے ہیں۔",
+        "یہ گائیڈ بتاتی ہے کہ براؤزر mein کئی JPG تصاویر کو محفوظ طریقے سے PDF میں بدلنے کا tarika کیا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "پورٹل الگ JPG کے بجائے ایک PDF کیوں مانگتے ہیں",
+          "paragraphs": [
+            "الگ JPEG تصاویر بے ترتیب پہنچتی ہیں اور پرنٹنگ بگڑ جاتی ہے۔ PDF صفحوں کی ترتیب اور A4 یا Letter سائز یکساں رکھتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "خودکار پورٹریٹ اور لینڈ اسکیپ اورینٹیشن",
+              "paragraphs": [
+                "A4 یا Letter منتخب کرنے پر PDF-Converter7 ہر تصویر کے تناسب کو خود دیکھتا ہے اور چوڑی تصویر کے لیے صفحہ لینڈ اسکیپ کر دیتا ہے تاکہ جدول یا رسید چھوٹی نہ نظر آئے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار: PDF-Converter7 پر JPG سے PDF بنانے کا طریقہ",
+          "paragraphs": [
+            "کمپیوٹر، iPhone یا Android پر بغیر واٹر مارک اس طرح کنورٹ کریں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: JPG to PDF ٹول کھولیں اور اپنی .jpg یا .jpeg تصاویر شامل کریں۔",
+            "مرحلہ 2: اوپر اور نیچے تیر کے بٹنوں سے صفحوں کی درست ترتیب لگائیں۔",
+            "مرحلہ 3: A4، Letter یا Fit-to-Image سائز منتخب کریں۔",
+            "مرحلہ 4: مارجن (None، Small یا Medium) چنیں، کنورٹ کریں اور PDF ڈاؤن لوڈ کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "عملی مثالیں اور موبائل فوٹو کی عام غلطیاں",
+          "paragraphs": [
+            "ہوم ورک، بلوں اور شناختی کارڈ کے آگے پیچھے کی تصویر ایک ہی PDF میں محفوظ کرنا بہت آسان ہے۔ فلیش بند رکھیں اور دن کی روشنی میں کاغذ کے بالکل متوازی تصویر لیں۔ بڑی 12MP تصاویر سے فائل بھاری ہو جائے تو Compress PDF سے سائز کم karen۔"
+          ],
+          "bullets": [
+            "PNG، WebP یا ایک صفحے پر 2-up یا 4-up سیٹنگ کے لیے Image to PDF استعمال کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "شناختی کارڈ اور مالیاتی دستاویزات کی رازداری",
+          "paragraphs": [
+            "CNIC، پاسپورٹ یا بینک رسیدوں کی تصاویر اجنبی ویب سائٹس پر اپ لوڈ کرنا خطرناک ہے۔ PDF-Converter7 تمام کام آپ کے براؤزر میں pdf-lib اور HTML5 Canvas کی مدد سے لوکل کرتا ہے۔ بعد میں Protect PDF سے پاس ورڈ لگائیں یا Merge PDF سے دوسری فائل جوڑیں۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "اپ لوڈ سے پہلے آخری جانچ",
+              "paragraphs": [
+                "تیار PDF کھول کر ترتیب، تحریر کی صفائی اور پورٹل کی MB یا KB حد ضرور چیک کریں۔"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "A4، Letter اور Fit میں سے کیا منتخب کریں؟",
+          "answer": "پرنٹ اور سرکاری فارمز کے لیے A4 یا Letter بہتر ہے، جبکہ بغیر سفید کناروں کے تصاویر کے لیے Fit استعمال کریں۔"
+        },
+        {
+          "question": "کیا لمبی اور چوڑی تصاویر ایک ساتھ جوڑی جا سکتی ہیں؟",
+          "answer": "جی ہاں۔ ٹول چوڑی تصویر کے لیے لینڈ اسکیپ اور لمبی تصویر کے لیے پورٹریٹ صفحہ خود بناتا ہے۔"
+        },
+        {
+          "question": "کیا میری تصاویر کسی سرور پر جاتی ہیں؟",
+          "answer": "نہیں۔ پورا عمل آپ کے اپنے براؤزر میموری میں محفوظ طریقے سے مکمل ہوتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "اپنے موبائل کی کئی تصاویر کو ایک صاف اور منظم PDF میں بدلنا اب چند سیکنڈ کا کام ہے۔ ابھی [JPG سے PDF کنورٹر](/jpg-to-pdf) کھولیں اور محفوظ طریقے سے تصاویر جوڑیں۔"
+      ]
+    }
+  }
+}

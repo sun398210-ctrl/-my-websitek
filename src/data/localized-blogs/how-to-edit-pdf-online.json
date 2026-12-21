@@ -1,0 +1,2723 @@
+{
+  "sourceId": "art-08",
+  "sourceSlug": "how-to-edit-pdf-online",
+  "translations": {
+    "es": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "es",
+      "slug": "como-editar-pdf-edit-online",
+      "title": "Editar PDF online: guía completa para modificar documentos PDF",
+      "shortTitle": "Guía para editar PDF online",
+      "category": "Guías de edición",
+      "tags": [
+        "Editar PDF online",
+        "Añadir texto",
+        "Corrector blanco",
+        "Anotar PDF"
+      ],
+      "seoTitle": "Editar PDF online gratis sin marcas de agua | Guía",
+      "seoDescription": "Aprende a editar PDF online gratis sin marcas de agua: añade texto, inserta imágenes, resalta, tapa errores con corrector blanco y dibuja en el navegador.",
+      "keywords": [
+        "editar PDF online gratis",
+        "editor PDF online sin marcas de agua",
+        "añadir texto e imágenes a PDF",
+        "corrector blanco en PDF online",
+        "modificar documento PDF en el navegador"
+      ],
+      "featuredImageAlt": "Lienzo interactivo de editor PDF en el navegador añadiendo texto, resaltados y formas",
+      "visualGuideAlt": "Espacio de trabajo interactivo Editar PDF online con controles de Texto, Corrector blanco, Resaltar, Dibujar, Formas y Deshacer/Rehacer",
+      "visualGuideCaption": "La edición visual directa en la memoria RAM del navegador permite añadir texto, parches blancos, resaltados, flechas y logotipos sin marcas de agua.",
+      "excerpt": "Añade anotaciones de texto, cubre datos obsoletos con corrector blanco, inserta logotipos, resalta cláusulas y dibuja formas directamente en tus páginas PDF.",
+      "readTime": "3 min",
+      "intro": [
+        "Corregir un presupuesto, rellenar un formulario o actualizar un logotipo en PDF no debería resultar complejo.",
+        "Con HTML5 Canvas y pdf-lib, PDF-Converter7 ofrece edición directa, privada y sin marcas de agua en tu navegador."
+      ],
+      "sections": [
+        {
+          "heading": "Dos enfoques para editar: superposición directa o reflujo",
+          "paragraphs": [
+            "La edición visual coloca elementos nuevos sobre páginas fijas sin alterar el contenido existente: texto, corrector blanco, logotipos PNG o resaltados."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Cuándo conviene convertir primero a Word",
+              "paragraphs": [
+                "Si necesitas reescribir varios párrafos completos y lograr que las líneas se reacomoden automáticamente, convierte el archivo con PDF a Word, edítalo en Word o Google Docs y vuelve a exportarlo con Word a PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso en el editor interactivo de PDF-Converter7",
+          "paragraphs": [
+            "Modifica documentos PDF de varias páginas directamente en tu navegador de escritorio o móvil:"
+          ],
+          "bullets": [
+            "Paso 1: Abre Editar PDF online y suelta tu archivo .pdf (o prueba el informe PDF de ejemplo).",
+            "Paso 2: Utiliza los botones Anterior y Siguiente para ir a la página que deseas modificar.",
+            "Paso 3: Elige el modo Texto (tamaño, negrita y color), Corrector blanco, Resaltar, Dibujar, Formas (rectángulo o círculo) o Imagen (PNG y JPG).",
+            "Paso 4: Pulsa Deshacer, Rehacer o Limpiar página para corregir cambios y descarga el PDF final sin marcas de agua."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Casos prácticos y herramientas especializadas de la suite",
+          "paragraphs": [
+            "En formularios escaneados escribe sobre cada línea y firma con Firmar PDF online. En folletos tapa el dato antiguo con un rectángulo blanco y coloca el nuevo."
+          ],
+          "bullets": [
+            "Resaltar cláusulas y dibujar flechas de revisión en contratos de clientes.",
+            "Añadir numeración de páginas o sellos de BORRADOR y CONFIDENCIAL.",
+            "Usar Rellenar formularios PDF cuando existan casillas, listas o campos AcroForm nativos."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidad local, seguridad y límites técnicos",
+          "paragraphs": [
+            "Todo se procesa en la memoria del navegador con pdf-lib; tus contratos nunca salen del equipo. Funciona con ratón, táctil y lápiz digital."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "El corrector blanco no es censura segura",
+              "paragraphs": [
+                "Un rectángulo blanco solo oculta el texto visualmente; los datos siguen pudiendo buscarse o copiarse dentro del código PDF. Para información bancaria, médica o de identidad, utiliza Censurar información sensible, que rasteriza esas zonas de forma permanente."
+              ]
+            },
+            {
+              "heading": "Márgenes y edición de fuentes incrustadas",
+              "paragraphs": [
+                "Deja un pequeño margen cerca de los bordes para evitar recortes de texto. Las suites profesionales de preimpresión permiten editar glifos incrustados de bajo nivel, pero resultan innecesarias para la mayoría de correcciones cotidianas."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Los cambios quedan permanentes al descargar el PDF?",
+          "answer": "Sí. El texto vectorial, los trazos, las formas, los resaltados y las imágenes se incrustan directamente en las páginas del archivo exportado."
+        },
+        {
+          "question": "¿Funciona en tabletas y teléfonos táctiles?",
+          "answer": "Sí. El editor usa Pointer Events para ofrecer precisión con ratón, trackpad, pantallas táctiles y lápices digitales."
+        },
+        {
+          "question": "¿Qué herramienta debo usar para ocultar datos confidenciales?",
+          "answer": "No uses corrector blanco; emplea Censurar PDF para eliminar permanentemente el texto subyacente mediante rasterización segura."
+        }
+      ],
+      "conclusion": [
+        "Abre [Editar PDF online](/edit-pdf) en PDF-Converter7 para añadir texto, corrector blanco, resaltados e imágenes gratis y sin marcas de agua."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "fr",
+      "slug": "comment-modifier-pdf-edit-online",
+      "title": "Modifier un PDF en ligne : guide complet pour éditer vos fichiers",
+      "shortTitle": "Guide pour modifier un PDF",
+      "category": "Guides d'édition",
+      "tags": [
+        "Modifier PDF en ligne",
+        "Ajouter texte",
+        "Correcteur blanc",
+        "Annoter PDF"
+      ],
+      "seoTitle": "Modifier un PDF en ligne gratuitement | Guide complet",
+      "seoDescription": "Découvrez comment modifier un PDF en ligne gratuitement et sans filigrane : ajouter du texte, des images, surligner, masquer au correcteur et dessiner.",
+      "keywords": [
+        "modifier PDF en ligne gratuit",
+        "éditeur PDF en ligne sans filigrane",
+        "ajouter texte et image PDF",
+        "correcteur blanc PDF en ligne",
+        "annoter document PDF navigateur"
+      ],
+      "featuredImageAlt": "Canevas interactif d'éditeur PDF dans le navigateur ajoutant texte, surlignages et formes",
+      "visualGuideAlt": "Espace de travail interactif Modifier PDF en ligne affichant Texte, Correcteur blanc, Surligner, Dessiner, Formes et Annuler/Rétablir",
+      "visualGuideCaption": "L'édition visuelle directe dans la mémoire RAM du navigateur permet d'ajouter texte, correcteurs blancs, surlignages, flèches et logos sans filigrane.",
+      "excerpt": "Ajoutez du texte, masquez des données obsolètes avec du correcteur blanc, insérez un logo, surlignez des clauses et dessinez sur vos PDF gratuitement.",
+      "readTime": "3 min",
+      "intro": [
+        "Corriger une date sur un devis, remplir un formulaire ou changer un logo dans un PDF devrait rester simple.",
+        "Avec HTML5 Canvas et pdf-lib, PDF-Converter7 offre une édition locale, privée et sans filigrane dans le navigateur."
+      ],
+      "sections": [
+        {
+          "heading": "Deux approches : superposition directe ou recomposition Word",
+          "paragraphs": [
+            "L'édition visuelle ajoute des éléments sur des pages fixes sans toucher à l'original : texte, correcteur blanc, logo PNG ou surlignage."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Quand privilégier la conversion vers Word",
+              "paragraphs": [
+                "Si vous devez réécrire plusieurs paragraphes longs avec un retour à la ligne automatique, convertissez d'abord le fichier via PDF vers Word, modifiez-le dans Word ou Google Docs, puis exportez-le via Word vers PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour utiliser l'éditeur interactif PDF-Converter7",
+          "paragraphs": [
+            "Modifiez facilement vos PDF multipages depuis un ordinateur ou un téléphone :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez Modifier un PDF en ligne et déposez votre fichier .pdf (ou testez le rapport PDF d'exemple).",
+            "Étape 2 : Utilisez Précédent et Suivant pour accéder à la page souhaitée.",
+            "Étape 3 : Choisissez Texte (taille, gras, couleur), Correcteur blanc, Surligner, Dessiner, Formes (rectangle ou cercle) ou Image (PNG et JPG).",
+            "Étape 4 : Employez Annuler, Rétablir ou Effacer la page pour ajuster, puis téléchargez le PDF final sans filigrane."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples concrets et outils spécialisés complémentaires",
+          "paragraphs": [
+            "Sur un bail scanné, saisissez vos réponses puis signez via Signer un PDF. Sur une brochure, masquez l'ancien numéro en blanc et posez votre nouveau logo."
+          ],
+          "bullets": [
+            "Surligner des clauses importantes et tracer des flèches de relecture sur un contrat.",
+            "Ajouter des numéros de page ou un filigrane BROUILLON et CONFIDENTIEL.",
+            "Utiliser Remplir des formulaires PDF pour les vrais champs, cases et listes AcroForm."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Confidentialité locale, sécurité et limites techniques",
+          "paragraphs": [
+            "Tout s'exécute localement via pdf-lib ; vos fichiers restent sur votre appareil et l'interface accepte souris, écran tactile et stylet."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Le correcteur blanc n'est pas une biffure sécurisée",
+              "paragraphs": [
+                "Un cache blanc masque uniquement l'affichage visuel ; le texte reste recherchable et copiable dans le flux PDF. Pour dissimuler un numéro bancaire ou médical, utilisez Biffer les données sensibles afin de rastériser définitivement la zone."
+              ]
+            },
+            {
+              "heading": "Marges et glyphes de polices intégrées",
+              "paragraphs": [
+                "Gardez une marge près des bords de page pour éviter toute coupure. Les logiciels prépresse coûteux modifient les glyphes intégrés, mais restent superflus pour la plupart des retouches quotidiennes."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Les modifications restent-elles permanentes après téléchargement ?",
+          "answer": "Oui. Le texte vectoriel, les tracés, les formes, les surlignages et les images sont enregistrés directement dans les pages du PDF exporté."
+        },
+        {
+          "question": "L'outil fonctionne-t-il sur tablette et smartphone ?",
+          "answer": "Oui. La prise en charge Pointer Events assure une édition fluide avec souris, trackpad, doigt ou stylet tactile."
+        },
+        {
+          "question": "Comment masquer définitivement une information confidentielle ?",
+          "answer": "Utilisez Biffer un PDF plutôt que le correcteur blanc : la rastérisation supprime définitivement le texte sous-jacent."
+        }
+      ],
+      "conclusion": [
+        "Lancez [Modifier un PDF en ligne](/edit-pdf) sur PDF-Converter7 pour ajouter texte, correcteur, surlignages et images gratuitement et sans filigrane."
+      ]
+    },
+    "de": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "de",
+      "slug": "pdf-online-bearbeiten-edit-online",
+      "title": "PDF online bearbeiten: vollständige Anleitung für Dokumente",
+      "shortTitle": "Anleitung: PDF online bearbeiten",
+      "category": "Bearbeitungsleitfäden",
+      "tags": [
+        "PDF online bearbeiten",
+        "Text hinzufügen",
+        "Weißes Abdeckfeld",
+        "PDF kommentieren"
+      ],
+      "seoTitle": "PDF online bearbeiten kostenlos ohne Wasserzeichen",
+      "seoDescription": "Erfahren Sie, wie Sie PDFs kostenlos online bearbeiten: Text hinzufügen, Bilder einfügen, Stellen markieren, Fehler überdecken und sicher lokal speichern.",
+      "keywords": [
+        "PDF online bearbeiten kostenlos",
+        "PDF Editor online ohne Wasserzeichen",
+        "Text und Bilder in PDF einfügen",
+        "PDF Text überdecken online",
+        "PDF direkt im Browser bearbeiten"
+      ],
+      "featuredImageAlt": "Interaktive PDF-Editor-Arbeitsfläche im Browser mit Text, Markierungen und Formen",
+      "visualGuideAlt": "Interaktiver Arbeitsbereich PDF online bearbeiten mit Text, Abdecken, Markieren, Zeichnen, Formen und Rückgängig/Wiederholen",
+      "visualGuideCaption": "Direkte visuelle Bearbeitung im Arbeitsspeicher des Browsers ermöglicht Text, weiße Abdeckfelder, Markierungen, Pfeile und Logos ohne Wasserzeichen.",
+      "excerpt": "Fügen Sie Text hinzu, decken Sie veraltete Angaben weiß ab, platzieren Sie Logos, markieren Sie Abschnitte und zeichnen Sie direkt auf PDF-Seiten.",
+      "readTime": "3 Min.",
+      "intro": [
+        "Eine kleine Korrektur in einer PDF-Datei sollte keine teure Software erfordern.",
+        "Dank HTML5 Canvas und pdf-lib bietet PDF-Converter7 eine direkte, private PDF-Bearbeitung ohne Wasserzeichen direkt im Browser."
+      ],
+      "sections": [
+        {
+          "heading": "Zwei Methoden: direkte Überlagerung oder Word-Neusatz",
+          "paragraphs": [
+            "Die visuelle Bearbeitung legt neue Elemente direkt über feste PDF-Seiten, ohne bestehende Grafiken zu verändern. Das passt ideal für Text auf Formularlinien, weiße Abdeckfelder über Tippfehlern, transparente PNG-Logos, Rahmen oder Textmarkierungen."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Wann sich eine Konvertierung nach Word lohnt",
+              "paragraphs": [
+                "Wenn Sie mehrere lange Absätze neu formulieren und den Textfluss automatisch umbrechen möchten, wandeln Sie die Datei mit PDF in Word um, bearbeiten sie in Word oder Google Docs und exportieren sie über Word in PDF zurück."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt im Editor von PDF-Converter7",
+          "paragraphs": [
+            "Bearbeiten Sie mehrseitige PDF-Dokumente bequem auf dem Desktop oder Smartphone:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffnen Sie PDF online bearbeiten und laden Sie Ihre .pdf-Datei hoch (oder testen Sie die Beispiel-PDF).",
+            "Schritt 2: Wechseln Sie mit Zurück und Weiter zur gewünschten Seite.",
+            "Schritt 3: Wählen Sie Text (Größe, fett, Farbe), Weißes Abdeckfeld, Markieren, Zeichnen, Formen (Rechteck/Kreis) oder Bild (PNG/JPG).",
+            "Schritt 4: Korrigieren Sie Änderungen mit Rückgängig, Wiederholen oder Seite leeren und laden Sie das PDF ohne Wasserzeichen herunter."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praxisbeispiele und spezialisierte Zusatzwerkzeuge",
+          "paragraphs": [
+            "Bei gescannten Miet- oder Einarbeitungsformularen ohne anklickbare Felder tippen Sie Antworten einfach über jede Linie und fügen anschließend über PDF online signieren Ihre Unterschrift hinzu. In Preislisten überdecken Sie alte Nummern weiß, schreiben den neuen Text darüber und setzen das aktuelle Logo ein."
+          ],
+          "bullets": [
+            "Wichtige Vertragsklauseln markieren und Korrekturpfeile direkt auf der Seite einzeichnen.",
+            "Seitenzahlen ergänzen oder Wasserzeichen wie ENTWURF und VERTRAULICH setzen.",
+            "Bei echten AcroForm-Feldern, Kontrollkästchen und Dropdowns PDF-Formulare ausfüllen nutzen."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Datenschutz, echte Schwärzung und technische Grenzen",
+          "paragraphs": [
+            "Alle Texte, Striche, Markierungen und Bilder werden per pdf-lib ausschließlich im lokalen Browser-Arbeitsspeicher verarbeitet. Ihre Verträge verlassen das Gerät nicht und lassen sich per Maus, Trackpad, Touch oder Stift steuern."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Abdecken ist keine sichere Schwärzung",
+              "paragraphs": [
+                "Ein weißes Rechteck versteckt Text nur optisch; er bleibt im PDF-Quellcode such- und kopierbar. Für Bank-, Ausweis- oder Gesundheitsdaten sollten Sie immer Sensible Daten schwärzen verwenden, da betroffene Bereiche dauerhaft gerastert werden."
+              ]
+            },
+            {
+              "heading": "Seitenränder und eingebettete Schriften",
+              "paragraphs": [
+                "Halten Sie etwas Abstand zu den Seitenrändern ein, damit Überschriften nicht abgeschnitten werden. Teure Druckvorstufen-Suiten bearbeiten einzelne Schriftglyphen, sind für alltägliche Änderungen jedoch meist überdimensioniert."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Sind die Änderungen nach dem Download dauerhaft gespeichert?",
+          "answer": "Ja. Vektortext, Linien, Formen, Markierungen und Bilder werden fest in die exportierten PDF-Seiten geschrieben."
+        },
+        {
+          "question": "Funktioniert PDF online bearbeiten auch auf Tablets?",
+          "answer": "Ja. Durch Pointer Events lassen sich Maus, Trackpad, Touchscreen und Eingabestift zuverlässig nutzen."
+        },
+        {
+          "question": "Warum reicht weißes Abdecken für vertrauliche Daten nicht aus?",
+          "answer": "Es verdeckt Inhalte nur sichtbar. Erst die dauerhafte Schwärzung entfernt zugrunde liegenden Text unwiderruflich per Rasterung."
+        }
+      ],
+      "conclusion": [
+        "Für schnelle PDF-Änderungen brauchen Sie weder teure Abonnements noch riskante Cloud-Uploads. Starten Sie jetzt [PDF online bearbeiten](/edit-pdf) auf PDF-Converter7 und fügen Sie Text, Abdeckfelder, Markierungen sowie Bilder kostenlos, privat und ohne Wasserzeichen ein."
+      ]
+    },
+    "it": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "it",
+      "slug": "come-modificare-pdf-edit-online",
+      "title": "Modificare PDF online: guida completa ai documenti PDF",
+      "shortTitle": "Guida per modificare PDF online",
+      "category": "Guide alla modifica",
+      "tags": [
+        "Modificare PDF online",
+        "Aggiungere testo",
+        "Correttore bianco",
+        "Annotare PDF"
+      ],
+      "seoTitle": "Modificare PDF online gratis senza filigrana | Guida",
+      "seoDescription": "Scopri come modificare PDF online gratis senza filigrana: aggiungi testo, inserisci loghi, evidenzia passaggi, copri errori e disegna nel browser.",
+      "keywords": [
+        "modificare PDF online gratis",
+        "editor PDF online senza filigrana",
+        "aggiungere testo e immagini PDF",
+        "correttore bianco PDF online",
+        "modificare documento PDF nel browser"
+      ],
+      "featuredImageAlt": "Area interattiva dell'editor PDF nel browser con testo, evidenziazioni e forme",
+      "visualGuideAlt": "Spazio di lavoro interattivo Modifica PDF online con controlli Testo, Correttore bianco, Evidenzia, Disegna, Forme e Annulla/Ripeti",
+      "visualGuideCaption": "La modifica visiva diretta nella RAM del browser consente di inserire testo, coperture bianche, evidenziazioni, frecce e loghi senza filigrana.",
+      "excerpt": "Aggiungi note di testo, copri dati obsoleti con il correttore bianco, inserisci loghi, evidenzia clausole e disegna forme direttamente sulle pagine PDF.",
+      "readTime": "3 min",
+      "intro": [
+        "Correggere un preventivo, compilare un modulo o aggiornare un logo in un PDF non dovrebbe risultare complicato.",
+        "Con HTML5 Canvas e pdf-lib, PDF-Converter7 offre modifica immediata, privata e senza filigrana nel browser."
+      ],
+      "sections": [
+        {
+          "heading": "Due approcci: sovrapposizione diretta o reflow in Word",
+          "paragraphs": [
+            "La modifica visiva su canvas aggiunge nuovi elementi sulle pagine fisse senza alterare la grafica esistente. È perfetta per scrivere sopra righe stampate, coprire refusi con il correttore bianco, inserire loghi PNG trasparenti, tracciare cerchi o evidenziare righe."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Quando conviene passare da PDF a Word",
+              "paragraphs": [
+                "Se devi riscrivere interi paragrafi lunghi facendo scorrere il testo sulle righe successive, converti il file con PDF in Word, modificalo in Word o Google Docs e riesportalo usando Word in PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Guida passo passo all'editor interattivo di PDF-Converter7",
+          "paragraphs": [
+            "Modifica file PDF multipagina direttamente dal browser su computer o smartphone:"
+          ],
+          "bullets": [
+            "Passo 1: Apri Modifica PDF online e carica il tuo file .pdf (oppure prova il PDF di esempio).",
+            "Passo 2: Usa i pulsanti Indietro e Avanti per raggiungere la pagina da aggiornare.",
+            "Passo 3: Scegli Testo (dimensione, grassetto, colore), Correttore bianco, Evidenzia, Disegna, Forme (rettangolo o cerchio) o Immagine (PNG e JPG).",
+            "Passo 4: Usa Annulla, Ripeti o Svuota pagina per correggere e scarica il PDF finale senza filigrana."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Casi d'uso pratici e strumenti dedicati",
+          "paragraphs": [
+            "Per contratti senza campi compilabili, scrivi sulle righe e firma con Firma PDF online. Su brochure copri il vecchio numero in bianco e aggiungi il nuovo logo."
+          ],
+          "bullets": [
+            "Evidenziare clausole e disegnare frecce di revisione sui contratti dei clienti.",
+            "Aggiungere numeri di pagina oppure timbri come BOZZA e RISERVATO.",
+            "Usare Compila moduli PDF quando il documento include campi e caselle AcroForm reali."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacy locale, sicurezza e limiti tecnici",
+          "paragraphs": [
+            "Ogni testo, tratto, evidenziazione e immagine viene elaborato localmente nella RAM del browser tramite pdf-lib. I documenti non lasciano il dispositivo e gli strumenti supportano mouse, trackpad, schermi touch e pennini."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Il correttore bianco non sostituisce l'oscuramento sicuro",
+              "paragraphs": [
+                "Un riquadro bianco nasconde il testo solo alla vista, lasciandolo ricercabile e copiabile nel file PDF. Per dati bancari, sanitari o codici fiscali, utilizza Oscura informazioni sensibili, che rasterizza permanentemente la zona."
+              ]
+            },
+            {
+              "heading": "Margini e font incorporati",
+              "paragraphs": [
+                "Lascia un po' di spazio dai bordi della pagina per evitare testi tagliati. Le suite professionali di prestampa modificano i singoli glifi incorporati, ma risultano superflue per le comuni correzioni quotidiane."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Le modifiche restano permanenti dopo il download?",
+          "answer": "Sì. Testo vettoriale, tratti, forme, evidenziazioni e immagini vengono scritti direttamente nelle pagine del PDF esportato."
+        },
+        {
+          "question": "Funziona anche su tablet e smartphone?",
+          "answer": "Sì. Il supporto Pointer Events gestisce con precisione mouse, trackpad, touch screen e pennini digitali."
+        },
+        {
+          "question": "Come nascondere in modo sicuro i dati sensibili?",
+          "answer": "Usa Oscura PDF invece del correttore bianco: la rasterizzazione elimina definitivamente il testo sottostante."
+        }
+      ],
+      "conclusion": [
+        "Modificare PDF non richiede più abbonamenti costosi né caricamenti rischiosi su server esterni. Apri subito [Modifica PDF online](/edit-pdf) su PDF-Converter7 per inserire testo, correttore bianco, evidenziazioni e immagini gratis, in privato e senza filigrana."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "pt",
+      "slug": "como-editar-pdf-edit-online",
+      "title": "Editar PDF online: guia completo para modificar documentos",
+      "shortTitle": "Guia para editar PDF online",
+      "category": "Guias de edição",
+      "tags": [
+        "Editar PDF online",
+        "Adicionar texto",
+        "Corretivo branco",
+        "Anotar PDF"
+      ],
+      "seoTitle": "Editar PDF online grátis sem marca d'água | Guia",
+      "seoDescription": "Aprenda a editar PDF online grátis sem marca d'água: adicione texto, insira imagens, destaque trechos, cubra erros com corretivo branco e desenhe no navegador.",
+      "keywords": [
+        "editar PDF online grátis",
+        "editor de PDF online sem marca d'água",
+        "adicionar texto e imagem em PDF",
+        "corretivo branco em PDF online",
+        "modificar arquivo PDF no navegador"
+      ],
+      "featuredImageAlt": "Área interativa do editor de PDF no navegador adicionando texto, destaques e formas",
+      "visualGuideAlt": "Espaço de trabalho interativo Editar PDF online com controles de Texto, Corretivo branco, Destacar, Desenhar, Formas e Desfazer/Refazer",
+      "visualGuideCaption": "A edição visual direta na memória RAM do navegador permite adicionar texto, coberturas brancas, destaques, setas e logotipos sem marca d'água.",
+      "excerpt": "Adicione texto, cubra dados antigos com corretivo branco, insira logotipos, destaque cláusulas e desenhe formas diretamente nas páginas do PDF.",
+      "readTime": "3 min",
+      "intro": [
+        "Corrigir um orçamento, preencher um formulário ou atualizar um logotipo em PDF não precisa ser complicado.",
+        "Com HTML5 Canvas e pdf-lib, o PDF-Converter7 oferece edição direta, privada e sem marca d'água no navegador."
+      ],
+      "sections": [
+        {
+          "heading": "Duas abordagens: sobreposição direta ou conversão para Word",
+          "paragraphs": [
+            "A edição visual em canvas insere novos elementos sobre páginas fixas sem alterar os gráficos originais. É ideal para preencher linhas impressas, cobrir erros com corretivo branco, inserir logotipos PNG transparentes, desenhar círculos ou destacar trechos."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Quando converter para Word primeiro",
+              "paragraphs": [
+                "Se precisar reescrever vários parágrafos longos com quebra automática de linhas, converta o arquivo com PDF para Word, edite no Word ou Google Docs e exporte novamente usando Word para PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo no editor interativo do PDF-Converter7",
+          "paragraphs": [
+            "Altere documentos PDF de várias páginas no computador ou celular com facilidade:"
+          ],
+          "bullets": [
+            "Passo 1: Abra Editar PDF online e envie seu arquivo .pdf (ou teste o relatório PDF de exemplo).",
+            "Passo 2: Use Anterior e Próxima para navegar até a página desejada.",
+            "Passo 3: Escolha Texto (tamanho, negrito e cor), Corretivo branco, Destacar, Desenhar, Formas (retângulo ou círculo) ou Imagem (PNG e JPG).",
+            "Passo 4: Use Desfazer, Refazer ou Limpar página para ajustar e baixe seu PDF final sem marca d'água."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemplos práticos e ferramentas especializadas",
+          "paragraphs": [
+            "Em contratos sem campos clicáveis, digite nas linhas e assine com Assinar PDF online. Em catálogos cubra o número antigo em branco e insira o novo logo."
+          ],
+          "bullets": [
+            "Destacar cláusulas importantes e desenhar setas de revisão em contratos.",
+            "Adicionar numeração de páginas ou marcas como RASCUNHO e CONFIDENCIAL.",
+            "Usar Preencher formulários PDF quando houver campos e caixas AcroForm nativos."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidade local, segurança e limites técnicos",
+          "paragraphs": [
+            "Cada texto, traço, destaque e imagem é processado localmente na memória RAM do navegador via pdf-lib. Seus contratos não saem do dispositivo e funcionam bem com mouse, trackpad, toque ou caneta digital."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Corretivo branco não é tarjamento seguro",
+              "paragraphs": [
+                "Um retângulo branco oculta o texto apenas visualmente; ele continua pesquisável e copiável no arquivo PDF. Para dados bancários, médicos ou documentos pessoais, use Ocultar informações sensíveis, que rasteriza a região de forma permanente."
+              ]
+            },
+            {
+              "heading": "Margens e fontes incorporadas",
+              "paragraphs": [
+                "Deixe uma pequena margem próxima às bordas para evitar cortes no texto. Softwares profissionais de pré-impressão editam glifos incorporados, mas são desnecessários para a maioria das correções do dia a dia."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "As alterações ficam permanentes ao baixar o PDF?",
+          "answer": "Sim. Texto vetorial, traços, formas, destaques e imagens são gravados diretamente nas páginas do documento exportado."
+        },
+        {
+          "question": "Funciona em tablets e celulares com tela sensível ao toque?",
+          "answer": "Sim. Os Pointer Events garantem precisão com mouse, trackpad, telas táteis e canetas stylus."
+        },
+        {
+          "question": "Qual ferramenta usar para ocultar informações confidenciais?",
+          "answer": "Evite corretivo branco; use Ocultar PDF para remover o texto subjacente definitivamente por meio de rasterização."
+        }
+      ],
+      "conclusion": [
+        "Editar PDF online não exige mais assinaturas caras nem envios arriscados para servidores externos. Acesse [Editar PDF online](/edit-pdf) no PDF-Converter7 agora mesmo para adicionar texto, corretivo branco, destaques e imagens grátis, com privacidade e sem marca d'água."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "nl",
+      "slug": "pdf-bewerken-edit-online",
+      "title": "PDF online bewerken: complete gids voor documenten aanpassen",
+      "shortTitle": "Gids: PDF online bewerken",
+      "category": "Bewerkingsgidsen",
+      "tags": [
+        "PDF online bewerken",
+        "Tekst toevoegen",
+        "Witte correctie",
+        "PDF annoteren"
+      ],
+      "seoTitle": "PDF online bewerken gratis zonder watermerk | Gids",
+      "seoDescription": "Leer hoe je gratis een PDF online bewerkt zonder watermerk: voeg tekst en logo's toe, markeer tekst, dek fouten wit af en teken in je browser.",
+      "keywords": [
+        "PDF online bewerken gratis",
+        "PDF editor online zonder watermerk",
+        "tekst en afbeelding toevoegen PDF",
+        "PDF tekst wit afdekken online",
+        "PDF aanpassen in de browser"
+      ],
+      "featuredImageAlt": "Interactief PDF-editorcanvas in de browser met tekst, markeringen en vormen",
+      "visualGuideAlt": "Interactieve werkruimte PDF online bewerken met knoppen voor Tekst, Wit afdekken, Markeren, Tekenen, Vormen en Ongedaan maken/Opnieuw",
+      "visualGuideCaption": "Directe visuele bewerking in het browsergeheugen laat je tekst, witte vlakken, markeringen, pijlen en logo's zonder watermerk plaatsen.",
+      "excerpt": "Voeg tekst toe, dek verouderde gegevens wit af, plaats logo's, markeer clausules en teken vormen rechtstreeks op PDF-pagina's in je browser.",
+      "readTime": "3 min",
+      "intro": [
+        "Een kleine aanpassing in een PDF — een datum, adres of logo — hoort niet ingewikkeld te zijn.",
+        "Met HTML5 Canvas en pdf-lib biedt PDF-Converter7 snelle, privé PDF-bewerking zonder watermerk in elke browser."
+      ],
+      "sections": [
+        {
+          "heading": "Twee aanpakken: directe overlay of omzetten naar Word",
+          "paragraphs": [
+            "Visuele bewerking plaatst nieuwe elementen op vaste PDF-pagina's zonder bestaande inhoud te veranderen. Dit werkt ideaal om tekst op invullijnen te typen, typefouten wit af te dekken, transparante PNG-logo's in te voegen, cirkels te tekenen of tekst te markeren."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Wanneer eerst converteren naar Word beter is",
+              "paragraphs": [
+                "Wil je meerdere lange alinea's herschrijven zodat zinnen automatisch doorlopen? Zet het bestand dan eerst om met PDF naar Word, bewerk het in Word of Google Docs en exporteer terug via Word naar PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap in de PDF-editor van PDF-Converter7",
+          "paragraphs": [
+            "Pas PDF-documenten met meerdere pagina's eenvoudig aan op desktop of mobiel:"
+          ],
+          "bullets": [
+            "Stap 1: Open PDF online bewerken en upload je .pdf-bestand (of test de voorbeeld-PDF).",
+            "Stap 2: Gebruik Vorige en Volgende om naar de juiste pagina te bladeren.",
+            "Stap 3: Kies Tekst (grootte, vet, kleur), Wit afdekken, Markeren, Tekenen, Vormen (rechthoek of cirkel) of Afbeelding (PNG/JPG).",
+            "Stap 4: Corrigeer via Ongedaan maken, Opnieuw of Pagina wissen en download de voltooide PDF zonder watermerk."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktijkvoorbeelden en gespecialiseerde hulpmiddelen",
+          "paragraphs": [
+            "Bij gescande huur- of onboardingformulieren zonder klikbare velden typ je antwoorden netjes boven elke lijn en voeg je daarna je handtekening toe via PDF online ondertekenen. Op prijslijsten dek je een oud telefoonnummer wit af en plaats je de nieuwe gegevens plus logo erbovenop."
+          ],
+          "bullets": [
+            "Belangrijke contractclausules markeren en revisiepijlen op pagina's tekenen.",
+            "Paginanummers invoegen of stempels zoals CONCEPT en VERTROUWELIJK toevoegen.",
+            "PDF-formulieren invullen gebruiken bij echte AcroForm-velden, vakjes en keuzelijsten."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokale privacy, veiligheid en technische grenzen",
+          "paragraphs": [
+            "Elke tekst, lijn, markering en afbeelding wordt via pdf-lib volledig lokaal in het browsergeheugen verwerkt. Bestanden verlaten je apparaat niet en de bediening werkt soepel met muis, trackpad, touchscreen en stylus."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Wit afdekken is geen veilige redactie",
+              "paragraphs": [
+                "Een wit vlak verbergt tekst alleen optisch; de oorspronkelijke tekst blijft doorzoekbaar en kopieerbaar in het PDF-bestand. Voor bank-, ID- of medische gegevens gebruik je altijd Gevoelige informatie zwartmaken, waarbij de inhoud permanent wordt gerasterd."
+              ]
+            },
+            {
+              "heading": "Marges en ingebedde lettertypen",
+              "paragraphs": [
+                "Houd wat ruimte vrij langs de paginaranden zodat koppen niet worden afgesneden. Dure opmaakpakketten bewerken losse ingebedde tekens, maar zijn voor alledaagse correcties meestal overbodig."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Blijven mijn wijzigingen permanent na het downloaden?",
+          "answer": "Ja. Vectortekst, lijnen, vormen, markeringen en afbeeldingen worden direct in de geëxporteerde PDF-pagina's opgeslagen."
+        },
+        {
+          "question": "Werkt de editor op tablets en smartphones?",
+          "answer": "Ja. Dankzij Pointer Events werken muis, trackpad, aanraakscherm en stylus nauwkeurig samen."
+        },
+        {
+          "question": "Hoe verberg ik vertrouwelijke gegevens veilig?",
+          "answer": "Gebruik PDF redactie in plaats van wit afdekken; rasteren verwijdert de onderliggende tekst definitief."
+        }
+      ],
+      "conclusion": [
+        "Een PDF online bewerken vraagt geen duur abonnement of risicovolle upload meer. Open direct [PDF online bewerken](/edit-pdf) op PDF-Converter7 om gratis, privé en zonder watermerk tekst, witte vlakken, markeringen en afbeeldingen toe te voegen."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "ru",
+      "slug": "redaktirovat-pdf-edit-online",
+      "title": "Редактировать PDF онлайн: полное руководство по правке документов",
+      "shortTitle": "Гид по правке PDF онлайн",
+      "category": "Руководства по правке",
+      "tags": [
+        "Редактировать PDF",
+        "Добавить текст",
+        "Замазка PDF",
+        "Аннотации PDF"
+      ],
+      "seoTitle": "Редактировать PDF онлайн бесплатно без водяных знаков",
+      "seoDescription": "Узнайте, как бесплатно редактировать PDF онлайн без водяных знаков: добавляйте текст и логотипы, выделяйте строки, закрывайте ошибки и рисуйте в браузере.",
+      "keywords": [
+        "редактировать PDF онлайн бесплатно",
+        "онлайн редактор PDF без водяных знаков",
+        "добавить текст и картинку в PDF",
+        "замазать текст в PDF онлайн",
+        "править PDF документ в браузере"
+      ],
+      "featuredImageAlt": "Интерактивный холст редактора PDF в браузере с текстом, выделением и фигурами",
+      "visualGuideAlt": "Интерактивный интерфейс Редактировать PDF онлайн с инструментами Текст, Замазка, Выделение, Рисование, Фигуры и Отмена/Повтор",
+      "visualGuideCaption": "Прямое визуальное редактирование в памяти браузера позволяет добавлять текст, белые заплатки, выделения, стрелки и логотипы без водяных знаков.",
+      "excerpt": "Добавляйте текст, скрывайте устаревшие данные белой заплаткой, вставляйте логотипы, выделяйте пункты и рисуйте прямо на страницах PDF.",
+      "readTime": "3 мин",
+      "intro": [
+        "Редко какая задача кажется такой неудобной, как мелкая правка внутри PDF. В смете осталась старая дата, в печатную анкету нужно вписать адрес или на брошюре пора обновить логотип перед встречей.",
+        "Раньше для этого требовались дорогие программы или сервисы, блокирующие скачивание оплатой. Благодаря HTML5 Canvas и локальной сборке документов PDF-Converter7 позволяет бесплатно и без водяных знаков редактировать PDF прямо в браузере."
+      ],
+      "sections": [
+        {
+          "heading": "Два подхода: прямое наложение или конвертация в Word",
+          "paragraphs": [
+            "Визуальный холст накладывает новые элементы поверх фиксированных страниц, не ломая исходную графику. Это удобно для заполнения линий, скрытия опечаток белым прямоугольником, вставки прозрачных PNG-логотипов, обводки и выделения фрагментов."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Когда лучше перевести документ в Word",
+              "paragraphs": [
+                "Если нужно переписать несколько длинных абзацев с автоматическим переносом строк, сначала конвертируйте файл через PDF в Word, отредактируйте его в Word или Google Docs и сохраните обратно через Word в PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая правка в редакторе PDF-Converter7",
+          "paragraphs": [
+            "Меняйте многостраничные PDF-документы на компьютере или смартфоне за пару минут:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте Редактировать PDF онлайн и загрузите файл .pdf (или выберите тестовый отчёт).",
+            "Шаг 2: Перейдите на нужную страницу кнопками Назад и Вперёд.",
+            "Шаг 3: Выберите Текст (размер, жирный шрифт, цвет), Белая замазка, Маркер, Рисование, Фигуры (прямоугольник или круг) или Изображение (PNG/JPG).",
+            "Шаг 4: Используйте Отмену, Повтор или Очистить страницу, затем скачайте готовый PDF без водяных знаков."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практические сценарии и дополнительные инструменты",
+          "paragraphs": [
+            "В сканах договоров и анкет без интерактивных полей вводите данные прямо над линиями, а подпись ставьте через Подписать PDF онлайн. В прайс-листах закройте старый телефон белым блоком, впишите новый номер и добавьте свежий логотип."
+          ],
+          "bullets": [
+            "Выделять важные пункты и рисовать стрелки замечаний на договорах.",
+            "Добавлять нумерацию страниц или штампы ЧЕРНОВИК и КОНФИДЕНЦИАЛЬНО.",
+            "Открывать Заполнение форм PDF для настоящих полей, флажков и списков AcroForm."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Конфиденциальность, безопасность и ограничения",
+          "paragraphs": [
+            "Весь текст, линии, выделения и картинки обрабатываются библиотекой pdf-lib локально в оперативной памяти браузера. Файлы не отправляются на сервер, а интерфейс поддерживает мышь, тачпад, сенсорный экран и стилус."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Белая замазка не заменяет надёжное скрытие",
+              "paragraphs": [
+                "Белый прямоугольник закрывает текст лишь визуально — его всё ещё можно найти или скопировать в файле. Для банковских, медицинских и паспортных данных используйте инструмент Редактирование конфиденциальных данных с полной растеризацией области."
+              ]
+            },
+            {
+              "heading": "Отступы у краёв и встроенные шрифты",
+              "paragraphs": [
+                "Оставляйте небольшой отступ от края листа, чтобы заголовки не обрезались. Профессиональные программы вёрстки правят встроенные глифы, но для большинства повседневных правок они избыточны."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Сохраняются ли правки навсегда после скачивания PDF?",
+          "answer": "Да. Векторный текст, штрихи, фигуры, выделения и изображения встраиваются напрямую в страницы экспортированного файла."
+        },
+        {
+          "question": "Подходит ли редактор для планшетов и телефонов?",
+          "answer": "Да. Поддержка Pointer Events обеспечивает точную работу с мышью, трекпадом, сенсорным экраном и стилусом."
+        },
+        {
+          "question": "Как безопасно удалить секретные сведения из PDF?",
+          "answer": "Вместо белой замазки выберите инструмент безвозвратного скрытия, который превращает закрашенную область в плоское изображение."
+        }
+      ],
+      "conclusion": [
+        "Быстрая правка PDF больше не требует дорогих подписок и загрузки документов на чужие серверы. Откройте [Редактировать PDF онлайн](/edit-pdf) на PDF-Converter7 прямо сейчас, чтобы бесплатно и без водяных знаков добавлять текст, замазку, выделения и изображения."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "ar",
+      "slug": "taadil-malafat-pdf-edit-online",
+      "title": "تعديل PDF أونلاين: دليل شامل لتحرير المستندات بسهولة",
+      "shortTitle": "دليل تعديل PDF أونلاين",
+      "category": "أدلة التحرير",
+      "tags": [
+        "تعديل PDF أونلاين",
+        "إضافة نص",
+        "ممحاة بيضاء",
+        "تعليق PDF"
+      ],
+      "seoTitle": "تعديل PDF أونلاين مجاناً بدون علامة مائية | دليل",
+      "seoDescription": "تعلّم كيفية تعديل ملفات PDF أونلاين مجاناً بدون علامة مائية: أضف النصوص والصور، ظلل الفقرات، غطّ الأخطاء بالأبيض، وارسم داخل المتصفح بأمان.",
+      "keywords": [
+        "تعديل PDF اون لاين مجانا",
+        "محرر PDF بدون علامة مائية",
+        "إضافة نص وصورة إلى PDF",
+        "مسح وتغطية نص في PDF",
+        "تحرير مستند PDF في المتصفح"
+      ],
+      "featuredImageAlt": "لوحة محرر PDF التفاعلية داخل المتصفح مع إضافة النصوص والتظليل والأشكال",
+      "visualGuideAlt": "واجهة تعديل PDF أونلاين التفاعلية وتظهر أدوات النص، الممحاة البيضاء، التظليل، الرسم، الأشكال، والتراجع والإعادة",
+      "visualGuideCaption": "يتيح التحرير المرئي المباشر داخل ذاكرة المتصفح إضافة النصوص والرقعة البيضاء والتظليل والأسهم والشعارات بدون علامات مائية.",
+      "excerpt": "أضف النصوص، غطّ الأرقام القديمة باللون الأبيض، أدرج الشعارات، ظلل البنود، وارسم الأشكال مباشرة فوق صفحات PDF بدون برامج أو اشتراكات.",
+      "readTime": "3 دقائق",
+      "intro": [
+        "قد يبدو تصحيح خطأ صغير داخل ملف PDF معقداً دون داعٍ. فربما يحمل عرض السعر تاريخ الشهر الماضي، أو يحتاج نموذج مطبوع إلى عنوانك، أو يتطلب كتيّب تحديث الشعار قبل اجتماع الغد.",
+        "في السابق كان ذلك يستلزم برامج باهظة الثمن أو مواقع تحجب التنزيل خلف صفحة دفع. بفضل HTML5 Canvas والمعالجة المحلية، يوفر PDF-Converter7 تحريراً مباشراً ومجانياً لملفات PDF دون علامات مائية داخل المتصفح."
+      ],
+      "sections": [
+        {
+          "heading": "طريقتان للتحرير: الإضافة المباشرة أم التحويل إلى Word",
+          "paragraphs": [
+            "يضع المحرر المرئي عناصر جديدة فوق صفحات PDF الثابتة دون إفساد التصميم الأصلي. وهو مناسب تماماً لكتابة البيانات فوق سطور النماذج، تغطية الأخطاء بمستطيل أبيض، إدراج شعارات PNG الشفافة، رسم الدوائر، وتظليل الفقرات المهمة."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "متى يفضّل التحويل إلى Word أولاً",
+              "paragraphs": [
+                "إذا أردت إعادة صياغة فقرات طويلة مع التفاف الأسطر تلقائياً، حوّل المستند أولاً عبر تحويل PDF إلى Word، وعدّله في Word أو Google Docs، ثم أعد تصديره عبر Word إلى PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات التحرير داخل محرر PDF-Converter7 التفاعلي",
+          "paragraphs": [
+            "عدّل مستندات PDF متعددة الصفحات بسهولة من الحاسوب أو الهاتف:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح أداة تعديل PDF أونلاين وأفلت ملف .pdf (أو جرّب ملف المثال الجاهز).",
+            "الخطوة 2: استخدم زري السابق والتالي للانتقال إلى الصفحة المطلوبة.",
+            "الخطوة 3: اختر النص (الحجم، السُمك، اللون)، الممحاة البيضاء، التظليل، الرسم، الأشكال (مستطيل أو دائرة)، أو صورة (PNG/JPG).",
+            "الخطوة 4: استخدم التراجع أو الإعادة أو مسح الصفحة للتعديل، ثم نزّل ملفك النهائي دون علامة مائية."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "أمثلة عملية وأدوات متخصصة مساعدة",
+          "paragraphs": [
+            "عند استلام عقود إيجار أو استمارات ممسوحة ضوئياً بلا حقول تفاعلية، اكتب إجاباتك فوق كل سطر ثم أضف توقيعك عبر توقيع PDF أونلاين. وفي قوائم الأسعار، غطّ الرقم القديم بمربع أبيض واكتب السعر الجديد وأضف الشعار المحدّث."
+          ],
+          "bullets": [
+            "تظليل البنود القانونية ورسم أسهم المراجعة على عقود العملاء.",
+            "إضافة أرقام الصفحات أو أختام مسودة وسري على المستندات.",
+            "استخدام تعبئة نماذج PDF للحقول التفاعلية وخانات الاختيار والقوائم الأصلية."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "الخصوصية المحلية والأمان والحدود التقنية",
+          "paragraphs": [
+            "تُنفّذ جميع النصوص والخطوط والتظليلات والصور محلياً داخل ذاكرة المتصفح عبر pdf-lib. ملفاتك لا تغادر جهازك أبداً، وتعمل الأدوات بسلاسة بالفأرة ولوحة اللمس والشاشات اللمسية والقلم الرقمي."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "الممحاة البيضاء ليست إخفاءً أمنياً دائماً",
+              "paragraphs": [
+                "تُخفي الرقعة البيضاء النص بصرياً فقط؛ إذ يبقى قابلاً للبحث والنسخ داخل بنية PDF. لإخفاء الأرقام البنكية أو الطبية أو الهوية، استخدم أداة طمس البيانات الحساسة التي تحول المنطقة إلى صورة نهائية لا تُسترجع."
+              ]
+            },
+            {
+              "heading": "الهوامش وتحرير الخطوط المضمنة",
+              "paragraphs": [
+                "اترك مسافة صغيرة قرب حواف الصفحة لتجنب اقتصاص العناوين. برامج الطباعة الاحترافية تحرر الحروف المضمنة مباشرة، لكنها مكلفة وغير ضرورية لمعظم التعديلات اليومية."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل تصبح التعديلات دائمة بعد تنزيل الملف؟",
+          "answer": "نعم، تُدمج النصوص المتجهة والرسومات والأشكال والتظليلات والصور مباشرة داخل صفحات ملف PDF المُصدّر."
+        },
+        {
+          "question": "هل يعمل المحرر على الهواتف والأجهزة اللوحية؟",
+          "answer": "نعم، يتيح دعم Pointer Events استخدام الفأرة ولوحة اللمس والأصابع والقلم الرقمي بدقة عالية."
+        },
+        {
+          "question": "كيف أخفي المعلومات السرية بطريقة آمنة؟",
+          "answer": "استخدم أداة الطمس الدائم بدلاً من الممحاة البيضاء، لأنها تحوّل المنطقة المظللة إلى بكسلات غير قابلة للنسخ."
+        }
+      ],
+      "conclusion": [
+        "لم يعد تعديل ملفات PDF يتطلب اشتراكات مرتفعة أو رفع وثائقك إلى خوادم غير موثوقة. جرّب أداة [تعديل PDF أونلاين](/edit-pdf) على PDF-Converter7 الآن لإضافة النصوص والممحاة البيضاء والتظليل والصور مجاناً وبخصوصية تامة وبدون علامة مائية."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "zh",
+      "slug": "zaixian-bianji-pdf-edit-online",
+      "title": "在线编辑 PDF：免费修改 PDF 文档的完整实用指南",
+      "shortTitle": "在线编辑 PDF 实用指南",
+      "category": "编辑指南",
+      "tags": [
+        "在线编辑PDF",
+        "添加文字",
+        "白块覆盖",
+        "PDF批注"
+      ],
+      "seoTitle": "在线编辑 PDF 免费无水印教程 | PDF-Converter7",
+      "seoDescription": "学习如何免费在线编辑 PDF 文档且不加水印：支持添加文字、插入图片、高亮标注、白块覆盖错字、自由绘图与图形标注，全程浏览器本地安全处理，保护隐私绝不上传。",
+      "keywords": [
+        "在线编辑PDF免费",
+        "无水印PDF编辑器",
+        "PDF添加文字和图片",
+        "PDF白块覆盖错字",
+        "浏览器修改PDF文档"
+      ],
+      "featuredImageAlt": "浏览器中的交互式 PDF 编辑器画布，展示文字、高亮和图形标注效果",
+      "visualGuideAlt": "在线编辑 PDF 交互式工作区截图，包含文字、白块覆盖、高亮、绘图、图形与撤销重做工具",
+      "visualGuideCaption": "在浏览器内存中直接进行可视化画布编辑，无需上传即可免费添加文字、白块覆盖、高亮、箭头和商标。",
+      "excerpt": "在 PDF 页面上免费添加文字、用白块覆盖错字、插入商标、高亮重点与绘图，无水印导出。",
+      "readTime": "3 分钟",
+      "intro": [
+        "修改报价单上的日期、填写打印表单上的邮寄地址或更换宣传手册中的公司徽标，都不再需要购买昂贵的桌面软件。",
+        "借助 HTML5 Canvas 与 pdf-lib 矢量合成技术，PDF-Converter7 让你在电脑和手机浏览器中实现免费、私密、无水印的在线 PDF 编辑。"
+      ],
+      "sections": [
+        {
+          "heading": "两种方式：叠加编辑与转 Word",
+          "paragraphs": [
+            "可视化画布编辑会在固定 PDF 页面上直接叠加文字、白色遮盖块、透明 PNG 徽标、高亮和图形，同时完整保留原有排版与矢量清晰度，适合快速填写表单和修改错字。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "何时先转 Word",
+              "paragraphs": [
+                "若需重写多段并自动换行，请先用 PDF 转 Word，修改后再转回 PDF。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步使用编辑器",
+          "paragraphs": [
+            "电脑与手机均可轻松修改多页 PDF："
+          ],
+          "bullets": [
+            "第一步：打开工具，拖入 .pdf 文件。",
+            "第二步：用上一页/下一页切换页面。",
+            "第三步：选择文字、白块、高亮、绘图、图形或图片。",
+            "第四步：撤销调整后下载无水印 PDF。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "实用场景与专项工具",
+          "paragraphs": [
+            "没有可点击输入框的扫描合同或租房协议，可直接在横线上输入文字再在线签名；更新价目表或宣传单时，用白块盖住旧电话再填入新数值与高清徽标。"
+          ],
+          "bullets": [
+            "标注可用高亮与绘图工具。",
+            "页码与水印工具用于加注标记。",
+            "可点击表单请用填写 PDF 表单。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "隐私与安全提醒",
+          "paragraphs": [
+            "所有操作全程在本地浏览器内存中通过 pdf-lib 完成，重要合同和表格不会上传到外部服务器，兼容鼠标、触屏和手写笔。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "白块不是永久涂黑",
+              "paragraphs": [
+                "白块覆盖仅在视觉上遮住文字，底层字符依然可以在 PDF 源数据中被搜索和复制。涉及银行卡号或证件号时，务必使用永久涂黑工具彻底删除原文字流。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "下载后修改会永久保留吗？",
+          "answer": "会，文字、图形、高亮与图片直接写入 PDF 页面。"
+        },
+        {
+          "question": "支持手机和平板吗？",
+          "answer": "支持，兼容鼠标、触控板、手指和手写笔操作。"
+        },
+        {
+          "question": "机密数据用白块安全吗？",
+          "answer": "不安全，请用涂黑工具彻底清除原文字流。"
+        }
+      ],
+      "conclusion": [
+        "无需昂贵订阅，立即打开 [在线编辑 PDF](/edit-pdf) 免费无水印修改文档。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "ja",
+      "slug": "pdf-online-henshu-edit-online",
+      "title": "PDF をオンラインで編集する方法：無料完全ガイド",
+      "shortTitle": "PDF オンライン編集ガイド",
+      "category": "編集ガイド",
+      "tags": [
+        "PDF編集オンライン",
+        "テキスト追加",
+        "白塗り修正",
+        "PDF注釈"
+      ],
+      "seoTitle": "PDF をオンラインで無料編集・透かしなし完全ガイド",
+      "seoDescription": "透かしなしで PDF をオンライン無料編集する方法を解説。文字追加、画像やロゴ挿入、ハイライト、白塗り修正、描画、安全な黒塗りまでブラウザで完結します。",
+      "keywords": [
+        "PDF オンライン 編集 無料",
+        "透かしなし PDF エディター",
+        "PDF 文字 画像 追加",
+        "PDF 白塗り 修正 オンライン",
+        "ブラウザ PDF 編集 方法"
+      ],
+      "featuredImageAlt": "ブラウザ上でテキストやハイライト、図形を追加するインタラクティブな PDF 編集キャンバス",
+      "visualGuideAlt": "テキスト・白塗り・ハイライト・描画・図形・元に戻す/やり直しを備えた PDF オンライン編集ワークスペース",
+      "visualGuideCaption": "ブラウザメモリ上で直接キャンバス編集を行い、透かしなしで文字、白塗り、ハイライト、矢印、ロゴを配置できます。",
+      "excerpt": "高額ソフトや透かしに悩まず、ブラウザ上で PDF に文字追加、白塗り修正、ロゴ挿入、ハイライト、自由描画を行う手順と注意点を解説します。",
+      "readTime": "3分",
+      "intro": [
+        "見積書の日付修正や印刷用フォームの住所入力、パンフレットのロゴ差し替えに高価なデスクトップソフトは不要です。",
+        "HTML5 Canvas と pdf-lib のローカル処理により、パソコンやスマホのブラウザで無料・透かしなしの PDF 編集が行えます。"
+      ],
+      "sections": [
+        {
+          "heading": "編集の2方式：重ね置きと Word 変換",
+          "paragraphs": [
+            "ビジュアルキャンバス編集は元のレイアウトや画質を崩さずに、文字・白塗り・透過 PNG ロゴ・ハイライト・図形を直接配置できます。フォーム記入や誤字修正に最適です。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Word 変換を選ぶ場面",
+              "paragraphs": [
+                "長い段落を書き直して改行させたい時は Word に変換して編集し、PDF に戻してください。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF 編集の手順",
+          "paragraphs": [
+            "PC やスマホのブラウザで複数ページを編集できます。"
+          ],
+          "bullets": [
+            "手順1：ツールを開き .pdf を追加します。",
+            "手順2：「前へ」「次へ」でページを選びます。",
+            "手順3：文字・白塗り・ハイライト・描画・図形・画像を選択。",
+            "手順4：元に戻すで調整し透かしなしで保存します。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "実用例と関連ツール",
+          "paragraphs": [
+            "入力欄のないスキャン申請書では各記入線の上に文字を入れて電子署名できます。価格表やチラシも古い番号を白塗りで隠して新しい文字とロゴを重ねるだけです。"
+          ],
+          "bullets": [
+            "注釈や矢印にハイライト・描画ツール。",
+            "ページ番号と透かしスタンプも追加可能。",
+            "AcroForm 入力欄はフォーム入力ツールを使用。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "安全性と技術上の注意",
+          "paragraphs": [
+            "pdf-lib を使ってブラウザ内メモリだけで保存し外部サーバーへ送信しません。マウス、トラックパッド、タッチ画面、スタイラスペンに幅広く対応しています。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "白塗りは墨消しではありません",
+              "paragraphs": [
+                "白い枠は見た目だけ隠すため文字が残ります。機密情報は必ず墨消しツールで完全削除してください。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "編集内容は永久に残りますか？",
+          "answer": "はい。文字、図形、ハイライト、画像が PDF に直接書き込まれます。"
+        },
+        {
+          "question": "スマホやタブレットで使えますか？",
+          "answer": "はい。マウス、指、スタイラスペンに幅広く対応しています。"
+        },
+        {
+          "question": "機密を隠すのに白塗りは安全？",
+          "answer": "いいえ。完全削除には必ず墨消しツールを使用してください。"
+        }
+      ],
+      "conclusion": [
+        "高額ソフトなしで手軽に修正できます。[PDF オンライン編集](/edit-pdf) を無料でお試しください。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "ko",
+      "slug": "pdf-online-pyeonjip-edit-online",
+      "title": "PDF 온라인 편집: 무료로 PDF 문서를 수정하는 완벽 가이드",
+      "shortTitle": "PDF 온라인 편집 가이드",
+      "category": "편집 가이드",
+      "tags": [
+        "PDF 온라인 편집",
+        "텍스트 추가",
+        "화이트아웃",
+        "PDF 주석"
+      ],
+      "seoTitle": "PDF 온라인 편집: 워터마크 없이 무료 문서 수정",
+      "seoDescription": "워터마크 없이 PDF를 무료로 온라인 편집하세요. 텍스트 추가, 이미지 삽입, 하이라이트, 화이트아웃 오타 수정, 그리기를 브라우저에서 바로 처리합니다.",
+      "keywords": [
+        "PDF 온라인 편집 무료",
+        "워터마크 없는 PDF 편집기",
+        "PDF 텍스트 이미지 추가",
+        "PDF 화이트아웃 수정",
+        "브라우저 PDF 문서 수정"
+      ],
+      "featuredImageAlt": "브라우저에서 텍스트, 하이라이트, 도형을 추가하는 대화형 PDF 편집 캔버스",
+      "visualGuideAlt": "텍스트, 화이트아웃, 하이라이트, 그리기, 도형, 실행 취소 버튼을 보여주는 PDF 온라인 편집 화면",
+      "visualGuideCaption": "브라우저 메모리에서 직접 캔버스 편집을 수행해 워터마크 없이 텍스트, 화이트아웃, 하이라이트, 로고를 추가합니다.",
+      "excerpt": "비싼 소프트웨어 없이 PDF에 텍스트를 추가하고 오타를 가리며 로고 삽입, 강조 표시, 그리기를 브라우저에서 완료하세요.",
+      "readTime": "3분",
+      "intro": [
+        "견적서 날짜 수정, 인쇄용 양식 주소 입력, 발표 자료 로고 교체처럼 작은 PDF 수정에도 번거로운 유료 프로그램이나 복잡한 설치가 필요할 때가 많습니다.",
+        "HTML5 Canvas와 브라우저 내 벡터 조합을 사용하면 별도 업로드 없이 PDF-Converter7에서 워터마크 없는 무료 온라인 PDF 편집을 데스크톱과 모바일 어디서나 즉시 진행할 수 있습니다."
+      ],
+      "sections": [
+        {
+          "heading": "두 가지 편집 방식: 직접 오버레이와 Word 변환",
+          "paragraphs": [
+            "캔버스 직접 편집은 기존 그래픽과 레이아웃을 전혀 건드리지 않고 고정된 PDF 페이지 위에 새로운 텍스트, 화이트아웃, 투명 PNG 로고, 도형, 하이라이트를 올리는 방식입니다. 양식 입력과 오타 가리기, 간단한 주석 표시에 가장 빠르고 정확하며 원본 해상도를 그대로 유지합니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "먼저 Word로 변환해야 하는 경우",
+              "paragraphs": [
+                "여러 줄의 문단을 통째로 다시 써서 줄바꿈을 자동으로 흐르게 하려면 PDF to Word로 변환해 Word나 Google Docs에서 수정한 뒤 Word to PDF로 내보내세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 안내: PDF-Converter7 편집기 사용법",
+          "paragraphs": [
+            "데스크톱과 모바일 브라우저에서 다중 페이지 PDF를 손쉽게 수정할 수 있습니다:"
+          ],
+          "bullets": [
+            "1단계: Edit PDF Online을 열고 .pdf 파일을 넣습니다(샘플 보고서 테스트 가능).",
+            "2단계: 이전·다음 버튼으로 편집할 페이지로 이동합니다.",
+            "3단계: 텍스트(크기·굵게·색상), 화이트아웃, 하이라이트, 그리기, 도형, 이미지 모드를 선택합니다.",
+            "4단계: 실행 취소나 페이지 지우기로 다듬은 뒤 워터마크 없는 PDF를 다운로드합니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "실전 활용 사례와 전용 편집 도구",
+          "paragraphs": [
+            "클릭 가능한 입력란이 없는 임대 계약서나 입사 지원서에서는 텍스트 모드로 각 인쇄된 선 위에 글꼴 크기와 색상을 맞춰 입력한 뒤 Sign PDF Online으로 서명하세요. 안내서나 가격표를 고칠 때는 화이트아웃으로 옛 숫자와 전화번호를 깔끔하게 덮고 새 로고와 금액을 배치하면 됩니다."
+          ],
+          "bullets": [
+            "조항 강조와 화살표 표시: Highlight PDF, Annotate PDF, Draw on PDF 활용",
+            "페이지 번호 및 스탬프 추가: Add Page Numbers와 Add Watermarks",
+            "입력 가능한 AcroForm 양식은 Fill PDF Forms로 안전하게 작성"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "보안 주의사항과 로컬 처리 보장",
+          "paragraphs": [
+            "모든 텍스트, 자유형 선, 하이라이트, 이미지 스탬프는 pdf-lib를 통해 기기의 브라우저 메모리 안에서만 기록되므로 민감한 계약서가 외부 서버로 전송되지 않습니다. 서버 대기열이 없어 저장이 빠르며 마우스, 트랙패드, 터치스크린, 스타일러스 펜을 모두 매끄럽게 지원합니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "화이트아웃은 영구 삭제가 아닙니다",
+              "paragraphs": [
+                "흰색 사각형으로 주민등록번호, 주소, 계좌번호를 덮어도 원본 텍스트는 PDF 소스 스트림에 남아 검색·복사될 수 있습니다. 민감한 개인정보는 반드시 페이지를 래스터화해 원본 데이터를 제거하는 Redact PDF로 영구 가림 처리하세요."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "다운로드 후에도 편집 내용이 유지되나요?",
+          "answer": "네. 벡터 텍스트, 도형, 하이라이트, 이미지가 출력 PDF 페이지 내부에 직접 병합되어 저장되므로 모든 표준 PDF 뷰어에서 동일하게 보입니다."
+        },
+        {
+          "question": "태블릿과 스마트폰 터치도 지원하나요?",
+          "answer": "네. Pointer Events를 통해 마우스, 트랙패드, 손가락, 스타일러스 모두 매끄럽게 동작합니다."
+        },
+        {
+          "question": "기밀 정보를 숨길 때 화이트아웃을 써도 되나요?",
+          "answer": "아니요. 화이트아웃은 시각적 가림일 뿐이므로 반드시 원본 텍스트를 영구 삭제하는 Redact PDF를 사용해야 합니다."
+        }
+      ],
+      "conclusion": [
+        "비싼 구독이나 위험한 파일 업로드 없이 브라우저에서 즉시 PDF를 수정할 수 있습니다. 지금 [Edit PDF Online](/edit-pdf)을 열어 워터마크 없이 무료로 편집해 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "hi",
+      "slug": "pdf-online-edit-kaise-karen-muft",
+      "title": "PDF ऑनलाइन एडिट करें: मुफ़्त में PDF बदलने की पूरी गाइड",
+      "shortTitle": "PDF ऑनलाइन एडिट गाइड",
+      "category": "एडिटिंग गाइड",
+      "tags": [
+        "PDF ऑनलाइन एडिट",
+        "टेक्स्ट जोड़ें",
+        "व्हाइटआउट",
+        "एनोटेट"
+      ],
+      "seoTitle": "PDF ऑनलाइन एडिट करें: बिना वॉटरमार्क मुफ़्त गाइड",
+      "seoDescription": "बिना वॉटरमार्क PDF ऑनलाइन एडिट करने का तरीका जानें: टेक्स्ट जोड़ें, इमेज लगाएँ, हाइलाइट करें, व्हाइटआउट से गलती छुपाएँ और ड्रा करें।",
+      "keywords": [
+        "PDF ऑनलाइन एडिट",
+        "फ्री PDF एडिटर",
+        "PDF में टेक्स्ट और इमेज जोड़ें",
+        "PDF व्हाइटआउट ऑनलाइन",
+        "बिना वॉटरमार्क PDF एडिट"
+      ],
+      "featuredImageAlt": "ब्राउज़र PDF एडिटर कैनवास पर टेक्स्ट, हाइलाइट और आकृतियाँ जोड़ने का दृश्य",
+      "visualGuideAlt": "टेक्स्ट, व्हाइटआउट, हाइलाइट, ड्रॉ, शेप्स और अंडू कंट्रोल वाला Edit PDF Online वर्कस्पेस",
+      "visualGuideCaption": "ब्राउज़र RAM में सीधे विज़ुअल एडिटिंग करें—बिना वॉटरमार्क टेक्स्ट, व्हाइटआउट, हाइलाइट और लोगो जोड़ें।",
+      "excerpt": "महँगे सॉफ्टवेयर के बिना PDF में टेक्स्ट, व्हाइटआउट, लोगो, हाइलाइट और ड्राइंग जोड़ने की सरल प्रक्रिया सीखें।",
+      "readTime": "3 मिनट",
+      "intro": [
+        "कभी कोटेशन की तारीख बदलनी हो, फॉर्म पर पता लिखना हो या ब्रोशर में नया लोगो लगाना हो—छोटे बदलाव के लिए भी महँगे PDF सॉफ्टवेयर खरीदना झंझट भरा लगता है।",
+        "PDF-Converter7 में HTML5 Canvas और वेक्टर PDF तकनीक से आप बिना वॉटरमार्क सीधे ब्राउज़र में मुफ़्त ऑनलाइन PDF एडिट कर सकते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "एडिट करने के दो तरीके: ओवरले और Word रिफ्लो",
+          "paragraphs": [
+            "डायरेक्ट कैनवास एडिटिंग मौजूदा ग्राफिक्स और लेआउट को बदले बिना ऊपर नया टेक्स्ट, व्हाइटआउट, पारदर्शी PNG लोगो, हाइलाइट और आकृतियाँ रखती है। यह फ़्लैट फॉर्म भरने, तारीख बदलने और छोटी गलती सुधारने के लिए सबसे तेज़ तरीका है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "कब पहले Word में बदलना बेहतर है",
+              "paragraphs": [
+                "कई पैराग्राफ़ दोबारा लिखकर लाइन रिफ्लो चाहिए तो PDF to Word से फाइल बदलें, Word में एडिट करें और Word to PDF से वापस निर्यात करें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: इंटरैक्टिव PDF एडिटर उपयोग",
+          "paragraphs": [
+            "डेस्कटॉप या मोबाइल ब्राउज़र पर ऐसे संपादन करें:"
+          ],
+          "bullets": [
+            "चरण 1: Edit PDF Online खोलें और .pdf फ़ाइल ड्रॉप करें।",
+            "चरण 2: Prev/Next से सही पेज चुनें।",
+            "चरण 3: टेक्स्ट, व्हाइटआउट, हाइलाइट, ड्रॉ, शेप्स या इमेज मोड चुनें।",
+            "चरण 4: Undo से सुधार करें और बिना वॉटरमार्क PDF डाउनलोड करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "उपयोगी उदाहरण और विशेष टूल",
+          "paragraphs": [
+            "फ्लैट रेंट एग्रीमेंट पर टेक्स्ट लिखकर Sign PDF Online से हस्ताक्षर लगाएँ। ब्रोशर में पुराना नंबर व्हाइटआउट से ढँककर नया टेक्स्ट और लोगो डाल दें।"
+          ],
+          "bullets": [
+            "पेज नंबर के लिए Add Page Numbers और वॉटरमार्क के लिए Add Watermarks।",
+            "क्लिक करने योग्य AcroForm के लिए Fill PDF Forms चुनें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "प्राइवेसी गारंटी और सुरक्षा चेतावनी",
+          "paragraphs": [
+            "सभी बदलाव pdf-lib से लोकल ब्राउज़र मेमोरी में सेव होते हैं। फ़ाइलें किसी सर्वर पर नहीं जातीं, इसलिए ऑफ़लाइन भी काम आसान रहता है और माउस, टच व स्टाइलस सभी सपोर्ट होते हैं।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "व्हाइटआउट स्थायी रिडैक्शन नहीं है",
+              "paragraphs": [
+                "सफ़ेद बॉक्स सिर्फ़ नज़र से छुपाता है; असली टेक्स्ट कॉपी हो सकता है। बैंक या ID नंबर छिपाने हेतु हमेशा Redact PDF इस्तेमाल करें।"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या डाउनलोड के बाद एडिट स्थायी रहते हैं?",
+          "answer": "हाँ। टेक्स्ट, आकृतियाँ, हाइलाइट और इमेज सीधे PDF पेज में सेव हो जाते हैं।"
+        },
+        {
+          "question": "क्या यह मोबाइल टच स्क्रीन पर चलता है?",
+          "answer": "हाँ। Pointer Events से माउस, टच और स्टाइलस सभी आसानी से चलते हैं।"
+        },
+        {
+          "question": "गोपनीय डेटा छिपाने के लिए व्हाइटआउट ठीक है?",
+          "answer": "नहीं। सुरक्षित और स्थायी हटाने के लिए Redact PDF का ही प्रयोग करें।"
+        }
+      ],
+      "conclusion": [
+        "अब PDF एडिट करने के लिए महँगे प्लान की ज़रूरत नहीं। अभी [Edit PDF Online](/edit-pdf) खोलें और बिना वॉटरमार्क सुरक्षित एडिट करें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "tr",
+      "slug": "online-pdf-duzenleme-edit-online",
+      "title": "Online PDF Düzenleme: Belgeleri Ücretsiz Düzenleme Rehberi",
+      "shortTitle": "Online PDF Düzenleme Rehberi",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "Online PDF Düzenleme",
+        "Metin Ekle",
+        "Beyazlatma",
+        "Not Ekle"
+      ],
+      "seoTitle": "Online PDF Düzenleme: Filigransız Ücretsiz Rehber",
+      "seoDescription": "Filigransız ücretsiz online PDF düzenleme: metin ve resim ekleyin, vurgulayın, beyazlatma ile düzeltin, çizin ve güvenle tarayıcıdan indirin.",
+      "keywords": [
+        "online PDF düzenleme",
+        "ücretsiz PDF düzenleyici",
+        "PDF metin resim ekleme",
+        "PDF beyazlatma düzeltme",
+        "filigransız PDF düzenle"
+      ],
+      "featuredImageAlt": "Tarayıcıda metin, vurgu ve şekiller ekleyen etkileşimli PDF düzenleyici",
+      "visualGuideAlt": "Metin, Beyazlatma, Vurgulama, Çizim, Şekiller ve Geri Al araçlarına sahip Edit PDF Online ekranı",
+      "visualGuideCaption": "Tarayıcı belleğinde doğrudan görsel düzenleme yaparak filigransız metin, beyazlatma yaması, vurgu ve logo ekleyin.",
+      "excerpt": "Ücretli abonelik olmadan PDF üzerine metin ekleyin, eski rakamları beyazlatın, logo yerleştirin, vurgulayın ve çizin.",
+      "readTime": "3 dk",
+      "intro": [
+        "Bir teklif tarihini düzeltmek, boş form satırına adres yazmak veya broşüre yeni logo eklemek için yüksek ücretli masaüstü PDF programları ve karmaşık abonelikler gerekmemeli.",
+        "HTML5 Canvas ve yerel vektör motoru sayesinde PDF-Converter7, masaüstü ve mobil tarayıcılarda tamamen ücretsiz, gizli ve filigransız online PDF düzenleme sunar."
+      ],
+      "sections": [
+        {
+          "heading": "İki Düzenleme Yaklaşımı: Katman Ekleme ve Word Akışı",
+          "paragraphs": [
+            "Doğrudan tuval düzenlemesi mevcut grafikleri ve tasarımı bozmadan sabit PDF sayfasının üstüne yeni metin, beyazlatma yaması, şeffaf PNG logo, vurgu ve çizim ekler. Form doldurma, tarih güncelleme ve hızlı düzeltmeler için en pratik ve güvenilir yöntemdir."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Ne Zaman Önce Word'e Dönüştürmelisiniz?",
+              "paragraphs": [
+                "Çok satırlı paragrafları yeniden yazıp satır kaydırma istiyorsanız önce PDF to Word ile dönüştürün, Word'de düzenleyip Word to PDF ile geri kaydedin."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım Etkileşimli PDF Düzenleyici Kullanımı",
+          "paragraphs": [
+            "Masaüstü veya mobil tarayıcıda çok sayfalı belgeleri kolayca güncelleyin:"
+          ],
+          "bullets": [
+            "Adım 1: Edit PDF Online aracını açın ve .pdf dosyanızı bırakın.",
+            "Adım 2: Önceki/Sonraki tuşlarıyla düzenlenecek sayfayı seçin.",
+            "Adım 3: Metin (boyut, kalınlık, renk), Beyazlatma, Vurgulama, Çizim, Şekil veya Resim seçin.",
+            "Adım 4: Geri Al veya Temizle ile düzeltin ve filigransız PDF'i indirin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Pratik Örnekler ve Yardımcı Araçlar",
+          "paragraphs": [
+            "Tıklanabilir alanı olmayan kira sözleşmelerinde veya işe alım formlarında metin aracıyla çizgilerin üstüne düzgünce yazıp Sign PDF Online ile imzalayın. Broşür ya da fiyat listesinde eski telefon numarasını beyazlatma ile kapatıp güncel bilgi ve yeni logo ekleyebilirsiniz."
+          ],
+          "bullets": [
+            "Vurgu ve ok çizimleri için Highlight PDF, Annotate PDF ve Draw on PDF.",
+            "Numaralandırma için Add Page Numbers, damga için Add Watermarks.",
+            "Etkileşimli AcroForm kutuları için Fill PDF Forms kullanın."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Gizlilik Garantisi ve Güvenlik Uyarısı",
+          "paragraphs": [
+            "Tüm düzenlemeler pdf-lib aracılığıyla doğrudan yerel tarayıcı belleğinde işlenir; sözleşmeleriniz veya kişisel belgeleriniz asla yabancı sunuculara gönderilmez. Sunucu kuyruğu olmadığı için kaydetme anlıktır; fare, dokunmatik ekran ve dijital kalem sorunsuz desteklenir."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Beyazlatma Kalıcı Sansür Değildir",
+              "paragraphs": [
+                "Beyaz dikdörtgen yazıyı yalnızca görsel olarak örter; alttaki metin PDF kaynağında hâlâ aranabilir ve kopyalanabilir. Banka hesabı veya kimlik bilgilerini kalıcı biçimde silmek için daima sayfaları düzleştiren Redact PDF aracını kullanın."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "İndirdiğim PDF'teki düzenlemeler kalıcı mı?",
+          "answer": "Evet. Vektör metin, çizim, şekil, vurgu ve görseller doğrudan çıktı PDF sayfalarına kalıcı olarak yazılır ve her görüntüleyicide aynı görünür."
+        },
+        {
+          "question": "Telefon ve tablette dokunmatik çalışır mı?",
+          "answer": "Evet. Pointer Events desteği fare, dokunmatik ekran ve dijital kalemle uyumludur."
+        },
+        {
+          "question": "Gizli bilgileri kapatmak için beyazlatma güvenli mi?",
+          "answer": "Hayır. Beyazlatma yalnızca görsel örtme yapar; kalıcı ve kurtarılamaz kaldırma için Redact PDF aracını kullanmanız gerekir."
+        }
+      ],
+      "conclusion": [
+        "Abonelik veya riskli dosya yüklemesi olmadan belgelerinizi saniyeler içinde düzenleyin. Hemen [Edit PDF Online](/edit-pdf) aracını açın ve filigransız düzenlemeye başlayın."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "pl",
+      "slug": "edytor-pdf-online-edit-online",
+      "title": "Edycja PDF online: kompletny poradnik darmowej edycji PDF",
+      "shortTitle": "Poradnik edycji PDF online",
+      "category": "Poradniki edycji",
+      "tags": [
+        "Edycja PDF online",
+        "Dodaj tekst",
+        "Korektor",
+        "Adnotacje"
+      ],
+      "seoTitle": "Edycja PDF online za darmo bez znaków wodnych",
+      "seoDescription": "Dowiedz się, jak edytować PDF online bez znaków wodnych: dodawaj tekst i obrazy, zakreślaj fragmenty, zakrywaj błędy korektorem i rysuj w przeglądarce.",
+      "keywords": [
+        "edycja PDF online",
+        "edytor PDF za darmo",
+        "dodaj tekst i obraz do PDF",
+        "korektor PDF online",
+        "modyfikacja PDF bez znaku wodnego"
+      ],
+      "featuredImageAlt": "Interaktywny edytor PDF w przeglądarce z tekstem, zakreśleniami i kształtami",
+      "visualGuideAlt": "Panel Edit PDF Online pokazujący Tekst, Korektor, Zakreślacz, Rysowanie, Kształty i Cofnij",
+      "visualGuideCaption": "Bezpośrednia edycja na płótnie w pamięci przeglądarki pozwala dodawać tekst, biały korektor, zakreślenia i logo bez znaków wodnych.",
+      "excerpt": "Dodawaj tekst, zakrywaj błędy korektorem, wstawiaj logo, zakreślaj fragmenty i rysuj na stronach PDF bez płatnych subskrypcji.",
+      "readTime": "3 min",
+      "intro": [
+        "Poprawka jednej daty w ofercie, dopisanie adresu na formularzu lub wymiana logo w broszurze przed prezentacją nie powinny wymagać drogiej licencji na komputer.",
+        "Dzięki HTML5 Canvas i pdf-lib serwis PDF-Converter7 pozwala edytować pliki PDF online bezpłatnie, prywatnie i bez znaków wodnych na dowolnym urządzeniu."
+      ],
+      "sections": [
+        {
+          "heading": "Dwie metody edycji: nakładanie i konwersja do Worda",
+          "paragraphs": [
+            "Edycja bezpośrednia umieszcza nowe elementy na stałej stronie PDF bez naruszania istniejącej grafiki ani układu. Idealnie sprawdza się przy wypełnianiu płaskich druków, zasłanianiu literówek, wklejaniu przezroczystego logo PNG oraz zakreślaniu ważnych treści."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kiedy lepiej użyć konwersji do Worda",
+              "paragraphs": [
+                "Gdy musisz przepisać kilka akapitów z automatycznym zawijaniem wierszy, użyj PDF to Word, popraw tekst w Wordzie i wróć przez Word to PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: interaktywny edytor PDF-Converter7",
+          "paragraphs": [
+            "Zmieniaj wielostronicowe dokumenty w przeglądarce na komputerze lub telefonie:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz Edit PDF Online i upuść plik .pdf.",
+            "Krok 2: Przełączaj strony przyciskami Poprzednia i Następna.",
+            "Krok 3: Wybierz Tekst, Korektor, Zakreślacz, Rysowanie, Kształty lub Obraz (PNG/JPG).",
+            "Krok 4: Cofaj błędy przyciskiem Cofnij i pobierz PDF bez znaków wodnych."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Przykłady użycia i wyspecjalizowane narzędzia",
+          "paragraphs": [
+            "Na płaskiej umowie najmu wpisz dane trybem Tekst prosto nad wydrukowanymi liniami i podpisz przez Sign PDF Online. W cenniku lub ulotce zakryj starą kwotę korektorem i wstaw aktualną wartość razem z nowym przezroczystym logo."
+          ],
+          "bullets": [
+            "Podkreślenia i rysunki: Highlight PDF, Annotate PDF oraz Draw on PDF.",
+            "Numeracja i znaki wodne: Add Page Numbers i Add Watermarks.",
+            "Interaktywne pola AcroForm wypełnisz bezpiecznie w Fill PDF Forms."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Prywatność lokalna i ważne ostrzeżenie",
+          "paragraphs": [
+            "Każdy wpis, linia, zakreślenie i obraz zapisują się lokalnie w pamięci przeglądarki przez pdf-lib — umowy nie trafiają na żaden zewnętrzny serwer. Dzięki brakowi kolejek zapis jest natychmiastowy, a edytor wspiera mysz, dotyk i rysik."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Korektor nie zastępuje trwałej redakcji",
+              "paragraphs": [
+                "Biały prostokąt zasłania tekst wyłącznie wizualnie; oryginalne znaki wciąż da się wyszukać lub skopiować z kodu PDF. Poufne numery bankowe i osobowe trwale usuwa wyłącznie rasteryzujące narzędzie Redact PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy zmiany zapisują się na stałe w pobranym pliku?",
+          "answer": "Tak. Tekst wektorowy, kształty, zakreślenia i obrazy są trwale osadzane w stronach PDF i widoczne w każdym czytniku."
+        },
+        {
+          "question": "Czy edytor działa na tabletach i smartfonach?",
+          "answer": "Tak. Obsługa Pointer Events zapewnia płynną pracę myszą, palcem i rysikiem."
+        },
+        {
+          "question": "Czy korektor nadaje się do ukrywania tajnych danych?",
+          "answer": "Nie. Aby trwale usunąć wrażliwy tekst z pliku, użyj narzędzia Redact PDF."
+        }
+      ],
+      "conclusion": [
+        "Edycja PDF nie wymaga już drogich programów ani wysyłania umów w chmurę. Otwórz [Edit PDF Online](/edit-pdf) i popraw swój dokument bezpłatnie bez znaków wodnych."
+      ]
+    },
+    "id": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "id",
+      "slug": "edit-pdf-online-panduan-lengkap",
+      "title": "Edit PDF Online: Panduan Lengkap Mengedit PDF Gratis",
+      "shortTitle": "Panduan Edit PDF Online",
+      "category": "Panduan Edit",
+      "tags": [
+        "Edit PDF Online",
+        "Tambah Teks",
+        "Whiteout",
+        "Anotasi PDF"
+      ],
+      "seoTitle": "Edit PDF Online Gratis Tanpa Watermark | Panduan",
+      "seoDescription": "Pelajari cara edit PDF online gratis tanpa watermark: tambah teks, sisipkan gambar, sorot kalimat, tutup salah ketik dengan whiteout, dan gambar bebas.",
+      "keywords": [
+        "edit PDF online",
+        "editor PDF online gratis",
+        "tambah teks dan gambar PDF",
+        "whiteout PDF online",
+        "edit PDF tanpa watermark"
+      ],
+      "featuredImageAlt": "Kanvas editor PDF interaktif di peramban yang menambahkan teks, sorotan, dan bentuk",
+      "visualGuideAlt": "Ruang kerja Edit PDF Online dengan kontrol Teks, Whiteout, Sorot, Gambar, Bentuk, dan Urungkan",
+      "visualGuideCaption": "Pengeditan kanvas langsung di RAM peramban untuk menambah teks, whiteout, sorotan, panah, dan logo tanpa watermark.",
+      "excerpt": "Tambahkan teks, tutup angka lama dengan whiteout, tempel logo, sorot klausul, dan gambar langsung di halaman PDF tanpa biaya.",
+      "readTime": "3 menit",
+      "intro": [
+        "Memperbaiki tanggal penawaran, mengisi alamat pada formulir cetak, atau mengganti logo brosur sebelum rapat seharusnya tidak memerlukan lisensi software desktop mahal.",
+        "Dengan HTML5 Canvas dan pdf-lib, PDF-Converter7 menghadirkan edit PDF online gratis, pribadi, dan tanpa watermark langsung dari peramban komputer maupun ponsel."
+      ],
+      "sections": [
+        {
+          "heading": "Dua Pendekatan: Overlay Langsung vs Konversi Word",
+          "paragraphs": [
+            "Edit visual kanvas menempatkan elemen baru di atas halaman PDF tetap tanpa mengubah grafik atau tata letak aslinya. Cara ini paling cepat dan praktis untuk mengisi formulir datar, menutup salah ketik, menempel logo PNG transparan, serta menyorot klausul penting."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kapan Harus Mengubah ke Word Terlebih Dahulu",
+              "paragraphs": [
+                "Bila ingin menulis ulang banyak paragraf agar baris mengalir otomatis, gunakan PDF to Word, edit di Word, lalu ekspor kembali memakai Word to PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Editor Interaktif PDF-Converter7",
+          "paragraphs": [
+            "Ubah dokumen multi-halaman dengan mudah lewat komputer atau ponsel:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka Edit PDF Online dan seret file .pdf Anda.",
+            "Langkah 2: Pakai tombol Sebelumnya dan Berikutnya untuk memilih halaman.",
+            "Langkah 3: Pilih mode Teks, Whiteout, Sorot, Gambar Bebas, Bentuk, atau Sisipkan Gambar.",
+            "Langkah 4: Gunakan Urungkan atau Bersihkan Halaman, lalu unduh PDF tanpa watermark."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktis dan Alat Pendukung",
+          "paragraphs": [
+            "Pada kontrak sewa datar, ketik data di garis formulir lalu bubuhkan tanda tangan lewat Sign PDF Online. Untuk daftar harga, tutup nomor lama memakai whiteout lalu ketik angka baru dan tempel logo."
+          ],
+          "bullets": [
+            "Sorotan dan catatan cepat: Highlight PDF, Annotate PDF, dan Draw on PDF.",
+            "Penomoran halaman dan cap: Add Page Numbers serta Add Watermarks.",
+            "Formulir AcroForm interaktif paling rapi diisi lewat Fill PDF Forms."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Lokal dan Peringatan Keamanan",
+          "paragraphs": [
+            "Semua teks, coretan, sorotan, dan gambar diproses secara lokal di memori peramban memakai pdf-lib sehingga kontrak rahasia tidak pernah dikirim ke server. Tanpa antrean server, penyimpanan berlangsung instan dan mendukung mouse, sentuhan, serta stylus."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Whiteout Bukan Redaksi Permanen",
+              "paragraphs": [
+                "Kotak putih hanya menutupi teks secara visual; teks asli tetap dapat dicari atau disalin dari dalam file PDF. Untuk data sensitif seperti nomor rekening atau identitas, wajib gunakan Redact PDF yang menghapus teks permanen."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah perubahan tersimpan permanen saat diunduh?",
+          "answer": "Ya. Teks vektor, coretan, bentuk, sorotan, dan gambar ditulis langsung ke halaman PDF."
+        },
+        {
+          "question": "Apakah mendukung layar sentuh ponsel dan tablet?",
+          "answer": "Ya. Pointer Events membuat mouse, jari, dan stylus bekerja mulus."
+        },
+        {
+          "question": "Amankah whiteout untuk menyembunyikan data rahasia?",
+          "answer": "Tidak. Gunakan Redact PDF agar teks asli terhapus permanen dan tidak bisa disalin."
+        }
+      ],
+      "conclusion": [
+        "Mengedit PDF kini tidak membutuhkan langganan mahal atau unggahan berisiko. Buka [Edit PDF Online](/edit-pdf) sekarang untuk memperbaiki dokumen gratis tanpa watermark."
+      ]
+    },
+    "th": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "th",
+      "slug": "kaekhai-pdf-online-edit-online",
+      "title": "แก้ไข PDF ออนไลน์: คู่มือแก้ไขเอกสาร PDF ฟรีแบบครบถ้วน",
+      "shortTitle": "คู่มือแก้ไข PDF ออนไลน์",
+      "category": "คู่มือการแก้ไข",
+      "tags": [
+        "แก้ไข PDF ออนไลน์",
+        "เพิ่มข้อความ",
+        "ปิดทับสีขาว",
+        "คำอธิบายประกอบ"
+      ],
+      "seoTitle": "แก้ไข PDF ออนไลน์ฟรีไม่มีลายน้ำ | คู่มือครบถ้วน",
+      "seoDescription": "วิธีแก้ไข PDF ออนไลน์ฟรีไม่มีลายน้ำ เพิ่มข้อความ ใส่รูปภาพ ไฮไลต์ ปิดทับคำผิดด้วยสีขาว และวาดเส้นบนเบราว์เซอร์ได้ทันทีอย่างปลอดภัย",
+      "keywords": [
+        "แก้ไข PDF ออนไลน์",
+        "โปรแกรมแก้ PDF ฟรี",
+        "เพิ่มข้อความและรูปใน PDF",
+        "ปิดทับข้อความ PDF ออนไลน์"
+      ],
+      "featuredImageAlt": "หน้าจอแก้ไข PDF บนเบราว์เซอร์ที่เพิ่มข้อความ ไฮไลต์ และรูปทรง",
+      "visualGuideAlt": "เครื่องมือ Edit PDF Online พร้อมปุ่มข้อความ ปิดทับสีขาว ไฮไลต์ วาด รูปทรง และเลิกทำ",
+      "visualGuideCaption": "แก้ไขบนแคนวาสในหน่วยความจำเบราว์เซอร์ เพิ่มข้อความ ปิดทับสีขาว ไฮไลต์ และโลโก้ได้ฟรีไร้ลายน้ำ",
+      "excerpt": "เพิ่มข้อความ ปิดทับตัวเลขเก่า ใส่โลโก้ ไฮไลต์ และวาดเส้นบนหน้า PDF ได้ฟรีโดยไม่ต้องจ่ายค่าซอฟต์แวร์",
+      "readTime": "3 นาที",
+      "intro": [
+        "การแก้วันที่บนใบเสนอราคาหรือกรอกแบบฟอร์ม PDF ไม่ควรต้องซื้อโปรแกรมราคาแพง หรือถูกบังคับจ่ายเงินตอนดาวน์โหลด",
+        "PDF-Converter7 ใช้ HTML5 Canvas และ pdf-lib ให้คุณแก้ไข PDF ออนไลน์ฟรี ปลอดภัย และไม่มีลายน้ำในเบราว์เซอร์"
+      ],
+      "sections": [
+        {
+          "heading": "สองวิธีแก้ไข PDF: วางทับโดยตรงกับแปลงเป็น Word",
+          "paragraphs": [
+            "การแก้บนแคนวาสจะวางข้อความ ปิดทับสีขาว โลโก้ PNG ไฮไลต์ และรูปทรงทับบนหน้าเดิม เหมาะกับการกรอกแบบฟอร์มและแก้คำผิดอย่างรวดเร็ว"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "เมื่อไรควรแปลงเป็น Word ก่อน",
+              "paragraphs": [
+                "หากต้องเขียนย่อหน้ายาวใหม่ให้ตัดบรรทัดอัตโนมัติ ให้ใช้ PDF to Word แก้ใน Word แล้วแปลงกลับด้วย Word to PDF"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนแก้ไข PDF บน PDF-Converter7",
+          "paragraphs": [
+            "แก้ไขได้ทั้งคอมพิวเตอร์และมือถือ:"
+          ],
+          "bullets": [
+            "ขั้น 1: เปิด Edit PDF Online แล้ววางไฟล์ .pdf",
+            "ขั้น 2: กดปุ่มก่อนหน้า/ถัดไปเพื่อเลือกหน้า",
+            "ขั้น 3: เลือกข้อความ ปิดทับสีขาว ไฮไลต์ วาด รูปทรง หรือรูปภาพ",
+            "ขั้น 4: กดเลิกทำหากผิด แล้วดาวน์โหลด PDF ไม่มีลายน้ำ"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ตัวอย่างการใช้งานและเครื่องมือเสริม",
+          "paragraphs": [
+            "กรอกสัญญาเช่าที่ไม่มีช่องพิมพ์แล้วเซ็นต่อด้วย Sign PDF Online หรือปิดทับเบอร์โทรเก่าบนโบรชัวร์แล้วใส่โลโก้ใหม่"
+          ],
+          "bullets": [
+            "ใช้ Add Page Numbers และ Add Watermarks เพิ่มเลขหน้าหรือลายน้ำ",
+            "แบบฟอร์ม AcroForm ให้เปิดด้วย Fill PDF Forms"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ความเป็นส่วนตัวและคำเตือนด้านความปลอดภัย",
+          "paragraphs": [
+            "ทุกการแก้ไขทำงานใน RAM ของเบราว์เซอร์ ไฟล์ไม่อัปโหลดขึ้นเซิร์ฟเวอร์ รองรับเมาส์ การสัมผัส และปากกาสไตลัส"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ปิดทับสีขาวไม่ใช่การลบถาวร",
+              "paragraphs": [
+                "กล่องสีขาวปิดแค่สายตา ข้อความเดิมยังคัดลอกได้ ข้อมูลลับเช่นเลขบัญชีต้องใช้ Redact PDF เพื่อลบถาวร"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ดาวน์โหลดแล้วการแก้ไขจะถาวรไหม",
+          "answer": "ถาวร ข้อความ รูปทรง ไฮไลต์ และรูปภาพจะถูกฝังลงหน้า PDF โดยตรง"
+        },
+        {
+          "question": "ใช้งานบนมือถือและแท็บเล็ตได้ไหม",
+          "answer": "ได้ รองรับ Pointer Events ทั้งเมาส์ นิ้วสัมผัส และปากกา"
+        },
+        {
+          "question": "ใช้สีขาวปิดข้อมูลลับปลอดภัยหรือไม่",
+          "answer": "ไม่ปลอดภัย ควรใช้ Redact PDF เพื่อลบข้อความเดิมอย่างถาวร"
+        }
+      ],
+      "conclusion": [
+        "ไม่ต้องสมัครสมาชิกแพงหรือเสี่ยงอัปโหลดไฟล์อีกต่อไป เปิด [Edit PDF Online](/edit-pdf) แล้วเริ่มแก้ไขฟรีได้ทันที"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "vi",
+      "slug": "chinh-sua-pdf-online-edit-online",
+      "title": "Chỉnh sửa PDF trực tuyến: Hướng dẫn sửa PDF miễn phí",
+      "shortTitle": "Hướng dẫn sửa PDF trực tuyến",
+      "category": "Hướng dẫn chỉnh sửa",
+      "tags": [
+        "Sửa PDF online",
+        "Thêm chữ",
+        "Tẩy trắng",
+        "Chú thích PDF"
+      ],
+      "seoTitle": "Chỉnh sửa PDF online miễn phí không hình mờ | Hướng dẫn",
+      "seoDescription": "Hướng dẫn chỉnh sửa PDF trực tuyến miễn phí không hình mờ: thêm văn bản, chèn ảnh, tô sáng, tẩy trắng lỗi, vẽ tự do và lưu an toàn trên trình duyệt.",
+      "keywords": [
+        "chỉnh sửa PDF online",
+        "trình sửa PDF miễn phí",
+        "thêm chữ và ảnh vào PDF",
+        "tẩy trắng PDF online"
+      ],
+      "featuredImageAlt": "Giao diện chỉnh sửa PDF tương tác thêm chữ, tô sáng và hình khối ngay trên trình duyệt",
+      "visualGuideAlt": "Không gian làm việc Edit PDF Online với các nút Văn bản, Tẩy trắng, Tô sáng, Vẽ, Hình khối và Hoàn tác",
+      "visualGuideCaption": "Chỉnh sửa trực tiếp trong RAM trình duyệt để thêm chữ, che lỗi trắng, tô sáng và logo không hình mờ.",
+      "excerpt": "Thêm văn bản, che số cũ bằng tẩy trắng, chèn logo, tô sáng và vẽ lên PDF miễn phí ngay trên trình duyệt.",
+      "readTime": "3 phút",
+      "intro": [
+        "Sửa ngày báo giá, điền địa chỉ lên biểu mẫu hay thay logo không đáng phải mua phần mềm đắt tiền.",
+        "Nhờ HTML5 Canvas và pdf-lib, PDF-Converter7 giúp bạn chỉnh sửa PDF online miễn phí, riêng tư và không hình mờ."
+      ],
+      "sections": [
+        {
+          "heading": "Hai cách sửa PDF: phủ lớp trực tiếp và chuyển sang Word",
+          "paragraphs": [
+            "Sửa trực tiếp đặt chữ, mảng tẩy trắng, logo PNG, tô sáng và hình khối lên trang cố định mà không làm hỏng đồ họa gốc."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Khi nào nên chuyển sang Word trước",
+              "paragraphs": [
+                "Nếu cần viết lại nhiều đoạn dài tự xuống dòng, hãy dùng PDF to Word rồi xuất lại qua Word to PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước dùng trình sửa PDF-Converter7",
+          "paragraphs": [
+            "Thao tác dễ dàng trên máy tính và điện thoại:"
+          ],
+          "bullets": [
+            "Bước 1: Mở Edit PDF Online và thả tệp .pdf.",
+            "Bước 2: Dùng nút Trước/Sau để chọn trang cần sửa.",
+            "Bước 3: Chọn Văn bản, Tẩy trắng, Tô sáng, Vẽ, Hình khối hoặc Ảnh.",
+            "Bước 4: Dùng Hoàn tác nếu cần rồi tải PDF không hình mờ."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ví dụ thực tế và công cụ bổ trợ",
+          "paragraphs": [
+            "Điền hợp đồng thuê nhà dạng phẳng rồi ký bằng Sign PDF Online. Trên tờ rơi cũ, dùng tẩy trắng che số điện thoại rồi chèn logo mới."
+          ],
+          "bullets": [
+            "Đánh số và đóng dấu bằng Add Page Numbers, Add Watermarks.",
+            "Biểu mẫu AcroForm có sẵn ô nhập nên mở bằng Fill PDF Forms."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Bảo mật cục bộ và cảnh báo quan trọng",
+          "paragraphs": [
+            "Mọi thao tác xử lý trong RAM trình duyệt bằng pdf-lib, tài liệu không gửi đi đâu. Hỗ trợ chuột, cảm ứng và bút."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Tẩy trắng không phải xóa mật vĩnh viễn",
+              "paragraphs": [
+                "Ô trắng chỉ che bằng mắt; chữ gốc vẫn sao chép được. Số tài khoản hay CCCD phải dùng Redact PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Thay đổi có lưu vĩnh viễn khi tải xuống không?",
+          "answer": "Có. Chữ vector, hình khối, tô sáng và ảnh được ghi trực tiếp vào trang PDF."
+        },
+        {
+          "question": "Có dùng được trên điện thoại và máy tính bảng không?",
+          "answer": "Có. Pointer Events hỗ trợ mượt chuột, ngón tay và bút cảm ứng."
+        },
+        {
+          "question": "Dùng tẩy trắng che dữ liệu mật có an toàn không?",
+          "answer": "Không. Hãy dùng Redact PDF để xóa vĩnh viễn văn bản nhạy cảm."
+        }
+      ],
+      "conclusion": [
+        "Sửa PDF giờ không cần trả phí hay tải tệp lên máy chủ lạ. Mở ngay [Edit PDF Online](/edit-pdf) để chỉnh sửa miễn phí không hình mờ."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "sv",
+      "slug": "redigera-pdf-online-edit-online",
+      "title": "Redigera PDF online: komplett guide för gratis PDF-redigering",
+      "shortTitle": "Guide för att redigera PDF online",
+      "category": "Redigeringsguider",
+      "tags": [
+        "Redigera PDF online",
+        "Lägg till text",
+        "Vit täckning",
+        "Annotera"
+      ],
+      "seoTitle": "Redigera PDF online gratis utan vattenstämpel",
+      "seoDescription": "Lär dig redigera PDF online gratis utan vattenstämpel: lägg till text och bilder, markera, täck stavfel med vitt, rita och spara säkert i webbläsaren.",
+      "keywords": [
+        "redigera PDF online",
+        "gratis PDF-redigerare",
+        "lägg till text i PDF",
+        "täck över text i PDF",
+        "redigera PDF utan vattenstämpel"
+      ],
+      "featuredImageAlt": "Interaktiv PDF-redigerare i webbläsaren som lägger till text, markeringar och former",
+      "visualGuideAlt": "Arbetsyta i Edit PDF Online med Text, Whiteout, Markera, Rita, Former och Ångra",
+      "visualGuideCaption": "Redigera direkt i webbläsarens RAM-minne för att placera text, vit täckning, markeringar och logotyper utan vattenstämplar.",
+      "excerpt": "Lägg till text, dölj gamla siffror med vitt, klistra in logotyper, markera klausuler och rita direkt på PDF-sidor helt gratis.",
+      "readTime": "3 min",
+      "intro": [
+        "Att rätta ett datum i en offert, fylla i en blankett eller byta logotyp i en broschyr före presentationen ska inte kräva dyra datorprogram.",
+        "Med HTML5 Canvas och pdf-lib låter PDF-Converter7 dig redigera PDF online gratis, lokalt och utan vattenstämplar direkt i datorns eller mobilens webbläsare."
+      ],
+      "sections": [
+        {
+          "heading": "Två arbetssätt: direkt lager eller Word-konvertering",
+          "paragraphs": [
+            "Direkt canvasredigering placerar nya element ovanpå fasta PDF-sidor utan att störa befintlig grafik eller layout. Det passar bäst för att fylla i statiska formulär, täcka stavfel, lägga in transparenta PNG-loggor och markera viktiga rader."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "När du bör konvertera till Word först",
+              "paragraphs": [
+                "Om du måste skriva om flera hela stycken med automatiskt radbyte använder du PDF to Word, redigerar texten och exporterar tillbaka med Word to PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg i PDF-Converter7:s redigerare",
+          "paragraphs": [
+            "Ändra flersidiga dokument enkelt i dator eller mobil:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna Edit PDF Online och släpp din .pdf-fil.",
+            "Steg 2: Bläddra med Föregående och Nästa till rätt sida.",
+            "Steg 3: Välj Text, Whiteout, Markera, Rita, Former eller Bild (PNG/JPG).",
+            "Steg 4: Använd Ångra eller Rensa sida och ladda ned PDF utan vattenstämpel."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktiska exempel och kompletterande verktyg",
+          "paragraphs": [
+            "På ett statiskt hyresavtal skriver du uppgifter direkt på de tryckta raderna och signerar sedan med Sign PDF Online. I prisblad och broschyrer täcker du gamla nummer med vitt och lägger in ny text och en uppdaterad logotyp."
+          ],
+          "bullets": [
+            "Markering och ritning: Highlight PDF, Annotate PDF och Draw on PDF.",
+            "Sidnummer och stämplar: Add Page Numbers samt Add Watermarks.",
+            "Klickbara AcroForm-fält fylls smidigast i Fill PDF Forms."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokal integritet och viktig säkerhetsvarning",
+          "paragraphs": [
+            "Allt behandlas lokalt i webbläsarens RAM-minne via pdf-lib, så inga avtal eller privata blanketter lämnar din enhet. Utan serverköer sparas filen omedelbart, och verktyget stödjer både mus, styrplatta, pekskärm och styluspenna."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Whiteout är inte permanent maskning",
+              "paragraphs": [
+                "En vit ruta döljer bara texten visuellt; underliggande tecken går fortfarande att söka och kopiera ur PDF-koden. Använd alltid Redact PDF för personnummer, adresser eller kontouppgifter som måste raderas oåterkalleligt."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Sparas ändringarna permanent när jag laddar ned?",
+          "answer": "Ja. Vektortext, linjer, former, markeringar och bilder skrivs direkt in i PDF-sidorna och visas identiskt i alla vanliga PDF-läsare."
+        },
+        {
+          "question": "Fungerar redigeraren på surfplatta och mobil?",
+          "answer": "Ja. Pointer Events stödjer mus, pekplatta, fingrar och styluspenna smidigt."
+        },
+        {
+          "question": "Är whiteout säkert för hemlig information?",
+          "answer": "Nej. För att ta bort känslig text oåterkalleligt måste du använda Redact PDF."
+        }
+      ],
+      "conclusion": [
+        "Du behöver varken dyra abonnemang eller osäkra uppladdningar för att redigera PDF. Öppna [Edit PDF Online](/edit-pdf) nu och ändra dokumentet gratis utan vattenstämpel."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "ca",
+      "slug": "editar-pdf-online-edit-online",
+      "title": "Editar PDF en línia: guia completa per modificar PDF gratis",
+      "shortTitle": "Guia per editar PDF en línia",
+      "category": "Guies d'edició",
+      "tags": [
+        "Editar PDF online",
+        "Afegir text",
+        "Corrector blanc",
+        "Anotacions"
+      ],
+      "seoTitle": "Editar PDF en línia gratis sense marques d'aigua",
+      "seoDescription": "Aprèn a editar PDF en línia gratis sense marques d'aigua: afegeix text i imatges, ressalta, tapa errors amb corrector blanc i dibuixa al navegador.",
+      "keywords": [
+        "editar PDF online",
+        "editor PDF gratis",
+        "afegir text i imatges a PDF",
+        "corrector blanc PDF online",
+        "modificar PDF sense marca d'aigua"
+      ],
+      "featuredImageAlt": "Llenç interactiu d'editor PDF al navegador afegint text, ressaltats i formes",
+      "visualGuideAlt": "Espai de treball Edit PDF Online amb Text, Corrector blanc, Ressaltar, Dibuixar, Formes i Desfer",
+      "visualGuideCaption": "Edició visual directa a la memòria RAM del navegador per afegir text, corrector blanc, ressaltats i logotips sense marques d'aigua.",
+      "excerpt": "Afegeix text, tapa dades antigues amb corrector blanc, insereix logotips, ressalta clàusules i dibuixa sobre PDF sense pagar.",
+      "readTime": "3 min",
+      "intro": [
+        "Corregir la data d'un pressupost, omplir un formulari o canviar un logotip no hauria d'exigir programari de pagament.",
+        "Amb HTML5 Canvas i pdf-lib, PDF-Converter7 permet editar PDF en línia de manera gratuïta, privada i sense marques d'aigua."
+      ],
+      "sections": [
+        {
+          "heading": "Dos enfocaments: superposició directa o conversió a Word",
+          "paragraphs": [
+            "L'edició directa col·loca elements nous sobre la pàgina fixa sense alterar el gràfic existent ni el disseny original. És ideal per omplir formularis plans, tapar errates, inserir logotips PNG transparents i ressaltar frases clau."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Quan convé convertir abans a Word",
+              "paragraphs": [
+                "Si cal reescriure diversos paràgrafs amb salt de línia automàtic, utilitza PDF to Word, edita'l a Word i torna'l a exportar amb Word to PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: editor interactiu de PDF-Converter7",
+          "paragraphs": [
+            "Modifica documents de diverses pàgines des de l'ordinador o el mòbil:"
+          ],
+          "bullets": [
+            "Pas 1: Obre Edit PDF Online i deixa anar el fitxer .pdf.",
+            "Pas 2: Mou-te amb Anterior i Següent fins a la pàgina desitjada.",
+            "Pas 3: Tria Text, Corrector blanc, Ressaltar, Dibuixar, Formes o Imatge (PNG/JPG).",
+            "Pas 4: Usa Desfer o Netejar pàgina i descarrega el PDF sense marques d'aigua."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pràctics i eines especialitzades",
+          "paragraphs": [
+            "En un contracte de lloguer pla, escriu sobre les línies i signa amb Sign PDF Online. En un fullet, tapa el telèfon antic amb corrector blanc i col·loca el nou text i logotip."
+          ],
+          "bullets": [
+            "Ressaltat i dibuix: Highlight PDF, Annotate PDF i Draw on PDF.",
+            "Numeració i segells: Add Page Numbers i Add Watermarks.",
+            "Els formularis AcroForm interactius s'omplen millor amb Fill PDF Forms."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privadesa local i avís de seguretat",
+          "paragraphs": [
+            "Tots els canvis es guarden localment a la memòria del navegador amb pdf-lib sense enviar contractes a cap servidor extern. El guardat és instantani i funciona amb ratolí, pantalla tàctil i llapis digital."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "El corrector blanc no és una ocultació permanent",
+              "paragraphs": [
+                "Un rectangle blanc només tapa visualment; el text original continua sent cercable i copiable. Per a dades confidencials utilitza sempre Redact PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Els canvis són permanents quan descarrego el PDF?",
+          "answer": "Sí. El text vectorial, les formes, els ressaltats i les imatges queden gravats directament a les pàgines."
+        },
+        {
+          "question": "Funciona en tauletes i telèfons tàctils?",
+          "answer": "Sí. Pointer Events admet ratolí, dits i llapis digital amb precisió."
+        },
+        {
+          "question": "És segur el corrector blanc per a dades sensibles?",
+          "answer": "No. Per esborrar definitivament text confidencial has d'utilitzar Redact PDF."
+        }
+      ],
+      "conclusion": [
+        "Editar PDF ja no requereix subscripcions ni pujades arriscades. Obre ara [Edit PDF Online](/edit-pdf) i modifica el document gratis sense marques d'aigua."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "bg",
+      "slug": "redaktirane-pdf-onlajn-edit-online",
+      "title": "Редактиране на PDF онлайн: безплатно пълно ръководство",
+      "shortTitle": "Ръководство за PDF редактор",
+      "category": "Ръководства за редакция",
+      "tags": [
+        "Редакция на PDF",
+        "Добавяне на текст",
+        "Коректор",
+        "Анотации"
+      ],
+      "seoTitle": "Редактиране на PDF онлайн безплатно без воден знак",
+      "seoDescription": "Научете как да редактирате PDF онлайн без воден знак: добавяйте текст и изображения, подчертавайте, скривайте грешки с коректор и рисувайте в браузъра.",
+      "keywords": [
+        "редактиране на PDF онлайн",
+        "безплатен PDF редактор",
+        "добавяне на текст в PDF",
+        "коректор за PDF онлайн",
+        "PDF без воден знак"
+      ],
+      "featuredImageAlt": "Интерактивен PDF редактор в браузъра с добавен текст, маркери и фигури",
+      "visualGuideAlt": "Работна среда Edit PDF Online с Текст, Коректор, Маркер, Рисуване, Фигури и Отмени",
+      "visualGuideCaption": "Директно визуално редактиране в паметта на браузъра за текст, бял коректор, маркери и лога без водни знаци.",
+      "excerpt": "Добавяйте текст, покривайте стари числа с коректор, поставяйте лога, маркирайте текстове и рисувайте директно върху PDF безплатно.",
+      "readTime": "3 мин",
+      "intro": [
+        "Поправката на дата в оферта, попълването на адрес във формуляр или смяната на лого преди среща не бива да изисква скъпи програми.",
+        "С HTML5 Canvas и pdf-lib PDF-Converter7 предлага безплатно, поверително редактиране на PDF онлайн без водни знаци на компютър и телефон."
+      ],
+      "sections": [
+        {
+          "heading": "Два подхода: директно наслояване или конвертиране в Word",
+          "paragraphs": [
+            "Директната редакция поставя нови елементи върху фиксираната PDF страница, без да променя съществуващата графика или оформлението. Това е най-бързият начин за попълване на формуляри, визуални корекции, прозрачни PNG лога и подчертаване на ключови текстове."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Кога да конвертирате първо в Word",
+              "paragraphs": [
+                "Ако трябва да пренапишете няколко абзаца с автоматично пренасяне на редовете, използвайте PDF to Word и върнете документа чрез Word to PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка в редактора на PDF-Converter7",
+          "paragraphs": [
+            "Редактирайте многостранични файлове на компютър или телефон:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете Edit PDF Online и добавете .pdf файла.",
+            "Стъпка 2: С бутоните Предишна и Следваща изберете желаната страница.",
+            "Стъпка 3: Изберете Текст, Коректор, Маркер, Рисуване, Фигури или Изображение.",
+            "Стъпка 4: Коригирайте с Отмени и изтеглете PDF без водни знаци."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практически примери и специализирани инструменти",
+          "paragraphs": [
+            "Върху статичен договор попълнете празните редове с инструмента Текст и подпишете чрез Sign PDF Online. В брошура или ценова листа покрийте стария номер с коректор и добавете новите данни и актуалното лого."
+          ],
+          "bullets": [
+            "Маркиране и рисуване: Highlight PDF, Annotate PDF и Draw on PDF.",
+            "Номерация и печати: Add Page Numbers и Add Watermarks.",
+            "За интерактивни AcroForm формуляри използвайте Fill PDF Forms."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локална поверителност и важно предупреждение",
+          "paragraphs": [
+            "Всички редакции се записват локално в паметта на браузъра с pdf-lib, без файловете или договорите да напускат устройството. Запазването е мигновено и се поддържат мишка, докосване и стилус."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Коректорът не е трайно заличаване",
+              "paragraphs": [
+                "Белият правоъгълник скрива текста само визуално; оригиналните знаци все още могат да се копират и търсят в кода на файла. За поверителни данни използвайте единствено Redact PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Постоянни ли са промените след изтегляне?",
+          "answer": "Да. Векторният текст, фигурите, маркерите и изображенията се записват директно в PDF страниците и се виждат във всеки четец."
+        },
+        {
+          "question": "Работи ли редакторът на телефон и таблет?",
+          "answer": "Да. Pointer Events поддържа мишка, докосване и стилус без забавяне на Android, iPhone и iPad директно в мобилния браузър без инсталиране."
+        },
+        {
+          "question": "Безопасен ли е коректорът за лични данни?",
+          "answer": "Не. Коректорът скрива съдържанието само визуално. За необратимо премахване на чувствителен текст, номера на карти и адреси винаги използвайте Redact PDF."
+        }
+      ],
+      "conclusion": [
+        "Вече не са нужни скъпи абонаменти или рисковано качване на документи. Отворете [Edit PDF Online](/edit-pdf) и редактирайте безплатно без воден знак."
+      ]
+    },
+    "el": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "el",
+      "slug": "epexergasia-pdf-online-edit-online",
+      "title": "Επεξεργασία PDF online: πλήρης οδηγός δωρεάν επεξεργασίας",
+      "shortTitle": "Οδηγός επεξεργασίας PDF online",
+      "category": "Οδηγοί επεξεργασίας",
+      "tags": [
+        "Επεξεργασία PDF",
+        "Προσθήκη κειμένου",
+        "Διορθωτικό",
+        "Σημειώσεις"
+      ],
+      "seoTitle": "Επεξεργασία PDF online δωρεάν χωρίς υδατογράφημα",
+      "seoDescription": "Μάθετε πώς να επεξεργαστείτε PDF online δωρεάν χωρίς υδατογράφημα: προσθέστε κείμενο και εικόνες, τονίστε, καλύψτε λάθη με λευκό και σχεδιάστε τοπικά.",
+      "keywords": [
+        "επεξεργασία PDF online",
+        "δωρεάν επεξεργαστής PDF",
+        "προσθήκη κειμένου σε PDF",
+        "διορθωτικό PDF online",
+        "επεξεργασία PDF χωρίς υδατογράφημα"
+      ],
+      "featuredImageAlt": "Διαδραστικός επεξεργαστής PDF στον browser με κείμενο, επισήμανση και σχήματα",
+      "visualGuideAlt": "Περιβάλλον Edit PDF Online με Κείμενο, Διορθωτικό, Επισήμανση, Σχέδιο, Σχήματα και Αναίρεση",
+      "visualGuideCaption": "Άμεση οπτική επεξεργασία στη μνήμη του browser για κείμενο, λευκή κάλυψη, επισήμανση και λογότυπα χωρίς υδατογραφήματα.",
+      "excerpt": "Προσθέστε κείμενο, καλύψτε παλιά στοιχεία με λευκό, βάλτε λογότυπα, τονίστε προτάσεις και σχεδιάστε πάνω σε PDF εντελώς δωρεάν.",
+      "readTime": "3 λεπτά",
+      "intro": [
+        "Η διόρθωση μιας ημερομηνίας σε προσφορά, η συμπλήρωση διεύθυνσης σε έντυπο ή η αλλαγή λογοτύπου δεν πρέπει να απαιτεί ακριβές συνδρομές.",
+        "Με HTML5 Canvas και pdf-lib, το PDF-Converter7 προσφέρει δωρεάν, ιδιωτική επεξεργασία PDF online χωρίς υδατογραφήματα σε υπολογιστή και κινητό."
+      ],
+      "sections": [
+        {
+          "heading": "Δύο προσεγγίσεις: άμεση επικάλυψη ή μετατροπή σε Word",
+          "paragraphs": [
+            "Η άμεση επεξεργασία τοποθετεί νέα στοιχεία πάνω στη σταθερή σελίδα χωρίς να πειράζει τα υπάρχοντα γραφικά ή τη διάταξη. Είναι ιδανική για στατικά έντυπα, γρήγορες διορθώσεις, διαφανή λογότυπα PNG και επισημάνσεις."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Πότε να μετατρέψετε πρώτα σε Word",
+              "paragraphs": [
+                "Αν θέλετε να ξαναγράψετε ολόκληρες παραγράφους με αυτόματη αναδίπλωση, χρησιμοποιήστε το PDF to Word και επιστρέψτε μέσω Word to PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα στον επεξεργαστή του PDF-Converter7",
+          "paragraphs": [
+            "Τροποποιήστε πολυσέλιδα έγγραφα σε υπολογιστή ή κινητό:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το Edit PDF Online και σύρετε το αρχείο .pdf.",
+            "Βήμα 2: Μετακινηθείτε με τα κουμπιά Προηγούμενη και Επόμενη.",
+            "Βήμα 3: Επιλέξτε Κείμενο, Διορθωτικό, Επισήμανση, Σχέδιο, Σχήματα ή Εικόνα.",
+            "Βήμα 4: Χρησιμοποιήστε Αναίρεση αν χρειαστεί και κατεβάστε το PDF χωρίς υδατογράφημα."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Πρακτικά παραδείγματα και εξειδικευμένα εργαλεία",
+          "paragraphs": [
+            "Σε ένα στατικό μισθωτήριο πληκτρολογήστε καθαρά πάνω στις γραμμές και υπογράψτε με το Sign PDF Online. Σε φυλλάδιο ή τιμοκατάλογο καλύψτε τον παλιό αριθμό με λευκό διορθωτικό και τοποθετήστε τα νέα στοιχεία και το λογότυπο."
+          ],
+          "bullets": [
+            "Επισημάνσεις και σχέδια: Highlight PDF, Annotate PDF και Draw on PDF.",
+            "Αρίθμηση και σφραγίδες: Add Page Numbers και Add Watermarks.",
+            "Για διαδραστικά πεδία AcroForm χρησιμοποιήστε το Fill PDF Forms."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Τοπικό απόρρητο και σημαντική προειδοποίηση",
+          "paragraphs": [
+            "Όλες οι αλλαγές εκτελούνται τοπικά στη μνήμη του browser με pdf-lib χωρίς αποστολή αρχείων σε εξωτερικό διακομιστή. Η αποθήκευση είναι άμεση και υποστηρίζονται ποντίκι, οθόνη αφής και γραφίδα."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Το λευκό διορθωτικό δεν είναι μόνιμη απόκρυψη",
+              "paragraphs": [
+                "Ένα λευκό πλαίσιο κρύβει το κείμενο μόνο οπτικά· εξακολουθεί να αντιγράφεται και να αναζητείται στο αρχείο. Για ευαίσθητα προσωπικά ή τραπεζικά δεδομένα χρησιμοποιήστε πάντα το Redact PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Μένουν μόνιμες οι αλλαγές μετά τη λήψη;",
+          "answer": "Ναι. Το διανυσματικό κείμενο, τα σχήματα, οι επισημάνσεις και οι εικόνες εγγράφονται απευθείας στις σελίδες PDF και φαίνονται παντού."
+        },
+        {
+          "question": "Λειτουργεί σε κινητά και tablet αφής;",
+          "answer": "Ναι. Το Pointer Events υποστηρίζει άψογα ποντίκι, δάχτυλο και γραφίδα απευθείας στον browser σε Android, iPhone και iPad χωρίς καμία εφαρμογή."
+        },
+        {
+          "question": "Είναι ασφαλές το διορθωτικό για απόρρητα στοιχεία;",
+          "answer": "Όχι. Το λευκό πλαίσιο καλύπτει μόνο οπτικά το κείμενο. Για μόνιμη διαγραφή εμπιστευτικού κειμένου, λογαριασμών και διευθύνσεων χρησιμοποιήστε το Redact PDF."
+        }
+      ],
+      "conclusion": [
+        "Δεν χρειάζεστε πια ακριβές συνδρομές ή επικίνδυνες μεταφορτώσεις. Ανοίξτε το [Edit PDF Online](/edit-pdf) και επεξεργαστείτε δωρεάν χωρίς υδατογράφημα."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "uk",
+      "slug": "redahuvaty-pdf-onlajn-edit-online",
+      "title": "Редагувати PDF онлайн: повний безкоштовний посібник",
+      "shortTitle": "Посібник редагування PDF онлайн",
+      "category": "Посібники з редагування",
+      "tags": [
+        "Редагування PDF",
+        "Додати текст",
+        "Коректор",
+        "Анотації"
+      ],
+      "seoTitle": "Редагувати PDF онлайн безкоштовно без водяного знака",
+      "seoDescription": "Як редагувати PDF онлайн без водяних знаків: додавайте текст і зображення, виділяйте фрагменти, закривайте помилки коректором і малюйте у браузері.",
+      "keywords": [
+        "редагувати PDF онлайн",
+        "безкоштовний PDF редактор",
+        "додати текст у PDF",
+        "білий коректор PDF онлайн",
+        "редагування PDF без водяного знака"
+      ],
+      "featuredImageAlt": "Інтерактивний редактор PDF у браузері з текстом, виділеннями та фігурами",
+      "visualGuideAlt": "Інтерфейс Edit PDF Online із кнопками Текст, Коректор, Маркер, Малювання, Фігури та Скасувати",
+      "visualGuideCaption": "Пряме візуальне редагування в пам’яті браузера дозволяє додавати текст, білий коректор, маркери та логотипи без водяних знаків.",
+      "excerpt": "Додавайте текст, замальовуйте старі цифри коректором, вставляйте логотипи, виділяйте рядки та малюйте поверх PDF безкоштовно.",
+      "readTime": "3 хв",
+      "intro": [
+        "Виправлення дати в кошторисі, заповнення адреси на друкованому бланку чи заміна логотипа перед зустріччю не повинні вимагати дорогих програм.",
+        "Завдяки HTML5 Canvas і pdf-lib PDF-Converter7 дозволяє редагувати PDF онлайн безкоштовно, приватно і без водяних знаків на комп’ютері та телефоні."
+      ],
+      "sections": [
+        {
+          "heading": "Два підходи: пряме накладання чи конвертація у Word",
+          "paragraphs": [
+            "Пряме редагування розміщує нові елементи поверх фіксованої сторінки PDF без пошкодження графіки чи верстки. Це найшвидший спосіб заповнювати статичні анкети, виправляти одруківки, вставляти прозорі PNG-логотипи й виділяти важливі пункти."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Коли варто спершу перетворити файл у Word",
+              "paragraphs": [
+                "Якщо потрібно переписати кілька абзаців із перенесенням рядків, скористайтеся PDF to Word, відредагуйте текст і поверніть його через Word to PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Крок за кроком: робота в редакторі PDF-Converter7",
+          "paragraphs": [
+            "Редагуйте багатосторінкові файли на комп’ютері або смартфоні:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте Edit PDF Online і перетягніть файл .pdf.",
+            "Крок 2: Кнопками Попередня та Наступна перейдіть на потрібну сторінку.",
+            "Крок 3: Оберіть Текст, Коректор, Маркер, Малювання, Фігури або Зображення.",
+            "Крок 4: Скористайтеся Скасувати за потреби й завантажте PDF без водяного знака."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практичні приклади та допоміжні інструменти",
+          "paragraphs": [
+            "На плоскому договорі оренди впишіть дані поверх друкованих ліній і підпишіть документ через Sign PDF Online. У брошурі чи прайсі закрийте старий телефон коректором і додайте нові цифри та логотип."
+          ],
+          "bullets": [
+            "Виділення та малювання: Highlight PDF, Annotate PDF і Draw on PDF.",
+            "Нумерація та штампи: Add Page Numbers і Add Watermarks.",
+            "Інтерактивні форми AcroForm зручніше заповнювати у Fill PDF Forms."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локальна приватність і важливе застереження",
+          "paragraphs": [
+            "Усі правки зберігаються локально в пам’яті браузера через pdf-lib без передавання контрактів на жоден сервер. Завдяки відсутності черг файл зберігається миттєво, а редактор підтримує мишу, сенсорний екран і стилус."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Білий коректор не є остаточним видаленням",
+              "paragraphs": [
+                "Білий прямокутник ховає текст лише візуально; його все одно можна знайти або скопіювати з коду документа. Для конфіденційних банківських чи особистих номерів обов’язково використовуйте Redact PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи зберігаються правки назавжди після завантаження?",
+          "answer": "Так. Векторний текст, фігури, маркери та зображення записуються безпосередньо на сторінки PDF і відображаються у будь-якому переглядачі."
+        },
+        {
+          "question": "Чи працює редактор на планшетах і телефонах?",
+          "answer": "Так. Pointer Events забезпечує точну роботу мишею, пальцем і стилусом на Android, iPhone та iPad безпосередньо в мобільному браузері без додатків."
+        },
+        {
+          "question": "Чи безпечний коректор для приховування секретних даних?",
+          "answer": "Ні. Білий коректор ховає рядки лише візуально. Для незворотного видалення конфіденційного тексту, паспортних номерів і рахунків завжди використовуйте інструмент Redact PDF."
+        }
+      ],
+      "conclusion": [
+        "Редагування PDF більше не потребує дорогих підписок або ризикованого завантаження приватних файлів на сторонні сервери. Відкрийте [Edit PDF Online](/edit-pdf) прямо зараз і безпечно змінюйте документ безкоштовно та без водяного знака."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "ms",
+      "slug": "edit-pdf-dalam-talian-edit-online",
+      "title": "Edit PDF Dalam Talian: Panduan Lengkap Edit PDF Percuma",
+      "shortTitle": "Panduan Edit PDF Online",
+      "category": "Panduan Edit",
+      "tags": [
+        "Edit PDF Online",
+        "Tambah Teks",
+        "Pemadam Putih",
+        "Anotasi"
+      ],
+      "seoTitle": "Edit PDF Online Percuma Tanpa Tera Air | Panduan",
+      "seoDescription": "Ketahui cara edit PDF dalam talian percuma tanpa tera air: tambah teks dan imej, serlahkan, tutup ralat dengan pemadam putih dan lukis di pelayar.",
+      "keywords": [
+        "edit PDF dalam talian",
+        "editor PDF percuma",
+        "tambah teks dan gambar PDF",
+        "pemadam putih PDF online",
+        "edit PDF tanpa tera air"
+      ],
+      "featuredImageAlt": "Kanvas editor PDF interaktif di pelayar yang menambah teks, sorotan dan bentuk",
+      "visualGuideAlt": "Ruang kerja Edit PDF Online dengan kawalan Teks, Whiteout, Sorot, Lukis, Bentuk dan Buat Asal",
+      "visualGuideCaption": "Suntingan kanvas terus dalam RAM pelayar membolehkan penambahan teks, tampalan putih, sorotan dan logo tanpa tera air.",
+      "excerpt": "Tambah teks, tutup angka lama dengan pemadam putih, masukkan logo, serlahkan klausa dan lukis terus pada PDF secara percuma.",
+      "readTime": "3 min",
+      "intro": [
+        "Membetulkan tarikh sebut harga, mengisi alamat pada borang cetak atau menukar logo risalah tidak sepatutnya memerlukan perisian berbayar mahal.",
+        "Dengan HTML5 Canvas dan pdf-lib, PDF-Converter7 membolehkan anda edit PDF dalam talian secara percuma, peribadi dan tanpa tera air pada komputer atau telefon."
+      ],
+      "sections": [
+        {
+          "heading": "Dua Pendekatan: Lapisan Terus atau Tukar ke Word",
+          "paragraphs": [
+            "Suntingan terus meletakkan elemen baharu di atas halaman PDF tetap tanpa merosakkan grafik atau susun atur sedia ada. Ini cara terpantas untuk mengisi borang rata, menutup kesilapan, meletak logo PNG lut sinar dan menyerlahkan ayat penting."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Bila Perlu Ditukar ke Word Dahulu",
+              "paragraphs": [
+                "Jika perlu menulis semula beberapa perenggan dengan balutan baris automatik, gunakan PDF to Word, sunting dalam Word, kemudian eksport semula melalui Word to PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Editor Interaktif PDF-Converter7",
+          "paragraphs": [
+            "Ubah dokumen berbilang halaman dengan mudah di komputer atau telefon:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka Edit PDF Online dan lepaskan fail .pdf anda.",
+            "Langkah 2: Gunakan butang Sebelumnya dan Seterusnya untuk memilih halaman.",
+            "Langkah 3: Pilih mod Teks, Whiteout, Sorot, Lukis, Bentuk atau Imej.",
+            "Langkah 4: Gunakan Buat Asal jika perlu dan muat turun PDF tanpa tera air."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktikal dan Alat Sokongan",
+          "paragraphs": [
+            "Pada kontrak sewa rata, taip maklumat di atas garisan kemudian tandatangan menggunakan Sign PDF Online. Untuk risalah harga, tutup nombor lama dengan pemadam putih dan tambah logo baharu."
+          ],
+          "bullets": [
+            "Sorotan dan lukisan: Highlight PDF, Annotate PDF dan Draw on PDF.",
+            "Nombor halaman dan cap: Add Page Numbers serta Add Watermarks.",
+            "Borang AcroForm interaktif paling mudah diisi melalui Fill PDF Forms."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Tempatan dan Amaran Keselamatan",
+          "paragraphs": [
+            "Semua teks, coretan, sorotan dan imej diproses secara tempatan dalam memori pelayar melalui pdf-lib tanpa meninggalkan peranti anda. Simpanan berlaku serta-merta dan menyokong tetikus, skrin sentuh serta stylus."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Whiteout Bukan Padaman Kekal",
+              "paragraphs": [
+                "Kotak putih hanya menutup teks secara visual; teks asal masih boleh dicari dan disalin. Bagi data rahsia seperti akaun bank, wajib gunakan Redact PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah suntingan kekal selepas dimuat turun?",
+          "answer": "Ya. Teks vektor, bentuk, sorotan dan imej ditulis terus ke dalam halaman PDF."
+        },
+        {
+          "question": "Adakah ia menyokong telefon dan tablet skrin sentuh?",
+          "answer": "Ya. Pointer Events membolehkan tetikus, jari dan stylus berfungsi lancar pada Android, iPhone dan iPad terus melalui pelayar mudah alih tanpa aplikasi."
+        },
+        {
+          "question": "Selamatkah whiteout untuk menyembunyikan maklumat sulit?",
+          "answer": "Tidak. Whiteout hanya menutup secara visual. Gunakan Redact PDF untuk memadam teks sensitif seperti nombor akaun dan alamat secara kekal."
+        }
+      ],
+      "conclusion": [
+        "Anda tidak lagi memerlukan langganan mahal atau muat naik berisiko untuk menyunting PDF. Buka [Edit PDF Online](/edit-pdf) sekarang dan sunting dokumen percuma tanpa tera air."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "cs",
+      "slug": "uprava-pdf-online-edit-online",
+      "title": "Úprava PDF online: kompletní návod jak upravit PDF zdarma",
+      "shortTitle": "Návod na úpravu PDF online",
+      "category": "Návody na úpravy",
+      "tags": [
+        "Úprava PDF online",
+        "Přidat text",
+        "Bílý korektor",
+        "Anotace"
+      ],
+      "seoTitle": "Úprava PDF online zdarma bez vodoznaku | Návod",
+      "seoDescription": "Zjistěte, jak upravit PDF online zdarma bez vodoznaku: přidejte text a obrázky, zvýrazňujte, zakryjte chyby korektorem a kreslete přímo v prohlížeči.",
+      "keywords": [
+        "úprava PDF online",
+        "PDF editor zdarma",
+        "přidat text a obrázek do PDF",
+        "korektor PDF online",
+        "upravit PDF bez vodoznaku"
+      ],
+      "featuredImageAlt": "Interaktivní PDF editor v prohlížeči přidávající text, zvýraznění a tvary",
+      "visualGuideAlt": "Prostředí Edit PDF Online s ovládáním Text, Korektor, Zvýrazňovač, Kreslení, Tvary a Zpět",
+      "visualGuideCaption": "Přímá úprava plátna v paměti prohlížeče umožňuje vkládat text, bílý korektor, zvýraznění i loga bez vodoznaků.",
+      "excerpt": "Přidávejte text, zakryjte staré údaje korektorem, vložte loga, zvýrazňujte věty a kreslete přímo na stránky PDF zdarma.",
+      "readTime": "3 min",
+      "intro": [
+        "Oprava data v nabídce, vyplnění adresy ve formuláři nebo výměna loga v brožuře před schůzkou by neměly vyžadovat drahé programy.",
+        "Díky HTML5 Canvas a pdf-lib nabízí PDF-Converter7 úpravu PDF online zdarma, soukromě a bez vodoznaků na počítači, tabletu i mobilním telefonu."
+      ],
+      "sections": [
+        {
+          "heading": "Dva postupy: přímé překrytí nebo převod do Wordu",
+          "paragraphs": [
+            "Přímá úprava vkládá nové prvky na pevnou stránku PDF bez zásahu do původní grafiky ani rozvržení. Je nejrychlejší pro vyplnění plochých formulářů, zakrytí překlepů, vložení průhledného PNG loga a zvýraznění důležitých vět."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kdy raději nejdříve převést do Wordu",
+              "paragraphs": [
+                "Pokud potřebujete přepsat celé odstavce s automatickým zalamováním řádků, použijte PDF to Word a vraťte soubor zpět přes Word to PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem v editoru PDF-Converter7",
+          "paragraphs": [
+            "Upravujte vícestránkové dokumenty na počítači i telefonu:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete Edit PDF Online a vložte soubor .pdf.",
+            "Krok 2: Tlačítky Předchozí a Další přejděte na správnou stránku.",
+            "Krok 3: Vyberte Text, Korektor, Zvýrazňovač, Kreslení, Tvary nebo Obrázek.",
+            "Krok 4: Pomocí Zpět upravte chyby a stáhněte PDF bez vodoznaku."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktické příklady a doplňkové nástroje",
+          "paragraphs": [
+            "Do ploché nájemní smlouvy vepište údaje na vytištěné řádky a podepište přes Sign PDF Online. V ceníku nebo letáku zakryjte staré telefonní číslo korektorem a přidejte nové údaje i logo."
+          ],
+          "bullets": [
+            "Zvýraznění a kreslení: Highlight PDF, Annotate PDF a Draw on PDF.",
+            "Číslování a razítka: Add Page Numbers a Add Watermarks.",
+            "Klikací formuláře AcroForm nejlépe vyplníte v Fill PDF Forms."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Místní soukromí a důležité upozornění",
+          "paragraphs": [
+            "Všechny úpravy se ukládají lokálně v paměti prohlížeče přes pdf-lib, takže citlivé smlouvy nikdy neopustí vaše zařízení. Uložení je okamžité a podporována je myš, dotyk i stylus."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Bílý korektor není trvalá redakce",
+              "paragraphs": [
+                "Bílý obdélník text zakryje jen opticky; původní znaky lze dál vyhledávat a kopírovat z PDF. Pro citlivé osobní nebo bankovní údaje vždy použijte trvale mazající Redact PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Zůstanou úpravy trvale uložené po stažení?",
+          "answer": "Ano. Vektorový text, tvary, zvýraznění i obrázky se zapisují přímo do stránek PDF a zobrazují se stejně ve všech čtečkách."
+        },
+        {
+          "question": "Funguje editor na mobilu a tabletu?",
+          "answer": "Ano. Pointer Events plynule podporují myš, dotyk prstem i stylus na zařízeních Android, iPhone i iPad přímo v prohlížeči bez instalace aplikací."
+        },
+        {
+          "question": "Je korektor bezpečný pro skrytí tajných údajů?",
+          "answer": "Ne. Korektor překryje obsah jen opticky. K trvalému odstranění důvěrného textu, čísel účtů a adres vždy použijte rasterizující nástroj Redact PDF."
+        }
+      ],
+      "conclusion": [
+        "Upravovat PDF už neznamená platit drahé předplatné ani nahrávat soubory na cizí server. Otevřete [Edit PDF Online](/edit-pdf) a upravujte zdarma bez vodoznaku."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-08",
+      "sourceSlug": "how-to-edit-pdf-online",
+      "locale": "ur",
+      "slug": "pdf-online-edit-kaise-karen-urdu",
+      "title": "PDF آن لائن ایڈٹ کریں: مفت PDF ایڈیٹنگ کی مکمل گائیڈ",
+      "shortTitle": "PDF آن لائن ایڈٹ گائیڈ",
+      "category": "ایڈیٹنگ گائیڈز",
+      "tags": [
+        "PDF آن لائن ایڈٹ",
+        "ٹیکسٹ شامل کریں",
+        "وائٹ آؤٹ",
+        "ہائی لائٹ"
+      ],
+      "seoTitle": "PDF آن لائن ایڈٹ کریں: بغیر واٹر مارک مفت گائیڈ",
+      "seoDescription": "بغیر واٹر مارک PDF آن لائن ایڈٹ کرنے کا طریقہ سیکھیں: ٹیکسٹ اور تصویر شامل کریں، ہائی لائٹ کریں، وائٹ آؤٹ سے غلطی چھپائیں اور ڈرا کریں۔",
+      "keywords": [
+        "PDF edit kaise karen",
+        "online PDF editor Urdu",
+        "PDF mein text aur logo",
+        "whiteout PDF online free",
+        "bina watermark PDF edit tarika"
+      ],
+      "featuredImageAlt": "براؤزر میں ٹیکسٹ، ہائی لائٹ اور شکلیں شامل کرتا ہوا انٹرایکٹو PDF ایڈیٹر",
+      "visualGuideAlt": "Edit PDF Online ورک اسپیس جہاں ٹیکسٹ، وائٹ آؤٹ، ہائی لائٹ، ڈرا اور Undo کنٹرول ہیں",
+      "visualGuideCaption": "براؤزر RAM میں براہِ راست ترمیم کر کے بغیر واٹر مارک ٹیکسٹ، وائٹ آؤٹ، ہائی لائٹ اور لوگو شامل کریں۔",
+      "excerpt": "مہنگے سافٹ ویئر کے بغیر PDF میں ٹیکسٹ لکھیں، پرانی تاریخ وائٹ آؤٹ سے ڈھانپیں، لوگو لگائیں، ہائی لائٹ کریں اور ڈرائنگ بنائیں۔",
+      "readTime": "3 منٹ",
+      "intro": [
+        "کوٹیشن کی تاریخ بدلنا، فارم پر پتا لکھنا یا بروشر میں نیا لوگو لگانا مہنگے ڈیسک ٹاپ سافٹ ویئر کا محتاج نہیں ہونا چاہیے۔",
+        "HTML5 Canvas اور pdf-lib کے ساتھ PDF-Converter7 براؤزر mein مفت اور بغیر واٹر مارک PDF ایڈٹ کرنے کا آسان tarika دیتا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "ایڈیٹنگ کے دو طریقے: براہِ راست لیئر اور Word کنورژن",
+          "paragraphs": [
+            "کینوس ایڈیٹنگ پرانی گرافکس بدلے بغیر اوپر ٹیکسٹ، وائٹ آؤٹ، PNG لوگو، ہائی لائٹ اور شکلیں رکھتی ہے۔ یہ فارم بھرنے اور چھوٹی غلطی ٹھیک کرنے کے لیے سب سے تیز طریقہ ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "کب پہلے Word میں تبدیل کریں",
+              "paragraphs": [
+                "اگر کئی پیراگراف دوبارہ لکھ کر لائن ری فلو چاہیے تو پہلے PDF to Word استعمال karen، Word میں بدلیں اور پھر Word to PDF سے ایکسپورٹ کریں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار: PDF-Converter7 ایڈیٹر کا استعمال",
+          "paragraphs": [
+            "کمپیوٹر یا موبائل براؤزر پر ملٹی پیج دستاویزات بدلیں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: Edit PDF Online کھولیں اور .pdf فائل ڈراپ کریں۔",
+            "مرحلہ 2: پچھلا/اگلا بٹن سے مطلوبہ صفحہ منتخب کریں۔",
+            "مرحلہ 3: ٹیکسٹ، وائٹ آؤٹ، ہائی لائٹ، ڈرا، شکلیں یا امیج چنیں۔",
+            "مرحلہ 4: Undo سے درستی کریں اور بغیر واٹر مارک PDF ڈاؤن لوڈ کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "عملی مثالیں اور معاون ٹولز",
+          "paragraphs": [
+            "کرایہ نامے پر لکیروں کے اوپر لکھ کر Sign PDF Online سے دستخط لگائیں۔ بروشر میں پرانا نمبر وائٹ آؤٹ سے ڈھانپ کر نیا لوگو لگا دیں۔"
+          ],
+          "bullets": [
+            "صفحہ نمبرز کے لیے Add Page Numbers اور واٹر مارک کے لیے Add Watermarks۔",
+            "کلک ایبل AcroForm فارم Fill PDF Forms سے بھریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "رازداری اور سیکیورٹی کی تنبیہ",
+          "paragraphs": [
+            "تمام تبدیلیاں pdf-lib کی مدد سے لوکل براؤزر میموری میں محفوظ ہوتی ہیں۔ ماؤس، ٹچ اور اسٹائلس سب کام کرتے ہیں۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "وائٹ آؤٹ مستقل حذف نہیں ہے",
+              "paragraphs": [
+                "سفید باکس صرف آنکھ سے چھپاتا ہے؛ اصل ٹیکسٹ اب بھی کاپی ہو سکتا ہے۔ شناختی یا بینک نمبروں کے لیے ہمیشہ Redact PDF استعمال کریں۔"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا ڈاؤن لوڈ کے بعد تبدیلیاں مستقل رہتی ہیں؟",
+          "answer": "جی ہاں۔ ویکٹر ٹیکسٹ، شکلیں، ہائی لائٹ اور تصاویر سیدھی PDF میں محفوظ ہو جاتی ہیں۔"
+        },
+        {
+          "question": "کیا یہ موبائل اور ٹیبلٹ پر چلتا ہے؟",
+          "answer": "جی ہاں۔ Pointer Events ماؤس، ٹچ اور اسٹائلس دونوں کو سپورٹ کرتا ہے۔"
+        },
+        {
+          "question": "خفیہ معلومات کے لیے وائٹ آؤٹ محفوظ ہے؟",
+          "answer": "نہیں۔ اصل متن مستقل مٹانے کے لیے Redact PDF استعمال کریں۔"
+        }
+      ],
+      "conclusion": [
+        "اب PDF ایڈٹ کرنے کے لیے مہنگے پلان یا سرور اپ لوڈ کی ضرورت نہیں۔ ابھی [Edit PDF Online](/edit-pdf) کھولیں اور بغیر واٹر مارک مفت ترمیم کریں۔"
+      ]
+    }
+  }
+}

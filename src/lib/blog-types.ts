@@ -80,6 +80,8 @@ export interface LocalizedBlogEntry {
   seoDescription: string;
   keywords: string[];
   featuredImageAlt: string;
+  visualGuideAlt?: string;
+  visualGuideCaption?: string;
   excerpt: string;
   intro: string[];
   sections: BlogSection[];

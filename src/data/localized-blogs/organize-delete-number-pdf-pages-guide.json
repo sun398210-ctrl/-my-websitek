@@ -1,0 +1,2281 @@
+{
+  "sourceId": "art-23",
+  "sourceSlug": "organize-delete-number-pdf-pages-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "es",
+      "slug": "organizar-eliminar-recortar-numerar-paginas-pdf",
+      "title": "Organizar, eliminar, recortar y numerar páginas PDF",
+      "shortTitle": "Organizar y numerar PDF",
+      "category": "Guías de organización",
+      "tags": [
+        "Eliminar páginas PDF",
+        "Organizar PDF",
+        "Recortar PDF",
+        "Números de página"
+      ],
+      "seoTitle": "Organizar, eliminar, recortar y numerar PDF gratis",
+      "seoDescription": "Limpia PDFs desordenados en local: elimina páginas en blanco, reordena secciones, recorta márgenes con Crop PDF y numera páginas sin perder calidad.",
+      "keywords": [
+        "eliminar páginas de PDF",
+        "organizar páginas PDF online",
+        "añadir números de página PDF",
+        "recortar márgenes PDF"
+      ],
+      "featuredImageAlt": "Guía visual para eliminar, reordenar, recortar y numerar páginas PDF en el navegador",
+      "visualGuideAlt": "Flujo de cuatro pasos: eliminar hojas en blanco, organizar miniaturas, recortar CropBox y numerar páginas",
+      "visualGuideCaption": "Combina reordenación visual, borrado de hojas sobrantes, recorte vectorial CropBox y paginación sin pérdida.",
+      "excerpt": "Quita páginas en blanco, gira escaneos torcidos, recorta márgenes y numera tesis o expedientes sin pérdida de calidad en tu navegador.",
+      "readTime": "4 min",
+      "intro": [
+        "Al unir informes o escanear documentos casi nunca sale un PDF listo a la primera: aparecen hojas en blanco, certificados girados, anexos desordenados, bordes anchos y falta de numeración en el pie.",
+        "Imprimir rangos a PDF vuelve borrosas las fuentes y borra enlaces. Las utilidades sin pérdida de PDF-Converter7 editan objetos pdf-lib nativos en tu RAM manteniendo texto nítido."
+      ],
+      "sections": [
+        {
+          "heading": "Cuatro pasos clave para limpiar un PDF sin recomprimir",
+          "paragraphs": [
+            "1. Eliminar hojas sobrantes: usa Delete PDF Pages con miniaturas o rangos como 2, 5-7 para quitar páginas en blanco o confidenciales conservando enlaces y texto.",
+            "2. Reordenar, girar y duplicar: en Organize PDF junta varios PDFs, mueve miniaturas, gira escaneos 90°, 180° o 270° y clona divisores con Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Recortar márgenes y 4. Numerar páginas",
+              "paragraphs": [
+                "Crop PDF ajusta el CropBox y MediaBox vectorial (por ejemplo 6 % en los bordes) para ganar espacio en móviles. Luego Add Page Numbers coloca pies como Página 1 de 10 y permite omitir la portada."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Flujo completo de limpieza en dos minutos",
+          "paragraphs": [
+            "Sigue este orden para preparar expedientes de visado, tesis o contratos:"
+          ],
+          "bullets": [
+            "Paso 1: Reúne documentos en Organize PDF o Merge PDF y endereza páginas torcidas.",
+            "Paso 2: Borra hojas en blanco o redundantes con Delete PDF Pages.",
+            "Paso 3: Recorta sombras de escáner o encabezados repetidos con Crop PDF.",
+            "Paso 4: Añade paginación continua con Add Page Numbers saltando la portada.",
+            "Paso 5: Si hace falta, reduce peso con Compress PDF o cifra con Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Errores comunes y ventaja de privacidad local",
+          "paragraphs": [
+            "Evita imprimir mediante el navegador porque convierte texto nítido en mapas de bits y rompe marcadores útiles para quien revisa becas o expedientes legales.",
+            "Como pdf-lib edita el árbol de páginas dentro de la memoria de tu navegador, contratos, títulos universitarios y anexos bancarios jamás se suben a servidores externos."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Eliminar o reordenar páginas vuelve borroso el PDF?",
+          "answer": "No. Delete, Reorder, Rotate, Organize y Crop PDF copian estructuras vectoriales nativas sin rasterizar."
+        },
+        {
+          "question": "¿Puedo omitir la portada al numerar páginas?",
+          "answer": "Sí, marca omitir primera página en Add Page Numbers para que la numeración comience en la segunda hoja."
+        },
+        {
+          "question": "¿Puedo deshacer borrados antes de descargar?",
+          "answer": "Sí, el archivo original en disco nunca se toca; solo el PDF exportado excluye las páginas marcadas."
+        }
+      ],
+      "conclusion": [
+        "Ordenar, recortar y numerar páginas sin pérdida toma segundos en local. Abre Organize PDF, Delete PDF Pages, Crop PDF o Add Page Numbers gratis en PDF-Converter7."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "fr",
+      "slug": "organiser-supprimer-rogner-numeroter-pages-pdf",
+      "title": "Organiser, supprimer, rogner et numéroter des pages PDF",
+      "shortTitle": "Organiser et numéroter PDF",
+      "category": "Guides d'organisation",
+      "tags": [
+        "Supprimer pages PDF",
+        "Organiser PDF",
+        "Rogner PDF",
+        "Numéros de page"
+      ],
+      "seoTitle": "Organiser, supprimer, rogner et numéroter PDF",
+      "seoDescription": "Nettoyez vos PDF en local : supprimez les pages blanches, réorganisez les sections, rognez les marges avec Crop PDF et numérotez sans perte.",
+      "keywords": [
+        "supprimer pages PDF gratuit",
+        "organiser pages PDF",
+        "numéroter pages PDF",
+        "rogner marges PDF"
+      ],
+      "featuredImageAlt": "Guide visuel pour supprimer, réordonner, rogner et numéroter les pages PDF dans le navigateur",
+      "visualGuideAlt": "Processus en quatre étapes : supprimer blancs, organiser miniatures, rogner CropBox et numéroter",
+      "visualGuideCaption": "Combinez tri visuel, suppression de feuilles vides, recadrage vectoriel CropBox et pagination sans perte.",
+      "excerpt": "Retirez les pages blanches, redressez vos scans, rognez les marges et numérotez mémoires ou dossiers sans perte de qualité.",
+      "readTime": "4 min",
+      "intro": [
+        "Assembler des rapports ou scanner des dossiers laisse rarement un PDF parfait du premier coup : feuilles blanches, certificats de travers, annexes dans le désordre, marges larges et absence de numéros de page s'accumulent vite.",
+        "Réimprimer vers PDF floute les polices et supprime les liens. Les outils sans perte de PDF-Converter7 modifient les objets pdf-lib directement en mémoire vive."
+      ],
+      "sections": [
+        {
+          "heading": "Quatre actions clés pour nettoyer un PDF sans perte",
+          "paragraphs": [
+            "1. Supprimer les pages inutiles : dans Delete PDF Pages, cochez les miniatures vides ou saisissez des plages comme 2, 5-7 afin de préserver les liens et le texte natif.",
+            "2. Réordonner, pivoter et dupliquer : Organize PDF réunit plusieurs fichiers, déplace les vignettes, pivote les scans de 90°, 180° ou 270° et clone des séparateurs via Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Rogner les marges et 4. Numéroter les pages",
+              "paragraphs": [
+                "Crop PDF règle CropBox et MediaBox en vectoriel (par exemple 6 % par bord) pour libérer de la place sur mobile. Ensuite Add Page Numbers ajoute des pieds du type Page 1 sur 10 en ignorant la couverture."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pipeline complet de nettoyage en deux minutes",
+          "paragraphs": [
+            "Suivez cet ordre logique pour préparer un dossier de visa, mémoire ou contrat :"
+          ],
+          "bullets": [
+            "Étape 1 : Assemblez vos fichiers dans Organize PDF ou Merge PDF et redressez les scans inclinés.",
+            "Étape 2 : Supprimez les feuilles blanches ou doublons avec Delete PDF Pages.",
+            "Étape 3 : Rognez les ombres de scanner ou en-têtes web répétés avec Crop PDF.",
+            "Étape 4 : Appliquez une pagination continue via Add Page Numbers sans numéroter la couverture.",
+            "Étape 5 : Allégez avec Compress PDF ou chiffrez avec Protect PDF si nécessaire."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Erreurs fréquentes et garantie de confidentialité",
+          "paragraphs": [
+            "Évitez l'impression virtuelle du navigateur qui rasterise le texte net et casse les signets utiles aux jurys ou services juridiques.",
+            "Comme pdf-lib modifie l'arbre de pages uniquement dans votre navigateur, relevés, diplômes et annexes sensibles ne quittent jamais votre appareil."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Supprimer ou déplacer des pages rend-il le PDF flou ?",
+          "answer": "Non. Delete, Reorder, Rotate, Organize et Crop PDF copient la structure vectorielle sans rastérisation."
+        },
+        {
+          "question": "Puis-je sauter la page de garde lors de la numérotation ?",
+          "answer": "Oui, cochez l'option ignorer la première page dans Add Page Numbers pour démarrer proprement en page 2."
+        },
+        {
+          "question": "Puis-je annuler une suppression avant de télécharger ?",
+          "answer": "Oui, votre fichier original reste intact sur le disque ; seule la copie exportée exclut les pages retirées."
+        }
+      ],
+      "conclusion": [
+        "Trier, rogner et numéroter sans perte se fait en quelques secondes en local. Ouvrez Organize PDF, Delete PDF Pages, Crop PDF ou Add Page Numbers gratuitement."
+      ]
+    },
+    "de": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "de",
+      "slug": "pdf-seiten-organisieren-loeschen-zuschneiden-nummerieren",
+      "title": "PDF-Seiten organisieren, löschen, zuschneiden und nummerieren",
+      "shortTitle": "PDF-Seiten organisieren",
+      "category": "Organisationsanleitungen",
+      "tags": [
+        "PDF-Seiten löschen",
+        "PDF organisieren",
+        "PDF zuschneiden",
+        "Seitenzahlen"
+      ],
+      "seoTitle": "PDF-Seiten löschen, ordnen, zuschneiden & nummerieren",
+      "seoDescription": "Bereinige unordentliche PDFs lokal: lösche Leerseiten, sortiere Abschnitte visuell, beschneide Ränder per Crop PDF und füge Seitenzahlen verlustfrei hinzu.",
+      "keywords": [
+        "PDF Seiten löschen kostenlos",
+        "PDF Seiten organisieren",
+        "Seitenzahlen PDF einfügen",
+        "PDF Ränder zuschneiden"
+      ],
+      "featuredImageAlt": "Visueller Leitfaden zum Löschen, Sortieren, Zuschneiden und Nummerieren von PDF-Seiten",
+      "visualGuideAlt": "Vierstufige PDF-Bereinigung: Leerseiten löschen, Miniaturen ordnen, CropBox zuschneiden und Seitenzahlen",
+      "visualGuideCaption": "Kombiniere Drag-and-Drop-Sortierung, Leerseitenlöschung, Vektor-CropBox und Seitenzahlen ohne Qualitätsverlust.",
+      "excerpt": "Entferne leere Scan-Blätter, drehe schiefe Seiten, beschneide breite Ränder und nummeriere Abschlussarbeiten oder Akten verlustfrei im Browser.",
+      "readTime": "4 Min.",
+      "intro": [
+        "Wer Berichte zusammenführt oder Papierunterlagen einscannt, erhält selten auf Anhieb ein abgabefertiges PDF: Duplexeinzüge fügen leere Trennblätter ein, ein Zertifikat liegt quer, Anhänge sitzen falsch, Ränder verschwenden Platz und unten fehlen einheitliche Seitenzahlen.",
+        "Ein Umweg über den virtuellen PDF-Drucker rastert scharfe Schriften und zerstört Links. Die verlustfreien Werkzeuge von PDF-Converter7 ändern native pdf-lib-Seitenobjekte direkt im Arbeitsspeicher."
+      ],
+      "sections": [
+        {
+          "heading": "Vier zentrale Schritte für saubere PDFs ohne Qualitätsverlust",
+          "paragraphs": [
+            "1. Leere oder unnötige Seiten löschen: In Delete PDF Pages tippst du unerwünschte Miniaturen an oder nutzt Bereiche wie 2, 5-7. Hyperlinks und digitaler Text bleiben dabei unangetastet.",
+            "2. Sortieren, drehen und duplizieren: In Organize PDF führst du mehrere PDFs zusammen, verschiebst Seiten, drehst schiefe Scans um 90°, 180° oder 270° und klonst Vorlagen mit Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Ränder zuschneiden und 4. Seitenzahlen setzen",
+              "paragraphs": [
+                "Crop PDF passt CropBox und MediaBox rein vektoriell an (z. B. 6 % Außenrand), damit Text auf Tablets größer wirkt. Danach ergänzt Add Page Numbers saubere Fußzeilen wie Seite 1 von 10 — optional ohne Deckblatt."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Komplette Bereinigung in zwei Minuten erledigen",
+          "paragraphs": [
+            "Mit dieser Reihenfolge sitzen Visa-Pakete, Abschlussarbeiten und Verträge sofort perfekt:"
+          ],
+          "bullets": [
+            "Schritt 1: Dateien in Organize PDF oder Merge PDF sammeln und quere Seiten aufrichten.",
+            "Schritt 2: Leerseiten und Dubletten gezielt über Delete PDF Pages entfernen.",
+            "Schritt 3: Graue Scanner-Ränder oder Druck-Kopfzeilen per Crop PDF abschneiden.",
+            "Schritt 4: Durchgehende Nummern in Add Page Numbers setzen und Seite 1 aussparen.",
+            "Schritt 5: Bei Bedarf in Compress PDF verkleinern oder mit Protect PDF verschlüsseln."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Typische Fehler vermeiden und lokale Privatsphäre wahren",
+          "paragraphs": [
+            "Verzichte auf Browser-‚Als PDF drucken‘, da dabei vektorielle Schrift zu Pixeln verkommt und klickbare Inhaltsverzeichnisse verloren gehen.",
+            "Weil pdf-lib sämtliche Änderungen direkt im Browser-RAM vornimmt, verlassen vertrauliche Zeugnisse, Verträge und Finanzakten niemals deinen Computer.",
+            "Kontrolliere nach dem Download kurz Seitenanzahl, Reihenfolge und Position der Seitenzahlen, bevor du das fertige Paket einreichst.",
+            "Überprüfen Sie nach dem Speichern kurz Seitennummerierung, Beschnitt und Drehung im Viewer, damit keine wichtigen Fußnoten oder Tabellenränder verloren gehen und das Dokument sauber gedruckt wird."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Werden Texte durch Löschen oder Sortieren unscharf?",
+          "answer": "Nein. Delete, Reorder, Rotate, Organize und Crop PDF kopieren native Vektorstrukturen komplett verlustfrei."
+        },
+        {
+          "question": "Lässt sich das Deckblatt bei der Nummerierung auslassen?",
+          "answer": "Ja, aktiviere in Add Page Numbers die Option ‚Erste Seite überspringen‘, damit erst Seite 2 nummeriert wird."
+        },
+        {
+          "question": "Kann ich gelöschte Seiten vor dem Speichern zurückholen?",
+          "answer": "Ja, deine Originaldatei bleibt unberührt; erst der Export schließt abgewählte Seiten aus."
+        }
+      ],
+      "conclusion": [
+        "Seiten ordnen, zuschneiden und nummerieren klappt lokal in Sekunden und ohne Qualitätsverlust. Teste Organize PDF, Delete PDF Pages, Crop PDF und Add Page Numbers kostenlos."
+      ]
+    },
+    "it": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "it",
+      "slug": "organizzare-eliminare-ritagliare-numerare-pagine-pdf",
+      "title": "Organizzare, eliminare, ritagliare e numerare pagine PDF",
+      "shortTitle": "Organizzare e numerare PDF",
+      "category": "Guide di organizzazione",
+      "tags": [
+        "Eliminare pagine PDF",
+        "Organizzare PDF",
+        "Ritagliare PDF",
+        "Numeri di pagina"
+      ],
+      "seoTitle": "Organizza, elimina, ritaglia e numera pagine PDF",
+      "seoDescription": "Sistema PDF disordinati in locale: elimina pagine bianche, riordina sezioni, ritaglia margini con Crop PDF e aggiungi numeri di pagina senza perdite.",
+      "keywords": [
+        "eliminare pagine PDF gratis",
+        "organizzare pagine PDF",
+        "aggiungere numeri pagina PDF",
+        "ritagliare margini PDF"
+      ],
+      "featuredImageAlt": "Guida visiva per eliminare, riordinare, ritagliare e numerare pagine PDF nel browser",
+      "visualGuideAlt": "Flusso in quattro fasi: eliminare bianche, riordinare miniature, ritagliare CropBox e numerare",
+      "visualGuideCaption": "Unisci riordino visivo, eliminazione pagine vuote, ritaglio vettoriale CropBox e numerazione senza perdita.",
+      "excerpt": "Rimuovi fogli bianchi, raddrizza scansioni capovolte, taglia margini larghi e numera tesi o fascicoli senza perdere nitidezza.",
+      "readTime": "4 min",
+      "intro": [
+        "Quando unisci report o scansioni documenti raramente ottieni un PDF pronto al primo tentativo: pagine bianche intermedie, certificati ruotati, allegati fuori ordine, bordi spessi e mancanza di numerazione si accumulano subito.",
+        "Usare la stampa virtuale in PDF sgrana i font e distrugge i link. Gli strumenti senza perdita di PDF-Converter7 modificano direttamente gli oggetti pdf-lib nella RAM del browser."
+      ],
+      "sections": [
+        {
+          "heading": "Quattro passaggi chiave per ripulire un PDF senza perdita",
+          "paragraphs": [
+            "1. Eliminare pagine superflue: in Delete PDF Pages clicca sulle miniature vuote o inserisci intervalli come 2, 5-7 mantenendo link e testo nativo intatti.",
+            "2. Riordinare, ruotare e duplicare: Organize PDF riunisce più file, sposta le anteprime, gira le scansioni di 90°, 180° o 270° e clona separatori con Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Ritagliare margini e 4. Numerare le pagine",
+              "paragraphs": [
+                "Crop PDF regola CropBox e MediaBox in modo vettoriale (ad esempio 6 % sui lati) migliorando la lettura da smartphone. Add Page Numbers applica poi piè di pagina come Pagina 1 di 10 saltando la copertina."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Flusso completo di pulizia in due minuti",
+          "paragraphs": [
+            "Segui questa sequenza per fascicoli universitari, visti o contratti:"
+          ],
+          "bullets": [
+            "Passo 1: Unisci i documenti in Organize PDF o Merge PDF e raddrizza eventuali pagine storte.",
+            "Passo 2: Rimuovi fogli bianchi o doppi tramite Delete PDF Pages.",
+            "Passo 3: Taglia bordi scuri dello scanner o intestazioni ripetute con Crop PDF.",
+            "Passo 4: Aggiungi la numerazione continua con Add Page Numbers saltando la copertina.",
+            "Passo 5: Se serve, riduci il peso con Compress PDF o proteggi con Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Errori frequenti e privacy garantita in locale",
+          "paragraphs": [
+            "Evita il comando Stampa in PDF del browser perché trasforma caratteri nitidi in bitmap sfuocate e rimuove i segnalibri interni cliccabili.",
+            "Operando interamente tramite pdf-lib nella memoria locale, atti legali, diplomi e allegati bancari non lasciano mai il tuo dispositivo.",
+            "Controlla sempre numero di pagine e piè di pagina dopo il download prima di inviare il file."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Eliminare o riordinare pagine sfoca il testo del PDF?",
+          "answer": "No. Delete, Reorder, Rotate, Organize e Crop PDF copiano strutture vettoriali native senza rasterizzare."
+        },
+        {
+          "question": "Posso evitare di numerare la pagina di copertina?",
+          "answer": "Sì, spunta l'opzione per saltare la prima pagina in Add Page Numbers così la numerazione inizia da pagina 2."
+        },
+        {
+          "question": "Posso annullare una rimozione prima di scaricare?",
+          "answer": "Sì, il file originale sul disco resta intatto; vengono escluse pagine solo nella copia esportata."
+        }
+      ],
+      "conclusion": [
+        "Riordinare, ritagliare e numerare senza perdita richiede pochi secondi in locale. Apri Organize PDF, Delete PDF Pages, Crop PDF o Add Page Numbers gratis ora."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "pt",
+      "slug": "organizar-excluir-cortar-numerar-paginas-pdf",
+      "title": "Organizar, excluir, cortar e numerar páginas PDF",
+      "shortTitle": "Organizar e numerar PDF",
+      "category": "Guias de organização",
+      "tags": [
+        "Excluir páginas PDF",
+        "Organizar PDF",
+        "Cortar PDF",
+        "Números de página"
+      ],
+      "seoTitle": "Organize, exclua, corte e numere páginas PDF grátis",
+      "seoDescription": "Arrume PDFs bagunçados localmente: exclua páginas em branco, reordene seções, corte margens com Crop PDF e numere páginas sem perder qualidade.",
+      "keywords": [
+        "excluir páginas de PDF grátis",
+        "organizar páginas PDF",
+        "numerar páginas PDF",
+        "cortar margens PDF"
+      ],
+      "featuredImageAlt": "Guia visual para excluir, reordenar, cortar e numerar páginas PDF no navegador",
+      "visualGuideAlt": "Fluxo de quatro etapas: remover brancas, organizar miniaturas, cortar CropBox e numerar",
+      "visualGuideCaption": "Combine reordenação visual, exclusão de folhas vazias, corte vetorial CropBox e paginação sem perda.",
+      "excerpt": "Remova folhas em branco, endireite escaneamentos, apare margens largas e numere TCCs ou processos sem perda de nitidez.",
+      "readTime": "4 min",
+      "intro": [
+        "Ao juntar relatórios ou escanear papéis, raramente surge um PDF pronto na primeira tentativa: aparecem folhas em branco, certificados de lado, anexos fora de ordem, bordas grossas e falta de numeração no rodapé.",
+        "Usar Imprimir em PDF deixa fontes borradas e apaga links. As ferramentas sem perda do PDF-Converter7 editam objetos pdf-lib nativos diretamente na RAM."
+      ],
+      "sections": [
+        {
+          "heading": "Quatro etapas essenciais para limpar PDFs sem perda",
+          "paragraphs": [
+            "1. Excluir páginas indesejadas: no Delete PDF Pages clique em miniaturas vazias ou informe intervalos como 2, 5-7 mantendo links e texto selecionável intactos.",
+            "2. Reordenar, girar e duplicar: no Organize PDF junte arquivos, mova miniaturas, gire folhas em 90°, 180° ou 270° e duplique divisores com Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Cortar margens e 4. Numerar páginas",
+              "paragraphs": [
+                "O Crop PDF ajusta CropBox e MediaBox em vetor (por exemplo 6 % nas bordas) para melhorar a leitura no celular. Depois o Add Page Numbers grava Página 1 de 10 e permite pular a capa."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Fluxo completo de organização em dois minutos",
+          "paragraphs": [
+            "Siga esta ordem para pacotes de visto, teses ou contratos:"
+          ],
+          "bullets": [
+            "Passo 1: Junte os arquivos no Organize PDF ou Merge PDF e endireite páginas viradas.",
+            "Passo 2: Apague folhas em branco ou repetidas usando Delete PDF Pages.",
+            "Passo 3: Corte bordas escuras de scanner ou cabeçalhos repetidos com Crop PDF.",
+            "Passo 4: Aplique numeração contínua no Add Page Numbers ignorando a capa.",
+            "Passo 5: Se precisar, reduza com Compress PDF ou proteja com Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Erros comuns e vantagem da privacidade local",
+          "paragraphs": [
+            "Evite a impressão virtual do navegador porque transforma texto nítido em imagem e apaga sumários clicáveis úteis para avaliadores.",
+            "Como o pdf-lib edita a árvore de páginas apenas na memória local, diplomas, contratos e anexos bancários nunca são enviados a servidores externos.",
+            "Confira rapidamente a contagem de páginas e a numeração no rodapé antes de enviar seu PDF final."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Excluir ou reordenar páginas deixa o PDF embaçado?",
+          "answer": "Não. Delete, Reorder, Rotate, Organize e Crop PDF copiam estruturas vetoriais nativas sem rasterizar."
+        },
+        {
+          "question": "Posso pular a capa ao numerar páginas?",
+          "answer": "Sim, marque pular primeira página no Add Page Numbers para iniciar a numeração na folha 2."
+        },
+        {
+          "question": "Posso desfazer exclusões antes de baixar?",
+          "answer": "Sim, o arquivo original no disco nunca muda; apenas a cópia exportada exclui as páginas selecionadas."
+        }
+      ],
+      "conclusion": [
+        "Organizar, cortar e numerar sem perda leva segundos no navegador. Abra Organize PDF, Delete PDF Pages, Crop PDF ou Add Page Numbers grátis."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "nl",
+      "slug": "pdf-paginas-ordenen-verwijderen-bijsnijden-nummeren",
+      "title": "PDF-pagina's ordenen, verwijderen, bijsnijden en nummeren",
+      "shortTitle": "PDF-pagina's ordenen",
+      "category": "Organisatiegidsen",
+      "tags": [
+        "PDF-pagina's verwijderen",
+        "PDF ordenen",
+        "PDF bijsnijden",
+        "Paginanummers"
+      ],
+      "seoTitle": "PDF-pagina's verwijderen, ordenen, bijsnijden & nummeren",
+      "seoDescription": "Ruim rommelige PDF's lokaal op: verwijder lege pagina's, herschik secties visueel, snijd marges bij met Crop PDF en nummer pagina's zonder kwaliteitsverlies.",
+      "keywords": [
+        "PDF pagina's verwijderen gratis",
+        "PDF pagina's ordenen",
+        "paginanummers PDF toevoegen",
+        "PDF marges bijsnijden"
+      ],
+      "featuredImageAlt": "Visuele gids voor het verwijderen, herschikken, bijsnijden en nummeren van PDF-pagina's",
+      "visualGuideAlt": "Vierstaps PDF-opruiming: lege bladen wissen, miniaturen ordenen, CropBox bijsnijden en nummeren",
+      "visualGuideCaption": "Combineer visueel herschikken, wissen van lege bladen, vector-CropBox en paginering zonder verlies.",
+      "excerpt": "Verwijder lege scanpagina's, zet scheve scans recht, snijd brede randen bij en nummer scripties of dossiers verliesvrij in je browser.",
+      "readTime": "4 min",
+      "intro": [
+        "Bij het bundelen van rapporten of scannen van papieren komt er zelden direct een nette PDF uit: dubbelzijdige scanners voegen lege bladen toe, een certificaat staat gedraaid, bijlagen staan verkeerd, marges zijn te breed en onderaan ontbreken consistente paginanummers.",
+        "Print-naar-PDF maakt scherpe letters wazig en vernielt klikbare links. De verliesvrije tools van PDF-Converter7 bewerken native pdf-lib-paginaobjecten direct in het geheugen van je browser."
+      ],
+      "sections": [
+        {
+          "heading": "Vier belangrijke stappen om een PDF verliesvrij op te ruimen",
+          "paragraphs": [
+            "1. Ongewenste of lege pagina's wissen: klik in Delete PDF Pages de lege miniaturen aan of typ bereiken zoals 2, 5-7. Hyperlinks en digitale tekst blijven volledig intact.",
+            "2. Herschikken, draaien en dupliceren: voeg in Organize PDF meerdere bestanden samen, sleep miniaturen, draai scans 90°, 180° of 270° en kloon scheidingsbladen met Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Marges bijsnijden en 4. Paginanummers toevoegen",
+              "paragraphs": [
+                "Crop PDF past de vectoriële CropBox en MediaBox aan (bijvoorbeeld 6 % rondom) zodat tekst groter oogt op telefoons. Add Page Numbers voegt vervolgens voetteksten zoals Pagina 1 van 10 toe — optioneel zonder voorblad."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "De volledige opruimroutine in twee minuten",
+          "paragraphs": [
+            "Gebruik deze logische volgorde voor visumpakketten, scripties en contracten:"
+          ],
+          "bullets": [
+            "Stap 1: Voeg documenten samen in Organize PDF of Merge PDF en draai scheve pagina's recht.",
+            "Stap 2: Verwijder lege of overbodige vellen via Delete PDF Pages.",
+            "Stap 3: Snijd donkere scannerranden of herhaalde kopteksten weg met Crop PDF.",
+            "Stap 4: Plaats doorlopende nummers via Add Page Numbers met overslaan van de omslag.",
+            "Stap 5: Verklein zo nodig met Compress PDF of beveilig met Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Veelgemaakte fouten vermijden en lokale privacy",
+          "paragraphs": [
+            "Vermijd browser-Afdrukken als PDF omdat scherpe vectortekst verandert in onscherpe pixels en handige bladwijzers verdwijnen voor beoordelaars.",
+            "Doordat pdf-lib elke aanpassing in je eigen browsergeheugen uitvoert, verlaten vertrouwelijke diploma's, contracten en bankstukken nooit je computer.",
+            "Controleer na het downloaden altijd even het paginatal en de voetteksten voordat je het pakket indient."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Maakt het verwijderen of herschikken van pagina's de tekst wazig?",
+          "answer": "Nee. Delete, Reorder, Rotate, Organize en Crop PDF kopiëren native vectorstructuren zonder rasterconversie."
+        },
+        {
+          "question": "Kan ik het voorblad overslaan bij het nummeren?",
+          "answer": "Ja, vink Eerste pagina overslaan aan in Add Page Numbers zodat de nummering op pagina 2 begint."
+        },
+        {
+          "question": "Kan ik verwijderingen ongedaan maken voor het downloaden?",
+          "answer": "Ja, je originele bestand op schijf blijft ongewijzigd; alleen de geëxporteerde kopie laat de gekozen pagina's weg."
+        }
+      ],
+      "conclusion": [
+        "Ordenen, bijsnijden en nummeren zonder kwaliteitsverlies duurt slechts seconden. Open Organize PDF, Delete PDF Pages, Crop PDF of Add Page Numbers gratis."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "ru",
+      "slug": "organizovat-udalit-obrezat-pronumerovat-pdf",
+      "title": "Как организовать, удалить, обрезать и пронумеровать страницы PDF",
+      "shortTitle": "Организация и нумерация PDF",
+      "category": "Руководства по организации",
+      "tags": [
+        "Удалить страницы PDF",
+        "Организовать PDF",
+        "Обрезать PDF",
+        "Номера страниц"
+      ],
+      "seoTitle": "Удалить, упорядочить, обрезать и пронумеровать PDF",
+      "seoDescription": "Приведите PDF в порядок локально: удалите пустые листы, переставьте разделы, обрежьте поля в Crop PDF и добавьте нумерацию страниц без потери качества.",
+      "keywords": [
+        "удалить страницы из PDF",
+        "организовать страницы PDF",
+        "добавить номера страниц PDF",
+        "обрезать поля PDF"
+      ],
+      "featuredImageAlt": "Наглядное руководство по удалению, сортировке, обрезке и нумерации страниц PDF в браузере",
+      "visualGuideAlt": "Четырёхэтапный процесс очистки PDF: удаление пустых листов, сортировка миниатюр, CropBox и нумерация",
+      "visualGuideCaption": "Совмещайте перестановку миниатюр, удаление пустых страниц, векторную обрезку CropBox и нумерацию без потерь.",
+      "excerpt": "Уберите пустые сканы, поверните перевёрнутые листы, обрежьте широкие поля и пронумеруйте диплом или пакет документов без потери резкости.",
+      "readTime": "4 мин",
+      "intro": [
+        "Сводка отчётов или сканирование бумаг редко дают идеальный PDF с первой попытки: двусторонний сканер вставляет пустые листы, справка оказывается боком, приложения перепутаны, поля занимают экран, а внизу нет единой нумерации страниц.",
+        "Виртуальная печать в PDF размывает шрифты и ломает ссылки. Инструменты без потерь на PDF-Converter7 напрямую меняют нативные объекты pdf-lib прямо в оперативной памяти браузера."
+      ],
+      "sections": [
+        {
+          "heading": "Четыре ключевых шага очистки PDF без пересжатия",
+          "paragraphs": [
+            "1. Удаление лишних или пустых страниц: в Delete PDF Pages отмечайте пустые миниатюры или вводите диапазоны вроде 2, 5-7, чтобы сохранить все гиперссылки и цифровой текст.",
+            "2. Перестановка, поворот и дублирование: в Organize PDF объединяйте несколько файлов, перетаскивайте миниатюры, поворачивайте сканы на 90°, 180° или 270° и клонируйте разделители через Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Обрезка полей и 4. Нумерация страниц",
+              "paragraphs": [
+                "Crop PDF корректирует векторные рамки CropBox и MediaBox (например на 6 % по краям), чтобы текст крупнее читался на смартфонах. Затем Add Page Numbers добавляет подвал вида Страница 1 из 10 с возможностью пропустить обложку."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Полный цикл приведения файла в порядок за две минуты",
+          "paragraphs": [
+            "Этот порядок идеально подходит для визовых пакетов, диссертаций и договоров:"
+          ],
+          "bullets": [
+            "Шаг 1: Соберите файлы в Organize PDF или Merge PDF и выровняйте повёрнутые листы.",
+            "Шаг 2: Удалите пустые или дублирующиеся страницы с помощью Delete PDF Pages.",
+            "Шаг 3: Срежьте тёмные рамки сканера или лишние колонтитулы через Crop PDF.",
+            "Шаг 4: Добавьте сквозную нумерацию в Add Page Numbers, пропустив титульный лист.",
+            "Шаг 5: При необходимости сожмите файл в Compress PDF или зашифруйте в Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Частые ошибки и преимущество локальной приватности",
+          "paragraphs": [
+            "Избегайте сохранения через печать браузера, поскольку она превращает чёткий векторный текст в размытый растр и уничтожает кликабельные оглавления.",
+            "Поскольку pdf-lib изменяет дерево страниц внутри локальной памяти браузера, дипломы, контракты и банковские выписки никогда не отправляются на сторонние серверы.",
+            "После скачивания быстро проверьте итоговое количество страниц, их ориентацию и положение номеров в подвале перед отправкой.",
+            "После сохранения файла обязательно просмотрите первую, среднюю и последнюю страницы, чтобы убедиться в правильной нумерации, аккуратной обрезке полей и сохранности всех нижних колонтитулов."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Становится ли текст размытым после удаления или перестановки страниц?",
+          "answer": "Нет. Delete, Reorder, Rotate, Organize и Crop PDF копируют нативные векторные структуры без растеризации."
+        },
+        {
+          "question": "Можно ли не ставить номер на титульном листе?",
+          "answer": "Да, отметьте пропуск первой страницы в Add Page Numbers, и нумерация аккуратно начнётся со второй."
+        },
+        {
+          "question": "Можно ли отменить удаление до скачивания?",
+          "answer": "Да, исходный файл на диске остаётся нетронутым — исключаются страницы только в скачиваемой копии."
+        }
+      ],
+      "conclusion": [
+        "Упорядочить, обрезать и пронумеровать страницы без потерь можно за секунды. Откройте Organize PDF, Delete PDF Pages, Crop PDF или Add Page Numbers бесплатно."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "ar",
+      "slug": "tanzim-hadhf-qass-tarqim-safahat-pdf",
+      "title": "تنظيم وحذف وقص وترقيم صفحات PDF دون فقدان الجودة",
+      "shortTitle": "تنظيم وترقيم صفحات PDF",
+      "category": "أدلة التنظيم",
+      "tags": [
+        "حذف صفحات PDF",
+        "تنظيم PDF",
+        "قص PDF",
+        "أرقام الصفحات"
+      ],
+      "seoTitle": "تنظيم وحذف وقص وترقيم صفحات PDF مجاناً",
+      "seoDescription": "رتّب ملفات PDF محلياً: احذف الصفحات الفارغة وأعد ترتيب الأقسام وقص الهوامش عبر Crop PDF وأضف أرقام الصفحات دون أي فقدان في الدقة.",
+      "keywords": [
+        "حذف صفحات من PDF مجاناً",
+        "تنظيم صفحات PDF",
+        "ترقيم صفحات PDF",
+        "قص هوامش PDF"
+      ],
+      "featuredImageAlt": "دليل مرئي لحذف وترتيب وقص وترقيم صفحات PDF مباشرة داخل المتصفح",
+      "visualGuideAlt": "سير عمل من أربع مراحل: حذف الفارغ وتنظيم المصغرات وقص CropBox وترقيم الصفحات",
+      "visualGuideCaption": "ادمج الترتيب المرئي وحذف الصفحات الزائدة والقص المتجهي CropBox والترقيم دون فقدان.",
+      "excerpt": "تخلّص من الصفحات البيضاء وعدّل المسح المائل وقص الهوامش الواسعة ورقّم الرسائل أو المعاملات بدقة كاملة داخل المتصفح.",
+      "readTime": "4 دقائق",
+      "intro": [
+        "نادراً ما ينتج عن دمج التقارير أو مسح الأوراق ملف PDF جاهز من أول مرة: فالمسح المزدوج يترك صفحات بيضاء، وقد تظهر شهادة مقلوبة، أو ملاحق غير مرتبة، أو هوامش عريضة مع غياب ترقيم الصفحات في الأسفل.",
+        "الطباعة الافتراضية إلى PDF تشوّش الخطوط وتحذف الروابط. أما أدوات PDF-Converter7 فتعدّل كائنات pdf-lib الأصلية مباشرة داخل ذاكرة متصفحك دون فقدان الجودة."
+      ],
+      "sections": [
+        {
+          "heading": "أربع خطوات أساسية لتنظيف PDF دون إعادة ضغط",
+          "paragraphs": [
+            "1. حذف الصفحات الفارغة أو الزائدة: في Delete PDF Pages انقر على المصغرات غير المرغوبة أو أدخل نطاقات مثل 2, 5-7 مع الحفاظ التام على الروابط والنصوص الأصلية.",
+            "2. الترتيب والتدوير والتكرار: يجمع Organize PDF عدة ملفات ويتيح سحب الصفحات وتدوير المسح 90° أو 180° أو 270° ونسخ الفواصل عبر Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. قص الهوامش و4. ترقيم الصفحات",
+              "paragraphs": [
+                "يضبط Crop PDF حدود CropBox وMediaBox المتجهية (مثل 6% من الحواف) ليصبح النص أكبر على الهواتف. ثم يضيف Add Page Numbers تذييلاً مثل صفحة 1 من 10 مع خيار تخطي الغلاف."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "تنظيف كامل للمستند خلال دقيقتين",
+          "paragraphs": [
+            "اتبع هذا التسلسل لتجهيز ملفات التأشيرات والرسائل الجامعية والعقود:"
+          ],
+          "bullets": [
+            "الخطوة 1: اجمع المستندات في Organize PDF أو Merge PDF وعدّل الصفحات المائلة.",
+            "الخطوة 2: احذف الأوراق البيضاء أو المكررة عبر Delete PDF Pages.",
+            "الخطوة 3: قص ظلال الماسح الضوئي أو الترويسات المكررة باستخدام Crop PDF.",
+            "الخطوة 4: أضف الترقيم المتسلسل في Add Page Numbers مع تخطي صفحة الغلاف.",
+            "الخطوة 5: عند الحاجة قلّل الحجم بـ Compress PDF أو شفّر بـ Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "أخطاء شائعة وميزة الخصوصية المحلية",
+          "paragraphs": [
+            "تجنّب أمر الطباعة إلى PDF في المتصفح لأنه يحوّل الخطوط الواضحة إلى صور نقطية ويلغي الفهارس التفاعلية المفيدة للمراجعين.",
+            "بما أن مكتبة pdf-lib تجري كل تعديل داخل ذاكرة جهازك المحلية، فإن الشهادات والعقود والكشوف البنكية لا تغادر متصفحك مطلقاً.",
+            "بعد تنزيل الملف راجع عدد الصفحات النهائي واتجاهها ومكان أرقام التذييل للتأكد من جاهزية المستند للإرسال الرسمي.",
+            "بعد حفظ النسخة المرتّبة، تصفّح الصفحات الأولى والوسطى والأخيرة للتحقق من تسلسل الأرقام وتوازن الهوامش المقصوصة وبقاء جميع الحواشي السفلية كاملة وواضحة قبل الإرسال."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يؤدي حذف الصفحات أو ترتيبها إلى ضبابية النص؟",
+          "answer": "لا. تنسخ أدوات Delete وReorder وRotate وOrganize وCrop PDF الهياكل المتجهية الأصلية دون تحويلها إلى صور."
+        },
+        {
+          "question": "هل يمكن تخطي صفحة الغلاف عند الترقيم؟",
+          "answer": "نعم، فعّل خيار تخطي الصفحة الأولى في Add Page Numbers ليبدأ الترقيم من الصفحة الثانية."
+        },
+        {
+          "question": "هل يمكن التراجع عن الحذف قبل التنزيل؟",
+          "answer": "نعم، لا يتغير الملف الأصلي على جهازك أبداً بل تُستبعد الصفحات من النسخة المصدرة فقط."
+        }
+      ],
+      "conclusion": [
+        "ترتيب وقص وترقيم الصفحات دون فقدان يتم في ثوانٍ محلياً. افتح Organize PDF أو Delete PDF Pages أو Crop PDF أو Add Page Numbers مجاناً."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "zh",
+      "slug": "zhengli-shanchu-caijian-bianma-pdf-yemian",
+      "title": "整理、删除、裁剪与编号PDF页面：无损排版指南",
+      "shortTitle": "PDF页面整理与编号",
+      "category": "页面整理指南",
+      "tags": [
+        "删除PDF页面",
+        "整理PDF",
+        "裁剪PDF",
+        "PDF页码"
+      ],
+      "seoTitle": "免费无损整理、删除、裁剪与添加PDF页码",
+      "seoDescription": "直接在浏览器本地轻松整理杂乱PDF：删除空白页、可视化调整页面顺序、用Crop PDF矢量裁剪白边并添加自定义页码，绝不降低文字清晰度，安全免费免上传。",
+      "keywords": [
+        "免费删除PDF页面",
+        "在线整理PDF",
+        "PDF添加页码",
+        "裁剪PDF白边"
+      ],
+      "featuredImageAlt": "在浏览器中删除、重排、裁剪和编号PDF页面的操作指南",
+      "visualGuideAlt": "四步PDF清理流程：删空白页、排缩略图、矢量CropBox裁剪与添加页码",
+      "visualGuideCaption": "结合缩略图拖拽排序、空白页删除、矢量CropBox裁剪与页码标注，全程无损。",
+      "excerpt": "删掉扫描空白页、扶正倒置证书、裁掉宽大白边并为论文或合同加上连续页码，全程不损失清晰度。",
+      "readTime": "4 分钟",
+      "intro": [
+        "合并多份报告或双面扫描纸质材料时，往往会夹杂空白隔页、横置证书、错序附录、宽大扫描黑边以及缺少统一页码。",
+        "用浏览器“打印为PDF”会把矢量文字变成模糊位图并丢失链接；PDF-Converter7的无损工具直接在内存里修改pdf-lib原生页面树。"
+      ],
+      "sections": [
+        {
+          "heading": "无损清理PDF的四个核心步骤",
+          "paragraphs": [
+            "1. 删除空白或多余页面：在Delete PDF Pages点击缩略图或输入范围如2, 5-7，保留超链接与原文字。",
+            "2. 重排、旋转与复制：在Organize PDF合并多文件、拖动排序、旋转90°/180°/270°并用Duplicate PDF Pages复制分隔页。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. 矢量裁剪白边与 4. 添加页码",
+              "paragraphs": [
+                "Crop PDF调整矢量CropBox与MediaBox（如四边各裁6%），让手机阅读字号更大；再用Add Page Numbers添加“第1页/共10页”并跳过封面。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "两分钟完成完整提交包整理",
+          "paragraphs": [
+            "按以下顺序整理签证材料、毕业论文或合同包最省心："
+          ],
+          "bullets": [
+            "步骤1：在Organize PDF或Merge PDF汇总文件并扶正横置页面。",
+            "步骤2：用Delete PDF Pages移除空白页或重复页。",
+            "步骤3：用Crop PDF裁去扫描黑边或多余页眉页脚。",
+            "步骤4：在Add Page Numbers添加连续页码并跳过首页封面。",
+            "步骤5：按需用Compress PDF压缩体积或用Protect PDF加密。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "避免常见误区与本地隐私优势",
+          "paragraphs": [
+            "尽量不要用系统虚拟打印导出，否则高清字体会栅格化变糊且丢失可点击目录。",
+            "由于pdf-lib完全在浏览器内存修改页面结构，成绩单、合同与银行材料绝不上传服务器。"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "删除或重排页面会让PDF变模糊吗？",
+          "answer": "不会，Delete、Reorder、Rotate、Organize和Crop PDF无损复制原生矢量结构。"
+        },
+        {
+          "question": "加页码时可以跳过封面第一页吗？",
+          "answer": "可以，在Add Page Numbers勾选跳过封面，页码将从第2页整齐开始。"
+        },
+        {
+          "question": "下载前可以反悔撤销删除吗？",
+          "answer": "可以，本地原文件始终不受影响，只有导出副本会排除所选页。"
+        }
+      ],
+      "conclusion": [
+        "无损排序、裁剪与编号只需几秒。立即免费打开PDF-Converter7的Organize PDF、Delete PDF Pages、Crop PDF或Add Page Numbers。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "ja",
+      "slug": "pdf-page-seiri-sakujo-toriming-bangou",
+      "title": "PDFページの整理・削除・トリミング・ページ番号付け完全ガイド",
+      "shortTitle": "PDFページ整理・番号付け",
+      "category": "整理ガイド",
+      "tags": [
+        "PDFページ削除",
+        "PDF整理",
+        "PDFトリミング",
+        "ページ番号"
+      ],
+      "seoTitle": "PDFのページ整理・削除・余白トリミング・番号付け無料",
+      "seoDescription": "ブラウザ内で白紙ページ削除、サムネイル並べ替え、Crop PDFによる余白トリミング、ページ番号追加を画質劣化なし・アップロードなしで実行できます。",
+      "keywords": [
+        "PDF ページ削除 無料",
+        "PDF ページ 整理",
+        "PDF ページ番号 追加",
+        "PDF 余白 トリミング"
+      ],
+      "featuredImageAlt": "ブラウザ上でPDFページの削除・並べ替え・トリミング・番号付けを行う図解",
+      "visualGuideAlt": "白紙削除・サムネイル整理・CropBoxトリミング・番号付けの4段階フロー",
+      "visualGuideCaption": "視覚的な並べ替え、不要ページ削除、ベクターCropBox調整、番号付けを無劣化で連携できます。",
+      "excerpt": "白紙スキャン削除、横向き修正、余白カット、論文や契約書へのページ番号付けを画質劣化ゼロで完了できます。",
+      "readTime": "4分",
+      "intro": [
+        "資料の結合や両面スキャンでは、白紙ページ混入・横向き・順番違い・広い余白・ページ番号漏れといった手直しがよく発生します。",
+        "ブラウザのPDF印刷は文字を画像化しリンクも消えます。PDF-Converter7の無劣化ツールはメモリ内でpdf-libのページ構造を直接編集します。"
+      ],
+      "sections": [
+        {
+          "heading": "画質劣化ゼロでPDFを整える4つの基本操作",
+          "paragraphs": [
+            "1. 不要・白紙ページの削除：Delete PDF Pagesでサムネイル選択や「2, 5-7」指定すればリンクと文字を維持したまま除外できます。",
+            "2. 並べ替え・回転・複製：Organize PDFで複数PDFを結合し、移動・90°/180°/270°回転・Duplicate PDF Pagesによる複製が行えます。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. 余白トリミングと 4. ページ番号付与",
+              "paragraphs": [
+                "Crop PDFはベクターCropBox/MediaBoxを調整（例：外周6%カット）しスマホでの視認性を向上。Add Page Numbersでは表紙スキップ付きで「Page 1 of 10」などを付与できます。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "2分で終わる提出用PDFの仕上げ手順",
+          "paragraphs": [
+            "ビザ書類や論文・契約書は以下の順で整えると効率的です。"
+          ],
+          "bullets": [
+            "手順1：Organize PDFまたはMerge PDFで集約し傾いたページを回転修正。",
+            "手順2：Delete PDF Pagesで白紙・重複ページを削除。",
+            "手順3：Crop PDFでスキャンの黒枠や不要ヘッダーをカット。",
+            "手順4：Add Page Numbersで表紙を除いた通し番号を追加。",
+            "手順5：必要に応じてCompress PDF圧縮やProtect PDF暗号化を実施。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "よくある失敗とローカル処理の安全性",
+          "paragraphs": [
+            "仮想PDF印刷はシャープな文字をビットマップ化し目次リンクも失うため避けましょう。",
+            "pdf-libがブラウザRAM内だけで処理するため、成績表や契約書・銀行資料は外部へ一切送信されません。"
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "削除や並べ替えで文字がぼやけませんか？",
+          "answer": "いいえ。Delete・Reorder・Rotate・Organize・Crop PDFはいずれもベクター構造を無劣化で複製します。"
+        },
+        {
+          "question": "表紙を飛ばして2ページ目から番号を振れますか？",
+          "answer": "はい。Add Page Numbersで1ページ目スキップを有効にできます。"
+        },
+        {
+          "question": "ダウンロード前に削除を取り消せますか？",
+          "answer": "はい。元ファイルは変更されず、書き出しコピーからのみ選択ページが除外されます。"
+        }
+      ],
+      "conclusion": [
+        "無劣化での整理・トリミング・番号付けは数秒で完了します。PDF-Converter7の各整理ツールをぜひ無料で活用してください。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "ko",
+      "slug": "pdf-peiji-jeongni-sakje-jareugi-beonho-maegigi",
+      "title": "PDF 페이지 정리·삭제·자르기·페이지 번호 매기기 가이드",
+      "shortTitle": "PDF 정리 및 번호 가이드",
+      "category": "정리 가이드",
+      "tags": [
+        "PDF 페이지 삭제",
+        "PDF 정리",
+        "PDF 자르기",
+        "페이지 번호"
+      ],
+      "seoTitle": "PDF 페이지 삭제·정리·자르기·번호 매기기 무료",
+      "seoDescription": "화질 손실 없이 브라우저에서 빈 페이지를 삭제하고, 섹션 순서를 바꾸며, Crop PDF로 여백을 잘라내고 맞춤형 페이지 번호까지 추가하세요.",
+      "keywords": [
+        "PDF 페이지 삭제 무료",
+        "PDF 페이지 정리",
+        "PDF 페이지 번호 넣기",
+        "PDF 여백 자르기"
+      ],
+      "featuredImageAlt": "브라우저에서 PDF 페이지를 삭제, 재정렬, 자르기, 번호 매기기하는 시각 가이드",
+      "visualGuideAlt": "빈 페이지 삭제, 썸네일 정리, CropBox 자르기, 페이지 번호의 4단계 PDF 정리 흐름",
+      "visualGuideCaption": "시각적 순서 변경, 빈 시트 삭제, 벡터 CropBox 자르기, 페이지 번호 부여를 무손실로 결합합니다.",
+      "excerpt": "빈 스캔 페이지 제거, 거꾸로 된 문서 회전, 넓은 여백 자르기, 논문·법률 묶음 번호 매기기를 화질 저하 없이 끝내는 법을 안내합니다.",
+      "readTime": "4분",
+      "intro": [
+        "여러 보고서를 합치거나 종이 서류를 스캔하면 한 번에 완벽한 제출용 PDF가 나오지 않습니다. 양면 스캐너가 빈 페이지를 끼워 넣고, 증명서 하나가 옆으로 누워 있으며, 부록 순서가 꼬이고 넓은 여백에 페이지 번호까지 빠져 있기 일쑤입니다.",
+        "이때 브라우저의 PDF 인쇄로 다시 저장하면 선명한 글꼴이 흐려지고 하이퍼링크가 사라집니다. PDF-Converter7의 무손실 정리 도구는 브라우저 메모리 안에서 pdf-lib 네이티브 페이지 객체를 직접 수정합니다."
+      ],
+      "sections": [
+        {
+          "heading": "재압축 없이 PDF를 정리하는 4가지 핵심 단계",
+          "paragraphs": [
+            "1. 빈 페이지 및 불필요한 쪽 삭제: Delete PDF Pages에서 썸네일을 눌러 고르거나 2, 5-7처럼 범위를 입력하면 남은 하이퍼링크와 디지털 텍스트를 그대로 지킬 수 있습니다.",
+            "2. 순서 변경·회전·복제: Organize PDF에서 여러 PDF를 합치고 드래그해 배치하며 90°, 180°, 270° 회전하고 Duplicate PDF Pages로 구분선이나 양식을 복제합니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. 여백 자르기와 4. 페이지 번호 추가",
+              "paragraphs": [
+                "Crop PDF는 벡터 CropBox와 MediaBox 경계를 조절해(예: 사방 6% 절단) 모바일 화면에서도 글자가 시원하게 보이게 만듭니다. 그다음 Add Page Numbers로 표지를 건너뛰며 Page 1 of 10 같은 깔끔한 바닥글을 찍습니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "2분 만에 끝내는 제출용 문서 정리 순서",
+          "paragraphs": [
+            "비자 신청 묶음, 졸업 논문, 계약서 패키지는 아래 순서로 처리하면 가장 깔끔합니다."
+          ],
+          "bullets": [
+            "1단계: Organize PDF 또는 Merge PDF로 파일을 모으고 옆으로 돌아간 스캔을 똑바로 세웁니다.",
+            "2단계: Delete PDF Pages로 빈 페이지나 중복된 장을 손쉽게 빼냅니다.",
+            "3단계: Crop PDF로 어두운 스캐너 테두리나 반복되는 인쇄 머리글을 잘라냅니다.",
+            "4단계: Add Page Numbers에서 표지를 제외한 연속 페이지 번호를 깔끔하게 넣습니다.",
+            "5단계: 필요하면 Compress PDF로 용량을 맞추거나 Protect PDF로 AES-256 암호를 겁니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "자주 하는 실수와 로컬 개인정보 보호 장점",
+          "paragraphs": [
+            "웹 브라우저의 'PDF로 인쇄' 기능을 쓰면 선명한 벡터 글자가 흐릿한 비트맵으로 바뀌고 클릭 가능한 목차 링크까지 날아가 심사자에게 불편을 줍니다.",
+            "pdf-lib가 모든 페이지 트리 편집과 여백 수정을 기기 RAM에서만 수행하므로 학위 증명서, 계약서, 은행 일정표가 외부 서버로 전송되지 않아 안심할 수 있습니다.",
+            "정리를 마치고 내려받은 뒤에는 최종 페이지 수, 회전 방향, 바닥글 페이지 번호 위치를 뷰어에서 한 번 훑어보세요. 이렇게 확인하면 제출용 포트폴리오나 논문, 계약서 묶음에서 실수를 완전히 줄일 수 있습니다.",
+            "정리와 페이지 번호 삽입을 마친 뒤에는 저장한 PDF의 첫 페이지와 마지막 페이지를 열어 여백이 과도하게 잘리지 않았는지, 각주나 표 테두리가 온전히 남아 있는지, 번호 위치가 자연스러운지 꼭 점검하세요."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "페이지를 삭제하거나 순서를 바꾸면 글씨가 흐려지나요?",
+          "answer": "아니요. Delete, Reorder, Rotate, Organize, Crop PDF는 래스터화 없이 네이티브 벡터 구조를 그대로 복사합니다."
+        },
+        {
+          "question": "페이지 번호를 넣을 때 표지 첫 장은 건너뛸 수 있나요?",
+          "answer": "네, Add Page Numbers에서 첫 페이지 건너뛰기를 선택하면 2쪽부터 번호가 깔끔하게 시작됩니다."
+        },
+        {
+          "question": "내려받기 전에 삭제한 페이지를 되돌릴 수 있나요?",
+          "answer": "네, 내 기기의 원본 파일은 절대 바뀌지 않으며 내보내기 복사본에서만 선택한 페이지가 제외됩니다."
+        }
+      ],
+      "conclusion": [
+        "화질 저하 없는 정리, 여백 자르기, 번호 매기기는 브라우저에서 몇 초면 끝납니다. Organize PDF, Delete PDF Pages, Crop PDF, Add Page Numbers를 무료로 열어 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "hi",
+      "slug": "pdf-pages-organize-delete-crop-number-kaise-karen",
+      "title": "PDF पेज व्यवस्थित, डिलीट, क्रॉप और नंबर करने की पूरी गाइड",
+      "shortTitle": "PDF पेज ऑर्गनाइज़ गाइड",
+      "category": "ऑर्गनाइज़ेशन गाइड",
+      "tags": [
+        "PDF पेज डिलीट",
+        "PDF ऑर्गनाइज़",
+        "PDF क्रॉप",
+        "पेज नंबर"
+      ],
+      "seoTitle": "PDF पेज डिलीट, ऑर्गनाइज़, क्रॉप और नंबर मुफ्त",
+      "seoDescription": "बिना क्वालिटी खोए ब्राउज़र में खाली पेज हटाएं, सेक्शन क्रम बदलें, Crop PDF से मार्जिन काटें और कस्टम पेज नंबर आसानी से जोड़ें—जीरो अपलोड।",
+      "keywords": [
+        "PDF पेज डिलीट मुफ्त",
+        "PDF पेज ऑर्गनाइज़",
+        "PDF में पेज नंबर जोड़ें",
+        "PDF मार्जिन क्रॉप"
+      ],
+      "featuredImageAlt": "ब्राउज़र में PDF पेज डिलीट, रीऑर्डर, क्रॉप और नंबर करने की विज़ुअल गाइड",
+      "visualGuideAlt": "चार-चरण PDF सफाई प्रक्रिया: खाली पन्ने हटाएं, थंबनेल सजाएं, CropBox काटें और नंबर लगाएं",
+      "visualGuideCaption": "थंबनेल रीऑर्डर, खाली पेज हटाना, वेक्टर CropBox क्रॉपिंग और बिना नुकसान पेज नंबरिंग को जोड़ें।",
+      "excerpt": "खाली स्कैन पेज हटाएं, उल्टे पन्ने सीधे करें, चौड़े मार्जिन काटें और थीसिस या लीगल बंडल पर बिना धुंधलापन पेज नंबर लगाएं।",
+      "readTime": "4 मिनट",
+      "intro": [
+        "कई रिपोर्ट जोड़ते समय या दस्तावेज़ स्कैन करने पर पहली बार में शायद ही साफ PDF मिले। डुप्लेक्स स्कैनर खाली पन्ने डाल देते हैं, कोई प्रमाणपत्र तिरछा आ जाता है, क्रम बिगड़ जाता है और नीचे पेज नंबर नहीं होते।",
+        "ब्राउज़र से 'Print to PDF' करने पर फॉन्ट धुंधले हो जाते हैं और लिंक खत्म हो जाते हैं। PDF-Converter7 के लॉसलेस टूल सीधे RAM में मूल pdf-lib पेज ऑब्जेक्ट बदलते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "बिना री-एन्कोडिंग PDF साफ करने के चार कदम",
+          "paragraphs": [
+            "1. अवांछित व खाली पेज हटाएं: Delete PDF Pages में थंबनेल चुनें या 2, 5-7 जैसी रेंज लिखें ताकि बचे लिंक व टेक्स्ट सुरक्षित रहें।",
+            "2. क्रम बदलें, घुमाएं व कॉपी करें: Organize PDF में कई PDF जोड़ें, थंबनेल खिसकाएं, स्कैन को 90°/180°/270° घुमाएं और Duplicate PDF Pages से डिवाइडर दोहराएं।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. मार्जिन क्रॉप और 4. पेज नंबर लगाना",
+              "paragraphs": [
+                "Crop PDF वेक्टर CropBox और MediaBox सीमाएं सेट करता है (जैसे 6% चारों ओर) जिससे मोबाइल स्क्रीन पर अक्षर बड़े दिखें। फिर Add Page Numbers कवर पेज छोड़कर Page 1 of 10 जैसे फुटर लगाता है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "दो मिनट में पूरा सबमिशन पैक तैयार करें",
+          "paragraphs": [
+            "वीज़ा पैकेट, थीसिस या अनुबंध तैयार करने हेतु यही क्रम अपनाएं:"
+          ],
+          "bullets": [
+            "स्टेप 1: Organize PDF या Merge PDF में फाइलें जोड़ें और तिरछे पन्ने सीधे करें।",
+            "स्टेप 2: Delete PDF Pages से खाली या दोहराए पन्ने हटाएं।",
+            "स्टेप 3: Crop PDF से गहरे स्कैनर बॉर्डर या प्रिंट हेडर काटें।",
+            "स्टेप 4: Add Page Numbers में कवर छोड़कर लगातार पेज नंबर जोड़ें।",
+            "स्टेप 5: आवश्यकता अनुसार Compress PDF से साइज कम करें या Protect PDF से लॉक करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "आम गलतियां और लोकल प्राइवेसी लाभ",
+          "paragraphs": [
+            "ब्राउज़र प्रिंट-टू-पीडीएफ से बचें क्योंकि यह वेक्टर टेक्स्ट को धुंधली इमेज बना देता है और क्लिकेबल इंडेक्स हटा देता है।",
+            "चूँकि pdf-lib हर बदलाव लोकल ब्राउज़र मेमोरी में करता है, इसलिए डिग्रियां, कॉन्ट्रैक्ट और बैंक कागज़ कभी किसी सर्वर पर अपलोड नहीं होते।"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या पेज हटाने या क्रम बदलने से PDF धुंधला होगा?",
+          "answer": "नहीं। Delete, Reorder, Rotate, Organize और Crop PDF बिना रास्टराइज़ किए मूल वेक्टर संरचना कॉपी करते हैं।"
+        },
+        {
+          "question": "क्या नंबरिंग में पहला कवर पेज छोड़ा जा सकता है?",
+          "answer": "हाँ, Add Page Numbers में 'पहला पेज छोड़ें' चुनें ताकि नंबर दूसरे पन्ने से शुरू हों।"
+        },
+        {
+          "question": "क्या डाउनलोड से पहले हटाए पेज वापस ला सकते हैं?",
+          "answer": "हाँ, आपकी मूल फाइल कभी नहीं बदलती—केवल एक्सपोर्ट कॉपी में चुने पेज हटते हैं।"
+        }
+      ],
+      "conclusion": [
+        "बिना क्वालिटी खोए क्रम सुधार, क्रॉप और नंबरिंग कुछ सेकंड में हो जाती है। PDF-Converter7 के Organize PDF, Delete PDF Pages, Crop PDF या Add Page Numbers मुफ्त खोलें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "tr",
+      "slug": "pdf-sayfa-duzenleme-silme-kirpma-numaralandirma",
+      "title": "PDF Sayfalarını Kalite Kaybı Olmadan Düzenle, Sil, Kırp ve Numaralandır",
+      "shortTitle": "PDF Düzenleme ve Numaralandırma",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF Sayfa Silme",
+        "PDF Düzenleme",
+        "PDF Kırpma",
+        "Sayfa Numarası"
+      ],
+      "seoTitle": "PDF Sayfa Silme, Düzenleme, Kırpma ve Numara Ücretsiz",
+      "seoDescription": "Kalite kaybetmeden tarayıcıda boş sayfaları silin, bölümleri sıralayın, Crop PDF ile kenarları kırpın ve özel sayfa numaralarını güvenle ekleyin.",
+      "keywords": [
+        "ücretsiz PDF sayfa silme",
+        "PDF sayfa düzenleme",
+        "PDF sayfa numarası ekleme",
+        "PDF kenar kırpma"
+      ],
+      "featuredImageAlt": "Tarayıcıda PDF sayfalarını silme, sıralama, kırpma ve numaralandırma görsel rehberi",
+      "visualGuideAlt": "Dört aşamalı PDF temizlik akışı: boş sil, küçük resim düzenle, CropBox kırp ve numaralandır",
+      "visualGuideCaption": "Sürükle-bırak sıralama, boş sayfa silme, vektör CropBox kırpma ve kayıpsız numaralandırmayı birleştirin.",
+      "excerpt": "Boş tarama sayfalarını kaldırın, ters sayfaları düzeltin, geniş kenar boşluklarını kırpın ve tez ya da dosyaları kalite kaybı olmadan numaralandırın.",
+      "readTime": "4 dk",
+      "intro": [
+        "Raporları birleştirmek veya kâğıt evrak taramak nadiren ilk denemede teslim edilmeye hazır bir PDF üretir: çift yönlü tarayıcılar araya boş sayfalar ekler, bir belge yan çıkar, ekler karışır, geniş kenarlıklar ekranı daraltır ve alt kısımda düzenli sayfa numaraları eksik kalır.",
+        "Tarayıcının PDF olarak yazdır seçeneği keskin yazı tiplerini bulanıklaştırıp bağlantıları siler. PDF-Converter7'nin kayıpsız araçları ise yerel bellekte doğrudan pdf-lib sayfa nesnelerini günceller."
+      ],
+      "sections": [
+        {
+          "heading": "Yeniden Kodlama Olmadan PDF Temizlemenin Dört Adımı",
+          "paragraphs": [
+            "1. İstenmeyen veya boş sayfaları silin: Delete PDF Pages aracında boş küçük resimlere tıklayın ya da 2, 5-7 gibi aralıklar yazın; kalan bağlantılar ve dijital metin aynen korunur.",
+            "2. Sıralayın, döndürün ve çoğaltın: Organize PDF içinde birden çok PDF birleştirin, küçük resimleri taşıyın, yan sayfaları 90°, 180° veya 270° çevirin ve Duplicate PDF Pages ile ayraç sayfaları çoğaltın."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Kenar Boşluğu Kırpma ve 4. Sayfa Numarası Ekleme",
+              "paragraphs": [
+                "Crop PDF vektörel CropBox ve MediaBox sınırlarını ayarlayarak (ör. kenarlardan %6 kırpma) mobilde yazıyı büyütür. Ardından Add Page Numbers kapağı atlayarak Sayfa 1 / 10 gibi şık altbilgiler ekler."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "İki Dakikada Tam Başvuru Dosyası Hazırlama Akışı",
+          "paragraphs": [
+            "Vize paketleri, tezler ve sözleşmelerde şu sırayı izlemek en temiz sonucu verir:"
+          ],
+          "bullets": [
+            "Adım 1: Organize PDF veya Merge PDF ile belgeleri toplayıp eğik sayfaları düzeltin.",
+            "Adım 2: Delete PDF Pages ile boş ya da yinelenen sayfaları çıkarın.",
+            "Adım 3: Crop PDF kullanarak koyu tarayıcı kenarlarını ve tekrarlayan başlıkları kırpın.",
+            "Adım 4: Add Page Numbers ile kapağı atlayarak kesintisiz sayfa numaraları ekleyin.",
+            "Adım 5: Gerekirse Compress PDF ile küçültün veya Protect PDF ile AES-256 şifreleyin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Sık Yapılan Hatalar ve Yerel Gizlilik Avantajı",
+          "paragraphs": [
+            "Tarayıcıdan PDF olarak yazdırmaktan kaçının; bu yöntem keskin vektör metinleri bulanık görsele çevirir ve tıklanabilir içindekiler bağlantılarını yok eder.",
+            "pdf-lib tüm sayfa ağacı düzenlemelerini yerel tarayıcı belleğinde yürüttüğü için diploma, sözleşme ve banka evraklarınız cihazınızdan asla çıkmaz.",
+            "İndirdikten sonra son sayfa sayısını, yönleri ve altbilgi numaralarının hizasını kısaca gözden geçirerek teslim öncesi hatasız olduğundan emin olun."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Sayfa silmek veya sıralamak PDF yazısını bulanıklaştırır mı?",
+          "answer": "Hayır. Delete, Reorder, Rotate, Organize ve Crop PDF yerel vektör yapılarını rasterleştirmeden kayıpsız kopyalar."
+        },
+        {
+          "question": "Numaralandırma sırasında kapak sayfasını atlayabilir miyim?",
+          "answer": "Evet, Add Page Numbers içinde ilk sayfayı atla seçeneğini işaretleyerek 2. sayfadan başlatabilirsiniz."
+        },
+        {
+          "question": "İndirmeden önce sildiğim sayfaları geri alabilir miyim?",
+          "answer": "Evet, diskinizdeki orijinal dosya hiç değişmez; yalnızca indirilen kopyadan seçilen sayfalar çıkarılır."
+        }
+      ],
+      "conclusion": [
+        "Kayıpsız sıralama, kırpma ve numaralandırma tarayıcıda saniyeler sürer. Organize PDF, Delete PDF Pages, Crop PDF veya Add Page Numbers araçlarını ücretsiz açın."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "pl",
+      "slug": "organizuj-usun-przytnij-ponumeruj-strony-pdf",
+      "title": "Organizuj, usuwaj, przycinaj i numeruj strony PDF bez utraty jakości",
+      "shortTitle": "Organizowanie i numerowanie PDF",
+      "category": "Poradniki organizacji",
+      "tags": [
+        "Usuwanie stron PDF",
+        "Organizuj PDF",
+        "Przycinanie PDF",
+        "Numery stron"
+      ],
+      "seoTitle": "Usuń, uporządkuj, przytnij i ponumeruj strony PDF",
+      "seoDescription": "Porządkuj pliki PDF lokalnie: usuwaj puste strony, zmieniaj kolejność, przycinaj marginesy w Crop PDF i dodawaj własne numery stron bez strat.",
+      "keywords": [
+        "usuwanie stron z PDF",
+        "organizowanie stron PDF",
+        "dodaj numery stron PDF",
+        "przycinanie marginesów PDF"
+      ],
+      "featuredImageAlt": "Wizualny przewodnik usuwania, sortowania, przycinania i numerowania stron PDF w przeglądarce",
+      "visualGuideAlt": "Czteroetapowe porządkowanie PDF: usuwanie pustych, układ miniaturek, CropBox i numeracja",
+      "visualGuideCaption": "Połącz sortowanie miniaturek, usuwanie pustych kartek, wektorowy CropBox i numerację bez utraty jakości.",
+      "excerpt": "Usuń puste skany, obróć przekrzywione arkusze, przytnij szerokie marginesy i ponumeruj pracę lub akta bez rozmycia tekstu.",
+      "readTime": "4 min",
+      "intro": [
+        "Łączenie raportów albo skanowanie dokumentów rzadko od razu daje gotowy plik PDF: skaner dwustronny dokłada puste kartki, zaświadczenie jest bokiem, załączniki są pomieszane, szerokie marginesy marnują ekran, a na dole brakuje ciągłej numeracji stron.",
+        "Drukowanie do PDF w przeglądarce rozmywa czcionki i kasuje linki. Bezstratne narzędzia PDF-Converter7 modyfikują natywne obiekty pdf-lib prosto w pamięci RAM."
+      ],
+      "sections": [
+        {
+          "heading": "Cztery kluczowe kroki porządkowania PDF bez utraty jakości",
+          "paragraphs": [
+            "1. Usuwanie pustych lub zbędnych stron: w Delete PDF Pages kliknij niechciane miniatury albo wpisz zakresy jak 2, 5-7, zachowując wszystkie odnośniki i tekst.",
+            "2. Zmiana kolejności, obrót i duplikowanie: w Organize PDF łącz pliki, przesuwaj strony, obracaj skany o 90°, 180° lub 270° oraz powielaj przekładki przez Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Przycinanie marginesów i 4. Numerowanie stron",
+              "paragraphs": [
+                "Crop PDF zmienia wektorowe ramki CropBox i MediaBox (np. 6% po bokach), poprawiając czytelność na telefonach. Następnie Add Page Numbers dodaje stopki typu Strona 1 z 10 z opcją pominięcia okładki."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kompletny porządek dokumentu w dwie minuty",
+          "paragraphs": [
+            "Stosuj tę kolejność przy wnioskach wizowych, pracach dyplomowych i umowach:"
+          ],
+          "bullets": [
+            "Krok 1: Zbierz dokumenty w Organize PDF lub Merge PDF i wyprostuj obrócone strony.",
+            "Krok 2: Usuń puste oraz zbędne kartki narzędziem Delete PDF Pages.",
+            "Krok 3: Odetnij ciemne ramki skanera lub powtarzane nagłówki w Crop PDF.",
+            "Krok 4: Dodaj ciągłą numerację w Add Page Numbers z pominięciem okładki.",
+            "Krok 5: W razie potrzeby zmniejsz plik w Compress PDF lub zaszyfruj w Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Typowe błędy i przewaga lokalnej prywatności",
+          "paragraphs": [
+            "Unikaj przeglądarkowej opcji Drukuj jako PDF, bo zamienia ostry tekst wektorowy na rozmyte bitmapy i niszczy klikalny spis treści.",
+            "Ponieważ pdf-lib przeprowadza całą edycję lokalnie w przeglądarce, świadectwa, umowy oraz załączniki bankowe nigdy nie opuszczają Twojego komputera.",
+            "Po pobraniu zawsze sprawdź końcową liczbę stron, ich orientację oraz czytelność numeracji w stopce przed wysłaniem dokumentu do odbiorcy lub na portal.",
+            "Po zapisaniu uporządkowanego pliku otwórz pierwszą, środkową i ostatnią stronę, aby sprawdzić ciągłość numeracji, symetrię przyciętych marginesów oraz czytelność wszystkich przypisów przed wysyłką lub drukiem."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy usuwanie lub przestawianie stron rozmywa tekst?",
+          "answer": "Nie. Delete, Reorder, Rotate, Organize i Crop PDF kopiują natywne struktury wektorowe bez rasteryzacji."
+        },
+        {
+          "question": "Czy mogę pominąć okładkę podczas numerowania?",
+          "answer": "Tak, zaznacz pominięcie pierwszej strony w Add Page Numbers, aby numeracja ruszyła od strony 2."
+        },
+        {
+          "question": "Czy mogę cofnąć usunięcie przed pobraniem?",
+          "answer": "Tak, oryginalny plik na dysku pozostaje nietknięty — zmiany dotyczą wyłącznie pobieranej kopii."
+        }
+      ],
+      "conclusion": [
+        "Bezstratne układanie, przycinanie i numerowanie trwa w przeglądarce sekundy. Otwórz Organize PDF, Delete PDF Pages, Crop PDF lub Add Page Numbers za darmo."
+      ]
+    },
+    "id": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "id",
+      "slug": "atur-hapus-potong-beri-nomor-halaman-pdf",
+      "title": "Atur, Hapus, Potong & Beri Nomor Halaman PDF Tanpa Turun Kualitas",
+      "shortTitle": "Panduan Atur & Nomor PDF",
+      "category": "Panduan Organisasi",
+      "tags": [
+        "Hapus Halaman PDF",
+        "Atur PDF",
+        "Potong PDF",
+        "Nomor Halaman"
+      ],
+      "seoTitle": "Hapus, Atur, Potong & Beri Nomor Halaman PDF Gratis",
+      "seoDescription": "Rapikan PDF berantakan secara lokal: hapus halaman kosong, urutkan bagian secara visual, potong margin lewat Crop PDF, dan beri nomor halaman tanpa buram.",
+      "keywords": [
+        "hapus halaman PDF gratis",
+        "atur halaman PDF online",
+        "tambah nomor halaman PDF",
+        "potong margin PDF"
+      ],
+      "featuredImageAlt": "Panduan visual menghapus, mengurutkan, memotong, dan memberi nomor halaman PDF di browser",
+      "visualGuideAlt": "Alur empat tahap pembersihan PDF: hapus kosong, atur thumbnail, potong CropBox, dan nomor halaman",
+      "visualGuideCaption": "Gabungkan pengurutan visual, penghapusan halaman kosong, CropBox vektor, dan penomoran tanpa rugi kualitas.",
+      "excerpt": "Singkirkan halaman kosong hasil scan, luruskan posisi miring, pangkas margin lebar, dan beri nomor skripsi atau bundel hukum tanpa buram.",
+      "readTime": "4 mnt",
+      "intro": [
+        "Menggabungkan laporan atau memindai dokumen jarang langsung menghasilkan PDF siap kirim: pemindai bolak-balik menyelipkan halaman kosong, satu sertifikat miring, urutan lampiran kacau, margin lebar memakan layar, dan nomor halaman belum ada.",
+        "Mencetak ulang via Print to PDF memburamkan huruf dan menghapus tautan. Alat tanpa rugi di PDF-Converter7 mengedit objek halaman pdf-lib asli langsung di RAM browser."
+      ],
+      "sections": [
+        {
+          "heading": "Empat Langkah Utama Membersihkan PDF Tanpa Re-Encoding",
+          "paragraphs": [
+            "1. Hapus halaman kosong atau tak perlu: di Delete PDF Pages klik thumbnail atau ketik rentang seperti 2, 5-7 sambil menjaga tautan dan teks tetap utuh.",
+            "2. Urutkan, putar, dan duplikat: di Organize PDF satukan beberapa file, geser urutan, putar scan 90°, 180°, atau 270°, serta gandakan pembatas lewat Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Potong Margin dan 4. Tambah Nomor Halaman",
+              "paragraphs": [
+                "Crop PDF menyesuaikan batas vektor CropBox dan MediaBox (misal pangkas 6% di tiap sisi) agar teks lebih besar di ponsel. Lalu Add Page Numbers menempel footer seperti Halaman 1 dari 10 sambil melewati sampul."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Rangkaian Pembersihan Lengkap dalam Dua Menit",
+          "paragraphs": [
+            "Gunakan urutan praktis ini untuk berkas visa, tesis, atau kontrak:"
+          ],
+          "bullets": [
+            "Langkah 1: Satukan file di Organize PDF atau Merge PDF lalu luruskan halaman miring.",
+            "Langkah 2: Buang lembar kosong atau duplikat lewat Delete PDF Pages.",
+            "Langkah 3: Pangkas tepi gelap scanner atau header cetak berulang memakai Crop PDF.",
+            "Langkah 4: Beri penomoran berurutan melalui Add Page Numbers tanpa menomori sampul.",
+            "Langkah 5: Bila perlu, kompres di Compress PDF atau kunci lewat Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Kesalahan Umum dan Keunggulan Privasi Lokal",
+          "paragraphs": [
+            "Hindari Print to PDF browser karena mengubah teks vektor tajam menjadi gambar kabur dan menghilangkan daftar isi yang bisa diklik.",
+            "Karena pdf-lib mengeksekusi setiap perubahan di memori browser lokal, ijazah, kontrak, dan lampiran bank tidak pernah keluar dari perangkat Anda.",
+            "Setelah mengunduh, periksa cepat jumlah halaman akhir, arah halaman, dan posisi nomor di footer sebelum mengirim berkas Anda."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah menghapus atau mengurutkan halaman membuat teks buram?",
+          "answer": "Tidak. Delete, Reorder, Rotate, Organize, dan Crop PDF menyalin struktur vektor asli tanpa rasterisasi."
+        },
+        {
+          "question": "Bisakah halaman sampul dilewati saat memberi nomor?",
+          "answer": "Ya, centang lewati halaman pertama di Add Page Numbers agar nomor dimulai rapi pada halaman 2."
+        },
+        {
+          "question": "Dapatkah saya membatalkan penghapusan sebelum mengunduh?",
+          "answer": "Ya, file asli di disk tidak pernah berubah—hanya salinan ekspor yang mengecualikan halaman terpilih."
+        }
+      ],
+      "conclusion": [
+        "Merapikan, memotong, dan menomori tanpa penurunan kualitas hanya butuh hitungan detik. Buka Organize PDF, Delete PDF Pages, Crop PDF, atau Add Page Numbers gratis."
+      ]
+    },
+    "th": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "th",
+      "slug": "jat-riang-lop-crop-sai-lek-na-pdf",
+      "title": "จัดเรียง ลบ ครอป และใส่เลขหน้า PDF แบบไม่เสียคุณภาพ",
+      "shortTitle": "คู่มือจัดเรียงและใส่เลขหน้า PDF",
+      "category": "คู่มือการจัดระเบียบ",
+      "tags": [
+        "ลบหน้า PDF",
+        "จัดเรียง PDF",
+        "ครอป PDF",
+        "เลขหน้า PDF"
+      ],
+      "seoTitle": "ลบ จัดเรียง ครอป และใส่เลขหน้า PDF ฟรี",
+      "seoDescription": "จัดระเบียบ PDF ในเครื่องโดยไม่ลดคุณภาพ: ลบหน้าว่าง สลับลำดับ ตัดขอบสแกนด้วย Crop PDF และใส่เลขหน้าแบบกำหนดเองได้ง่ายดาย",
+      "keywords": [
+        "ลบหน้า PDF ฟรี",
+        "จัดเรียงหน้า PDF",
+        "ใส่เลขหน้า PDF",
+        "ตัดขอบ PDF"
+      ],
+      "featuredImageAlt": "คู่มือภาพสำหรับลบ จัดเรียง ครอป และใส่เลขหน้า PDF ในเบราว์เซอร์",
+      "visualGuideAlt": "ขั้นตอนจัดระเบียบ PDF 4 ขั้น: ลบหน้าว่าง จัดเรียงภาพย่อ ตัด CropBox และใส่เลขหน้า",
+      "visualGuideCaption": "รวมการลากเรียงหน้า ลบหน้าว่าง ตัดขอบเวกเตอร์ และใส่เลขหน้าโดยไม่เสียความคมชัด",
+      "excerpt": "ลบหน้าสแกนว่าง หมุนหน้าที่เอียง ตัดขอบกว้าง และใส่เลขหน้าวิทยานิพนธ์หรือสัญญาได้คมชัดในเบราว์เซอร์",
+      "readTime": "4 นาที",
+      "intro": [
+        "การรวมรายงานหรือสแกนเอกสารมักไม่สมบูรณ์ในรอบเดียว เช่น มีหน้าว่างแทรก หน้าเอียง ลำดับสลับ ขอบขาวกว้าง หรือขาดเลขหน้า",
+        "การสั่ง Print to PDF ทำให้ตัวอักษรเบลอและลิงก์หาย เครื่องมือของ PDF-Converter7 แก้ไขโครงสร้าง pdf-lib โดยตรงในหน่วยความจำจึงคมชัดเหมือนเดิม"
+      ],
+      "sections": [
+        {
+          "heading": "4 ขั้นตอนหลักจัดระเบียบ PDF โดยไม่ลดความคมชัด",
+          "paragraphs": [
+            "1. ลบหน้าว่างหรือหน้าเกิน: ใน Delete PDF Pages คลิกภาพย่อหรือพิมพ์ช่วงเช่น 2, 5-7 โดยยังรักษาลิงก์และตัวหนังสือไว้ครบ",
+            "2. จัดเรียง หมุน และทำซ้ำ: ใน Organize PDF รวมหลายไฟล์ ลากสลับหน้า หมุน 90°/180°/270° และทำซ้ำหน้าคั่นด้วย Duplicate PDF Pages"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. ตัดขอบและ 4. ใส่เลขหน้า",
+              "paragraphs": [
+                "Crop PDF ปรับ CropBox แบบเวกเตอร์ให้ตัวหนังสือใหญ่ขึ้นบนมือถือ ส่วน Add Page Numbers ใส่เลขหน้าเช่น 1 จาก 10 พร้อมข้ามหน้าปกได้"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ลำดับขั้นตอนจัดการเอกสารในสองนาที",
+          "paragraphs": [
+            "ทำตามลำดับนี้เพื่อให้เอกสารสมัครงานหรือวีซ่าเรียบร้อยที่สุด:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: รวมไฟล์ใน Organize PDF และหมุนหน้าที่ตะแคงให้ตรง",
+            "ขั้นที่ 2: ลบหน้าว่างด้วย Delete PDF Pages",
+            "ขั้นที่ 3: ตัดขอบดำสแกนเนอร์ด้วย Crop PDF",
+            "ขั้นที่ 4: ใส่เลขหน้าต่อเนื่องด้วย Add Page Numbers ข้ามหน้าปก",
+            "ขั้นที่ 5: บีบขนาดด้วย Compress PDF หรือล็อกด้วย Protect PDF ตามต้องการ"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ข้อผิดพลาดที่ควรเลี่ยงและจุดเด่นความเป็นส่วนตัว",
+          "paragraphs": [
+            "หลีกเลี่ยงการสั่งพิมพ์เป็น PDF เพราะทำให้ฟอนต์กลายเป็นภาพเบลอและลบลิงก์สารบัญ",
+            "เนื่องจาก pdf-lib ทำงานในเครื่องทั้งหมด ใบปริญญา สัญญา และเอกสารการเงินจึงไม่ถูกอัปโหลดขึ้นเซิร์ฟเวอร์"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ลบหรือสลับหน้าแล้วตัวหนังสือจะเบลอไหม?",
+          "answer": "ไม่ เครื่องมือคัดลอกโครงสร้างเวกเตอร์ต้นฉบับโดยไม่แปลงเป็นภาพ"
+        },
+        {
+          "question": "ข้ามหน้าปกเวลาใส่เลขหน้าได้ไหม?",
+          "answer": "ได้ ติ๊กข้ามหน้าแรกใน Add Page Numbers เพื่อให้เลขเริ่มที่หน้า 2"
+        },
+        {
+          "question": "ยกเลิกการลบก่อนดาวน์โหลดได้หรือไม่?",
+          "answer": "ได้ ไฟล์ต้นฉบับไม่ถูกแก้ไข การตัดหน้าเกิดเฉพาะไฟล์ที่ส่งออกเท่านั้น"
+        }
+      ],
+      "conclusion": [
+        "จัดเรียง ตัดขอบ และใส่เลขหน้าแบบไม่เสียคุณภาพเสร็จได้ในไม่กี่วินาที ลองใช้เครื่องมือจัดระเบียบฟรีบน PDF-Converter7"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "vi",
+      "slug": "sap-xep-xoa-cat-danh-so-trang-pdf",
+      "title": "Sắp xếp, xóa, cắt lề & đánh số trang PDF không giảm chất lượng",
+      "shortTitle": "Sắp xếp và đánh số PDF",
+      "category": "Hướng dẫn sắp xếp",
+      "tags": [
+        "Xóa trang PDF",
+        "Sắp xếp PDF",
+        "Cắt PDF",
+        "Đánh số trang"
+      ],
+      "seoTitle": "Xóa, sắp xếp, cắt lề & đánh số trang PDF miễn phí",
+      "seoDescription": "Dọn gọn PDF cục bộ: xóa trang trắng, đổi thứ tự trực quan, cắt viền quét bằng Crop PDF và đánh số trang tùy chỉnh mà không làm mờ chữ.",
+      "keywords": [
+        "xóa trang PDF miễn phí",
+        "sắp xếp trang PDF",
+        "đánh số trang PDF",
+        "cắt lề PDF"
+      ],
+      "featuredImageAlt": "Hướng dẫn trực quan cách xóa, sắp xếp, cắt và đánh số trang PDF trên trình duyệt",
+      "visualGuideAlt": "Quy trình 4 bước: xóa trang trắng, xếp ảnh thu nhỏ, cắt CropBox và đánh số trang",
+      "visualGuideCaption": "Kết hợp kéo thả sắp xếp, xóa trang trống, cắt CropBox vector và đánh số không suy giảm chất lượng.",
+      "excerpt": "Loại bỏ trang trắng, xoay thẳng bản scan, cắt lề rộng và đánh số luận văn hay hồ sơ pháp lý sắc nét ngay trên trình duyệt.",
+      "readTime": "4 phút",
+      "intro": [
+        "Khi ghép báo cáo hay quét giấy tờ, ít khi file PDF hoàn chỉnh ngay: thường lẫn trang trắng, chứng chỉ quay ngang, phụ lục lệch thứ tự, lề rộng và thiếu số trang.",
+        "Dùng Print to PDF làm mờ chữ và mất liên kết. Công cụ không mất mát của PDF-Converter7 sửa trực tiếp cấu trúc pdf-lib trong RAM trình duyệt."
+      ],
+      "sections": [
+        {
+          "heading": "4 thao tác chính làm sạch PDF không nén lại",
+          "paragraphs": [
+            "1. Xóa trang trắng hoặc thừa: chọn ảnh thu nhỏ trong Delete PDF Pages hoặc gõ dải 2, 5-7, giữ nguyên liên kết và văn bản gốc.",
+            "2. Sắp xếp, xoay và nhân bản: Organize PDF giúp ghép nhiều file, kéo đổi vị trí, xoay 90°/180°/270° và sao chép bằng Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Cắt lề và 4. Đánh số trang",
+              "paragraphs": [
+                "Crop PDF chỉnh khung CropBox vector để chữ to rõ hơn trên điện thoại. Add Page Numbers chèn chân trang kiểu 1 / 10 và cho phép bỏ qua trang bìa."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Quy trình dọn dẹp trọn bộ trong hai phút",
+          "paragraphs": [
+            "Áp dụng thứ tự sau cho hồ sơ visa, khóa luận hoặc hợp đồng:"
+          ],
+          "bullets": [
+            "Bước 1: Gom tài liệu trong Organize PDF và xoay thẳng trang lệch.",
+            "Bước 2: Xóa trang trắng bằng Delete PDF Pages.",
+            "Bước 3: Cắt viền đen máy quét với Crop PDF.",
+            "Bước 4: Đánh số liên tục trong Add Page Numbers bỏ qua bìa.",
+            "Bước 5: Nén với Compress PDF hoặc khóa mật khẩu ở Protect PDF nếu cần."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lỗi cần tránh và lợi thế bảo mật cục bộ",
+          "paragraphs": [
+            "Tránh in ảo Print to PDF vì thao tác đó biến chữ vector thành ảnh mờ và phá vỡ mục lục liên kết.",
+            "Vì pdf-lib chạy hoàn toàn trong bộ nhớ máy, bằng cấp và hồ sơ ngân hàng không bao giờ gửi ra ngoài."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Xóa hoặc đổi vị trí trang có làm mờ PDF không?",
+          "answer": "Không. Các công cụ sao chép trực tiếp cấu trúc vector gốc không qua raster hóa."
+        },
+        {
+          "question": "Có thể bỏ qua trang bìa khi đánh số không?",
+          "answer": "Có, tích chọn bỏ qua trang đầu trong Add Page Numbers để bắt đầu từ trang 2."
+        },
+        {
+          "question": "Có thể hoàn tác xóa trước khi tải xuống?",
+          "answer": "Có, file gốc trên máy giữ nguyên; chỉ bản xuất ra loại trừ trang đã chọn."
+        }
+      ],
+      "conclusion": [
+        "Sắp xếp, cắt lề và đánh số không suy giảm chất lượng chỉ mất vài giây. Mở ngay các công cụ tổ chức miễn phí trên PDF-Converter7."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "sv",
+      "slug": "organisera-ta-bort-beskara-numrera-pdf-sidor",
+      "title": "Organisera, ta bort, beskär och numrera PDF-sidor utan kvalitetsförlust",
+      "shortTitle": "Organisera och numrera PDF",
+      "category": "Organisationsguider",
+      "tags": [
+        "Ta bort PDF-sidor",
+        "Organisera PDF",
+        "Beskär PDF",
+        "Sidnummer"
+      ],
+      "seoTitle": "Ta bort, organisera, beskär & numrera PDF gratis",
+      "seoDescription": "Städa stökiga PDF-filer lokalt: ta bort tomma sidor, ändra ordning visuellt, beskär marginaler med Crop PDF och lägg till sidnummer utan förlust.",
+      "keywords": [
+        "ta bort sidor ur PDF gratis",
+        "organisera PDF-sidor",
+        "lägg till sidnummer PDF",
+        "beskär PDF-marginaler"
+      ],
+      "featuredImageAlt": "Visuell guide för att ta bort, ordna om, beskära och numrera PDF-sidor i webbläsaren",
+      "visualGuideAlt": "Fyrstegs PDF-städning: ta bort tomma sidor, sortera miniatyrer, CropBox-beskärning och sidnummer",
+      "visualGuideCaption": "Kombinera dra-och-släpp-sortering, sidradering, vektor-CropBox och förlustfri sidnumrering.",
+      "excerpt": "Rensa tomma skannade blad, vrid sneda sidor, trimma breda marginaler och numrera uppsatser eller avtal skarpt direkt i webbläsaren.",
+      "readTime": "4 min",
+      "intro": [
+        "Att slå ihop rapporter eller skanna pappersbuntar ger sällan en färdig PDF direkt: dubbelsidiga skannrar lämnar tomma blad, ett intyg hamnar på sned, bilagor ligger i fel ordning, breda marginaler stjäl skärmyta och sidnummer saknas.",
+        "Webbläsarens Skriv ut som PDF suddar ut typsnitt och förstör länkar. PDF-Converter7 ändrar i stället pdf-lib:s inbyggda sidobjekt förlustfritt direkt i datorns arbetsminne."
+      ],
+      "sections": [
+        {
+          "heading": "Fyra nyckelsteg för att städa PDF-filer utan omkodning",
+          "paragraphs": [
+            "1. Ta bort oönskade eller tomma sidor: klicka på tomma miniatyrer i Delete PDF Pages eller ange intervall som 2, 5-7 så behålls klickbara länkar och digital text.",
+            "2. Ordna om, rotera och duplicera: kombinera filer i Organize PDF, flytta miniatyrer, vrid sneda blad 90°, 180° eller 270° och klona skiljeblad via Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Beskär marginaler och 4. Numrera sidor",
+              "paragraphs": [
+                "Crop PDF justerar vektoriella CropBox- och MediaBox-ramar (exempelvis 6 % runt om) så att texten blir större på mobilen. Add Page Numbers lägger sedan till sidfötter som Sida 1 av 10 och låter dig hoppa över omslaget."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Hela städflödet på två minuter",
+          "paragraphs": [
+            "Använd denna ordning för visumunderlag, examensarbeten och avtal:"
+          ],
+          "bullets": [
+            "Steg 1: Samla dokumenten i Organize PDF eller Merge PDF och räta upp vridna sidor.",
+            "Steg 2: Ta bort tomma eller dubbla blad med Delete PDF Pages.",
+            "Steg 3: Klipp bort mörka skannerkanter eller sidhuvuden via Crop PDF.",
+            "Steg 4: Infoga löpande nummer i Add Page Numbers utan att numrera framsidan.",
+            "Steg 5: Krymp vid behov i Compress PDF eller lås med Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Vanliga misstag och lokal integritetsfördel",
+          "paragraphs": [
+            "Undvik virtuell PDF-utskrift eftersom den omvandlar skarp vektortext till suddiga bilder och tar bort klickbara innehållsförteckningar.",
+            "Eftersom pdf-lib utför varje ändring direkt i webbläsarens RAM lämnar betyg, kontrakt och bankbilagor aldrig din egen enhet.",
+            "Kontrollera alltid det slutliga sidantalet, sidriktningen och sidnumrens placering innan du skickar in dokumentet.",
+            "Öppna den sparade filen efter ändringarna och kontrollera första, mittersta och sista sidan så att sidnumrering, marginaler och fotnoter ser prydliga ut före utskrift eller delning."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Blir PDF-texten suddig när jag tar bort eller flyttar sidor?",
+          "answer": "Nej. Delete, Reorder, Rotate, Organize och Crop PDF kopierar vektorstrukturer förlustfritt utan rasterisering."
+        },
+        {
+          "question": "Kan jag hoppa över omslaget när jag numrerar?",
+          "answer": "Ja, markera att första sidan ska hoppas över i Add Page Numbers så startar numreringen på sida 2."
+        },
+        {
+          "question": "Går det att ångra borttagna sidor före nedladdning?",
+          "answer": "Ja, originalfilen på disken ändras aldrig — endast den exporterade kopian exkluderar valda sidor."
+        }
+      ],
+      "conclusion": [
+        "Att ordna, beskära och numrera sidor utan kvalitetsförlust tar bara sekunder. Öppna Organize PDF, Delete PDF Pages, Crop PDF eller Add Page Numbers gratis."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "ca",
+      "slug": "organitzar-eliminar-retallar-numerar-pagines-pdf",
+      "title": "Organitzar, eliminar, retallar i numerar pàgines PDF sense pèrdua",
+      "shortTitle": "Organitzar i numerar PDF",
+      "category": "Guies d'organització",
+      "tags": [
+        "Eliminar pàgines PDF",
+        "Organitzar PDF",
+        "Retallar PDF",
+        "Números de pàgina"
+      ],
+      "seoTitle": "Organitza, elimina, retalla i numera PDF gratis",
+      "seoDescription": "Endreça PDFs en local: elimina pàgines en blanc, reordena seccions, retalla marges amb Crop PDF i afegeix números de pàgina sense perdre qualitat.",
+      "keywords": [
+        "eliminar pàgines PDF gratis",
+        "organitzar pàgines PDF",
+        "afegir números pàgina PDF",
+        "retallar marges PDF"
+      ],
+      "featuredImageAlt": "Guia visual per eliminar, reordenar, retallar i numerar pàgines PDF al navegador",
+      "visualGuideAlt": "Procés de quatre passos: esborrar blancs, ordenar miniatures, retallar CropBox i numerar",
+      "visualGuideCaption": "Combina reordenació visual, borrat de fulls buits, retall vectorial CropBox i numeració sense pèrdua.",
+      "excerpt": "Suprimeix fulls blancs, gira escanejos torts, retalla marges amples i numera tesis o expedients sense pèrdua de nitidesa.",
+      "readTime": "4 min",
+      "intro": [
+        "En ajuntar informes o escanejar papers gairebé mai surt un PDF impecable al primer intent: apareixen fulls blancs, certificats girats, annexos desordenats, marges exagerats i falta de numeració al peu.",
+        "Imprimir com a PDF torna borrós el text i esborra enllaços. Les eines sense pèrdua de PDF-Converter7 editen objectes pdf-lib natius directament a la RAM del navegador."
+      ],
+      "sections": [
+        {
+          "heading": "Quatre passos clau per netejar un PDF sense recomprimir",
+          "paragraphs": [
+            "1. Esborrar fulls innecessaris: a Delete PDF Pages marca les miniatures buides o indica intervals com 2, 5-7 conservant enllaços i text digital.",
+            "2. Reordenar, girar i duplicar: a Organize PDF reuneix diversos fitxers, mou miniatures, gira escanejos 90°, 180° o 270° i clona separadors amb Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Retallar marges i 4. Numerar pàgines",
+              "paragraphs": [
+                "Crop PDF ajusta el CropBox i MediaBox vectorial (per exemple un 6 % a les vores) per llegir millor al mòbil. Després Add Page Numbers posa peus com Pàgina 1 de 10 saltant la portada."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pipeline complet de neteja en dos minuts",
+          "paragraphs": [
+            "Segueix aquest ordre per a paquets de visat, tesis o contractes:"
+          ],
+          "bullets": [
+            "Pas 1: Reuneix els documents a Organize PDF o Merge PDF i redreça les pàgines tortes.",
+            "Pas 2: Elimina fulls blancs o duplicats amb Delete PDF Pages.",
+            "Pas 3: Retalla vores fosques d'escàner o capçaleres repetides amb Crop PDF.",
+            "Pas 4: Afegeix numeració contínua amb Add Page Numbers ometent la portada.",
+            "Pas 5: Si cal, comprimeix amb Compress PDF o xifra amb Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Errors habituals i avantatge de la privadesa local",
+          "paragraphs": [
+            "Evita imprimir des del navegador perquè converteix text vectorial nítid en imatges borroses i esborra índexs clicables.",
+            "Com que pdf-lib modifica l'arbre de pàgines dins la memòria local, títols, contractes i annexos bancaris mai no surten del dispositiu.",
+            "Després de descarregar, comprova el nombre de pàgines i la numeració del peu abans d'enviar el paquet."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Eliminar o moure pàgines fa borrós el text del PDF?",
+          "answer": "No. Delete, Reorder, Rotate, Organize i Crop PDF copien estructures vectorials natives sense rasteritzar."
+        },
+        {
+          "question": "Puc ometre la portada en numerar?",
+          "answer": "Sí, marca ometre primera pàgina a Add Page Numbers perquè la numeració comenci a la pàgina 2."
+        },
+        {
+          "question": "Puc desfer esborrats abans de descarregar?",
+          "answer": "Sí, el fitxer original del disc no es toca; només la còpia exportada exclou les pàgines marcades."
+        }
+      ],
+      "conclusion": [
+        "Ordenar, retallar i numerar sense pèrdua porta només segons en local. Obre Organize PDF, Delete PDF Pages, Crop PDF o Add Page Numbers gratis."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "bg",
+      "slug": "organizirane-iztrivane-izryazvane-nomerirane-pdf",
+      "title": "Организиране, изтриване, изрязване и номериране на PDF страници",
+      "shortTitle": "Организиране и номериране",
+      "category": "Ръководства за организация",
+      "tags": [
+        "Изтриване PDF страници",
+        "Организиране PDF",
+        "Изрязване PDF",
+        "Номера на страници"
+      ],
+      "seoTitle": "Изтриване, подреждане, изрязване и номериране на PDF",
+      "seoDescription": "Подредете PDF локално без загуба: изтрийте празни листове, разместете раздели, изрежете полета с Crop PDF и добавете номера на страниците.",
+      "keywords": [
+        "изтриване на страници от PDF",
+        "организиране на PDF страници",
+        "добавяне номера на страници PDF",
+        "изрязване полета PDF"
+      ],
+      "featuredImageAlt": "Визуално ръководство за изтриване, преподреждане, изрязване и номериране на PDF страници",
+      "visualGuideAlt": "Четиристъпково почистване на PDF: премахване на празни, подреждане, CropBox и номериране",
+      "visualGuideCaption": "Съчетайте преподреждане на миниатюри, триене на празни страници, векторен CropBox и номериране без загуби.",
+      "excerpt": "Махнете празни сканове, изправете обърнати листове, отрежете широките бели полета и номерирайте дипломни работи или договори без размазване.",
+      "readTime": "4 мин",
+      "intro": [
+        "Обединяването на отчети или сканирането рядко дава готов PDF от първия опит: двустранните скенери вмъкват празни листове, документ стои настрани, приложенията са разбъркани, широките полета смаляват текста, а отдолу липсва единна номерация.",
+        "Виртуалният печат в PDF размазва шрифтовете и премахва линковете. Инструментите без загуба на PDF-Converter7 редактират директно обектите на pdf-lib в паметта на браузъра."
+      ],
+      "sections": [
+        {
+          "heading": "Четири основни стъпки за почистване на PDF без прекодиране",
+          "paragraphs": [
+            "1. Изтриване на ненужни или празни страници: в Delete PDF Pages маркирайте празните миниатюри или задайте диапазони като 2, 5-7, като запазите линковете и текста.",
+            "2. Преподреждане, завъртане и дублиране: в Organize PDF съберете няколко файла, местете страници, завъртете сканове на 90°, 180° или 270° и клонирайте разделители чрез Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Изрязване на полета и 4. Номериране",
+              "paragraphs": [
+                "Crop PDF настройва векторните граници CropBox и MediaBox (например 6% от всяка страна) за по-удобно четене на телефон. След това Add Page Numbers поставя Страница 1 от 10 с пропускане на корицата."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Цялостно подреждане на пакета за две минути",
+          "paragraphs": [
+            "Използвайте тази последователност за визови пакети, дипломни работи и договори:"
+          ],
+          "bullets": [
+            "Стъпка 1: Съберете файловете в Organize PDF или Merge PDF и изправете обърнатите страници.",
+            "Стъпка 2: Премахнете празни или дублирани листове чрез Delete PDF Pages.",
+            "Стъпка 3: Изрежете тъмни рамки от скенера или повтарящи се заглавки с Crop PDF.",
+            "Стъпка 4: Добавете последователна номерация в Add Page Numbers без корицата.",
+            "Стъпка 5: При нужда намалете файла в Compress PDF или заключете с Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Чести грешки и предимство на локалната поверителност",
+          "paragraphs": [
+            "Избягвайте печатане към PDF от браузъра, защото превръща острите векторни шрифтове в размазани картинки и трие интерактивното съдържание.",
+            "Тъй като pdf-lib изпълнява всяка редакция в локалната памет на браузъра ви, дипломи, договори и банкови документи никога не напускат устройството.",
+            "След изтеглянето проверете общия брой страници, ориентацията и разположението на номерата в долния колонтитул преди окончателното подаване.",
+            "След като запазите подредения файл, проверете първата, средната и последната страница, за да сте сигурни в правилната номерация, равните полета и запазените бележки под линия."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Размазва ли се текстът при изтриване или преподреждане?",
+          "answer": "Не. Delete, Reorder, Rotate, Organize и Crop PDF копират оригиналните векторни структури без растеризация."
+        },
+        {
+          "question": "Мога ли да пропусна корицата при номериране?",
+          "answer": "Да, отбележете пропускане на първата страница в Add Page Numbers, за да започнат номерата от втора страница."
+        },
+        {
+          "question": "Мога ли да отменя изтриването преди сваляне?",
+          "answer": "Да, оригиналният файл остава непокътнат — изключват се страници само в експортираното копие."
+        }
+      ],
+      "conclusion": [
+        "Подреждането, изрязването и номерирането без загуба отнемат секунди локално. Отворете Organize PDF, Delete PDF Pages, Crop PDF или Add Page Numbers безплатно."
+      ]
+    },
+    "el": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "el",
+      "slug": "organosi-diagrafi-perikopi-arithmisi-selidon-pdf",
+      "title": "Οργάνωση, διαγραφή, περικοπή και αρίθμηση σελίδων PDF",
+      "shortTitle": "Οργάνωση και αρίθμηση PDF",
+      "category": "Οδηγοί οργάνωσης",
+      "tags": [
+        "Διαγραφή σελίδων PDF",
+        "Οργάνωση PDF",
+        "Περικοπή PDF",
+        "Αριθμοί σελίδων"
+      ],
+      "seoTitle": "Διαγραφή, οργάνωση, περικοπή & αρίθμηση PDF δωρεάν",
+      "seoDescription": "Καθαρίστε ακατάστατα PDF τοπικά: διαγράψτε κενές σελίδες, αλλάξτε σειρά, κόψτε περιθώρια με Crop PDF και αριθμήστε σελίδες χωρίς απώλεια ποιότητας.",
+      "keywords": [
+        "διαγραφή σελίδων PDF δωρεάν",
+        "οργάνωση σελίδων PDF",
+        "αρίθμηση σελίδων PDF",
+        "περικοπή περιθωρίων PDF"
+      ],
+      "featuredImageAlt": "Οπτικός οδηγός για διαγραφή, αναδιάταξη, περικοπή και αρίθμηση σελίδων PDF στον browser",
+      "visualGuideAlt": "Διαδικασία τεσσάρων σταδίων: διαγραφή κενών, οργάνωση μικρογραφιών, περικοπή CropBox και αρίθμηση",
+      "visualGuideCaption": "Συνδυάστε οπτική ταξινόμηση, διαγραφή κενών φύλλων, διανυσματικό CropBox και αρίθμηση χωρίς απώλειες.",
+      "excerpt": "Αφαιρέστε κενές σαρώσεις, ισιώστε πλαγιασμένα φύλλα, κόψτε φαρδιά περιθώρια και αριθμήστε εργασίες ή φακέλους χωρίς θόλωμα.",
+      "readTime": "4 λεπτά",
+      "intro": [
+        "Η συνένωση αναφορών ή η σάρωση εγγράφων σπάνια βγάζει έτοιμο PDF με την πρώτη: οι διπλοί σαρωτές προσθέτουν κενές σελίδες, ένα πιστοποιητικό βγαίνει πλαγιασμένο, τα παραρτήματα μπερδεύονται, τα φαρδιά περιθώρια τρώνε οθόνη και λείπει η αρίθμηση σελίδων.",
+        "Η εκτύπωση σε PDF θολώνει τις γραμματοσειρές και καταστρέφει συνδέσμους. Τα εργαλεία χωρίς απώλειες του PDF-Converter7 τροποποιούν εγγενή αντικείμενα pdf-lib στη RAM του περιηγητή."
+      ],
+      "sections": [
+        {
+          "heading": "Τέσσερα βασικά βήματα καθαρισμού PDF χωρίς επανακωδικοποίηση",
+          "paragraphs": [
+            "1. Διαγραφή κενών ή περιττών σελίδων: στο Delete PDF Pages πατήστε τις μικρογραφίες ή γράψτε εύρη όπως 2, 5-7 διατηρώντας συνδέσμους και ψηφιακό κείμενο.",
+            "2. Αναδιάταξη, περιστροφή και αντιγραφή: στο Organize PDF ενώστε αρχεία, σύρετε σελίδες, περιστρέψτε σαρώσεις κατά 90°, 180° ή 270° και διπλασιάστε διαχωριστικά με το Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Περικοπή περιθωρίων και 4. Αρίθμηση σελίδων",
+              "paragraphs": [
+                "Το Crop PDF ρυθμίζει διανυσματικά πλαίσια CropBox και MediaBox (π.χ. 6% περιμετρικά) για μεγαλύτερο κείμενο σε κινητά. Έπειτα το Add Page Numbers προσθέτει υποσέλιδα όπως Σελίδα 1 από 10 παραλείποντας το εξώφυλλο."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Πλήρης τακτοποίηση εγγράφου σε δύο λεπτά",
+          "paragraphs": [
+            "Ακολουθήστε αυτή τη σειρά για φακέλους βίζας, διπλωματικές εργασίες και συμβάσεις:"
+          ],
+          "bullets": [
+            "Βήμα 1: Συγκεντρώστε αρχεία στο Organize PDF ή Merge PDF και ισιώστε πλαγιασμένες σελίδες.",
+            "Βήμα 2: Αφαιρέστε κενά ή διπλά φύλλα με το Delete PDF Pages.",
+            "Βήμα 3: Κόψτε σκοτεινά όρια σαρωτή ή επαναλαμβανόμενες κεφαλίδες με το Crop PDF.",
+            "Βήμα 4: Προσθέστε συνεχή αρίθμηση στο Add Page Numbers χωρίς το εξώφυλλο.",
+            "Βήμα 5: Προαιρετικά μειώστε μέγεθος στο Compress PDF ή ασφαλίστε με Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Συχνά λάθη και πλεονέκτημα τοπικού απορρήτου",
+          "paragraphs": [
+            "Αποφύγετε την Εκτύπωση σε PDF του browser επειδή μετατρέπει ευκρινές διανυσματικό κείμενο σε θολές εικόνες και διαγράφει διαδραστικά περιεχόμενα.",
+            "Επειδή η βιβλιοθήκη pdf-lib επεξεργάζεται κάθε αλλαγή τοπικά στη μνήμη του browser, πτυχία, συμβάσεις και τραπεζικά στοιχεία δεν φεύγουν ποτέ από τη συσκευή σας.",
+            "Ελέγξτε τον τελικό αριθμό σελίδων και τη θέση της αρίθμησης πριν στείλετε τον φάκελο."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Θολώνει το κείμενο όταν διαγράφω ή αναδιατάσσω σελίδες;",
+          "answer": "Όχι. Τα Delete, Reorder, Rotate, Organize και Crop PDF αντιγράφουν διανυσματικές δομές χωρίς ραστεροποίηση."
+        },
+        {
+          "question": "Μπορώ να παραλείψω το εξώφυλλο στην αρίθμηση;",
+          "answer": "Ναι, επιλέξτε παράλειψη πρώτης σελίδας στο Add Page Numbers ώστε η αρίθμηση να ξεκινήσει από τη σελίδα 2."
+        },
+        {
+          "question": "Μπορώ να αναιρέσω διαγραφές πριν τη λήψη;",
+          "answer": "Ναι, το αρχικό αρχείο δεν αλλάζει ποτέ — οι σελίδες αφαιρούνται μόνο στο εξαγόμενο αντίγραφο."
+        }
+      ],
+      "conclusion": [
+        "Η οργάνωση, περικοπή και αρίθμηση χωρίς απώλειες διαρκεί δευτερόλεπτα τοπικά. Ανοίξτε Organize PDF, Delete PDF Pages, Crop PDF ή Add Page Numbers δωρεάν."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "uk",
+      "slug": "orhanizuvaty-vydalyty-obrizaty-pronumeruvaty-pdf",
+      "title": "Організувати, видалити, обрізати й пронумерувати сторінки PDF",
+      "shortTitle": "Організація та нумерація PDF",
+      "category": "Посібники з організації",
+      "tags": [
+        "Видалити сторінки PDF",
+        "Організувати PDF",
+        "Обрізати PDF",
+        "Номери сторінок"
+      ],
+      "seoTitle": "Видалити, впорядкувати, обрізати й пронумерувати PDF",
+      "seoDescription": "Приведіть PDF до ладу локально: видаліть порожні аркуші, переставте розділи, обріжте поля через Crop PDF і додайте нумерацію без втрати якості.",
+      "keywords": [
+        "видалити сторінки з PDF",
+        "організувати сторінки PDF",
+        "додати номери сторінок PDF",
+        "обрізати поля PDF"
+      ],
+      "featuredImageAlt": "Наочний посібник із видалення, сортування, обрізання та нумерації сторінок PDF у браузері",
+      "visualGuideAlt": "Чотириетапне очищення PDF: видалення порожніх, сортування мініатюр, CropBox і нумерація",
+      "visualGuideCaption": "Поєднуйте перетягування мініатюр, видалення порожніх аркушів, векторне CropBox і нумерацію без втрат.",
+      "excerpt": "Приберіть порожні скани, вирівняйте повернуті сторінки, обріжте широкі поля й пронумеруйте диплом або пакет документів без розмиття.",
+      "readTime": "4 хв",
+      "intro": [
+        "Зведення звітів чи сканування паперів рідко дає готовий PDF із першого разу: двосторонній сканер додає порожні аркуші, довідка опиняється боком, додатки переплутані, широкі поля крадуть екран, а внизу бракує нумерації.",
+        "Віртуальний друк у PDF розмиває шрифти й знищує посилання. Безвтратні інструменти PDF-Converter7 змінюють нативні об'єкти pdf-lib безпосередньо в оперативній пам'яті браузера."
+      ],
+      "sections": [
+        {
+          "heading": "Чотири ключові кроки очищення PDF без перекодування",
+          "paragraphs": [
+            "1. Видалення порожніх чи зайвих сторінок: у Delete PDF Pages обирайте порожні мініатюри або вводьте діапазони на кшталт 2, 5-7, зберігаючи гіперпосилання й текст.",
+            "2. Перестановка, поворот і дублювання: в Organize PDF збирайте кілька файлів, перетягуйте сторінки, повертайте скани на 90°, 180° чи 270° і клонуйте роздільники у Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Обрізання полів і 4. Нумерація сторінок",
+              "paragraphs": [
+                "Crop PDF коригує векторні межі CropBox і MediaBox (наприклад 6% по краях), щоб текст став більшим на телефонах. Далі Add Page Numbers додає колонтитул Сторінка 1 із 10 із пропуском обкладинки."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Повний цикл підготовки пакета за дві хвилини",
+          "paragraphs": [
+            "Дотримуйтеся цього порядку для візових пакетів, дисертацій та угод:"
+          ],
+          "bullets": [
+            "Крок 1: Зберіть файли в Organize PDF або Merge PDF і вирівняйте перевернуті сторінки.",
+            "Крок 2: Видаліть порожні чи повторні аркуші через Delete PDF Pages.",
+            "Крок 3: Обріжте темні рамки сканера чи зайві колонтитули у Crop PDF.",
+            "Крок 4: Додайте наскрізну нумерацію в Add Page Numbers без титульного аркуша.",
+            "Крок 5: За потреби стисніть у Compress PDF або захистіть паролем у Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Типові помилки та перевага локальної приватності",
+          "paragraphs": [
+            "Уникайте друку в PDF через браузер, оскільки він перетворює чіткий векторний текст на розмитий растр і видаляє клікабельний зміст.",
+            "Оскільки pdf-lib виконує всі правки дерева сторінок у локальній пам'яті браузера, дипломи, договори та банківські виписки ніколи не покидають ваш пристрій.",
+            "Після завантаження швидко перевірте підсумкову кількість сторінок, правильну орієнтацію кожного аркуша та розміщення номерів у нижньому колонтитулі, перш ніж надсилати пакет документів.",
+            "Після збереження оновленого PDF перегляньте першу, середню та останню сторінки, щоб переконатися у правильній нумерації, акуратності обрізаних полів і збереженні всіх виносок та підписів перед друком або відправленням."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи стає текст розмитим після видалення або перестановки сторінок?",
+          "answer": "Ні. Delete, Reorder, Rotate, Organize і Crop PDF копіюють нативні векторні структури без растеризації."
+        },
+        {
+          "question": "Чи можна не нумерувати обкладинку?",
+          "answer": "Так, увімкніть пропуск першої сторінки в Add Page Numbers, щоб відлік пішов із другої."
+        },
+        {
+          "question": "Чи можна скасувати видалення до завантаження?",
+          "answer": "Так, початковий файл на диску лишається недоторканим — виключення стосується лише експортованої копії."
+        }
+      ],
+      "conclusion": [
+        "Впорядкувати, обрізати й пронумерувати сторінки без втрат можна за секунди локально. Відкрийте Organize PDF, Delete PDF Pages, Crop PDF або Add Page Numbers безплатно."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "ms",
+      "slug": "susun-padam-potong-nombor-halaman-pdf",
+      "title": "Susun, Padam, Potong & Nombor Halaman PDF Tanpa Hilang Kualiti",
+      "shortTitle": "Panduan Susun & Nombor PDF",
+      "category": "Panduan Organisasi",
+      "tags": [
+        "Padam Halaman PDF",
+        "Susun PDF",
+        "Potong PDF",
+        "Nombor Halaman"
+      ],
+      "seoTitle": "Padam, Susun, Potong & Nombor Halaman PDF Percuma",
+      "seoDescription": "Kemaskan PDF bersepah secara setempat: padam halaman kosong, susun semula bahagian, potong jidar dengan Crop PDF dan tambah nombor halaman tanpa kabur.",
+      "keywords": [
+        "padam halaman PDF percuma",
+        "susun halaman PDF",
+        "tambah nombor halaman PDF",
+        "potong jidar PDF"
+      ],
+      "featuredImageAlt": "Panduan visual memadam, menyusun semula, memotong dan menombor halaman PDF di pelayar",
+      "visualGuideAlt": "Aliran empat langkah pembersihan PDF: padam kosong, susun lakaran kecil, CropBox dan nombor",
+      "visualGuideCaption": "Gabungkan penyusunan visual, pemadaman halaman kosong, CropBox vektor dan penomboran tanpa susut kualiti.",
+      "excerpt": "Buang halaman imbasan kosong, betulkan orientasi senget, pangkas jidar lebar dan nomborkan tesis atau fail rasmi dengan jelas di pelayar.",
+      "readTime": "4 min",
+      "intro": [
+        "Menggabungkan laporan atau mengimbas dokumen jarang terus menghasilkan PDF yang sedia dihantar: pengimbas dua muka menyelitkan halaman kosong, satu sijil senget, urutan lampiran bercelaru, jidar lebar membazirkan ruang skrin dan nombor halaman belum ditambah.",
+        "Mencetak semula melalui Print to PDF mengaburkan fon dan memadam pautan. Alat tanpa susut di PDF-Converter7 menyunting objek halaman pdf-lib asli terus dalam RAM pelayar."
+      ],
+      "sections": [
+        {
+          "heading": "Empat Langkah Utama Membersihkan PDF Tanpa Pengekodan Semula",
+          "paragraphs": [
+            "1. Padam halaman kosong atau tidak perlu: di Delete PDF Pages klik lakaran kecil atau masukkan julat seperti 2, 5-7 sambil mengekalkan pautan dan teks digital.",
+            "2. Susun, putar dan gandakan: di Organize PDF cantumkan fail, alih kedudukan, putar imbasan 90°, 180° atau 270° dan salin pembahagi melalui Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Potong Jidar dan 4. Tambah Nombor Halaman",
+              "paragraphs": [
+                "Crop PDF melaraskan sempadan vektor CropBox dan MediaBox (misalnya pangkas 6% di setiap sisi) supaya teks lebih besar di telefon. Add Page Numbers kemudian menambah pengaki Halaman 1 daripada 10 sambil melangkau kulit depan."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Aliran Pembersihan Lengkap dalam Dua Minit",
+          "paragraphs": [
+            "Gunakan susunan praktikal ini bagi fail visa, tesis atau kontrak:"
+          ],
+          "bullets": [
+            "Langkah 1: Himpunkan dokumen di Organize PDF atau Merge PDF dan luruskan halaman senget.",
+            "Langkah 2: Buang helai kosong atau berganda memakai Delete PDF Pages.",
+            "Langkah 3: Pangkas tepi gelap pengimbas atau pengepala berulang melalui Crop PDF.",
+            "Langkah 4: Letakkan penomboran berterusan di Add Page Numbers tanpa menombor kulit depan.",
+            "Langkah 5: Jika perlu, mampatkan di Compress PDF atau kunci di Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Kesilapan Biasa dan Kelebihan Privasi Setempat",
+          "paragraphs": [
+            "Elakkan Print to PDF pelayar kerana ia menukar teks vektor tajam kepada imej kabur serta membuang senarai kandungan boleh klik.",
+            "Oleh sebab pdf-lib melakukan semua suntingan di memori pelayar setempat, sijil, kontrak dan jadual bank tidak pernah meninggalkan peranti anda.",
+            "Semak bilangan halaman akhir, arah halaman dan kedudukan nombor pengaki selepas muat turun sebelum menghantar dokumen."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah memadam atau menyusun halaman membuat teks kabur?",
+          "answer": "Tidak. Delete, Reorder, Rotate, Organize dan Crop PDF menyalin struktur vektor asli tanpa perasteran."
+        },
+        {
+          "question": "Bolehkah saya melangkau halaman kulit depan semasa menombor?",
+          "answer": "Ya, tandakan langkau halaman pertama di Add Page Numbers supaya nombor bermula kemas pada halaman 2."
+        },
+        {
+          "question": "Bolehkah pemadaman dibatalkan sebelum muat turun?",
+          "answer": "Ya, fail asal di cakera tidak pernah berubah — hanya salinan eksport mengecualikan halaman terpilih."
+        }
+      ],
+      "conclusion": [
+        "Menyusun, memotong dan menombor tanpa hilang kualiti hanya mengambil masa beberapa saat. Buka Organize PDF, Delete PDF Pages, Crop PDF atau Add Page Numbers percuma."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "cs",
+      "slug": "usporadat-smazat-oriznout-ocislovat-stranky-pdf",
+      "title": "Uspořádat, smazat, oříznout a očíslovat stránky PDF bez ztráty kvality",
+      "shortTitle": "Uspořádání a číslování PDF",
+      "category": "Průvodce organizací",
+      "tags": [
+        "Smazat stránky PDF",
+        "Uspořádat PDF",
+        "Oříznout PDF",
+        "Čísla stránek"
+      ],
+      "seoTitle": "Smazat, uspořádat, oříznout a očíslovat PDF zdarma",
+      "seoDescription": "Upravte chaotická PDF lokálně: smažte prázdné stránky, srovnejte pořadí, ořízněte okraje v Crop PDF a přidejte čísla stránek bez rozmazání.",
+      "keywords": [
+        "smazat stránky z PDF zdarma",
+        "uspořádat stránky PDF",
+        "přidat čísla stránek PDF",
+        "oříznout okraje PDF"
+      ],
+      "featuredImageAlt": "Vizuální průvodce mazáním, řazením, ořezáváním a číslováním stránek PDF v prohlížeči",
+      "visualGuideAlt": "Čtyřkrokové čištění PDF: smazání prázdných, řazení náhledů, CropBox a číslování",
+      "visualGuideCaption": "Spojte přetahování náhledů, mazání prázdných listů, vektorový CropBox a číslování bez ztráty kvality.",
+      "excerpt": "Odstraňte prázdné skeny, otočte převrácené listy, ořízněte široké okraje a očíslujte diplomku nebo spis bez rozmazání textu.",
+      "readTime": "4 min",
+      "intro": [
+        "Spojování zpráv či skenování dokumentů málokdy hned vytvoří hotové PDF: oboustranný skener přidá prázdné listy, osvědčení leží bokem, přílohy jsou zpřeházené, široké okraje zabírají displej a dole chybí jednotná čísla stránek.",
+        "Tisk do PDF v prohlížeči rozmaže písma a smaže odkazy. Bezztrátové nástroje PDF-Converter7 mění nativní objekty pdf-lib přímo v paměti RAM."
+      ],
+      "sections": [
+        {
+          "heading": "Čtyři klíčové kroky čištění PDF bez překódování",
+          "paragraphs": [
+            "1. Smazání prázdných či nadbytečných stran: v Delete PDF Pages označte prázdné náhledy nebo zadejte rozsahy jako 2, 5-7, přičemž odkazy i digitální text zůstanou zachovány.",
+            "2. Přeskupení, otočení a duplikování: v Organize PDF slučujte soubory, přesouvejte stránky, otáčejte skeny o 90°, 180° či 270° a klonujte oddělovače přes Duplicate PDF Pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. Oříznutí okrajů a 4. Číslování stránek",
+              "paragraphs": [
+                "Crop PDF upraví vektorové rámce CropBox a MediaBox (např. 6 % kolem dokola), takže písmo je na mobilu větší. Add Page Numbers pak přidá patičku Strana 1 z 10 s možností přeskočit obálku."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kompletní úklid dokumentu za dvě minuty",
+          "paragraphs": [
+            "Tento postup se osvědčil u vízových balíčků, diplomových prací a smluv:"
+          ],
+          "bullets": [
+            "Krok 1: Shromážděte dokumenty v Organize PDF nebo Merge PDF a srovnejte otočené listy.",
+            "Krok 2: Smažte prázdné či duplicitní stránky nástrojem Delete PDF Pages.",
+            "Krok 3: Odřízněte tmavé rámy skeneru nebo opakované záhlaví v Crop PDF.",
+            "Krok 4: Přidejte plynulé číslování v Add Page Numbers bez titulní strany.",
+            "Krok 5: Podle potřeby zmenšete velikost v Compress PDF nebo zamkněte v Protect PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Časté chyby a výhoda lokálního soukromí",
+          "paragraphs": [
+            "Vyhněte se prohlížečovému Tisku do PDF, protože mění ostrý vektorový text na rozmazané obrázky a ničí klikatelný obsah.",
+            "Jelikož pdf-lib provádí veškeré úpravy lokálně v paměti prohlížeče, diplomy, smlouvy ani bankovní přílohy nikdy neopouštějí vaše zařízení.",
+            "Po stažení zkontrolujte konečný počet stránek, jejich natočení i umístění čísel v zápatí, abyste měli jistotu, že je dokument připraven k bezchybnému odeslání.",
+            "Po uložení upraveného PDF otevřete první, prostřední i poslední stránku a zkontrolujte návaznost číslování, vyváženost oříznutých okrajů a čitelnost všech poznámek pod čarou před tiskem či odesláním."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Rozmaže mazání nebo přesouvání stránek text v PDF?",
+          "answer": "Ne. Delete, Reorder, Rotate, Organize a Crop PDF kopírují nativní vektorové struktury bez rasterizace."
+        },
+        {
+          "question": "Mohu při číslování přeskočit titulní obálku?",
+          "answer": "Ano, zaškrtněte přeskočení první stránky v Add Page Numbers a číslování začne na straně 2."
+        },
+        {
+          "question": "Mohu smazání vrátit zpět před stažením?",
+          "answer": "Ano, původní soubor na disku zůstává nedotčen — vybrané stránky chybí jen v exportované kopii."
+        }
+      ],
+      "conclusion": [
+        "Uspořádání, ořezání a číslování bez ztráty kvality zabere jen sekundy. Otevřete Organize PDF, Delete PDF Pages, Crop PDF nebo Add Page Numbers zdarma."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-23",
+      "sourceSlug": "organize-delete-number-pdf-pages-guide",
+      "locale": "ur",
+      "slug": "pdf-pages-organize-delete-crop-number-lagayen",
+      "title": "PDF صفحات ترتیب، حذف، کراپ اور نمبر کرنے کی مکمل گائیڈ",
+      "shortTitle": "PDF ترتیب اور نمبر گائیڈ",
+      "category": "آرگنائزیشن گائیڈز",
+      "tags": [
+        "PDF صفحہ حذف",
+        "PDF ترتیب",
+        "PDF کراپ",
+        "پیج نمبر"
+      ],
+      "seoTitle": "PDF صفحات حذف، ترتیب، کراپ اور نمبر مفت",
+      "seoDescription": "کوالٹی کھوئے بغیر براؤزر کے اندر ہی خالی صفحات حذف کریں، ترتیب بدلیں، Crop PDF سے حاشیے کاٹیں اور پیج نمبر آسانی سے شامل کریں—بغیر اپلوڈ۔",
+      "keywords": [
+        "PDF page delete kaise karen",
+        "PDF organize Urdu",
+        "page numbers lagane ka tarika",
+        "crop PDF"
+      ],
+      "featuredImageAlt": "براؤزر میں PDF صفحات حذف، ترتیب، کراپ اور نمبر کرنے کی بصری گائیڈ",
+      "visualGuideAlt": "چار مراحل کی صفائی: خالی صفحات حذف، تھمب نیل ترتیب، CropBox کراپ اور نمبرنگ",
+      "visualGuideCaption": "تھمب نیل ڈریگ ترتیب، خالی صفحات حذف، ویکٹر CropBox کراپ اور پیج نمبر بغیر نقصان یکجا کریں۔",
+      "excerpt": "خالی اسکین صفحات ہٹائیں، الٹے صفحات سیدھے کریں، چوڑے حاشیے کاٹیں اور تھیسس یا قانونی فائلوں پر بغیر دھندلاہٹ صفحہ نمبر لگائیں۔",
+      "readTime": "4 منٹ",
+      "intro": [
+        "رپورٹیں جوڑنے یا کاغذات اسکین کرنے پر اکثر پہلی بار میں صاف PDF نہیں بنتی۔ ڈوپلیکس اسکینر خالی صفحات ڈال دیتا ہے، کوئی سند ٹیڑھی آ جاتی ہے، حاشیے زیادہ ہوتے ہیں اور پیج نمبر بھی غائب ہوتے ہیں۔",
+        "براؤزر کا پرنٹ ٹو PDF تحریر دھندلی کر دیتا ہے۔ PDF-Converter7 کے ٹولز براؤزر RAM میں براہ راست pdf-lib صفحات اپ ڈیٹ karte ہیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "بغیر کوالٹی نقصان PDF صاف کرنے کے چار قدم",
+          "paragraphs": [
+            "1. خالی یا فالتو صفحات حذف کریں: Delete PDF Pages میں تھمب نیل چنیں یا 2, 5-7 لکھ کر غیر ضروری صفحات ہٹائیں جبکہ لنکس اور متن محفوظ رہتے ہیں۔",
+            "2. ترتیب بدلیں، گھمائیں اور نقل کریں: Organize PDF میں کئی PDF جوڑیں، 90° یا 180° گھمائیں اور Duplicate PDF Pages سے صفحات نقل کریں۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "3. حاشیے کراپ کرنا اور 4. پیج نمبر لگانا",
+              "paragraphs": [
+                "Crop PDF ویکٹر CropBox حدود سیٹ کر کے موبائل پر پڑھنا آسان بناتا ہے، اور Add Page Numbers پہلا سرورق چھوڑ کر Page 1 of 10 جیسے نمبر لگاتا ہے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "دو منٹ میں مکمل فائل ترتیب دینے کا tarika",
+          "paragraphs": [
+            "ویزا درخواست، تھیسس یا معاہدہ تیار کرنے کے لیے یہی ترتیب اپنائیں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: Organize PDF یا Merge PDF mein فائلیں جوڑیں اور ٹیڑھے صفحات سیدھے کریں۔",
+            "مرحلہ 2: Delete PDF Pages سے خالی یا دوہرے صفحات نکال دیں۔",
+            "مرحلہ 3: Crop PDF سے گہرے اسکینر بارڈر یا پرنٹ ہیڈر کاٹیں۔",
+            "مرحلہ 4: Add Page Numbers میں سرورق چھوڑ کر مسلسل نمبر لگائیں۔",
+            "مرحلہ 5: ضرورت پر Compress PDF سے سائز کم کریں یا Protect PDF سے لاک کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "عام غلطیاں اور لوکل پرائیویسی فائدہ",
+          "paragraphs": [
+            "براؤزر پرنٹ ٹو PDF سے بچیں کیونکہ وہ صاف فونٹ کو دھندلی تصویر بنا دیتا ہے۔",
+            "چونکہ pdf-lib تمام تبدیلیاں آپ کے براؤزر میں ہی کرتا ہے اس لیے اسناد، معاہدے اور بینک کاغذات کبھی سرور پر نہیں جاتے۔"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا صفحات حذف یا ترتیب بدلنے سے PDF دھندلی ہوتی ہے؟",
+          "answer": "نہیں۔ یہ تمام ٹول اصل ویکٹر ڈھانچہ بغیر تصویر بنائے کاپی کرتے ہیں۔"
+        },
+        {
+          "question": "کیا نمبرنگ میں پہلا سرورق چھوڑا جا سکتا ہے؟",
+          "answer": "جی ہاں، Add Page Numbers میں پہلا صفحہ چھوڑنے کا آپشن چنیں تاکہ نمبر صفحہ 2 سے شروع ہوں۔"
+        },
+        {
+          "question": "کیا ڈاؤن لوڈ سے پہلے حذف کیے صفحات واپس آ سکتے ہیں؟",
+          "answer": "جی ہاں، اصل فائل کبھی تبدیل نہیں ہوتی؛ صرف نئی برآمد شدہ کاپی میں تبدیلیاں لاگو ہوتی ہیں۔"
+        }
+      ],
+      "conclusion": [
+        "بغیر کوالٹی کھوئے ترتیب، کراپ اور نمبرنگ چند سیکنڈ میں مکمل ہو جاتی ہے۔ آج ہی PDF-Converter7 پر یہ مفت ٹولز آزمائیں۔"
+      ]
+    }
+  }
+}

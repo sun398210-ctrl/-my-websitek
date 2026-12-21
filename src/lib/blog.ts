@@ -51,6 +51,7 @@ export function countPostWords(post: BlogPost): number {
   ];
   return parts
     .join(" ")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
     .trim()
     .split(/\s+/)
     .filter(Boolean).length;

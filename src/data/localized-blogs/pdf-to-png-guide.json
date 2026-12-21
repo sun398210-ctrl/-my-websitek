@@ -1,0 +1,2656 @@
+{
+  "sourceId": "art-11",
+  "sourceSlug": "pdf-to-png-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "es",
+      "slug": "pdf-a-png-imagenes-sin-perdida",
+      "title": "PDF a PNG: convertir páginas PDF en imágenes PNG sin pérdida",
+      "shortTitle": "Guía PDF a PNG sin pérdida",
+      "category": "Guías de conversión",
+      "tags": [
+        "PDF a PNG",
+        "Sin pérdida",
+        "PNG transparente",
+        "Diseño"
+      ],
+      "seoTitle": "PDF a PNG: Convierte páginas PDF a PNG gratis",
+      "seoDescription": "Convierte páginas PDF en imágenes PNG sin pérdida con bordes nítidos y fondo transparente opcional directamente en tu navegador sin subir archivos.",
+      "keywords": [
+        "PDF a PNG",
+        "convertir PDF a PNG transparente",
+        "PDF a PNG sin pérdida",
+        "páginas PDF a PNG"
+      ],
+      "featuredImageAlt": "Conversión sin pérdida de PDF a PNG con lienzo transparente opcional",
+      "visualGuideAlt": "Comparativa gráfica PDF a PNG sin pérdida y modo de fondo transparente opcional",
+      "visualGuideCaption": "PNG sin pérdida DEFLATE mantiene diagramas vectoriales, logotipos y texto nítido con transparencia opcional.",
+      "excerpt": "Conserva líneas nítidas, capturas de interfaz, diagramas y transparencia alfa convirtiendo PDF a PNG sin pérdida en lugar de JPEG con compresión.",
+      "readTime": "3 min",
+      "intro": [
+        "En PDF con texto fino, planos CAD o logotipos, JPEG crea halos borrosos en los bordes.",
+        "PNG usa compresión DEFLATE sin pérdida con transparencia opcional. Aquí verás cuándo elegir PNG en PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG frente a JPG: por qué importa el formato",
+          "paragraphs": [
+            "JPEG suaviza bloques de 8×8 píxeles y ensucia líneas finas y flechas. PNG guarda cada píxel exacto sin pérdida en pantallas Retina.",
+            "Además, PNG admite transparencia alfa, ideal para extraer logotipos o sellos vectoriales y colocarlos sobre fondos oscuros o de color sin un recuadro blanco molesto."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Cuándo conviene mantener el fondo blanco",
+              "paragraphs": [
+                "Para facturas, contratos o apuntes de lectura deja desactivada la transparencia; actívala solo para ilustraciones y marcas creadas sin rectángulo blanco de fondo."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: convertir PDF a PNG en PDF-Converter7",
+          "paragraphs": [
+            "Exporta páginas nítidas en ordenador o móvil sin instalar editores gráficos:"
+          ],
+          "bullets": [
+            "Paso 1: Abre PDF a PNG y arrastra tu archivo .pdf al espacio de trabajo.",
+            "Paso 2: Elige resolución: 72 DPI para vistas rápidas, 144 DPI para web y presentaciones o 216 DPI para impresión.",
+            "Paso 3: Marca «Conservar fondo transparente» si necesitas recortes alfa para logotipos o diagramas.",
+            "Paso 4: Revisa las miniaturas y descarga páginas sueltas o el archivo ZIP completo."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ejemplos prácticos y errores habituales",
+          "paragraphs": [
+            "Diseño y marca: extrae logotipos vectoriales enviados dentro de un PDF en 216 DPI con fondo transparente listos para webs y presentaciones. Formación: convierte esquemas, partituras o ejercicios geométricos en PNG nítidos para diapositivas y aulas virtuales.",
+            "Si un PNG no sale transparente, normalmente el propio PDF original incluye un rectángulo blanco sólido detrás del contenido. Para archivos fotográficos pesados cambia a PDF a JPG, y para el proceso inverso utiliza PNG a PDF."
+          ],
+          "bullets": [
+            "En móviles con poca RAM conviene extraer primero un subconjunto mediante Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidad local frente a editores de escritorio",
+          "paragraphs": [
+            "Programas como Photoshop o GIMP sirven para páginas sueltas, pero tardan en abrir y resultan lentos para lotes de 20 páginas. PDF-Converter7 procesa todo el documento en memoria RAM local sin enviar prototipos, planos ni identidades corporativas a servidores externos, y entrega un ZIP limpio sin marcas de agua."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Alternativa WebP o extracción directa",
+              "paragraphs": [
+                "Cuando busques archivos WebP o sacar fotografías incrustadas sin márgenes, prueba nuestra herramienta PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Cuándo elegir PNG en vez de JPG para exportar PDF?",
+          "answer": "Elige PNG para logotipos, capturas, gráficos, planos y páginas con texto fino o transparencia; usa JPG para fotografías y adjuntos más ligeros."
+        },
+        {
+          "question": "¿Conserva el fondo transparente de los gráficos vectoriales?",
+          "answer": "Sí, al activar la opción de fondo transparente siempre que el PDF de origen no tenga un fondo blanco sólido dibujado."
+        },
+        {
+          "question": "¿Qué DPI funciona mejor para imágenes en blogs y presentaciones?",
+          "answer": "144 DPI ofrece gran nitidez en pantallas modernas con buen peso; usa 216 DPI para impresión o diagramas muy densos."
+        }
+      ],
+      "conclusion": [
+        "Convertir PDF a PNG sin pérdida garantiza gráficos, tipografía y transparencias impecables en web e impresión. Abre ahora [PDF a PNG](/pdf-to-png) en PDF-Converter7 y exporta localmente en segundos."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "fr",
+      "slug": "pdf-vers-png-images-sans-perte",
+      "title": "PDF vers PNG : convertir des pages PDF en PNG sans perte",
+      "shortTitle": "Guide PDF vers PNG sans perte",
+      "category": "Guides de conversion",
+      "tags": [
+        "PDF vers PNG",
+        "Sans perte",
+        "PNG transparent",
+        "Design"
+      ],
+      "seoTitle": "PDF vers PNG : Convertissez vos pages PDF en PNG",
+      "seoDescription": "Convertissez des pages PDF en images PNG sans perte aux bords nets avec fond transparent optionnel directement dans votre navigateur sans upload.",
+      "keywords": [
+        "PDF vers PNG",
+        "convertir PDF en PNG transparent",
+        "PDF vers PNG sans perte",
+        "pages PDF en PNG"
+      ],
+      "featuredImageAlt": "Conversion PDF vers PNG sans perte avec canevas transparent en option",
+      "visualGuideAlt": "Comparaison graphique PDF vers PNG sans perte et mode transparence optionnel",
+      "visualGuideCaption": "Le PNG sans perte DEFLATE garde diagrammes vectoriels, logos et textes nets avec transparence facultative.",
+      "excerpt": "Préservez tracés nets, captures d'écran, schémas et transparence alpha en convertissant vos PDF en PNG sans perte plutôt qu'en JPEG.",
+      "readTime": "3 min",
+      "intro": [
+        "Sur les plans CAD, logos ou textes fins, JPEG crée des halos flous aux bordures.",
+        "PNG offre une compression DEFLATE sans perte avec transparence facultative sur PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG contre JPG : pourquoi le choix du format compte",
+          "paragraphs": [
+            "JPEG lisse par blocs de 8×8 pixels et dégrade flèches et formules. PNG garde chaque pixel exact sur écrans haute densité.",
+            "Son canal de transparence permet aussi d'isoler des logos ou tampons vectoriels afin de les poser sur des fonds sombres ou colorés sans cadre blanc gênant."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Quand garder un fond blanc opaque",
+              "paragraphs": [
+                "Pour les factures, contrats et documents texte, laissez la transparence désactivée ; activez-la uniquement pour les visuels créés sans arrière-plan blanc."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour convertir PDF en PNG sur PDF-Converter7",
+          "paragraphs": [
+            "Exportez des images nettes sur ordinateur ou mobile sans logiciel lourd :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez PDF vers PNG et déposez votre fichier .pdf dans la zone prévue.",
+            "Étape 2 : Choisissez l'échelle : 72 DPI pour un aperçu léger, 144 DPI pour le web ou 216 DPI pour l'impression.",
+            "Étape 3 : Cochez « Conserver le fond transparent » pour les logos et graphiques sans fond.",
+            "Étape 4 : Vérifiez les vignettes puis téléchargez chaque image ou l'archive ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pratiques et solutions aux pièges courants",
+          "paragraphs": [
+            "Identité visuelle : récupérez un logo vectoriel rangé dans une charte PDF en 216 DPI transparent pour vos sites et présentations. Éducation : convertissez schémas, partitions et figures de géométrie pour des diapositives impeccables.",
+            "Si le PNG reste blanc, le PDF d'origine contient probablement un rectangle blanc plein sous le contenu. Pour des brochures photo lourdes préférez PDF vers JPG, et pour l'inverse utilisez PNG vers PDF."
+          ],
+          "bullets": [
+            "Sur mobile à faible mémoire, filtrez d'abord les pages avec Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Confidentialité locale face aux logiciels bureau",
+          "paragraphs": [
+            "Photoshop ou GIMP conviennent pour une page isolée mais restent lents pour traiter vingt pages d'affilée. PDF-Converter7 exécute tout dans la RAM du navigateur sans transmettre vos maquettes, plans ou chartes vers des serveurs externes, avec export ZIP sans filigrane."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Export WebP ou photos intégrées",
+              "paragraphs": [
+                "Pour créer des images WebP ou extraire des photos embarquées sans marges, utilisez PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quand privilégier PNG plutôt que JPG pour un PDF ?",
+          "answer": "Choisissez PNG pour logos, captures, graphiques, plans et textes fins ou transparents ; choisissez JPG pour les photos et petits e-mails."
+        },
+        {
+          "question": "Le mode transparent fonctionne-t-il vraiment ?",
+          "answer": "Oui, dès lors que la case dédiée est cochée et que le PDF source ne dessine pas de fond blanc plein."
+        },
+        {
+          "question": "Quelle résolution DPI choisir pour un blog ?",
+          "answer": "144 DPI offre une netteté idéale à taille raisonnable ; passez en 216 DPI pour l'impression ou les schémas très denses."
+        }
+      ],
+      "conclusion": [
+        "Convertir un PDF en PNG sans perte garantit des schémas, typographies et découpes transparentes nets sur web et papier. Ouvrez [PDF vers PNG](/pdf-to-png) sur PDF-Converter7 pour exporter localement en secondes."
+      ]
+    },
+    "de": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "de",
+      "slug": "pdf-in-png-verlustfreie-bilder",
+      "title": "PDF in PNG: PDF-Seiten verlustfrei in PNG umwandeln",
+      "shortTitle": "PDF-in-PNG-Leitfaden",
+      "category": "Konvertierungsleitfäden",
+      "tags": [
+        "PDF in PNG",
+        "Verlustfrei",
+        "Transparentes PNG",
+        "Design"
+      ],
+      "seoTitle": "PDF in PNG: Seiten verlustfrei & transparent wandeln",
+      "seoDescription": "Wandeln Sie PDF-Seiten in verlustfreie PNG-Bilder mit scharfen Kanten und optionalem transparentem Hintergrund lokal im Browser ohne Upload um.",
+      "keywords": [
+        "PDF in PNG",
+        "PDF in transparentes PNG",
+        "verlustfreies PDF in PNG",
+        "PDF Seiten als PNG"
+      ],
+      "featuredImageAlt": "Verlustfreie PDF-in-PNG-Konvertierung mit optional transparentem Hintergrund",
+      "visualGuideAlt": "Grafischer Vergleich von verlustfreiem PDF in PNG und optionaler Transparenz",
+      "visualGuideCaption": "Verlustfreies DEFLATE-PNG bewahrt Vektordiagramme, Logos und scharfe Schriften mit optionaler Transparenz.",
+      "excerpt": "Erhalten Sie gestochen scharfe Linien, Screenshots, Diagramme und Alpha-Transparenz, indem Sie PDFs verlustfrei in PNG statt JPEG umwandeln.",
+      "readTime": "3 min",
+      "intro": [
+        "Sobald ein PDF feine Schriften, CAD-Pläne, Vektorlogos oder UI-Mockups enthält, erzeugt JPEG sichtbare Kompressionsränder an harten Kanten und kleinen Beschriftungen.",
+        "PNG nutzt verlustfreie DEFLATE-Komprimierung samt optionalem Alpha-Kanal für Transparenz. Dieser Leitfaden erklärt die Unterschiede zu JPG und den schnellen Browser-Export auf PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG gegen JPG: Warum das Format entscheidend ist",
+          "paragraphs": [
+            "JPEG glättet Farbübergänge in 8×8-Pixel-Blöcken – ideal für Kamerafotos, aber schädlich für dünne Pfeile, Formeln und flache Markenfarben. PNG speichert jeden Pixel exakt verlustfrei und hält selbst 1-Pixel-Rahmen auf Retina-Displays sauber.",
+            "Zudem ermöglicht der Alpha-Kanal freigestellte Logos und Stempel, die ohne störenden weißen Kasten auf dunklen oder farbigen Websites schweben."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Wann ein weißer Hintergrund besser passt",
+              "paragraphs": [
+                "Lassen Sie die Transparenz bei Rechnungen, Verträgen und Lesetexten ausgeschaltet; aktivieren Sie sie gezielt für Logos oder Vektorgrafiken ohne Hintergrundfläche."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: PDF in PNG auf PDF-Converter7",
+          "paragraphs": [
+            "Exportieren Sie scharfe Einzel- oder Mehrseitenbilder ohne Grafiksoftware:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffnen Sie PDF in PNG und ziehen Sie Ihre .pdf-Datei in das Feld.",
+            "Schritt 2: Wählen Sie die Auflösung: 72 DPI für Vorschauen, 144 DPI für Web/Folien oder 216 DPI für Druck.",
+            "Schritt 3: Aktivieren Sie „Transparenz erhalten“ für Logos, Stempel oder Vektorgrafiken ohne weiße Fläche.",
+            "Schritt 4: Prüfen Sie die Miniaturen und laden Sie einzelne PNGs oder das komplette ZIP herunter."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praxisbeispiele und häufige Stolpersteine",
+          "paragraphs": [
+            "Design & Branding: Extrahieren Sie Vektorlogos aus PDF-Markenrichtlinien in 216 DPI transparent für Websites und Präsentationen. Lehre & Technik: Überführen Sie Schaltpläne, Notenblätter oder Geometrie-Aufgaben gestochen scharf in Lernplattformen.",
+            "Bleibt ein PNG dennoch weiß, enthält das Quell-PDF oft eine feste weiße Hintergrundfläche. Für fotolastige Broschüren empfiehlt sich PDF in JPG; den umgekehrten Weg erledigt PNG in PDF."
+          ],
+          "bullets": [
+            "Auf Smartphones mit wenig Speicher hilft zuvor eine Auswahl per Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokaler Datenschutz vs. Desktop-Bildeditoren",
+          "paragraphs": [
+            "Photoshop oder GIMP eignen sich für einzelne Seiten, dauern beim Start jedoch lange und erfordern Handarbeit bei großen Decks. PDF-Converter7 verarbeitet 20-seitige Dateien in einem Klick direkt im Browser-RAM, sodass Entwürfe und Baupläne Ihr Gerät nie verlassen."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP-Alternative und eingebettete Fotos",
+              "paragraphs": [
+                "Für WebP-Exporte oder das direkte Herausziehen eingebetteter Fotos ohne Seitenrand nutzen Sie PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Wann sollte ich PNG statt JPG für PDF-Seiten wählen?",
+          "answer": "Wählen Sie PNG für Logos, Screenshots, Diagramme, CAD-Zeichnungen und Transparenz; nutzen Sie JPG für Fotos und kleinere E-Mail-Anhänge."
+        },
+        {
+          "question": "Bleiben transparente Hintergründe erhalten?",
+          "answer": "Ja, sobald die Transparenzoption aktiv ist und das Original-PDF kein festes weißes Rechteck hinter dem Motiv zeichnet."
+        },
+        {
+          "question": "Welche DPI-Stufe eignet sich für Blog-Grafiken?",
+          "answer": "144 DPI liefert scharfe Darstellung bei moderater Dateigröße; für Druckvorlagen oder sehr feine Pläne empfiehlt sich 216 DPI."
+        }
+      ],
+      "conclusion": [
+        "Mit verlustfreiem PNG bleiben Diagramme, Typografie und Transparenzen auf jedem Display gestochen scharf. Öffnen Sie jetzt [PDF in PNG](/pdf-to-png) und exportieren Sie lokal in Sekunden."
+      ]
+    },
+    "it": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "it",
+      "slug": "pdf-in-png-immagini-senza-perdita",
+      "title": "PDF in PNG: convertire pagine PDF in immagini PNG nitide",
+      "shortTitle": "Guida PDF in PNG senza perdita",
+      "category": "Guide alla conversione",
+      "tags": [
+        "PDF in PNG",
+        "Senza perdita",
+        "PNG trasparente",
+        "Design"
+      ],
+      "seoTitle": "PDF in PNG: Converti pagine PDF in PNG gratis",
+      "seoDescription": "Converti pagine PDF in immagini PNG senza perdita con bordi nitidi e sfondo trasparente opzionale direttamente nel browser senza upload.",
+      "keywords": [
+        "PDF in PNG",
+        "convertire PDF in PNG trasparente",
+        "PDF in PNG senza perdita",
+        "pagine PDF in PNG"
+      ],
+      "featuredImageAlt": "Conversione PDF in PNG senza perdita con sfondo trasparente opzionale",
+      "visualGuideAlt": "Confronto grafico PDF in PNG senza perdita con modalità trasparente opzionale",
+      "visualGuideCaption": "PNG senza perdita DEFLATE mantiene diagrammi vettoriali, loghi e testi nitidi con trasparenza opzionale.",
+      "excerpt": "Conserva linee affilate, screenshot di interfacce, schemi e trasparenza alfa convertendo PDF in PNG senza perdita anziché JPEG.",
+      "readTime": "3 min",
+      "intro": [
+        "Quando un PDF contiene caratteri sottili, disegni CAD, loghi vettoriali o interfacce software, la compressione JPEG introduce fastidiosi aloni sfocati attorno ai bordi.",
+        "Il formato PNG sfrutta la compressione DEFLATE senza perdita e supporta il canale alfa trasparente. Questa guida spiega quando preferire PNG a JPG e come esportare velocemente in PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG contro JPG: perché la scelta conta",
+          "paragraphs": [
+            "Il JPEG semplifica blocchi 8×8 sporcando frecce e formule; il PNG mantiene ogni pixel nitido.",
+            "La trasparenza alfa consente inoltre di isolare loghi e timbri vettoriali per posizionarli su sfondi scuri o colorati senza il fastidioso rettangolo bianco."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Quando lasciare lo sfondo bianco",
+              "paragraphs": [
+                "Per fatture, contratti e testi di lettura disattiva la trasparenza; attivala solo per loghi e grafiche vettoriali esportate senza riempimento di sfondo."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo passo: convertire PDF in PNG su PDF-Converter7",
+          "paragraphs": [
+            "Esporta immagini nitide su desktop o smartphone senza software grafici pesanti:"
+          ],
+          "bullets": [
+            "Passo 1: Apri PDF in PNG e trascina il tuo documento .pdf nell'area di lavoro.",
+            "Passo 2: Scegli la scala: 72 DPI per anteprime leggere, 144 DPI per web e slide o 216 DPI per stampa.",
+            "Passo 3: Attiva «Mantieni sfondo trasparente» se devi scontornare loghi o schemi vettoriali.",
+            "Passo 4: Controlla le miniature e scarica i singoli file PNG oppure l'archivio ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Esempi pratici e soluzioni ai dubbi frequenti",
+          "paragraphs": [
+            "Branding e design: estrai loghi vettoriali dai manuali aziendali in PDF a 216 DPI trasparenti per siti e presentazioni. Formazione: trasforma schemi elettrici, spartiti o figure geometriche in PNG puliti per le lezioni.",
+            "Se il PNG risulta comunque bianco, spesso il PDF sorgente include un livello bianco solido. Per brochure piene di fotografie preferisci PDF in JPG, mentre per il percorso inverso usa PNG in PDF."
+          ],
+          "bullets": [
+            "Su telefoni con poca RAM conviene estrarre prima le pagine utili tramite Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacy locale rispetto ai programmi desktop",
+          "paragraphs": [
+            "Editor come Photoshop o GIMP funzionano bene su una pagina singola ma richiedono tempi di avvio lunghi per interi mazzi di slide. PDF-Converter7 converte documenti interi nella RAM del browser senza caricare bozze o progetti su server esterni, generando uno ZIP senza filigrana."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Alternativa WebP o foto incorporate",
+              "paragraphs": [
+                "Per esportare in WebP o estrarre le foto originali senza margini di pagina prova PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quando scegliere PNG invece di JPG per convertire PDF?",
+          "answer": "Scegli PNG per loghi, screenshot, grafici, disegni CAD e sfondi trasparenti; usa JPG per fotografie e file email più compatti."
+        },
+        {
+          "question": "PDF in PNG mantiene davvero la trasparenza?",
+          "answer": "Sì, attivando l'apposita casella quando il PDF originale non disegna uno sfondo bianco solido."
+        },
+        {
+          "question": "Quale risoluzione DPI conviene per immagini web?",
+          "answer": "144 DPI offre nitidezza Retina a peso equilibrato; passa a 216 DPI per stampa o diagrammi molto densi."
+        }
+      ],
+      "conclusion": [
+        "Convertire PDF in PNG senza perdita garantisce diagrammi, testi e trasparenze impeccabili su web e stampa. Apri subito [PDF in PNG](/pdf-to-png) e salva le tue immagini localmente in secondi."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "pt",
+      "slug": "pdf-para-png-imagens-sem-perdas",
+      "title": "PDF para PNG: converter páginas PDF em PNG sem perdas",
+      "shortTitle": "Guia PDF para PNG sem perdas",
+      "category": "Guias de conversão",
+      "tags": [
+        "PDF para PNG",
+        "Sem perdas",
+        "PNG transparente",
+        "Design"
+      ],
+      "seoTitle": "PDF para PNG: Converta páginas PDF para PNG grátis",
+      "seoDescription": "Converta páginas PDF em imagens PNG sem perdas com bordas nítidas e fundo transparente opcional direto no navegador sem enviar arquivos.",
+      "keywords": [
+        "PDF para PNG",
+        "converter PDF em PNG transparente",
+        "PDF para PNG sem perdas",
+        "páginas PDF em PNG"
+      ],
+      "featuredImageAlt": "Conversão sem perdas de PDF para PNG com fundo transparente opcional",
+      "visualGuideAlt": "Comparação gráfica PDF para PNG sem perdas e modo transparente opcional",
+      "visualGuideCaption": "PNG sem perdas DEFLATE mantém diagramas vetoriais, logotipos e textos nítidos com transparência opcional.",
+      "excerpt": "Preserve linhas precisas, capturas de tela, diagramas e transparência alfa convertendo PDFs para PNG sem perdas em vez de JPEG.",
+      "readTime": "3 min",
+      "intro": [
+        "Quando um PDF possui letras finas, plantas CAD, logotipos vetoriais ou telas de interface, a compressão JPEG cria halos borrados ao redor das bordas contrastadas.",
+        "O formato PNG usa compressão DEFLATE sem perdas e canal alfa transparente. Este guia explica quando preferir PNG a JPG e como exportar lotes localmente no PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG vs JPG: por que a escolha importa",
+          "paragraphs": [
+            "O JPEG descarta detalhes em blocos 8×8 ideais para fotos, mas borra setas finas, equações e cores chapadas. O PNG preserva cada pixel exato sem perdas, deixando bordas de 1 pixel nítidas em telas de alta densidade.",
+            "Além disso, a transparência alfa permite destacar logotipos e carimbos vetoriais sobre fundos escuros ou coloridos sem aquele quadro branco indesejado."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Quando manter fundo branco sólido",
+              "paragraphs": [
+                "Em faturas, contratos e textos de leitura deixe a transparência desligada; ative apenas para logos ou gráficos criados sem retângulo branco."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: converter PDF para PNG no PDF-Converter7",
+          "paragraphs": [
+            "Exporte imagens nítidas no computador ou celular sem programas pesados:"
+          ],
+          "bullets": [
+            "Passo 1: Abra PDF para PNG e arraste seu arquivo .pdf para a área de trabalho.",
+            "Passo 2: Defina a escala: 72 DPI para prévias rápidas, 144 DPI para web e slides ou 216 DPI para impressão.",
+            "Passo 3: Marque «Preservar fundo transparente» para recortar logos e ilustrações sem fundo.",
+            "Passo 4: Confira as miniaturas e baixe páginas soltas ou o pacote ZIP completo."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemplos práticos e dúvidas comuns",
+          "paragraphs": [
+            "Design e marcas: extraia logotipos vetoriais de manuais PDF em 216 DPI transparentes para sites e apresentações. Ensino: transforme esquemas, partituras e exercícios geométricos em PNG limpos para aulas.",
+            "Se o PNG não sair transparente, geralmente o próprio PDF traz um retângulo branco sólido atrás da arte. Para folhetos fotográficos prefira PDF para JPG, e para o inverso use PNG para PDF."
+          ],
+          "bullets": [
+            "Em celulares com pouca RAM, separe primeiro as páginas desejadas via Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidade local frente a editores desktop",
+          "paragraphs": [
+            "Aplicativos como Photoshop ou GIMP resolvem uma página isolada, mas demoram para abrir e trabalhar em lotes. O PDF-Converter7 processa documentos inteiros na RAM do navegador sem enviar plantas ou projetos a servidores, entregando ZIP sem marca d'água."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Saída WebP ou extração direta",
+              "paragraphs": [
+                "Para gerar WebP ou extrair fotos embutidas sem margens de página, use PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quando escolher PNG em vez de JPG?",
+          "answer": "Escolha PNG para logotipos, capturas, gráficos, plantas CAD e transparência; escolha JPG para fotos e anexos mais leves."
+        },
+        {
+          "question": "A conversão mantém o fundo transparente?",
+          "answer": "Sim, ao ativar a opção correspondente quando o PDF original não contém um retângulo branco sólido."
+        },
+        {
+          "question": "Qual DPI usar em gráficos de blog e apresentações?",
+          "answer": "144 DPI entrega nitidez Retina com bom tamanho; prefira 216 DPI para impressão ou diagramas densos."
+        }
+      ],
+      "conclusion": [
+        "Converter PDF para PNG sem perdas assegura gráficos, tipografia e transparências perfeitas em web e impressão. Abra [PDF para PNG](/pdf-to-png) agora e exporte localmente em segundos."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "nl",
+      "slug": "pdf-naar-png-verliesvrije-afbeeldingen",
+      "title": "PDF naar PNG: PDF-pagina's verliesvrij omzetten naar PNG",
+      "shortTitle": "Gids PDF naar PNG",
+      "category": "Conversiegidsen",
+      "tags": [
+        "PDF naar PNG",
+        "Verliesvrij",
+        "Transparante PNG",
+        "Design"
+      ],
+      "seoTitle": "PDF naar PNG: Pagina's verliesvrij & transparant",
+      "seoDescription": "Zet PDF-pagina's om naar verliesvrije PNG-afbeeldingen met scherpe randen en optionele transparante achtergrond lokaal zonder upload.",
+      "keywords": [
+        "PDF naar PNG",
+        "PDF naar transparante PNG",
+        "verliesvrije PDF naar PNG",
+        "PDF pagina's als PNG"
+      ],
+      "featuredImageAlt": "Verliesvrije PDF-naar-PNG-conversie met optioneel transparant canvas",
+      "visualGuideAlt": "Grafische vergelijking van verliesvrij PDF naar PNG met optionele transparantie",
+      "visualGuideCaption": "Verliesvrije DEFLATE-PNG houdt vectordiagrammen, logo's en scherpe tekst helder met optionele transparantie.",
+      "excerpt": "Behoud haarscherpe lijnen, screenshots, diagrammen en alfatransparantie door PDF's verliesvrij naar PNG om te zetten in plaats van JPEG.",
+      "readTime": "3 min",
+      "intro": [
+        "Zodra een PDF fijne tekst, CAD-tekeningen, vectorlogo's of software-mockups bevat, veroorzaakt JPEG-compressie wazige randjes langs strakke contrastlijnen.",
+        "PNG gebruikt verliesvrije DEFLATE-compressie met optionele transparantie. Deze gids legt uit wanneer je PNG kiest boven JPG en hoe je snel lokaal exporteert op PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG tegen JPG: waarom het formaat telt",
+          "paragraphs": [
+            "JPEG vlakt kleurverschillen af in 8×8-blokken, wat prima is voor foto's maar kleine pijltjes, formules en vlakke merkkleuren vervaagt. PNG slaat elke pixel exact op voor haarscherpe 1-pixelranden op hoge resolutie.",
+            "Dankzij het alfakanaal kun je logo's en stempels losknippen en over donkere of gekleurde achtergronden plaatsen zonder lelijk wit blok."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Wanneer een witte achtergrond beter is",
+              "paragraphs": [
+                "Laat transparantie uit bij facturen, contracten en leesbare tekstdocumenten; zet het alleen aan voor logo's of illustraties zonder witte vullaag."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap: PDF naar PNG in PDF-Converter7",
+          "paragraphs": [
+            "Exporteer scherpe losse of meerpaginabeelden zonder zware software:"
+          ],
+          "bullets": [
+            "Stap 1: Open PDF naar PNG en sleep je .pdf-bestand naar het vak.",
+            "Stap 2: Kies resolutie: 72 DPI voor voorvertoning, 144 DPI voor web/slides of 216 DPI voor drukwerk.",
+            "Stap 3: Vink 'Transparante achtergrond behouden' aan voor logo's zonder wit vlak.",
+            "Stap 4: Bekijk de miniaturen en download losse PNG's of de ZIP-bundel."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktijkvoorbeelden en oplossingen voor valkuilen",
+          "paragraphs": [
+            "Branding en ontwerp: haal vectorlogo's uit huisstijl-PDF's op 216 DPI transparant voor websites en presentaties. Onderwijs: zet schema's, bladmuziek of meetkunde om in zuivere PNG-platen.",
+            "Blijft een PNG toch wit, dan bevat de bron-PDF een vast wit achtergrondvlak. Kies PDF naar JPG voor fotobrochures en PNG naar PDF voor de omgekeerde route."
+          ],
+          "bullets": [
+            "Op telefoons met minder RAM filter je vooraf pagina's via Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokale privacy tegenover desktop-editors",
+          "paragraphs": [
+            "Photoshop of GIMP zijn handig voor één pagina maar traag voor grote presentaties. PDF-Converter7 verwerkt twintig pagina's in één klik in het browsergeheugen zonder ontwerpen of bouwplannen te uploaden."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP of ingesloten foto's ophalen",
+              "paragraphs": [
+                "Voor WebP-bestanden of het direct extraheren van ingebedde foto's zonder marges gebruik je PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Wanneer kies ik PNG in plaats van JPG?",
+          "answer": "Kies PNG voor logo's, screenshots, grafieken, tekeningen en transparantie; kies JPG voor foto's en compacte e-mails."
+        },
+        {
+          "question": "Blijft een transparante achtergrond echt transparant?",
+          "answer": "Ja, mits de optie aan staat en de bron-PDF geen vast wit rechthoekvlak achter de inhoud tekent."
+        },
+        {
+          "question": "Welke DPI werkt het best voor blogafbeeldingen?",
+          "answer": "144 DPI geeft scherpe Retina-kwaliteit met redelijke grootte; gebruik 216 DPI voor drukwerk of fijne schema's."
+        }
+      ],
+      "conclusion": [
+        "Verliesvrije PNG-export houdt diagrammen, typografie en transparantie haarscherp op elk scherm. Open [PDF naar PNG](/pdf-to-png) nu en exporteer lokaal in seconden."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "ru",
+      "slug": "pdf-v-png-izobrazheniya-bez-poter",
+      "title": "PDF в PNG: конвертация страниц PDF в PNG без потерь",
+      "shortTitle": "Гид PDF в PNG без потерь",
+      "category": "Руководства по конвертации",
+      "tags": [
+        "PDF в PNG",
+        "Без потерь",
+        "Прозрачный PNG",
+        "Дизайн"
+      ],
+      "seoTitle": "PDF в PNG: Конвертировать страницы без потерь",
+      "seoDescription": "Преобразуйте страницы PDF в PNG без потерь с чёткими контурами и прозрачным фоном по желанию прямо в браузере без загрузки на сервер.",
+      "keywords": [
+        "PDF в PNG",
+        "конвертировать PDF в PNG прозрачный",
+        "PDF в PNG без потерь",
+        "страницы PDF в PNG"
+      ],
+      "featuredImageAlt": "Конвертация PDF в PNG без потерь с прозрачным фоном по выбору",
+      "visualGuideAlt": "Сравнение графики PDF в PNG без потерь и режима прозрачного фона",
+      "visualGuideCaption": "Сжатие DEFLATE в PNG сохраняет векторные схемы, логотипы и чёткий текст с опциональной прозрачностью.",
+      "excerpt": "Сохраняйте чёткие линии, скриншоты интерфейсов, схемы и альфа-прозрачность, переводя PDF в PNG без потерь вместо JPEG.",
+      "readTime": "3 мин",
+      "intro": [
+        "Если в PDF есть мелкий шрифт, чертежи CAD, векторные логотипы или макеты интерфейсов, сжатие JPEG создаёт заметные ореолы вдоль контрастных границ.",
+        "Формат PNG применяет сжатие DEFLATE без потерь и поддерживает прозрачный альфа-канал. В руководстве разобрано, когда выбирать PNG вместо JPG и как экспортировать локально на PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG против JPG: почему выбор формата важен",
+          "paragraphs": [
+            "JPEG сглаживает цвета блоками 8×8, что удобно для фотографий, но портит тонкие стрелки, формулы и плоские заливки. PNG хранит каждый пиксель точно без потерь, оставляя рамки толщиной 1 пиксель резкими на экранах Retina.",
+            "Кроме того, прозрачность позволяет извлечь логотипы и печати, чтобы размещать их на тёмном или цветном фоне без белого прямоугольника."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Когда нужен белый фон",
+              "paragraphs": [
+                "Для счетов, договоров и текстовых документов оставьте прозрачность выключенной; включайте её только для логотипов и схем без сплошной белой подложки."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошагово: конвертация PDF в PNG в PDF-Converter7",
+          "paragraphs": [
+            "Экспортируйте чёткие изображения на ПК или смартфоне без тяжёлых редакторов:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте PDF в PNG и перетащите документ .pdf в рабочую область.",
+            "Шаг 2: Выберите масштаб: 72 DPI для лёгких превью, 144 DPI для веба и слайдов или 216 DPI для печати.",
+            "Шаг 3: Включите «Сохранять прозрачный фон» для логотипов и графики без фона.",
+            "Шаг 4: Проверьте миниатюры и скачайте отдельные файлы PNG или архив ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практические примеры и частые ошибки",
+          "paragraphs": [
+            "Брендинг и дизайн: экспортируйте векторные логотипы из брендбука PDF в 216 DPI с прозрачностью для сайтов и презентаций. Образование: переводите схемы, ноты и геометрию в чёткие PNG для лекций и блогов.",
+            "Если PNG остался белым, исходный PDF содержит сплошной белый слой под графикой. Для фотоброшюр берите PDF в JPG, а для обратной задачи — PNG в PDF."
+          ],
+          "bullets": [
+            "На телефонах с малой памятью сначала отберите нужные страницы через Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локальная приватность вместо десктопных программ",
+          "paragraphs": [
+            "Photoshop или GIMP подходят для одной страницы, но медленно запускаются и неудобны для пачек по 20 слайдов. PDF-Converter7 обрабатывает весь файл в оперативной памяти браузера, не отправляя макеты и чертежи на чужие серверы, и отдаёт чистый ZIP без водяных знаков."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP и прямая выгрузка фото",
+              "paragraphs": [
+                "Чтобы получить WebP или вытащить встроенные снимки без полей страницы, воспользуйтесь PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Когда лучше выбрать PNG вместо JPG?",
+          "answer": "Выбирайте PNG для логотипов, скриншотов, диаграмм, чертежей и прозрачности; JPG подходит для фотографий и компактных писем."
+        },
+        {
+          "question": "Сохраняется ли прозрачный фон?",
+          "answer": "Да, при включённой опции, если в исходном PDF не нарисован сплошной белый прямоугольник."
+        },
+        {
+          "question": "Какое разрешение DPI выбрать для блога?",
+          "answer": "144 DPI даёт отличную резкость при разумном размере; 216 DPI берите для печати или плотных чертежей."
+        }
+      ],
+      "conclusion": [
+        "Конвертация PDF в PNG без потерь сохраняет схемы, типографику и прозрачность идеально чёткими. Откройте [PDF в PNG](/pdf-to-png) и экспортируйте локально за секунды."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "ar",
+      "slug": "tahwil-pdf-ila-png-bila-faqd",
+      "title": "تحويل PDF إلى PNG: صور PNG عالية الدقة بدون فقدان",
+      "shortTitle": "دليل PDF إلى PNG بدون فقدان",
+      "category": "أدلة التحويل",
+      "tags": [
+        "PDF إلى PNG",
+        "بدون فقدان",
+        "PNG شفاف",
+        "تصميم"
+      ],
+      "seoTitle": "تحويل PDF إلى PNG: صور حادة وخلفية شفافة مجاناً",
+      "seoDescription": "حوّل صفحات PDF إلى صور PNG بدون فقدان وبحواف حادة مع خيار الخلفية الشفافة محلياً داخل المتصفح دون رفع ملفاتك إلى الخوادم.",
+      "keywords": [
+        "تحويل PDF إلى PNG",
+        "PDF إلى PNG شفاف",
+        "تحويل PDF إلى PNG بدون فقدان",
+        "صفحات PDF إلى PNG"
+      ],
+      "featuredImageAlt": "تحويل PDF إلى PNG بدون فقدان مع خيار اللوحة الشفافة",
+      "visualGuideAlt": "مقارنة رسومية لتحويل PDF إلى PNG بدون فقدان ووضع الشفافية الاختياري",
+      "visualGuideCaption": "يحافظ PNG بدون فقدان DEFLATE على المخططات المتجهية والشعارات والنصوص الحادة مع شفافية اختيارية.",
+      "excerpt": "حافظ على الخطوط الحادة ولقطات الواجهات والمخططات والشفافية عبر تحويل ملفات PDF إلى PNG بدون فقدان بدلاً من JPEG.",
+      "readTime": "3 دقائق",
+      "intro": [
+        "عندما يضم ملف PDF خطوطاً دقيقة أو مخططات CAD أو شعارات متجهية أو واجهات برامج، يضيف ضغط JPEG هالات مشوشة حول الحواف المتباينة.",
+        "يستخدم تنسيق PNG ضغط DEFLATE بدون فقدان مع دعم قناة الشفافية ألفا. يشرح هذا الدليل متى تفضّل PNG على JPG وكيفية التصدير محلياً في PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG مقابل JPG: لماذا يهم اختيار التنسيق",
+          "paragraphs": [
+            "يدمج JPEG الألوان في مربعات 8×8 تناسب الصور الفوتوغرافية لكنها تشوّش الأسهم الدقيقة والمعادلات والألوان المسطحة. يحفظ PNG كل بكسل بدقة تامة ليبقي الحدود رفيعة وحادة على الشاشات عالية الكثافة.",
+            "كما تسمح الشفافية بعزل الشعارات والأختام المتجهية لوضعها فوق خلفيات داكنة أو ملونة بدون مربع أبيض مزعج."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "متى يفضّل إبقاء الخلفية البيضاء",
+              "paragraphs": [
+                "في الفواتير والعقود والنصوص اترك الشفافية مغلقة؛ وفعّلها فقط للشعارات والرسومات المنشأة بلا خلفية بيضاء مصمتة."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات تحويل PDF إلى PNG في PDF-Converter7",
+          "paragraphs": [
+            "صدّر صوراً واضحة على الحاسوب أو الهاتف دون برامج تصميم ثقيلة:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح PDF إلى PNG واسحب ملف .pdf إلى مساحة العمل.",
+            "الخطوة 2: اختر الدقة: 72 DPI للمعاينة الخفيفة أو 144 DPI للويب والشرائح أو 216 DPI للطباعة.",
+            "الخطوة 3: فعّل «الحفاظ على الخلفية الشفافة» لاستخراج شعارات ورسومات بلا إطار.",
+            "الخطوة 4: راجع المصغرات وحمّل الصور المنفردة أو ملف ZIP الكامل."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "أمثلة عملية وحلول المشكلات الشائعة",
+          "paragraphs": [
+            "التصميم والعلامات التجارية: استخرج شعارات متجهية من ملفات الهوية البصرية بدقة 216 DPI شفافة للمواقع والعروض. التعليم: حوّل الدوائر الهندسية والنوتات إلى صور PNG نظيفة للشرائح.",
+            "إذا بقيت الصورة بيضاء فغالباً يحتوي ملف PDF الأصلي على مستطيل أبيض مصمت. للكتيبات الفوتوغرافية اختر PDF إلى JPG وللعكس استخدم PNG إلى PDF."
+          ],
+          "bullets": [
+            "على الهواتف ذات الذاكرة المحدودة استخرج الصفحات المطلوبة أولاً عبر Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "خصوصية محلية مقارنة ببرامج سطح المكتب",
+          "paragraphs": [
+            "تناسب برامج مثل Photoshop أو GIMP صفحة واحدة لكنها بطيئة عند تحويل 20 صفحة معاً. ينفّذ PDF-Converter7 كل شيء في ذاكرة المتصفح دون رفع المخططات أو التصاميم إلى خوادم خارجية، ويقدّم ملف ZIP بدون علامات مائية."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "بديل WebP واستخراج الصور المدمجة",
+              "paragraphs": [
+                "لتصدير صيغة WebP أو سحب الصور المدمجة الأصلية بدون هوامش جرّب أداة PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "متى أختار PNG بدلاً من JPG؟",
+          "answer": "اختر PNG للشعارات ولقطات الشاشة والرسوم البيانية والمخططات والشفافية؛ واختر JPG للصور الفوتوغرافية والمرفقات الأصغر."
+        },
+        {
+          "question": "هل يحتفظ المحوّل بالخلفية الشفافة؟",
+          "answer": "نعم عند تفعيل خيار الشفافية بشرط ألا يرسم ملف PDF الأصلي خلفية بيضاء مصمتة."
+        },
+        {
+          "question": "ما دقة DPI المناسبة لمقالات الويب؟",
+          "answer": "توفر 144 DPI وضوحاً ممتازاً بحجم متوازن، بينما تناسب 216 DPI الطباعة والمخططات الدقيقة."
+        }
+      ],
+      "conclusion": [
+        "يحمي تحويل PDF إلى PNG بدون فقدان نقاء المخططات والخطوط والشفافية. افتح أداة [PDF إلى PNG](/pdf-to-png) الآن وصدّر محلياً في ثوانٍ."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "zh",
+      "slug": "pdf-zhuan-png-wusun-touming",
+      "title": "PDF 转 PNG：将 PDF 页面转换为无损 PNG 图片",
+      "shortTitle": "PDF 转 PNG 无损指南",
+      "category": "格式转换指南",
+      "tags": [
+        "PDF转PNG",
+        "无损图片",
+        "透明背景",
+        "设计"
+      ],
+      "seoTitle": "PDF 转 PNG：免费无损转换并保留透明背景",
+      "seoDescription": "在浏览器本地将 PDF 页面转换为无损清晰的 PNG 图片，支持可选透明背景与多页 ZIP 打包下载，无需上传文件保护设计稿隐私且绝无水印。",
+      "keywords": [
+        "PDF 转 PNG",
+        "PDF 转透明 PNG",
+        "无损 PDF 转 PNG",
+        "PDF 页面转 PNG"
+      ],
+      "featuredImageAlt": "支持可选透明画布的无损 PDF 转 PNG 转换",
+      "visualGuideAlt": "PDF 转 PNG 无损图像对比及可选透明背景模式图解",
+      "visualGuideCaption": "无损 DEFLATE PNG 保留矢量图表、徽标和清晰文字，并提供可选透明背景导出。",
+      "excerpt": "通过无损 PNG 替代有损 JPEG，完整保留锐利线条、界面截图、设计图表与可选透明背景。",
+      "readTime": "3 分钟",
+      "intro": [
+        "当 PDF 包含细小文字、CAD 图纸、矢量徽标或软件界面时，有损 JPEG 会在高对比边缘产生模糊噪点。",
+        "PNG 采用无损 DEFLATE 压缩并支持透明通道。本指南讲解何时优先选 PNG，以及如何在 PDF-Converter7 本地快速导出。"
+      ],
+      "sections": [
+        {
+          "heading": "PNG 与 JPG 对比：为何格式选择很关键",
+          "paragraphs": [
+            "JPEG 以 8×8 像素块平滑颜色，适合照片却会弄脏细线条、流程图箭头与公式。PNG 无损保存每个像素，在高清屏上依然边缘锐利。",
+            "透明通道还能让导出的矢量徽标或印章直接浮于深色网页背景上，免去尴尬白底。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "何时保留纯白背景",
+              "paragraphs": [
+                "发票、合同和阅读文档建议关闭透明模式；仅对无底色矢量图和徽标开启透明。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步将 PDF 转为 PNG",
+          "paragraphs": [
+            "无需安装 Photoshop，直接在电脑或手机浏览器本地导出："
+          ],
+          "bullets": [
+            "第一步：打开 PDF 转 PNG 工具并拖入 .pdf 文件。",
+            "第二步：选择缩放倍率：72 DPI 预览、144 DPI 网页或 216 DPI 高清印刷。",
+            "第三步：导出无底色徽标时勾选“保留透明背景”。",
+            "第四步：检查缩略图后单独下载或保存完整 ZIP。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "实用场景与常见问题",
+          "paragraphs": [
+            "品牌设计可从 PDF 指南中以 216 DPI 导出透明徽标；教师可把电路图与乐谱转为高清 PNG 放进课件。",
+            "若结果仍带白底，通常是原 PDF 自带白色背景矩形。照片册更适合 PDF 转 JPG，反向合成可用 PNG 转 PDF。"
+          ],
+          "bullets": [
+            "手机内存紧张时可先用 Extract PDF Pages 挑出部分页再转。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "本地隐私与桌面软件对比",
+          "paragraphs": [
+            "Photoshop 或 GIMP 处理单页尚可，但批量转换 20 页非常耗时。PDF-Converter7 在浏览器内存中一键打包 ZIP，未发布图纸与客户品牌稿绝不上传服务器。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP 与提取内嵌原图",
+              "paragraphs": [
+                "如需 WebP 或单独提取无边距内嵌照片，可切换至 PDF to Image 工具。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "什么时候选 PNG 而不是 JPG？",
+          "answer": "徽标、截图、图表、图纸及透明矢量选 PNG；照片与轻量邮件附件选 JPG。"
+        },
+        {
+          "question": "真的能保留透明背景吗？",
+          "answer": "可以，勾选透明选项且原 PDF 没有绘制实心白色底框时即可输出透明 PNG。"
+        },
+        {
+          "question": "博客配图建议选多少 DPI？",
+          "answer": "144 DPI 兼具高清清晰度与适中体积；印刷或密集图纸建议 216 DPI。"
+        }
+      ],
+      "conclusion": [
+        "立即打开 [PDF 转 PNG](/pdf-to-png)，在浏览器本地安全导出清晰无损的 PNG 图片与透明徽标。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "ja",
+      "slug": "pdf-png-henkan-murosu-touka",
+      "title": "PDF を PNG に変換：劣化なし・透過背景対応ガイド",
+      "shortTitle": "PDF PNG 無劣化ガイド",
+      "category": "変換ガイド",
+      "tags": [
+        "PDF PNG 変換",
+        "可逆圧縮",
+        "透過 PNG",
+        "デザイン"
+      ],
+      "seoTitle": "PDF を PNG に変換：無劣化・背景透過で無料保存",
+      "seoDescription": "PDF ページをくっきりした可逆 PNG 画像へ変換。背景透過オプションや複数ページ ZIP 保存にも対応し、ブラウザ内ローカルで安全に処理。",
+      "keywords": [
+        "PDF PNG 変換",
+        "PDF 透過 PNG",
+        "無劣化 PDF PNG",
+        "PDF ページ PNG 保存"
+      ],
+      "featuredImageAlt": "オプションの透過キャンバスに対応する無劣化 PDF から PNG 変換",
+      "visualGuideAlt": "無劣化 PDF から PNG 変換とオプション背景透過モードの比較図",
+      "visualGuideCaption": "可逆 DEFLATE の PNG でベクター図表・ロゴ・文字を鮮明に保ち、背景透過にも対応します。",
+      "excerpt": "JPEG 劣化を避けて、細い線・画面スクショ・図表・透過アルファを可逆 PNG のまま美しく書き出しましょう。",
+      "readTime": "3 分",
+      "intro": [
+        "細かい文字や CAD 図面、ロゴ入り PDF を JPEG にすると輪郭がにじみます。",
+        "PNG なら可逆圧縮と背景透過で PDF-Converter7 上から安全に書き出せます。"
+      ],
+      "sections": [
+        {
+          "heading": "PNG と JPG の違い：形式選びが重要な理由",
+          "paragraphs": [
+            "JPEG は写真向けですが細い矢印や数式を汚します。PNG は全画素を保持し高精細画面でも鮮明です。",
+            "さらに透過背景に対応するため、白い四角なしで濃い背景にロゴやスタンプを配置できます。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "白背景のまま残すべき文書",
+              "paragraphs": [
+                "請求書や契約書などの文書は透過をオフにし、背景矩形のないロゴやイラストだけ透過をオンにします。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF を PNG に変換する手順",
+          "paragraphs": [
+            "重いデザインソフトなしで PC やスマホから直接出力できます："
+          ],
+          "bullets": [
+            "手順1：PDF から PNG を開き .pdf をドロップします。",
+            "手順2：用途別に 72 DPI・144 DPI・216 DPI を選びます。",
+            "手順3：透過ロゴなら「透過背景を保持」をチェック。",
+            "手順4：サムネイルを確認し個別または ZIP で保存します。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "実用例とつまずき対策",
+          "paragraphs": [
+            "ブランドガイドからロゴを透過 PNG で取り出したり、回路図や楽譜をスライド用に保存できます。",
+            "透過にならない場合は元 PDF に白い背景矩形が描かれていることが原因です。写真中心の資料は PDF から JPG、逆変換は PNG から PDF が適します。"
+          ],
+          "bullets": [
+            "スマホでメモリが厳しい時は Extract PDF Pages でページを絞ってから変換します。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ローカル処理の安全性とソフト比較",
+          "paragraphs": [
+            "Photoshop や GIMP は 1 枚なら便利ですが 20 ページ一括では手間がかかります。PDF-Converter7 はブラウザ内メモリだけで一括 ZIP 化し、未公開の図面やロゴも外部へ送信しません。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP や埋め込み写真の直接抽出",
+              "paragraphs": [
+                "WebP 形式や余白なしの埋め込み写真だけを取り出す時は PDF to Image を使ってください。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "JPG ではなく PNG を選ぶ場面は？",
+          "answer": "ロゴ、スクショ、グラフ、図面、透過画像には PNG、写真や軽量メール添付には JPG が最適です。"
+        },
+        {
+          "question": "背景透過はそのまま残りますか？",
+          "answer": "はい。透過設定を有効にし、元 PDF に実線白背景がなければ透過 PNG になります。"
+        },
+        {
+          "question": "ブログ図解におすすめの DPI は？",
+          "answer": "144 DPI が画質と容量のバランスに優れ、印刷や細密図には 216 DPI が向いています。"
+        }
+      ],
+      "conclusion": [
+        "今すぐ [PDF を PNG に変換](/pdf-to-png) を開き、劣化のない鮮明な画像と透過ロゴをローカルで保存しましょう。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "ko",
+      "slug": "pdf-png-byeonhwan-musonsil-tumyeong",
+      "title": "PDF PNG 변환: PDF 페이지를 무손실 PNG 이미지로 바꾸기",
+      "shortTitle": "PDF PNG 무손실 가이드",
+      "category": "변환 가이드",
+      "tags": [
+        "PDF PNG 변환",
+        "무손실 이미지",
+        "투명 PNG",
+        "디자인"
+      ],
+      "seoTitle": "PDF PNG 변환: 무손실·투명 배경 PNG 무료 저장",
+      "seoDescription": "PDF 페이지를 선명한 무손실 PNG 이미지로 변환하세요. 선택적 투명 배경과 다중 페이지 ZIP 저장을 브라우저에서 로컬로 지원합니다.",
+      "keywords": [
+        "PDF PNG 변환",
+        "PDF 투명 PNG 변환",
+        "무손실 PDF PNG",
+        "PDF 페이지 PNG 저장"
+      ],
+      "featuredImageAlt": "선택적 투명 캔버스를 지원하는 무손실 PDF PNG 변환",
+      "visualGuideAlt": "무손실 PDF PNG 변환과 선택적 투명 배경 모드 비교 도표",
+      "visualGuideCaption": "무손실 DEFLATE PNG가 벡터 다이어그램, 로고, 선명한 텍스트를 유지하며 투명 배경을 선택적으로 지원합니다.",
+      "excerpt": "손실 JPEG 대신 무손실 PNG로 변환해 날카로운 선, UI 스크린샷, 다이어그램, 알파 투명도를 그대로 유지하세요.",
+      "readTime": "3분",
+      "intro": [
+        "PDF에 가는 글씨, CAD 도면, 벡터 로고, 소프트웨어 UI 시안이 들어 있으면 JPEG 압축 시 대비가 높은 경계 주변에 흐릿한 노이즈가 생기기 쉽습니다.",
+        "PNG는 무손실 DEFLATE 압축과 알파 투명 채널을 지원합니다. 이 가이드는 JPG 대신 PNG를 선택할 상황과 PDF-Converter7에서 로컬로 빠르게 내보내는 방법을 안내합니다."
+      ],
+      "sections": [
+        {
+          "heading": "PNG와 JPG 비교: 파일 형식 선택이 중요한 이유",
+          "paragraphs": [
+            "JPEG는 8×8 픽셀 블록 단위로 색을 단순화하므로 사진에는 적합하지만 얇은 화살표, 수식, 단색 로고 경계를 뭉개 버립니다. PNG는 모든 픽셀을 손실 없이 정확히 기록해 고해상도 모니터에서도 1픽셀 선을 또렷하게 보여 줍니다.",
+            "또한 투명 채널 덕분에 벡터 로고나 도장을 어두운 배경이나 색상 웹페이지 위에 어색한 흰 사각형 없이 자연스럽게 얹을 수 있습니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "흰색 배경을 유지해야 할 때",
+              "paragraphs": [
+                "청구서, 계약서, 일반 문서 페이지는 투명 옵션을 꺼 두고, 배경 사각형이 없는 로고나 일러스트를 추출할 때만 투명 모드를 켜세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 안내: PDF-Converter7에서 PNG로 변환하기",
+          "paragraphs": [
+            "무거운 그래픽 프로그램을 설치하지 않고 PC와 모바일 브라우저에서 바로 저장하세요:"
+          ],
+          "bullets": [
+            "1단계: PDF to PNG 도구를 열고 .pdf 파일을 작업 공간에 끌어다 놓습니다.",
+            "2단계: 용도에 맞춰 72 DPI(미리보기), 144 DPI(웹·슬라이드), 216 DPI(인쇄·고화질)를 선택합니다.",
+            "3단계: 로고나 스탬프를 투명하게 뽑을 때는 투명 배경 유지 옵션을 체크하세요.",
+            "4단계: 썸네일 미리보기를 확인한 뒤 개별 이미지 또는 전체 ZIP 파일로 내려받습니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "실전 활용 사례와 자주 겪는 오류 해결",
+          "paragraphs": [
+            "브랜드 디자인 팀은 PDF 가이드라인 속 벡터 로고를 216 DPI 투명 PNG로 추출해 웹사이트와 제안서에 바로 쓸 수 있습니다. 교사와 학생도 회로도, 악보, 기하 도형을 선명한 PNG로 바꿔 슬라이드와 학습 노트에 넣으면 확대해도 깨지지 않습니다.",
+            "투명 모드를 켰는데도 흰 배경이 남는다면 원본 PDF 내부에 흰색 배경 사각형이 그려져 있기 때문입니다. 사진이 많은 브로셔는 PDF to JPG가 더 가볍고, PNG를 다시 PDF로 합칠 때는 PNG to PDF를 사용하세요."
+          ],
+          "bullets": [
+            "메모리가 넉넉하지 않은 스마트폰에서는 Extract PDF Pages로 필요한 페이지만 먼저 분리하면 안정적입니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "데스크톱 그래픽 프로그램 대비 로컬 브라우저 장점",
+          "paragraphs": [
+            "Photoshop이나 GIMP는 한 페이지 작업에는 좋지만 20페이지짜리 발표 자료를 일괄 내보내기에는 실행과 수작업이 번거롭습니다. PDF-Converter7은 모든 변환과 ZIP 묶음을 기기 내 브라우저 메모리에서만 처리하므로 미공개 설계도와 고객 시안이 외부 서버로 전송되지 않으며 워터마크도 없습니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP 변환 및 내장 원본 사진 추출",
+              "paragraphs": [
+                "가벼운 WebP 형식이나 페이지 여백 없는 내장 사진 원본만 꺼내고 싶다면 PDF to Image 도구를 활용해 보세요."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "JPG 대신 PNG로 변환해야 하는 경우는 언제인가요?",
+          "answer": "로고, UI 스크린샷, 차트, 도면, 작은 글씨가 많은 문서나 투명 배경이 필요할 때는 PNG를 선택하고 사진이나 작은 이메일 첨부는 JPG를 고르세요."
+        },
+        {
+          "question": "투명 배경이 실제로 그대로 유지되나요?",
+          "answer": "네. 투명 배경 유지 옵션을 켜고 원본 PDF 자체에 흰색 배경 사각형이 채워져 있지 않다면 깔끔한 투명 PNG로 출력됩니다."
+        },
+        {
+          "question": "블로그나 발표 자료에는 어떤 DPI가 적당한가요?",
+          "answer": "웹 문서와 슬라이드에는 선명도와 파일 크기가 균형 잡힌 144 DPI를 추천하며, 인쇄물이나 촘촘한 도면에는 216 DPI가 적합합니다."
+        }
+      ],
+      "conclusion": [
+        "무손실 PNG로 변환하면 다이어그램과 타이포그래피, 투명 로고가 모든 화면에서 선명하게 유지됩니다. 지금 [PDF PNG 변환기](/pdf-to-png)를 열어 브라우저에서 안전하게 내보내 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "hi",
+      "slug": "pdf-se-png-lossless-transparent-image",
+      "title": "PDF से PNG: PDF पेजों को लॉसलेस PNG इमेज में बदलें",
+      "shortTitle": "PDF से PNG लॉसलेस गाइड",
+      "category": "कन्वर्ज़न गाइड",
+      "tags": [
+        "PDF से PNG",
+        "लॉसलेस इमेज",
+        "ट्रांसपेरेंट PNG",
+        "डिज़ाइन"
+      ],
+      "seoTitle": "PDF से PNG: लॉसलेस और ट्रांसपेरेंट इमेज मुफ़्त बनाएँ",
+      "seoDescription": "PDF पेजों को शार्प किनारों और वैकल्पिक ट्रांसपेरेंट बैकग्राउंड वाली लॉसलेस PNG इमेज में सीधे ब्राउज़र में बिना सर्वर अपलोड बदलें।",
+      "keywords": [
+        "PDF से PNG",
+        "PDF को ट्रांसपेरेंट PNG बदलें",
+        "लॉसलेस PDF से PNG",
+        "PDF पेज PNG डाउनलोड"
+      ],
+      "featuredImageAlt": "वैकल्पिक ट्रांसपेरेंट कैनवास के साथ लॉसलेस PDF से PNG रूपांतरण",
+      "visualGuideAlt": "लॉसलेस PDF से PNG और ट्रांसपेरेंट बैकग्राउंड मोड की तुलना",
+      "visualGuideCaption": "लॉसलेस DEFLATE PNG वेक्टर आरेख, लोगो और शार्प टेक्स्ट को वैकल्पिक पारदर्शिता के साथ सुरक्षित रखता है।",
+      "excerpt": "लॉसी JPEG की जगह लॉसलेस PNG चुनकर साफ़ लाइनें, UI स्क्रीनशॉट, डायग्राम और अल्फ़ा पारदर्शिता बनाए रखें।",
+      "readTime": "3 मिनट",
+      "intro": [
+        "जब PDF में बारीक टेक्स्ट, CAD नक्शे, वेक्टर लोगो या सॉफ़्टवेयर स्क्रीनशॉट हों, तो JPEG संपीड़न तेज़ किनारों के पास धुंधले छल्ले बना देता है।",
+        "PNG बिना गुणवत्ता घटाए DEFLATE संपीड़न और वैकल्पिक ट्रांसपेरेंट बैकग्राउंड देता है। यह गाइड JPG बनाम PNG का फ़र्क और PDF-Converter7 पर लोकल एक्सपोर्ट बताती है।"
+      ],
+      "sections": [
+        {
+          "heading": "PNG बनाम JPG: सही फ़ॉर्मेट चुनना क्यों ज़रूरी है",
+          "paragraphs": [
+            "JPEG फ़ोटो के लिए 8×8 पिक्सेल ब्लॉक में रंग मिलाता है, जिससे पतले तीर, समीकरण और फ़्लैट रंग बिगड़ जाते हैं। PNG हर पिक्सेल सटीक बचाकर आधुनिक स्क्रीन पर 1-पिक्सेल बॉर्डर भी बिल्कुल साफ़ दिखाता है।",
+            "साथ ही, ट्रांसपेरेंट चैनल की मदद से वेक्टर लोगो या स्टैम्प को बिना सफ़ेद बॉक्स के गहरे या रंगीन वेब बैकग्राउंड पर रखा जा सकता है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "सफ़ेद बैकग्राउंड कब रखें",
+              "paragraphs": [
+                "बिल, कॉन्ट्रैक्ट और टेक्स्ट दस्तावेज़ों के लिए पारदर्शिता बंद रखें; इसे केवल बिना बैकग्राउंड वाले लोगो और वेक्टर कला के लिए चालू करें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: PDF से PNG बनाने का तरीका",
+          "paragraphs": [
+            "भारी ग्राफ़िक सॉफ्टवेयर इंस्टॉल किए बिना कंप्यूटर या फ़ोन से एक्सपोर्ट करें:"
+          ],
+          "bullets": [
+            "चरण 1: PDF to PNG खोलें और अपनी .pdf फ़ाइल ड्रैग करें।",
+            "चरण 2: 72 DPI (हल्का प्रीव्यू), 144 DPI (वेब और स्लाइड) या 216 DPI (प्रिंट) चुनें।",
+            "चरण 3: लोगो के लिए 'Preserve transparent background' विकल्प चालू करें।",
+            "चरण 4: थंबनेल जाँचें और अलग-अलग PNG या पूरा ZIP डाउनलोड करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "व्यावहारिक उदाहरण और आम गलतियों के हल",
+          "paragraphs": [
+            "ब्रांड और डिज़ाइन टीमें PDF गाइडलाइन से वेक्टर लोगो 216 DPI ट्रांसपेरेंट PNG में निकालकर वेबसाइट पर लगा सकती हैं। शिक्षक भी डायग्राम और ज्यामिति चित्र साफ़ स्लाइडों में रख सकते हैं।",
+            "यदि PNG ट्रांसपेरेंट न निकले, तो स्रोत PDF में पहले से सफ़ेद आयत बनी होती है। फ़ोटो ब्रोशर के लिए PDF to JPG चुनें और उलटे रूपांतरण हेतु PNG to PDF इस्तेमाल करें।"
+          ],
+          "bullets": [
+            "कम RAM वाले मोबाइल पर पहले Extract PDF Pages से चुनिंदा पेज अलग कर लें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "डेस्कटॉप एडिटर की तुलना में ब्राउज़र प्राइवेसी",
+          "paragraphs": [
+            "Photoshop या GIMP एक पेज के लिए अच्छे हैं पर 20 पेज के बैच में धीमे पड़ते हैं। PDF-Converter7 पूरी फ़ाइल ब्राउज़र RAM में ही प्रोसेस कर बिना वॉटरमार्क ZIP देता है, जिससे आपके डिज़ाइन किसी सर्वर पर नहीं पहुँचते।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP या अंदर मौजूद फ़ोटो निकालना",
+              "paragraphs": [
+                "WebP एक्सपोर्ट या बिना मार्जिन मूल फ़ोटो निकालने हेतु PDF to Image टूल आज़माएँ।"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "JPG के बजाय PNG कब चुनें?",
+          "answer": "लोगो, स्क्रीनशॉट, चार्ट, नक्शों और पारदर्शिता के लिए PNG चुनें; फ़ोटो और छोटे ईमेल अटैचमेंट के लिए JPG बेहतर है।"
+        },
+        {
+          "question": "क्या ट्रांसपेरेंट बैकग्राउंड सुरक्षित रहता है?",
+          "answer": "हाँ, यदि आप पारदर्शी विकल्प चालू करें और मूल PDF में सफ़ेद बैकग्राउंड बॉक्स न बना हो।"
+        },
+        {
+          "question": "ब्लॉग या स्लाइड के लिए कौन-सा DPI बेहतर है?",
+          "answer": "144 DPI वेब के लिए संतुलित और साफ़ रहता है; प्रिंट या बारीक आरेखों के लिए 216 DPI चुनें।"
+        }
+      ],
+      "conclusion": [
+        "लॉसलेस PNG हर स्क्रीन पर आरेख, फ़ॉन्ट और पारदर्शिता को बिल्कुल साफ़ रखता है। अभी [PDF से PNG](/pdf-to-png) खोलें और लोकली एक्सपोर्ट करें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "tr",
+      "slug": "pdf-png-cevirme-kayipsiz-seffaf",
+      "title": "PDF PNG Çevirme: Sayfaları Kayıpsız PNG Görsellere Dönüştür",
+      "shortTitle": "PDF PNG Kayıpsız Rehberi",
+      "category": "Dönüştürme Rehberleri",
+      "tags": [
+        "PDF PNG",
+        "Kayıpsız Görsel",
+        "Şeffaf PNG",
+        "Tasarım"
+      ],
+      "seoTitle": "PDF PNG Çevirme: Kayıpsız & Şeffaf Arka Plan",
+      "seoDescription": "PDF sayfalarını keskin kenarlı ve isteğe bağlı şeffaf arka planlı kayıpsız PNG görsellere yükleme yapmadan tarayıcıda ücretsiz dönüştürün.",
+      "keywords": [
+        "PDF PNG çevirme",
+        "PDF şeffaf PNG dönüştür",
+        "kayıpsız PDF PNG",
+        "PDF sayfalarını PNG yap"
+      ],
+      "featuredImageAlt": "İsteğe bağlı şeffaf tuval ile kayıpsız PDF'den PNG'ye dönüştürme",
+      "visualGuideAlt": "Kayıpsız PDF PNG dönüşümü ve isteğe bağlı şeffaf arka plan karşılaştırması",
+      "visualGuideCaption": "Kayıpsız DEFLATE PNG vektör diyagramları, logoları ve keskin metni isteğe bağlı şeffaflıkla korur.",
+      "excerpt": "Kayıplı JPEG yerine kayıpsız PNG'ye dönüştürerek keskin çizgileri, arayüz ekran görüntülerini, şemaları ve alfa şeffaflığını koruyun.",
+      "readTime": "3 dk",
+      "intro": [
+        "Bir PDF dosyasında ince yazılar, CAD çizimleri, vektör logolar veya arayüz taslakları varsa, JPEG sıkıştırması yüksek kontrastlı kenarların çevresinde bulanık halkalar oluşturur.",
+        "PNG formatı kayıpsız DEFLATE sıkıştırması ve şeffaf alfa kanalı sunar. Bu rehber, JPG yerine ne zaman PNG seçmeniz gerektiğini ve PDF-Converter7 ile yerel dışa aktarmayı anlatır."
+      ],
+      "sections": [
+        {
+          "heading": "PNG ve JPG Farkı: Format Seçimi Neden Önemlidir?",
+          "paragraphs": [
+            "JPEG renkleri 8×8 piksel bloklarda yumuşatır; fotoğraf için iyidir ama ince okları, denklemleri ve düz marka renklerini bozar. PNG ise her pikseli eksiksiz saklayarak Retina ekranlarda bile 1 piksellik çerçeveleri keskin tutar.",
+            "Alfa şeffaflığı sayesinde vektör logoları ve mühürleri rahatsız edici beyaz kutu olmadan koyu veya renkli web arka planlarına yerleştirebilirsiniz."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Beyaz Arka Plan Ne Zaman Korunmalı?",
+              "paragraphs": [
+                "Faturalar, sözleşmeler ve metin belgelerinde şeffaflığı kapalı bırakın; yalnızca beyaz arka planı olmayan logo ve vektör çizimler için açın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: PDF'i PNG'ye Dönüştürme",
+          "paragraphs": [
+            "Ağır tasarım programları kurmadan bilgisayar veya telefonda dışa aktarın:"
+          ],
+          "bullets": [
+            "Adım 1: PDF to PNG aracını açın ve .pdf dosyanızı alana bırakın.",
+            "Adım 2: Ölçeği seçin: önizleme için 72 DPI, web ve slayt için 144 DPI, baskı için 216 DPI.",
+            "Adım 3: Arka planı olmayan logo ve çizimlerde şeffaf arka plan seçeneğini işaretleyin.",
+            "Adım 4: Küçük resimleri inceleyip tek tek PNG veya tam ZIP arşivini indirin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Pratik Örnekler ve Sık Karşılaşılan Sorunlar",
+          "paragraphs": [
+            "Tasarım ekipleri PDF marka rehberlerindeki vektör logoları 216 DPI şeffaf PNG olarak web sitelerine alabilir. Eğitmenler ise devre şemalarını, notaları ve geometri şekillerini bulanıklık olmadan sunumlara ekleyebilir.",
+            "Çıktı yine beyaz görünüyorsa kaynak PDF'te sabit beyaz dikdörtgen çizilmiştir. Fotoğraf ağırlıklı broşürlerde PDF to JPG, ters işlem içinse PNG to PDF kullanın."
+          ],
+          "bullets": [
+            "Belleği düşük telefonlarda önce Extract PDF Pages ile belirli sayfaları ayırmak daha rahattır."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Masaüstü Editörlere Karşı Yerel Gizlilik",
+          "paragraphs": [
+            "Photoshop veya GIMP tek sayfa için iyidir ama 20 sayfalık sunumlarda zaman kaybettirir. PDF-Converter7 tüm işlemi tarayıcı RAM belleğinde yapar; taslaklar ve planlar asla sunuculara gitmeden filigransız ZIP olarak iner."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP veya Gömülü Fotoğraf Çıkarma",
+              "paragraphs": [
+                "WebP dışa aktarmak ya da sayfa boşluğu olmadan gömülü fotoğrafları almak için PDF to Image aracını kullanın."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "JPG yerine ne zaman PNG seçmeliyim?",
+          "answer": "Logo, ekran görüntüsü, grafik, CAD çizimi ve şeffaflık için PNG; fotoğraflar ve küçük e-posta ekleri için JPG seçin."
+        },
+        {
+          "question": "Şeffaf arka plan gerçekten korunuyor mu?",
+          "answer": "Evet, şeffaflık kutusunu işaretlediğinizde ve kaynak PDF'te katı beyaz arka plan bulunmadığında korunur."
+        },
+        {
+          "question": "Blog görselleri için ideal DPI hangisi?",
+          "answer": "144 DPI dengeli boyutla yüksek keskinlik sunar; baskı ve çok yoğun diyagramlar için 216 DPI uygundur."
+        }
+      ],
+      "conclusion": [
+        "Kayıpsız PNG dönüşümü diyagram, tipografi ve şeffaf logoları her ekranda net tutar. Şimdi [PDF PNG dönüştürücü](/pdf-to-png) aracını açın ve saniyeler içinde yerel dışa aktarın."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "pl",
+      "slug": "pdf-na-png-bezstratne-przezroczyste",
+      "title": "PDF na PNG: bezstratna konwersja stron PDF do obrazów PNG",
+      "shortTitle": "Poradnik PDF na PNG",
+      "category": "Poradniki konwersji",
+      "tags": [
+        "PDF na PNG",
+        "Bezstratne",
+        "Przezroczyste PNG",
+        "Design"
+      ],
+      "seoTitle": "PDF na PNG: Bezstratne obrazy z przezroczystością",
+      "seoDescription": "Zamień strony PDF na bezstratne obrazy PNG z ostrymi krawędziami i opcjonalnym przezroczystym tłem lokalnie w przeglądarce bez wysyłania.",
+      "keywords": [
+        "PDF na PNG",
+        "PDF na przezroczyste PNG",
+        "bezstratne PDF na PNG",
+        "strony PDF jako PNG"
+      ],
+      "featuredImageAlt": "Bezstratna konwersja PDF na PNG z opcjonalnym przezroczystym płótnem",
+      "visualGuideAlt": "Porównanie bezstratnego PDF na PNG oraz trybu przezroczystego tła",
+      "visualGuideCaption": "Bezstratny DEFLATE PNG utrzymuje diagramy wektorowe, logo i ostry tekst z opcjonalną przezroczystością.",
+      "excerpt": "Zachowaj ostre linie, zrzuty ekranu, schematy i przezroczystość alfa, konwertując PDF do bezstratnego PNG zamiast stratnego JPEG.",
+      "readTime": "3 min",
+      "intro": [
+        "Gdy PDF zawiera drobną typografię, rysunki CAD, logo wektorowe lub makiety interfejsów, kompresja JPEG wprowadza rozmyte obwódki wokół ostrych krawędzi.",
+        "Format PNG wykorzystuje bezstratną kompresję DEFLATE i obsługuje kanał alfa. Ten poradnik pokazuje, kiedy wybrać PNG zamiast JPG oraz jak eksportować lokalnie w PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG kontra JPG: dlaczego wybór formatu ma znaczenie",
+          "paragraphs": [
+            "JPEG upraszcza kolory w blokach 8×8 pikseli odpowiednich dla zdjęć, lecz psuje cienkie strzałki, wzory i płaskie kolory. PNG zapisuje każdy piksel bez strat, więc nawet ramki 1-pikselowe wyglądają idealnie ostro na ekranach Retina.",
+            "Przezroczystość alfa pozwala też wyciąć logo lub pieczątkę wektorową i umieścić je na ciemnym tle bez brzydkiego białego prostokąta."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kiedy zostawić białe tło",
+              "paragraphs": [
+                "Przy fakturach, umowach i dokumentach tekstowych wyłącz przezroczystość; włączaj ją wyłącznie dla logo i grafik bez białego wypełnienia."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: PDF na PNG w PDF-Converter7",
+          "paragraphs": [
+            "Eksportuj ostre obrazy na komputerze lub telefonie bez ciężkich programów graficznych:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz PDF to PNG i przeciągnij plik .pdf do obszaru roboczego.",
+            "Krok 2: Wybierz skalę: 72 DPI do podglądu, 144 DPI na stronę i slajdy lub 216 DPI do druku.",
+            "Krok 3: Zaznacz zachowanie przezroczystości dla logo i wektorów bez tła.",
+            "Krok 4: Sprawdź miniatury i pobierz pojedyncze PNG albo kompletne archiwum ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Przykłady użycia i typowe pułapki",
+          "paragraphs": [
+            "Zespoły projektowe mogą wyciągnąć logo wektorowe z księgi znaku PDF w 216 DPI z przezroczystym tłem. Wykładowcy i uczniowie zamienią schematy, nuty i figury geometryczne na ostre PNG do prezentacji.",
+            "Jeśli PNG nadal jest biały, źródłowy PDF ma narysowany pełny biały prostokąt. Do broszur ze zdjęciami lepiej nadaje się PDF na JPG, a w drugą stronę PNG na PDF."
+          ],
+          "bullets": [
+            "Na smartfonach z mniejszą pamięcią najpierw wybierz potrzebne strony przez Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Prywatność lokalna kontra programy biurkowe",
+          "paragraphs": [
+            "Photoshop lub GIMP radzą sobie z pojedynczą stroną, ale spowalniają przy 20 slajdach naraz. PDF-Converter7 wykonuje cały proces w pamięci przeglądarki, nie wysyłając projektów ani planów na serwery, i daje ZIP bez znaków wodnych."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Format WebP i oryginalne zdjęcia",
+              "paragraphs": [
+                "Do eksportu WebP lub wyciągania osadzonych zdjęć bez marginesów użyj narzędzia PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kiedy wybrać PNG zamiast JPG dla PDF?",
+          "answer": "Wybierz PNG dla logo, zrzutów ekranu, wykresów, planów CAD i przezroczystości; wybierz JPG dla zdjęć i mniejszych załączników."
+        },
+        {
+          "question": "Czy przezroczyste tło zostaje zachowane?",
+          "answer": "Tak, gdy zaznaczysz odpowiednią opcję i plik źródłowy nie posiada litego białego tła."
+        },
+        {
+          "question": "Jakie DPI najlepiej sprawdzi się na blogu?",
+          "answer": "144 DPI gwarantuje wysoką ostrość przy rozsądnej wadze; 216 DPI warto wybrać do druku i gęstych schematów."
+        }
+      ],
+      "conclusion": [
+        "Bezstratny eksport do PNG zapewnia perfekcyjne wykresy, litery i przezroczyste logo na każdym ekranie. Otwórz [PDF na PNG](/pdf-to-png) i zapisuj lokalnie w kilka sekund."
+      ]
+    },
+    "id": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "id",
+      "slug": "pdf-ke-png-tanpa-hilang-transparan",
+      "title": "PDF ke PNG: Ubah Halaman PDF Jadi Gambar PNG Tajam",
+      "shortTitle": "Panduan PDF ke PNG",
+      "category": "Panduan Konversi",
+      "tags": [
+        "PDF ke PNG",
+        "Lossless",
+        "PNG Transparan",
+        "Desain"
+      ],
+      "seoTitle": "PDF ke PNG: Konversi Tanpa Hilang & Transparan",
+      "seoDescription": "Ubah halaman PDF menjadi gambar PNG tanpa kehilangan kualitas dengan tepi tajam dan latar transparan opsional secara lokal tanpa unggah.",
+      "keywords": [
+        "PDF ke PNG",
+        "ubah PDF ke PNG transparan",
+        "PDF ke PNG tanpa pecah",
+        "halaman PDF jadi PNG"
+      ],
+      "featuredImageAlt": "Konversi PDF ke PNG tanpa kehilangan dengan kanvas transparan opsional",
+      "visualGuideAlt": "Perbandingan grafis PDF ke PNG lossless dan mode latar transparan opsional",
+      "visualGuideCaption": "PNG lossless DEFLATE menjaga diagram vektor, logo, dan teks tajam dengan transparansi opsional.",
+      "excerpt": "Pertahankan garis tajam, tangkapan layar UI, diagram, dan transparansi alfa dengan mengubah PDF ke PNG lossless dibanding JPEG.",
+      "readTime": "3 menit",
+      "intro": [
+        "Saat PDF memuat teks tipis, denah CAD, logo vektor, atau tampilan antarmuka, kompresi JPEG menimbulkan bayangan buram di sepanjang tepi kontras tinggi.",
+        "Format PNG memakai kompresi DEFLATE tanpa kehilangan serta mendukung kanal alfa transparan. Panduan ini menjelaskan kapan memilih PNG dibanding JPG dan cara ekspor lokal di PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG vs JPG: Mengapa Pilihan Format Penting",
+          "paragraphs": [
+            "JPEG meratakan warna dalam blok 8×8 piksel yang pas untuk foto, namun mengaburkan panah tipis, rumus, dan warna datar. PNG menyimpan tiap piksel utuh sehingga garis 1 piksel tetap sangat tajam di layar Retina.",
+            "Kanal transparansi juga memungkinkan Anda memisahkan logo atau stempel vektor untuk ditempel di atas latar gelap tanpa kotak putih yang mengganggu."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kapan Memilih Latar Putih Solid",
+              "paragraphs": [
+                "Untuk faktur, kontrak, dan dokumen bacaan matikan opsi transparan; nyalakan hanya untuk logo atau ilustrasi tanpa latar putih."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Mengubah PDF ke PNG",
+          "paragraphs": [
+            "Ekspor gambar jernih dari komputer atau ponsel tanpa aplikasi desain berat:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka PDF to PNG lalu seret dokumen .pdf ke area kerja.",
+            "Langkah 2: Pilih skala: 72 DPI untuk pratinjau, 144 DPI untuk web/slide, atau 216 DPI untuk cetak.",
+            "Langkah 3: Centang opsi latar transparan bila ingin memotong logo vektor.",
+            "Langkah 4: Tinjau gambar mini lalu unduh tiap halaman PNG atau arsip ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktis dan Solusi Kendala Umum",
+          "paragraphs": [
+            "Tim desain dapat mengekspor logo vektor dari panduan merek PDF di 216 DPI transparan untuk situs web. Pengajar juga bisa mengubah skema rangkaian, not balok, dan gambar geometri menjadi PNG jernih untuk presentasi.",
+            "Jika PNG tetap berlatar putih, biasanya PDF sumber memuat kotak putih solid. Pilih PDF to JPG untuk brosur penuh foto, dan PNG to PDF untuk arah sebaliknya."
+          ],
+          "bullets": [
+            "Di ponsel ber-RAM terbatas, saring halaman terlebih dulu lewat Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Lokal dibanding Editor Desktop",
+          "paragraphs": [
+            "Photoshop atau GIMP baik untuk satu halaman tetapi lambat saat memproses 20 slide. PDF-Converter7 menjalankan semuanya di RAM peramban sehingga rancangan dan denah tidak pernah dikirim ke server, lengkap dengan ZIP tanpa watermark."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Alternatif WebP dan Foto Tertanam",
+              "paragraphs": [
+                "Untuk ekspor WebP atau mengambil foto asli tertanam tanpa margin, gunakan PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kapan sebaiknya memilih PNG daripada JPG?",
+          "answer": "Pilih PNG untuk logo, tangkapan layar, grafik, denah CAD, dan transparansi; gunakan JPG untuk foto dan lampiran email kecil."
+        },
+        {
+          "question": "Apakah latar transparan benar-benar terjaga?",
+          "answer": "Ya, bila opsi diaktifkan dan file PDF asal tidak menggambar persegi putih solid di belakang objek."
+        },
+        {
+          "question": "DPI berapa yang cocok untuk gambar blog?",
+          "answer": "144 DPI memberi ketajaman optimal dengan ukuran wajar; pilih 216 DPI untuk cetak atau diagram padat."
+        }
+      ],
+      "conclusion": [
+        "Konversi lossless PNG menjaga diagram, huruf, dan transparansi tetap tajam di setiap layar. Buka [PDF ke PNG](/pdf-to-png) dan ekspor lokal dalam hitungan detik."
+      ]
+    },
+    "th": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "th",
+      "slug": "pdf-pen-png-khomchat-poengsai",
+      "title": "PDF เป็น PNG: แปลงหน้า PDF เป็นภาพ PNG ไม่สูญเสียคุณภาพ",
+      "shortTitle": "คู่มือแปลง PDF เป็น PNG",
+      "category": "คู่มือการแปลงไฟล์",
+      "tags": [
+        "PDF เป็น PNG",
+        "ไม่สูญเสีย",
+        "PNG โปร่งใส",
+        "ออกแบบ"
+      ],
+      "seoTitle": "PDF เป็น PNG: แปลงภาพคมชัดและพื้นโปร่งใสฟรี",
+      "seoDescription": "แปลงหน้า PDF เป็นรูปภาพ PNG แบบไม่สูญเสียคุณภาพ พร้อมตัวเลือกพื้นหลังโปร่งใสและดาวน์โหลด ZIP ในเบราว์เซอร์โดยไม่อัปโหลดไฟล์",
+      "keywords": [
+        "PDF เป็น PNG",
+        "แปลง PDF เป็น PNG โปร่งใส",
+        "PDF เป็น PNG ไม่แตก",
+        "หน้า PDF เป็น PNG"
+      ],
+      "featuredImageAlt": "การแปลง PDF เป็น PNG แบบไม่สูญเสียคุณภาพพร้อมพื้นหลังโปร่งใส",
+      "visualGuideAlt": "เปรียบเทียบ PDF เป็น PNG แบบไม่สูญเสียคุณภาพและโหมดพื้นโปร่งใส",
+      "visualGuideCaption": "PNG แบบ DEFLATE ไม่สูญเสียช่วยคงความคมชัดของแผนภาพ โลโก้ และตัวอักษรพร้อมพื้นโปร่งใสตามต้องการ",
+      "excerpt": "รักษาเส้นคม ภาพหน้าจอ UI แผนภาพ และความโปร่งใสด้วยการแปลง PDF เป็น PNG ไม่สูญเสียแทน JPEG",
+      "readTime": "3 นาที",
+      "intro": [
+        "PDF ที่มีตัวหนังสือเล็ก แบบแปลน CAD หรือโลโก้ หากแปลงเป็น JPEG ขอบภาพจะมัว",
+        "PNG บีบอัดไม่สูญเสียพร้อมพื้นโปร่งใสบน PDF-Converter7"
+      ],
+      "sections": [
+        {
+          "heading": "PNG เทียบกับ JPG: ทำไมการเลือกรูปแบบจึงสำคัญ",
+          "paragraphs": [
+            "JPEG เหมาะกับภาพถ่ายแต่ทำให้เส้นบางและสูตรมัว PNG เก็บทุกพิกเซลคมชัดบนจอความละเอียดสูง",
+            "ช่องอัลฟาโปร่งใสยังช่วยให้แยกโลโก้หรือตราประทับเวกเตอร์ไปวางบนพื้นเข้มได้โดยไม่มีกรอบขาวกวนตา"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "เมื่อใดควรเก็บพื้นหลังสีขาว",
+              "paragraphs": [
+                "ใบแจ้งหนี้ สัญญา และเอกสารข้อความควรปิดความโปร่งใส และเปิดใช้เฉพาะโลโก้หรือกราฟิกที่ไม่มีพื้นขาวทึบ"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนแปลง PDF เป็น PNG บน PDF-Converter7",
+          "paragraphs": [
+            "ส่งออกภาพคมชัดได้ทั้งคอมและมือถือไม่ต้องลงโปรแกรมหนัก:"
+          ],
+          "bullets": [
+            "ขั้น 1: เปิด PDF to PNG แล้วลากไฟล์ .pdf มาวาง",
+            "ขั้น 2: เลือกความละเอียด 72 DPI พรีวิว 144 DPI เว็บ หรือ 216 DPI งานพิมพ์",
+            "ขั้น 3: ติ๊กคงพื้นหลังโปร่งใสเมื่อส่งออกโลโก้เวกเตอร์",
+            "ขั้น 4: ตรวจภาพตัวอย่างแล้วโหลดแยกรูปหรือทั้งไฟล์ ZIP"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ตัวอย่างการใช้งานและแก้ปัญหาที่พบบ่อย",
+          "paragraphs": [
+            "ดึงโลโก้พื้นใสจากไฟล์แบรนด์หรือแปลงแผนภาพและโน้ตดนตรีใส่สไลด์ได้คมชัด",
+            "หากภาพยังเป็นพื้นขาวมักเกิดจากไฟล์ PDF ต้นฉบับวาดสี่เหลี่ยมสีขาวทึบไว้ โบรชัวร์ภาพถ่ายควรใช้ PDF to JPG ส่วนงานแปลงกลับใช้ PNG to PDF"
+          ],
+          "bullets": [
+            "บนมือถือหน่วยความจำน้อยควรแยกหน้าที่ต้องการก่อนด้วย Extract PDF Pages"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ความเป็นส่วนตัวเทียบกับโปรแกรมแต่งภาพ",
+          "paragraphs": [
+            "Photoshop หรือ GIMP เหมาะกับหน้าเดียวแต่ช้าสำหรับงาน 20 หน้า PDF-Converter7 ทำงานใน RAM เบราว์เซอร์ทั้งหมด แบบแปลนและโลโก้จึงไม่ออกจากเครื่อง พร้อม ZIP ไร้ลายน้ำ"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ทางเลือก WebP และการดึงภาพที่ฝังอยู่",
+              "paragraphs": [
+                "หากต้องการ WebP หรือดึงภาพถ่ายต้นฉบับที่ฝังอยู่ไร้ขอบกระดาษให้ใช้ PDF to Image"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ควรเลือก PNG แทน JPG เมื่อไร",
+          "answer": "เลือก PNG สำหรับโลโก้ ภาพหน้าจอ กราฟ แบบแปลน และพื้นโปร่งใส ส่วนภาพถ่ายและอีเมลเล็กใช้ JPG"
+        },
+        {
+          "question": "พื้นหลังโปร่งใสทำงานได้จริงไหม",
+          "answer": "ได้ เมื่อเปิดตัวเลือกความโปร่งใสและไฟล์ PDF ต้นฉบับไม่มีพื้นสีขาวทึบรองหลัง"
+        },
+        {
+          "question": "บทความและสไลด์ควรใช้กี่ DPI",
+          "answer": "144 DPI คมชัดกำลังดีและไฟล์ไม่ใหญ่ ส่วนงานพิมพ์หรือแผนภาพละเอียดเลือก 216 DPI"
+        }
+      ],
+      "conclusion": [
+        "เปิดใช้ [PDF เป็น PNG](/pdf-to-png) ตอนนี้เพื่อส่งออกภาพคมชัดไม่สูญเสียและโลโก้พื้นใสอย่างปลอดภัยในไม่กี่วินาที"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "vi",
+      "slug": "pdf-sang-png-khong-mat-net-trong-suot",
+      "title": "PDF sang PNG: Chuyển trang PDF sang ảnh PNG không mất nét",
+      "shortTitle": "Hướng dẫn PDF sang PNG",
+      "category": "Hướng dẫn chuyển đổi",
+      "tags": [
+        "PDF sang PNG",
+        "Không mất nét",
+        "PNG trong suốt",
+        "Thiết kế"
+      ],
+      "seoTitle": "PDF sang PNG: Ảnh sắc nét & nền trong suốt miễn phí",
+      "seoDescription": "Chuyển trang PDF sang ảnh PNG không mất nét với viền sắc sảo và tùy chọn nền trong suốt ngay trên trình duyệt mà không tải tệp lên máy chủ.",
+      "keywords": [
+        "PDF sang PNG",
+        "chuyển PDF sang PNG trong suốt",
+        "PDF sang PNG nét",
+        "trang PDF thành PNG"
+      ],
+      "featuredImageAlt": "Chuyển đổi PDF sang PNG không mất nét với tùy chọn nền trong suốt",
+      "visualGuideAlt": "So sánh PDF sang PNG không mất nét và chế độ nền trong suốt",
+      "visualGuideCaption": "PNG DEFLATE không mất nét giữ nguyên sơ đồ vector, logo và chữ sắc cạnh cùng nền trong suốt tùy chọn.",
+      "excerpt": "Giữ đường nét sắc bén, ảnh UI, sơ đồ và nền trong suốt bằng cách chuyển PDF sang PNG thay vì JPEG.",
+      "readTime": "3 phút",
+      "intro": [
+        "Khi PDF chứa chữ nhỏ, bản vẽ CAD, logo vector hay giao diện, nén JPEG dễ tạo quầng mờ quanh viền tương phản cao.",
+        "PNG nén DEFLATE không mất nét và hỗ trợ nền trong suốt. Bài này chỉ rõ khi nào chọn PNG thay JPG và cách xuất nhanh trên PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG và JPG: Vì sao chọn định dạng rất quan trọng",
+          "paragraphs": [
+            "JPEG gộp màu theo khối 8×8 phù hợp ảnh chụp nhưng làm nhòe mũi tên, công thức và mảng màu phẳng. PNG lưu chính xác từng điểm ảnh nên nét 1 px vẫn rất sắc trên màn hình Retina.",
+            "Kênh alpha trong suốt còn giúp tách logo hay con dấu vector đặt lên nền tối mà không vướng khung trắng."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Khi nào nên giữ nền trắng đặc",
+              "paragraphs": [
+                "Hóa đơn, hợp đồng và văn bản nên tắt trong suốt; chỉ bật khi xuất logo hoặc hình vector không nền."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước chuyển PDF sang PNG trên PDF-Converter7",
+          "paragraphs": [
+            "Xuất ảnh nét trên máy tính hoặc điện thoại không cần phần mềm nặng:"
+          ],
+          "bullets": [
+            "Bước 1: Mở PDF to PNG và kéo tệp .pdf vào.",
+            "Bước 2: Chọn 72 DPI xem nhanh, 144 DPI web/slide hoặc 216 DPI in ấn.",
+            "Bước 3: Tích giữ nền trong suốt nếu xuất logo vector.",
+            "Bước 4: Xem trước rồi tải từng ảnh PNG hoặc toàn bộ ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ví dụ thực tế và cách xử lý lỗi",
+          "paragraphs": [
+            "Đội thiết kế trích logo từ bộ nhận diện PDF ở 216 DPI trong suốt. Giáo viên đưa sơ đồ mạch điện, khuông nhạc lên slide luôn rõ nét.",
+            "Nếu ảnh vẫn có nền trắng thì PDF gốc chứa lớp nền trắng đặc. Tài liệu nhiều ảnh chụp hợp PDF to JPG hơn, còn chiều ngược lại dùng PNG to PDF."
+          ],
+          "bullets": [
+            "Trên điện thoại ít RAM nên lọc trang trước bằng Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Bảo mật cục bộ so với phần mềm cài đặt",
+          "paragraphs": [
+            "Photoshop hay GIMP hợp từng trang lẻ nhưng chậm với 20 slide. PDF-Converter7 chạy toàn bộ trong RAM trình duyệt, bản vẽ và logo không rời khỏi máy, xuất ZIP không hình mờ."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Tùy chọn WebP và trích ảnh gốc",
+              "paragraphs": [
+                "Để xuất WebP hoặc lấy ảnh nhúng gốc không lề giấy, hãy mở PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Khi nào chọn PNG thay vì JPG?",
+          "answer": "Chọn PNG cho logo, ảnh màn hình, biểu đồ, bản vẽ CAD và nền trong suốt; chọn JPG cho ảnh chụp và email nhẹ."
+        },
+        {
+          "question": "Nền trong suốt có giữ được thật không?",
+          "answer": "Có, khi bật tùy chọn trong suốt và PDF gốc không vẽ hình chữ nhật trắng đặc."
+        },
+        {
+          "question": "DPI nào phù hợp cho ảnh blog?",
+          "answer": "144 DPI sắc nét và dung lượng hợp lý; chọn 216 DPI khi in hoặc sơ đồ dày đặc."
+        }
+      ],
+      "conclusion": [
+        "Mở ngay [PDF sang PNG](/pdf-to-png) để xuất ảnh không mất nét và logo trong suốt an toàn trong vài giây."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "sv",
+      "slug": "pdf-till-png-forlustfria-bilder",
+      "title": "PDF till PNG: konvertera PDF-sidor förlustfritt till PNG",
+      "shortTitle": "Guide PDF till PNG",
+      "category": "Konverteringsguider",
+      "tags": [
+        "PDF till PNG",
+        "Förlustfri",
+        "Transparent PNG",
+        "Design"
+      ],
+      "seoTitle": "PDF till PNG: Förlustfria & transparenta bilder",
+      "seoDescription": "Konvertera PDF-sidor till förlustfria PNG-bilder med skarpa kanter och valfri transparent bakgrund lokalt i webbläsaren utan uppladdning.",
+      "keywords": [
+        "PDF till PNG",
+        "PDF till transparent PNG",
+        "förlustfri PDF till PNG",
+        "PDF-sidor som PNG"
+      ],
+      "featuredImageAlt": "Förlustfri PDF till PNG-konvertering med valfri transparent bakgrund",
+      "visualGuideAlt": "Grafisk jämförelse av förlustfri PDF till PNG och valfri transparens",
+      "visualGuideCaption": "Förlustfri DEFLATE-PNG bevarar vektordiagram, logotyper och skarp text med valfri transparens.",
+      "excerpt": "Behåll knivskarpa linjer, skärmdumpar, diagram och alfatransparens genom att konvertera PDF till förlustfri PNG i stället för JPEG.",
+      "readTime": "3 min",
+      "intro": [
+        "När en PDF innehåller tunn typografi, CAD-ritningar, vektorlogotyper eller gränssnittsskisser skapar JPEG-komprimering suddiga ringar längs kontrastrika kanter.",
+        "PNG använder förlustfri DEFLATE-komprimering och stödjer transparent alfakanal. Den här guiden visar när PNG slår JPG och hur du exporterar lokalt i PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG mot JPG: därför spelar formatet roll",
+          "paragraphs": [
+            "JPEG jämnar ut färger i 8×8-block vilket passar foton, men förstör tunna pilar, formler och platta märkesfärger. PNG lagrar varje pixel exakt så att 1-pixelramar förblir skarpa på högupplösta skärmar.",
+            "Transparensen gör dessutom att du kan lyfta ut logotyper och stämplar över mörka eller färgade bakgrunder utan ful vit ruta."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "När vit bakgrund är bättre",
+              "paragraphs": [
+                "Låt transparensen vara av för fakturor, avtal och löpande text; slå bara på den för logotyper och grafik utan vit fyllnadsyta."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: PDF till PNG i PDF-Converter7",
+          "paragraphs": [
+            "Exportera skarpa bilder på dator eller mobil utan tunga bildprogram:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna PDF to PNG och dra in din .pdf-fil i arbetsytan.",
+            "Steg 2: Välj upplösning: 72 DPI för förhandsvisning, 144 DPI för webb/slides eller 216 DPI för tryck.",
+            "Steg 3: Bocka i transparent bakgrund för logotyper utan vit platta.",
+            "Steg 4: Granska miniatyrer och hämta enskilda PNG-filer eller hela ZIP-arkivet."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktiska exempel och vanliga fallgropar",
+          "paragraphs": [
+            "Designteam kan hämta vektorlogotyper ur varumärkes-PDF:er i 216 DPI transparent format. Lärare och studenter förvandlar kretsscheman, noter och geometrifigurer till skarpa bilder för lektionspresentationer.",
+            "Om en PNG ändå får vit bakgrund ligger ofta en solid vit rektangel ritad i käll-PDF:en. Fototunga broschyrer passar bättre i PDF to JPG, och omvänd väg görs med PNG to PDF."
+          ],
+          "bullets": [
+            "På mobiler med begränsat minne kan du först välja sidor i Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokal integritet jämfört med skrivbordsprogram",
+          "paragraphs": [
+            "Photoshop eller GIMP fungerar för en enstaka sida men är tröga för 20 bildsidor. PDF-Converter7 kör allt direkt i webbläsarens RAM-minne så skisser och ritningar lämnar aldrig enheten, med vattenstämpelfri ZIP-export."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP eller inbäddade foton",
+              "paragraphs": [
+                "För WebP-export eller att dra ut inbäddade foton utan sidmarginaler använder du PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "När ska jag välja PNG i stället för JPG?",
+          "answer": "Välj PNG för logotyper, skärmdumpar, diagram, ritningar och transparens; välj JPG för foton och små e-postbilagor."
+        },
+        {
+          "question": "Bevaras transparent bakgrund verkligen?",
+          "answer": "Ja, när alternativet är aktiverat och käll-PDF:en inte ritar en solid vit bakgrundsrektangel bakom motivet."
+        },
+        {
+          "question": "Vilken DPI passar bäst för blogggrafik?",
+          "answer": "144 DPI ger hög skärpa med rimlig storlek; välj 216 DPI för tryck eller mycket täta scheman."
+        }
+      ],
+      "conclusion": [
+        "Förlustfri PNG-konvertering håller diagram, typografi och transparens skarpa på alla skärmar. Öppna [PDF till PNG](/pdf-to-png) nu och exportera lokalt på sekunder."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "ca",
+      "slug": "pdf-a-png-imatges-sense-perdua",
+      "title": "PDF a PNG: convertir pàgines PDF a imatges PNG sense pèrdua",
+      "shortTitle": "Guia PDF a PNG sense pèrdua",
+      "category": "Guies de conversió",
+      "tags": [
+        "PDF a PNG",
+        "Sense pèrdua",
+        "PNG transparent",
+        "Disseny"
+      ],
+      "seoTitle": "PDF a PNG: Converteix pàgines PDF a PNG gratis",
+      "seoDescription": "Converteix pàgines PDF en imatges PNG sense pèrdua amb vores nítides i fons transparent opcional localment al navegador sense pujar fitxers.",
+      "keywords": [
+        "PDF a PNG",
+        "convertir PDF a PNG transparent",
+        "PDF a PNG sense pèrdua",
+        "pàgines PDF a PNG"
+      ],
+      "featuredImageAlt": "Conversió sense pèrdua de PDF a PNG amb fons transparent opcional",
+      "visualGuideAlt": "Comparativa gràfica PDF a PNG sense pèrdua i mode transparent opcional",
+      "visualGuideCaption": "PNG sense pèrdua DEFLATE conserva diagrames vectorials, logotips i text nítid amb transparència opcional.",
+      "excerpt": "Conserva línies afilades, captures d'interfície, esquemes i transparència alfa convertint PDF a PNG sense pèrdua en lloc de JPEG.",
+      "readTime": "3 min",
+      "intro": [
+        "Quan un PDF conté lletra fina, plànols CAD, logotips vectorials o maquetes de programari, la compressió JPEG crea halos borrosos vora els contorns contrastats.",
+        "El format PNG fa servir compressió DEFLATE sense pèrdua i canal alfa transparent. Aquesta guia explica quan triar PNG davant JPG i com exportar localment a PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG enfront de JPG: per què importa el format",
+          "paragraphs": [
+            "El JPEG simplifica colors en blocs 8×8 pensats per a fotos, però embruta fletxes fines, fórmules i colors plans. El PNG desa cada píxel intacte mantenint vores d'1 píxel nítides en pantalles d'alta densitat.",
+            "La transparència alfa també permet aïllar logotips i segells vectorials per situar-los sobre fons foscos o de color sense recuadre blanc."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Quan convé mantenir fons blanc",
+              "paragraphs": [
+                "En factures, contractes i documents de text deixa la transparència desactivada; activa-la només per a logotips o gràfics sense fons blanc."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: convertir PDF a PNG a PDF-Converter7",
+          "paragraphs": [
+            "Exporta imatges nítides des d'ordinador o mòbil sense editors pesants:"
+          ],
+          "bullets": [
+            "Pas 1: Obre PDF to PNG i arrossega l'arxiu .pdf a l'àrea de treball.",
+            "Pas 2: Tria resolució: 72 DPI per a vistes prèvies, 144 DPI per a web o 216 DPI per a impressió.",
+            "Pas 3: Marca «Conserva fons transparent» per a logotips sense fons blanc.",
+            "Pas 4: Revisa les miniatures i baixa cada PNG o tot el ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pràctics i errors habituals",
+          "paragraphs": [
+            "Equips de disseny extreuen logotips vectorials de manuals PDF a 216 DPI transparents per a webs i presentacions. Docents converteixen esquemes, partitures i figures geomètriques en PNG nets per a les classes.",
+            "Si el PNG continua blanc, sol ser perquè el PDF origen dibuixa un rectangle blanc sòlid. Per a fulletons amb fotos utilitza PDF to JPG, i per al camí invers PNG to PDF."
+          ],
+          "bullets": [
+            "En mòbils amb poca memòria convé filtrar abans pàgines amb Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privadesa local davant programes d'escriptori",
+          "paragraphs": [
+            "Photoshop o GIMP serveixen per a una pàgina sola però són lents per a 20 diapositives. PDF-Converter7 processa tot el document a la RAM del navegador sense enviar plànols ni dissenys a cap servidor, amb ZIP sense marca d'aigua."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP o fotos integrades",
+              "paragraphs": [
+                "Per exportar a WebP o extreure fotos incrustades sense marges utilitza PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quan triar PNG en lloc de JPG?",
+          "answer": "Tria PNG per a logotips, captures, gràfics, plànols CAD i transparència; fes servir JPG per a fotos i correus lleugers."
+        },
+        {
+          "question": "Conserva el fons transparent de veritat?",
+          "answer": "Sí, activant l'opció corresponent sempre que el PDF origen no contingui un rectangle blanc sòlid."
+        },
+        {
+          "question": "Quin DPI funciona millor per a imatges web?",
+          "answer": "144 DPI dona gran nitidesa amb pes moderat; 216 DPI és ideal per a impressió o diagrames molt densos."
+        }
+      ],
+      "conclusion": [
+        "Convertir PDF a PNG sense pèrdua garanteix diagrames, text i transparències impecables. Obre [PDF a PNG](/pdf-to-png) i exporta localment en segons."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "bg",
+      "slug": "pdf-v-png-bez-zaguba-prozrachen",
+      "title": "PDF в PNG: конвертиране на PDF страници в PNG без загуба",
+      "shortTitle": "Ръководство PDF в PNG",
+      "category": "Ръководства за конвертиране",
+      "tags": [
+        "PDF в PNG",
+        "Без загуба",
+        "Прозрачен PNG",
+        "Дизайн"
+      ],
+      "seoTitle": "PDF в PNG: Изображения без загуба и прозрачност",
+      "seoDescription": "Конвертирайте PDF страници в PNG изображения без загуба с остри ръбове и прозрачен фон по избор локално в браузъра без качване.",
+      "keywords": [
+        "PDF в PNG",
+        "PDF в прозрачен PNG",
+        "беззагубен PDF в PNG",
+        "PDF страници в PNG"
+      ],
+      "featuredImageAlt": "Конвертиране PDF в PNG без загуба с прозрачно платно по избор",
+      "visualGuideAlt": "Графично сравнение на беззагубен PDF в PNG и режим с прозрачен фон",
+      "visualGuideCaption": "Беззагубният DEFLATE PNG запазва векторни диаграми, лога и ясен текст с опционална прозрачност.",
+      "excerpt": "Запазете остри линии, екранни снимки, схеми и алфа прозрачност чрез конвертиране от PDF в PNG без загуба вместо JPEG.",
+      "readTime": "3 мин",
+      "intro": [
+        "Когато един PDF съдържа фин текст, CAD чертежи, векторни лога или софтуерни макети, JPEG компресията добавя размазани ореоли край контрастните ръбове.",
+        "PNG използва беззагубна DEFLATE компресия и прозрачен алфа канал. Това ръководство обяснява кога да изберете PNG пред JPG и как да експортирате локално с PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG срещу JPG: защо изборът на формат е важен",
+          "paragraphs": [
+            "JPEG смесва цветове в блокове 8×8 за снимки, но разваля тънки стрелки, формули и плоски цветове. PNG записва всеки пиксел точно, като държи рамките от 1 пиксел резки на екрани с висока плътност.",
+            "Алфа прозрачността позволява да отделите векторни лога и печати върху тъмен фон без нежелан бял правоъгълник."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Кога да запазите бял фон",
+              "paragraphs": [
+                "За фактури, договори и текстове оставете прозрачността изключена; включете я само за лога и илюстрации без плътен бял фон."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: PDF в PNG в PDF-Converter7",
+          "paragraphs": [
+            "Експортирайте ясни изображения на компютър или телефон без тежки графични програми:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете PDF to PNG и пуснете .pdf файла в работното поле.",
+            "Стъпка 2: Изберете мащаб: 72 DPI за преглед, 144 DPI за уеб/слайдове или 216 DPI за печат.",
+            "Стъпка 3: Включете „Запази прозрачен фон“ за лога и векторна графика.",
+            "Стъпка 4: Проверете миниатюрите и изтеглете отделните PNG файлове или целия ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практически примери и чести грешки",
+          "paragraphs": [
+            "Дизайнерите извличат векторни лога от PDF брандбукове на 216 DPI с прозрачност за сайтове. Преподавателите преобразуват схеми, ноти и геометрични задачи в чисти PNG слайдове.",
+            "Ако PNG остане бял, изходният PDF обикновено има начертан плътен бял слой. За брошури със снимки използвайте PDF to JPG, а обратното прави PNG to PDF."
+          ],
+          "bullets": [
+            "При телефон с малко памет първо отделете страниците чрез Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локална поверителност спрямо настолни редактори",
+          "paragraphs": [
+            "Photoshop или GIMP стават за една страница, но са бавни за 20 слайда наведнъж. PDF-Converter7 обработва всичко в RAM паметта на браузъра, без да качва чертежи и лога на сървъри, с чист ZIP без водни знаци."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP или вградени снимки",
+              "paragraphs": [
+                "За WebP или директно извличане на вградени снимки без полета използвайте PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Кога да избера PNG вместо JPG?",
+          "answer": "Изберете PNG за лога, екранни снимки, графики, CAD планове и прозрачност; JPG е по-подходящ за снимки и малки имейли."
+        },
+        {
+          "question": "Запазва ли се прозрачният фон?",
+          "answer": "Да, при включена опция и когато изходният PDF не съдържа плътен бял правоъгълник отзад."
+        },
+        {
+          "question": "Какво DPI е най-добро за блог графики?",
+          "answer": "144 DPI предлага отлична яснота и разумен размер; за печат или плътни диаграми изберете 216 DPI."
+        }
+      ],
+      "conclusion": [
+        "Конвертирането PDF в PNG без загуба пази диаграмите, текста и прозрачността перфектни. Отворете [PDF в PNG](/pdf-to-png) и експортирайте локално за секунди."
+      ]
+    },
+    "el": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "el",
+      "slug": "pdf-se-png-xoris-apoleia-diafano",
+      "title": "PDF σε PNG: μετατροπή σελίδων PDF σε PNG χωρίς απώλεια",
+      "shortTitle": "Οδηγός PDF σε PNG",
+      "category": "Οδηγοί μετατροπής",
+      "tags": [
+        "PDF σε PNG",
+        "Χωρίς απώλεια",
+        "Διαφανές PNG",
+        "Σχεδίαση"
+      ],
+      "seoTitle": "PDF σε PNG: Εικόνες χωρίς απώλεια & διαφάνεια",
+      "seoDescription": "Μετατρέψτε σελίδες PDF σε εικόνες PNG χωρίς απώλεια με καθαρές γραμμές και προαιρετικό διαφανές φόντο τοπικά στον browser χωρίς ανέβασμα.",
+      "keywords": [
+        "PDF σε PNG",
+        "PDF σε διαφανές PNG",
+        "PDF σε PNG χωρίς απώλεια",
+        "σελίδες PDF σε PNG"
+      ],
+      "featuredImageAlt": "Μετατροπή PDF σε PNG χωρίς απώλεια με προαιρετικό διαφανές καμβά",
+      "visualGuideAlt": "Γραφική σύγκριση PDF σε PNG χωρίς απώλεια και προαιρετικής διαφάνειας",
+      "visualGuideCaption": "Το DEFLATE PNG χωρίς απώλεια διατηρεί διανυσματικά διαγράμματα, λογότυπα και ευκρινές κείμενο με προαιρετική διαφάνεια.",
+      "excerpt": "Διατηρήστε αιχμηρές γραμμές, στιγμιότυπα διεπαφών, σχήματα και διαφάνεια άλφα μετατρέποντας PDF σε PNG αντί για JPEG.",
+      "readTime": "3 λεπτά",
+      "intro": [
+        "Όταν ένα PDF περιέχει λεπτά γράμματα, σχέδια CAD, διανυσματικά λογότυπα ή οθόνες UI, η συμπίεση JPEG προσθέτει θολά περιγράμματα γύρω από τις έντονες ακμές.",
+        "Το PNG χρησιμοποιεί συμπίεση DEFLATE χωρίς απώλεια και κανάλι διαφάνειας άλφα. Αυτός ο οδηγός εξηγεί πότε να προτιμάτε PNG έναντι JPG και πώς να εξάγετε τοπικά στο PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG έναντι JPG: γιατί έχει σημασία η μορφή",
+          "paragraphs": [
+            "Το JPEG εξομαλύνει χρώματα σε μπλοκ 8×8 κατάλληλα για φωτογραφίες, αλλά αλλοιώνει λεπτά βέλη, τύπους και επίπεδα χρώματα. Το PNG κρατά κάθε pixel ανέπαφο ώστε γραμμές 1 pixel να μένουν καθαρές σε οθόνες Retina.",
+            "Η διαφάνεια άλφα επιτρέπει επίσης την απομόνωση λογοτύπων και σφραγίδων πάνω σε σκούρο φόντο χωρίς λευκό πλαίσιο."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Πότε να κρατάτε λευκό φόντο",
+              "paragraphs": [
+                "Σε τιμολόγια, συμβόλαια και κείμενα αφήστε τη διαφάνεια κλειστή· ενεργοποιήστε τη μόνο για λογότυπα και γραφικά χωρίς λευκό ορθογώνιο."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: PDF σε PNG στο PDF-Converter7",
+          "paragraphs": [
+            "Εξάγετε καθαρές εικόνες σε υπολογιστή ή κινητό χωρίς βαριά προγράμματα:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το PDF to PNG και σύρετε το αρχείο .pdf στον χώρο εργασίας.",
+            "Βήμα 2: Επιλέξτε κλίμακα: 72 DPI για προεπισκόπηση, 144 DPI για ιστό/διαφάνειες ή 216 DPI για εκτύπωση.",
+            "Βήμα 3: Ενεργοποιήστε τη διατήρηση διαφανούς φόντου για λογότυπα χωρίς υπόβαθρο.",
+            "Βήμα 4: Ελέγξτε τις μικρογραφίες και κατεβάστε μεμονωμένα PNG ή το πλήρες ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Πρακτικά παραδείγματα και συνηθισμένα λάθη",
+          "paragraphs": [
+            "Ομάδες σχεδιασμού εξάγουν διανυσματικά λογότυπα από οδηγούς PDF στα 216 DPI με διαφάνεια. Καθηγητές μετατρέπουν κυκλώματα, παρτιτούρες και γεωμετρικά σχήματα σε ευκρινείς εικόνες για διαφάνειες.",
+            "Αν το PNG παραμένει λευκό, το αρχικό PDF έχει σχεδιασμένο συμπαγές λευκό υπόβαθρο. Για φυλλάδια με φωτογραφίες επιλέξτε PDF to JPG, ενώ για την αντίστροφη πορεία PNG to PDF."
+          ],
+          "bullets": [
+            "Σε κινητά με περιορισμένη μνήμη διαχωρίστε πρώτα σελίδες με το Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Τοπικό απόρρητο έναντι επιτραπέζιων προγραμμάτων",
+          "paragraphs": [
+            "Το Photoshop ή το GIMP αρκούν για μία σελίδα αλλά καθυστερούν σε 20 διαφάνειες. Το PDF-Converter7 εκτελεί τα πάντα στη μνήμη RAM του browser χωρίς να στέλνει σχέδια σε διακομιστές, παρέχοντας ZIP χωρίς υδατογράφημα."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Εναλλακτική WebP ή ενσωματωμένες φωτογραφίες",
+              "paragraphs": [
+                "Για εξαγωγή WebP ή άμεση λήψη ενσωματωμένων φωτογραφιών χωρίς περιθώρια χρησιμοποιήστε το PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Πότε να διαλέξω PNG αντί για JPG;",
+          "answer": "Διαλέξτε PNG για λογότυπα, στιγμιότυπα, διαγράμματα, σχέδια CAD και διαφάνεια· επιλέξτε JPG για φωτογραφίες και μικρά email."
+        },
+        {
+          "question": "Διατηρείται πραγματικά το διαφανές φόντο;",
+          "answer": "Ναι, όταν η επιλογή είναι ενεργή και το αρχικό PDF δεν ζωγραφίζει συμπαγές λευκό ορθογώνιο."
+        },
+        {
+          "question": "Ποιο DPI ταιριάζει σε εικόνες ιστολογίου;",
+          "answer": "Τα 144 DPI προσφέρουν καθαρή εικόνα σε λογικό μέγεθος· επιλέξτε 216 DPI για εκτύπωση ή πυκνά σχήματα."
+        }
+      ],
+      "conclusion": [
+        "Η μετατροπή PDF σε PNG χωρίς απώλεια κρατά διαγράμματα, γράμματα και διαφάνειες άψογα. Ανοίξτε το [PDF σε PNG](/pdf-to-png) και εξάγετε τοπικά σε δευτερόλεπτα."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "uk",
+      "slug": "pdf-u-png-bez-vtrat-prozoroho",
+      "title": "PDF у PNG: конвертація сторінок PDF у PNG без втрат",
+      "shortTitle": "Посібник PDF у PNG",
+      "category": "Посібники з конвертації",
+      "tags": [
+        "PDF у PNG",
+        "Без втрат",
+        "Прозорий PNG",
+        "Дизайн"
+      ],
+      "seoTitle": "PDF у PNG: Зображення без втрат і прозорістю",
+      "seoDescription": "Перетворюйте сторінки PDF на PNG без втрат із чіткими контурами та опціональним прозорим фоном локально у браузері без завантаження.",
+      "keywords": [
+        "PDF у PNG",
+        "PDF у прозорий PNG",
+        "PDF у PNG без втрат",
+        "сторінки PDF у PNG"
+      ],
+      "featuredImageAlt": "Конвертація PDF у PNG без втрат із прозорим фоном на вибір",
+      "visualGuideAlt": "Графічне порівняння PDF у PNG без втрат і режиму прозорого фону",
+      "visualGuideCaption": "Стиснення DEFLATE PNG зберігає векторні діаграми, логотипи й чіткий текст із опціональною прозорістю.",
+      "excerpt": "Зберігайте чіткі лінії, знімки інтерфейсів, схеми й альфа-прозорість, переводячи PDF у PNG без втрат замість JPEG.",
+      "readTime": "3 хв",
+      "intro": [
+        "Коли PDF містить дрібний шрифт, креслення CAD, векторні логотипи або макети інтерфейсів, стиснення JPEG створює розмиті ореоли вздовж контрастних меж.",
+        "PNG застосовує безвтратне стиснення DEFLATE і підтримує альфа-прозорість. У цьому посібнику пояснено, коли обирати PNG замість JPG і як експортувати локально у PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG проти JPG: чому вибір формату важливий",
+          "paragraphs": [
+            "JPEG усереднює кольори блоками 8×8 для фотографій, але псує тонкі стрілки, формули й пласкі кольори. PNG записує кожен піксель точно без втрат, лишаючи рамки в 1 піксель різкими на екранах Retina.",
+            "Прозорий канал дозволяє також ізолювати логотипи та печатки й класти їх на темний фон без зайвої білої рамки."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Коли краще залишити білий фон",
+              "paragraphs": [
+                "Для рахунків, договорів і текстових документів вимкніть прозорість; вмикайте її лише для логотипів і графіки без суцільного білого шару."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Крок за кроком: PDF у PNG у PDF-Converter7",
+          "paragraphs": [
+            "Експортуйте чіткі зображення на ПК чи телефоні без важких графічних редакторів:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте PDF to PNG і перетягніть документ .pdf у робочу зону.",
+            "Крок 2: Оберіть масштаб: 72 DPI для прев’ю, 144 DPI для вебу/слайдів або 216 DPI для друку.",
+            "Крок 3: Позначте збереження прозорого фону для логотипів без підкладки.",
+            "Крок 4: Перевірте мініатюри та завантажте окремі PNG або весь архів ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практичні приклади та типові проблеми",
+          "paragraphs": [
+            "Дизайнери експортують векторні логотипи з брендбуків PDF у 216 DPI із прозорістю для сайтів. Викладачі перетворюють схеми, ноти й геометричні задачі у чіткі PNG для слайдів.",
+            "Якщо PNG залишився білим, вихідний PDF містить суцільний білий прямокутник. Для фотоброшур беріть PDF to JPG, а зворотну дію виконує PNG to PDF."
+          ],
+          "bullets": [
+            "На смартфонах із малою пам’яттю спершу відберіть сторінки через Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локальна приватність проти настільних редакторів",
+          "paragraphs": [
+            "Photoshop або GIMP добрі для однієї сторінки, але повільні для пачок із 20 слайдів. PDF-Converter7 виконує все у пам’яті браузера, не надсилаючи креслення та макети на сервери, і віддає ZIP без водяних знаків."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP або вбудовані фотографії",
+              "paragraphs": [
+                "Для формату WebP чи прямого вилучення вбудованих фото без полів скористайтесь PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Коли обрати PNG замість JPG?",
+          "answer": "Обирайте PNG для логотипів, скриншотів, графіків, креслень CAD і прозорості; JPG підходить для фото та компактних листів."
+        },
+        {
+          "question": "Чи зберігається прозорий фон?",
+          "answer": "Так, якщо увімкнути опцію і вихідний PDF не малює суцільний білий прямокутник позаду графіки."
+        },
+        {
+          "question": "Яке DPI обрати для блогу?",
+          "answer": "144 DPI забезпечує чудову чіткість за помірного розміру; 216 DPI підійде для друку та щільних схем."
+        }
+      ],
+      "conclusion": [
+        "Конвертація PDF у PNG без втрат зберігає схеми, текст і прозорість бездоганними. Відкрийте [PDF у PNG](/pdf-to-png) й експортуйте локально за секунди."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "ms",
+      "slug": "pdf-ke-png-tanpa-hilang-lutsinar",
+      "title": "PDF ke PNG: Tukar Halaman PDF ke Imej PNG Tanpa Hilang",
+      "shortTitle": "Panduan PDF ke PNG",
+      "category": "Panduan Penukaran",
+      "tags": [
+        "PDF ke PNG",
+        "Tanpa Hilang",
+        "PNG Lut Sinar",
+        "Reka Bentuk"
+      ],
+      "seoTitle": "PDF ke PNG: Imej Tanpa Hilang & Latar Lut Sinar",
+      "seoDescription": "Tukar halaman PDF kepada imej PNG tanpa kehilangan kualiti dengan tepi tajam dan latar lut sinar pilihan secara tempatan tanpa muat naik.",
+      "keywords": [
+        "PDF ke PNG",
+        "PDF ke PNG lut sinar",
+        "PDF ke PNG tanpa pecah",
+        "halaman PDF jadi PNG"
+      ],
+      "featuredImageAlt": "Penukaran PDF ke PNG tanpa hilang dengan kanvas lut sinar pilihan",
+      "visualGuideAlt": "Perbandingan grafik PDF ke PNG tanpa hilang dan mod latar lut sinar pilihan",
+      "visualGuideCaption": "PNG DEFLATE tanpa hilang mengekalkan rajah vektor, logo dan teks tajam dengan kelutsinaran pilihan.",
+      "excerpt": "Kekalkan garisan tajam, tangkapan skrin UI, rajah dan kelutsinaran alfa dengan menukar PDF ke PNG tanpa hilang berbanding JPEG.",
+      "readTime": "3 min",
+      "intro": [
+        "Apabila PDF mengandungi tulisan halus, pelan CAD, logo vektor atau reka letak perisian, mampatan JPEG menghasilkan bayang kabur di sepanjang tepi kontras tinggi.",
+        "PNG menggunakan mampatan DEFLATE tanpa hilang dan menyokong saluran alfa lut sinar. Panduan ini menerangkan bila memilih PNG berbanding JPG serta cara eksport tempatan di PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG lwn JPG: Mengapa Pilihan Format Penting",
+          "paragraphs": [
+            "JPEG melicinkan warna dalam blok 8×8 sesuai untuk foto tetapi mengaburkan anak panah tipis, formula dan warna rata. PNG menyimpan setiap piksel tepat agar bingkai 1 piksel kekal tajam di skrin Retina.",
+            "Kelutsinaran alfa turut membolehkan anda mengekstrak logo atau cop vektor ke atas latar gelap tanpa kotak putih yang mengganggu."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Bila Perlu Kekalkan Latar Putih",
+              "paragraphs": [
+                "Untuk invois, kontrak dan dokumen teks matikan pilihan lut sinar; aktifkan hanya untuk logo dan ilustrasi tanpa latar putih padu."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Tukar PDF ke PNG",
+          "paragraphs": [
+            "Eksport imej jernih pada komputer atau telefon tanpa perisian grafik berat:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka PDF to PNG dan seret fail .pdf ke ruang kerja.",
+            "Langkah 2: Pilih skala: 72 DPI pratonton, 144 DPI web/slaid atau 216 DPI cetakan.",
+            "Langkah 3: Tandakan pilihan latar lut sinar bagi logo tanpa latar putih.",
+            "Langkah 4: Semak lakaran kecil dan muat turun PNG berasingan atau fail ZIP penuh."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktikal dan Penyelesaian Masalah",
+          "paragraphs": [
+            "Pasukan reka bentuk boleh mengekstrak logo vektor daripada panduan jenama PDF pada 216 DPI lut sinar untuk laman web. Guru juga boleh menukar rajah litar, skor muzik dan geometri menjadi PNG kemas.",
+            "Jika PNG masih putih, PDF asal biasanya mengandungi segi empat putih padu. Untuk risalah foto pilih PDF to JPG, dan arah sebaliknya gunakan PNG to PDF."
+          ],
+          "bullets": [
+            "Pada telefon ber-RAM terhad, asingkan halaman dahulu menggunakan Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Tempatan berbanding Editor Desktop",
+          "paragraphs": [
+            "Photoshop atau GIMP baik untuk satu halaman tetapi lambat memproses 20 slaid sekaligus. PDF-Converter7 menjalankan semuanya dalam RAM pelayar agar pelan dan rekaan tidak dihantar ke pelayan, lengkap dengan ZIP tanpa tera air."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Alternatif WebP dan Foto Terbenam",
+              "paragraphs": [
+                "Untuk eksport WebP atau mengambil foto asal terbenam tanpa jidar halaman, guna PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bilakah perlu memilih PNG berbanding JPG?",
+          "answer": "Pilih PNG untuk logo, tangkapan skrin, carta, pelan CAD dan kelutsinaran; guna JPG untuk foto dan lampiran e-mel kecil."
+        },
+        {
+          "question": "Adakah latar lut sinar benar-benar dikekalkan?",
+          "answer": "Ya, jika pilihan diaktifkan dan PDF sumber tidak melukis latar segi empat putih padu."
+        },
+        {
+          "question": "DPI mana paling sesuai untuk grafik blog?",
+          "answer": "144 DPI memberi ketajaman baik dengan saiz sederhana; pilih 216 DPI untuk cetakan atau rajah padat."
+        }
+      ],
+      "conclusion": [
+        "Penukaran PNG tanpa hilang memastikan rajah, huruf dan kelutsinaran kekal tajam di semua skrin. Buka [PDF ke PNG](/pdf-to-png) dan eksport tempatan dalam beberapa saat."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "cs",
+      "slug": "pdf-do-png-bezztratove-pruhledne",
+      "title": "PDF do PNG: bezztrátový převod stránek PDF na PNG",
+      "shortTitle": "Průvodce PDF do PNG",
+      "category": "Průvodce převodem",
+      "tags": [
+        "PDF do PNG",
+        "Bezztrátové",
+        "Průhledné PNG",
+        "Design"
+      ],
+      "seoTitle": "PDF do PNG: Bezztrátové obrázky s průhledností",
+      "seoDescription": "Převeďte stránky PDF na bezztrátové obrázky PNG s ostrými hranami a volitelným průhledným pozadím lokálně v prohlížeči bez nahrávání.",
+      "keywords": [
+        "PDF do PNG",
+        "PDF do průhledného PNG",
+        "bezztrátové PDF do PNG",
+        "stránky PDF jako PNG"
+      ],
+      "featuredImageAlt": "Bezztrátový převod PDF do PNG s volitelným průhledným plátnem",
+      "visualGuideAlt": "Grafické srovnání bezztrátového PDF do PNG a režimu průhledného pozadí",
+      "visualGuideCaption": "Bezztrátové DEFLATE PNG udržuje vektorové diagramy, loga a ostrý text s volitelnou průhledností.",
+      "excerpt": "Zachovejte ostré čáry, snímky rozhraní, schémata i alfa průhlednost převodem PDF do bezztrátového PNG namísto ztrátového JPEG.",
+      "readTime": "3 min",
+      "intro": [
+        "Když PDF obsahuje jemné písmo, výkresy CAD, vektorová loga nebo návrhy obrazovek, komprese JPEG přidává rozmazané okraje podél kontrastních hran.",
+        "PNG používá bezztrátovou kompresi DEFLATE a podporuje průhledný alfa kanál. Tento průvodce vysvětluje, kdy zvolit PNG místo JPG a jak exportovat lokálně v PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "PNG proti JPG: proč na volbě formátu záleží",
+          "paragraphs": [
+            "JPEG zjednodušuje barvy v blocích 8×8 pro fotky, ale kazí tenké šipky, vzorce i ploché barvy. PNG ukládá každý pixel přesně, takže i rámečky o šířce 1 pixelu zůstávají ostré na Retina displejích.",
+            "Alfa průhlednost navíc umožní oddělit loga nebo razítka a položit je na tmavé pozadí bez rušivého bílého rámečku."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kdy ponechat bílé pozadí",
+              "paragraphs": [
+                "U faktur, smluv a textových dokumentů nechte průhlednost vypnutou; zapínejte ji jen pro loga a grafiku bez bílé podkladové vrstvy."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: PDF do PNG v PDF-Converter7",
+          "paragraphs": [
+            "Exportujte ostré obrázky na počítači i mobilu bez těžkých editorů:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete PDF to PNG a vložte soubor .pdf do pracovní plochy.",
+            "Krok 2: Zvolte rozlišení: 72 DPI pro náhled, 144 DPI pro web/slajdy nebo 216 DPI pro tisk.",
+            "Krok 3: Zaškrtněte zachování průhledného pozadí pro loga bez bílého podkladu.",
+            "Krok 4: Zkontrolujte miniatury a stáhněte jednotlivé PNG nebo celý archiv ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktické příklady a častá úskalí",
+          "paragraphs": [
+            "Designéři získají vektorová loga z PDF manuálů ve 216 DPI s průhledností pro weby. Učitelé převedou schémata, noty a geometrii do ostrých obrázků pro prezentace.",
+            "Zůstane-li PNG bílý, zdrojové PDF obvykle obsahuje plný bílý obdélník. Na brožury plné fotek použijte PDF to JPG a opačným směrem PNG to PDF."
+          ],
+          "bullets": [
+            "Na mobilech s menší pamětí nejprve oddělte potřebné stránky přes Extract PDF Pages."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokální soukromí proti desktopovým editorům",
+          "paragraphs": [
+            "Photoshop nebo GIMP stačí na jednu stránku, ale zpomalují u 20 snímků najednou. PDF-Converter7 zpracuje vše v RAM prohlížeče bez odesílání výkresů na servery a nabídne čistý ZIP bez vodoznaku."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Alternativa WebP nebo vložené fotografie",
+              "paragraphs": [
+                "Pro export WebP nebo vytažení původních vložených fotek bez okrajů využijte PDF to Image."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kdy zvolit PNG namísto JPG?",
+          "answer": "Zvolte PNG pro loga, snímky obrazovky, grafy, výkresy CAD a průhlednost; JPG se hodí pro fotky a malé přílohy."
+        },
+        {
+          "question": "Zachová se skutečně průhledné pozadí?",
+          "answer": "Ano, při zapnutí této volby a pokud zdrojové PDF nemá vykreslený plný bílý obdélník."
+        },
+        {
+          "question": "Jaké DPI zvolit pro obrázky na blog?",
+          "answer": "144 DPI nabízí skvělou ostrost při rozumné velikosti; 216 DPI volte pro tisk a hustá schémata."
+        }
+      ],
+      "conclusion": [
+        "Bezztrátový převod PDF do PNG udrží diagramy, písmo i průhlednost perfektní. Otevřete [PDF do PNG](/pdf-to-png) a exportujte lokálně během sekund."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-11",
+      "sourceSlug": "pdf-to-png-guide",
+      "locale": "ur",
+      "slug": "pdf-se-png-lossless-transparent-urdu",
+      "title": "PDF سے PNG: بغیر کوالٹی کمی کے صاف اور شفاف PNG تصاویر بنائیں",
+      "shortTitle": "PDF سے PNG لاس لیس گائیڈ",
+      "category": "کنورژن گائیڈز",
+      "tags": [
+        "PDF سے PNG",
+        "لاس لیس",
+        "شفاف PNG",
+        "ڈیزائن"
+      ],
+      "seoTitle": "PDF سے PNG: بغیر نقصان اور ٹرانسپیرنٹ بیک گراؤنڈ",
+      "seoDescription": "PDF صفحات کو تیز کناروں اور اختیاری ٹرانسپیرنٹ بیک گراؤنڈ والی لاس لیس PNG تصاویر mein بغیر سرور اپ لوڈ براؤزر میں تبدیل کریں۔",
+      "keywords": [
+        "PDF to PNG kaise karen",
+        "transparent PNG PDF Urdu",
+        "lossless PDF PNG free",
+        "PDF pages PNG tarika"
+      ],
+      "featuredImageAlt": "اختیاری ٹرانسپیرنٹ کینوس کے ساتھ لاس لیس PDF سے PNG کنورژن",
+      "visualGuideAlt": "لاس لیس PDF سے PNG اور شفاف بیک گراؤنڈ موڈ کا موازنہ",
+      "visualGuideCaption": "لاس لیس DEFLATE PNG ویکٹر ڈایاگرام، لوگو اور صاف تحریر کو اختیاری شفافیت کے ساتھ محفوظ رکھتا ہے۔",
+      "excerpt": "دھندلے JPEG کے بجائے لاس لیس PNG استعمال کر کے باریک لکیریں، UI اسکرین شاٹس، خاکے اور شفاف بیک گراؤنڈ محفوظ رکھیں۔",
+      "readTime": "3 منٹ",
+      "intro": [
+        "جب کسی PDF میں باریک تحریر، CAD نقشے، ویکٹر لوگو یا سافٹ ویئر اسکرین شاٹ ہوں تو JPEG کمپریشن کناروں پر دھندلا پن پیدا کر دیتا ہے۔",
+        "PNG لاس لیس DEFLATE کمپریشن اور شفاف الفا چینل دیتا ہے۔ یہ گائیڈ بتاتی ہے کہ JPG کے بجائے PNG کب منتخب کریں اور PDF-Converter7 mein لوکل ایکسپورٹ کا tarika کیا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "PNG بمقابلہ JPG: صحیح فارمیٹ کیوں ضروری ہے",
+          "paragraphs": [
+            "JPEG تصاویر کے لیے 8×8 بلاکس میں رنگ ملا دیتا ہے جس سے باریک تیر، فارمولے اور فلیٹ رنگ خراب ہوتے ہیں۔ PNG ہر پکسل بالکل درست محفوظ رکھتا ہے۔",
+            "شفاف بیک گراؤنڈ کی وجہ سے ویکٹر لوگو یا مہر بغیر سفید باکس کے کسی بھی رنگین یا ڈارک بیک گراؤنڈ پر آسانی سے لگائی جا سکتی ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "سفید بیک گراؤنڈ کب برقرار رکھیں",
+              "paragraphs": [
+                "بلوں، معاہدوں اور تحریری صفحات کے لیے شفافیت بند رکھیں؛ اسے صرف ان لوگو اور ڈیزائنز پر آن karen جن کے پیچھے سفید پرت نہ ہو۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار: PDF سے PNG بنانے کا طریقہ",
+          "paragraphs": [
+            "بھاری ڈیزائن سافٹ ویئر کے بغیر کمپیوٹر یا موبائل پر ایکسپورٹ کریں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: PDF to PNG کھولیں اور اپنی .pdf فائل ڈراپ کریں۔",
+            "مرحلہ 2: 72 DPI (پریویو)، 144 DPI (ویب/سلائیڈ) یا 216 DPI (پرنٹ) منتخب کریں۔",
+            "مرحلہ 3: لوگو کے لیے ٹرانسپیرنٹ بیک گراؤنڈ آپشن چنیں۔",
+            "مرحلہ 4: تھمب نیل دیکھ کر الگ PNG یا مکمل ZIP ڈاؤن لوڈ کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "عملی مثالیں اور عام مسائل کا حل",
+          "paragraphs": [
+            "ڈیزائن ٹیمیں PDF برانڈ گائیڈ سے ویکٹر لوگو 216 DPI شفاف PNG میں نکال سکتی ہیں اور اساتذہ ڈایاگرام یا نوٹیشن صاف سلائیڈوں میں لگا سکتے ہیں۔",
+            "اگر PNG پھر بھی سفید آئے تو اصل PDF میں سفید بیک گراؤنڈ موجود ہوتا ہے۔ تصویری بروشر کے لیے PDF to JPG اور واپسی کے لیے PNG to PDF استعمال کریں۔"
+          ],
+          "bullets": [
+            "کم میموری والے موبائل پر پہلے Extract PDF Pages سے منتخب صفحات الگ کر لیں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ڈیسک ٹاپ ایڈیٹر کے مقابلے میں لوکل رازداری",
+          "paragraphs": [
+            "Photoshop یا GIMP ایک صفحے کے لیے ٹھیک ہیں مگر 20 سلائیڈوں کے لیے سست پڑتے ہیں۔ PDF-Converter7 پورا کام براؤزر RAM میں کر کے بغیر واٹر مارک ZIP دیتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebP یا اصل اندرونی تصاویر",
+              "paragraphs": [
+                "WebP ایکسپورٹ یا صفحے کے بغیر اصل اندرونی تصاویر نکالنے کے لیے PDF to Image استعمال کریں۔"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "JPG کے بجائے PNG کب منتخب کریں؟",
+          "answer": "لوگو، اسکرین شاٹس، چارٹس، نقشوں اور شفافیت کے لیے PNG جبکہ تصاویر اور ہلکی ای میل کے لیے JPG منتخب کریں۔"
+        },
+        {
+          "question": "کیا ٹرانسپیرنٹ بیک گراؤنڈ محفوظ رہتا ہے؟",
+          "answer": "جی ہاں، اگر آپشن آن ہو اور اصل PDF میں سفید بیک گراؤنڈ باکس نہ بنا ہو۔"
+        },
+        {
+          "question": "بلاگ اور سلائیڈز کے لیے کون سا DPI بہتر ہے؟",
+          "answer": "144 DPI ویب کے لیے متوازن اور صاف ہے جبکہ پرنٹ اور باریک خاکوں کے لیے 216 DPI بہترین ہے۔"
+        }
+      ],
+      "conclusion": [
+        "لاس لیس PNG ہر اسکرین پر خاکے، تحریر اور شفافیت کو بالکل واضح رکھتا ہے۔ ابھی [PDF سے PNG](/pdf-to-png) کھولیں اور محفوظ طریقے سے ایکسپورٹ کریں۔"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2237 @@
+{
+  "sourceId": "art-16",
+  "sourceSlug": "how-to-convert-image-to-pdf",
+  "translations": {
+    "es": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "es",
+      "slug": "imagen-a-pdf-combinar-webp-png-svg-cuadricula",
+      "title": "Imagen a PDF: convierte JPG, PNG, WebP, GIF, BMP y SVG",
+      "shortTitle": "Guía de Imagen a PDF",
+      "category": "Guías de conversión",
+      "tags": [
+        "Imagen a PDF",
+        "WebP a PDF",
+        "SVG a PDF",
+        "Hoja de contactos"
+      ],
+      "seoTitle": "Imagen a PDF: Combina JPG, PNG, WebP y SVG gratis",
+      "seoDescription": "Convierte imágenes JPG, PNG, WebP, GIF, BMP y SVG en un PDF limpio con diseños de 1, 2 o 4 fotos por página directamente en tu navegador sin subidas.",
+      "keywords": [
+        "imagen a PDF",
+        "convertir WebP a PDF",
+        "SVG a PDF online",
+        "2 y 4 imágenes por página PDF"
+      ],
+      "featuredImageAlt": "Estudio Imagen a PDF multiformato con diseños de 1, 2 y 4 imágenes por página",
+      "visualGuideAlt": "Diagrama del estudio Imagen a PDF con normalización WebP, PNG, SVG, HEIC y cuadrículas 2-up y 4-up",
+      "visualGuideCaption": "Normaliza imágenes WebP, SVG, GIF, BMP, PNG, JPG y HEIC localmente y arma hojas de 1, 2 o 4 fotos.",
+      "excerpt": "Une fotos JPG, capturas PNG, archivos WebP, GIF, BMP y gráficos SVG en PDFs A4 o Carta con cuadrículas de 2 o 4 imágenes por página.",
+      "readTime": "4 min",
+      "intro": [
+        "Las cámaras, navegadores y herramientas de diseño actuales ya no guardan solo archivos JPEG: es habitual mezclar descargas WebP, capturas PNG sin pérdida, diagramas GIF, exportaciones BMP y gráficos vectoriales SVG.",
+        "Reunir formatos distintos en un PDF profesional unifica el tamaño de página, evita que el destinatario recorra decenas de miniaturas sueltas y permite agrupar varias fotos en una misma hoja, como anverso y reverso de un documento de identidad."
+      ],
+      "sections": [
+        {
+          "heading": "Más allá de JPG: manejo limpio de WebP, PNG, GIF, BMP y SVG",
+          "paragraphs": [
+            "El estándar PDF incrusta de forma nativa flujos JPEG y PNG, por lo que WebP, GIF, BMP y SVG deben decodificarse antes de empaquetarse.",
+            "Nuestro conversor utiliza createImageBitmap y Canvas HTML5 en el navegador para normalizar cada formato manteniendo la nitidez original de las capturas PNG y fotos JPEG."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Diferencia frente a JPG a PDF y PNG a PDF",
+              "paragraphs": [
+                "Usa JPG a PDF para colecciones puras de cámara, PNG a PDF cuando necesites transparencia exacta e Imagen a PDF al mezclar varios formatos o crear cuadrículas."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: crea PDFs multiformato o en cuadrícula",
+          "paragraphs": [
+            "Prepara tu documento PDF ordenado en menos de un minuto:"
+          ],
+          "bullets": [
+            "Paso 1: Abre Imagen a PDF en PDF-Converter7 y arrastra tus archivos JPG, PNG, WebP, GIF, BMP o SVG.",
+            "Paso 2: Reordena cada miniatura con los botones Subir y Bajar para definir la secuencia exacta.",
+            "Paso 3: Elige tamaño de página (A4, Carta o Ajustar) y márgenes (Ninguno, Pequeño o Mediano).",
+            "Paso 4: Selecciona el diseño por página: 1 por página, 2 vertical para carnés o 4 en cuadrícula para muestras.",
+            "Paso 5: Pulsa convertir y descarga el PDF localmente sin marcas de agua."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ejemplos prácticos, errores frecuentes y privacidad",
+          "paragraphs": [
+            "Trámites de identidad: elige 2 vertical para colocar el frente y reverso de una cédula o pasaporte en una sola hoja A4 legible. En inmobiliaria o comercio electrónico, el diseño de 4 en cuadrícula resume doce fotos en tres páginas listas para imprimir.",
+            "Evita meter apuntes manuscritos densos en hojas de 4 fotos porque el texto quedaría diminuto. Si una foto antigua aparece girada por metadatos EXIF, corrígela con Rotate PDF; si el archivo final supera el límite del portal, redúcelo con Compress PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Puedo mezclar archivos WebP, PNG, SVG y JPG en el mismo PDF?",
+          "answer": "Sí, la herramienta acepta todos esos formatos en una sola cola y los ordena juntos."
+        },
+        {
+          "question": "¿Cómo pongo las dos caras de un carné en una página?",
+          "answer": "Sube ambas imágenes y selecciona la disposición de 2 imágenes verticales por página."
+        },
+        {
+          "question": "¿Puedo extraer texto de fotos convertidas después?",
+          "answer": "Sí, pasa el PDF por OCR PDF o utiliza Image to Text directamente con la foto original."
+        }
+      ],
+      "conclusion": [
+        "Agrupar imágenes mixtas en un PDF limpio con cuadrículas de 1, 2 o 4 fotos facilita envíos académicos, trámites KYC e informes visuales. Abre Imagen a PDF en PDF-Converter7 y genera tu archivo gratis en el navegador."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "fr",
+      "slug": "image-en-pdf-fusionner-webp-png-svg-grilles",
+      "title": "Image en PDF : convertir JPG, PNG, WebP, GIF, BMP et SVG",
+      "shortTitle": "Guide Image en PDF",
+      "category": "Guides de conversion",
+      "tags": [
+        "Image en PDF",
+        "WebP en PDF",
+        "SVG en PDF",
+        "Planche contact"
+      ],
+      "seoTitle": "Image en PDF : Combinez JPG, PNG, WebP et SVG",
+      "seoDescription": "Convertissez vos fichiers JPG, PNG, WebP, GIF, BMP et SVG en PDF A4 ou Lettre avec grilles de 1, 2 ou 4 images par page directement dans le navigateur.",
+      "keywords": [
+        "image en PDF",
+        "convertir WebP en PDF",
+        "SVG en PDF en ligne",
+        "2 ou 4 images par page PDF"
+      ],
+      "featuredImageAlt": "Studio Image en PDF multiformat avec mises en page 1, 2 et 4 images par page",
+      "visualGuideAlt": "Schéma du studio Image en PDF montrant la normalisation WebP, PNG, SVG, HEIC et les grilles 2-up et 4-up",
+      "visualGuideCaption": "Normalisez WebP, SVG, GIF, BMP, PNG, JPG et HEIC localement avec des pages 1, 2 ou 4 images.",
+      "excerpt": "Assemblez photos JPG, captures PNG, images WebP, GIF, BMP et SVG dans un PDF A4, Lettre ou planche contact sans rien téléverser.",
+      "readTime": "4 min",
+      "intro": [
+        "Entre les téléchargements WebP, les captures PNG nettes, les schémas GIF, les exports BMP et les icônes vectorielles SVG, un dossier de projet contient rarement uniquement du JPEG.",
+        "Compiler ces formats disparates dans un seul PDF standardise le format d'impression, simplifie la lecture et permet d'associer plusieurs visuels sur une même feuille, comme le recto et le verso d'une pièce d'identité."
+      ],
+      "sections": [
+        {
+          "heading": "Au-delà du JPG : WebP, PNG, GIF, BMP et SVG propres",
+          "paragraphs": [
+            "La norme PDF intègre nativement JPEG et PNG ; les formats WebP, GIF, BMP et SVG doivent donc être décodés avant l'assemblage.",
+            "Notre outil s'appuie sur createImageBitmap et HTML5 Canvas dans le navigateur pour normaliser chaque fichier tout en préservant les flux PNG et JPEG d'origine."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Choisir entre Image, JPG ou PNG en PDF",
+              "paragraphs": [
+                "Privilégiez JPG en PDF pour les séries photo, PNG en PDF pour la fidélité sans perte et Image en PDF dès que vous mélangez des formats ou utilisez des grilles."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étape par étape : créer votre PDF multiformat",
+          "paragraphs": [
+            "Assemblez un dossier visuel cohérent en quelques clics :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez Image en PDF sur PDF-Converter7 et déposez vos fichiers JPG, PNG, WebP, GIF, BMP ou SVG.",
+            "Étape 2 : Classez chaque miniature avec les boutons Haut et Bas selon l'ordre souhaité.",
+            "Étape 3 : Définissez le format (A4, Lettre US ou Ajusté) et les marges (Aucune, Petite ou Moyenne).",
+            "Étape 4 : Choisissez la disposition : 1 par page, 2 vertical pour recto-verso ou 4 en grille contact.",
+            "Étape 5 : Lancez la conversion et enregistrez le PDF sans filigrane sur votre appareil."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Cas pratiques, erreurs à éviter et confidentialité",
+          "paragraphs": [
+            "Pour un dossier KYC, RH ou universitaire, la mise en page 2 vertical place le recto et le verso d'une carte sur une seule feuille A4. Les photographes et équipes immobilières utilisent la grille de 4 pour regrouper douze visuels sur trois pages synthétiques.",
+            "Évitez la grille de 4 pour des notes manuscrites serrées qui deviendraient illisibles. Si une photo issue d'un ancien appareil reste couchée, pivotez-la avec Rotate PDF ; si le PDF pèse trop lourd pour un portail, réduisez-le avec Compress PDF.",
+            "Vos photos familiales, factures et justificatifs restent strictement dans la mémoire locale de votre navigateur, même hors ligne après chargement."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puis-je mélanger WebP, PNG, SVG et JPG dans le même PDF ?",
+          "answer": "Oui, l'outil traite tous ces formats ensemble au sein d'une unique file d'attente."
+        },
+        {
+          "question": "Comment placer recto et verso d'une carte sur une seule page ?",
+          "answer": "Importez les deux photos puis choisissez la disposition 2 vertical par page."
+        },
+        {
+          "question": "Comment récupérer le texte d'une page photographiée ensuite ?",
+          "answer": "Passez le PDF obtenu dans OCR PDF ou utilisez Image to Text sur la photo brute."
+        }
+      ],
+      "conclusion": [
+        "Assembler des visuels variés en PDF propre de 1, 2 ou 4 images par page simplifie vos dossiers administratifs et présentations. Essayez Image en PDF sur PDF-Converter7 gratuitement et localement."
+      ]
+    },
+    "de": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "de",
+      "slug": "bild-in-pdf-webp-png-svg-raster-zusammenfuehren",
+      "title": "Bild in PDF: JPG, PNG, WebP, GIF, BMP und SVG umwandeln",
+      "shortTitle": "Bild-in-PDF-Anleitung",
+      "category": "Konvertierungsanleitungen",
+      "tags": [
+        "Bild in PDF",
+        "WebP in PDF",
+        "SVG in PDF",
+        "Kontaktbogen"
+      ],
+      "seoTitle": "Bild in PDF: JPG, PNG, WebP & SVG kombinieren",
+      "seoDescription": "Verwandle JPG-, PNG-, WebP-, GIF-, BMP- und SVG-Bilder direkt im Browser in saubere PDF-Dateien mit 1, 2 oder 4 Bildern pro Seite ohne Upload.",
+      "keywords": [
+        "Bild in PDF",
+        "WebP in PDF umwandeln",
+        "SVG in PDF online",
+        "2 oder 4 Bilder pro Seite PDF"
+      ],
+      "featuredImageAlt": "Multiformat Bild-in-PDF-Studio mit Layouts für 1, 2 und 4 Bilder pro Seite",
+      "visualGuideAlt": "Schema des Bild-in-PDF-Studios mit WebP-, PNG-, SVG- und HEIC-Normalisierung sowie 2-up- und 4-up-Rastern",
+      "visualGuideCaption": "Normalisiere gemischte WebP-, SVG-, GIF-, BMP-, PNG-, JPG- und HEIC-Dateien lokal in 1er-, 2er- oder 4er-Rastern.",
+      "excerpt": "Kombiniere JPG-Fotos, PNG-Screenshots, WebP-Grafiken, GIF, BMP und SVG lokal im Browser zu druckfertigen A4-, Letter- oder Raster-PDFs.",
+      "readTime": "4 Min.",
+      "intro": [
+        "Moderne Kameras, Browser und Designprogramme speichern längst nicht mehr nur klassische JPEG-Dateien. Im Alltag treffen oft WebP-Downloads aus dem Web, verlustfreie PNG-Screenshots, statische GIF-Diagramme, BMP-Exporte und gestochen scharfe SVG-Vektorgrafiken im selben Ordner aufeinander.",
+        "Die Umwandlung all dieser gemischten Bildformate in ein einziges PDF vereinheitlicht die Seitenmaße, erspart Empfängern lästiges Blättern durch einzelne Galeriedateien und ermöglicht kompakte Mehrfachlayouts wie Vorder- und Rückseite eines Ausweises auf einer gemeinsamen Druckseite."
+      ],
+      "sections": [
+        {
+          "heading": "Mehr als JPG: WebP, PNG, GIF, BMP und SVG sauber einbetten",
+          "paragraphs": [
+            "Der PDF-Standard unterstützt direkt eingebettete JPEG- und PNG-Datenströme. Andere Formate wie WebP, GIF, BMP und SVG müssen deshalb vor dem Einfügen technisch sauber dekodiert und normalisiert werden.",
+            "Unser Browser-Konverter nutzt createImageBitmap und HTML5 Canvas, um sämtliche Formate exakt auf das gewünschte Seitenmaß abzubilden, während echte JPEG- und PNG-Datenströme möglichst direkt erhalten bleiben."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Wann Bild in PDF, JPG in PDF oder PNG in PDF passt",
+              "paragraphs": [
+                "Alle drei Werkzeuge laufen vollständig lokal über pdf-lib im Browser. Nutze JPG in PDF für reine Kamerafotos, PNG in PDF für verlustfreie Grafiken mit Transparenz und Bild in PDF immer dann, wenn du verschiedene Formate mischst oder Rasterlayouts erstellst."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: Multiformat- oder Raster-PDF erstellen",
+          "paragraphs": [
+            "Erstelle in weniger als einer Minute ein übersichtliches PDF-Paket ohne Wasserzeichen:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne Bild in PDF auf PDF-Converter7 und ziehe JPG-, PNG-, WebP-, GIF-, BMP- oder SVG-Dateien in den Upload-Bereich.",
+            "Schritt 2: Sortiere die Reihenfolge der Vorschaubilder präzise über die Schaltflächen Nach oben und Nach unten.",
+            "Schritt 3: Wähle das Papierformat (A4, US Letter oder Angepasst) sowie den Seitenrand (Keiner, Klein oder Mittel).",
+            "Schritt 4: Lege die Anzahl der Bilder pro Seite fest: 1 pro Seite für Dokumente, 2 vertikal für Ausweispaare oder 4 im Kontaktraster.",
+            "Schritt 5: Starte die Konvertierung und speichere dein fertiges PDF direkt lokal auf dem Gerät."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praxisbeispiele, häufige Fehler und lokaler Datenschutz",
+          "paragraphs": [
+            "Für Ausweise ordnet 2 vertikal Vorder- und Rückseite auf einer A4-Seite an; das 4er-Raster bündelt zwölf Fotos auf drei Seiten.",
+            "Vermeide 4er-Raster bei kleiner Schrift. Schiefe EXIF-Fotos korrigiert Rotate PDF, große Dateien Compress PDF — alles bleibt lokal im Browser."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kann ich WebP, PNG, SVG und JPG in einem einzigen PDF mischen?",
+          "answer": "Ja, der Konverter nimmt alle genannten Web- und Desktop-Formate gemeinsam in einer Warteschlange entgegen."
+        },
+        {
+          "question": "Wie bekomme ich Vorder- und Rückseite eines Ausweises auf eine Seite?",
+          "answer": "Lade beide Fotos hoch und wähle im Seitenlayout die Option 2 Bilder vertikal pro Seite."
+        },
+        {
+          "question": "Kann ich Text aus abfotografierten Seiten später durchsuchbar machen?",
+          "answer": "Ja, nutze nach dem Export OCR PDF oder extrahiere den Text aus dem Originalbild direkt mit Image to Text."
+        }
+      ],
+      "conclusion": [
+        "Mit der lokalen Kombination unterschiedlicher Bildformate in 1er-, 2er- oder 4er-Seitenrastern lassen sich Nachweise, Kataloge und Fotoprotokolle sauber archivieren. Starte jetzt Bild in PDF auf PDF-Converter7 und erstelle dein PDF kostenlos und sicher im Browser."
+      ]
+    },
+    "it": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "it",
+      "slug": "immagine-in-pdf-unire-webp-png-svg-griglie",
+      "title": "Immagine in PDF: converti JPG, PNG, WebP, GIF, BMP e SVG",
+      "shortTitle": "Guida Immagine in PDF",
+      "category": "Guide alla conversione",
+      "tags": [
+        "Immagine in PDF",
+        "WebP in PDF",
+        "SVG in PDF",
+        "Foglio contatti"
+      ],
+      "seoTitle": "Immagine in PDF: Unisci JPG, PNG, WebP e SVG gratis",
+      "seoDescription": "Converti immagini JPG, PNG, WebP, GIF, BMP e SVG in PDF A4 o Letter con layout da 1, 2 o 4 foto per pagina direttamente nel browser senza caricamenti.",
+      "keywords": [
+        "immagine in PDF",
+        "convertire WebP in PDF",
+        "SVG in PDF online",
+        "2 o 4 immagini per pagina PDF"
+      ],
+      "featuredImageAlt": "Studio Immagine in PDF multiformato con griglie da 1, 2 e 4 immagini per pagina",
+      "visualGuideAlt": "Diagramma dello studio Immagine in PDF con normalizzazione WebP, PNG, SVG, HEIC e griglie 2-up e 4-up",
+      "visualGuideCaption": "Normalizza file WebP, SVG, GIF, BMP, PNG, JPG e HEIC localmente in layout da 1, 2 o 4 immagini.",
+      "excerpt": "Unisci foto JPG, screenshot PNG, grafiche WebP, GIF, BMP e vettori SVG in PDF A4 o griglie da 2 o 4 immagini direttamente nel browser.",
+      "readTime": "4 min",
+      "intro": [
+        "Fotocamere, browser e programmi grafici salvano ormai ben oltre il classico JPEG: nelle cartelle quotidiane si mescolano download WebP dal web, screenshot PNG senza perdita, diagrammi GIF, esportazioni BMP e file vettoriali SVG.",
+        "Riunire questi formati eterogenei in un unico PDF uniforma le dimensioni delle pagine, evita al destinatario di scorrere decine di anteprime scollegate e consente di disporre più foto sullo stesso foglio, come fronte e retro di un documento d'identità."
+      ],
+      "sections": [
+        {
+          "heading": "Oltre il JPG: gestione pulita di WebP, PNG, GIF, BMP e SVG",
+          "paragraphs": [
+            "Lo standard PDF incorpora nativamente flussi JPEG e PNG; di conseguenza WebP, GIF, BMP e SVG richiedono una decodifica preliminare prima dell'impaginazione.",
+            "Il nostro convertitore sfrutta createImageBitmap e HTML5 Canvas direttamente nel browser per normalizzare i formati non nativi preservando la qualità originale delle immagini JPEG e PNG."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Differenza tra Immagine, JPG e PNG in PDF",
+              "paragraphs": [
+                "Tutti e tre girano localmente tramite pdf-lib. Usa JPG in PDF per serie fotografiche, PNG in PDF per grafica trasparente senza perdita e Immagine in PDF quando mescoli formati diversi o vuoi creare griglie."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo dopo passo: crea PDF multiformato o a griglia",
+          "paragraphs": [
+            "Prepara un fascicolo visivo ordinato e privo di filigrane in meno di un minuto:"
+          ],
+          "bullets": [
+            "Passo 1: Apri Immagine in PDF su PDF-Converter7 e trascina file JPG, PNG, WebP, GIF, BMP o SVG.",
+            "Passo 2: Riordina le miniature con i pulsanti Su e Giù fino a ottenere la sequenza esatta.",
+            "Passo 3: Imposta il formato pagina (A4, US Letter o Adatta) e il margine (Nessuno, Piccolo o Medio).",
+            "Passo 4: Scegli quante immagini inserire per pagina: 1 per pagina, 2 in verticale per documenti o 4 a griglia.",
+            "Passo 5: Avvia la conversione e salva il PDF finale direttamente nella memoria locale del dispositivo."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Esempi pratici, errori comuni e garanzia di privacy",
+          "paragraphs": [
+            "La disposizione 2 in verticale affianca fronte e retro su A4; la griglia da 4 riassume dodici scatti in tre fogli.",
+            "Evita il 4-up per appunti piccoli. Correggi scatti ruotati con Rotate PDF e riduci il peso con Compress PDF: tutto resta nel browser."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso mescolare WebP, PNG, SVG e JPG nello stesso PDF?",
+          "answer": "Sì, lo strumento accetta tutti questi formati in una sola coda e li impagina in modo uniforme."
+        },
+        {
+          "question": "Come metto fronte e retro di un documento su una sola pagina?",
+          "answer": "Carica entrambe le immagini e seleziona l'opzione 2 immagini in verticale per pagina."
+        },
+        {
+          "question": "Posso estrarre testo dalle foto dopo aver creato il PDF?",
+          "answer": "Sì, passa il PDF in OCR PDF oppure elabora subito l'immagine originale con Image to Text."
+        }
+      ],
+      "conclusion": [
+        "Unire formati grafici misti in PDF puliti da 1, 2 o 4 immagini per pagina semplifica archiviazione, pratiche burocratiche e presentazioni visive. Apri Immagine in PDF su PDF-Converter7 per creare il tuo documento gratis nel browser."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "pt",
+      "slug": "imagem-para-pdf-juntar-webp-png-svg-grades",
+      "title": "Imagem para PDF: converta JPG, PNG, WebP, GIF, BMP e SVG",
+      "shortTitle": "Guia Imagem para PDF",
+      "category": "Guias de conversão",
+      "tags": [
+        "Imagem para PDF",
+        "WebP para PDF",
+        "SVG para PDF",
+        "Folha de contato"
+      ],
+      "seoTitle": "Imagem para PDF: Junte JPG, PNG, WebP e SVG grátis",
+      "seoDescription": "Converta imagens JPG, PNG, WebP, GIF, BMP e SVG em PDFs A4 ou Carta com layouts de 1, 2 ou 4 fotos por página diretamente no navegador sem envios.",
+      "keywords": [
+        "imagem para PDF",
+        "converter WebP para PDF",
+        "SVG para PDF online",
+        "2 e 4 imagens por página PDF"
+      ],
+      "featuredImageAlt": "Estúdio Imagem para PDF multiformato com grades de 1, 2 e 4 imagens por página",
+      "visualGuideAlt": "Diagrama do estúdio Imagem para PDF com normalização WebP, PNG, SVG, HEIC e grades 2-up e 4-up",
+      "visualGuideCaption": "Normalize arquivos WebP, SVG, GIF, BMP, PNG, JPG e HEIC localmente em páginas de 1, 2 ou 4 fotos.",
+      "excerpt": "Combine fotos JPG, capturas PNG, WebP, GIF, BMP e vetores SVG em PDFs A4 ou grades de 2 e 4 imagens direto no navegador.",
+      "readTime": "4 min",
+      "intro": [
+        "Câmeras modernas, navegadores e softwares de design vão muito além do JPEG clássico: é comum reunir downloads WebP, capturas PNG sem perda, diagramas GIF, arquivos BMP e gráficos vetoriais SVG na mesma pasta.",
+        "Converter todos esses formatos mistos em um único PDF padroniza o tamanho das folhas, evita que o destinatário abra dezenas de imagens soltas e permite posicionar várias fotos na mesma página, como frente e verso de um documento de identidade."
+      ],
+      "sections": [
+        {
+          "heading": "Além do JPG: suporte limpo a WebP, PNG, GIF, BMP e SVG",
+          "paragraphs": [
+            "A especificação PDF incorpora nativamente fluxos JPEG e PNG; por isso, imagens WebP, GIF, BMP e SVG precisam ser decodificadas antes da montagem.",
+            "Nosso conversor utiliza createImageBitmap e HTML5 Canvas no navegador para normalizar cada formato com nitidez enquanto preserva diretamente os fluxos originais JPEG e PNG."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Quando escolher Imagem, JPG ou PNG para PDF",
+              "paragraphs": [
+                "Todos funcionam localmente via pdf-lib. Use JPG para PDF para fotos de câmera, PNG para PDF para fidelidade sem perda e Imagem para PDF sempre que misturar formatos ou montar grades."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: crie PDFs multiformato ou em grade",
+          "paragraphs": [
+            "Monte seu pacote de imagens profissional e sem marca d'água em menos de um minuto:"
+          ],
+          "bullets": [
+            "Passo 1: Abra Imagem para PDF no PDF-Converter7 e envie arquivos JPG, PNG, WebP, GIF, BMP ou SVG.",
+            "Passo 2: Use os botões Subir e Descer ao lado de cada miniatura para definir a ordem exata.",
+            "Passo 3: Escolha o tamanho de página (A4, Carta ou Ajustar) e a margem (Nenhuma, Pequena ou Média).",
+            "Passo 4: Defina o layout por página: 1 por página, 2 vertical para frente e verso ou 4 em grade de prova.",
+            "Passo 5: Clique para converter e baixe o PDF pronto localmente no seu aparelho."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemplos práticos, erros comuns e privacidade local",
+          "paragraphs": [
+            "O modo 2 vertical põe frente e verso na mesma folha A4; a grade de 4 resume doze fotos em três páginas.",
+            "Evite grade de 4 para texto pequeno. Corrija fotos giradas com Rotate PDF e reduza o tamanho com Compress PDF — tudo local."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso misturar WebP, PNG, SVG e JPG no mesmo arquivo PDF?",
+          "answer": "Sim, a ferramenta aceita todos esses formatos juntos em uma única fila de conversão."
+        },
+        {
+          "question": "Como colocar frente e verso de um documento na mesma página?",
+          "answer": "Envie as duas fotos e selecione a opção de layout 2 vertical por página."
+        },
+        {
+          "question": "É possível extrair texto das fotos depois de gerar o PDF?",
+          "answer": "Sim, use OCR PDF no arquivo final ou Image to Text diretamente na foto original."
+        }
+      ],
+      "conclusion": [
+        "Reunir formatos variados em PDFs organizados com 1, 2 ou 4 fotos por página facilita envios oficiais, portfólios e relatórios visuais. Abra Imagem para PDF no PDF-Converter7 agora e crie seu documento grátis no navegador."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "nl",
+      "slug": "afbeelding-naar-pdf-webp-png-svg-rasters-samenvoegen",
+      "title": "Afbeelding naar PDF: zet JPG, PNG, WebP, GIF, BMP en SVG om",
+      "shortTitle": "Gids Afbeelding naar PDF",
+      "category": "Conversiegidsen",
+      "tags": [
+        "Afbeelding naar PDF",
+        "WebP naar PDF",
+        "SVG naar PDF",
+        "Contactvel"
+      ],
+      "seoTitle": "Afbeelding naar PDF: JPG, PNG, WebP & SVG bundelen",
+      "seoDescription": "Zet JPG-, PNG-, WebP-, GIF-, BMP- en SVG-afbeeldingen lokaal in je browser om naar strakke PDF-bestanden met 1, 2 of 4 foto's per pagina zonder uploads.",
+      "keywords": [
+        "afbeelding naar PDF",
+        "WebP naar PDF omzetten",
+        "SVG naar PDF online",
+        "2 of 4 foto's per pagina PDF"
+      ],
+      "featuredImageAlt": "Multiformaat Afbeelding naar PDF-studio met indelingen voor 1, 2 en 4 foto's per pagina",
+      "visualGuideAlt": "Schema van de studio Afbeelding naar PDF met WebP-, PNG-, SVG- en HEIC-normalisatie en rasters",
+      "visualGuideCaption": "Normaliseer gemengde WebP-, SVG-, GIF-, BMP-, PNG-, JPG- en HEIC-bestanden lokaal in 1-, 2- of 4-up rasters.",
+      "excerpt": "Voeg JPG-foto's, PNG-screenshots, WebP, GIF, BMP en vector SVG in je browser samen tot A4-, Letter- of overzichtelijke raster-PDF's.",
+      "readTime": "4 min",
+      "intro": [
+        "Moderne camera's, browsers en ontwerpprogramma's bewaren beelden allang niet meer alleen als JPEG. In één projectmap vind je moeiteloos WebP-downloads van websites, scherpe PNG-screenshots, statische GIF-schema's, BMP-exports en vectoriële SVG-illustraties naast elkaar.",
+        "Door al die uiteenlopende formaten te bundelen in één verzorgde PDF blijven alle paginamaten gelijk, hoeft de ontvanger niet door losse afbeeldingen te bladeren en kun je meerdere foto's netjes op één vel plaatsen, zoals voor- en achterkant van een identiteitskaart."
+      ],
+      "sections": [
+        {
+          "heading": "Verder dan JPG: WebP, PNG, GIF, BMP en SVG probleemloos verwerken",
+          "paragraphs": [
+            "De PDF-standaard sluit JPEG- en PNG-stromen rechtstreeks in, maar WebP, GIF, BMP en SVG moeten eerst netjes worden gedecodeerd voordat ze in een PDF-pagina passen.",
+            "Onze browsertool gebruikt createImageBitmap en HTML5 Canvas om afwijkende formaten haarscherp te normaliseren terwijl native JPEG- en PNG-gegevens zo veel mogelijk behouden blijven."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kiezen tussen Afbeelding, JPG en PNG naar PDF",
+              "paragraphs": [
+                "Alle drie draaien lokaal via pdf-lib in je browsergeheugen. Gebruik JPG naar PDF voor pure camerafoto's, PNG naar PDF voor verliesvrije schermafbeeldingen en Afbeelding naar PDF zodra je formaten mengt of rasters maakt."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap: multiformaat- of raster-PDF maken",
+          "paragraphs": [
+            "Stel binnen één minuut een professionele PDF zonder watermerk samen:"
+          ],
+          "bullets": [
+            "Stap 1: Open Afbeelding naar PDF op PDF-Converter7 en sleep je JPG-, PNG-, WebP-, GIF-, BMP- of SVG-bestanden erin.",
+            "Stap 2: Gebruik de knoppen Omhoog en Omlaag naast elke miniatuur om de juiste volgorde te bepalen.",
+            "Stap 3: Kies het paginaformaat (A4, US Letter of Aanpassen) en de marge (Geen, Klein of Middel).",
+            "Stap 4: Selecteer het aantal foto's per pagina: 1 per pagina, 2 verticaal voor ID-kaarten of 4 in een contactraster.",
+            "Stap 5: Start de conversie en bewaar de voltooide PDF rechtstreeks lokaal op je apparaat."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktische voorbeelden, veelgemaakte fouten en privacy",
+          "paragraphs": [
+            "De optie 2 verticaal zet voor- en achterkant samen op A4; het 4-up raster bundelt twaalf foto's op drie vellen.",
+            "Zet kleine aantekeningen niet in 4-up. Draai foto's recht met Rotate PDF en verklein met Compress PDF — volledig lokaal."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan ik WebP, PNG, SVG en JPG in één PDF combineren?",
+          "answer": "Ja, de wachtrij accepteert al deze populaire formaten tegelijk zonder aparte voorconversie."
+        },
+        {
+          "question": "Hoe zet ik voor- en achterkant van een pasje op één pagina?",
+          "answer": "Upload beide afbeeldingen en kies de indeling 2 verticaal per pagina."
+        },
+        {
+          "question": "Kan ik later tekst uit gefotografeerde pagina's herkennen?",
+          "answer": "Ja, open de gemaakte PDF in OCR PDF of gebruik Image to Text rechtstreeks voor losse foto's."
+        }
+      ],
+      "conclusion": [
+        "Gemengde beeldbestanden omzetten naar een strakke PDF met 1, 2 of 4 foto's per pagina bespaart tijd bij dossiers, archivering en visuele rapporten. Open Afbeelding naar PDF op PDF-Converter7 en maak je PDF gratis lokaal in je browser."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "ru",
+      "slug": "izobrazhenie-v-pdf-obedinit-webp-png-svg-setka",
+      "title": "Изображение в PDF: объедините JPG, PNG, WebP, GIF, BMP и SVG",
+      "shortTitle": "Руководство: фото в PDF",
+      "category": "Руководства по конвертации",
+      "tags": [
+        "Изображение в PDF",
+        "WebP в PDF",
+        "SVG в PDF",
+        "Контактный лист"
+      ],
+      "seoTitle": "Изображение в PDF: JPG, PNG, WebP и SVG бесплатно",
+      "seoDescription": "Конвертируйте JPG, PNG, WebP, GIF, BMP и SVG в аккуратные PDF-документы с сеткой 1, 2 или 4 фото на листе прямо в браузере без загрузки на сервер.",
+      "keywords": [
+        "изображение в PDF",
+        "WebP в PDF онлайн",
+        "SVG в PDF",
+        "2 и 4 фото на странице PDF"
+      ],
+      "featuredImageAlt": "Мультиформатная студия Изображение в PDF с сетками на 1, 2 и 4 снимка на лист",
+      "visualGuideAlt": "Схема студии Изображение в PDF: нормализация WebP, PNG, SVG, HEIC и сетки 2-up и 4-up",
+      "visualGuideCaption": "Локальная нормализация WebP, SVG, GIF, BMP, PNG, JPG и HEIC и сборка листов на 1, 2 или 4 изображения.",
+      "excerpt": "Объединяйте фотографии JPG, снимки экрана PNG, графику WebP, GIF, BMP и векторы SVG в PDF формата A4 или удобные сетки прямо в памяти браузера.",
+      "readTime": "4 мин",
+      "intro": [
+        "Современные камеры, веб-браузеры и редакторы дизайна давно не ограничиваются классическим форматом JPEG. В одной рабочей папке легко соседствуют скачанные из интернета картинки WebP, чёткие скриншоты PNG без потерь, статичные схемы GIF, растровые файлы BMP и векторная графика SVG.",
+        "Сборка всех этих разнородных изображений в единый профессиональный PDF-документ выравнивает размеры страниц, избавляет получателя от неудобного просмотра десятков отдельных миниатюр и позволяет красиво размещать несколько снимков на одном листе — например, лицевую и оборотную стороны паспорта или контактный лист из четырёх фотографий."
+      ],
+      "sections": [
+        {
+          "heading": "Не только JPG: чистая обработка WebP, PNG, GIF, BMP и SVG",
+          "paragraphs": [
+            "Спецификация PDF напрямую поддерживает встроенные потоки JPEG и PNG, поэтому файлы WebP, GIF, BMP и SVG нельзя просто вставить внутрь контейнера без предварительного декодирования."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Поддержка редких форматов",
+              "paragraphs": [
+                "Наш локальный конвертер использует браузерные механизмы createImageBitmap и HTML5 Canvas для аккуратной нормализации неподдерживаемых форматов в чёткие кадры, одновременно сохраняя исходные потоки JPEG и PNG без лишнего пересжатия."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая инструкция: создание мультиформатного PDF или сетки",
+          "paragraphs": [
+            "Подготовьте аккуратный и готовый к печати PDF-пакет без водяных знаков меньше чем за минуту:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте инструмент Изображение в PDF на PDF-Converter7 и перетащите нужные файлы JPG, PNG, WebP, GIF, BMP или SVG.",
+            "Шаг 2: С помощью кнопок Вверх и Вниз рядом с каждой миниатюрой задайте правильную последовательность показа страниц.",
+            "Шаг 3: Выберите размер листа (A4, US Letter или по размеру изображения) и подходящие поля (Нет, Малые или Средние).",
+            "Шаг 4: Укажите раскладку изображений на странице: 1 на лист для документов, 2 по вертикали для обеих сторон удостоверения или сетку 4 для превью.",
+            "Шаг 5: Нажмите кнопку конвертации и сохраните готовый документ PDF на своём устройстве."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практические примеры, частые ошибки и защита конфиденциальности",
+          "paragraphs": [
+            "Режим 2 по вертикали ставит две стороны карточки на A4, а сетка 4 собирает двенадцать фото на трёх листах.",
+            "Не ставьте мелкий текст в сетку 4. Поворот чинит Rotate PDF, вес — Compress PDF; всё остаётся в браузере."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Можно ли объединить WebP, PNG, SVG и JPG в одном файле PDF?",
+          "answer": "Да, единая очередь поддерживает все перечисленные растровые и векторные веб-форматы одновременно."
+        },
+        {
+          "question": "Как разместить обе стороны удостоверения на одной странице?",
+          "answer": "Загрузите оба снимка и выберите раскладку 2 изображения по вертикали на страницу."
+        },
+        {
+          "question": "Можно ли потом распознать текст со сфотографированных страниц?",
+          "answer": "Да, прогоните готовый PDF через OCR PDF или обработайте исходное фото в Image to Text."
+        }
+      ],
+      "conclusion": [
+        "Объединение разных графических форматов в чистый PDF с сеткой на 1, 2 или 4 снимка упрощает архивирование, отправку заявок и подготовку визуальных отчётов на любом устройстве. Откройте Изображение в PDF на PDF-Converter7 и соберите документ бесплатно прямо в браузере."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "ar",
+      "slug": "tahwil-sowar-ila-pdf-webp-png-svg-shabaka",
+      "title": "تحويل الصور إلى PDF: اجمع JPG وPNG وWebP وGIF وBMP وSVG",
+      "shortTitle": "دليل الصور إلى PDF",
+      "category": "أدلة التحويل",
+      "tags": [
+        "تحويل الصور إلى PDF",
+        "WebP إلى PDF",
+        "SVG إلى PDF",
+        "شبكة صور"
+      ],
+      "seoTitle": "تحويل الصور إلى PDF: دمج JPG وPNG وWebP وSVG",
+      "seoDescription": "حوّل صور JPG وPNG وWebP وGIF وBMP وSVG إلى ملف PDF منظم بتخطيط 1 أو 2 أو 4 صور في الصفحة مباشرة داخل متصفحك دون رفع ملفاتك إلى أي خادم.",
+      "keywords": [
+        "تحويل الصور إلى PDF",
+        "تحويل WebP إلى PDF",
+        "SVG إلى PDF",
+        "دمج صورتين في صفحة PDF"
+      ],
+      "featuredImageAlt": "أداة تحويل الصور إلى PDF متعددة الصيغ بتخطيطات 1 و2 و4 صور في الصفحة",
+      "visualGuideAlt": "مخطط أداة الصور إلى PDF لتوحيد WebP وPNG وSVG وHEIC وتصميم شبكات 2 و4 صور",
+      "visualGuideCaption": "توحيد صور WebP وSVG وGIF وBMP وPNG وJPG وHEIC محلياً وترتيبها بصفحة واحدة أو شبكات 2 أو 4 صور.",
+      "excerpt": "اجمع صور JPG ولقطات PNG وملفات WebP وGIF وBMP ورسوم SVG في ملف PDF بحجم A4 أو شبكات من صورتين أو أربع صور داخل المتصفح بخصوصية تامة.",
+      "readTime": "4 دقائق",
+      "intro": [
+        "لم تعد الكاميرات والمتصفحات وبرامج التصميم تقتصر على صيغة JPEG التقليدية، بل أصبح من المعتاد وجود صور WebP المنزّلة من المواقع، ولقطات الشاشة PNG عالية الوضوح، ومخططات GIF الثابتة، وملفات BMP، ورسومات SVG المتجهية في مجلد عمل واحد.",
+        "يساعد تحويل هذه الصيغ المتنوعة إلى ملف PDF احترافي واحد على توحيد أبعاد الصفحات ومنع المستلم من التمرير بين عشرات الصور المنفصلة، كما يتيح ترتيب أكثر من صورة في الصفحة الواحدة مثل وجه وظهر بطاقة الهوية أو لوحة عرض من أربع صور."
+      ],
+      "sections": [
+        {
+          "heading": "أبعد من صيغة JPG: معالجة WebP وPNG وGIF وBMP وSVG بدقة",
+          "paragraphs": [
+            "يدعم معيار PDF تضمين بيانات JPEG وPNG مباشرةً، ولذلك لا يمكن لصق صور WebP وGIF وBMP وSVG داخل ملف PDF بصورتها الخام من دون فك ترميزها أولاً."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "دعم الصيغ المتنوعة",
+              "paragraphs": [
+                "تعتمد أداتنا داخل المتصفح على تقنية createImageBitmap وHTML5 Canvas لتحويل الصيغ غير المدعومة مباشرة إلى إطارات دقيقة عالية الوضوح، مع الاحتفاظ بتدفقات صور JPEG وPNG الأصلية قدر الإمكان دون تشويه أو فقدان في الجودة."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوة بخطوة: إنشاء ملف PDF متعدد الصيغ أو شبكي",
+          "paragraphs": [
+            "حوّل ملفاتك المرئية إلى مستند PDF جاهز للطباعة وخالٍ من العلامات المائية خلال أقل من دقيقة:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح أداة الصور إلى PDF في PDF-Converter7 ثم اسحب ملفات JPG أو PNG أو WebP أو GIF أو BMP أو SVG.",
+            "الخطوة 2: استخدم أزرار الأعلى والأسفل بجانب كل صورة مصغرة لضبط الترتيب المطلوب بدقة.",
+            "الخطوة 3: اختر حجم الصفحة (A4 أو US Letter أو ملاءمة الصورة) والهوامش (بلا أو صغيرة أو متوسطة).",
+            "الخطوة 4: حدد عدد الصور في الصفحة: صورة واحدة للمستندات، صورتان عمودياً للهويات، أو شبكة من 4 صور لملخصات الفحص.",
+            "الخطوة 5: اضغط على بدء التحويل واحفظ ملف PDF النهائي مباشرة على جهازك."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "أمثلة عملية وأخطاء شائعة وضمان الخصوصية الكاملة",
+          "paragraphs": [
+            "يجمع تخطيط صورتين عمودياً وجه البطاقة وظهرها على A4، وتختصر شبكة 4 صور اثنتي عشرة صورة في ثلاث صفحات.",
+            "تجنّب الشبكة للخط الصغير؛ صحّح الدوران بـ Rotate PDF والحجم بـ Compress PDF محلياً."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يمكن دمج صور WebP وPNG وSVG وJPG داخل ملف PDF واحد؟",
+          "answer": "نعم، تقبل الأداة جميع هذه الصيغ معاً في قائمة انتظار واحدة وتقوم بتنظيمها تلقائياً."
+        },
+        {
+          "question": "كيف أضع وجه البطاقة وظهرها في صفحة PDF واحدة؟",
+          "answer": "ارفع الصورتين ثم اختر خيار صورتين عمودياً في إعدادات عدد الصور بالصفحة."
+        },
+        {
+          "question": "هل أستطيع استخراج النص من الصور بعد إنشاء ملف PDF؟",
+          "answer": "نعم، يمكنك تمرير الملف إلى OCR PDF أو استخراج النص مباشرة من الصورة الأصلية عبر Image to Text."
+        }
+      ],
+      "conclusion": [
+        "يسهّل دمج الصور مختلفة الصيغ في ملف PDF منظم بتخطيط 1 أو 2 أو 4 صور الأرشفة وإرسال المعاملات وإعداد الكتالوجات البصرية بسهولة. جرّب أداة الصور إلى PDF في PDF-Converter7 الآن مجاناً وبخصوصية كاملة داخل متصفحك."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "zh",
+      "slug": "tupian-zhuan-pdf-webp-png-svg-duotu-pintu",
+      "title": "图片转PDF：轻松将JPG、PNG、WebP、GIF、BMP和SVG合成专业PDF",
+      "shortTitle": "图片转PDF排版指南",
+      "category": "转换指南",
+      "tags": [
+        "图片转PDF",
+        "WebP转PDF",
+        "SVG转PDF",
+        "多图拼页"
+      ],
+      "seoTitle": "图片转PDF：合并JPG、PNG、WebP与SVG",
+      "seoDescription": "直接在浏览器本地将JPG、PNG、WebP、GIF、BMP和SVG图片合并为A4或信纸PDF，支持每页1张、2张证件正反面及4张缩略网格排版，零上传且无水印。",
+      "keywords": [
+        "图片转PDF",
+        "WebP转PDF",
+        "SVG转PDF",
+        "一页多图PDF排版"
+      ],
+      "featuredImageAlt": "支持每页1张、2张和4张网格排版的多格式图片转PDF工具界面",
+      "visualGuideAlt": "图片转PDF多格式处理流程图：支持WebP、PNG、SVG、HEIC标准化及2图/4图拼页",
+      "visualGuideCaption": "在本地浏览器中统一处理WebP、SVG、GIF、BMP、PNG、JPG和HEIC图片，自由排布单页、双图证件或四宫格。",
+      "excerpt": "将JPG照片、PNG截图、WebP网页图、GIF、BMP及SVG矢量图在本地合成为A4、信纸或一页多图PDF文档，保护隐私不上传。",
+      "readTime": "4 分钟",
+      "intro": [
+        "如今手机、网页和设计软件早已不只保存JPEG格式，日常文件夹里经常混有WebP网页图片、PNG无损截图、GIF示意图、BMP位图以及SVG矢量图标。",
+        "将这些混合格式统一整理为规范PDF，不仅能固定页面尺寸、免去对方逐张翻看的麻烦，还能把身份证正反面或四张检验照片整齐排在同一页上。"
+      ],
+      "sections": [
+        {
+          "heading": "超越JPG：妥善处理WebP、PNG、GIF、BMP与SVG",
+          "paragraphs": [
+            "PDF标准原生只嵌入JPEG和PNG图像流，因此WebP、GIF、BMP和SVG无法直接塞进PDF文件，必须先解码转换。",
+            "工具通过Canvas本地标准化图片并保持原有清晰度。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "如何选择图片转PDF、JPG转PDF或PNG转PDF",
+              "paragraphs": [
+                "三款工具均基于pdf-lib在本地运行。纯相机照片选JPG转PDF，需无损PNG选PNG转PDF，混排多格式或做双图/四图拼页就选图片转PDF。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步教程：制作多格式或拼页网格PDF",
+          "paragraphs": [
+            "不到一分钟即可完成排版并导出无水印PDF："
+          ],
+          "bullets": [
+            "步骤1：打开PDF-Converter7的图片转PDF工具，拖入JPG、PNG、WebP、GIF、BMP或SVG文件。",
+            "步骤2：使用缩略图旁的上移、下移按钮排列页面顺序。",
+            "步骤3：选择页面尺寸（A4、US Letter或自适应）及页边距（无、小、中）。",
+            "步骤4：设置每页图片布局：单图标准页、纵向2图证件页或4图缩略网格页。",
+            "步骤5：点击开始转换并在本地下载保存PDF。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "实用场景、常见误区与隐私保护",
+          "paragraphs": [
+            "纵向2图适合证件正反面，4图网格可将12张照片排在3页。小字笔记勿用4图；横置用Rotate PDF，压缩用Compress PDF，全程本地处理。"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "能否把WebP、PNG、SVG和JPG混在同一个PDF里？",
+          "answer": "可以，上传队列支持多种主流图片格式一起添加并统一导出。"
+        },
+        {
+          "question": "怎样把身份证正反面拼到同一页PDF？",
+          "answer": "同时上传正反两张照片，在布局选项里选择每页纵向2图即可。"
+        },
+        {
+          "question": "转成PDF后还能提取照片里的文字吗？",
+          "answer": "可以，继续使用OCR PDF识别生成可搜索文件，或直接用Image to Text提取原图文字。"
+        }
+      ],
+      "conclusion": [
+        "把多种格式的图片整合为支持单页、双图和四宫格的清晰PDF，能让报销归档、证件提交与视觉展示更高效。立即使用PDF-Converter7的图片转PDF，免费安全完成排版。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "ja",
+      "slug": "gazou-pdf-henkan-webp-png-svg-matome",
+      "title": "画像をPDFに変換：JPG・PNG・WebP・GIF・BMP・SVGを一括作成",
+      "shortTitle": "画像PDF変換ガイド",
+      "category": "変換ガイド",
+      "tags": [
+        "画像PDF変換",
+        "WebPをPDF",
+        "SVGをPDF",
+        "複数枚配置"
+      ],
+      "seoTitle": "画像をPDFに変換：JPG・PNG・WebP・SVG対応",
+      "seoDescription": "JPG・PNG・WebP・GIF・BMP・SVGの画像をブラウザ内で安全にA4やレターサイズのPDFへ変換できます。1枚・2枚縦並び・4枚グリッド配置に対応し透かしもゼロです。",
+      "keywords": [
+        "画像 PDF 変換",
+        "WebP PDF 変換",
+        "SVG PDF",
+        "1ページ 複数画像 PDF"
+      ],
+      "featuredImageAlt": "1枚・2枚・4枚配置に対応する多形式画像PDF変換スタジオ画面",
+      "visualGuideAlt": "WebP・PNG・SVG・HEIC正規化と2枚/4枚グリッド作成を示す画像PDF変換図解",
+      "visualGuideCaption": "WebP・SVG・GIF・BMP・PNG・JPG・HEICをローカルで統一し、単一ページや2枚・4枚シートを作成します。",
+      "excerpt": "JPG写真・PNGスクショ・WebP・GIF・BMP・SVG画像をブラウザ内でまとめ、A4や1ページ複数枚配置のPDFを透かしなしで作成します。",
+      "readTime": "4分",
+      "intro": [
+        "カメラやブラウザ、デザインツールが保存する画像はJPEGだけではありません。WebP画像やPNGスクリーンショット、GIF図解、BMP、SVGベクターが混ざることも一般的です。",
+        "異なる形式を1つのPDFへ統一すると用紙サイズが揃い、相手が画像を1枚ずつめくる手間が省けます。さらに身分証の裏表を1枚に並べるといった実務的な配置も簡単です。"
+      ],
+      "sections": [
+        {
+          "heading": "JPG以外のWebP・PNG・GIF・BMP・SVGへの対応",
+          "paragraphs": [
+            "PDF仕様はJPEGとPNGを直接埋め込めるため、WebP・GIF・BMP・SVGはそのまま格納せず一度デコードする必要があります。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "多様な画像形式",
+              "paragraphs": [
+                "本ツールはHTML5のcreateImageBitmapとCanvasで非対応形式を鮮明に正規化しつつ、JPEG・PNG本来の画質も維持します。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "手順：多形式・グリッドPDFを作成する流れ",
+          "paragraphs": [
+            "透かしなしの整ったPDFを1分未満で作成できます。"
+          ],
+          "bullets": [
+            "手順1：PDF-Converter7の画像PDF変換を開き、JPG・PNG・WebP・GIF・BMP・SVGを追加します。",
+            "手順2：上下ボタンでサムネイルの並び順を正確に調整します。",
+            "手順3：用紙サイズ（A4・US Letter・画像に合わせる）と余白を選びます。",
+            "手順4：1ページあたりの配置（1枚・2枚縦並び・4枚グリッド）を選択します。",
+            "手順5：変換を実行して端末へ直接ダウンロード保存します。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "活用例・注意点・プライバシー保護",
+          "paragraphs": [
+            "2枚縦並びは身分証の裏表に、4枚配置は12枚を3ページに最適。細かい文字は避け、向きはRotate PDF、容量はCompress PDFで調整できます。すべてローカル処理です。"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "WebP・PNG・SVG・JPGを同じPDFに混ぜられますか？",
+          "answer": "はい。すべての主要形式を同じキューに入れて一括でまとめられます。"
+        },
+        {
+          "question": "カードの表裏を1ページに並べるには？",
+          "answer": "両方の画像を追加し、配置設定から「2枚縦並び」を選択してください。"
+        },
+        {
+          "question": "後から写真内の文字をテキスト化できますか？",
+          "answer": "はい。作成したPDFはOCR PDFへ、元画像はImage to Textへ通せば文字認識できます。"
+        }
+      ],
+      "conclusion": [
+        "多様な画像形式を1枚・2枚・4枚配置の美しいPDFにまとめれば、書類提出や資料共有がスムーズになります。PDF-Converter7の画像PDF変換を今すぐ無料で試してください。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "ko",
+      "slug": "imiji-pdf-byeonhwan-webp-png-svg-geulideu",
+      "title": "이미지 PDF 변환: JPG·PNG·WebP·GIF·BMP·SVG 한 번에 묶기",
+      "shortTitle": "이미지 PDF 변환 가이드",
+      "category": "변환 가이드",
+      "tags": [
+        "이미지 PDF 변환",
+        "WebP PDF",
+        "SVG PDF",
+        "다중 배치"
+      ],
+      "seoTitle": "이미지 PDF 변환: JPG·PNG·WebP·SVG 통합 가이드",
+      "seoDescription": "JPG, PNG, WebP, GIF, BMP, SVG 이미지를 브라우저에서 직접 1장·2장·4장 그리드 레이아웃의 깔끔한 A4 및 레터 PDF로 변환하세요. 업로드나 워터마크가 없습니다.",
+      "keywords": [
+        "이미지 PDF 변환",
+        "WebP PDF 변환",
+        "SVG PDF",
+        "한 페이지 여러 사진 PDF"
+      ],
+      "featuredImageAlt": "1장·2장·4장 그리드 레이아웃을 지원하는 다중 포맷 이미지 PDF 변환 화면",
+      "visualGuideAlt": "WebP, PNG, SVG, HEIC 정규화 및 2장/4장 그리드 레이아웃을 보여주는 이미지 PDF 변환 도표",
+      "visualGuideCaption": "WebP, SVG, GIF, BMP, PNG, JPG, HEIC 파일을 브라우저에서 정규화해 1장, 2장, 4장 시트로 깔끔하게 구성합니다.",
+      "excerpt": "JPG 사진, PNG 스크린샷, WebP, GIF, BMP, SVG 벡터 파일을 브라우저 메모리에서 A4·레터 또는 다중 그리드 PDF로 안전하게 합치세요.",
+      "readTime": "4분",
+      "intro": [
+        "요즘 카메라와 웹 브라우저, 디자인 도구가 저장하는 파일은 전통적인 JPEG에만 그치지 않습니다. 실무 폴더 안에는 웹사이트에서 내려받은 WebP 이미지, 무손실 PNG 스크린샷, 정적 GIF 도표, BMP 파일, 선명한 SVG 벡터 그래픽이 뒤섞여 있는 경우가 아주 흔합니다.",
+        "이처럼 서로 다른 이미지 형식을 하나의 깔끔한 PDF 문서로 통합하면 페이지 크기가 일정하게 통일되고, 받는 사람이 갤러리의 낱장 사진을 일일이 넘겨 볼 필요가 없어지며, 신분증 앞면과 뒷면을 한 장에 나란히 배치하는 등 실용적인 구성까지 손쉽게 완성할 수 있습니다."
+      ],
+      "sections": [
+        {
+          "heading": "JPG를 넘어서: WebP, PNG, GIF, BMP, SVG를 선명하게 처리하기",
+          "paragraphs": [
+            "PDF 표준 규격은 내부에 JPEG와 PNG 이미지 스트림만 기본적으로 포함할 수 있기 때문에, WebP나 GIF, BMP, SVG 같은 파일은 먼저 디코딩하고 정규화한 뒤 문서에 삽입해야 합니다.",
+            "우리 브라우저 변환기는 HTML5의 createImageBitmap과 Canvas 기능을 활용해 지원되지 않는 형식을 깨끗한 오프스크린 프레임으로 변환하면서도 원본 JPEG 및 PNG 스트림은 최대한 손실 없이 그대로 보존합니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "이미지·JPG·PNG PDF 변환 도구 선택 기준",
+              "paragraphs": [
+                "세 도구 모두 pdf-lib를 이용해 브라우저 안에서 로컬로 실행됩니다. 순수 카메라 사진 묶음은 JPG to PDF를, 투명도와 무손실 PNG 보존이 중요할 때는 PNG to PDF를, 여러 형식을 섞거나 2장·4장 그리드를 만들 때는 Image to PDF를 선택하면 가장 정확합니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 가이드: 다중 포맷 및 그리드 PDF 만들기",
+          "paragraphs": [
+            "워터마크 없는 깔끔한 제출용 PDF 묶음을 1분도 걸리지 않아 완성할 수 있습니다."
+          ],
+          "bullets": [
+            "1단계: PDF-Converter7에서 Image to PDF 도구를 열고 JPG, PNG, WebP, GIF, BMP 또는 SVG 파일을 끌어다 놓습니다.",
+            "2단계: 각 썸네일 옆의 위·아래 이동 버튼을 눌러 최종 PDF에 들어갈 정확한 페이지 순서를 맞춥니다.",
+            "3단계: 페이지 크기(A4, US Letter 또는 이미지 맞춤)와 여백 간격(없음, 작게, 보통)을 선택합니다.",
+            "4단계: 페이지당 이미지 수를 고릅니다. 일반 문서는 1장, 신분증 앞뒤 배치는 세로 2장, 확인용 사진 묶음은 4장 그리드가 알맞습니다.",
+            "5단계: 변환 버튼을 눌러 생성된 PDF 파일을 내 기기에 바로 저장합니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "실전 활용 예시, 자주 하는 실수와 개인정보 보호 원칙",
+          "paragraphs": [
+            "세로 2장은 신분증 앞뒤를 한 A4에 묶고 4장 그리드는 12장을 3페이지로 줄입니다.",
+            "작은 손글씨는 피하고 회전은 Rotate PDF, 용량은 Compress PDF로 조정하세요. 모든 파일은 브라우저에만 남습니다."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "WebP, PNG, SVG, JPG 파일을 하나의 PDF에 함께 섞을 수 있나요?",
+          "answer": "네, Image to PDF는 주요 웹 및 데스크톱 이미지 형식을 단일 대기열에서 동시에 받아 깔끔하게 묶어 줍니다."
+        },
+        {
+          "question": "신분증 앞면과 뒷면을 한 페이지에 넣으려면 어떻게 해야 하나요?",
+          "answer": "앞뒤 사진 두 장을 함께 올린 뒤 페이지당 이미지 배치에서 세로 2장 옵션을 선택하면 됩니다."
+        },
+        {
+          "question": "PDF로 만든 뒤 사진 속 글자를 추출해 검색할 수 있나요?",
+          "answer": "네, 완성된 PDF를 OCR PDF에 넣거나 원본 사진을 Image to Text 도구에 올려 선택 가능한 텍스트로 바꿀 수 있습니다."
+        }
+      ],
+      "conclusion": [
+        "서로 다른 형식의 이미지를 1장·2장·4장 그리드의 정돈된 PDF로 묶으면 서류 보관과 제출, 시각적 검수가 훨씬 간편해집니다. 지금 PDF-Converter7의 Image to PDF를 열어 브라우저 안에서 무료로 안전하게 변환해 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "hi",
+      "slug": "image-to-pdf-webp-png-svg-grid-kaise-banaye",
+      "title": "Image to PDF: JPG, PNG, WebP, GIF, BMP और SVG से PDF बनाएं",
+      "shortTitle": "Image to PDF गाइड",
+      "category": "कन्वर्ज़न गाइड",
+      "tags": [
+        "Image to PDF",
+        "WebP से PDF",
+        "SVG से PDF",
+        "कॉन्टैक्ट शीट"
+      ],
+      "seoTitle": "Image to PDF: JPG, PNG, WebP व SVG जोड़ें",
+      "seoDescription": "JPG, PNG, WebP, GIF, BMP और SVG इमेज को सीधे ब्राउज़र में 1, 2 या 4 फोटो प्रति पेज लेआउट के साथ साफ A4 या लेटर PDF में बदलें—बिना अपलोड और बिना वॉटरमार्क।",
+      "keywords": [
+        "Image to PDF",
+        "WebP to PDF",
+        "SVG to PDF",
+        "एक पेज पर 2 या 4 फोटो PDF"
+      ],
+      "featuredImageAlt": "1, 2 और 4 फोटो ग्रिड लेआउट वाला मल्टी-फॉर्मेट Image to PDF स्टूडियो",
+      "visualGuideAlt": "WebP, PNG, SVG और HEIC नॉर्मलाइज़ेशन तथा 2-अप और 4-अप ग्रिड दिखाता डायग्राम",
+      "visualGuideCaption": "WebP, SVG, GIF, BMP, PNG, JPG और HEIC फाइलों को लोकल ब्राउज़र में 1, 2 या 4 फोटो शीट में सजाएं।",
+      "excerpt": "JPG फोटो, PNG स्क्रीनशॉट, WebP, GIF, BMP और SVG ग्राफिक्स को सीधे अपने ब्राउज़र में बिना सर्वर अपलोड किए A4 या ग्रिड PDF में बदलें।",
+      "readTime": "4 मिनट",
+      "intro": [
+        "आजकल मोबाइल कैमरे, वेब ब्राउज़र और डिज़ाइन ऐप केवल JPEG फाइलें नहीं सहेजते। एक ही प्रोजेक्ट फ़ोल्डर में वेब से डाउनलोड की गई WebP इमेज, साफ PNG स्क्रीनशॉट, GIF डायग्राम, BMP एक्सपोर्ट और SVG वेक्टर ग्राफिक्स साथ मिलना बिल्कुल आम बात है।",
+        "इन सभी अलग-अलग फॉर्मेट की तस्वीरों को एक प्रोफेशनल PDF में जोड़ने से पेज साइज समान रहता है, भेजने वाले को बार-बार अलग फाइलें नहीं खोलनी पड़तीं, और पहचान पत्र का अगला-पिछला हिस्सा एक ही पेज पर रखने जैसे ग्रिड लेआउट तैयार हो जाते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "JPG से आगे: WebP, PNG, GIF, BMP और SVG की साफ प्रोसेसिंग",
+          "paragraphs": [
+            "PDF मानक मूल रूप से JPEG और PNG स्ट्रीम को सीधे शामिल करता है, इसलिए WebP, GIF, BMP और SVG इमेज को बिना पहले डिकोड किए PDF में नहीं रखा जा सकता।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "विविध इमेज फॉर्मेट",
+              "paragraphs": [
+                "हमारा ब्राउज़र कन्वर्टर HTML5 createImageBitmap और Canvas के ज़रिये इन फॉर्मेट को स्पष्ट फ्रेम में बदलता है जबकि मूल PNG और JPEG गुणवत्ता को सुरक्षित रखता है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: मल्टी-फॉर्मेट या ग्रिड PDF कैसे बनाएं",
+          "paragraphs": [
+            "एक मिनट से कम समय में बिना वॉटरमार्क वाली साफ PDF तैयार करें:"
+          ],
+          "bullets": [
+            "स्टेप 1: PDF-Converter7 पर Image to PDF खोलें और अपनी JPG, PNG, WebP, GIF, BMP या SVG फाइलें जोड़ें।",
+            "स्टेप 2: हर थंबनेल के पास दिए ऊपर और नीचे बटन से सही क्रम तय करें।",
+            "स्टेप 3: पेज साइज (A4, US Letter या Fit) और मार्जिन (कोई नहीं, छोटा या मध्यम) चुनें।",
+            "स्टेप 4: प्रति पेज लेआउट चुनें—डॉक्यूमेंट के लिए 1 प्रति पेज, आईडी कार्ड के लिए 2 वर्टिकल या प्रूफ शीट के लिए 4 ग्रिड।",
+            "स्टेप 5: कन्वर्ट बटन दबाएं और तैयार PDF सीधे अपने डिवाइस में सेव करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "उपयोगी उदाहरण, आम गलतियां और प्राइवेसी सुरक्षा",
+          "paragraphs": [
+            "2 वर्टिकल आईडी कार्ड के दोनों भाग एक A4 पर और 4 ग्रिड 12 फोटो को 3 पेज पर रखता है। छोटे अक्षरों से बचें; घुमाव Rotate PDF और साइज Compress PDF से ठीक करें। सब लोकल रहता है।"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या मैं WebP, PNG, SVG और JPG फाइलें एक ही PDF में मिला सकता हूँ?",
+          "answer": "हाँ, Image to PDF इन सभी प्रमुख फॉर्मेट को एक ही कतार में स्वीकार करके एकसाथ जोड़ देता है।"
+        },
+        {
+          "question": "आईडी कार्ड के आगे और पीछे की फोटो एक पेज पर कैसे रखें?",
+          "answer": "दोनों तस्वीरें अपलोड करें और लेआउट विकल्प में 2 वर्टिकल प्रति पेज चुनें।"
+        },
+        {
+          "question": "क्या बाद में फोटो वाले PDF से टेक्स्ट निकाला जा सकता है?",
+          "answer": "हाँ, बनी हुई PDF को OCR PDF में चलाएं या मूल तस्वीर पर Image to Text टूल उपयोग करें।"
+        }
+      ],
+      "conclusion": [
+        "अलग-अलग इमेज फॉर्मेट को 1, 2 या 4 फोटो लेआउट वाली व्यवस्थित PDF में बदलने से दस्तावेज़ भेजना और प्रिंट करना बेहद आसान हो जाता है। अभी PDF-Converter7 पर Image to PDF खोलें और मुफ्त में अपनी PDF बनाएं।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "tr",
+      "slug": "gorselden-pdf-webp-png-svg-izgara-olusturma",
+      "title": "Görselden PDF'ye: JPG, PNG, WebP, GIF, BMP ve SVG Dönüştürme",
+      "shortTitle": "Görselden PDF Rehberi",
+      "category": "Dönüştürme Rehberleri",
+      "tags": [
+        "Görselden PDF",
+        "WebP'den PDF",
+        "SVG'den PDF",
+        "Kontakt Sayfası"
+      ],
+      "seoTitle": "Görselden PDF'ye: JPG, PNG, WebP ve SVG Birleştir",
+      "seoDescription": "JPG, PNG, WebP, GIF, BMP ve SVG görsellerini tarayıcınızda sunucuya yüklemeden 1, 2 veya 4 fotoğraflı A4 ya da Letter PDF dosyalarına dönüştürün.",
+      "keywords": [
+        "görselden PDF",
+        "WebP PDF dönüştürme",
+        "SVG PDF yapma",
+        "sayfada 2 veya 4 fotoğraf PDF"
+      ],
+      "featuredImageAlt": "1, 2 ve 4 fotoğraflı ızgara düzenine sahip çok formatlı Görselden PDF stüdyosu",
+      "visualGuideAlt": "WebP, PNG, SVG, HEIC normalleştirme ve 2'li ile 4'lü ızgara şeması",
+      "visualGuideCaption": "Karışık WebP, SVG, GIF, BMP, PNG, JPG ve HEIC dosyalarını yerel olarak 1, 2 veya 4 görselli sayfalara yerleştirin.",
+      "excerpt": "JPG fotoğrafları, PNG ekran görüntülerini, WebP, GIF, BMP ve SVG grafiklerini doğrudan tarayıcınızda A4, Letter veya ızgara PDF'ye dönüştürün.",
+      "readTime": "4 dk",
+      "intro": [
+        "Günümüz kameraları, web tarayıcıları ve tasarım yazılımları yalnızca JPEG üretmekle kalmıyor; aynı proje klasöründe sıkça webden indirilen WebP dosyaları, kayıpsız PNG ekran görüntüleri, sabit GIF şemaları, BMP çıktıları ve keskin SVG vektör grafikleri bir arada bulunuyor.",
+        "Birbirinden farklı tüm bu formatları tek ve profesyonel bir PDF belgesinde toplamak sayfa boyutlarını standartlaştırır, karşı tarafın onlarca tekil görseli ayrı ayrı açma zahmetini ortadan kaldırır ve kimlik kartının ön-arka yüzünü tek sayfaya yerleştirmek gibi düzenli çoklu görünümler oluşturmanızı sağlar."
+      ],
+      "sections": [
+        {
+          "heading": "JPG'nin Ötesi: WebP, PNG, GIF, BMP ve SVG Dosyalarını Temiz İşleme",
+          "paragraphs": [
+            "PDF standardı doğrudan yalnızca JPEG ve PNG görüntü akışlarını desteklediğinden WebP, GIF, BMP ve SVG dosyaları önce çözülmeden ham hâlde PDF kapsayıcısına eklenemez.",
+            "Tarayıcı tabanlı dönüştürücümüz HTML5 createImageBitmap ve Canvas teknolojisini kullanarak bu formatları net ara karelere normalleştirir ve yerel PNG ile JPEG akışlarının keskinliğini olabildiğince korur."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Görselden, JPG'den ve PNG'den PDF Arasındaki Seçim",
+              "paragraphs": [
+                "Üç araç da pdf-lib ile tamamen tarayıcınızda yerel çalışır. Yalnızca kamera fotoğrafları için JPG'den PDF'ye, kayıpsız şeffaflık için PNG'den PDF'ye, karışık formatlar ve 2'li veya 4'lü ızgara düzenleri için ise Görselden PDF'ye aracını tercih edin."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: Çok Formatlı veya Izgaralı PDF Oluşturma",
+          "paragraphs": [
+            "Filigransız ve düzenli görsel PDF paketinizi bir dakikadan kısa sürede hazırlayın:"
+          ],
+          "bullets": [
+            "Adım 1: PDF-Converter7 üzerinde Görselden PDF'ye aracını açın ve JPG, PNG, WebP, GIF, BMP veya SVG dosyalarınızı sürükleyin.",
+            "Adım 2: Her küçük önizlemenin yanındaki Yukarı ve Aşağı düğmelerini kullanarak istediğiniz sayfa sırasını belirleyin.",
+            "Adım 3: Sayfa boyutunu (A4, US Letter veya Sığdır) ve kenar boşluğunu (Yok, Küçük veya Orta) seçin.",
+            "Adım 4: Sayfa başına görsel düzenini ayarlayın: belgeler için 1 görsel, kimlik kartları için 2 dikey veya inceleme paftası için 4'lü ızgara.",
+            "Adım 5: Dönüştür düğmesine tıklayın ve hazır PDF dosyanızı doğrudan cihazınıza indirin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Pratik Örnekler, Sık Hatalar ve Yerel Gizlilik Güvencesi",
+          "paragraphs": [
+            "2 dikey kimliğin iki yüzünü A4'e dizer, 4'lü ızgara 12 fotoğrafı 3 sayfaya sığdırır.",
+            "Küçük yazıyı 4'lüye koymayın. Yön için Rotate PDF, boyut için Compress PDF kullanın; her şey tarayıcıda kalır."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "WebP, PNG, SVG ve JPG dosyalarını aynı PDF içinde birleştirebilir miyim?",
+          "answer": "Evet, araç tüm bu yaygın web ve masaüstü görsel formatlarını aynı kuyrukta kabul eder."
+        },
+        {
+          "question": "Kimliğin ön ve arka yüzünü tek PDF sayfasına nasıl koyarım?",
+          "answer": "İki fotoğrafı birlikte yükleyin ve sayfa düzeni ayarından 2 dikey seçeneğini belirleyin."
+        },
+        {
+          "question": "Oluşturduğum PDF'teki fotoğraflardan metin çıkarabilir miyim?",
+          "answer": "Evet, çıktıyı OCR PDF ile aranabilir yapabilir veya ham fotoğrafı Image to Text aracında işleyebilirsiniz."
+        }
+      ],
+      "conclusion": [
+        "Farklı görsel formatlarını 1, 2 veya 4 fotoğraflı düzenli bir PDF belgesine dönüştürmek arşivleme, başvuru ve sunum işlerini büyük ölçüde hızlandırır. PDF-Converter7 üzerindeki Görselden PDF'ye aracını açıp ücretsiz ve güvenli biçimde başlayın."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "pl",
+      "slug": "obraz-do-pdf-polacz-webp-png-svg-siatka",
+      "title": "Obraz do PDF: połącz JPG, PNG, WebP, GIF, BMP i SVG",
+      "shortTitle": "Poradnik Obraz do PDF",
+      "category": "Poradniki konwersji",
+      "tags": [
+        "Obraz do PDF",
+        "WebP do PDF",
+        "SVG do PDF",
+        "Arkusz kontaktowy"
+      ],
+      "seoTitle": "Obraz do PDF: Połącz JPG, PNG, WebP i SVG",
+      "seoDescription": "Konwertuj obrazy JPG, PNG, WebP, GIF, BMP i SVG bezpośrednio w przeglądarce do plików PDF A4 lub Letter w układzie 1, 2 lub 4 zdjęć na stronę bez wysyłania.",
+      "keywords": [
+        "obraz do PDF",
+        "konwersja WebP do PDF",
+        "SVG do PDF online",
+        "2 lub 4 zdjęcia na stronę PDF"
+      ],
+      "featuredImageAlt": "Studio Obraz do PDF z układami siatki 1, 2 i 4 obrazów na stronę",
+      "visualGuideAlt": "Schemat studia Obraz do PDF z normalizacją WebP, PNG, SVG, HEIC i siatkami 2-up oraz 4-up",
+      "visualGuideCaption": "Lokalna normalizacja plików WebP, SVG, GIF, BMP, PNG, JPG i HEIC w układzie 1, 2 lub 4 zdjęć na arkusz.",
+      "excerpt": "Łącz zdjęcia JPG, zrzuty ekranu PNG, grafiki WebP, GIF, BMP i wektory SVG w gotowe do druku dokumenty PDF bez przesyłania plików na serwer.",
+      "readTime": "4 min",
+      "intro": [
+        "Współczesne aparaty, przeglądarki internetowe i narzędzia projektowe od dawna wykraczają poza klasyczny format JPEG. W jednym folderze bez problemu spotykają się pobrane z sieci grafiki WebP, ostre zrzuty ekranu PNG, statyczne schematy GIF, obrazy BMP oraz wektorowe pliki SVG.",
+        "Zebranie tak zróżnicowanych plików w jednym profesjonalnym dokumencie PDF ujednolica wymiary stron, oszczędza odbiorcy przewijania dziesiątek luźnych zdjęć i pozwala estetycznie układać kilka grafik na jednej kartce, na przykład obie strony dowodu osobistego."
+      ],
+      "sections": [
+        {
+          "heading": "Więcej niż JPG: czysta obsługa WebP, PNG, GIF, BMP i SVG",
+          "paragraphs": [
+            "Standard PDF potrafi osadzać natywnie strumienie JPEG oraz PNG, dlatego obrazy WebP, GIF, BMP i SVG muszą zostać wcześniej zdekodowane i przygotowane do wstawienia.",
+            "Nasz lokalny konwerter korzysta z funkcji przeglądarkowych createImageBitmap oraz HTML5 Canvas, aby precyzyjnie znormalizować niestandardowe formaty przy jednoczesnym zachowaniu oryginalnej ostrości plików JPEG i PNG."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kiedy wybrać Obraz, JPG lub PNG do PDF",
+              "paragraphs": [
+                "Wszystkie trzy narzędzia działają lokalnie przez bibliotekę pdf-lib. Wybierz JPG do PDF dla czystych serii zdjęć, PNG do PDF gdy liczy się bezstratna jakość i przezroczystość, a Obraz do PDF zawsze wtedy, gdy mieszasz różne formaty albo budujesz układy siatki."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: tworzenie PDF wieloformatowego lub z siatką",
+          "paragraphs": [
+            "Stwórz przejrzysty plik PDF bez znaków wodnych w mniej niż minutę:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz Obraz do PDF w PDF-Converter7 i upuść pliki JPG, PNG, WebP, GIF, BMP albo SVG.",
+            "Krok 2: Przyciskami W górę i W dół obok miniaturek ustaw dokładną kolejność stron.",
+            "Krok 3: Wybierz rozmiar arkusza (A4, US Letter lub Dopasuj) oraz margines (Brak, Mały lub Średni).",
+            "Krok 4: Określ liczbę obrazów na stronie: 1 dla dokumentów, 2 w pionie dla skanów kart albo siatkę 4 do przeglądów.",
+            "Krok 5: Uruchom konwersję i zapisz gotowy plik PDF bezpośrednio na swoim urządzeniu."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktyczne przykłady, częste błędy i ochrona prywatności",
+          "paragraphs": [
+            "Układ 2 w pionie łączy obie strony dokumentu na A4, a siatka 4 mieści dwanaście zdjęć na trzech stronach.",
+            "Unikaj siatki 4 przy drobnym piśmie. Obrót poprawia Rotate PDF, rozmiar Compress PDF — lokalnie."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy mogę połączyć WebP, PNG, SVG i JPG w jednym pliku PDF?",
+          "answer": "Tak, jedna kolejka obsługuje równocześnie wszystkie wymienione formaty graficzne."
+        },
+        {
+          "question": "Jak umieścić przód i tył dokumentu na jednej stronie PDF?",
+          "answer": "Wgraj oba obrazy i wybierz układ 2 obrazy w pionie na stronę."
+        },
+        {
+          "question": "Czy mogę później odczytać tekst z fotografii w PDF?",
+          "answer": "Tak, przepuść dokument przez OCR PDF albo użyj Image to Text bezpośrednio na oryginalnym zdjęciu."
+        }
+      ],
+      "conclusion": [
+        "Łączenie różnych formatów obrazów w uporządkowany PDF z układem 1, 2 lub 4 zdjęć ułatwia archiwizację, wysyłkę wniosków i przygotowywanie zestawień wizualnych. Otwórz Obraz do PDF w PDF-Converter7 i utwórz plik za darmo w przeglądarce."
+      ]
+    },
+    "id": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "id",
+      "slug": "gambar-ke-pdf-gabung-webp-png-svg-grid",
+      "title": "Gambar ke PDF: Gabungkan JPG, PNG, WebP, GIF, BMP & SVG",
+      "shortTitle": "Panduan Gambar ke PDF",
+      "category": "Panduan Konversi",
+      "tags": [
+        "Gambar ke PDF",
+        "WebP ke PDF",
+        "SVG ke PDF",
+        "Lembar Kontak"
+      ],
+      "seoTitle": "Gambar ke PDF: Gabung JPG, PNG, WebP & SVG",
+      "seoDescription": "Ubah gambar JPG, PNG, WebP, GIF, BMP, dan SVG langsung di browser menjadi PDF A4 atau Letter rapi dengan tata letak 1, 2, atau 4 foto per halaman tanpa unggahan.",
+      "keywords": [
+        "gambar ke PDF",
+        "ubah WebP ke PDF",
+        "SVG ke PDF online",
+        "2 atau 4 gambar per halaman PDF"
+      ],
+      "featuredImageAlt": "Studio Gambar ke PDF multiformat dengan tata letak grid 1, 2, dan 4 gambar per halaman",
+      "visualGuideAlt": "Diagram studio Gambar ke PDF dengan normalisasi WebP, PNG, SVG, HEIC dan grid 2-up serta 4-up",
+      "visualGuideCaption": "Normalisasi file WebP, SVG, GIF, BMP, PNG, JPG, dan HEIC secara lokal lalu susun dalam lembar 1, 2, atau 4 foto.",
+      "excerpt": "Satukan foto JPG, tangkapan layar PNG, WebP, GIF, BMP, dan grafik SVG menjadi PDF A4 atau grid 2 dan 4 gambar langsung di browser.",
+      "readTime": "4 mnt",
+      "intro": [
+        "Kamera modern, browser web, dan aplikasi desain tidak lagi hanya menyimpan file JPEG. Dalam satu folder proyek, kita sangat sering menjumpai gambar WebP hasil unduhan, tangkapan layar PNG, diagram GIF, berkas BMP, dan grafik vektor SVG sekaligus.",
+        "Menggabungkan semua format yang berbeda itu ke satu dokumen PDF menyatukan ukuran halaman, memudahkan penerima tanpa membuka banyak file terpisah, serta memungkinkan penataan beberapa foto di satu lembar seperti bagian depan dan belakang kartu identitas."
+      ],
+      "sections": [
+        {
+          "heading": "Lebih dari Sekadar JPG: Penanganan WebP, PNG, GIF, BMP, dan SVG",
+          "paragraphs": [
+            "Standar PDF hanya menyematkan aliran JPEG dan PNG secara bawaan, sehingga WebP, GIF, BMP, dan SVG harus didekode terlebih dahulu agar dapat masuk ke halaman PDF dengan rapi.",
+            "Konverter lokal kami memakai createImageBitmap dan HTML5 Canvas di browser untuk menormalkan format tersebut menjadi gambar tajam sambil tetap mempertahankan aliran asli JPEG dan PNG."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Memilih Antara Gambar, JPG, dan PNG ke PDF",
+              "paragraphs": [
+                "Ketiga alat berjalan lokal lewat pdf-lib. Pilih JPG ke PDF untuk koleksi foto kamera, PNG ke PDF untuk grafik tanpa kehilangan kualitas, dan Gambar ke PDF bila Anda mencampur berbagai format atau membuat tata letak grid."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Membuat PDF Multiformat atau Grid",
+          "paragraphs": [
+            "Hasilkan dokumen PDF rapi tanpa watermark dalam waktu kurang dari satu menit:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka Gambar ke PDF di PDF-Converter7 lalu seret file JPG, PNG, WebP, GIF, BMP, atau SVG Anda.",
+            "Langkah 2: Atur urutan halaman secara presisi memakai tombol Atas dan Bawah di samping pratinjau.",
+            "Langkah 3: Tentukan ukuran halaman (A4, US Letter, atau Sesuaikan) dan margin (Tanpa, Kecil, atau Sedang).",
+            "Langkah 4: Pilih tata letak per halaman: 1 untuk dokumen biasa, 2 vertikal untuk kartu identitas, atau grid 4 untuk lembar bukti.",
+            "Langkah 5: Klik konversi dan simpan PDF langsung ke perangkat Anda."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktis, Kesalahan Umum, dan Privasi Lokal",
+          "paragraphs": [
+            "Mode 2 vertikal menata kartu bolak-balik di satu A4, sedangkan grid 4 meringkas 12 foto menjadi 3 halaman.",
+            "Hindari tulisan kecil di grid 4. Perbaiki arah lewat Rotate PDF dan ukuran via Compress PDF — semua lokal."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bisakah saya mencampur WebP, PNG, SVG, dan JPG dalam satu PDF?",
+          "answer": "Ya, antrean tunggal kami menerima seluruh format gambar populer tersebut sekaligus."
+        },
+        {
+          "question": "Bagaimana cara menempatkan bagian depan dan belakang kartu di satu halaman?",
+          "answer": "Unggah kedua foto lalu pilih opsi tata letak 2 vertikal pada pengaturan gambar per halaman."
+        },
+        {
+          "question": "Apakah teks di dalam foto bisa diekstrak setelah menjadi PDF?",
+          "answer": "Ya, proses PDF hasil Anda dengan OCR PDF atau gunakan Image to Text langsung pada foto aslinya."
+        }
+      ],
+      "conclusion": [
+        "Menyatukan beragam format gambar menjadi PDF rapi dengan tata letak 1, 2, atau 4 foto mempermudah pengarsipan, pengiriman berkas, dan dokumentasi visual. Buka Gambar ke PDF di PDF-Converter7 sekarang dan buat PDF gratis di browser Anda."
+      ]
+    },
+    "th": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "th",
+      "slug": "rup-phap-pen-pdf-ruam-webp-png-svg-tarang",
+      "title": "รูปภาพเป็น PDF: แปลง JPG, PNG, WebP, GIF, BMP และ SVG รวมในไฟล์เดียว",
+      "shortTitle": "คู่มือรูปภาพเป็น PDF",
+      "category": "คู่มือการแปลงไฟล์",
+      "tags": [
+        "รูปภาพเป็น PDF",
+        "WebP เป็น PDF",
+        "SVG เป็น PDF",
+        "จัดตารางภาพ"
+      ],
+      "seoTitle": "รูปภาพเป็น PDF: รวม JPG, PNG, WebP และ SVG ฟรี",
+      "seoDescription": "แปลงไฟล์รูปภาพ JPG, PNG, WebP, GIF, BMP และ SVG เป็น PDF ขนาด A4 หรือ Letter แบบจัดเรียง 1, 2 หรือ 4 ภาพต่อหน้าในเบราว์เซอร์โดยไม่อัปโหลดไฟล์",
+      "keywords": [
+        "รูปภาพเป็น PDF",
+        "แปลง WebP เป็น PDF",
+        "SVG เป็น PDF",
+        "รวมหลายรูปในหน้าเดียว PDF"
+      ],
+      "featuredImageAlt": "เครื่องมือแปลงรูปภาพเป็น PDF หลายนามสกุลพร้อมการจัดหน้า 1, 2 และ 4 ภาพต่อหน้า",
+      "visualGuideAlt": "แผนภาพขั้นตอนการปรับมาตรฐาน WebP, PNG, SVG, HEIC และจัดตาราง 2 และ 4 ภาพ",
+      "visualGuideCaption": "รวมไฟล์ WebP, SVG, GIF, BMP, PNG, JPG และ HEIC ภายในเครื่องแล้วจัดวางแบบ 1, 2 หรือ 4 ภาพต่อหน้า",
+      "excerpt": "รวมรูป JPG ภาพหน้าจอ PNG ไฟล์ WebP, GIF, BMP และ SVG เป็น PDF ขนาด A4 หรือแบบตาราง 2 และ 4 ภาพต่อหน้าได้ทันทีในเบราว์เซอร์",
+      "readTime": "4 นาที",
+      "intro": [
+        "กล้องถ่ายรูป เว็บเบราว์เซอร์ และโปรแกรมออกแบบในปัจจุบันไม่ได้บันทึกแค่ไฟล์ JPEG อีกต่อไป ในโฟลเดอร์งานหนึ่งๆ มักมีทั้งรูป WebP จากเว็บไซต์ ภาพหน้าจอ PNG แผนภาพ GIF ไฟล์ BMP และกราฟิกเวกเตอร์ SVG ปะปนอยู่ด้วยกันเสมอ",
+        "การรวบรวมไฟล์ภาพหลากหลายรูปแบบเหล่านี้เข้าเป็นไฟล์ PDF เดียวกันช่วยให้ขนาดหน้ากระดาษเป็นมาตรฐานเดียวกัน ผู้รับไม่ต้องเปิดดูรูปแยกทีละใบ และยังจัดวางหลายรูปลงบนหน้าเดียวได้ เช่น ด้านหน้าและด้านหลังบัตรประชาชน หรือแผ่นสรุปภาพถ่าย 4 ช่อง"
+      ],
+      "sections": [
+        {
+          "heading": "เหนือกว่า JPG: จัดการ WebP, PNG, GIF, BMP และ SVG อย่างคมชัด",
+          "paragraphs": [
+            "มาตรฐาน PDF รองรับการฝังข้อมูล JPEG และ PNG โดยตรงเท่านั้น ดังนั้นภาพ WebP, GIF, BMP และ SVG จึงต้องผ่านการถอดรหัสก่อนจัดวางลงในหน้าเอกสาร"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "รองรับหลายฟอร์แมต",
+              "paragraphs": [
+                "เครื่องมือปรับภาพผ่าน Canvas โดยคงความคมชัดเดิมไว้"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการสร้าง PDF แบบหลายนามสกุลหรือแบบตาราง",
+          "paragraphs": [
+            "สร้างไฟล์ PDF คุณภาพดีไร้ลายน้ำได้ภายในเวลาไม่ถึงหนึ่งนาที:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด Image to PDF แล้วเพิ่มไฟล์ JPG, PNG, WebP, GIF, BMP หรือ SVG",
+            "ขั้นที่ 2: จัดลำดับและเลือก A4/US Letter พร้อมระยะขอบ",
+            "ขั้นที่ 3: เลือกแบบ 1, 2 หรือ 4 ภาพต่อหน้าแล้วกดแปลงและดาวน์โหลด"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ตัวอย่างการใช้งานจริง ข้อควรระวัง และความเป็นส่วนตัว",
+          "paragraphs": [
+            "แบบ 2 ภาพแนวตั้งรวมบัตรหน้าหลังบน A4 ส่วนตาราง 4 ย่อ 12 รูปเหลือ 3 หน้า",
+            "เลี่ยงตัวอักษรเล็กในตาราง 4 หมุนรูปด้วย Rotate PDF และลดขนาดด้วย Compress PDF ในเครื่อง"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "สามารถรวมไฟล์ WebP, PNG, SVG และ JPG ในไฟล์ PDF เดียวกันได้ไหม?",
+          "answer": "ได้ เครื่องมือรองรับการนำเข้าไฟล์ภาพยอดนิยมทุกนามสกุลดังกล่าวพร้อมกันในคิวเดียว"
+        },
+        {
+          "question": "วิธีวางรูปด้านหน้าและด้านหลังบัตรในหน้าเดียวกันทำอย่างไร?",
+          "answer": "อัปโหลดภาพทั้งสองใบแล้วเลือกการจัดวางแบบ 2 ภาพแนวตั้งต่อหน้า"
+        },
+        {
+          "question": "หลังจากแปลงเป็น PDF แล้วสามารถดึงข้อความจากรูปภาพได้หรือไม่?",
+          "answer": "ได้ สามารถนำไฟล์ไปใช้กับ OCR PDF หรือนำภาพต้นฉบับไปแยกข้อความใน Image to Text ได้ทันที"
+        }
+      ],
+      "conclusion": [
+        "การรวมภาพหลายรูปแบบไว้ในไฟล์ PDF เดียวแบบ 1, 2 หรือ 4 ภาพช่วยให้งานจัดเก็บเอกสาร ยื่นคำร้อง และสรุปภาพถ่ายเป็นระเบียบมากขึ้น เปิดใช้งานรูปภาพเป็น PDF บน PDF-Converter7 ฟรีและปลอดภัยได้ทันที"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "vi",
+      "slug": "anh-sang-pdf-ghep-webp-png-svg-luoi",
+      "title": "Ảnh sang PDF: ghép JPG, PNG, WebP, GIF, BMP và SVG chuyên nghiệp",
+      "shortTitle": "Hướng dẫn Ảnh sang PDF",
+      "category": "Hướng dẫn chuyển đổi",
+      "tags": [
+        "Ảnh sang PDF",
+        "WebP sang PDF",
+        "SVG sang PDF",
+        "Ghép lưới ảnh"
+      ],
+      "seoTitle": "Ảnh sang PDF: Ghép JPG, PNG, WebP & SVG miễn phí",
+      "seoDescription": "Chuyển đổi ảnh JPG, PNG, WebP, GIF, BMP và SVG sang file PDF A4 hoặc Letter với bố cục 1, 2 hoặc 4 ảnh mỗi trang ngay trong trình duyệt không cần tải lên.",
+      "keywords": [
+        "ảnh sang PDF",
+        "chuyển WebP sang PDF",
+        "SVG sang PDF online",
+        "ghép 2 hoặc 4 ảnh một trang PDF"
+      ],
+      "featuredImageAlt": "Công cụ Ảnh sang PDF đa định dạng với bố cục lưới 1, 2 và 4 ảnh mỗi trang",
+      "visualGuideAlt": "Sơ đồ Ảnh sang PDF chuẩn hóa WebP, PNG, SVG, HEIC và ghép lưới 2 hoặc 4 ảnh",
+      "visualGuideCaption": "Chuẩn hóa ảnh WebP, SVG, GIF, BMP, PNG, JPG và HEIC cục bộ rồi sắp xếp 1, 2 hoặc 4 ảnh trên một trang.",
+      "excerpt": "Kết hợp ảnh JPG, ảnh chụp màn hình PNG, WebP, GIF, BMP và đồ họa vector SVG thành file PDF A4 hoặc lưới nhiều ảnh ngay trên trình duyệt.",
+      "readTime": "4 phút",
+      "intro": [
+        "Máy ảnh, trình duyệt và phần mềm thiết kế hiện đại không còn chỉ xuất định dạng JPEG quen thuộc. Rất thường xuyên bạn cần gộp cả ảnh WebP tải từ web, ảnh chụp PNG sắc nét, sơ đồ GIF, file BMP lẫn đồ họa vector SVG trong cùng một thư mục.",
+        "Chuyển toàn bộ định dạng hỗn hợp đó sang một file PDF chuẩn giúp đồng bộ kích thước trang, tránh người nhận phải mở từng ảnh rời rạc và còn cho phép xếp nhiều hình trên cùng một tờ, chẳng hạn hai mặt giấy tờ tùy thân."
+      ],
+      "sections": [
+        {
+          "heading": "Vượt xa JPG: xử lý mượt WebP, PNG, GIF, BMP và SVG",
+          "paragraphs": [
+            "Chuẩn PDF chỉ nhúng trực tiếp luồng dữ liệu JPEG và PNG nên WebP, GIF, BMP và SVG cần được giải mã trước khi chèn vào trang."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Định dạng ảnh khác",
+              "paragraphs": [
+                "Công cụ chuẩn hóa định dạng bằng Canvas cục bộ và giữ nét gốc."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Từng bước: tạo PDF đa định dạng hoặc bố cục lưới",
+          "paragraphs": [
+            "Hoàn tất bộ tài liệu PDF sạch sẽ không đóng dấu chỉ trong chưa đầy một phút:"
+          ],
+          "bullets": [
+            "Bước 1: Mở Image to PDF và thả ảnh JPG, PNG, WebP, GIF, BMP hoặc SVG.",
+            "Bước 2: Xếp thứ tự rồi chọn A4/Letter cùng lề.",
+            "Bước 3: Chọn 1, 2 hoặc 4 ảnh mỗi trang rồi chuyển và tải về."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ví dụ thực tế, lỗi thường gặp và cam kết bảo mật",
+          "paragraphs": [
+            "Bố cục 2 dọc xếp hai mặt thẻ trên A4, lưới 4 gói 12 ảnh vào 3 trang.",
+            "Tránh chữ nhỏ trong lưới 4. Xoay ảnh bằng Rotate PDF, nén bằng Compress PDF; mọi file đều cục bộ."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Tôi có thể trộn WebP, PNG, SVG và JPG trong cùng một PDF không?",
+          "answer": "Có, hàng đợi xử lý chấp nhận đồng thời toàn bộ các định dạng ảnh phổ biến này."
+        },
+        {
+          "question": "Làm sao xếp mặt trước và mặt sau thẻ vào chung một trang?",
+          "answer": "Tải lên cả hai ảnh rồi chọn tùy chọn bố cục 2 ảnh dọc mỗi trang."
+        },
+        {
+          "question": "Sau khi tạo PDF có trích xuất chữ từ ảnh được không?",
+          "answer": "Có, hãy đưa PDF vào OCR PDF hoặc dùng Image to Text trực tiếp với ảnh gốc."
+        }
+      ],
+      "conclusion": [
+        "Gom nhiều định dạng ảnh thành file PDF ngăn nắp với bố cục 1, 2 hoặc 4 ảnh giúp lưu trữ và gửi hồ sơ nhanh chóng hơn. Mở Ảnh sang PDF trên PDF-Converter7 để tạo file miễn phí và an toàn ngay trên trình duyệt."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "sv",
+      "slug": "bild-till-pdf-sammanfoga-webp-png-svg-rutnat",
+      "title": "Bild till PDF: konvertera JPG, PNG, WebP, GIF, BMP och SVG",
+      "shortTitle": "Guide för Bild till PDF",
+      "category": "Konverteringsguider",
+      "tags": [
+        "Bild till PDF",
+        "WebP till PDF",
+        "SVG till PDF",
+        "Kontaktkarta"
+      ],
+      "seoTitle": "Bild till PDF: Slå ihop JPG, PNG, WebP och SVG",
+      "seoDescription": "Omvandla JPG, PNG, WebP, GIF, BMP och SVG lokalt i webbläsaren till prydliga A4- eller Letter-PDF-filer med 1, 2 eller 4 bilder per sida utan uppladdning.",
+      "keywords": [
+        "bild till PDF",
+        "konvertera WebP till PDF",
+        "SVG till PDF online",
+        "2 eller 4 bilder per sida PDF"
+      ],
+      "featuredImageAlt": "Flerformatsverktyg för Bild till PDF med rutnät för 1, 2 och 4 bilder per sida",
+      "visualGuideAlt": "Schema för Bild till PDF med normalisering av WebP, PNG, SVG och HEIC samt 2- och 4-bildsrutnät",
+      "visualGuideCaption": "Normalisera blandade WebP-, SVG-, GIF-, BMP-, PNG-, JPG- och HEIC-filer lokalt i sidor med 1, 2 eller 4 bilder.",
+      "excerpt": "Samla JPG-foton, PNG-skärmdumpar, WebP, GIF, BMP och vektor SVG i A4- eller rutnäts-PDF direkt i webbläsarens minne helt privat.",
+      "readTime": "4 min",
+      "intro": [
+        "Moderna kameror, webbläsare och designprogram sparar långt mer än bara klassiska JPEG-filer. I samma projektmapp blandas ofta nedladdade WebP-bilder, skarpa PNG-skärmdumpar, statiska GIF-diagram, BMP-exporter och skalbara SVG-vektorer.",
+        "Att samla alla dessa olika bildformat i en enda professionell PDF ger enhetliga sidmått, gör att mottagaren slipper bläddra mellan dussintals lösa bilder och låter dig placera flera motiv på samma ark — till exempel fram- och baksida av en ID-handling."
+      ],
+      "sections": [
+        {
+          "heading": "Bortom JPG: ren hantering av WebP, PNG, GIF, BMP och SVG",
+          "paragraphs": [
+            "PDF-standarden bäddar bara in JPEG- och PNG-strömmar direkt, vilket betyder att WebP, GIF, BMP och SVG måste avkodas ordentligt innan de läggs in på en PDF-sida.",
+            "Vår webbläsarkonverterare använder HTML5 createImageBitmap och Canvas för att normalisera formaten skarpt medan befintliga JPEG- och PNG-strömmar behålls så intakta som möjligt."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Välja mellan Bild, JPG och PNG till PDF",
+              "paragraphs": [
+                "Alla tre verktygen körs helt lokalt via pdf-lib i din webbläsare. Använd JPG till PDF för rena kamerabilder, PNG till PDF när förlustfri transparens är viktigast och Bild till PDF när du blandar format eller vill skapa rutnätslayouter med flera bilder."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: skapa PDF med blandade format eller rutnät",
+          "paragraphs": [
+            "Bygg ett vattenstämpelfritt och prydligt PDF-paket på under en minut:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna Bild till PDF på PDF-Converter7 och dra in dina JPG-, PNG-, WebP-, GIF-, BMP- eller SVG-filer.",
+            "Steg 2: Ordna miniatyrbilderna exakt med knapparna Upp och Ner vid varje filrad.",
+            "Steg 3: Välj sidstorlek (A4, US Letter eller Anpassa) och marginal (Ingen, Liten eller Mellan).",
+            "Steg 4: Bestäm bilder per sida: 1 för dokument, 2 vertikalt för ID-kort eller rutnät med 4 bilder för översikter.",
+            "Steg 5: Klicka på konvertera och spara den färdiga PDF-filen direkt på din enhet."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktiska exempel, vanliga misstag och lokal integritet",
+          "paragraphs": [
+            "Läget 2 vertikalt lägger kortets sidor på A4 och rutnätet med 4 samlar tolv foton på tre sidor.",
+            "Undvik liten text i 4-up. Rätta upp med Rotate PDF och krymp med Compress PDF — helt lokalt."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan jag blanda WebP, PNG, SVG och JPG i samma PDF?",
+          "answer": "Ja, verktyget accepterar alla dessa vanliga bildformat tillsammans i en enda kö."
+        },
+        {
+          "question": "Hur lägger jag fram- och baksida av ett kort på samma sida?",
+          "answer": "Ladda upp båda bilderna och välj layouten 2 vertikalt per sida i inställningarna."
+        },
+        {
+          "question": "Går det att hämta text från fotograferade sidor efteråt?",
+          "answer": "Ja, kör den skapade PDF-filen genom OCR PDF eller använd Image to Text direkt på originalbilden."
+        }
+      ],
+      "conclusion": [
+        "Att samla blandade bildformat i en ren PDF med 1, 2 eller 4 bilder per sida förenklar arkivering, ansökningar och bildrapporter. Öppna Bild till PDF på PDF-Converter7 och skapa din fil gratis i webbläsaren."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "ca",
+      "slug": "imatge-a-pdf-combinar-webp-png-svg-graella",
+      "title": "Imatge a PDF: converteix JPG, PNG, WebP, GIF, BMP i SVG",
+      "shortTitle": "Guia Imatge a PDF",
+      "category": "Guies de conversió",
+      "tags": [
+        "Imatge a PDF",
+        "WebP a PDF",
+        "SVG a PDF",
+        "Full de contactes"
+      ],
+      "seoTitle": "Imatge a PDF: Combina JPG, PNG, WebP i SVG",
+      "seoDescription": "Converteix imatges JPG, PNG, WebP, GIF, BMP i SVG directament al navegador en PDF A4 o Carta amb dissenys d'1, 2 o 4 fotos per pàgina sense pujar fitxers.",
+      "keywords": [
+        "imatge a PDF",
+        "convertir WebP a PDF",
+        "SVG a PDF en línia",
+        "2 o 4 imatges per pàgina PDF"
+      ],
+      "featuredImageAlt": "Estudi Imatge a PDF multiformat amb graelles d'1, 2 i 4 imatges per pàgina",
+      "visualGuideAlt": "Diagrama de l'estudi Imatge a PDF amb normalització WebP, PNG, SVG, HEIC i graelles 2-up i 4-up",
+      "visualGuideCaption": "Normalitza fitxers WebP, SVG, GIF, BMP, PNG, JPG i HEIC localment en pàgines d'1, 2 o 4 imatges.",
+      "excerpt": "Agrupa fotos JPG, captures PNG, WebP, GIF, BMP i gràfics SVG en un PDF A4, Carta o graella de diverses imatges directament al navegador.",
+      "readTime": "4 min",
+      "intro": [
+        "Les càmeres modernes, els navegadors i les eines de disseny ja no es limiten al format JPEG clàssic: sovint conviuen en una mateixa carpeta descàrregues WebP del web, captures PNG sense pèrdua, esquemes GIF, exportacions BMP i gràfics vectorials SVG.",
+        "Unir tots aquests formats diferents en un sol PDF professional uniforma les dimensions de les pàgines, evita que el destinatari obri desenes d'imatges separades i permet col·locar diverses fotos en un mateix full, com l'anvers i el revers d'un document d'identitat."
+      ],
+      "sections": [
+        {
+          "heading": "Més enllà del JPG: tractament net de WebP, PNG, GIF, BMP i SVG",
+          "paragraphs": [
+            "L'especificació PDF incrusta directament fluxos JPEG i PNG, per tant els formats WebP, GIF, BMP i SVG requereixen una descodificació prèvia abans de poder integrar-se correctament."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Formats compatibles",
+              "paragraphs": [
+                "El nostre convertidor utilitza createImageBitmap i HTML5 Canvas al navegador per normalitzar amb nitidesa cada format tot mantenint al màxim la fidelitat original dels fluxos JPEG i PNG."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: crea PDFs multiformat o amb graella",
+          "paragraphs": [
+            "Prepara el teu document PDF ordenat i sense marques d'aigua en menys d'un minut:"
+          ],
+          "bullets": [
+            "Pas 1: Obre Imatge a PDF a PDF-Converter7 i arrossega fitxers JPG, PNG, WebP, GIF, BMP o SVG.",
+            "Pas 2: Ordena cada miniatura amb els botons Amunt i Avall per definir la seqüència exacta.",
+            "Pas 3: Tria la mida de pàgina (A4, US Letter o Ajusta) i el marge (Cap, Petit o Mitjà).",
+            "Pas 4: Selecciona el disseny per pàgina: 1 per a documents, 2 vertical per a carnets o graella de 4 per a fulls de mostra.",
+            "Pas 5: Prem convertir i desa el PDF resultant directament al teu dispositiu."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pràctics, errors habituals i privadesa local",
+          "paragraphs": [
+            "2 vertical posa dues cares en A4 i la graella de 4 reuneix dotze fotos en tres fulls.",
+            "Evita lletra petita al 4-up. Gira amb Rotate PDF i comprimeix amb Compress PDF en local."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puc barrejar WebP, PNG, SVG i JPG en el mateix PDF?",
+          "answer": "Sí, l'eina admet tots aquests formats habituals junts en una única cua de conversió."
+        },
+        {
+          "question": "Com poso les dues cares d'un document en una sola pàgina?",
+          "answer": "Puja les dues imatges i selecciona la disposició 2 vertical per pàgina."
+        },
+        {
+          "question": "Puc extreure text de les fotos després de crear el PDF?",
+          "answer": "Sí, passa el document per OCR PDF o utilitza Image to Text directament sobre la foto original."
+        }
+      ],
+      "conclusion": [
+        "Reunir formats d'imatge barrejats en un PDF net amb 1, 2 o 4 fotos per pàgina facilita l'arxivament, els tràmits i les presentacions visuals. Obre Imatge a PDF a PDF-Converter7 i genera el fitxer gratis al navegador."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "bg",
+      "slug": "izobrazhenie-v-pdf-webp-png-svg-mrezha",
+      "title": "Изображение в PDF: обединете JPG, PNG, WebP, GIF, BMP и SVG",
+      "shortTitle": "Ръководство за снимки в PDF",
+      "category": "Ръководства за конвертиране",
+      "tags": [
+        "Изображение в PDF",
+        "WebP в PDF",
+        "SVG в PDF",
+        "Контактен лист"
+      ],
+      "seoTitle": "Изображение в PDF: JPG, PNG, WebP и SVG безплатно",
+      "seoDescription": "Преобразувайте JPG, PNG, WebP, GIF, BMP и SVG изображения директно в браузъра в PDF файлове с оформление 1, 2 или 4 снимки на страница без качване.",
+      "keywords": [
+        "изображение в PDF",
+        "WebP в PDF онлайн",
+        "SVG в PDF",
+        "2 или 4 снимки на страница PDF"
+      ],
+      "featuredImageAlt": "Мултиформатно студио Изображение в PDF с оформления за 1, 2 и 4 снимки на страница",
+      "visualGuideAlt": "Схема на Изображение в PDF с нормализиране на WebP, PNG, SVG, HEIC и мрежи 2-up и 4-up",
+      "visualGuideCaption": "Локална обработка на WebP, SVG, GIF, BMP, PNG, JPG и HEIC и подреждане на 1, 2 или 4 изображения на лист.",
+      "excerpt": "Съберете JPG снимки, PNG екранни изображения, WebP, GIF, BMP и SVG векторни графики в чист PDF директно в паметта на браузъра.",
+      "readTime": "4 мин",
+      "intro": [
+        "Съвременните камери, браузъри и програми за дизайн отдавна не използват само класическия JPEG формат. В една работна папка често се смесват изтеглени WebP изображения от уебсайтове, ясни PNG екранни снимки, статични GIF диаграми, BMP файлове и векторни SVG графики.",
+        "Превръщането на тези разнообразни формати в единен професионален PDF документ уеднаквява размерите на страниците, спестява на получателя отварянето на десетки отделни снимки и позволява подреждането на няколко кадъра на един лист, като например предната и задната страна на лична карта."
+      ],
+      "sections": [
+        {
+          "heading": "Отвъд JPG: чиста обработка на WebP, PNG, GIF, BMP и SVG",
+          "paragraphs": [
+            "Стандартът PDF вгражда директно само JPEG и PNG потоци, затова файловете WebP, GIF, BMP и SVG трябва предварително да се декодират, преди да попаднат в документа."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Съвместими формати",
+              "paragraphs": [
+                "Нашият конвертор използва createImageBitmap и HTML5 Canvas директно в браузъра, за да нормализира тези формати в резки кадри, като същевременно запазва оригиналната яснота на JPEG и PNG данните."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: създаване на мултиформатен или мрежов PDF",
+          "paragraphs": [
+            "Подгответе подреден PDF пакет без водни знаци за по-малко от минута:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете Изображение в PDF в PDF-Converter7 и добавете вашите JPG, PNG, WebP, GIF, BMP или SVG файлове.",
+            "Стъпка 2: Подредете миниатюрите в точния ред с помощта на бутоните Нагоре и Надолу.",
+            "Стъпка 3: Изберете размер на листа (A4, US Letter или По изображението) и полета (Без, Малки или Средни).",
+            "Стъпка 4: Задайте брой снимки на страница: 1 за документи, 2 вертикално за документи за самоличност или мрежа от 4 за преглед.",
+            "Стъпка 5: Стартирайте конвертирането и запазете готовия PDF директно на устройството си."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практически примери, чести грешки и защита на поверителността",
+          "paragraphs": [
+            "Режимът 2 вертикално слага две страни на A4, а мрежата от 4 събира дванадесет снимки на три страници.",
+            "Избягвайте дребен текст в мрежа 4. Завъртане: Rotate PDF, размер: Compress PDF — изцяло локално."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Мога ли да смесвам WebP, PNG, SVG и JPG в един и същи PDF?",
+          "answer": "Да, една опашка приема едновременно всички тези популярни уеб и настолни формати."
+        },
+        {
+          "question": "Как да сложа предната и задната страна на карта на една страница?",
+          "answer": "Качете и двете снимки и изберете оформление 2 вертикално на страница."
+        },
+        {
+          "question": "Мога ли по-късно да извлека текст от заснетите страници?",
+          "answer": "Да, обработете получения PDF чрез OCR PDF или използвайте Image to Text директно върху снимката."
+        }
+      ],
+      "conclusion": [
+        "Събирането на различни графични формати в чист PDF с оформление 1, 2 или 4 изображения улеснява архивирането, подаването на документи и визуалните отчети. Отворете Изображение в PDF в PDF-Converter7 и създайте документа безплатно в браузъра."
+      ]
+    },
+    "el": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "el",
+      "slug": "eikona-se-pdf-enosi-webp-png-svg-plegma",
+      "title": "Εικόνα σε PDF: μετατρέψτε JPG, PNG, WebP, GIF, BMP και SVG",
+      "shortTitle": "Οδηγός Εικόνα σε PDF",
+      "category": "Οδηγοί μετατροπής",
+      "tags": [
+        "Εικόνα σε PDF",
+        "WebP σε PDF",
+        "SVG σε PDF",
+        "Φύλλο επαφών"
+      ],
+      "seoTitle": "Εικόνα σε PDF: Ένωση JPG, PNG, WebP & SVG δωρεάν",
+      "seoDescription": "Μετατρέψτε αρχεία JPG, PNG, WebP, GIF, BMP και SVG τοπικά στον περιηγητή σας σε PDF A4 ή Letter με διάταξη 1, 2 ή 4 εικόνων ανά σελίδα χωρίς μεταφόρτωση.",
+      "keywords": [
+        "εικόνα σε PDF",
+        "μετατροπή WebP σε PDF",
+        "SVG σε PDF",
+        "2 ή 4 εικόνες ανά σελίδα PDF"
+      ],
+      "featuredImageAlt": "Στούντιο Εικόνα σε PDF πολλαπλών μορφών με διατάξεις 1, 2 και 4 εικόνων ανά σελίδα",
+      "visualGuideAlt": "Διάγραμμα Εικόνα σε PDF με κανονικοποίηση WebP, PNG, SVG, HEIC και πλέγματα 2 και 4 εικόνων",
+      "visualGuideCaption": "Τοπική κανονικοποίηση αρχείων WebP, SVG, GIF, BMP, PNG, JPG και HEIC σε σελίδες 1, 2 ή 4 εικόνων.",
+      "excerpt": "Ενώστε φωτογραφίες JPG, στιγμιότυπα PNG, αρχεία WebP, GIF, BMP και διανυσματικά SVG σε καθαρό PDF απευθείας στη μνήμη του περιηγητή.",
+      "readTime": "4 λεπτά",
+      "intro": [
+        "Οι σύγχρονες κάμερες, οι περιηγητές και τα εργαλεία σχεδίασης δεν αποθηκεύουν πλέον μόνο κλασικά αρχεία JPEG. Στον ίδιο φάκελο συναντά κανείς συχνά λήψεις WebP από ιστοσελίδες, ευκρινή στιγμιότυπα οθόνης PNG, στατικά διαγράμματα GIF, αρχεία BMP και διανυσματικά γραφικά SVG.",
+        "Η ένωση όλων αυτών των διαφορετικών μορφών σε ένα ενιαίο επαγγελματικό PDF εξασφαλίζει ομοιόμορφες διαστάσεις σελίδας, γλιτώνει τον παραλήπτη από το άνοιγμα δεκάδων μεμονωμένων εικόνων και επιτρέπει τη διάταξη πολλών φωτογραφιών στο ίδιο φύλλο, όπως η μπροστινή και πίσω όψη μιας ταυτότητας."
+      ],
+      "sections": [
+        {
+          "heading": "Πέρα από το JPG: σωστή διαχείριση WebP, PNG, GIF, BMP και SVG",
+          "paragraphs": [
+            "Το πρότυπο PDF ενσωματώνει εγγενώς μόνο ροές JPEG και PNG, οπότε οι μορφές WebP, GIF, BMP και SVG πρέπει πρώτα να αποκωδικοποιηθούν προτού τοποθετηθούν στις σελίδες."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Συμβατές μορφές",
+              "paragraphs": [
+                "Ο τοπικός μας μετατροπέας χρησιμοποιεί τα εργαλεία HTML5 createImageBitmap και Canvas στον περιηγητή σας για να κανονικοποιήσει με ακρίβεια κάθε αρχείο, διατηρώντας παράλληλα αναλλοίωτη την ευκρίνεια των εγγενών δεδομένων JPEG και PNG."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: δημιουργία PDF πολλαπλών μορφών ή πλέγματος",
+          "paragraphs": [
+            "Ετοιμάστε ένα καθαρό PDF χωρίς υδατογραφήματα σε λιγότερο από ένα λεπτό:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το Εικόνα σε PDF στο PDF-Converter7 και σύρετε αρχεία JPG, PNG, WebP, GIF, BMP ή SVG.",
+            "Βήμα 2: Χρησιμοποιήστε τα κουμπιά Πάνω και Κάτω δίπλα σε κάθε μικρογραφία για να ορίσετε τη σωστή σειρά.",
+            "Βήμα 3: Επιλέξτε μέγεθος σελίδας (A4, US Letter ή Προσαρμογή) και περιθώριο (Κανένα, Μικρό ή Μεσαίο).",
+            "Βήμα 4: Ορίστε τη διάταξη ανά σελίδα: 1 για έγγραφα, 2 κάθετα για ταυτότητες ή πλέγμα 4 εικόνων για δείγματα.",
+            "Βήμα 5: Πατήστε μετατροπή και αποθηκεύστε το έτοιμο PDF τοπικά στη συσκευή σας."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Πρακτικά παραδείγματα, συχνά λάθη και προστασία ιδιωτικότητας",
+          "paragraphs": [
+            "Η διάταξη 2 κάθετα βάζει δύο όψεις σε A4 και το πλέγμα 4 χωρά δώδεκα φωτογραφίες σε τρεις σελίδες.",
+            "Αποφύγετε μικρά γράμματα στο πλέγμα 4. Περιστροφή: Rotate PDF, συμπίεση: Compress PDF — τοπικά."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Μπορώ να αναμείξω WebP, PNG, SVG και JPG στο ίδιο PDF;",
+          "answer": "Ναι, η ενιαία ουρά δέχεται ταυτόχρονα όλες τις δημοφιλείς μορφές εικόνων."
+        },
+        {
+          "question": "Πώς τοποθετώ τις δύο όψεις μιας κάρτας στην ίδια σελίδα;",
+          "answer": "Ανεβάστε και τις δύο φωτογραφίες και επιλέξτε τη διάταξη 2 κάθετα ανά σελίδα."
+        },
+        {
+          "question": "Μπορώ αργότερα να εξάγω κείμενο από τις φωτογραφισμένες σελίδες;",
+          "answer": "Ναι, περάστε το PDF από το OCR PDF ή χρησιμοποιήστε το Image to Text απευθείας στην αρχική εικόνα."
+        }
+      ],
+      "conclusion": [
+        "Η ενοποίηση διαφορετικών μορφών εικόνων σε ένα προσεγμένο PDF με 1, 2 ή 4 εικόνες ανά σελίδα διευκολύνει την αρχειοθέτηση, τις αιτήσεις και τις οπτικές αναφορές. Ανοίξτε το Εικόνα σε PDF στο PDF-Converter7 και ξεκινήστε δωρεάν στον περιηγητή σας."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "uk",
+      "slug": "zobrazhennia-v-pdf-webp-png-svg-sitka",
+      "title": "Зображення в PDF: об'єднайте JPG, PNG, WebP, GIF, BMP і SVG",
+      "shortTitle": "Посібник: фото в PDF",
+      "category": "Посібники з конвертації",
+      "tags": [
+        "Зображення в PDF",
+        "WebP у PDF",
+        "SVG у PDF",
+        "Контактний аркуш"
+      ],
+      "seoTitle": "Зображення в PDF: JPG, PNG, WebP і SVG безплатно",
+      "seoDescription": "Конвертуйте файли JPG, PNG, WebP, GIF, BMP і SVG прямо в браузері в акуратні PDF формату A4 або Letter із сіткою на 1, 2 чи 4 знімки без завантаження на сервер.",
+      "keywords": [
+        "зображення в PDF",
+        "WebP у PDF онлайн",
+        "SVG у PDF",
+        "2 або 4 фото на сторінці PDF"
+      ],
+      "featuredImageAlt": "Мультиформатна студія Зображення в PDF із сітками на 1, 2 та 4 знімки на сторінку",
+      "visualGuideAlt": "Схема студії Зображення в PDF: нормалізація WebP, PNG, SVG, HEIC і сітки 2-up та 4-up",
+      "visualGuideCaption": "Локальна нормалізація WebP, SVG, GIF, BMP, PNG, JPG і HEIC та верстка аркушів на 1, 2 або 4 зображення.",
+      "excerpt": "Збирайте фотографії JPG, знімки екрана PNG, файли WebP, GIF, BMP і вектори SVG у єдиний PDF-документ просто в пам'яті браузера без водяних знаків.",
+      "readTime": "4 хв",
+      "intro": [
+        "Сучасні камери, веббраузери та редактори дизайну давно не обмежуються звичним форматом JPEG. В одній робочій теці легко сусідять завантажені з інтернету зображення WebP, чіткі скріншоти PNG без втрат, статичні схеми GIF, растрові файли BMP та векторна графіка SVG.",
+        "Об'єднання всіх цих різнорідних зображень у єдиний професійний PDF-документ вирівнює розміри сторінок, позбавляє отримувача від перегляду десятків окремих картинок і дає змогу охайно розташувати кілька кадрів на одному аркуші, наприклад обидві сторони посвідчення або чотири контрольні фото."
+      ],
+      "sections": [
+        {
+          "heading": "Більше ніж JPG: чиста обробка WebP, PNG, GIF, BMP і SVG",
+          "paragraphs": [
+            "Стандарт PDF безпосередньо вбудовує потоки даних JPEG і PNG, тому формати WebP, GIF, BMP і SVG необхідно спершу декодувати перед додаванням усередину документа."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Сумісні формати",
+              "paragraphs": [
+                "Наш локальний конвертер використовує засоби HTML5 createImageBitmap і Canvas безпосередньо у вашому браузері, щоб точно нормалізувати нетипові файли, водночас максимально зберігаючи природну чіткість потоків JPEG і PNG. Перед експортом зручно переглянути орієнтацію сторінок і відступи, щоб готові зображення виглядали акуратно під час читання з екрана або друку."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокова інструкція: створення мультиформатного PDF або сітки",
+          "paragraphs": [
+            "Підготуйте охайний файл PDF без водяних знаків менш ніж за хвилину:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте Зображення в PDF на PDF-Converter7 і перетягніть файли JPG, PNG, WebP, GIF, BMP або SVG.",
+            "Крок 2: Кнопками Вгору і Вниз біля кожної мініатюри виставте точну послідовність сторінок.",
+            "Крок 3: Виберіть формат аркуша (A4, US Letter або За розміром) і поля (Без, Малі або Середні).",
+            "Крок 4: Задайте кількість зображень на сторінці: 1 для документів, 2 вертикально для обох сторін картки або сітку на 4 знімки для огляду.",
+            "Крок 5: Натисніть кнопку конвертації та збережіть готовий PDF просто на свій пристрій."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практичні приклади, типові помилки та захист приватності",
+          "paragraphs": [
+            "Режим 2 вертикально ставить обидві сторони картки на A4, а сітка 4 вміщує дванадцять фото на трьох аркушах.",
+            "Уникайте дрібного тексту в сітці 4. Поворот — Rotate PDF, розмір — Compress PDF, усе локально."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи можна змішати WebP, PNG, SVG і JPG в одному файлі PDF?",
+          "answer": "Так, спільна черга підтримує всі перелічені веб- і настільні графічні формати одночасно."
+        },
+        {
+          "question": "Як розмістити обидві сторони картки на одній сторінці?",
+          "answer": "Завантажте обидва знімки й виберіть макет 2 вертикально на сторінку."
+        },
+        {
+          "question": "Чи можна пізніше витягнути текст зі сфотографованих сторінок?",
+          "answer": "Так, відкрийте отриманий PDF в OCR PDF або використайте Image to Text напряму для початкового фото."
+        }
+      ],
+      "conclusion": [
+        "Поєднання різних форматів графіки в охайному PDF із сіткою на 1, 2 чи 4 фото спрощує архівування, подання заяв і візуальні звіти на будь-якому пристрої. Відкрийте Зображення в PDF на PDF-Converter7 і створіть файл безплатно в браузері."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "ms",
+      "slug": "imej-ke-pdf-gabung-webp-png-svg-grid",
+      "title": "Imej ke PDF: Gabungkan JPG, PNG, WebP, GIF, BMP & SVG",
+      "shortTitle": "Panduan Imej ke PDF",
+      "category": "Panduan Penukaran",
+      "tags": [
+        "Imej ke PDF",
+        "WebP ke PDF",
+        "SVG ke PDF",
+        "Lembaran Kenalan"
+      ],
+      "seoTitle": "Imej ke PDF: Gabung JPG, PNG, WebP & SVG percuma",
+      "seoDescription": "Tukar fail JPG, PNG, WebP, GIF, BMP dan SVG terus dalam pelayar menjadi PDF A4 atau Letter kemas dengan susun atur 1, 2 atau 4 gambar setiap halaman tanpa muat naik.",
+      "keywords": [
+        "imej ke PDF",
+        "tukar WebP ke PDF",
+        "SVG ke PDF dalam talian",
+        "2 atau 4 imej satu halaman PDF"
+      ],
+      "featuredImageAlt": "Studio Imej ke PDF pelbagai format dengan susun atur grid 1, 2 dan 4 gambar setiap halaman",
+      "visualGuideAlt": "Gambar rajah studio Imej ke PDF dengan penormalan WebP, PNG, SVG, HEIC serta grid 2 dan 4 gambar",
+      "visualGuideCaption": "Normalkan fail WebP, SVG, GIF, BMP, PNG, JPG dan HEIC secara setempat dan susun dalam helaian 1, 2 atau 4 gambar.",
+      "excerpt": "Gabungkan foto JPG, tangkapan skrin PNG, WebP, GIF, BMP dan vektor SVG menjadi PDF A4 atau grid berbilang gambar terus di dalam pelayar.",
+      "readTime": "4 min",
+      "intro": [
+        "Kamera telefon pintar, pelayar web dan perisian reka bentuk masa kini tidak lagi terhad kepada format JPEG semata-mata. Dalam satu folder projek, sangat biasa kita menemui gambar WebP yang dimuat turun, tangkapan skrin PNG, rajah GIF, fail BMP dan grafik vektor SVG sekali gus.",
+        "Menggabungkan semua format berbeza tersebut ke dalam satu dokumen PDF profesional menyeragamkan saiz halaman, memudahkan penerima tanpa perlu membuka berpuluh gambar berasingan dan membolehkan beberapa foto diletakkan pada satu helai seperti bahagian depan dan belakang kad pengenalan."
+      ],
+      "sections": [
+        {
+          "heading": "Lebih Daripada JPG: Pengendalian Bersih WebP, PNG, GIF, BMP & SVG",
+          "paragraphs": [
+            "Spesifikasi PDF hanya membenamkan aliran JPEG dan PNG secara asli, jadi fail WebP, GIF, BMP dan SVG perlu dinyahkod terlebih dahulu sebelum dimasukkan ke dalam halaman PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Format disokong",
+              "paragraphs": [
+                "Penukar tempatan kami menggunakan HTML5 createImageBitmap dan Canvas di dalam pelayar untuk menormalkan format tersebut dengan tajam sambil mengekalkan aliran asal JPEG dan PNG."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Membina PDF Pelbagai Format atau Grid",
+          "paragraphs": [
+            "Sediakan dokumen PDF yang kemas tanpa tera air dalam masa kurang daripada seminit:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka Imej ke PDF di PDF-Converter7 dan seret fail JPG, PNG, WebP, GIF, BMP atau SVG anda.",
+            "Langkah 2: Susun urutan halaman dengan tepat menggunakan butang Atas dan Bawah di sebelah imej kecil.",
+            "Langkah 3: Pilih saiz halaman (A4, US Letter atau Ikut Saiz) dan jidar (Tiada, Kecil atau Sederhana).",
+            "Langkah 4: Tentukan susun atur setiap halaman: 1 untuk dokumen biasa, 2 menegak untuk kad pengenalan atau grid 4 untuk helaian bukti.",
+            "Langkah 5: Klik tukar dan simpan dokumen PDF terus ke dalam peranti anda."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktikal, Kesilapan Biasa dan Jaminan Privasi",
+          "paragraphs": [
+            "Mod 2 menegak menyusun depan belakang kad pada A4 dan grid 4 merangkum 12 foto dalam 3 halaman.",
+            "Elak teks kecil pada grid 4. Betulkan arah di Rotate PDF dan saiz di Compress PDF — setempat."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bolehkah saya mencampurkan WebP, PNG, SVG dan JPG dalam satu PDF?",
+          "answer": "Ya, satu barisan giliran menerima semua format imej popular tersebut secara serentak."
+        },
+        {
+          "question": "Bagaimana hendak meletakkan depan dan belakang kad pada satu halaman?",
+          "answer": "Muat naik kedua-dua gambar kemudian pilih susun atur 2 menegak setiap halaman."
+        },
+        {
+          "question": "Bolehkah teks dalam foto diekstrak selepas ditukar kepada PDF?",
+          "answer": "Ya, jalankan PDF yang terhasil melalui OCR PDF atau gunakan Image to Text terus pada foto asal."
+        }
+      ],
+      "conclusion": [
+        "Menyatukan pelbagai format imej menjadi PDF kemas dengan susun atur 1, 2 atau 4 foto memudahkan pengarkiban, penghantaran borang dan laporan visual. Buka Imej ke PDF di PDF-Converter7 sekarang secara percuma di dalam pelayar anda."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "cs",
+      "slug": "obrazek-do-pdf-sloucit-webp-png-svg-mrizka",
+      "title": "Obrázek do PDF: převeďte JPG, PNG, WebP, GIF, BMP a SVG",
+      "shortTitle": "Průvodce Obrázek do PDF",
+      "category": "Průvodce převodem",
+      "tags": [
+        "Obrázek do PDF",
+        "WebP do PDF",
+        "SVG do PDF",
+        "Kontaktní arch"
+      ],
+      "seoTitle": "Obrázek do PDF: Sloučení JPG, PNG, WebP a SVG",
+      "seoDescription": "Převeďte obrázky JPG, PNG, WebP, GIF, BMP a SVG přímo v prohlížeči do čistého PDF formátu A4 nebo Letter s rozvržením 1, 2 nebo 4 fotek na stránku bez odesílání.",
+      "keywords": [
+        "obrázek do PDF",
+        "převod WebP do PDF",
+        "SVG do PDF online",
+        "2 nebo 4 fotky na stránku PDF"
+      ],
+      "featuredImageAlt": "Multiformátové studio Obrázek do PDF s mřížkami pro 1, 2 a 4 obrázky na stránku",
+      "visualGuideAlt": "Schéma studia Obrázek do PDF s normalizací WebP, PNG, SVG, HEIC a mřížkami 2 a 4 fotek",
+      "visualGuideCaption": "Lokální normalizace souborů WebP, SVG, GIF, BMP, PNG, JPG a HEIC a sestavení listů po 1, 2 nebo 4 obrázcích.",
+      "excerpt": "Spojte fotografie JPG, snímky obrazovky PNG, soubory WebP, GIF, BMP i vektorové SVG do jednoho PDF přímo v paměti prohlížeče bez vodoznaků.",
+      "readTime": "4 min",
+      "intro": [
+        "Moderní fotoaparáty, prohlížeče a grafické programy už zdaleka neukládají jen klasické soubory JPEG. V jedné pracovní složce se zcela běžně potkávají stažené webové obrázky WebP, ostré snímky obrazovky PNG, statická schémata GIF, rastrové soubory BMP i vektorová grafika SVG.",
+        "Spojení všech těchto rozmanitých formátů do jediného profesionálního souboru PDF sjednotí rozměry stránek, ušetří příjemci prohlížení desítek samostatných obrázků a umožní přehledně umístit několik snímků na jeden list — například přední a zadní stranu občanského průkazu nebo kontaktní arch ze čtyř fotografií."
+      ],
+      "sections": [
+        {
+          "heading": "Více než JPG: čisté zpracování WebP, PNG, GIF, BMP a SVG",
+          "paragraphs": [
+            "Specifikace PDF dokáže nativně vkládat pouze datové proudy JPEG a PNG, takže formáty WebP, GIF, BMP a SVG musí být před vložením na stránku nejprve korektně dekódovány."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Podporované formáty",
+              "paragraphs": [
+                "Náš lokální převodník využívá funkce prohlížeče HTML5 createImageBitmap a Canvas k přesné normalizaci těchto formátů při současném zachování původní ostrosti nativních proudů JPEG a PNG."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: tvorba multiformátového nebo mřížkového PDF",
+          "paragraphs": [
+            "Připravte přehledný dokument PDF bez vodoznaků za méně než jednu minutu:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete Obrázek do PDF na PDF-Converter7 a přetáhněte soubory JPG, PNG, WebP, GIF, BMP nebo SVG.",
+            "Krok 2: Pomocí tlačítek Nahoru a Dolů vedle každého náhledu nastavte přesné pořadí stránek.",
+            "Krok 3: Zvolte rozměr papíru (A4, US Letter nebo Přizpůsobit) a okraj (Žádný, Malý nebo Střední).",
+            "Krok 4: Vyberte počet obrázků na stránku: 1 pro běžné dokumenty, 2 svisle pro průkazy nebo mřížku 4 pro přehledové listy.",
+            "Krok 5: Spusťte převod a uložte výsledné PDF přímo do svého zařízení."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktické příklady, časté chyby a ochrana soukromí",
+          "paragraphs": [
+            "Režim 2 svisle dá obě strany průkazu na A4 a mřížka 4 shrne dvanáct fotek na tři stránky.",
+            "Vyhněte se drobnému písmu v mřížce 4. Otočení opraví Rotate PDF, velikost Compress PDF — lokálně."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mohu v jednom souboru PDF míchat WebP, PNG, SVG a JPG?",
+          "answer": "Ano, jedna fronta přijímá všechny uvedené webové i desktopové grafické formáty současně."
+        },
+        {
+          "question": "Jak dám přední a zadní stranu karty na jednu stránku?",
+          "answer": "Nahrajte obě fotografie a v nastavení rozvržení zvolte možnost 2 obrázky svisle na stránku."
+        },
+        {
+          "question": "Mohu později vytáhnout text z vyfocených stránek?",
+          "answer": "Ano, spusťte výsledné PDF v nástroji OCR PDF nebo použijte Image to Text přímo na původním obrázku."
+        }
+      ],
+      "conclusion": [
+        "Spojení různých grafických formátů do čistého PDF s rozvržením 1, 2 nebo 4 obrázků zjednodušuje archivaci, podávání formulářů i tvorbu vizuálních přehledů. Otevřete Obrázek do PDF na PDF-Converter7 a vytvořte soubor zdarma v prohlížeči."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-16",
+      "sourceSlug": "how-to-convert-image-to-pdf",
+      "locale": "ur",
+      "slug": "tasveer-se-pdf-banayen-webp-png-svg-grid",
+      "title": "تصویر سے PDF کیسے بنائیں: JPG، PNG، WebP، GIF، BMP اور SVG",
+      "shortTitle": "تصویر سے PDF گائیڈ",
+      "category": "کنورژن گائیڈز",
+      "tags": [
+        "تصویر سے PDF",
+        "WebP سے PDF",
+        "SVG سے PDF",
+        "2-up CNIC گرڈ"
+      ],
+      "seoTitle": "تصویر سے PDF: JPG، PNG، WebP اور SVG یکجا کریں",
+      "seoDescription": "JPG، PNG، WebP، GIF، BMP اور SVG تصاویر کو براؤزر کے اندر ہی 1، 2 یا 4 تصویری گرڈ کے ساتھ صاف A4 یا Letter PDF میں تبدیل کریں—بغیر اپلوڈ اور بغیر واٹر مارک۔",
+      "keywords": [
+        "image to PDF kaise banayen",
+        "tasveer se PDF tarika",
+        "WebP to PDF Urdu",
+        "CNIC 2-up PDF"
+      ],
+      "featuredImageAlt": "1، 2 اور 4 تصاویر کے گرڈ لے آؤٹ کے ساتھ ملٹی فارمیٹ امیج ٹو PDF اسٹوڈیو",
+      "visualGuideAlt": "WebP، PNG، SVG اور HEIC نارملائزیشن اور 2-up و 4-up گرڈ دکھانے والا خاکہ",
+      "visualGuideCaption": "WebP، SVG، GIF، BMP، PNG، JPG اور HEIC تصاویر کو براؤزر میں یکساں کر کے 1، 2 یا 4 تصاویر کی شیٹ بنائیں۔",
+      "excerpt": "موبائل کی JPG تصاویر، PNG اسکرین شاٹس، WebP، GIF، BMP اور SVG فائلوں کو براؤزر میموری میں محفوظ طریقے سے A4 یا گرڈ PDF میں جوڑیں۔",
+      "readTime": "4 منٹ",
+      "intro": [
+        "آج کل موبائل کیمرے، براؤزر اور ڈیزائن ایپس صرف JPEG فارمیٹ استعمال نہیں کرتیں۔ اکثر ایک ہی فولڈر میں ویب سائٹ سے ڈاؤن لوڈ کی گئی WebP تصاویر، صاف PNG اسکرین شاٹس، GIF خاکے، BMP فائلیں اور SVG ویکٹر گرافکس اکٹھی موجود ہوتی ہیں۔",
+        "ان تمام مختلف فارمیٹس کو ایک پیشہ ورانہ PDF فائل میں تبدیل کرنے کا tarika بہت آسان ہے۔ اس سے تمام صفحات کا سائز ایک جیسا رہتا ہے اور آپ ایک ہی صفحے پر شناختی کارڈ یا CNIC کی دونوں طرف کی تصاویر بھی خوبصورت انداز میں رکھ سکتے ہیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "JPG سے آگے: WebP، PNG، GIF، BMP اور SVG کی صاف پروسیسنگ",
+          "paragraphs": [
+            "PDF معیار براہ راست صرف JPEG اور PNG ڈیٹا شامل کرتا ہے، اسی لیے WebP، GIF، BMP اور SVG تصاویر کو شامل karne سے پہلے ڈیکوڈ کرنا ضروری ہوتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "متنوع امیج فارمیٹس",
+              "paragraphs": [
+                "ٹول براؤزر Canvas سے تمام فارمیٹس صاف طور پر یکجا karta ہے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار طریقہ: ملٹی فارمیٹ یا گرڈ PDF kaise banayen",
+          "paragraphs": [
+            "ایک منٹ سے بھی کم وقت میں بغیر واٹر مارک کے صاف PDF تیار کریں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: PDF-Converter7 پر Image to PDF کھولیں اور اپنی JPG، PNG، WebP، GIF، BMP یا SVG فائلیں شامل کریں۔",
+            "مرحلہ 2: ہر تھمب نیل کے ساتھ اوپر اور نیچے بٹن سے صفحات کی صحیح ترتیب مقرر کریں۔",
+            "مرحلہ 3: صفحے کا سائز (A4، US Letter یا Fit) اور حاشیہ (کوئی نہیں، چھوٹا یا درمیانہ) منتخب کریں۔",
+            "مرحلہ 4: لے آؤٹ چنیں: عام دستاویز کے لیے 1 فی صفحہ، CNIC کے لیے 2 عمودی، یا ثبوتی شیٹ کے لیے 4 کا گرڈ۔",
+            "مرحلہ 5: کنورٹ بٹن دبائیں اور تیار PDF اپنے فون یا کمپیوٹر پر محفوظ کر لیں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "عملی مثالیں، عام غلطیاں اور پرائیویسی تحفظ",
+          "paragraphs": [
+            "2 عمودی CNIC کی دونوں طرف ایک A4 پر اور 4 کا گرڈ 12 تصاویر 3 صفحات پر رکھتا ہے۔",
+            "چھوٹے حروف 4 گرڈ میں نہ رکھیں۔ Rotate PDF سے سیدھا اور Compress PDF سے کم کریں؛ سب لوکل ہے."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا WebP، PNG، SVG اور JPG فائلیں ایک ہی PDF میں مل سکتی ہیں؟",
+          "answer": "جی ہاں، ایک ہی قطار میں یہ تمام مشہور فارمیٹس شامل کر ke PDF بنائی جا سکتی ہے۔"
+        },
+        {
+          "question": "شناختی کارڈ کا فرنٹ اور بیک ایک ہی صفحے پر کیسے رکھیں؟",
+          "answer": "دونوں تصاویر اپلوڈ کریں اور ترتیب میں 2 عمودی فی صفحہ منتخب کریں۔"
+        },
+        {
+          "question": "کیا PDF بنانے کے بعد تصویر سے متن نکالا جا سکتا ہے؟",
+          "answer": "جی ہاں، PDF کو OCR PDF میں چلائیں یا اصل تصویر پر Image to Text استعمال کریں۔"
+        }
+      ],
+      "conclusion": [
+        "مختلف فارمیٹ کی تصاویر کو 1، 2 یا 4 تصاویر والے منظم PDF میں بدلنے کا یہ محفوظ اور مفت tarika ہے جو درخواستوں اور آرکائیو کو آسان بنا دیتا ہے۔ ابھی PDF-Converter7 پر Image to PDF آزمائیں۔"
+      ]
+    }
+  }
+}

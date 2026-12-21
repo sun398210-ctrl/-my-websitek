@@ -1,0 +1,2692 @@
+{
+  "sourceId": "art-09",
+  "sourceSlug": "pdf-to-excel-extract-tables-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "es",
+      "slug": "pdf-a-excel-extraer-tablas-xlsx",
+      "title": "PDF a Excel: cómo extraer tablas PDF a hojas editables",
+      "shortTitle": "Guía PDF a Excel y tablas",
+      "category": "Guías de conversión",
+      "tags": [
+        "PDF a Excel",
+        "XLSX",
+        "CSV",
+        "Extracción de datos"
+      ],
+      "seoTitle": "PDF a Excel: Extraer tablas a XLSX y CSV gratis",
+      "seoDescription": "Extrae tablas financieras, facturas y columnas de PDF a hojas .xlsx y .csv nativas con celdas numéricas reales, sin subir archivos a servidores.",
+      "keywords": [
+        "PDF a Excel",
+        "extraer tablas de PDF a Excel",
+        "convertir PDF a XLSX gratis",
+        "extracto bancario PDF a Excel",
+        "PDF a CSV sin errores"
+      ],
+      "featuredImageAlt": "Extracción de columnas estructuradas desde informes PDF a libros Excel XLSX",
+      "visualGuideAlt": "Extracción espacial de tablas PDF a Excel convirtiendo coordenadas en hojas OpenXML XLSX numéricas",
+      "visualGuideCaption": "Salida real con 3 hojas, 26 filas alineadas y celdas numéricas válidas listas para fórmulas de Excel y exportación CSV.",
+      "excerpt": "Deja de copiar columnas rotas de PDF. Aprende cómo el agrupamiento por coordenadas reconstruye hojas Excel editables con números reales en el navegador.",
+      "readTime": "3 min",
+      "intro": [
+        "Quien haya copiado un estado financiero o factura desde un PDF a Excel conoce el problema: todas las columnas se mezclan en la columna A y los decimales se rompen.",
+        "Esta guía explica cómo reconstruir filas y columnas en hojas .xlsx y .csv nativas usando PDF-Converter7 sin subir datos bancarios a servidores externos."
+      ],
+      "sections": [
+        {
+          "heading": "Por qué copiar y pegar tablas PDF rompe las columnas",
+          "paragraphs": [
+            "Excel guarda celdas por fila y columna, mientras el PDF dibuja texto suelto en coordenadas X e Y sin indicar a qué columna pertenece cada cifra. PDF-Converter7 agrupa textos con la misma línea Y y detecta huecos horizontales para alinear cada columna correctamente."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Celdas numéricas reales para fórmulas SUM",
+              "paragraphs": [
+                "En lugar de guardar cantidades como texto plano, el constructor OpenXML detecta enteros y decimales (como 1,250.50) y los escribe como números reales para que SUM y promedios funcionen al instante, preservando códigos con ceros iniciales como texto."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: convertir tablas PDF a Excel (.xlsx y .csv)",
+          "paragraphs": [
+            "Extrae hojas limpias en tu navegador con total privacidad:"
+          ],
+          "bullets": [
+            "Paso 1: Abre PDF a Excel (o Extract Tables From PDF para JSON y Markdown) y suelta tu documento.",
+            "Paso 2: Pulsa convertir; PDF.js lee las coordenadas de texto localmente sin subidas.",
+            "Paso 3: Revisa la vista previa de filas y descarga el archivo .xlsx o el .csv UTF-8.",
+            "Paso 4: Ábrelo en Microsoft Excel, Google Sheets o LibreOffice Calc y aplica fórmulas."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ejemplos prácticos y errores habituales",
+          "paragraphs": [
+            "Contabilidad y auditorías: convierte facturas y extractos bancarios en .xlsx para aplicar tablas dinámicas sin teclear datos. Ingeniería y compras: compara catálogos de proveedores y luego reexporta con Excel a PDF.",
+            "Soluciones comunes: los PDF escaneados requieren OCR PDF previo para generar texto seleccionable; los extractos protegidos se desbloquean antes con Unlock PDF si tienes la contraseña."
+          ],
+          "bullets": [
+            "Revisa encabezados repetidos y congela la fila superior al abrir en Excel."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidad bancaria y procesamiento local",
+          "paragraphs": [
+            "Extractos bancarios, declaraciones fiscales y nóminas nunca deben pasar por servidores desconocidos. PDF-Converter7 analiza las coordenadas y genera el paquete .xlsx directamente en la memoria RAM del navegador, evitando costes por página de APIs en la nube."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Exportación extra en JSON y Markdown",
+              "paragraphs": [
+                "Si necesitas tablas estructuradas para código o documentación, utiliza Extract Tables From PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Crea un libro .xlsx real compatible con Excel?",
+          "answer": "Sí. Genera archivos OpenXML .xlsx estándar compatibles con Excel, Google Sheets, Numbers y LibreOffice Calc."
+        },
+        {
+          "question": "¿Funcionan las fórmulas SUM en los números extraídos?",
+          "answer": "Sí. Los números limpios y decimales se guardan como valores numéricos reales, no como texto plano."
+        },
+        {
+          "question": "¿Puedo obtener también CSV, JSON o Markdown?",
+          "answer": "Sí. PDF a Excel genera .xlsx y .csv; Extract Tables From PDF añade exportación JSON y Markdown."
+        }
+      ],
+      "conclusion": [
+        "Convierte informes PDF estáticos en hojas listas para calcular en segundos. Abre ahora [PDF a Excel](/pdf-to-excel) gratis y de forma privada en tu navegador."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "fr",
+      "slug": "pdf-vers-excel-extraire-tableaux-xlsx",
+      "title": "PDF vers Excel : extraire des tableaux PDF en feuilles modifiables",
+      "shortTitle": "Guide PDF vers Excel",
+      "category": "Guides de conversion",
+      "tags": [
+        "PDF vers Excel",
+        "XLSX",
+        "CSV",
+        "Extraction de données"
+      ],
+      "seoTitle": "PDF vers Excel : Extraire des tableaux XLSX et CSV",
+      "seoDescription": "Extrayez factures, relevés et tableaux PDF vers des fichiers .xlsx et .csv natifs avec de vrais nombres, localement sans envoi sur serveur.",
+      "keywords": [
+        "PDF vers Excel",
+        "extraire tableau PDF vers Excel",
+        "convertir PDF en XLSX gratuit",
+        "relevé bancaire PDF vers Excel",
+        "PDF vers CSV fiable"
+      ],
+      "featuredImageAlt": "Extraction de colonnes structurées depuis des rapports PDF vers Excel XLSX",
+      "visualGuideAlt": "Extraction spatiale PDF vers Excel convertissant des coordonnées en feuilles OpenXML XLSX numériques",
+      "visualGuideCaption": "Résultat réel : 3 feuilles, 26 lignes alignées et de vraies cellules numériques prêtes pour Excel et CSV.",
+      "excerpt": "Fini les colonnes cassées au copier-coller. Découvrez comment le regroupement par coordonnées recrée des tableaux Excel exploitables dans le navigateur.",
+      "readTime": "3 min",
+      "intro": [
+        "Copier un relevé financier d'un PDF vers Excel finit presque toujours de la même façon : tout s'empile dans la colonne A et les montants perdent leur format.",
+        "Ce guide explique comment reconstituer des feuilles .xlsx et .csv natives dans PDF-Converter7 tout en gardant vos documents comptables sur votre appareil."
+      ],
+      "sections": [
+        {
+          "heading": "Pourquoi le copier-coller casse les tableaux PDF",
+          "paragraphs": [
+            "Excel organise les données par lignes et colonnes, alors qu'un PDF dessine des étiquettes isolées à des coordonnées X et Y. PDF-Converter7 regroupe les éléments sur la même ligne Y et repère les espacements pour aligner les colonnes proprement."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Des nombres réels pour vos formules SOMME",
+              "paragraphs": [
+                "Notre générateur OpenXML reconnaît les entiers et décimales (comme 1 250,50) pour créer de vraies cellules numériques prêtes pour SOMME et les tableaux croisés dynamiques, tout en gardant les codes postaux en texte."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour convertir des tableaux PDF en Excel",
+          "paragraphs": [
+            "Extrayez vos tableaux localement dans le navigateur :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez PDF vers Excel (ou Extract Tables From PDF pour JSON et Markdown) et déposez votre fichier.",
+            "Étape 2 : Lancez la conversion ; PDF.js lit les coordonnées en local sans téléversement.",
+            "Étape 3 : Vérifiez l'aperçu puis téléchargez le classeur .xlsx ou le fichier .csv UTF-8.",
+            "Étape 4 : Ouvrez le fichier dans Excel, Google Sheets ou LibreOffice Calc et utilisez vos formules."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pratiques et problèmes courants",
+          "paragraphs": [
+            "Comptabilité et achats : convertissez factures et relevés bancaires en .xlsx pour filtrer et comparer les coûts sans ressaisie, puis réexportez via Excel vers PDF.",
+            "Solutions utiles : un document scanné demande d'abord un passage par OCR PDF ; un relevé protégé se déverrouille via Unlock PDF avec le mot de passe."
+          ],
+          "bullets": [
+            "Pensez à figer la ligne d'en-tête et à supprimer les sous-totaux répétés."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Confidentialité financière garantie en local",
+          "paragraphs": [
+            "Relevés bancaires, fiches de paie et bilans ne devraient jamais transiter par des serveurs tiers. PDF-Converter7 génère le fichier .xlsx entièrement dans la mémoire RAM du navigateur, gratuitement et sans facturation à la page."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Formats JSON et Markdown supplémentaires",
+              "paragraphs": [
+                "Pour intégrer vos tableaux dans une documentation ou un script, utilisez Extract Tables From PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Le fichier créé est-il un vrai classeur .xlsx ?",
+          "answer": "Oui. Il s'agit d'un fichier OpenXML .xlsx compatible avec Excel, Google Sheets, Apple Numbers et LibreOffice Calc."
+        },
+        {
+          "question": "Les formules SOMME fonctionnent-elles sur les chiffres ?",
+          "answer": "Oui. Les valeurs numériques propres sont écrites comme vrais nombres Excel et non comme simple texte."
+        },
+        {
+          "question": "Puis-je aussi exporter en CSV, JSON ou Markdown ?",
+          "answer": "Oui. PDF vers Excel exporte .xlsx et .csv ; Extract Tables From PDF ajoute JSON et Markdown."
+        }
+      ],
+      "conclusion": [
+        "Transformez vos tableaux PDF figés en feuilles Excel prêtes au calcul en quelques secondes. Ouvrez [PDF vers Excel](/pdf-to-excel) gratuitement et en toute confidentialité."
+      ]
+    },
+    "de": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "de",
+      "slug": "pdf-in-excel-tabellen-extrahieren-xlsx",
+      "title": "PDF in Excel: Tabellen in bearbeitbare XLSX-Dateien extrahieren",
+      "shortTitle": "PDF-in-Excel-Tabellenleitfaden",
+      "category": "Konvertierungsleitfäden",
+      "tags": [
+        "PDF in Excel",
+        "XLSX",
+        "CSV",
+        "Datenextraktion"
+      ],
+      "seoTitle": "PDF in Excel: Tabellen kostenlos in XLSX & CSV",
+      "seoDescription": "Extrahieren Sie Finanztabellen, Rechnungen und Spalten aus PDFs in echte .xlsx- und .csv-Dateien mit Zahlenwerten – lokal ohne Server-Upload.",
+      "keywords": [
+        "PDF in Excel",
+        "Tabellen aus PDF in Excel",
+        "PDF in XLSX kostenlos",
+        "Kontoauszug PDF in Excel",
+        "PDF in CSV umwandeln"
+      ],
+      "featuredImageAlt": "Extraktion strukturierter Spalten aus PDF-Berichten in Excel-XLSX-Mappen",
+      "visualGuideAlt": "Räumliche Tabellenextraktion von PDF nach Excel mit echten OpenXML-XLSX-Zahlenzellen",
+      "visualGuideCaption": "Reale Ausgabe mit 3 Arbeitsblättern, 26 ausgerichteten Zeilen und echten Zahlenwerten für Excel-Formeln und CSV.",
+      "excerpt": "Schluss mit zerstörten Spalten beim Kopieren. Erfahren Sie, wie Koordinaten-Clustering saubere Excel-Tabellen mit echten Zahlen im Browser erzeugt.",
+      "readTime": "3 min",
+      "intro": [
+        "Wer schon einmal einen Kontoauszug oder eine Preisliste aus einer PDF-Datei in Excel kopiert hat, kennt das Chaos: Alle Werte landen in Spalte A.",
+        "Dieser Leitfaden zeigt, wie Sie Tabellen mit PDF-Converter7 sauber in echte .xlsx- und .csv-Dateien umwandeln – ganz ohne Upload sensibler Finanzdaten."
+      ],
+      "sections": [
+        {
+          "heading": "Warum Kopieren aus PDF-Tabellen Spalten zerstört",
+          "paragraphs": [
+            "Excel speichert Daten in Zeilen und Spalten, während PDFs nur Textstücke an X- und Y-Koordinaten zeichnen. PDF-Converter7 gruppiert Texte auf gleicher Y-Höhe und trennt Zellen anhand horizontaler Lücken automatisch."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Echte Zahlenzellen für SUMME-Formeln",
+              "paragraphs": [
+                "Der OpenXML-Generator erkennt Ganz- und Dezimalzahlen wie 1,250.50 als echte numerische Excel-Werte, damit SUMME sofort funktioniert. Kennungen mit führenden Nullen bleiben sicher als Text erhalten."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: PDF-Tabellen in Excel umwandeln",
+          "paragraphs": [
+            "Extrahieren Sie Tabellen direkt im Browser:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffnen Sie PDF in Excel (oder Extract Tables From PDF für JSON/Markdown) und laden Sie Ihre Datei.",
+            "Schritt 2: Starten Sie den Vorgang; PDF.js liest alle Positionen lokal ohne Server-Upload.",
+            "Schritt 3: Prüfen Sie die Vorschau und laden Sie die .xlsx- oder UTF-8-.csv-Datei herunter.",
+            "Schritt 4: Öffnen Sie das Ergebnis in Excel, Google Sheets oder LibreOffice Calc für Formeln."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praxisbeispiele und häufige Probleme",
+          "paragraphs": [
+            "Buchhaltung und Einkauf: Überführen Sie Rechnungen und Kontoauszüge direkt in .xlsx für Pivot-Tabellen oder vergleichen Sie Lieferantenpreise, bevor Sie Änderungen über Excel in PDF zurückspeichern.",
+            "Typische Fixes: Gescannte Belege benötigen zuvor OCR PDF für auswählbaren Text. Geschützte Auszüge entsperren Sie vorher per Unlock PDF mit Ihrem Passwort.",
+            "Achten Sie nach dem Export auf konsistente Währungssymbole, Dezimaltrennzeichen und Datumsformate, bevor Sie Quartalsberichte oder Steuerunterlagen final in Pivot-Tabellen oder Buchhaltungssoftware weiterverarbeiten."
+          ],
+          "bullets": [
+            "Fixieren Sie nach dem Öffnen die Kopfzeile und löschen Sie doppelte Seitensummen."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Datenschutz für Finanz- und Buchhaltungsdaten",
+          "paragraphs": [
+            "Kontoauszüge, Steuerunterlagen und Gehaltslisten gehören nicht auf fremde Server. PDF-Converter7 baut das .xlsx-Archiv vollständig im lokalen Browser-RAM – kostenlos und ohne Gebühren pro Seite.",
+            "Selbst lange Monatsauszüge landen seitenweise sauber auf eigenen Tabellenblättern."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Zusätzliche Exporte in JSON und Markdown",
+              "paragraphs": [
+                "Für Entwickler und technische Dokumentation steht Extract Tables From PDF bereit."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Erstellt das Tool eine echte .xlsx-Arbeitsmappe?",
+          "answer": "Ja. Die erzeugte OpenXML-.xlsx-Datei läuft in Excel, Google Sheets, Numbers und LibreOffice Calc."
+        },
+        {
+          "question": "Funktionieren SUMME-Formeln mit den Zahlen?",
+          "answer": "Ja. Saubere Zahlen und Dezimalwerte werden als echte Excel-Zahlen statt Text gespeichert."
+        },
+        {
+          "question": "Gibt es auch CSV, JSON oder Markdown?",
+          "answer": "Ja. PDF in Excel liefert .xlsx und .csv; Extract Tables From PDF bietet zusätzlich JSON und Markdown."
+        }
+      ],
+      "conclusion": [
+        "Verwandeln Sie starre PDF-Tabellen in Sekunden in rechenfertige Tabellenblätter. Öffnen Sie [PDF in Excel](/pdf-to-excel) jetzt kostenlos und privat im Browser."
+      ]
+    },
+    "it": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "it",
+      "slug": "pdf-in-excel-estrarre-tabelle-xlsx",
+      "title": "PDF in Excel: estrarre tabelle PDF in fogli modificabili",
+      "shortTitle": "Guida PDF in Excel e tabelle",
+      "category": "Guide alla conversione",
+      "tags": [
+        "PDF in Excel",
+        "XLSX",
+        "CSV",
+        "Estrazione dati"
+      ],
+      "seoTitle": "PDF in Excel: Estrai tabelle in XLSX e CSV gratis",
+      "seoDescription": "Estrai tabelle finanziarie, fatture e colonne da PDF in file .xlsx e .csv nativi con numeri reali, localmente nel browser senza caricare file.",
+      "keywords": [
+        "PDF in Excel",
+        "estrarre tabelle PDF in Excel",
+        "convertire PDF in XLSX gratis",
+        "estratto conto PDF in Excel",
+        "PDF in CSV affidabile"
+      ],
+      "featuredImageAlt": "Estrazione di colonne strutturate da report PDF in cartelle Excel XLSX",
+      "visualGuideAlt": "Estrazione spaziale PDF in Excel che trasforma coordinate in fogli OpenXML XLSX numerici",
+      "visualGuideCaption": "Risultato reale con 3 fogli, 26 righe allineate e celle numeriche valide pronte per formule Excel e CSV.",
+      "excerpt": "Basta colonne rotte col copia-incolla. Scopri come il raggruppamento per coordinate ricostruisce fogli Excel con numeri veri nel browser.",
+      "readTime": "3 min",
+      "intro": [
+        "Chiunque abbia copiato un bilancio o una fattura da PDF a Excel conosce il caos: tutte le colonne collassano nella colonna A e i decimali si rompono.",
+        "Questa guida spiega come ricreare fogli .xlsx e .csv nativi su PDF-Converter7 mantenendo i tuoi estratti conto al sicuro sul dispositivo."
+      ],
+      "sections": [
+        {
+          "heading": "Perché il copia-incolla rovina le tabelle PDF",
+          "paragraphs": [
+            "Excel organizza i dati per righe e colonne, mentre un PDF posiziona testo libero su coordinate X e Y. PDF-Converter7 raggruppa le etichette sulla stessa riga Y e separa le celle sfruttando gli spazi orizzontali."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Celle numeriche reali per la formula SOMMA",
+              "paragraphs": [
+                "Il motore OpenXML riconosce numeri interi e decimali (come 1,250.50) e li salva come veri valori numerici così SOMMA e tabelle pivot funzionano subito, lasciando come testo i codici con zeri iniziali."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo passo: convertire tabelle PDF in Excel",
+          "paragraphs": [
+            "Estrai fogli puliti direttamente nel browser:"
+          ],
+          "bullets": [
+            "Passo 1: Apri PDF in Excel (o Extract Tables From PDF per JSON e Markdown) e carica il file.",
+            "Passo 2: Avvia l'estrazione; PDF.js legge le coordinate in locale senza invii esterni.",
+            "Passo 3: Controlla l'anteprima e scarica il file .xlsx o .csv UTF-8.",
+            "Passo 4: Apri il risultato in Excel, Google Sheets o LibreOffice Calc per le formule."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Esempi pratici e soluzioni agli errori",
+          "paragraphs": [
+            "Contabilità e acquisti: trasforma fatture ed estratti conto in .xlsx per analisi rapide senza riscrivere i dati, poi riesporta con Excel in PDF.",
+            "Rimedi utili: le fatture scansionate richiedono prima OCR PDF; i documenti con password si sbloccano prima con Unlock PDF."
+          ],
+          "bullets": [
+            "Blocca la riga di intestazione e rimuovi i subtotali ripetuti su più pagine."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacy finanziaria locale garantita",
+          "paragraphs": [
+            "Estratti conto, tasse e buste paga non dovrebbero mai transitare su server sconosciuti. PDF-Converter7 genera l'archivio .xlsx interamente nella RAM del browser, gratis e senza limiti per pagina."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Esportazione aggiuntiva in JSON e Markdown",
+              "paragraphs": [
+                "Per sviluppatori o documentazione strutturata usa Extract Tables From PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF in Excel genera una vera cartella .xlsx?",
+          "answer": "Sì. Produce un file OpenXML .xlsx standard compatibile con Excel, Google Sheets, Numbers e LibreOffice Calc."
+        },
+        {
+          "question": "Le formule SOMMA funzionano sui numeri estratti?",
+          "answer": "Sì. I valori numerici puliti vengono scritti come numeri reali in Excel, non come testo."
+        },
+        {
+          "question": "Posso scaricare anche CSV, JSON o Markdown?",
+          "answer": "Sì. PDF in Excel genera .xlsx e .csv; Extract Tables From PDF aggiunge JSON e Markdown."
+        }
+      ],
+      "conclusion": [
+        "Trasforma tabelle PDF statiche in fogli di calcolo pronti all'uso in pochi secondi. Apri [PDF in Excel](/pdf-to-excel) gratis e in locale."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "pt",
+      "slug": "pdf-para-excel-extrair-tabelas-xlsx",
+      "title": "PDF para Excel: extrair tabelas PDF em planilhas editáveis",
+      "shortTitle": "Guia PDF para Excel e tabelas",
+      "category": "Guias de conversão",
+      "tags": [
+        "PDF para Excel",
+        "XLSX",
+        "CSV",
+        "Extração de dados"
+      ],
+      "seoTitle": "PDF para Excel: Extraia tabelas para XLSX e CSV",
+      "seoDescription": "Extraia tabelas financeiras, faturas e colunas de PDFs para planilhas .xlsx e .csv nativas com números reais, localmente sem enviar ao servidor.",
+      "keywords": [
+        "PDF para Excel",
+        "extrair tabela PDF para Excel",
+        "converter PDF em XLSX grátis",
+        "extrato bancário PDF para Excel",
+        "PDF para CSV online"
+      ],
+      "featuredImageAlt": "Extração de colunas estruturadas de relatórios PDF para planilhas Excel XLSX",
+      "visualGuideAlt": "Extração espacial PDF para Excel convertendo coordenadas em planilhas OpenXML XLSX numéricas",
+      "visualGuideCaption": "Saída real com 3 planilhas, 26 linhas alinhadas e células numéricas válidas prontas para fórmulas Excel e CSV.",
+      "excerpt": "Chega de colunas quebradas ao copiar e colar. Veja como o agrupamento por coordenadas cria planilhas Excel editáveis com números reais no navegador.",
+      "readTime": "3 min",
+      "intro": [
+        "Quem já copiou um extrato bancário ou fatura de um PDF para o Excel conhece o caos: tudo cai na coluna A e os números perdem formatação.",
+        "Este guia mostra como reconstruir planilhas .xlsx e .csv nativas no PDF-Converter7 mantendo seus documentos financeiros apenas no seu dispositivo."
+      ],
+      "sections": [
+        {
+          "heading": "Por que copiar e colar tabelas PDF quebra colunas",
+          "paragraphs": [
+            "O Excel usa linhas e colunas, enquanto o PDF apenas desenha rótulos soltos em coordenadas X e Y. O PDF-Converter7 agrupa textos na mesma linha Y e usa os espaços horizontais para alinhar cada coluna corretamente."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Células numéricas reais para fórmulas SOMA",
+              "paragraphs": [
+                "Nosso gerador OpenXML detecta inteiros e decimais (como 1,250.50) e grava números reais para que SOMA e tabelas dinâmicas funcionem na hora, mantendo códigos com zeros à esquerda como texto."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: converter tabelas PDF em Excel",
+          "paragraphs": [
+            "Extraia planilhas limpas direto no navegador:"
+          ],
+          "bullets": [
+            "Passo 1: Abra PDF para Excel (ou Extract Tables From PDF para JSON e Markdown) e envie o arquivo.",
+            "Passo 2: Clique em converter; o PDF.js lê as coordenadas localmente sem uploads.",
+            "Passo 3: Confira a prévia das linhas e baixe o arquivo .xlsx ou .csv UTF-8.",
+            "Passo 4: Abra no Excel, Google Sheets ou LibreOffice Calc e aplique suas fórmulas."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemplos práticos e correções comuns",
+          "paragraphs": [
+            "Contabilidade e compras: converta faturas e extratos em .xlsx para auditar gastos sem redigitar, depois exporte de volta via Excel para PDF.",
+            "Soluções rápidas: documentos escaneados pedem OCR PDF antes para criar texto selecionável; extratos com senha são abertos antes via Unlock PDF."
+          ],
+          "bullets": [
+            "Congele a linha de cabeçalho e apague subtotais repetidos de rodapés."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidade financeira garantida localmente",
+          "paragraphs": [
+            "Extratos bancários, impostos e folhas de pagamento não devem passar por servidores de terceiros. O PDF-Converter7 monta o .xlsx na memória RAM do navegador, grátis e sem cobrança por página."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Exportação extra em JSON e Markdown",
+              "paragraphs": [
+                "Para automação e documentação técnica, use Extract Tables From PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "A ferramenta cria uma planilha .xlsx autêntica?",
+          "answer": "Sim. Ela gera arquivos OpenXML .xlsx compatíveis com Excel, Google Sheets, Numbers e LibreOffice Calc."
+        },
+        {
+          "question": "As fórmulas SOMA funcionam nos números extraídos?",
+          "answer": "Sim. Números limpos e decimais são gravados como valores numéricos reais no Excel, não como texto."
+        },
+        {
+          "question": "Posso exportar também CSV, JSON ou Markdown?",
+          "answer": "Sim. PDF para Excel exporta .xlsx e .csv; Extract Tables From PDF acrescenta JSON e Markdown."
+        }
+      ],
+      "conclusion": [
+        "Transforme tabelas PDF fixas em planilhas prontas para cálculo em segundos. Abra [PDF para Excel](/pdf-to-excel) grátis e em privado no navegador."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "nl",
+      "slug": "pdf-naar-excel-tabellen-extraheren-xlsx",
+      "title": "PDF naar Excel: tabellen omzetten naar bewerkbare XLSX",
+      "shortTitle": "Gids PDF naar Excel",
+      "category": "Conversiegidsen",
+      "tags": [
+        "PDF naar Excel",
+        "XLSX",
+        "CSV",
+        "Gegevensextractie"
+      ],
+      "seoTitle": "PDF naar Excel: Tabellen gratis naar XLSX en CSV",
+      "seoDescription": "Haal financiële tabellen, facturen en kolommen uit PDF naar echte .xlsx- en .csv-bestanden met echte getallen, lokaal in je browser zonder upload.",
+      "keywords": [
+        "PDF naar Excel",
+        "tabellen uit PDF halen",
+        "PDF naar XLSX gratis",
+        "bankafschrift PDF naar Excel",
+        "PDF naar CSV omzetten"
+      ],
+      "featuredImageAlt": "Extractie van gestructureerde kolommen uit PDF-rapporten naar Excel XLSX",
+      "visualGuideAlt": "Ruimtelijke PDF-naar-Excel-extractie naar echte OpenXML XLSX-werkbladen",
+      "visualGuideCaption": "Live resultaat met 3 werkbladen, 26 uitgelijnde rijen en echte numerieke cellen klaar voor Excel-formules en CSV.",
+      "excerpt": "Stop met gebroken kolommen na kopiëren. Ontdek hoe coördinaatgroepering schone Excel-tabellen met echte getallen bouwt in je browser.",
+      "readTime": "3 min",
+      "intro": [
+        "Wie ooit een bankafschrift of factuur uit een PDF naar Excel kopieerde kent het probleem: alles belandt in kolom A en getallen breken.",
+        "Deze gids legt uit hoe PDF-Converter7 schone .xlsx- en .csv-bestanden bouwt terwijl vertrouwelijke cijfers lokaal op je apparaat blijven."
+      ],
+      "sections": [
+        {
+          "heading": "Waarom kopiëren uit PDF-tabellen kolommen breekt",
+          "paragraphs": [
+            "Excel werkt met rijen en kolommen, terwijl PDF losse tekst op X- en Y-coördinaten tekent. PDF-Converter7 groepeert regels op gelijke Y-hoogte en gebruikt witruimte om kolommen zuiver uit te lijnen.",
+            "Ook bij grote tabellen uit software zoals SAP of QuickBooks blijft de structuur goed leesbaar."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Echte getallen voor SOM-formules",
+              "paragraphs": [
+                "Onze OpenXML-bouwer herkent gehele getallen en decimalen (zoals 1,250.50) als echte numerieke cellen zodat SOM direct werkt, terwijl postcodes met voorloopnullen tekst blijven."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap: PDF-tabellen naar Excel",
+          "paragraphs": [
+            "Haal schone werkbladen lokaal uit je PDF:"
+          ],
+          "bullets": [
+            "Stap 1: Open PDF naar Excel (of Extract Tables From PDF voor JSON/Markdown) en upload het bestand.",
+            "Stap 2: Start de extractie; PDF.js leest posities lokaal zonder serverupload.",
+            "Stap 3: Bekijk de rijvoorvertoning en download het .xlsx- of UTF-8-.csv-bestand.",
+            "Stap 4: Open in Excel, Google Sheets of LibreOffice Calc en gebruik formules."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktijkvoorbeelden en veelvoorkomende fixes",
+          "paragraphs": [
+            "Boekhouding en inkoop: zet facturen en afschriften om naar .xlsx voor draaitabellen zonder overtypen en exporteer weer via Excel naar PDF.",
+            "Handige oplossingen: gescande bonnen hebben eerst OCR PDF nodig; beveiligde afschriften open je vooraf met Unlock PDF.",
+            "Controleer na de export op consistente valutatekens, decimalen en datumnotaties voordat je kwartaalcijfers of belastingoverzichten verder verwerkt in draaitabellen of een boekhoudpakket."
+          ],
+          "bullets": [
+            "Zet de koprij vast en verwijder dubbele paginatotalen."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Financiële privacy in je eigen browser",
+          "paragraphs": [
+            "Bankafschriften en loonlijsten horen niet op vreemde servers. PDF-Converter7 maakt het .xlsx-pakket volledig in het browsergeheugen, gratis en zonder kosten per pagina.",
+            "Ook bij grote maandoverzichten met meerdere pagina's blijft elke PDF-pagina netjes op een eigen tabblad bewaard, zodat je directe vergelijkingen maakt zonder overtypen en zonder abonnementskosten."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Extra export in JSON en Markdown",
+              "paragraphs": [
+                "Gebruik Extract Tables From PDF voor code of technische documentatie."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Maakt de tool een echt .xlsx-bestand?",
+          "answer": "Ja. Het is een standaard OpenXML .xlsx-werkmap voor Excel, Google Sheets, Numbers en LibreOffice Calc."
+        },
+        {
+          "question": "Werken SOM-formules op geëxtraheerde cijfers?",
+          "answer": "Ja. Schone getallen en decimalen worden als echte numerieke waarden opgeslagen."
+        },
+        {
+          "question": "Kan ik ook CSV, JSON of Markdown krijgen?",
+          "answer": "Ja. PDF naar Excel levert .xlsx en .csv; Extract Tables From PDF voegt JSON en Markdown toe."
+        }
+      ],
+      "conclusion": [
+        "Zet vaste PDF-tabellen binnen seconden om in rekenklare werkbladen. Open [PDF naar Excel](/pdf-to-excel) gratis en privé in je browser. Voeg bij gescande rekeningen altijd eerst OCR PDF toe."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "ru",
+      "slug": "pdf-v-excel-izvlech-tablicy-xlsx",
+      "title": "PDF в Excel: как извлечь таблицы в редактируемый XLSX",
+      "shortTitle": "Гид PDF в Excel и таблицы",
+      "category": "Руководства по конвертации",
+      "tags": [
+        "PDF в Excel",
+        "XLSX",
+        "CSV",
+        "Извлечение данных"
+      ],
+      "seoTitle": "PDF в Excel: Извлечь таблицы в XLSX и CSV бесплатно",
+      "seoDescription": "Извлекайте финансовые таблицы, счета и столбцы из PDF в настоящие файлы .xlsx и .csv с числовыми ячейками локально без отправки на сервер.",
+      "keywords": [
+        "PDF в Excel",
+        "извлечь таблицы из PDF",
+        "конвертировать PDF в XLSX",
+        "выписка банка PDF в Excel",
+        "PDF в CSV без ошибок"
+      ],
+      "featuredImageAlt": "Извлечение структурированных столбцов из PDF-отчётов в книги Excel XLSX",
+      "visualGuideAlt": "Пространственное извлечение таблиц PDF в Excel с числовыми листами OpenXML XLSX",
+      "visualGuideCaption": "Реальный вывод: 3 листа, 26 выровненных строк и настоящие числовые ячейки для формул Excel и CSV.",
+      "excerpt": "Забудьте о сломанных столбцах при копировании. Узнайте, как группировка по координатам воссоздаёт таблицы Excel с реальными числами прямо в браузере.",
+      "readTime": "3 мин",
+      "intro": [
+        "Кто копировал выписку или счёт из PDF в Excel, знает проблему: все столбцы слипаются в колонку A, а формулы не работают.",
+        "В этом руководстве показано, как получить чистые .xlsx и .csv в PDF-Converter7 без отправки финансовых документов на сторонние серверы."
+      ],
+      "sections": [
+        {
+          "heading": "Почему копирование ломает таблицы из PDF",
+          "paragraphs": [
+            "Excel хранит данные по строкам и столбцам, а PDF рисует фрагменты текста по координатам X и Y. PDF-Converter7 группирует элементы на одной высоте Y и разделяет столбцы по горизонтальным промежуткам.",
+            "Таблицы из большинства бухгалтерских программ вроде QuickBooks и SAP корректно разделяются на аккуратные столбцы."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Настоящие числа для формулы СУММ",
+              "paragraphs": [
+                "Генератор OpenXML распознаёт целые и десятичные числа (например 1,250.50) и записывает их как реальные числовые значения, чтобы формулы работали сразу. Коды с ведущими нулями остаются текстом."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошагово: извлечение таблиц PDF в Excel",
+          "paragraphs": [
+            "Получите готовые таблицы прямо в браузере:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте PDF в Excel (или Extract Tables From PDF для JSON и Markdown) и загрузите файл.",
+            "Шаг 2: Нажмите старт; PDF.js читает координаты локально без загрузки в сеть.",
+            "Шаг 3: Просмотрите превью строк и скачайте .xlsx или UTF-8 .csv.",
+            "Шаг 4: Откройте файл в Excel, Google Sheets или LibreOffice Calc и применяйте формулы."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Примеры использования и решение проблем",
+          "paragraphs": [
+            "Бухгалтерия и закупки: преобразуйте счета и банковские выписки в .xlsx для сводных таблиц без ручного набора, а потом возвращайте в PDF через Excel в PDF.",
+            "Полезные решения: сканы требуют предварительного OCR PDF, а защищённые выписки открываются через Unlock PDF с паролем.",
+            "После экспорта проверьте единый формат валют, десятичных разделителей и дат перед использованием сводных таблиц, квартальных отчётов или импортом данных в бухгалтерские программы."
+          ],
+          "bullets": [
+            "Закрепите строку заголовка и удалите повторяющиеся промежуточные итоги."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Финансовая приватность на вашем устройстве",
+          "paragraphs": [
+            "Выписки, налоги и ведомости не должны попадать на чужие серверы. PDF-Converter7 собирает .xlsx полностью в памяти браузера — бесплатно и без оплаты за страницу.",
+            "Даже для объёмных ежемесячных выписок каждая страница PDF аккуратно сохраняется на отдельном листе, позволяя сверять операции без ручного набора и платных подписок."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Дополнительный экспорт в JSON и Markdown",
+              "paragraphs": [
+                "Для кода и документации воспользуйтесь Extract Tables From PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Создаётся ли настоящий файл .xlsx?",
+          "answer": "Да. Это стандартная книга OpenXML .xlsx для Excel, Google Sheets, Numbers и LibreOffice Calc."
+        },
+        {
+          "question": "Работают ли формулы СУММ с числами?",
+          "answer": "Да. Числовые значения записываются как настоящие числа Excel, а не обычный текст."
+        },
+        {
+          "question": "Можно ли также получить CSV, JSON или Markdown?",
+          "answer": "Да. PDF в Excel даёт .xlsx и .csv, а Extract Tables From PDF добавляет JSON и Markdown."
+        }
+      ],
+      "conclusion": [
+        "Превращайте статичные таблицы PDF в рабочие книги Excel за секунды. Откройте [PDF в Excel](/pdf-to-excel) бесплатно и приватно в браузере. Для бумажных сканов предварительно используйте OCR PDF."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "ar",
+      "slug": "tahwil-pdf-ila-excel-istikhraj-jadawil",
+      "title": "تحويل PDF إلى Excel: استخراج الجداول إلى ملفات XLSX",
+      "shortTitle": "دليل PDF إلى Excel والجداول",
+      "category": "أدلة التحويل",
+      "tags": [
+        "PDF إلى Excel",
+        "XLSX",
+        "CSV",
+        "استخراج البيانات"
+      ],
+      "seoTitle": "تحويل PDF إلى Excel: استخرج الجداول لملف XLSX وCSV",
+      "seoDescription": "استخرج الجداول المالية والفواتير والأعمدة من PDF إلى ملفات .xlsx و.csv أصلية بأرقام حقيقية محلياً في المتصفح دون رفع الملفات.",
+      "keywords": [
+        "تحويل PDF إلى Excel",
+        "استخراج الجداول من PDF",
+        "PDF إلى XLSX مجاناً",
+        "كشف حساب PDF إلى Excel",
+        "تحويل PDF إلى CSV"
+      ],
+      "featuredImageAlt": "استخراج الأعمدة المنظمة من تقارير PDF إلى مصنفات Excel XLSX",
+      "visualGuideAlt": "استخراج مكاني لجداول PDF إلى Excel وتحويل الإحداثيات إلى أوراق OpenXML رقمية",
+      "visualGuideCaption": "مخرجات فعلية تضم 3 أوراق عمل و26 صفاً متناسقاً وخلايا رقمية حقيقية جاهزة لصيغ Excel وCSV.",
+      "excerpt": "توقف عن نسخ الأعمدة المكسورة من PDF. تعرّف كيف يعيد التجميع المكاني بناء جداول Excel بأرقام حقيقية داخل المتصفح.",
+      "readTime": "3 دقائق",
+      "intro": [
+        "عند نسخ كشف حساب أو فاتورة من PDF إلى Excel تتكدس البيانات غالباً في العمود A وتتعطل الصيغ الحسابية.",
+        "يشرح هذا الدليل طريقة إنشاء ملفات .xlsx و.csv أصلية عبر PDF-Converter7 دون رفع بياناتك المالية إلى أي خادم خارجي."
+      ],
+      "sections": [
+        {
+          "heading": "لماذا يفسد النسخ واللصق أعمدة PDF",
+          "paragraphs": [
+            "يخزّن Excel البيانات في صفوف وأعمدة بينما يرسم PDF النصوص وفق إحداثيات X وY منفصلة. يجمع PDF-Converter7 العناصر على نفس خط Y ويفصل الخلايا بناءً على الفراغات الأفقية لمحاذاة الأعمدة بدقة.",
+            "تُفصل الجداول الصادرة من أغلب برامج المحاسبة والبنوك إلى أعمدة واضحة وسهلة الفرز والمراجعة."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "أرقام حقيقية تعمل مع معادلات SUM",
+              "paragraphs": [
+                "يكتشف منشئ OpenXML الأعداد الصحيحة والعشرية (مثل 1,250.50) ويكتبها كقيم رقمية فعلية داخل Excel مع حفظ الرموز ذات الأصفار البادئة كنص آمن."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات استخراج جداول PDF إلى Excel",
+          "paragraphs": [
+            "استخرج الجداول مباشرة داخل متصفحك بخصوصية:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح PDF إلى Excel (أو Extract Tables From PDF لملفات JSON وMarkdown) وأضف ملفك.",
+            "الخطوة 2: ابدأ التحويل ليقرأ PDF.js الإحداثيات محلياً دون رفع الملف.",
+            "الخطوة 3: راجع معاينة الصفوف ثم حمّل .xlsx أو ملف .csv بترميز UTF-8.",
+            "الخطوة 4: افتح الملف في Excel أو Google Sheets أو LibreOffice وطبّق الصيغ."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "أمثلة عملية وحلول المشكلات الشائعة",
+          "paragraphs": [
+            "المحاسبة والمشتريات: حوّل الفواتير وكشوف الحساب إلى .xlsx لتحليل المصروفات دون إعادة كتابة ثم صدّر النتائج عبر Excel إلى PDF.",
+            "الحلول السريعة: تتطلب الفواتير الممسوحة ضوئياً تشغيل OCR PDF أولاً، وتُفك الملفات المحمية باستخدام Unlock PDF.",
+            "تحقق بعد التصدير من توحيد رموز العملات والفواصل العشرية وتنسيق التواريخ قبل اعتماد الجداول في التقارير الفصلية أو استيرادها إلى برامج المحاسبة والجداول المحورية."
+          ],
+          "bullets": [
+            "ثبّت صف العناوين واحذف المجاميع المتكررة في تذييل الصفحات."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "خصوصية مالية محلية مضمونة",
+          "paragraphs": [
+            "كشوف الحساب والرواتب والضرائب يجب ألا تصل لخوادم مجهولة. ينشئ PDF-Converter7 ملف .xlsx بالكامل في ذاكرة المتصفح مجاناً دون رسوم لكل صفحة.",
+            "حتى في كشوف الحسابات الشهرية الطويلة، تُحفظ كل صفحة PDF في ورقة مستقلة مرتبة لتسهيل المطابقة المالية بدون إعادة كتابة أو اشتراكات شهرية مكلفة."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "تصدير إضافي بصيغ JSON وMarkdown",
+              "paragraphs": [
+                "لاستخدام الجداول في البرمجة أو التوثيق جرّب Extract Tables From PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل ينشئ المحوّل ملف .xlsx حقيقياً؟",
+          "answer": "نعم، ينتج ملف OpenXML .xlsx متوافقاً مع Excel وGoogle Sheets وNumbers وLibreOffice Calc."
+        },
+        {
+          "question": "هل تعمل معادلات SUM على الأرقام؟",
+          "answer": "نعم، تُحفظ الأرقام النظيفة والعشرية كقيم رقمية حقيقية وليست نصوصاً."
+        },
+        {
+          "question": "هل يتوفر تصدير CSV وJSON وMarkdown؟",
+          "answer": "نعم، يوفر PDF إلى Excel صيغتي .xlsx و.csv بينما يضيف Extract Tables From PDF صيغتي JSON وMarkdown."
+        }
+      ],
+      "conclusion": [
+        "حوّل جداول PDF الثابتة إلى جداول Excel قابلة للحساب في ثوانٍ. افتح [PDF إلى Excel](/pdf-to-excel) مجاناً وبخصوصية تامة. للمستندات الورقية الممسوحة استخدم OCR PDF أولاً."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "zh",
+      "slug": "pdf-zhuan-excel-tiqu-biaoge-xlsx",
+      "title": "PDF 转 Excel：将 PDF 表格提取为可编辑表格",
+      "shortTitle": "PDF 转 Excel 提取指南",
+      "category": "格式转换指南",
+      "tags": [
+        "PDF转Excel",
+        "XLSX",
+        "CSV",
+        "表格提取"
+      ],
+      "seoTitle": "PDF 转 Excel：免费提取表格为 XLSX 与 CSV",
+      "seoDescription": "在浏览器本地从 PDF 报告、发票和银行对账单中精准提取表格为原生 .xlsx 与 .csv 文件，保留真实数字格式且无需上传任何文件到远程服务器，保护财务隐私安全。",
+      "keywords": [
+        "PDF 转 Excel",
+        "提取 PDF 表格",
+        "PDF 转 XLSX 免费",
+        "账单 PDF 转 Excel"
+      ],
+      "featuredImageAlt": "将 PDF 报告中的结构化列提取为 Excel XLSX 工作簿",
+      "visualGuideAlt": "PDF 转 Excel 空间坐标提取流程，生成含真实数字单元格的 OpenXML 工作表",
+      "visualGuideCaption": "实测输出含 3 个工作表、26 行对齐数据及可直接用于 Excel 公式计算的真实数值单元格。",
+      "excerpt": "告别复制粘贴导致的列错位，了解如何在浏览器本地用坐标聚类重建可计算的 Excel 表格。",
+      "readTime": "3 分钟",
+      "intro": [
+        "把 PDF 账单或发票直接复制到 Excel 时，所有列往往挤进 A 列导致无法计算。",
+        "本指南介绍如何在 PDF-Converter7 本地生成原生 .xlsx 和 .csv，保护财务隐私不上传。"
+      ],
+      "sections": [
+        {
+          "heading": "为何复制粘贴会打乱表格列",
+          "paragraphs": [
+            "PDF 仅按坐标绘制文字而无表格标签。PDF-Converter7 根据 Y 轴同行与横向间距自动对齐各列。",
+            "绝大多数财务软件和银行导出的数字报表都能精准识别，导出后即可立即排序、筛选和制作图表。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "保留真实数字格式",
+              "paragraphs": [
+                "系统将整数和小数写入真实数值单元格，使 SUM 求和即时生效，编号类文本保持原样。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步提取 PDF 表格到 Excel",
+          "paragraphs": [
+            "全程浏览器本地完成："
+          ],
+          "bullets": [
+            "第一步：打开 PDF 转 Excel 并拖入文件。",
+            "第二步：本地读取每页坐标并重建表格。",
+            "第三步：预览行数据后下载 .xlsx 或 UTF-8 .csv。",
+            "第四步：用 Excel 或 WPS 打开直接使用公式。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "常见场景与扫描件处理",
+          "paragraphs": [
+            "适合对账单、发票和报价单提取。扫描件请先用 OCR PDF 识别文字，加密文件先解锁。",
+            "导出完成后，建议先检查货币符号、小数点位数与日期格式是否统一，再用于数据透视表、季度财务报表或导入日常记账软件。这样能显著降低人工核对错误，让银行流水与供应商报价在几分钟内即可直接参与自动汇总计算。"
+          ],
+          "bullets": [
+            "打开后冻结表头行并清理重复页脚合计。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "财务隐私与扩展格式",
+          "paragraphs": [
+            "所有解析在浏览器内存完成，无需担心账单泄露。",
+            "即使是包含数十页的月度对账单，工具也会为每一页自动创建独立工作表，方便团队快速核对、筛选与归档，彻底免去重复录入和昂贵的云端接口费用。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "导出 JSON 与 Markdown",
+              "paragraphs": [
+                "需要 JSON 或 Markdown 时可改用 Extract Tables From PDF 工具。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "生成的是真正的 .xlsx 文件吗？",
+          "answer": "是，兼容 Microsoft Excel、Google 表格和 LibreOffice。"
+        },
+        {
+          "question": "SUM 公式能直接计算吗？",
+          "answer": "可以，干净数字会保存为真实数值而非文本。"
+        },
+        {
+          "question": "还能导出 CSV 或 JSON 吗？",
+          "answer": "可以，同步提供 .csv，专项工具还支持 JSON 和 Markdown。"
+        }
+      ],
+      "conclusion": [
+        "立即打开 [PDF 转 Excel](/pdf-to-excel)，免费、安全地提取可计算表格。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "ja",
+      "slug": "pdf-excel-hyo-chushutsu-xlsx",
+      "title": "PDF を Excel に変換：表を編集可能な XLSX に抽出する方法",
+      "shortTitle": "PDF Excel 表抽出ガイド",
+      "category": "変換ガイド",
+      "tags": [
+        "PDF Excel 変換",
+        "XLSX",
+        "CSV",
+        "表抽出"
+      ],
+      "seoTitle": "PDF を Excel に変換：表を XLSX・CSV へ無料抽出",
+      "seoDescription": "請求書や明細などの PDF 表を数値セルを保ったまま本物の .xlsx や .csv へ抽出。ブラウザ内処理で機密の財務データもサーバー送信なし。",
+      "keywords": [
+        "PDF Excel 変換",
+        "PDF 表 抽出",
+        "PDF XLSX 無料",
+        "明細 PDF Excel 変換"
+      ],
+      "featuredImageAlt": "PDF レポートから構造化列を Excel XLSX ブックへ抽出する画面",
+      "visualGuideAlt": "座標解析で表を数値付き OpenXML XLSX シートに変換する PDF Excel 抽出フロー",
+      "visualGuideCaption": "3 シート・26 行の整列データと Excel 数式がそのまま使える本物の数値セルを出力した実例です。",
+      "excerpt": "コピペでの列崩れを解消。座標クラスタリングで数式が使える Excel 表をブラウザ内で安全に作成します。",
+      "readTime": "3 分",
+      "intro": [
+        "PDF の明細を Excel にコピーすると全列が A 列へ崩れ、手直しに時間がかかります。",
+        "このガイドではサーバー送信なしで本物の .xlsx と .csv を作成する手順を解説します。"
+      ],
+      "sections": [
+        {
+          "heading": "コピペで列が崩れる理由",
+          "paragraphs": [
+            "PDF は表構造でなく X・Y 座標で文字を描きます。PDF-Converter7 は同じ高さと間隔で列を復元します。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "SUM 関数が動く本物の数値セル",
+              "paragraphs": [
+                "整数や小数は数値データとして保存されるため SUM が即機能し、先頭ゼロのコードは文字のまま保持します。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF 表を Excel に抽出する手順",
+          "paragraphs": [
+            "すべてブラウザ内で完結します。"
+          ],
+          "bullets": [
+            "手順1：PDF から Excel を開きファイルを追加。",
+            "手順2：PDF.js が座標をローカルで読み取り変換。",
+            "手順3：プレビュー確認後に .xlsx や .csv を保存。",
+            "手順4：Excel やスプレッドシートで数式を適用。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "実用例とスキャン PDF 対策",
+          "paragraphs": [
+            "請求書や銀行明細の集計に最適。スキャン文書は先に OCR PDF、保護文書は Unlock PDF で解除してください。",
+            "エクスポート後は通貨記号や小数点、日付書式が統一されているかを確認してから、ピボットテーブルや四半期レポート、会計ソフトへの取り込みに進むと安心です。手入力のミスを減らし、明細や見積もりの集計作業を大幅に短縮できます。"
+          ],
+          "bullets": [
+            "開いたら見出し行を固定し重複合計を整理しましょう。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "財務データの安全性と追加形式",
+          "paragraphs": [
+            "解析とファイル生成はブラウザ内メモリのみで完結し、外部へ送信されません。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JSON・Markdown 出力にも対応",
+              "paragraphs": [
+                "JSON や Markdown が必要なら Extract Tables From PDF を使えます。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "本物の .xlsx が作られますか？",
+          "answer": "はい。Excel や Google スプレッドシート対応の OpenXML 形式です。"
+        },
+        {
+          "question": "SUM などの数式は使えますか？",
+          "answer": "はい。数値は文字列でなく本物の数値セルとして保存されます。"
+        },
+        {
+          "question": "CSV や JSON も出力できますか？",
+          "answer": "はい。.csv に加え専用ツールで JSON・Markdown も可能です。"
+        }
+      ],
+      "conclusion": [
+        "今すぐ [PDF を Excel に変換](/pdf-to-excel) を開き、安全に表を抽出しましょう。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "ko",
+      "slug": "pdf-excel-pyo-chuchul-xlsx",
+      "title": "PDF Excel 변환: PDF 표를 편집 가능한 XLSX로 추출하는 방법",
+      "shortTitle": "PDF Excel 표 추출 가이드",
+      "category": "변환 가이드",
+      "tags": [
+        "PDF Excel 변환",
+        "XLSX",
+        "CSV",
+        "데이터 추출"
+      ],
+      "seoTitle": "PDF Excel 변환: 표를 XLSX와 CSV로 무료 추출",
+      "seoDescription": "송장, 명세서, 재무 표를 실제 숫자 셀이 유지되는 .xlsx 및 .csv 파일로 추출하세요. 브라우저 로컬 처리로 보안 걱정이 없습니다.",
+      "keywords": [
+        "PDF Excel 변환",
+        "PDF 표 추출",
+        "PDF XLSX 무료",
+        "은행 명세서 PDF Excel"
+      ],
+      "featuredImageAlt": "PDF 보고서의 구조화된 열을 Excel XLSX 통합 문서로 추출하는 화면",
+      "visualGuideAlt": "좌표를 실제 숫자 OpenXML XLSX 시트로 바꾸는 PDF Excel 표 추출 흐름",
+      "visualGuideCaption": "3개 워크시트와 26개 정렬 행, Excel 수식에 바로 쓰이는 숫자 셀을 생성한 실제 출력 화면입니다.",
+      "excerpt": "복사 시 열이 무너지는 문제를 해결하세요. 좌표 클러스터링으로 실제 숫자가 담긴 Excel 표를 브라우저에서 바로 만듭니다.",
+      "readTime": "3분",
+      "intro": [
+        "PDF 재무제표나 송장을 Excel에 복사하면 모든 열이 A열에 뭉치고 수식이 깨지는 불편을 겪기 쉽습니다.",
+        "이 가이드는 금융 문서를 외부 서버에 올리지 않고 PDF-Converter7에서 네이티브 .xlsx와 .csv를 생성하는 방법을 설명합니다."
+      ],
+      "sections": [
+        {
+          "heading": "복사 붙여넣기 시 PDF 표가 깨지는 이유",
+          "paragraphs": [
+            "Excel은 행과 열로 데이터를 저장하지만 PDF는 X, Y 좌표에 텍스트 조각만 그립니다. PDF-Converter7은 같은 Y 높이의 항목을 묶고 가로 간격을 분석해 열을 정확히 정렬합니다.",
+            "대부분의 은행과 회계 소프트웨어에서 내보낸 디지털 보고서도 깔끔하게 열을 구분해 바로 정렬과 필터링이 가능합니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "SUM 수식이 작동하는 실제 숫자 셀",
+              "paragraphs": [
+                "OpenXML 빌더가 정수와 소수를 인식해 실제 숫자 값으로 기록하므로 합계와 평균 수식이 즉시 동작하며, 앞자리가 0인 코드는 안전하게 텍스트로 유지합니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 PDF 표 Excel 추출 방법",
+          "paragraphs": [
+            "외부 업로드 없이 브라우저에서 깔끔한 스프레드시트를 만드세요:"
+          ],
+          "bullets": [
+            "1단계: PDF to Excel(JSON·Markdown이 필요하면 Extract Tables From PDF)을 열고 파일을 넣습니다.",
+            "2단계: 변환을 클릭하면 PDF.js가 로컬에서 텍스트 좌표를 읽습니다.",
+            "3단계: 미리보기를 확인한 뒤 .xlsx 또는 UTF-8 .csv 파일을 내려받습니다.",
+            "4단계: Excel, Google Sheets, LibreOffice에서 열어 수식을 적용합니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "활용 사례와 자주 생기는 문제 해결",
+          "paragraphs": [
+            "회계 및 구매 업무에서 송장과 거래 명세서를 .xlsx로 바꿔 피벗 테이블로 분석하고 다시 Excel to PDF로 내보낼 수 있습니다.",
+            "스캔된 문서는 먼저 OCR PDF로 텍스트 층을 추가하고, 암호화된 명세서는 비밀번호를 알고 있을 때 Unlock PDF로 해제한 뒤 추출하세요.",
+            "내보낸 뒤에는 통화 기호, 소수점, 날짜 형식이 일정한지 확인하고 피벗 테이블이나 분기 보고서, 회계 프로그램에 가져오세요. 덕분에 수기 입력 실수를 줄이고 거래 명세서와 견적 집계 시간을 크게 아낄 수 있습니다."
+          ],
+          "bullets": [
+            "열은 뒤 머리글 행을 고정하고 페이지마다 반복되는 합계를 정리하세요."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "로컬 처리 기반 금융 개인정보 보호",
+          "paragraphs": [
+            "은행 명세서, 급여 대장, 세금 자료는 외부 서버에 올리지 않는 것이 안전합니다. PDF-Converter7은 모든 분석과 .xlsx ZIP 생성을 브라우저 RAM에서만 무료로 처리합니다.",
+            "수십 페이지짜리 월간 거래 명세서도 각 PDF 페이지가 별도 워크시트로 정리되어 수작업 입력이나 유료 구독 없이 빠르게 대조하고 보관할 수 있습니다.",
+            "여러 장의 청구서나 영수증도 페이지별로 시트가 깔끔하게 분리되어 별도 정리 수고를 크게 덜 수 있습니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JSON 및 Markdown 추가 내보내기",
+              "paragraphs": [
+                "개발이나 문서화에 구조화 데이터가 필요하면 Extract Tables From PDF를 이용하세요."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "진짜 .xlsx 통합 문서를 생성하나요?",
+          "answer": "네. Microsoft Excel, Google Sheets, Numbers, LibreOffice와 호환되는 표준 OpenXML .xlsx입니다."
+        },
+        {
+          "question": "추출한 숫자로 SUM 수식이 계산되나요?",
+          "answer": "네. 쉼표가 포함된 숫자도 텍스트가 아닌 실제 숫자 값으로 저장됩니다."
+        },
+        {
+          "question": "CSV, JSON, Markdown으로도 저장 가능한가요?",
+          "answer": "네. PDF to Excel은 .xlsx와 .csv를 제공하며 Extract Tables From PDF는 JSON과 Markdown을 추가 지원합니다."
+        }
+      ],
+      "conclusion": [
+        "정적인 PDF 표를 몇 초 만에 계산 가능한 스프레드시트로 바꾸세요. 지금 [PDF Excel 변환기](/pdf-to-excel)를 무료로 열어 안전하게 추출해 보세요. 종이 스캔본이라면 먼저 OCR PDF를 적용한 뒤 추출하면 더욱 정확합니다."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "hi",
+      "slug": "pdf-se-excel-table-nikalen-xlsx",
+      "title": "PDF से Excel: PDF टेबल को एडिटेबल XLSX में कैसे बदलें",
+      "shortTitle": "PDF से Excel टेबल गाइड",
+      "category": "कन्वर्ज़न गाइड",
+      "tags": [
+        "PDF से Excel",
+        "XLSX",
+        "CSV",
+        "डेटा एक्सट्रैक्शन"
+      ],
+      "seoTitle": "PDF से Excel: टेबल को XLSX और CSV में मुफ़्त निकालें",
+      "seoDescription": "इनवॉइस, बैंक स्टेटमेंट और रिपोर्ट की टेबल को असली नंबरों के साथ .xlsx व .csv में बदलें—पूरी तरह ब्राउज़र में बिना सर्वर अपलोड।",
+      "keywords": [
+        "PDF से Excel",
+        "PDF टेबल को Excel बनाएं",
+        "PDF से XLSX फ्री",
+        "बैंक स्टेटमेंट PDF Excel"
+      ],
+      "featuredImageAlt": "PDF रिपोर्ट से Excel XLSX वर्कबुक में संरचित कॉलम निकालते हुए प्रीव्यू",
+      "visualGuideAlt": "कोऑर्डिनेट्स को असली नंबर वाले OpenXML XLSX में बदलने वाला PDF से Excel फ़्लो",
+      "visualGuideCaption": "3 वर्कशीट, 26 पंक्तियों और Excel फ़ॉर्मूलों के लिए असली न्यूमेरिक सेल वाला लाइव आउटपुट।",
+      "excerpt": "टूटे हुए कॉपी-पेस्ट कॉलम छोड़ें। जानें कि कोऑर्डिनेट क्लस्टरिंग ब्राउज़र में असली नंबरों वाली Excel शीट कैसे बनाती है।",
+      "readTime": "3 मिनट",
+      "intro": [
+        "PDF बैंक स्टेटमेंट या इनवॉइस को Excel में कॉपी करने पर अक्सर सारा डेटा कॉलम A में सिमट जाता है और फ़ॉर्मूले काम नहीं करते।",
+        "यह गाइड बताती है कि वित्तीय डेटा बाहर अपलोड किए बिना PDF-Converter7 में असली .xlsx और .csv कैसे तैयार करें।"
+      ],
+      "sections": [
+        {
+          "heading": "कॉपी-पेस्ट करने पर PDF कॉलम क्यों बिगड़ते हैं",
+          "paragraphs": [
+            "Excel पंक्तियों और कॉलम में डेटा रखता है, जबकि PDF केवल X और Y स्थिति पर टेक्स्ट बनाता है। PDF-Converter7 एक ही ऊँचाई की पंक्तियाँ जोड़ता है और खाली जगह से कॉलम अलग करता है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "SUM फ़ॉर्मूले के लिए असली न्यूमेरिक सेल",
+              "paragraphs": [
+                "OpenXML बिल्डर संख्याओं और दशमलव मानों को असली नंबर सेल में लिखता है ताकि SUM तुरंत काम करे, जबकि शून्य से शुरू कोड टेक्स्ट ही रहते हैं।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: PDF टेबल से Excel बनाना",
+          "paragraphs": [
+            "ब्राउज़र में सुरक्षित रूप से शीट निकालें:"
+          ],
+          "bullets": [
+            "चरण 1: PDF to Excel (या JSON/Markdown हेतु Extract Tables From PDF) खोलें और फ़ाइल डालें।",
+            "चरण 2: कन्वर्ट दबाएँ; PDF.js लोकली कोऑर्डिनेट्स पढ़ता है।",
+            "चरण 3: प्रीव्यू देखें और .xlsx या UTF-8 .csv डाउनलोड करें।",
+            "चरण 4: Excel या Google Sheets में खोलकर फ़ॉर्मूले लगाएँ।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "व्यावहारिक उदाहरण और आम समस्याओं का हल",
+          "paragraphs": [
+            "अकाउंटिंग में बिल व बैंक स्टेटमेंट को .xlsx में बदलकर पिवट टेबल लगाएँ और तैयार रिपोर्ट को Excel to PDF से वापस भेजें।",
+            "स्कैन बिलों पर पहले OCR PDF चलाएँ और पासवर्ड वाले स्टेटमेंट को Unlock PDF से खोलकर एक्सट्रैक्ट करें।",
+            "एक्सपोर्ट के बाद मुद्रा चिह्न, दशमलव और तारीख़ का प्रारूप जाँच लें ताकि पिवट टेबल और तिमाही रिपोर्ट में कोई त्रुटि न आए।"
+          ],
+          "bullets": [
+            "फ़ाइल खोलकर हेडर रो फ़्रीज़ करें और दोहराए गए पेज-फ़ुटर जोड़ हटाएँ।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "बैंकिंग डेटा की लोकल प्राइवेसी",
+          "paragraphs": [
+            "बैंक स्टेटमेंट और टैक्स शीट अनजान सर्वर पर न भेजें। PDF-Converter7 पूरा विश्लेषण और .xlsx निर्माण ब्राउज़र RAM में ही करता है।",
+            "लंबे मासिक स्टेटमेंट का हर पेज अलग वर्कशीट में साफ-सुथरा सहेजा जाता है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JSON और Markdown एक्सपोर्ट",
+              "paragraphs": [
+                "कोडिंग या डॉक्यूमेंट के लिए Extract Tables From PDF से JSON व Markdown पाएँ।"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या असली .xlsx वर्कबुक बनती है?",
+          "answer": "हाँ। यह Excel, Google Sheets, Numbers और LibreOffice के अनुकूल मानक OpenXML .xlsx है।"
+        },
+        {
+          "question": "क्या SUM फ़ॉर्मूला निकाले गए नंबरों पर चलता है?",
+          "answer": "हाँ। कॉमा वाले नंबर भी टेक्स्ट के बजाय असली न्यूमेरिक मान में सहेजे जाते हैं।"
+        },
+        {
+          "question": "क्या CSV, JSON या Markdown भी मिलता है?",
+          "answer": "हाँ। साथ में .csv मिलता है और Extract Tables From PDF में JSON व Markdown भी उपलब्ध हैं।"
+        }
+      ],
+      "conclusion": [
+        "स्थिर PDF टेबल को सेकंडों में काम करने वाली स्प्रेडशीट में बदलें। अभी [PDF से Excel](/pdf-to-excel) खोलें और निजी रूप से उपयोग करें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "tr",
+      "slug": "pdf-excel-tablo-aktarma-xlsx",
+      "title": "PDF Excel Çevirme: Tabloları Düzenlenebilir XLSX Yapma",
+      "shortTitle": "PDF Excel Tablo Rehberi",
+      "category": "Dönüştürme Rehberleri",
+      "tags": [
+        "PDF Excel",
+        "XLSX",
+        "CSV",
+        "Veri Çıkarma"
+      ],
+      "seoTitle": "PDF Excel Çevirme: Tabloları XLSX ve CSV Yap",
+      "seoDescription": "Fatura, ekstre ve finansal tabloları gerçek sayı hücreleriyle .xlsx ve .csv dosyalarına aktarın; sunucuya yüklemeden tarayıcıda güvenle çalışır.",
+      "keywords": [
+        "PDF Excel çevirme",
+        "PDF tablo aktarma",
+        "PDF XLSX ücretsiz",
+        "banka ekstresi PDF Excel"
+      ],
+      "featuredImageAlt": "PDF raporlarından Excel XLSX çalışma kitaplarına yapılandırılmış sütun çıkarma",
+      "visualGuideAlt": "Koordinatları gerçek sayılı OpenXML XLSX sayfalarına dönüştüren PDF Excel akışı",
+      "visualGuideCaption": "3 çalışma sayfası, 26 hizalı satır ve Excel formüllerine hazır gerçek sayısal hücrelerden oluşan canlı çıktı.",
+      "excerpt": "Kopyala-yapıştırla bozulan sütunlara son verin. Koordinat gruplamanın tarayıcıda hesaplanabilir Excel tabloları nasıl ürettiğini öğrenin.",
+      "readTime": "3 dk",
+      "intro": [
+        "Bir PDF fatura veya banka ekstresini Excel'e kopyaladığınızda tüm sütunlar A sütununa yığılır ve formüller çalışmaz.",
+        "Bu rehber, finansal belgelerinizi sunuculara göndermeden PDF-Converter7 ile yerel olarak gerçek .xlsx ve .csv dosyalarına nasıl dönüştüreceğinizi anlatır."
+      ],
+      "sections": [
+        {
+          "heading": "Kopyala-Yapıştır Neden PDF Sütunlarını Bozar?",
+          "paragraphs": [
+            "Excel verileri satır ve sütun hücrelerinde tutar, PDF ise metni yalnızca X ve Y koordinatlarına çizer. PDF-Converter7 aynı hizadaki metinleri gruplar ve yatay boşluklara göre sütunları doğru ayırır.",
+            "Çoğu banka ve muhasebe yazılımından alınan dijital PDF raporları düzgün sütunlara ayrılır ve anında filtrelenir."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "TOPLA Formülü İçin Gerçek Sayı Hücreleri",
+              "paragraphs": [
+                "OpenXML oluşturucu tam ve ondalık sayıları (ör. 1,250.50) gerçek sayısal değer olarak kaydeder; böylece formüller anında çalışır. Başında sıfır olan kodlar metin kalır."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: PDF Tablolarını Excel'e Dönüştürme",
+          "paragraphs": [
+            "Tabloları tamamen tarayıcı içinde çıkarın:"
+          ],
+          "bullets": [
+            "Adım 1: PDF to Excel (JSON/Markdown için Extract Tables From PDF) aracını açın ve dosyayı bırakın.",
+            "Adım 2: Dönüştürmeyi başlatın; PDF.js konumları yükleme olmadan okur.",
+            "Adım 3: Satır önizlemesini kontrol edip .xlsx veya UTF-8 .csv dosyasını indirin.",
+            "Adım 4: Excel, Google E-Tablolar veya LibreOffice'ta açıp formüllerinizi uygulayın."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Pratik Örnekler ve Yaygın Sorun Çözümleri",
+          "paragraphs": [
+            "Muhasebe ve satın alma ekipleri fatura ve ekstreleri .xlsx yapıp pivot tablolar oluşturabilir, güncellenen raporları Excel to PDF ile geri kaydedebilir.",
+            "Taranmış belgelerde önce OCR PDF çalıştırın; şifreli ekstreleri ise bildiğiniz parolayla Unlock PDF üzerinden açın.",
+            "Dışa aktarma sonrasında para birimi simgelerinin, ondalık ayırıcıların ve tarih biçimlerinin tutarlı olduğunu kontrol ederek özet tablolarınızı ve çeyrek dönem raporlarınızı güvenle hazırlayın. Bu kısa kontrol manuel veri girişi hatalarını ortadan kaldırır."
+          ],
+          "bullets": [
+            "Açtıktan sonra başlık satırını dondurun ve tekrarlanan sayfa altı toplamlarını temizleyin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Finansal Veriler İçin Yerel Gizlilik",
+          "paragraphs": [
+            "Banka ekstreleri, bordrolar ve vergi kayıtları yabancı sunuculara gitmemelidir. PDF-Converter7 tüm çözümlemeyi ve .xlsx üretimini ücretsiz olarak tarayıcı belleğinde yürütür.",
+            "Onlarca sayfalık aylık ekstrelerde bile her PDF sayfası ayrı bir çalışma sayfasına düzenli biçimde aktarılır; böylece ücretli abonelik veya elle veri girişi gerekmez."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JSON ve Markdown Dışa Aktarma",
+              "paragraphs": [
+                "Yazılım veya dokümantasyon için Extract Tables From PDF aracını seçin."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Gerçek bir .xlsx dosyası oluşturuyor mu?",
+          "answer": "Evet. Excel, Google E-Tablolar, Numbers ve LibreOffice ile uyumlu standart OpenXML .xlsx üretir."
+        },
+        {
+          "question": "Çıkarılan sayılarda TOPLA formülü çalışır mı?",
+          "answer": "Evet. Temiz sayılar ve ondalıklar metin yerine gerçek sayısal değer olarak kaydedilir."
+        },
+        {
+          "question": "CSV, JSON veya Markdown alabilir miyim?",
+          "answer": "Evet. .csv otomatik gelir; Extract Tables From PDF ayrıca JSON ve Markdown sunar."
+        }
+      ],
+      "conclusion": [
+        "Sabit PDF tablolarını saniyeler içinde hesaplanabilir tablolara çevirin. Hemen [PDF Excel çevirici](/pdf-to-excel) aracını ücretsiz ve gizlice açın. Taranmış kâğıt belgelerde önce OCR PDF uygulamak doğruluğu artırır."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "pl",
+      "slug": "pdf-na-excel-wyodrebnianie-tabel-xlsx",
+      "title": "PDF na Excel: jak wyodrębnić tabele do edytowalnego XLSX",
+      "shortTitle": "Poradnik PDF na Excel",
+      "category": "Poradniki konwersji",
+      "tags": [
+        "PDF na Excel",
+        "XLSX",
+        "CSV",
+        "Ekstrakcja danych"
+      ],
+      "seoTitle": "PDF na Excel: Wyodrębnij tabele do XLSX i CSV",
+      "seoDescription": "Wyciągaj tabele finansowe, faktury i kolumny z PDF do prawdziwych plików .xlsx i .csv z liczbami — lokalnie bez wysyłania na serwer.",
+      "keywords": [
+        "PDF na Excel",
+        "wyodrębnij tabelę z PDF",
+        "PDF na XLSX za darmo",
+        "wyciąg bankowy PDF Excel"
+      ],
+      "featuredImageAlt": "Wyodrębnianie kolumn z raportów PDF do arkuszy Excel XLSX",
+      "visualGuideAlt": "Przestrzenna ekstrakcja tabel PDF do Excel z prawdziwymi komórkami liczbowymi XLSX",
+      "visualGuideCaption": "Rzeczywisty wynik: 3 arkusze, 26 wyrównanych wierszy i prawdziwe komórki liczbowe gotowe dla formuł Excel i CSV.",
+      "excerpt": "Koniec z rozsypanymi kolumnami przy kopiowaniu. Sprawdź, jak grupowanie współrzędnych odtwarza arkusze Excel z prawdziwymi liczbami.",
+      "readTime": "3 min",
+      "intro": [
+        "Kopiowanie wyciągu lub faktury z PDF do Excela zwykle kończy się źle: wszystkie kolumny wpadają do kolumny A i psują się sumy.",
+        "Ten poradnik pokazuje, jak utworzyć natywne pliki .xlsx i .csv w PDF-Converter7 bez wysyłania danych finansowych na obce serwery."
+      ],
+      "sections": [
+        {
+          "heading": "Dlaczego kopiowanie psuje kolumny z tabel PDF",
+          "paragraphs": [
+            "Excel zapisuje dane w wierszach i kolumnach, a PDF rysuje tekst na współrzędnych X i Y. PDF-Converter7 grupuje elementy na tej samej wysokości Y i rozdziela kolumny według poziomych odstępów.",
+            "Większość cyfrowych raportów z banków i systemów księgowych dzieli się czysto na kolumny gotowe do filtrowania."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Prawdziwe liczby dla formuł SUMA",
+              "paragraphs": [
+                "Generator OpenXML wykrywa liczby całkowite i dziesiętne (np. 1,250.50) i zapisuje je jako wartości liczbowe, by SUMA działała od razu. Kody z zerem wiodącym pozostają tekstem."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: tabele PDF do Excela",
+          "paragraphs": [
+            "Wyodrębnij czyste arkusze prosto w przeglądarce:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz PDF to Excel (lub Extract Tables From PDF dla JSON i Markdown) i wgraj plik.",
+            "Krok 2: Uruchom narzędzie; PDF.js czyta współrzędne lokalnie bez uploadu.",
+            "Krok 3: Sprawdź podgląd i pobierz plik .xlsx lub UTF-8 .csv.",
+            "Krok 4: Otwórz w Excelu, Arkuszach Google lub LibreOffice i użyj formuł."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Przykłady użycia i rozwiązywanie problemów",
+          "paragraphs": [
+            "Księgowość i zakupy: zamieniaj faktury i wyciągi na .xlsx do tabel przestawnych bez przepisywania, a potem wracaj przez Excel to PDF.",
+            "Skany wymagają wcześniejszego OCR PDF; wyciągi z hasłem otworzysz najpierw przez Unlock PDF.",
+            "Po eksporcie sprawdź spójność symboli walut, separatorów dziesiętnych i formatów dat, zanim wrzucisz dane do tabel przestawnych, raportów kwartalnych lub programu księgowego. Taka krótka weryfikacja eliminuje błędy ręcznego przepisywania."
+          ],
+          "bullets": [
+            "Po otwarciu zablokuj wiersz nagłówka i usuń powtarzające się sumy ze stopek."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Prywatność danych bankowych w przeglądarce",
+          "paragraphs": [
+            "Wyciągi bankowe i listy płac nie powinny trafiać na cudze serwery. PDF-Converter7 buduje archiwum .xlsx całkowicie w pamięci RAM przeglądarki za darmo.",
+            "Nawet przy długich wyciągach miesięcznych każda strona PDF trafia do osobnego arkusza, co ułatwia szybkie uzgadnianie sald bez płatnych subskrypcji i ręcznego przepisywania."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Eksport do JSON i Markdown",
+              "paragraphs": [
+                "Dla programistów i dokumentacji użyj narzędzia Extract Tables From PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy powstaje prawdziwy plik .xlsx?",
+          "answer": "Tak. To standardowy skoroszyt OpenXML .xlsx zgodny z Excel, Google Sheets, Numbers i LibreOffice."
+        },
+        {
+          "question": "Czy formuły SUMA działają na liczbach?",
+          "answer": "Tak. Liczby i kwoty zapisywane są jako prawdziwe wartości liczbowe, a nie tekst."
+        },
+        {
+          "question": "Czy dostępny jest eksport CSV, JSON i Markdown?",
+          "answer": "Tak. Plik .csv powstaje automatycznie, a Extract Tables From PDF dodaje JSON i Markdown."
+        }
+      ],
+      "conclusion": [
+        "Zamień statyczne tabele PDF w gotowe arkusze w kilka sekund. Otwórz [PDF na Excel](/pdf-to-excel) bezpłatnie i prywatnie. Przy skanach papierowych zawsze najpierw użyj OCR PDF dla lepszej dokładności."
+      ]
+    },
+    "id": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "id",
+      "slug": "pdf-ke-excel-ekstrak-tabel-xlsx",
+      "title": "PDF ke Excel: Cara Ekstrak Tabel PDF Jadi File XLSX",
+      "shortTitle": "Panduan PDF ke Excel",
+      "category": "Panduan Konversi",
+      "tags": [
+        "PDF ke Excel",
+        "XLSX",
+        "CSV",
+        "Ekstrak Data"
+      ],
+      "seoTitle": "PDF ke Excel: Ekstrak Tabel ke XLSX & CSV Gratis",
+      "seoDescription": "Ekstrak tabel keuangan, faktur, dan kolom PDF ke file .xlsx dan .csv asli dengan angka numerik sejati secara lokal di peramban tanpa unggah.",
+      "keywords": [
+        "PDF ke Excel",
+        "ekstrak tabel PDF ke Excel",
+        "PDF ke XLSX gratis",
+        "rekening koran PDF ke Excel"
+      ],
+      "featuredImageAlt": "Ekstraksi kolom terstruktur dari laporan PDF ke buku kerja Excel XLSX",
+      "visualGuideAlt": "Alur ekstraksi tabel spasial PDF ke Excel menjadi lembar OpenXML XLSX numerik",
+      "visualGuideCaption": "Hasil nyata berisi 3 lembar kerja, 26 baris sejajar, dan sel angka asli yang siap dipakai rumus Excel serta CSV.",
+      "excerpt": "Tinggalkan kolom berantakan akibat salin-tempel. Pelajari cara pengelompokan koordinat menyusun lembar Excel bernilai angka asli di peramban.",
+      "readTime": "3 menit",
+      "intro": [
+        "Menyalin laporan keuangan atau faktur dari PDF ke Excel sering membuat semua kolom menumpuk di kolom A dan rumus gagal menghitung.",
+        "Panduan ini menjelaskan cara membuat file .xlsx dan .csv asli di PDF-Converter7 tanpa mengunggah dokumen keuangan ke server luar."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Salin-Tempel Merusak Kolom Tabel PDF",
+          "paragraphs": [
+            "Excel menyimpan data berdasarkan baris dan kolom, sementara PDF menggambar teks lepas di koordinat X dan Y. PDF-Converter7 mengelompokkan teks sebaris Y lalu memisahkan kolom menurut jarak mendatar.",
+            "Sebagian besar laporan digital dari bank maupun software akuntansi dapat dipisahkan rapi dan langsung difilter."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Sel Angka Asli untuk Rumus SUM",
+              "paragraphs": [
+                "Pembuat OpenXML mendeteksi bilangan bulat dan desimal (misalnya 1,250.50) sebagai angka asli agar SUM langsung berjalan, sementara kode berawalan nol tetap berformat teks."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Ekstrak Tabel PDF ke Excel",
+          "paragraphs": [
+            "Buat lembar kerja rapi langsung di peramban:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka PDF to Excel (atau Extract Tables From PDF untuk JSON/Markdown) dan unggah file.",
+            "Langkah 2: Jalankan ekstraksi; PDF.js membaca posisi secara lokal tanpa unggah.",
+            "Langkah 3: Periksa pratinjau baris lalu unduh .xlsx atau .csv UTF-8.",
+            "Langkah 4: Buka di Excel, Google Sheets, atau LibreOffice untuk menjalankan rumus."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktis dan Solusi Masalah Umum",
+          "paragraphs": [
+            "Akuntansi dan pengadaan: ubah faktur serta mutasi bank ke .xlsx untuk tabel pivot tanpa mengetik ulang, lalu ekspor balik lewat Excel to PDF.",
+            "Dokumen hasil pindai memerlukan OCR PDF terlebih dahulu; rekening koran berpassword dibuka dulu lewat Unlock PDF.",
+            "Setelah ekspor selesai, periksa konsistensi simbol mata uang, pemisah desimal, serta format tanggal sebelum mengolah tabel pivot, laporan kuartalan, maupun impor ke aplikasi akuntansi. Langkah singkat ini mengurangi kesalahan ketik manual."
+          ],
+          "bullets": [
+            "Bekukan baris judul dan hapus total berulang dari catatan kaki halaman."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Keuangan Lokal di Peramban",
+          "paragraphs": [
+            "Mutasi bank, pajak, dan daftar gaji tidak boleh singgah di server asing. PDF-Converter7 menyusun paket .xlsx sepenuhnya di RAM peramban secara gratis.",
+            "Bahkan untuk laporan bulanan belasan halaman, setiap halaman PDF otomatis menjadi lembar kerja terpisah agar proses rekonsiliasi jauh lebih cepat tanpa biaya langganan."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Ekspor Tambahan JSON dan Markdown",
+              "paragraphs": [
+                "Gunakan Extract Tables From PDF bila membutuhkan tabel berformat JSON atau Markdown."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah menghasilkan file .xlsx asli?",
+          "answer": "Ya. File OpenXML .xlsx standar kompatibel dengan Excel, Google Sheets, Numbers, dan LibreOffice."
+        },
+        {
+          "question": "Apakah rumus SUM berfungsi pada angka hasil ekstrak?",
+          "answer": "Ya. Angka bersih disimpan sebagai nilai numerik sejati, bukan teks biasa."
+        },
+        {
+          "question": "Bisakah mengekspor CSV, JSON, atau Markdown juga?",
+          "answer": "Ya. File .csv otomatis tersedia dan Extract Tables From PDF menambah JSON serta Markdown."
+        }
+      ],
+      "conclusion": [
+        "Ubah tabel PDF statis menjadi spreadsheet siap hitung dalam hitungan detik. Buka [PDF ke Excel](/pdf-to-excel) gratis dan privat sekarang. Untuk dokumen kertas pindaian, jalankan OCR PDF lebih dulu agar akurat."
+      ]
+    },
+    "th": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "th",
+      "slug": "pdf-pen-excel-dueng-tarang-xlsx",
+      "title": "PDF เป็น Excel: ดึงตาราง PDF เป็นไฟล์ XLSX ที่แก้ไขได้",
+      "shortTitle": "คู่มือดึงตาราง PDF เป็น Excel",
+      "category": "คู่มือการแปลงไฟล์",
+      "tags": [
+        "PDF เป็น Excel",
+        "XLSX",
+        "CSV",
+        "ดึงตาราง"
+      ],
+      "seoTitle": "PDF เป็น Excel: ดึงตารางเป็น XLSX และ CSV ฟรี",
+      "seoDescription": "ดึงตารางการเงิน ใบแจ้งหนี้ และรายการเดินบัญชีจาก PDF เป็นไฟล์ .xlsx และ .csv พร้อมค่าตัวเลขจริง ทำงานในเบราว์เซอร์โดยไม่อัปโหลด",
+      "keywords": [
+        "PDF เป็น Excel",
+        "ดึงตารางจาก PDF",
+        "แปลง PDF เป็น XLSX ฟรี",
+        "ใบแจ้งหนี้ PDF Excel"
+      ],
+      "featuredImageAlt": "การดึงคอลัมน์ที่มีโครงสร้างจากรายงาน PDF ไปเป็นไฟล์ Excel XLSX",
+      "visualGuideAlt": "ขั้นตอนดึงตาราง PDF เป็น Excel แปลงพิกัดเป็นชีต OpenXML XLSX ตัวเลขจริง",
+      "visualGuideCaption": "ผลลัพธ์จริงแสดง 3 เวิร์กชีต 26 แถวที่จัดตรงแนว และเซลล์ตัวเลขจริงพร้อมใช้งานสูตร Excel และ CSV",
+      "excerpt": "เลิกก๊อปปี้แล้วคอลัมน์พัง เรียนรู้การจัดกลุ่มพิกัดเพื่อสร้างตาราง Excel ที่คำนวณได้จริงในเบราว์เซอร์",
+      "readTime": "3 นาที",
+      "intro": [
+        "การคัดลอกใบแจ้งหนี้หรือรายงานการเงินจาก PDF ไปวางใน Excel มักทำให้ทุกคอลัมน์กองรวมกันในคอลัมน์ A และสูตรไม่ทำงาน",
+        "คู่มือนี้สอนวิธีสร้างไฟล์ .xlsx และ .csv แท้ใน PDF-Converter7 โดยไม่ส่งข้อมูลทางการเงินขึ้นเซิร์ฟเวอร์"
+      ],
+      "sections": [
+        {
+          "heading": "ทำไมการคัดลอกตาราง PDF ถึงทำให้คอลัมน์พัง",
+          "paragraphs": [
+            "Excel เก็บข้อมูลเป็นแถวและคอลัมน์ แต่ PDF วาดข้อความตามพิกัด X และ Y โดยไม่มีแท็กตาราง PDF-Converter7 จึงจัดกลุ่มข้อความที่บรรทัด Y เดียวกันและแยกคอลัมน์ตามช่องว่างแนวนอนอย่างแม่นยำ"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "เซลล์ตัวเลขจริงสำหรับสูตร SUM",
+              "paragraphs": [
+                "ตัวสร้าง OpenXML แปลงจำนวนเต็มและทศนิยมเป็นตัวเลขจริงเพื่อให้สูตร SUM ทำงานได้ทันที ส่วนรหัสที่มีเลขศูนย์นำหน้าจะคงไว้เป็นข้อความ"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนดึงตาราง PDF เป็น Excel",
+          "paragraphs": [
+            "สร้างไฟล์สเปรดชีตอย่างปลอดภัยในเบราว์เซอร์:"
+          ],
+          "bullets": [
+            "ขั้น 1: เปิด PDF to Excel และวางไฟล์ PDF",
+            "ขั้น 2: กดแปลงเพื่อให้ PDF.js อ่านพิกัดในเครื่อง",
+            "ขั้น 3: ดูตัวอย่างแถวแล้วดาวน์โหลด .xlsx หรือ .csv",
+            "ขั้น 4: เปิดใน Excel หรือ Google Sheets เพื่อใช้สูตร"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ตัวอย่างและวิธีแก้ปัญหาไฟล์สแกน",
+          "paragraphs": [
+            "เหมาะกับงานบัญชีและเปรียบเทียบราคา หากเป็นเอกสารสแกนให้ใช้ OCR PDF ก่อน และหากติดรหัสผ่านให้ปลดล็อกด้วย Unlock PDF",
+            "หลังส่งออกไฟล์ควรตรวจสอบสัญลักษณ์สกุลเงิน จุดทศนิยม และรูปแบบวันที่ให้สม่ำเสมอ ก่อนนำไปทำตารางสรุปหรือรายงานบัญชีเพื่อลดข้อผิดพลาด"
+          ],
+          "bullets": [
+            "ตรึงแถวหัวตารางและลบผลรวมซ้ำท้ายหน้าเมื่อเปิดใช้งาน"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ความเป็นส่วนตัวและรูปแบบเพิ่มเติม",
+          "paragraphs": [
+            "การวิเคราะห์ทั้งหมดทำใน RAM เบราว์เซอร์ ข้อมูลบัญชีจึงปลอดภัยไม่รั่วไหลออกภายนอก",
+            "แม้ไฟล์จะมีหลายสิบหน้า ระบบจะสร้างชีตแยกให้ครบทุกหน้าเพื่อสะดวกต่อการตรวจทาน"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ส่งออก JSON และ Markdown",
+              "paragraphs": [
+                "หากต้องการ JSON หรือ Markdown ให้เลือกเครื่องมือ Extract Tables From PDF"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "สร้างไฟล์ .xlsx แท้จริงหรือไม่",
+          "answer": "จริง เปิดได้ใน Microsoft Excel, Google Sheets, Numbers และ LibreOffice Calc"
+        },
+        {
+          "question": "สูตร SUM ใช้กับตัวเลขที่ดึงมาได้ไหม",
+          "answer": "ได้ ตัวเลขสะอาดจะถูกบันทึกเป็นค่าตัวเลขจริงไม่ใช่ข้อความธรรมดา"
+        },
+        {
+          "question": "ส่งออกเป็น CSV หรือ JSON ได้ไหม",
+          "answer": "ได้ มี .csv ให้พร้อม และเครื่องมือ Extract Tables From PDF รองรับ JSON และ Markdown ด้วย"
+        }
+      ],
+      "conclusion": [
+        "เปลี่ยนตาราง PDF นิ่งให้เป็นชีตพร้อมคำนวณได้ในไม่กี่วินาที เปิด [PDF เป็น Excel](/pdf-to-excel) ฟรีและปลอดภัย"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "vi",
+      "slug": "pdf-sang-excel-trich-xuat-bang-xlsx",
+      "title": "PDF sang Excel: Trích xuất bảng PDF sang XLSX chỉnh sửa được",
+      "shortTitle": "Hướng dẫn PDF sang Excel",
+      "category": "Hướng dẫn chuyển đổi",
+      "tags": [
+        "PDF sang Excel",
+        "XLSX",
+        "CSV",
+        "Trích xuất dữ liệu"
+      ],
+      "seoTitle": "PDF sang Excel: Trích xuất bảng ra XLSX & CSV",
+      "seoDescription": "Trích xuất bảng tài chính, hóa đơn và sao kê PDF sang .xlsx và .csv chuẩn với ô số thực, chạy cục bộ trên trình duyệt không tải lên máy chủ.",
+      "keywords": [
+        "PDF sang Excel",
+        "trích xuất bảng PDF",
+        "PDF sang XLSX miễn phí",
+        "sao kê PDF sang Excel"
+      ],
+      "featuredImageAlt": "Trích xuất cột có cấu trúc từ báo cáo PDF sang bảng tính Excel XLSX",
+      "visualGuideAlt": "Quy trình PDF sang Excel chuyển tọa độ thành trang tính OpenXML XLSX chứa số thực",
+      "visualGuideCaption": "Kết quả thực tế gồm 3 trang tính, 26 dòng thẳng hàng và ô số thực sẵn sàng cho công thức Excel và CSV.",
+      "excerpt": "Không còn lỗi dồn cột khi sao chép. Xem cách gom cụm tọa độ dựng lại bảng Excel với số liệu thật ngay trên trình duyệt.",
+      "readTime": "3 phút",
+      "intro": [
+        "Sao chép bảng sao kê hay hóa đơn từ PDF sang Excel thường khiến mọi cột dồn vào cột A và làm hỏng công thức tính toán.",
+        "Hướng dẫn này chỉ cách tạo .xlsx và .csv chuẩn trên PDF-Converter7 mà không gửi tài liệu tài chính lên máy chủ lạ."
+      ],
+      "sections": [
+        {
+          "heading": "Vì sao sao chép thủ công làm vỡ cột bảng PDF",
+          "paragraphs": [
+            "Excel lưu dữ liệu theo dòng và cột còn PDF chỉ vẽ chữ theo tọa độ X và Y. PDF-Converter7 gom các mục cùng dòng Y và tách cột theo khoảng trắng ngang."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Ô số thực giúp hàm SUM hoạt động ngay",
+              "paragraphs": [
+                "Bộ dựng OpenXML nhận diện số nguyên và thập phân để ghi thành số thực, giữ mã có số 0 ở đầu ở dạng văn bản an toàn."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước trích xuất bảng PDF sang Excel",
+          "paragraphs": [
+            "Tạo bảng tính sạch ngay trên trình duyệt:"
+          ],
+          "bullets": [
+            "Bước 1: Mở PDF to Excel (hoặc Extract Tables From PDF cho JSON/Markdown) và thả tệp.",
+            "Bước 2: Bấm chuyển đổi; PDF.js đọc tọa độ cục bộ.",
+            "Bước 3: Xem trước dòng rồi tải .xlsx hoặc UTF-8 .csv.",
+            "Bước 4: Mở trong Excel hoặc Google Sheets để dùng công thức."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ví dụ thực tế và xử lý bản scan",
+          "paragraphs": [
+            "Kế toán đổi hóa đơn sang .xlsx để lọc pivot rồi xuất ngược bằng Excel to PDF. Bản scan cần chạy OCR PDF trước, file có mật khẩu mở bằng Unlock PDF.",
+            "Sau khi xuất tệp, hãy rà soát ký hiệu tiền tệ, dấu thập phân và định dạng ngày trước khi đưa vào báo cáo hoặc phần mềm kế toán."
+          ],
+          "bullets": [
+            "Cố định dòng tiêu đề và xóa dòng tổng lặp lại ở chân trang."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Bảo mật tài chính cục bộ",
+          "paragraphs": [
+            "Sao kê và bảng lương luôn nằm gọn trong RAM trình duyệt, không tốn phí theo trang và không gửi ra ngoài.",
+            "Kể cả sao kê nhiều chục trang, từng trang PDF đều nằm gọn ở một sheet riêng để dễ đối chiếu."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Hỗ trợ thêm JSON và Markdown",
+              "paragraphs": [
+                "Dùng Extract Tables From PDF khi cần xuất JSON hoặc Markdown."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có tạo ra file .xlsx chuẩn không?",
+          "answer": "Có. File OpenXML .xlsx mở mượt trên Excel, Google Sheets, Numbers và LibreOffice."
+        },
+        {
+          "question": "Hàm SUM có tính được số vừa trích không?",
+          "answer": "Có. Số hợp lệ được lưu thành giá trị số thực thay vì chuỗi chữ."
+        },
+        {
+          "question": "Có xuất CSV, JSON hay Markdown không?",
+          "answer": "Có. .csv đi kèm tự động; công cụ chuyên dụng thêm JSON và Markdown."
+        }
+      ],
+      "conclusion": [
+        "Biến bảng PDF tĩnh thành file Excel tính toán ngay trong vài giây. Mở [PDF sang Excel](/pdf-to-excel) miễn phí và an toàn."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "sv",
+      "slug": "pdf-till-excel-extrahera-tabeller-xlsx",
+      "title": "PDF till Excel: extrahera tabeller till redigerbar XLSX",
+      "shortTitle": "Guide för PDF till Excel",
+      "category": "Konverteringsguider",
+      "tags": [
+        "PDF till Excel",
+        "XLSX",
+        "CSV",
+        "Dataextraktion"
+      ],
+      "seoTitle": "PDF till Excel: Extrahera tabeller till XLSX & CSV",
+      "seoDescription": "Hämta ekonomitabeller, fakturor och kolumner från PDF till riktiga .xlsx- och .csv-filer med sanna talvärden helt lokalt utan uppladdning.",
+      "keywords": [
+        "PDF till Excel",
+        "extrahera tabell från PDF",
+        "PDF till XLSX gratis",
+        "kontoutdrag PDF till Excel"
+      ],
+      "featuredImageAlt": "Extraktion av strukturerade kolumner från PDF-rapporter till Excel XLSX",
+      "visualGuideAlt": "Spatiellt PDF-till-Excel-flöde som skapar numeriska OpenXML XLSX-blad",
+      "visualGuideCaption": "Verklig utdata med 3 kalkylblad, 26 justerade rader och riktiga sifferceller klara för Excel-formler och CSV.",
+      "excerpt": "Slipp trasiga kolumner vid kopiering. Lär dig hur koordinatklustring skapar riktiga Excel-ark med numeriska värden direkt i webbläsaren.",
+      "readTime": "3 min",
+      "intro": [
+        "Att kopiera ett kontoutdrag eller en faktura från PDF till Excel slutar ofta med att allt hamnar i kolumn A och formlerna bryts.",
+        "Den här guiden visar hur PDF-Converter7 skapar äkta .xlsx- och .csv-filer lokalt utan att känsliga siffror lämnar din enhet."
+      ],
+      "sections": [
+        {
+          "heading": "Varför kopiering förstör PDF-tabellers kolumner",
+          "paragraphs": [
+            "Excel lagrar celler i rader och kolumner medan PDF ritar text på X- och Y-koordinater. PDF-Converter7 grupperar samma Y-linje och skiljer kolumner via horisontella mellanrum.",
+            "De flesta digitala rapporter från banker och bokföringsprogram delas rent i kolumner klara för filtrering."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Riktiga talceller för SUMMA-formler",
+              "paragraphs": [
+                "Vår OpenXML-motor tolkar heltal och decimaler (som 1,250.50) som sanna numeriska värden så att SUMMA fungerar direkt, medan koder med inledande nollor behålls som text."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: PDF-tabeller till Excel",
+          "paragraphs": [
+            "Skapa rena kalkylark direkt i webbläsaren:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna PDF to Excel (eller Extract Tables From PDF för JSON/Markdown) och släpp filen.",
+            "Steg 2: Starta extraktionen; PDF.js läser koordinater lokalt.",
+            "Steg 3: Kontrollera radförhandsgranskningen och hämta .xlsx eller UTF-8 .csv.",
+            "Steg 4: Öppna i Excel, Google Sheets eller LibreOffice och kör formler."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktiska exempel och vanliga lösningar",
+          "paragraphs": [
+            "Bokföring och inköp: konvertera fakturor och utdrag till .xlsx för pivottabeller utan manuell inmatning och exportera tillbaka via Excel to PDF.",
+            "Skannade dokument kräver först OCR PDF; lösenordsskyddade utdrag öppnas först med Unlock PDF.",
+            "Kontrollera efter exporten att valutasymboler, decimaltecken och datumformat är enhetliga innan du använder siffrorna i pivottabeller, kvartalsrapporter eller bokföringsprogram. Den snabba kontrollen sparar tid och förhindrar manuella fel."
+          ],
+          "bullets": [
+            "Lås rubrikraden och ta bort upprepade sidfotsummor när filen öppnats."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ekonomisk integritet i webbläsaren",
+          "paragraphs": [
+            "Bankutdrag och löneunderlag hör inte hemma på okända servrar. PDF-Converter7 bygger hela .xlsx-paketet gratis i webbläsarens RAM-minne.",
+            "Även för långa månadsutdrag hamnar varje PDF-sida på ett eget prydligt kalkylblad, vilket underlättar avstämningar utan manuell inmatning eller dyra abonnemang.",
+            "Det fungerar direkt i Chrome, Safari, Edge och Firefox utan installation."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Extra export i JSON och Markdown",
+              "paragraphs": [
+                "Använd Extract Tables From PDF för strukturerad JSON eller Markdown."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Skapas en äkta .xlsx-arbetsbok?",
+          "answer": "Ja. Den standardiserade OpenXML .xlsx-filen fungerar i Excel, Google Sheets, Numbers och LibreOffice."
+        },
+        {
+          "question": "Fungerar SUMMA-formler på siffrorna?",
+          "answer": "Ja. Rena tal och decimaler sparas som riktiga numeriska värden i stället för text."
+        },
+        {
+          "question": "Kan jag också få CSV, JSON eller Markdown?",
+          "answer": "Ja. .csv skapas automatiskt och Extract Tables From PDF lägger till JSON och Markdown."
+        }
+      ],
+      "conclusion": [
+        "Förvandla statiska PDF-tabeller till beräkningsklara kalkylblad på sekunder. Öppna [PDF till Excel](/pdf-to-excel) gratis och privat. För skannade pappersfakturor ger OCR PDF först betydligt bättre resultat."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "ca",
+      "slug": "pdf-a-excel-extreure-taules-xlsx",
+      "title": "PDF a Excel: com extreure taules PDF a fulls XLSX",
+      "shortTitle": "Guia PDF a Excel i taules",
+      "category": "Guies de conversió",
+      "tags": [
+        "PDF a Excel",
+        "XLSX",
+        "CSV",
+        "Extracció de dades"
+      ],
+      "seoTitle": "PDF a Excel: Extreu taules a XLSX i CSV gratis",
+      "seoDescription": "Extreu taules financeres, factures i columnes de PDF a fitxers .xlsx i .csv natius amb números reals localment al navegador sense pujar res.",
+      "keywords": [
+        "PDF a Excel",
+        "extreure taules de PDF",
+        "PDF a XLSX gratis",
+        "extracte bancari PDF Excel"
+      ],
+      "featuredImageAlt": "Extracció de columnes estructurades des d'informes PDF a llibres Excel XLSX",
+      "visualGuideAlt": "Extracció espacial PDF a Excel convertint coordenades en fulls OpenXML XLSX numèrics",
+      "visualGuideCaption": "Sortida real amb 3 fulls, 26 files alineades i cel·les numèriques reals llestes per a fórmules Excel i CSV.",
+      "excerpt": "Deixa enrere les columnes trencades en copiar. Aprèn com l'agrupació de coordenades genera fulls Excel amb números reals al navegador.",
+      "readTime": "3 min",
+      "intro": [
+        "Copiar un extracte o factura des d'un PDF a Excel sol acabar amb totes les columnes aplegades a la columna A i fórmules inútils.",
+        "Aquesta guia explica com generar arxius .xlsx i .csv natius amb PDF-Converter7 sense enviar dades bancàries a servidors externs."
+      ],
+      "sections": [
+        {
+          "heading": "Per què copiar i enganxar trenca les taules PDF",
+          "paragraphs": [
+            "Excel guarda files i columnes, mentre el PDF dibuixa text solt en coordenades X i Y. PDF-Converter7 agrupa textos a la mateixa línia Y i separa columnes mitjançant espais horitzontals."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Cel·les numèriques reals per a SUMA",
+              "paragraphs": [
+                "El constructor OpenXML reconeix enters i decimals (com 1,250.50) com a valors numèrics reals perquè SUMA funcioni al moment, conservant com a text els codis amb zeros inicials."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: convertir taules PDF a Excel",
+          "paragraphs": [
+            "Extreu fulls nets directament al navegador:"
+          ],
+          "bullets": [
+            "Pas 1: Obre PDF to Excel (o Extract Tables From PDF per JSON i Markdown) i puja el fitxer.",
+            "Pas 2: Prem convertir; PDF.js llegeix les coordenades localment.",
+            "Pas 3: Revisa la vista prèvia i descarrega el fitxer .xlsx o .csv UTF-8.",
+            "Pas 4: Obre'l a Excel, Google Sheets o LibreOffice per aplicar fórmules."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pràctics i solucions habituals",
+          "paragraphs": [
+            "Comptabilitat i compres: converteix factures i extractes a .xlsx per a taules dinàmiques sense teclejar, i després torna a exportar amb Excel to PDF.",
+            "Els PDF escanejats requereixen OCR PDF previ; els extractes protegits s'obren abans amb Unlock PDF.",
+            "Després d'exportar, revisa que els símbols de moneda, decimals i dates siguin coherents abans d'aplicar taules dinàmiques o importar-ho a comptabilitat."
+          ],
+          "bullets": [
+            "Immobilitza la fila de capçalera i esborra totals repetits dels peus de pàgina."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privadesa financera local al navegador",
+          "paragraphs": [
+            "Extractes bancaris, impostos i nòmines no han de passar per servidors desconeguts. PDF-Converter7 construeix el .xlsx a la memòria RAM del navegador gratis.",
+            "Fins i tot en extractes mensuals llargs, cada pàgina es desa en un full separat per facilitar la revisió."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Exportació extra a JSON i Markdown",
+              "paragraphs": [
+                "Per a programació o documentació utilitza Extract Tables From PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Crea un llibre .xlsx real compatible amb Excel?",
+          "answer": "Sí. Genera un fitxer OpenXML .xlsx estàndard per a Excel, Google Sheets, Numbers i LibreOffice."
+        },
+        {
+          "question": "Funcionen les fórmules SUMA amb els números?",
+          "answer": "Sí. Els números nets i decimals es desen com a valors numèrics reals i no pas text."
+        },
+        {
+          "question": "Puc exportar també CSV, JSON o Markdown?",
+          "answer": "Sí. El .csv s'inclou automàticament; Extract Tables From PDF afegeix JSON i Markdown."
+        }
+      ],
+      "conclusion": [
+        "Converteix taules PDF estàtiques en fulls preparats per calcular en segons. Obre [PDF a Excel](/pdf-to-excel) gratis i en privat."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "bg",
+      "slug": "pdf-v-excel-izvlichane-tablici-xlsx",
+      "title": "PDF в Excel: как да извлечете таблици в XLSX файл",
+      "shortTitle": "Ръководство PDF в Excel",
+      "category": "Ръководства за конвертиране",
+      "tags": [
+        "PDF в Excel",
+        "XLSX",
+        "CSV",
+        "Извличане на данни"
+      ],
+      "seoTitle": "PDF в Excel: Извлечете таблици в XLSX и CSV",
+      "seoDescription": "Извличайте финансови таблици, фактури и колони от PDF в истински .xlsx и .csv файлове с реални числа локално без качване на сървър.",
+      "keywords": [
+        "PDF в Excel",
+        "извличане на таблици от PDF",
+        "PDF в XLSX безплатно",
+        "банково извлечение PDF Excel"
+      ],
+      "featuredImageAlt": "Извличане на структурирани колони от PDF отчети в Excel XLSX книги",
+      "visualGuideAlt": "Пространствено извличане PDF в Excel с истински числови OpenXML XLSX листове",
+      "visualGuideCaption": "Реален изход с 3 листа, 26 подравнени реда и истински числови клетки, готови за формули в Excel и CSV.",
+      "excerpt": "Сложете край на счупените колони при копиране. Вижте как групирането по координати възстановява Excel таблици с реални числа в браузъра.",
+      "readTime": "3 мин",
+      "intro": [
+        "Когато копирате фактура или банково извлечение от PDF в Excel, всички колони често се събират в колона A и формулите спират да работят.",
+        "Това ръководство показва как да създадете истински .xlsx и .csv файлове в PDF-Converter7 без да изпращате финансови данни на сървъри."
+      ],
+      "sections": [
+        {
+          "heading": "Защо копирането чупи колоните на PDF таблици",
+          "paragraphs": [
+            "Excel пази редове и колони, докато PDF рисува текст по X и Y координати. PDF-Converter7 групира текста на една височина Y и разделя колоните чрез хоризонталните разстояния.",
+            "Повечето цифрови отчети от банки и счетоводни системи се разделят чисто на колони, готови за филтриране."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Истински числа за формулата SUM",
+              "paragraphs": [
+                "Генераторът OpenXML разпознава цели и десетични числа (напр. 1,250.50) като реални числови стойности, а кодовете с водещи нули запазва безопасно като текст."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: PDF таблици в Excel",
+          "paragraphs": [
+            "Извлечете чисти таблици директно в браузъра:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете PDF to Excel (или Extract Tables From PDF за JSON/Markdown) и качете файла.",
+            "Стъпка 2: Стартирайте; PDF.js чете координатите локално.",
+            "Стъпка 3: Прегледайте редовете и изтеглете .xlsx или UTF-8 .csv.",
+            "Стъпка 4: Отворете в Excel, Google Sheets или LibreOffice за формули."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практически примери и решения на проблеми",
+          "paragraphs": [
+            "Счетоводство и доставки: преобразувайте фактури и извлечения в .xlsx за анализи без преписване и връщайте чрез Excel to PDF.",
+            "Сканираните файлове първо минават през OCR PDF; защитените с парола се отварят чрез Unlock PDF.",
+            "След експорта проверете дали валутните символи, десетичните разделители и форматите на датите са уеднаквени, преди да използвате данните в обобщени таблици, тримесечни отчети или счетоводен софтуер. Кратката проверка предотвратява грешки от ръчно въвеждане."
+          ],
+          "bullets": [
+            "Замразете заглавния ред и махнете повтарящите се междинни суми."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Финансова поверителност в браузъра",
+          "paragraphs": [
+            "Банкови извлечения и ведомости не бива да стигат до чужди сървъри. PDF-Converter7 създава .xlsx изцяло безплатно в паметта на браузъра.",
+            "Дори при дълги месечни извлечения всяка PDF страница се запазва в отделен работен лист за бързо сверяване без ръчно въвеждане и скъпи абонаменти."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Експорт в JSON и Markdown",
+              "paragraphs": [
+                "Използвайте Extract Tables From PDF за код и техническа документация."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Създава ли истински .xlsx файл?",
+          "answer": "Да. Стандартната OpenXML .xlsx книга работи в Excel, Google Sheets, Numbers и LibreOffice."
+        },
+        {
+          "question": "Работят ли формулите SUM с числата?",
+          "answer": "Да. Чистите стойности се записват като истински числа, а не като текст."
+        },
+        {
+          "question": "Предлага ли CSV, JSON и Markdown?",
+          "answer": "Да. .csv се генерира автоматично, а Extract Tables From PDF добавя JSON и Markdown."
+        }
+      ],
+      "conclusion": [
+        "Превърнете статичните PDF таблици в готови за изчисления листове за секунди. Отворете [PDF в Excel](/pdf-to-excel) безплатно и локално. За сканирани хартиени фактури първо използвайте OCR PDF за по-висока точност."
+      ]
+    },
+    "el": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "el",
+      "slug": "pdf-se-excel-exagogi-pinakon-xlsx",
+      "title": "PDF σε Excel: εξαγωγή πινάκων PDF σε επεξεργάσιμο XLSX",
+      "shortTitle": "Οδηγός PDF σε Excel",
+      "category": "Οδηγοί μετατροπής",
+      "tags": [
+        "PDF σε Excel",
+        "XLSX",
+        "CSV",
+        "Εξαγωγή δεδομένων"
+      ],
+      "seoTitle": "PDF σε Excel: Εξαγωγή πινάκων σε XLSX και CSV",
+      "seoDescription": "Εξάγετε οικονομικούς πίνακες, τιμολόγια και στήλες από PDF σε πραγματικά αρχεία .xlsx και .csv με αριθμούς τοπικά στον browser χωρίς ανέβασμα.",
+      "keywords": [
+        "PDF σε Excel",
+        "εξαγωγή πινάκων από PDF",
+        "PDF σε XLSX δωρεάν",
+        "κίνηση τράπεζας PDF Excel"
+      ],
+      "featuredImageAlt": "Εξαγωγή δομημένων στηλών από αναφορές PDF σε βιβλία Excel XLSX",
+      "visualGuideAlt": "Χωρική εξαγωγή PDF σε Excel που μετατρέπει συντεταγμένες σε αριθμητικά φύλλα OpenXML XLSX",
+      "visualGuideCaption": "Πραγματική έξοδος με 3 φύλλα, 26 ευθυγραμμισμένες γραμμές και αριθμητικά κελιά έτοιμα για τύπους Excel και CSV.",
+      "excerpt": "Σταματήστε τις χαλασμένες στήλες κατά την αντιγραφή. Μάθετε πώς η ομαδοποίηση συντεταγμένων δημιουργεί καθαρά Excel φύλλα με πραγματικούς αριθμούς.",
+      "readTime": "3 λεπτά",
+      "intro": [
+        "Η αντιγραφή μιας κατάστασης ή τιμολογίου από PDF στο Excel συχνά στοιβάζει όλες τις στήλες στη στήλη A και σπάει τους τύπους.",
+        "Αυτός ο οδηγός δείχνει πώς να φτιάξετε αυθεντικά .xlsx και .csv στο PDF-Converter7 χωρίς να στείλετε οικονομικά δεδομένα σε διακομιστές."
+      ],
+      "sections": [
+        {
+          "heading": "Γιατί η αντιγραφή χαλάει τις στήλες πινάκων PDF",
+          "paragraphs": [
+            "Το Excel αποθηκεύει γραμμές και στήλες, ενώ το PDF σχεδιάζει κείμενο σε συντεταγμένες X και Y. Το PDF-Converter7 ομαδοποιεί την ίδια γραμμή Y και χωρίζει στήλες βάσει οριζόντιων κενών.",
+            "Οι περισσότερες ψηφιακές αναφορές από τράπεζες και λογιστικά προγράμματα χωρίζονται καθαρά σε στήλες έτοιμες για φιλτράρισμα."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Πραγματικοί αριθμοί για τύπους SUM",
+              "paragraphs": [
+                "Ο κατασκευαστής OpenXML αναγνωρίζει ακέραιους και δεκαδικούς (π.χ. 1,250.50) ως πραγματικές αριθμητικές τιμές, ενώ κωδικούς με μηδενικά στην αρχή τους κρατά ως κείμενο."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: πίνακες PDF σε Excel",
+          "paragraphs": [
+            "Εξάγετε καθαρά φύλλα απευθείας στον browser:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το PDF to Excel (ή Extract Tables From PDF για JSON/Markdown) και ανεβάστε το αρχείο.",
+            "Βήμα 2: Εκτελέστε· το PDF.js διαβάζει τις συντεταγμένες τοπικά.",
+            "Βήμα 3: Ελέγξτε την προεπισκόπηση και κατεβάστε .xlsx ή UTF-8 .csv.",
+            "Βήμα 4: Ανοίξτε σε Excel, Google Sheets ή LibreOffice και βάλτε τύπους."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Πρακτικά παραδείγματα και λύσεις προβλημάτων",
+          "paragraphs": [
+            "Λογιστική και αγορές: μετατρέψτε τιμολόγια και κινήσεις σε .xlsx για αναλύσεις χωρίς δακτυλογράφηση και εξάγετε ξανά με Excel to PDF.",
+            "Τα σκαναρισμένα PDF θέλουν πρώτα OCR PDF, ενώ τα κλειδωμένα ανοίγουν με Unlock PDF.",
+            "Μετά την εξαγωγή, ελέγξτε ότι τα σύμβολα νομίσματος, τα δεκαδικά και οι ημερομηνίες είναι ομοιόμορφα πριν χρησιμοποιήσετε τα δεδομένα σε συγκεντρωτικούς πίνακες, τριμηνιαίες εκθέσεις ή λογιστικά προγράμματα. Αυτός ο έλεγχος αποτρέπει λάθη πληκτρολόγησης."
+          ],
+          "bullets": [
+            "Παγώστε τη γραμμή κεφαλίδας και διαγράψτε επαναλαμβανόμενα σύνολα σελίδων."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Οικονομικό απόρρητο στον browser σας",
+          "paragraphs": [
+            "Τραπεζικές κινήσεις και μισθοδοσίες δεν πρέπει να πηγαίνουν σε άγνωστους διακομιστές. Το PDF-Converter7 δημιουργεί το .xlsx δωρεάν στη μνήμη RAM του browser.",
+            "Ακόμη και σε πολυσέλιδες μηνιαίες κινήσεις, κάθε σελίδα PDF τοποθετείται σε ξεχωριστό φύλλο για γρήγορη συμφωνία χωρίς πληκτρολόγηση ή ακριβές συνδρομές."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Εξαγωγή σε JSON και Markdown",
+              "paragraphs": [
+                "Για κώδικα και τεκμηρίωση χρησιμοποιήστε το Extract Tables From PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Δημιουργεί αυθεντικό βιβλίο .xlsx;",
+          "answer": "Ναι. Παράγει τυπικό OpenXML .xlsx συμβατό με Excel, Google Sheets, Numbers και LibreOffice."
+        },
+        {
+          "question": "Λειτουργούν οι τύποι SUM στους αριθμούς;",
+          "answer": "Ναι. Οι καθαρές τιμές αποθηκεύονται ως πραγματικοί αριθμοί και όχι ως απλό κείμενο."
+        },
+        {
+          "question": "Υπάρχει και CSV, JSON ή Markdown;",
+          "answer": "Ναι. Το .csv εξάγεται αυτόματα και το Extract Tables From PDF προσθέτει JSON και Markdown."
+        }
+      ],
+      "conclusion": [
+        "Μετατρέψτε στατικούς πίνακες PDF σε φύλλα έτοιμα για υπολογισμό σε δευτερόλεπτα. Ανοίξτε το [PDF σε Excel](/pdf-to-excel) δωρεάν και τοπικά. Για σαρωμένα έγγραφα εκτελέστε πρώτα OCR PDF για υψηλότερη ακρίβεια."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "uk",
+      "slug": "pdf-v-excel-vytiahnuty-tablytsi-xlsx",
+      "title": "PDF в Excel: як витягти таблиці у файл XLSX",
+      "shortTitle": "Посібник PDF в Excel",
+      "category": "Посібники з конвертації",
+      "tags": [
+        "PDF в Excel",
+        "XLSX",
+        "CSV",
+        "Вилучення даних"
+      ],
+      "seoTitle": "PDF в Excel: Витягти таблиці у XLSX і CSV безкоштовно",
+      "seoDescription": "Витягайте фінансові таблиці, рахунки та колонки з PDF у справжні файли .xlsx і .csv із числами локально у браузері без завантаження на сервер.",
+      "keywords": [
+        "PDF в Excel",
+        "витягти таблицю з PDF",
+        "PDF у XLSX безкоштовно",
+        "виписка банку PDF Excel"
+      ],
+      "featuredImageAlt": "Вилучення структурованих стовпців із PDF-звітів у книги Excel XLSX",
+      "visualGuideAlt": "Просторове вилучення таблиць PDF в Excel із числовими аркушами OpenXML XLSX",
+      "visualGuideCaption": "Реальний результат: 3 аркуші, 26 вирівняних рядків і справжні числові клітинки для формул Excel та CSV.",
+      "excerpt": "Забудьте про зламані стовпці після копіювання. Дізнайтеся, як групування координат відтворює таблиці Excel із реальними числами прямо у браузері.",
+      "readTime": "3 хв",
+      "intro": [
+        "Коли копіюєте рахунок або виписку з PDF в Excel, усі колонки часто злипаються у стовпець A і формули ламаються.",
+        "У цьому посібнику пояснено, як створити справжні файли .xlsx і .csv у PDF-Converter7 без передавання фінансових даних на сервери."
+      ],
+      "sections": [
+        {
+          "heading": "Чому копіювання псує стовпці таблиць PDF",
+          "paragraphs": [
+            "Excel зберігає рядки й стовпці, а PDF лише малює текст за координатами X і Y. PDF-Converter7 групує текст на одній висоті Y та розділяє стовпці за горизонтальними проміжками.",
+            "Більшість цифрових звітів із банків і бухгалтерських програм чисто поділяються на стовпці, готові до фільтрації."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Справжні числа для формули SUM",
+              "paragraphs": [
+                "Конструктор OpenXML розпізнає цілі й десяткові числа (наприклад 1,250.50) як реальні числові значення для формул, а коди з нулями на початку зберігає текстом."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Крок за кроком: таблиці PDF в Excel",
+          "paragraphs": [
+            "Отримуйте чисті аркуші безпосередньо у браузері:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте PDF to Excel (або Extract Tables From PDF для JSON/Markdown) і додайте файл.",
+            "Крок 2: Запустіть обробку; PDF.js читає координати локально.",
+            "Крок 3: Перевірте попередній перегляд і завантажте .xlsx або UTF-8 .csv.",
+            "Крок 4: Відкрийте в Excel, Google Sheets чи LibreOffice для формул."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практичні приклади та вирішення проблем",
+          "paragraphs": [
+            "Бухгалтерія та закупівлі: переводьте рахунки й виписки у .xlsx для зведених таблиць без ручного набору й повертайте у PDF через Excel to PDF.",
+            "Скановані сторінки потребують попереднього OCR PDF, а захищені паролем виписки спершу відкриваються в Unlock PDF.",
+            "Після експорту перевірте узгодженість символів валют, десяткових розділювачів і форматів дат перед побудовою зведених таблиць, квартальних звітів або імпортом у бухгалтерські програми. Така швидка перевірка економить час і прибирає помилки ручного введення."
+          ],
+          "bullets": [
+            "Закріпіть рядок заголовка й видаліть повторювані підсумки внизу сторінок."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Фінансова приватність на вашому пристрої",
+          "paragraphs": [
+            "Банківські виписки та відомості не повинні потрапляти на сторонні сервери. PDF-Converter7 збирає .xlsx безкоштовно в пам’яті браузера.",
+            "Навіть для великих щомісячних виписок кожна сторінка PDF зберігається на окремому аркуші для швидкого звіряння без ручного набору й платних підписок."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Експорт у JSON і Markdown",
+              "paragraphs": [
+                "Для коду чи технічної документації використовуйте Extract Tables From PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи створюється справжній файл .xlsx?",
+          "answer": "Так. Стандартна книга OpenXML .xlsx сумісна з Excel, Google Sheets, Numbers і LibreOffice."
+        },
+        {
+          "question": "Чи працюють формули SUM із числами?",
+          "answer": "Так. Чисті значення записуються як справжні числа Excel, а не простий текст."
+        },
+        {
+          "question": "Чи доступні CSV, JSON і Markdown?",
+          "answer": "Так. Файл .csv створюється автоматично, а Extract Tables From PDF додає JSON і Markdown."
+        }
+      ],
+      "conclusion": [
+        "Перетворюйте статичні таблиці PDF на робочі аркуші за секунди. Відкрийте [PDF в Excel](/pdf-to-excel) безкоштовно і приватно. Для паперових сканів спершу застосуйте OCR PDF для вищої точності."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "ms",
+      "slug": "pdf-ke-excel-ekstrak-jadual-xlsx",
+      "title": "PDF ke Excel: Cara Ekstrak Jadual PDF ke Fail XLSX",
+      "shortTitle": "Panduan PDF ke Excel",
+      "category": "Panduan Penukaran",
+      "tags": [
+        "PDF ke Excel",
+        "XLSX",
+        "CSV",
+        "Ekstrak Data"
+      ],
+      "seoTitle": "PDF ke Excel: Ekstrak Jadual ke XLSX & CSV Percuma",
+      "seoDescription": "Ekstrak jadual kewangan, invois dan lajur PDF ke fail .xlsx dan .csv asli dengan angka numerik sebenar secara tempatan tanpa muat naik.",
+      "keywords": [
+        "PDF ke Excel",
+        "ekstrak jadual PDF",
+        "PDF ke XLSX percuma",
+        "penyata bank PDF Excel"
+      ],
+      "featuredImageAlt": "Pengekstrakan lajur berstruktur daripada laporan PDF ke buku kerja Excel XLSX",
+      "visualGuideAlt": "Aliran ekstrak jadual ruangan PDF ke Excel menjadi lembaran OpenXML XLSX numerik",
+      "visualGuideCaption": "Output langsung memaparkan 3 lembaran kerja, 26 baris sejajar dan sel angka sebenar untuk formula Excel serta CSV.",
+      "excerpt": "Hentikan lajur rosak akibat salin-tampal. Ketahui cara pengelompokan koordinat membina lembaran Excel bernilai angka sebenar di pelayar.",
+      "readTime": "3 min",
+      "intro": [
+        "Menyalin penyata kewangan atau invois dari PDF ke Excel sering menyebabkan semua lajur bertindih di lajur A dan formula gagal.",
+        "Panduan ini menerangkan cara membina fail .xlsx dan .csv asli di PDF-Converter7 tanpa memuat naik rekod kewangan ke pelayan luar."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Salin-Tampal Merosakkan Lajur Jadual PDF",
+          "paragraphs": [
+            "Excel menyimpan data mengikut baris dan lajur, manakala PDF melukis teks pada koordinat X dan Y. PDF-Converter7 mengumpulkan teks sebaris Y dan memisahkan lajur mengikut ruang mendatar.",
+            "Kebanyakan laporan digital daripada bank dan sistem perakaunan terpisah kemas mengikut lajur untuk ditapis."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Sel Angka Sebenar untuk Formula SUM",
+              "paragraphs": [
+                "Pembina OpenXML mengesan nombor bulat dan perpuluhan (seperti 1,250.50) sebagai nilai angka sebenar agar SUM terus berfungsi, manakala kod berawalan sifar kekal sebagai teks."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Ekstrak Jadual PDF ke Excel",
+          "paragraphs": [
+            "Hasilkan hamparan bersih terus dalam pelayar:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka PDF to Excel (atau Extract Tables From PDF untuk JSON/Markdown) dan muat fail.",
+            "Langkah 2: Jalankan pengekstrakan; PDF.js membaca koordinat secara tempatan.",
+            "Langkah 3: Semak pratonton baris lalu muat turun .xlsx atau .csv UTF-8.",
+            "Langkah 4: Buka dalam Excel, Google Sheets atau LibreOffice untuk formula."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktikal dan Penyelesaian Masalah",
+          "paragraphs": [
+            "Perakaunan dan perolehan: tukar invois dan penyata bank ke .xlsx untuk jadual pangsi tanpa menaip semula, kemudian eksport balik melalui Excel to PDF.",
+            "Dokumen imbasan memerlukan OCR PDF terlebih dahulu; penyata berkatalaluan dibuka dulu menggunakan Unlock PDF.",
+            "Selepas mengeksport, semak keseragaman simbol mata wang, pemisah perpuluhan dan format tarikh sebelum menggunakan data dalam jadual pangsi, laporan suku tahunan atau perisian perakaunan. Langkah ringkas ini mengelakkan ralat menaip."
+          ],
+          "bullets": [
+            "Bekukan baris tajuk dan buang jumlah berulang di kaki halaman."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Kewangan Tempatan di Pelayar",
+          "paragraphs": [
+            "Penyata bank, cukai dan senarai gaji tidak patut dihantar ke pelayan luar. PDF-Converter7 membina pakej .xlsx percuma sepenuhnya dalam RAM pelayar.",
+            "Malah bagi penyata bulanan berbilang halaman, setiap halaman PDF disimpan pada lembaran berasingan agar semakan menjadi pantas tanpa menaip semula atau kos langganan."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Eksport Tambahan JSON dan Markdown",
+              "paragraphs": [
+                "Gunakan Extract Tables From PDF untuk eksport JSON atau Markdown."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah ia menghasilkan fail .xlsx sebenar?",
+          "answer": "Ya. Fail OpenXML .xlsx piawai ini serasi dengan Excel, Google Sheets, Numbers dan LibreOffice."
+        },
+        {
+          "question": "Adakah formula SUM berfungsi pada angka?",
+          "answer": "Ya. Nombor bersih disimpan sebagai nilai numerik sebenar dan bukan teks."
+        },
+        {
+          "question": "Bolehkah eksport CSV, JSON atau Markdown juga?",
+          "answer": "Ya. Fail .csv disertakan secara automatik dan Extract Tables From PDF menambah JSON serta Markdown."
+        }
+      ],
+      "conclusion": [
+        "Tukar jadual PDF statik menjadi hamparan sedia kira dalam beberapa saat. Buka [PDF ke Excel](/pdf-to-excel) percuma dan peribadi. Untuk invois kertas imbasan, jalankan OCR PDF terlebih dahulu."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "cs",
+      "slug": "pdf-do-excelu-extrakce-tabulek-xlsx",
+      "title": "PDF do Excelu: extrakce tabulek PDF do upravitelného XLSX",
+      "shortTitle": "Průvodce PDF do Excelu",
+      "category": "Průvodce převodem",
+      "tags": [
+        "PDF do Excelu",
+        "XLSX",
+        "CSV",
+        "Extrakce dat"
+      ],
+      "seoTitle": "PDF do Excelu: Extrakce tabulek do XLSX a CSV",
+      "seoDescription": "Vytáhněte finanční tabulky, faktury a sloupce z PDF do pravých souborů .xlsx a .csv se skutečnými čísly lokálně bez nahrávání na server.",
+      "keywords": [
+        "PDF do Excelu",
+        "extrakce tabulek z PDF",
+        "PDF do XLSX zdarma",
+        "výpis z účtu PDF Excel"
+      ],
+      "featuredImageAlt": "Extrakce strukturovaných sloupců z PDF zpráv do sešitů Excel XLSX",
+      "visualGuideAlt": "Prostorová extrakce tabulek PDF do Excelu s číselnými listy OpenXML XLSX",
+      "visualGuideCaption": "Skutečný výstup: 3 listy, 26 zarovnaných řádků a pravé číselné buňky připravené pro vzorce Excel i CSV.",
+      "excerpt": "Skoncujte s rozbitými sloupci při kopírování. Zjistěte, jak shlukování souřadnic obnoví tabulky Excel se skutečnými čísly přímo v prohlížeči.",
+      "readTime": "3 min",
+      "intro": [
+        "Kopírování výpisu nebo faktury z PDF do Excelu často skončí tak, že se všechny sloupce slisují do sloupce A a vzorce nefungují.",
+        "Tento návod ukazuje, jak vytvořit pravé soubory .xlsx a .csv v PDF-Converter7 bez odesílání finančních dat na cizí servery."
+      ],
+      "sections": [
+        {
+          "heading": "Proč kopírování rozbíjí sloupce tabulek PDF",
+          "paragraphs": [
+            "Excel ukládá řádky a sloupce, kdežto PDF kreslí text na souřadnicích X a Y. PDF-Converter7 seskupí položky ve stejné výšce Y a oddělí sloupce podle vodorovných mezer.",
+            "Většina digitálních výkazů z bank a účetních systémů se čistě rozdělí do sloupců připravených k filtrování."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Skutečná čísla pro vzorce SUMA",
+              "paragraphs": [
+                "Nástroj OpenXML rozpozná celá i desetinná čísla (např. 1,250.50) jako skutečné číselné hodnoty pro okamžité počítání, zatímco kódy s úvodními nulami zůstanou textem."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: tabulky PDF do Excelu",
+          "paragraphs": [
+            "Získejte čisté sešity přímo v prohlížeči:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete PDF to Excel (nebo Extract Tables From PDF pro JSON/Markdown) a nahrajte soubor.",
+            "Krok 2: Spusťte převod; PDF.js čte souřadnice lokálně.",
+            "Krok 3: Zkontrolujte náhled řádků a stáhněte .xlsx nebo UTF-8 .csv.",
+            "Krok 4: Otevřete v Excelu, Google Sheets nebo LibreOffice a použijte vzorce."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktické příklady a řešení častých potíží",
+          "paragraphs": [
+            "Účetnictví a nákup: převádějte faktury a výpisy do .xlsx pro kontingenční tabulky bez přepisování a potom exportujte zpět přes Excel to PDF.",
+            "Skeny vyžadují nejprve OCR PDF; zaheslované výpisy napřed odemkněte přes Unlock PDF.",
+            "Po exportu zkontrolujte jednotnost symbolů měn, desetinných oddělovačů a formátů dat, než data použijete v kontingenčních tabulkách, čtvrtletních výkazech nebo účetním softwaru. Tento krátký krok šetří čas a brání chybám z ručního přepisování."
+          ],
+          "bullets": [
+            "Po otevření ukotvěte řádek záhlaví a odstraňte opakující se součty ze zápatí."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Finanční soukromí přímo v prohlížeči",
+          "paragraphs": [
+            "Bankovní výpisy a mzdové listy nepatří na neznámé servery. PDF-Converter7 sestavuje .xlsx zdarma pouze v paměti prohlížeče.",
+            "Dokonce i u dlouhých měsíčních výpisů se každá stránka PDF uloží na samostatný list, takže porovnání probíhá rychle bez ručního přepisování i bez předplatného."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Export do JSON a Markdown",
+              "paragraphs": [
+                "Pro kód či dokumentaci zvolte Extract Tables From PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Vzniká skutečný soubor .xlsx?",
+          "answer": "Ano. Standardní sešit OpenXML .xlsx funguje v Excelu, Google Sheets, Numbers i LibreOffice."
+        },
+        {
+          "question": "Fungují vzorce SUMA na vytažených číslech?",
+          "answer": "Ano. Čistá čísla se ukládají jako opravdové číselné hodnoty, nikoli text."
+        },
+        {
+          "question": "Lze exportovat i CSV, JSON nebo Markdown?",
+          "answer": "Ano. Soubor .csv vzniká automaticky a Extract Tables From PDF přidává JSON a Markdown."
+        }
+      ],
+      "conclusion": [
+        "Proměňte statické tabulky PDF v pracovní sešity během sekund. Otevřete [PDF do Excelu](/pdf-to-excel) zdarma a soukromě. U naskenovaných faktur spusťte nejprve OCR PDF pro vyšší přesnost."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-09",
+      "sourceSlug": "pdf-to-excel-extract-tables-guide",
+      "locale": "ur",
+      "slug": "pdf-se-excel-table-kaise-nikalen-xlsx",
+      "title": "PDF سے Excel: PDF ٹیبلز کو قابلِ تدوین XLSX میں بدلیں",
+      "shortTitle": "PDF سے Excel ٹیبل گائیڈ",
+      "category": "کنورژن گائیڈز",
+      "tags": [
+        "PDF سے Excel",
+        "XLSX",
+        "CSV",
+        "ڈیٹا ایکسٹریکشن"
+      ],
+      "seoTitle": "PDF سے Excel: ٹیبلز کو XLSX اور CSV میں نکالیں",
+      "seoDescription": "بینک اسٹیٹمنٹ، انوائس اور مالیاتی ٹیبلز کو اصل نمبرز کے ساتھ .xlsx اور .csv میں تبدیل کریں، بغیر سرور اپ لوڈ براؤزر میں۔",
+      "keywords": [
+        "PDF to Excel kaise karen",
+        "PDF se table Excel mein",
+        "PDF XLSX free Urdu",
+        "bank statement Excel tarika"
+      ],
+      "featuredImageAlt": "PDF رپورٹ سے Excel XLSX ورک بک میں کالم نکالنے کا منظر",
+      "visualGuideAlt": "PDF سے Excel اسپیشل ایکسٹریکشن جو کوآرڈینیٹس کو اصلی نمبرز والی XLSX شیٹس میں بدلتی ہے",
+      "visualGuideCaption": "لائیو آؤٹ پٹ جس میں 3 ورک شیٹس، 26 سیدھی قطاریں اور Excel فارمولوں کے لیے اصل عددی سیلز شامل ہیں۔",
+      "excerpt": "کاپی پیسٹ سے خراب کالم چھوڑیں۔ سیکھیں کہ براؤزر mein کوآرڈینیٹ کلسٹرنگ سے اصل نمبرز والی Excel شیٹس بنانے کا tarika کیا ہے۔",
+      "readTime": "3 منٹ",
+      "intro": [
+        "بینک اسٹیٹمنٹ یا انوائس کو PDF سے Excel میں کاپی کرنے پر اکثر سارا ڈیٹا کالم A میں جمع ہو جاتا ہے اور فارمولے کام نہیں کرتے۔",
+        "یہ گائیڈ بتاتی ہے کہ مالیاتی ڈیٹا کسی سرور پر بھیجے بغیر PDF-Converter7 mein اصل .xlsx اور .csv بنانے کا tarika کیا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "کاپی پیسٹ کرنے پر PDF کالم کیوں خراب ہوتے ہیں",
+          "paragraphs": [
+            "Excel ڈیٹا قطاروں اور کالموں میں رکھتا ہے جبکہ PDF صرف X اور Y مقام پر متن دکھاتا ہے۔ PDF-Converter7 ایک ہی سطر کے الفاظ جوڑ کر کالم درست الگ کرتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "SUM فارمولے کے لیے اصل عددی سیلز",
+              "paragraphs": [
+                "ہمارا OpenXML بلڈر درست نمبرز کو حقیقی عددی سیلز میں لکھتا ہے تاکہ SUM فوراً کام کرے اور صفر سے شروع ہونے والے کوڈز ٹیکسٹ ہی رہیں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار: PDF ٹیبل کو Excel میں تبدیل کریں",
+          "paragraphs": [
+            "براؤزر میں محفوظ طریقے سے شیٹ تیار karen:"
+          ],
+          "bullets": [
+            "مرحلہ 1: PDF to Excel (یا JSON/Markdown کے لیے Extract Tables From PDF) کھولیں۔",
+            "مرحلہ 2: کنورٹ دبائیں؛ PDF.js لوکل سطح پر کوآرڈینیٹس پڑھتا ہے۔",
+            "مرحلہ 3: پریویو دیکھیں اور .xlsx یا UTF-8 .csv ڈاؤن لوڈ کریں۔",
+            "مرحلہ 4: Excel یا Google Sheets میں کھول کر فارمولے لگائیں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "عملی مثالیں اور اسکین شدہ بلوں کا حل",
+          "paragraphs": [
+            "اکاؤنٹنگ میں بل اور بینک اسٹیٹمنٹ کو .xlsx میں بدل کر پاوٹ ٹیبل بنائیں اور مکمل رپورٹ Excel to PDF سے دوبارہ محفوظ کریں۔",
+            "اسکین شدہ فائلوں پر پہلے OCR PDF چلائیں اور پاس ورڈ والی فائلوں کو Unlock PDF سے کھولیں۔",
+            "ایکسپورٹ کے بعد کرنسی علامتیں، اعشاریہ اور تاریخ کا فارمیٹ ایک بار چیک کر لیں تاکہ پاوٹ ٹیبل اور سہ ماہی رپورٹ میں کوئی غلطی باقی نہ رہے۔"
+          ],
+          "bullets": [
+            "ہیڈر رو فریز کریں اور دہرائے گئے صفحے کے ٹوٹل صاف کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "بینک ریکارڈز کی لوکل رازداری",
+          "paragraphs": [
+            "بینک اسٹیٹمنٹ اور ٹیکس دستاویزات اجنبی سرور پر نہ بھیجیں۔ PDF-Converter7 پورا .xlsx براؤزر میموری میں مفت تیار کرتا ہے۔",
+            "کئی صفحات پر مشتمل ماہانہ اسٹیٹمنٹ کا ہر صفحہ الگ ورک شیٹ میں صاف محفوظ رہتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JSON اور Markdown ایکسپورٹ",
+              "paragraphs": [
+                "کوڈنگ یا دستاویزات کے لیے Extract Tables From PDF استعمال کریں۔"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا اصلی .xlsx فائل بنتی ہے؟",
+          "answer": "جی ہاں۔ یہ Excel، Google Sheets، Numbers اور LibreOffice سے ہم آہنگ OpenXML .xlsx ہے۔"
+        },
+        {
+          "question": "کیا SUM فارمولا نمبرز پر چلتا ہے؟",
+          "answer": "جی ہاں۔ درست عددی قدریں ٹیکسٹ کے بجائے اصل نمبرز میں محفوظ ہوتی ہیں۔"
+        },
+        {
+          "question": "کیا CSV، JSON یا Markdown بھی ملتا ہے؟",
+          "answer": "جی ہاں۔ ساتھ .csv ملتا ہے اور Extract Tables From PDF میں JSON و Markdown بھی شامل ہیں۔"
+        }
+      ],
+      "conclusion": [
+        "ساکن PDF ٹیبلز کو چند سیکنڈ میں قابلِ حساب شیٹ میں بدلیں۔ ابھی [PDF سے Excel](/pdf-to-excel) مفت اور محفوظ طریقے سے کھولیں۔"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2279 @@
+{
+  "sourceId": "legacy-mobile-pdf",
+  "sourceSlug": "how-to-make-pdf-from-mobile",
+  "translations": {
+    "es": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "es",
+      "slug": "como-hacer-pdf-desde-movil-android-iphone",
+      "title": "Cómo hacer un PDF desde el móvil (Android e iPhone)",
+      "shortTitle": "Crear PDF desde el móvil",
+      "category": "Guías móviles",
+      "tags": [
+        "PDF móvil",
+        "Android",
+        "iPhone",
+        "HEIC a PDF",
+        "JPG a PDF"
+      ],
+      "seoTitle": "Cómo hacer un PDF desde el móvil — Android e iPhone",
+      "seoDescription": "Aprende a crear un PDF limpio desde fotos de Android o iPhone, imágenes HEIC y archivos Word directamente en el navegador móvil sin instalar apps extra.",
+      "keywords": [
+        "hacer PDF desde móvil",
+        "crear PDF en el celular",
+        "imagen a PDF Android",
+        "iPhone HEIC a PDF gratis"
+      ],
+      "featuredImageAlt": "Guía paso a paso para crear documentos PDF desde navegadores en Android e iPhone",
+      "visualGuideAlt": "Guía para crear PDF en smartphones comparando conversión en navegador con atajos de impresión de iOS y Android",
+      "visualGuideCaption": "Crea PDFs nítidos sin marcas de agua desde Android Chrome o iOS Safari con fotos, HEIC o imprimir a PDF.",
+      "excerpt": "¿Sin ordenador cerca? Aprende a crear, unir, convertir HEIC de iPhone y comprimir PDFs desde Chrome en Android o Safari en iOS.",
+      "readTime": "4 min",
+      "intro": [
+        "Estudiantes, autónomos y candidatos resuelven cada vez más trámites urgentes desde el móvil: entregar apuntes escritos a mano, enviar contratos firmados, reunir copias de identidad o mandar un CV actualizado antes del cierre de un portal.",
+        "Muchas apps de escaneo llenan los archivos de marcas de agua o suben tus fotos a la nube. Los navegadores actuales de Android e iPhone permiten crear y comprimir PDFs localmente sin instalar nada."
+      ],
+      "sections": [
+        {
+          "heading": "Por qué las fotos del móvil suelen fallar en portales",
+          "paragraphs": [
+            "Los portales de becas, bancos y oposiciones rechazan fotos crudas por dos motivos: los iPhone guardan .heic incompatible con servidores antiguos y las solicitudes exigen un solo documento ordenado en vez de seis imágenes sueltas.",
+            "Convertir tus fotos en un PDF A4 o Carta resuelve ambos problemas y mantiene la orientación correcta en cualquier pantalla."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Atajos integrados para guardar webs en PDF",
+              "paragraphs": [
+                "En Safari de iPhone pulsa Compartir > Opciones > PDF > Guardar en Archivos. En Chrome de Android ve al menú de tres puntos > Compartir > Imprimir > Guardar como PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: convertir fotos de móvil (JPG, PNG, HEIC) a PDF",
+          "paragraphs": [
+            "Convierte fotos de cámara o descargas de WhatsApp sin subirlas a servidores:"
+          ],
+          "bullets": [
+            "Paso 1: Fotografía el papel con buena luz natural sin sombras y recorta el fondo sobrante en tu galería.",
+            "Paso 2: Abre PDF-Converter7 en el móvil y elige JPG to PDF, HEIC to PDF o Image to PDF.",
+            "Paso 3: Selecciona tus fotos en orden; para carnés a doble cara usa el diseño 2-Up en Image to PDF.",
+            "Paso 4: Elige tamaño A4 o US Letter con margen pequeño y genera el PDF en la RAM del teléfono.",
+            "Paso 5: Guarda el archivo limpio en Descargas o Archivos sin marcas de agua."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Reducir PDFs de cámara bajo 200 KB o 2 MB y cuidar privacidad",
+          "paragraphs": [
+            "Las cámaras actuales de 12 a 48 MP generan PDFs pesados de 10–18 MB que muchos portales rechazan. Abre Compress PDF, elige Tamaño de archivo objetivo y selecciona 200 KB, 500 KB, 1 MB o 2 MB.",
+            "También puedes pasar un currículum .docx por Word to PDF y unir certificados con Merge PDF o recortar bordes en Crop PDF. Si una foto salió girada por sensores, corrígela con Rotate PDF; todo corre en privado dentro del móvil."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Necesito instalar una app para hacer PDF en Android o iPhone?",
+          "answer": "No. Chrome, Safari, Edge y Firefox ejecutan PDF-Converter7 localmente en memoria sin instalar escáneres."
+        },
+        {
+          "question": "¿Puedo convertir fotos HEIC de iPhone directo a PDF?",
+          "answer": "Sí. Usa HEIC to PDF o Image to PDF para decodificar .heic y .heif en tu navegador."
+        },
+        {
+          "question": "¿Cómo bajar un PDF de móvil a menos de 200 KB?",
+          "answer": "Abre Compress PDF, activa Tamaño de archivo objetivo y pulsa el ajuste de 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Crear PDFs válidos para portales desde el móvil toma menos de un minuto combinando buena luz, navegador local y compresión inteligente. Empieza hoy en PDF-Converter7."
+      ]
+    },
+    "fr": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "fr",
+      "slug": "creer-pdf-depuis-telephone-android-iphone",
+      "title": "Comment créer un PDF depuis un mobile (Android et iPhone)",
+      "shortTitle": "Créer un PDF sur mobile",
+      "category": "Guides mobiles",
+      "tags": [
+        "PDF mobile",
+        "Android",
+        "iPhone",
+        "HEIC en PDF",
+        "JPG en PDF"
+      ],
+      "seoTitle": "Comment créer un PDF sur mobile — Android et iPhone",
+      "seoDescription": "Apprenez à créer un PDF propre depuis des photos Android ou iPhone, des images HEIC et des fichiers Word directement dans votre navigateur mobile.",
+      "keywords": [
+        "faire PDF depuis téléphone",
+        "créer PDF sur mobile",
+        "image en PDF Android",
+        "HEIC en PDF iPhone"
+      ],
+      "featuredImageAlt": "Guide étape par étape pour créer des documents PDF depuis les navigateurs Android et iPhone",
+      "visualGuideAlt": "Guide PDF mobile comparant la conversion navigateur aux raccourcis iOS Safari et Android Chrome",
+      "visualGuideCaption": "Créez des PDF nets sans filigrane sur Android Chrome ou iOS Safari à partir de photos, HEIC ou Imprimer en PDF.",
+      "excerpt": "Pas d'ordinateur sous la main ? Créez, fusionnez, convertissez des HEIC iPhone et compressez vos PDF dans Chrome ou Safari mobile.",
+      "readTime": "4 min",
+      "intro": [
+        "Étudiants, indépendants et candidats gèrent désormais l'urgent depuis leur smartphone : envoyer des notes manuscrites, un bail signé, une pièce d'identité ou un CV avant la fermeture d'un portail.",
+        "Les applications de scan ajoutent souvent des filigranes ou envoient vos clichés dans le cloud. Les navigateurs Android et iPhone modernes créent et compressent vos PDF localement sans rien installer."
+      ],
+      "sections": [
+        {
+          "heading": "Pourquoi les photos brutes échouent sur les portails",
+          "paragraphs": [
+            "Les sites universitaires et bancaires rejettent souvent les clichés bruts : l'iPhone enregistre en .heic incompatible avec les vieux serveurs, et les formulaires demandent un seul document ordonné plutôt que six fichiers isolés.",
+            "Convertir ces images en PDF A4 ou Lettre règle les deux soucis tout en verrouillant l'orientation."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Raccourcis intégrés pour enregistrer une page web en PDF",
+              "paragraphs": [
+                "Dans Safari iPhone, touchez Partager > Options > PDF > Enregistrer dans Fichiers. Dans Chrome Android, ouvrez le menu > Partager > Imprimer > Enregistrer au format PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étape par étape : convertir des photos mobiles en PDF",
+          "paragraphs": [
+            "Transformez photos d'appareil ou reçus WhatsApp sans les téléverser :"
+          ],
+          "bullets": [
+            "Étape 1 : Photographiez le document sous une lumière naturelle sans ombres et recadrez les bords de table.",
+            "Étape 2 : Ouvrez PDF-Converter7 sur mobile et choisissez JPG to PDF, HEIC to PDF ou Image to PDF.",
+            "Étape 3 : Sélectionnez vos images dans l'ordre ; pour un recto-verso choisissez le mode 2-Up.",
+            "Étape 4 : Définissez A4 ou US Letter avec petite marge puis lancez la création en RAM.",
+            "Étape 5 : Téléchargez votre PDF sans filigrane dans Téléchargements ou Fichiers."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Passer sous 200 Ko ou 2 Mo et protéger votre vie privée",
+          "paragraphs": [
+            "Les capteurs 12 à 48 MP créent vite des PDF de 10–18 Mo refusés par les portails. Ouvrez Compress PDF, sélectionnez Taille cible puis touchez 200 Ko, 500 Ko, 1 Mo ou 2 Mo.",
+            "Convertissez aussi vos CV .docx avec Word to PDF, joignez vos diplômes via Merge PDF, rognez les bordures avec Crop PDF et redressez une page couchée via Rotate PDF — le tout localement."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Faut-il installer une application pour créer un PDF sur mobile ?",
+          "answer": "Non. Chrome, Safari, Edge et Firefox exécutent PDF-Converter7 localement sans scanner tiers."
+        },
+        {
+          "question": "Puis-je convertir mes photos HEIC iPhone en PDF ?",
+          "answer": "Oui. Utilisez HEIC to PDF ou Image to PDF pour décoder .heic et .heif dans votre navigateur."
+        },
+        {
+          "question": "Comment passer un PDF photo sous 200 Ko ?",
+          "answer": "Ouvrez Compress PDF, choisissez Taille de fichier cible puis appuyez sur 200 Ko."
+        }
+      ],
+      "conclusion": [
+        "Créer des PDF acceptés par les portails depuis un smartphone prend moins d'une minute avec une bonne lumière et la compression ciblée. Essayez PDF-Converter7 dès maintenant."
+      ]
+    },
+    "de": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "de",
+      "slug": "pdf-auf-handy-erstellen-android-iphone-anleitung",
+      "title": "PDF auf dem Handy erstellen: Anleitung für Android und iPhone",
+      "shortTitle": "PDF auf dem Handy erstellen",
+      "category": "Mobile Anleitungen",
+      "tags": [
+        "Mobiles PDF",
+        "Android",
+        "iPhone",
+        "HEIC in PDF",
+        "JPG in PDF"
+      ],
+      "seoTitle": "PDF auf dem Handy erstellen — Android & iPhone",
+      "seoDescription": "Erstelle saubere PDFs aus Android- oder iPhone-Fotos, HEIC-Bildern und Word-Dateien direkt im mobilen Browser ohne zusätzliche Scanner-Apps.",
+      "keywords": [
+        "PDF auf Handy erstellen",
+        "PDF mit Smartphone machen",
+        "Bild in PDF Android",
+        "iPhone HEIC in PDF"
+      ],
+      "featuredImageAlt": "Schritt-für-Schritt-Anleitung zum Erstellen von PDF-Dokumenten in Android- und iPhone-Browsern",
+      "visualGuideAlt": "Smartphone-PDF-Guide mit Browser-Konvertierung sowie iOS-Safari- und Android-Chrome-Drucktricks",
+      "visualGuideCaption": "Erstelle wasserzeichenfreie PDFs direkt in Android Chrome oder iOS Safari aus Fotos, HEIC oder Drucken-als-PDF.",
+      "excerpt": "Kein Laptop zur Hand? Erstelle, verbinde, konvertiere iPhone-HEIC-Bilder und komprimiere PDFs direkt in Android Chrome oder iOS Safari.",
+      "readTime": "4 Min.",
+      "intro": [
+        "Studierende, Freiberufler und Bewerber erledigen dringende Unterlagen immer öfter direkt am Smartphone: handschriftliche Notizen abgeben, Mietverträge senden, Ausweiskopien bündeln oder einen Lebenslauf kurz vor Fristende einreichen.",
+        "Unbekannte Scanner-Apps nerven mit Werbung, Wasserzeichen oder Cloud-Uploads privater Fotos. Moderne Smartphone-Browser erledigen Erstellung und Komprimierung jedoch komplett lokal ohne Zusatz-App."
+      ],
+      "sections": [
+        {
+          "heading": "Warum Handyfotos in Upload-Portalen oft scheitern",
+          "paragraphs": [
+            "Universitäten, Banken und Behörden lehnen rohe Smartphone-Bilder häufig ab: iPhones speichern .heic, was ältere Server nicht kennen, und Formulare verlangen statt sechs loser Bilder meist genau eine geordnete Datei.",
+            "Ein standardisiertes A4- oder Letter-PDF löst beide Hürden und fixiert die richtige Ausrichtung zuverlässig auf jedem Bildschirm."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Integrierte Kurzbefehle für Webseiten als PDF",
+              "paragraphs": [
+                "In iPhone Safari tippst du auf Teilen > Optionen > PDF > In Dateien sichern. In Android Chrome wählst du Drei-Punkte-Menü > Teilen > Drucken > Als PDF speichern."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: Smartphone-Fotos (JPG, PNG, HEIC) in PDF",
+          "paragraphs": [
+            "Verwandle Kameraaufnahmen oder WhatsApp-Bilder ohne Server-Upload:"
+          ],
+          "bullets": [
+            "Schritt 1: Fotografiere das Dokument bei hellem Tageslicht ohne Schatten und schneide den Tischrand in der Galerie weg.",
+            "Schritt 2: Öffne PDF-Converter7 im Handybrowser und wähle JPG to PDF, HEIC to PDF oder Image to PDF.",
+            "Schritt 3: Tippe die Bilder in exakter Reihenfolge an; für Ausweis-Vorder- und Rückseite nutze 2-Up in Image to PDF.",
+            "Schritt 4: Wähle A4 oder US Letter mit kleinem Rand und erstelle das PDF im Smartphone-RAM.",
+            "Schritt 5: Speichere dein wasserzeichenfreies PDF direkt in Downloads oder Dateien."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Große Kamera-PDFs unter 200 KB oder 2 MB schrumpfen",
+          "paragraphs": [
+            "Moderne 12- bis 48-MP-Kameras erzeugen schnell 10 bis 18 MB schwere PDFs, die Bewerbungsportale abweisen. Öffne Compress PDF, aktiviere Zielgröße und tippe 200 KB, 500 KB, 1 MB oder 2 MB an.",
+            "Wandle Lebensläufe vorab mit Word to PDF um, bündle Zeugnisse über Merge PDF, entferne Schattenränder per Crop PDF und drehe schiefe Aufnahmen mit Rotate PDF — alles privat auf deinem Handy."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Brauche ich eine Extra-App für PDFs auf Android oder iPhone?",
+          "answer": "Nein. Chrome, Safari, Edge und Firefox führen PDF-Converter7 lokal im Arbeitsspeicher aus."
+        },
+        {
+          "question": "Kann ich iPhone-HEIC-Fotos direkt auf dem Handy umwandeln?",
+          "answer": "Ja. HEIC to PDF und Image to PDF dekodieren .heic und .heif sauber im mobilen Browser."
+        },
+        {
+          "question": "Wie reduziere ich ein Handy-PDF unter 200 KB?",
+          "answer": "Öffne Compress PDF, wähle Zielgröße und tippe auf die Vorgabe 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Portal-taugliche PDFs vom Smartphone entstehen in weniger als einer Minute aus gutem Licht, lokalem Browser und kluger Komprimierung. Starte jetzt auf PDF-Converter7."
+      ]
+    },
+    "it": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "it",
+      "slug": "come-creare-pdf-da-telefono-android-iphone",
+      "title": "Come creare un PDF dal telefono (Android e iPhone)",
+      "shortTitle": "Creare PDF da cellulare",
+      "category": "Guide mobile",
+      "tags": [
+        "PDF mobile",
+        "Android",
+        "iPhone",
+        "HEIC in PDF",
+        "JPG in PDF"
+      ],
+      "seoTitle": "Come creare un PDF da mobile — Android e iPhone",
+      "seoDescription": "Scopri come creare PDF puliti da foto Android o iPhone, file HEIC e documenti Word direttamente nel browser del telefono senza installare app extra.",
+      "keywords": [
+        "creare PDF da telefono",
+        "fare PDF su cellulare",
+        "immagine in PDF Android",
+        "HEIC in PDF iPhone"
+      ],
+      "featuredImageAlt": "Guida passo dopo passo per creare documenti PDF su browser Android e iPhone",
+      "visualGuideAlt": "Guida PDF mobile che confronta conversione nel browser con i comandi di stampa iOS e Android",
+      "visualGuideCaption": "Crea PDF nitidi senza filigrana da Android Chrome o iOS Safari con foto, HEIC o Stampa in PDF.",
+      "excerpt": "Nessun computer vicino? Crea, unisci, converti HEIC da iPhone e comprimi PDF direttamente in Chrome su Android o Safari su iOS.",
+      "readTime": "4 min",
+      "intro": [
+        "Studenti, professionisti e candidati gestiscono sempre più pratiche urgenti da smartphone: appunti scritti a mano, contratti firmati, copie dei documenti d'identità o CV aggiornati prima della scadenza.",
+        "Le app di scansione sconosciute aggiungono filigrane invadenti o caricano le tue foto sul cloud. I browser moderni di Android e iPhone bastano per creare e comprimere PDF localmente."
+      ],
+      "sections": [
+        {
+          "heading": "Perché le foto del telefono falliscono sui portali",
+          "paragraphs": [
+            "Università, banche e portali pubblici rifiutano spesso gli scatti grezzi: l'iPhone usa .heic non supportato dai vecchi server e i moduli vogliono un solo file ordinato invece di sei immagini sparse.",
+            "Convertire tutto in un PDF A4 o Letter risolve entrambi i limiti e mantiene l'orientamento corretto su qualsiasi schermo."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Scorciatoie integrate per salvare pagine web in PDF",
+              "paragraphs": [
+                "Su Safari iPhone tocca Condividi > Opzioni > PDF > Salva su File. Su Chrome Android apri il menu a tre puntini > Condividi > Stampa > Salva come PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo dopo passo: foto del telefono (JPG, PNG, HEIC) in PDF",
+          "paragraphs": [
+            "Trasforma scatti della fotocamera o ricevute WhatsApp senza caricarle in rete:"
+          ],
+          "bullets": [
+            "Passo 1: Scatta vicino a una finestra con luce uniforme e ritaglia i bordi del tavolo nella galleria.",
+            "Passo 2: Apri PDF-Converter7 dal telefono e scegli JPG to PDF, HEIC to PDF o Image to PDF.",
+            "Passo 3: Seleziona le immagini in ordine; per fronte e retro usa la griglia 2-Up in Image to PDF.",
+            "Passo 4: Imposta A4 o US Letter con margini piccoli e genera il PDF nella RAM del cellulare.",
+            "Passo 5: Salva il file pulito in Download o File senza alcuna filigrana."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ridurre PDF pesanti sotto 200 KB o 2 MB in privato",
+          "paragraphs": [
+            "Le fotocamere da 12–48 MP producono facilmente PDF da 10–18 MB respinti dai portali. Apri Compress PDF, attiva Dimensione target e tocca 200 KB, 500 KB, 1 MB o 2 MB.",
+            "Puoi anche convertire un CV .docx con Word to PDF, unire certificati con Merge PDF, tagliare bordi con Crop PDF e ruotare pagine storte in Rotate PDF restando sul telefono."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Devo installare un'app per creare PDF su Android o iPhone?",
+          "answer": "No. Chrome, Safari, Edge e Firefox eseguono PDF-Converter7 localmente senza scanner aggiuntivi."
+        },
+        {
+          "question": "Posso convertire le foto HEIC di iPhone in PDF?",
+          "answer": "Sì. Usa HEIC to PDF o Image to PDF per decodificare .heic e .heif nel browser mobile."
+        },
+        {
+          "question": "Come scendo sotto 200 KB con un PDF creato da telefono?",
+          "answer": "Apri Compress PDF, seleziona Dimensione file target e premi l'opzione 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Creare PDF pronti per i portali da smartphone richiede meno di un minuto tra buona luce, browser locale e compressione mirata. Inizia subito su PDF-Converter7."
+      ]
+    },
+    "pt": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "pt",
+      "slug": "como-fazer-pdf-pelo-celular-android-iphone",
+      "title": "Como fazer PDF pelo celular (Android e iPhone)",
+      "shortTitle": "Criar PDF pelo celular",
+      "category": "Guias mobile",
+      "tags": [
+        "PDF no celular",
+        "Android",
+        "iPhone",
+        "HEIC para PDF",
+        "JPG para PDF"
+      ],
+      "seoTitle": "Como fazer PDF pelo celular — Android e iPhone",
+      "seoDescription": "Aprenda a criar PDFs limpos a partir de fotos Android ou iPhone, imagens HEIC e arquivos Word direto no navegador do celular sem baixar aplicativos.",
+      "keywords": [
+        "fazer PDF pelo celular",
+        "criar PDF no smartphone",
+        "imagem para PDF Android",
+        "HEIC para PDF iPhone"
+      ],
+      "featuredImageAlt": "Guia passo a passo para criar documentos PDF em navegadores Android e iPhone",
+      "visualGuideAlt": "Guia PDF no celular comparando conversão no navegador com atalhos de impressão iOS e Android",
+      "visualGuideCaption": "Crie PDFs sem marca d'água no Android Chrome ou iOS Safari usando fotos, HEIC ou Salvar como PDF.",
+      "excerpt": "Sem computador por perto? Crie, junte, converta HEIC do iPhone e comprima PDFs diretamente no Chrome do Android ou Safari do iOS.",
+      "readTime": "4 min",
+      "intro": [
+        "Estudantes, autônomos e candidatos resolvem cada vez mais documentos urgentes pelo celular: entregar anotações manuscritas, enviar contratos assinados, juntar identidades ou mandar currículo atualizado antes do prazo.",
+        "Aplicativos desconhecidos costumam colocar marcas d'água ou enviar fotos para servidores externos. Os navegadores modernos do Android e iPhone já permitem criar e comprimir PDFs localmente sem instalar nada."
+      ],
+      "sections": [
+        {
+          "heading": "Por que fotos brutas do celular falham em portais",
+          "paragraphs": [
+            "Faculdades, bancos e órgãos públicos costumam recusar imagens soltas por dois motivos: iPhones salvam .heic incompatível com sistemas antigos e os sites pedem um único arquivo ordenado em vez de seis fotos separadas.",
+            "Transformar tudo em PDF A4 ou Carta resolve os dois problemas e trava a orientação correta."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Atalhos nativos para salvar sites em PDF",
+              "paragraphs": [
+                "No Safari do iPhone toque em Compartilhar > Opções > PDF > Salvar em Arquivos. No Chrome do Android acesse menu > Compartilhar > Imprimir > Salvar como PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: fotos do celular (JPG, PNG, HEIC) em PDF",
+          "paragraphs": [
+            "Converta fotos da câmera ou imagens do WhatsApp sem fazer upload:"
+          ],
+          "bullets": [
+            "Passo 1: Fotografe sob luz natural sem sombras fortes e corte a mesa nas bordas pela galeria.",
+            "Passo 2: Abra o PDF-Converter7 no celular e escolha JPG to PDF, HEIC to PDF ou Image to PDF.",
+            "Passo 3: Selecione as imagens na ordem certa; para frente e verso de documentos use o modo 2-Up.",
+            "Passo 4: Escolha A4 ou US Letter com margem pequena e gere o PDF na memória do aparelho.",
+            "Passo 5: Baixe o arquivo limpo em Downloads ou Arquivos sem marca d'água."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Encolher PDFs grandes abaixo de 200 KB ou 2 MB",
+          "paragraphs": [
+            "Câmeras de 12 a 48 MP geram facilmente PDFs de 10–18 MB rejeitados em portais. Abra Compress PDF, ative Tamanho de arquivo alvo e toque em 200 KB, 500 KB, 1 MB ou 2 MB.",
+            "Você também pode travar currículos com Word to PDF, unir diplomas no Merge PDF, aparar margens no Crop PDF e corrigir giros com Rotate PDF — tudo privado no próprio celular."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Preciso baixar aplicativo para criar PDF no Android ou iPhone?",
+          "answer": "Não. Chrome, Safari, Edge e Firefox executam o PDF-Converter7 localmente na memória sem apps extras."
+        },
+        {
+          "question": "Consigo converter fotos HEIC do iPhone para PDF no celular?",
+          "answer": "Sim. Use HEIC to PDF ou Image to PDF para decodificar .heic e .heif direto no navegador."
+        },
+        {
+          "question": "Como deixar o PDF abaixo de 200 KB para inscrição?",
+          "answer": "Abra Compress PDF, escolha Tamanho de arquivo alvo e selecione o botão de 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Criar PDFs aceitos por portais no celular leva menos de um minuto com boa luz, navegador local e compressão inteligente. Experimente no PDF-Converter7 agora."
+      ]
+    },
+    "nl": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "nl",
+      "slug": "pdf-maken-op-mobiel-android-iphone-gids",
+      "title": "PDF maken op je mobiel: complete gids voor Android en iPhone",
+      "shortTitle": "PDF maken op mobiel",
+      "category": "Mobiele gidsen",
+      "tags": [
+        "Mobiele PDF",
+        "Android",
+        "iPhone",
+        "HEIC naar PDF",
+        "JPG naar PDF"
+      ],
+      "seoTitle": "PDF maken op je mobiel — Android & iPhone gids",
+      "seoDescription": "Leer hoe je zonder extra scanner-apps rechtstreeks in je mobiele browser een nette PDF maakt van Android- of iPhone-foto's, HEIC-beelden en Word-bestanden.",
+      "keywords": [
+        "PDF maken op mobiel",
+        "PDF maken op telefoon",
+        "afbeelding naar PDF Android",
+        "iPhone HEIC naar PDF"
+      ],
+      "featuredImageAlt": "Stap-voor-stap gids voor het maken van PDF-documenten in Android- en iPhone-browsers",
+      "visualGuideAlt": "Smartphone-PDF-gids die browserconversie vergelijkt met print-naar-PDF-snelkoppelingen op iOS en Android",
+      "visualGuideCaption": "Maak scherpe PDF's zonder watermerk in Android Chrome of iOS Safari met foto's, HEIC of Print naar PDF.",
+      "excerpt": "Geen laptop in de buurt? Maak, bundel, zet iPhone-HEIC om en comprimeer PDF's rechtstreeks in Android Chrome of iOS Safari.",
+      "readTime": "4 min",
+      "intro": [
+        "Studenten, freelancers en sollicitanten handelen steeds vaker dringend papierwerk direct op hun smartphone af: handgeschreven aantekeningen inleveren, een getekend huurcontract doorsturen, identiteitsbewijzen bundelen of snel een bijgewerkt cv versturen voor een deadline.",
+        "Onbekende scanner-apps bevatten vaak storende advertenties, verplichte proefabonnementen, lelijke watermerken of verborgen cloud-uploads van gevoelige foto's. Moderne mobiele browsers kunnen echter zelf lokaal PDF's samenstellen en comprimeren zonder extra software te installeren."
+      ],
+      "sections": [
+        {
+          "heading": "Waarom ruwe telefoonfoto's vaak worden geweigerd op portalen",
+          "paragraphs": [
+            "Universiteiten, banken en overheidsportalen wijzen losse smartphonefoto's geregeld om twee redenen af: iPhones slaan foto's op als .heic wat oudere servers niet herkennen, en uploadformulieren vragen om één overzichtelijk document in plaats van zes losse afbeeldingen.",
+            "Al je foto's samenvoegen tot één gestandaardiseerde A4- of US Letter-PDF lost beide problemen definitief op en houdt elke pagina netjes rechtop op elk beeldscherm."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Ingebouwde snelkoppelingen om webpagina's op te slaan als PDF",
+              "paragraphs": [
+                "Op iPhone Safari tik je op Deel > Opties > PDF > Bewaar in Bestanden. Op Android Chrome kies je het menu met drie puntjes > Delen > Afdrukken > Opslaan als PDF om tickets of ontvangstbewijzen zonder apps te bewaren."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap: telefoonfoto's (JPG, PNG, HEIC) omzetten naar PDF",
+          "paragraphs": [
+            "Zet camerafoto's of WhatsApp-afbeeldingen om in je telefoongeheugen zonder uploads:"
+          ],
+          "bullets": [
+            "Stap 1: Fotografeer het papier plat bij helder daglicht zonder harde schaduwen en snijd tafelranden weg in je galerij.",
+            "Stap 2: Open PDF-Converter7 op je mobiel en kies JPG to PDF, HEIC to PDF of Image to PDF.",
+            "Stap 3: Selecteer de foto's in leesvolgorde; voor voor- en achterkant van een pasje gebruik je 2-Up in Image to PDF.",
+            "Stap 4: Kies A4 of US Letter met kleine marge en maak de PDF rechtstreeks in het werkgeheugen.",
+            "Stap 5: Bewaar het schone bestand zonder watermerk in Downloads of de Bestanden-app."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Grote camera-PDF's verkleinen onder 200 KB of 2 MB",
+          "paragraphs": [
+            "Moderne camera's van 12 tot 48 megapixel leveren snel PDF's van 10 tot 18 MB op die sollicitatieportalen direct afwijzen. Open Compress PDF, kies Doelgrootte en tik op 200 KB, 500 KB, 1 MB of 2 MB om de kwaliteit optimaal te balanceren.",
+            "Je kunt ook een .docx-cv vastzetten via Word to PDF, diploma's bundelen met Merge PDF, donkere randen bijsnijden met Crop PDF en gedraaide opnames rechttrekken via Rotate PDF — allemaal veilig op je eigen telefoon."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Moet ik een app installeren om een PDF te maken op Android of iPhone?",
+          "answer": "Nee. Chrome, Safari, Edge en Firefox draaien PDF-Converter7 lokaal in het geheugen zonder aparte scanner-app."
+        },
+        {
+          "question": "Kan ik iPhone HEIC-foto's direct mobiel omzetten naar PDF?",
+          "answer": "Ja. Open HEIC to PDF of Image to PDF om .heic en .heif veilig in je mobiele browser te decoderen."
+        },
+        {
+          "question": "Hoe verklein ik een mobiele PDF tot onder 200 KB?",
+          "answer": "Open Compress PDF, schakel Doelgrootte in en tik op de voorinstelling van 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Een portaalbestendige PDF maken vanaf je smartphone kost minder dan een minuut met goed daglicht, je eigen browser en slimme doelcompressie. Probeer PDF-Converter7 nu direct mobiel uit."
+      ]
+    },
+    "ru": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "ru",
+      "slug": "kak-sdelat-pdf-s-telefona-android-iphone",
+      "title": "Как сделать PDF с телефона (Android и iPhone)",
+      "shortTitle": "Создание PDF с телефона",
+      "category": "Мобильные руководства",
+      "tags": [
+        "Мобильный PDF",
+        "Android",
+        "iPhone",
+        "HEIC в PDF",
+        "JPG в PDF"
+      ],
+      "seoTitle": "Как сделать PDF с телефона — Android и iPhone",
+      "seoDescription": "Узнайте, как создать аккуратный PDF из фото с Android или iPhone, снимков HEIC и файлов Word прямо в мобильном браузере без лишних приложений.",
+      "keywords": [
+        "сделать PDF с телефона",
+        "создать PDF на смартфоне",
+        "фото в PDF Android",
+        "iPhone HEIC в PDF"
+      ],
+      "featuredImageAlt": "Пошаговое руководство по созданию PDF-документов в браузерах Android и iPhone",
+      "visualGuideAlt": "Схема создания PDF на смартфоне: сравнение браузерной конвертации со встроенной печатью iOS и Android",
+      "visualGuideCaption": "Создавайте чёткие PDF без водяных знаков в Android Chrome или iOS Safari из фото, HEIC или печати в PDF.",
+      "excerpt": "Нет компьютера под рукой? Создавайте, объединяйте, переводите HEIC с iPhone и сжимайте PDF прямо в Chrome на Android или Safari на iOS.",
+      "readTime": "4 мин",
+      "intro": [
+        "Студенты, фрилансеры и соискатели всё чаще оформляют срочные документы прямо со смартфона: нужно сдать рукописный конспект, отправить подписанный договор, собрать сканы удостоверений или обновить резюме до закрытия портала.",
+        "Незнакомые приложения-сканеры нередко добавляют водяные знаки, требуют подписку или отправляют личные снимки в облако. Современные браузеры на Android и iPhone позволяют собирать и сжимать PDF полностью локально без установки программ."
+      ],
+      "sections": [
+        {
+          "heading": "Почему обычные фото с телефона не проходят на порталах",
+          "paragraphs": [
+            "Университеты, банки и государственные анкеты отклоняют сырые снимки по двум причинам: iPhone сохраняет файлы .heic, которые не понимают старые серверы, а формы требуют один упорядоченный документ вместо шести отдельных картинок.",
+            "Сборка фотографий в единый PDF формата A4 или US Letter решает обе проблемы и надёжно фиксирует правильную ориентацию каждой страницы на любом экране."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Встроенные способы сохранить веб-страницу в PDF",
+              "paragraphs": [
+                "В Safari на iPhone нажмите Поделиться > Параметры > PDF > Сохранить в «Файлы». В Chrome на Android откройте меню > Поделиться > Печать > Сохранить как PDF — это удобно для билетов и чеков."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошагово: фото с камеры (JPG, PNG, HEIC) перевести в PDF",
+          "paragraphs": [
+            "Преобразуйте снимки и картинки из мессенджеров прямо в памяти смартфона:"
+          ],
+          "bullets": [
+            "Шаг 1: Сфотографируйте лист ровно при дневном свете без теней и обрежьте лишний фон стола в галерее.",
+            "Шаг 2: Откройте PDF-Converter7 на телефоне и выберите JPG to PDF, HEIC to PDF или Image to PDF.",
+            "Шаг 3: Выберите фото в нужном порядке; для обеих сторон карточки включите 2-Up в Image to PDF.",
+            "Шаг 4: Укажите размер A4 или US Letter с небольшим полем и соберите PDF в оперативной памяти.",
+            "Шаг 5: Сохраните готовый документ без водяных знаков в Загрузки или Файлы."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Сжатие тяжёлых PDF ниже 200 КБ или 2 МБ и приватность",
+          "paragraphs": [
+            "Камеры на 12–48 Мп легко дают PDF по 10–18 МБ, которые порталы отклоняют. Откройте Compress PDF, выберите Целевой размер файла и нажмите 200 КБ, 500 КБ, 1 МБ или 2 МБ для оптимальной резкости.",
+            "Также удобно превратить резюме .docx через Word to PDF, объединить сертификаты в Merge PDF, подрезать края через Crop PDF и повернуть боковой снимок в Rotate PDF — всё локально и без регистрации."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Нужно ли ставить приложение для создания PDF на Android или iPhone?",
+          "answer": "Нет. Chrome, Safari, Edge и Firefox запускают PDF-Converter7 локально в памяти без сканеров."
+        },
+        {
+          "question": "Можно ли сразу перевести фото HEIC с iPhone в PDF?",
+          "answer": "Да. Инструменты HEIC to PDF и Image to PDF расшифровывают .heic и .heif прямо в браузере."
+        },
+        {
+          "question": "Как уменьшить мобильный PDF меньше 200 КБ?",
+          "answer": "Откройте Compress PDF, включите Целевой размер файла и нажмите кнопку 200 КБ."
+        }
+      ],
+      "conclusion": [
+        "Собрать подходящий для любого портала PDF прямо со смартфона можно меньше чем за минуту при хорошем свете и умном сжатии. Попробуйте PDF-Converter7 уже сейчас."
+      ]
+    },
+    "ar": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "ar",
+      "slug": "kayfiyat-insha-pdf-min-alhatif-android-iphone",
+      "title": "كيفية إنشاء ملف PDF من الجوال (أندرويد وآيفون)",
+      "shortTitle": "إنشاء PDF من الجوال",
+      "category": "أدلة الجوال",
+      "tags": [
+        "PDF الجوال",
+        "أندرويد",
+        "آيفون",
+        "HEIC إلى PDF",
+        "JPG إلى PDF"
+      ],
+      "seoTitle": "إنشاء PDF من الجوال — دليل أندرويد وآيفون",
+      "seoDescription": "تعلّم كيفية إنشاء ملف PDF نظيف من صور أندرويد أو آيفون وصور HEIC وملفات Word مباشرة داخل متصفح الجوال دون تثبيت تطبيقات إضافية.",
+      "keywords": [
+        "إنشاء PDF من الجوال",
+        "عمل PDF بالهاتف",
+        "تحويل الصور إلى PDF أندرويد",
+        "HEIC إلى PDF آيفون"
+      ],
+      "featuredImageAlt": "دليل خطوة بخطوة لإنشاء مستندات PDF على متصفحات أندرويد وآيفون",
+      "visualGuideAlt": "دليل PDF للهاتف يقارن التحويل داخل المتصفح مع اختصارات الطباعة المدمجة في iOS وأندرويد",
+      "visualGuideCaption": "أنشئ ملفات PDF نظيفة دون علامة مائية في Android Chrome أو iOS Safari من الصور أو HEIC أو الطباعة إلى PDF.",
+      "excerpt": "لا يوجد حاسوب قريب؟ أنشئ وادمج وحوّل صور HEIC واضغط ملفات PDF مباشرة من كروم أندرويد أو سفاري آيفون.",
+      "readTime": "4 دقائق",
+      "intro": [
+        "أصبح الطلاب والمستقلون والمتقدمون للوظائف ينجزون معاملاتهم العاجلة من الهاتف مباشرةً: إرسال الملاحظات المكتوبة باليد، أو عقد موقّع، أو صور الهوية الوطنية، أو السيرة الذاتية قبل إغلاق البوابة.",
+        "لكن تطبيقات المسح الضوئي غير الموثوقة تضيف علامات مائية مزعجة أو ترفع صورك الخاصة إلى خوادم خارجية. في المقابل تمنحك متصفحات أندرويد وآيفون الحديثة كل ما تحتاجه لإنشاء وضغط ملفات PDF محلياً دون أي تطبيق."
+      ],
+      "sections": [
+        {
+          "heading": "لماذا ترفض البوابات صور الهاتف الخام وكيف يحل PDF المشكلة",
+          "paragraphs": [
+            "ترفض مواقع الجامعات والبنوك والبوابات الحكومية صور الكاميرا لسببين: يحفظ آيفون الصور بصيغة .heic التي قد لا تدعمها الخوادم القديمة، كما تطلب الاستمارات ملفاً واحداً مرتباً بدلاً من ست صور متفرقة.",
+            "تحويل صورك إلى ملف PDF قياسي بحجم A4 أو US Letter يحل المشكلتين معاً ويحفظ اتجاه كل صفحة بشكل صحيح على جميع الشاشات."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "اختصارات مدمجة لحفظ صفحات الويب بصيغة PDF",
+              "paragraphs": [
+                "في سفاري آيفون اضغط مشاركة > خيارات > PDF > حفظ في الملفات. وفي كروم أندرويد افتح القائمة > مشاركة > طباعة > حفظ بصيغة PDF لحفظ التذاكر والإيصالات فوراً."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوة بخطوة: تحويل صور الجوال (JPG، PNG، HEIC) إلى PDF",
+          "paragraphs": [
+            "حوّل لقطات الكاميرا وصور واتساب داخل ذاكرة هاتفك دون رفعها للخادم:"
+          ],
+          "bullets": [
+            "الخطوة 1: صوّر الورقة بشكل مستوٍ تحت إضاءة طبيعية جيدة واقطع حواف الطاولة من معرض الصور.",
+            "الخطوة 2: افتح PDF-Converter7 على متصفح هاتفك واختر JPG to PDF أو HEIC to PDF أو Image to PDF.",
+            "الخطوة 3: اختر الصور بالترتيب الصحيح، وللوجه والظهر معاً استخدم تخطيط 2-Up داخل Image to PDF.",
+            "الخطوة 4: حدد مقاس A4 أو US Letter مع هامش صغير وابدأ الإنشاء داخل ذاكرة الهاتف.",
+            "الخطوة 5: نزّل ملفك النظيف بلا علامة مائية في التنزيلات أو تطبيق الملفات."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "تصغير ملفات الكاميرا الكبيرة تحت 200 كيلوبايت أو 2 ميجابايت",
+          "paragraphs": [
+            "تُنتج كاميرات الهواتف الحديثة ملفات PDF بحجم 10 إلى 18 ميجابايت فترفضها مواقع التقديم فوراً. افتح Compress PDF واختر الحجم المستهدف ثم اضغط 200 KB أو 500 KB أو 1 MB أو 2 MB.",
+            "يمكنك أيضاً تحويل السيرة الذاتية عبر Word to PDF، وجمع الشهادات في Merge PDF، وقص الحواف عبر Crop PDF، وتعديل الميلان عبر Rotate PDF بكل خصوصية داخل جهازك."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل أحتاج إلى تثبيت تطبيق لإنشاء PDF على أندرويد أو آيفون؟",
+          "answer": "لا، تعمل متصفحات Chrome وSafari وEdge وFirefox مع PDF-Converter7 محلياً في الذاكرة دون تطبيقات."
+        },
+        {
+          "question": "هل يمكن تحويل صور HEIC من آيفون مباشرة من الجوال؟",
+          "answer": "نعم، افتح HEIC to PDF أو Image to PDF لفك ترميز .heic و.heif مباشرة داخل المتصفح."
+        },
+        {
+          "question": "كيف أقلل حجم PDF من الجوال لأقل من 200 كيلوبايت؟",
+          "answer": "افتح Compress PDF وفعّل خيار الحجم المستهدف ثم اختر زر 200 KB."
+        }
+      ],
+      "conclusion": [
+        "إنشاء ملف PDF متوافق مع البوابات من جوالك يستغرق أقل من دقيقة بإضاءة جيدة وتحويل محلي وضغط ذكي. ابدأ مجاناً عبر PDF-Converter7 الآن."
+      ]
+    },
+    "zh": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "zh",
+      "slug": "shouji-zenme-zhizuo-pdf-android-iphone",
+      "title": "手机怎么制作PDF：Android与iPhone完整教程",
+      "shortTitle": "手机制作PDF教程",
+      "category": "移动指南",
+      "tags": [
+        "手机PDF",
+        "Android",
+        "iPhone",
+        "HEIC转PDF",
+        "JPG转PDF"
+      ],
+      "seoTitle": "手机怎么制作PDF — Android与iPhone全攻略",
+      "seoDescription": "无需安装额外扫描App，直接在Android或iPhone手机浏览器中将相机照片、HEIC原图与Word文档做成干净PDF并压缩至200KB以下。",
+      "keywords": [
+        "手机制作PDF",
+        "手机怎么转PDF",
+        "安卓图片转PDF",
+        "iPhone HEIC转PDF"
+      ],
+      "featuredImageAlt": "在Android和iPhone浏览器中分步创建PDF文档的指南",
+      "visualGuideAlt": "手机制作PDF指南：对比浏览器转换与iOS Safari、Android Chrome自带打印快捷方式",
+      "visualGuideCaption": "直接在Android Chrome或iOS Safari用照片、HEIC或打印为PDF制作无水印文档。",
+      "excerpt": "身边没有电脑？直接在Android Chrome或iOS Safari里创建、合并、解码iPhone HEIC照片并压缩PDF。",
+      "readTime": "4 分钟",
+      "intro": [
+        "学生、自由职业者与求职者常需用手机紧急提交手写笔记、签署合同、证件正反面或更新后的简历。",
+        "陌生扫描App常带水印或私自上传照片。如今Android和iPhone浏览器已能本地完成PDF合成与压缩，无需装软件。"
+      ],
+      "sections": [
+        {
+          "heading": "为何手机原图总被上传网站拒收",
+          "paragraphs": [
+            "高校与银行表单常拒收手机原图：iPhone默认拍出旧系统不兼容的.heic，且多数表单要求单个有序文档而非六张散图。",
+            "统一转为A4或US Letter PDF即可同时解决兼容性与方向错乱问题。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "保存网页为PDF的手机自带技巧",
+              "paragraphs": [
+                "iPhone Safari点分享→选项→PDF→存储到“文件”。Android Chrome点右上角菜单→分享→打印→另存为PDF即可保存电子票据。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步教程：将手机照片（JPG/PNG/HEIC）转为PDF",
+          "paragraphs": [
+            "直接在手机内存转换相机照片或聊天图片，不上传服务器："
+          ],
+          "bullets": [
+            "步骤1：在明亮自然光下垂直拍清纸面，并在相册裁掉多余桌面边缘。",
+            "步骤2：在手机浏览器打开PDF-Converter7，按需选JPG to PDF、HEIC to PDF或Image to PDF。",
+            "步骤3：按阅读顺序勾选照片；证件双面可使用Image to PDF的2-Up拼页。",
+            "步骤4：选A4或US Letter与小页边距，在手机RAM里生成PDF。",
+            "步骤5：将无水印PDF保存至下载文件夹或“文件”App。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "将大体积拍照PDF压至200 KB或2 MB以内",
+          "paragraphs": [
+            "1200万至4800万像素照片很容易合成10–18 MB的大PDF而被拒收。打开Compress PDF选“目标文件大小”，一键匹配200 KB、500 KB、1 MB或2 MB。",
+            "也可用Word to PDF锁定简历排版、Merge PDF合并证书、Crop PDF去黑边及Rotate PDF纠正旋转——全部留在手机本地。"
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "在Android或iPhone上做PDF必须装App吗？",
+          "answer": "不需要，Chrome、Safari、Edge与Firefox均可在本地内存运行PDF-Converter7。"
+        },
+        {
+          "question": "能直接把iPhone的HEIC照片转成PDF吗？",
+          "answer": "可以，打开HEIC to PDF或Image to PDF即可在浏览器内本地解码.heic/.heif。"
+        },
+        {
+          "question": "怎么把手机PDF压到200 KB以下？",
+          "answer": "进入Compress PDF，启用目标文件大小并点击200 KB预设即可。"
+        }
+      ],
+      "conclusion": [
+        "配合清晰光线、手机浏览器与目标压缩，不到一分钟就能生成符合门户要求的PDF。立即用PDF-Converter7免费制作。"
+      ]
+    },
+    "ja": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "ja",
+      "slug": "sumaho-pdf-sakusei-android-iphone-guide",
+      "title": "スマホでPDFを作る方法（Android・iPhone完全ガイド）",
+      "shortTitle": "スマホでPDF作成",
+      "category": "モバイルガイド",
+      "tags": [
+        "スマホPDF",
+        "Android",
+        "iPhone",
+        "HEIC PDF",
+        "JPG PDF"
+      ],
+      "seoTitle": "スマホでPDFを作る方法 — Android & iPhone対応",
+      "seoDescription": "アプリ不要でAndroidやiPhoneのブラウザから写真・HEIC画像・Wordファイルを綺麗なPDFに変換し、200KB以下へ圧縮する手順を解説します。",
+      "keywords": [
+        "スマホ PDF 作成",
+        "携帯 PDF 作り方",
+        "Android 画像 PDF",
+        "iPhone HEIC PDF"
+      ],
+      "featuredImageAlt": "AndroidおよびiPhoneブラウザでPDF文書を作成する手順ガイド",
+      "visualGuideAlt": "ブラウザ写真変換とiOS Safari・Android ChromeのPDF保存手順を比較したスマホガイド",
+      "visualGuideCaption": "Android ChromeやiOS Safariで写真・HEIC・PDF印刷を使い透かしなしの鮮明なPDFを作成します。",
+      "excerpt": "パソコンが手元になくても大丈夫。Android ChromeやiOS Safari上でPDF作成・結合・HEIC変換・圧縮まで完結します。",
+      "readTime": "4分",
+      "intro": [
+        "手書きノートや署名済み契約書、身分証、履歴書をスマホから急ぎで提出する場面が増えています。",
+        "怪しいスキャンアプリは透かしやクラウド送信の不安があります。最新スマホブラウザなら追加アプリなしでローカル作成できます。"
+      ],
+      "sections": [
+        {
+          "heading": "スマホ写真が提出サイトで弾かれる理由",
+          "paragraphs": [
+            "iPhone標準の.heicは古いサーバーで非対応になりやすく、また複数枚ではなく1つの整理されたPDFが求められるのが一般的です。",
+            "A4やレターサイズのPDFへまとめれば互換性と向きの崩れをまとめて防げます。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "WebページをPDF保存する標準機能",
+              "paragraphs": [
+                "iPhone Safariは「共有＞オプション＞PDF＞ファイルに保存」、Android Chromeは「メニュー＞共有＞印刷＞PDFとして保存」が便利です。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "手順：スマホ写真（JPG・PNG・HEIC）をPDFに変換",
+          "paragraphs": [
+            "サーバー送信せず端末メモリ内でまとめます。"
+          ],
+          "bullets": [
+            "手順1：明るい自然光で影を避けて真上から撮り、ギャラリーで余白を切り抜きます。",
+            "手順2：PDF-Converter7を開きJPG to PDF・HEIC to PDF・Image to PDFを選びます。",
+            "手順3：順番どおりに選択し、カード裏表ならImage to PDFの2-Up配置を使います。",
+            "手順4：A4またはUS Letterと小余白を指定しメモリ内で生成します。",
+            "手順5：透かしなしPDFをダウンロードまたは「ファイル」へ保存します。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "200 KB・2 MB制限への圧縮とプライバシー",
+          "paragraphs": [
+            "高画素カメラ写真は10〜18 MBになりやすく弾かれます。Compress PDFの目標サイズ機能で200 KB・500 KB・1 MB・2 MBを選べば調整できます。",
+            "Word to PDFでの履歴書固定、Merge PDFでの結合、Crop PDFの余白カット、Rotate PDFの回転もすべて端末内で安全に完結します。"
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "AndroidやiPhoneでPDFを作るのにアプリは必要ですか？",
+          "answer": "不要です。Chrome・Safari・Edge・Firefoxがメモリ内でPDF-Converter7を動作させます。"
+        },
+        {
+          "question": "iPhoneのHEIC写真をそのままPDFにできますか？",
+          "answer": "はい。HEIC to PDFまたはImage to PDFがブラウザ内で.heic/.heifを復号します。"
+        },
+        {
+          "question": "スマホPDFを200 KB未満にするには？",
+          "answer": "Compress PDFを開き目標サイズで200 KBプリセットを選んでください。"
+        }
+      ],
+      "conclusion": [
+        "明るい撮影とローカル変換、目標圧縮を組み合わせれば1分未満で提出用PDFが完成します。今すぐPDF-Converter7をお試しください。"
+      ]
+    },
+    "ko": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "ko",
+      "slug": "mobaileoseo-pdf-mandeulgi-android-iphone",
+      "title": "모바일에서 PDF 만드는 법 (Android 및 iPhone 완벽 가이드)",
+      "shortTitle": "모바일 PDF 만들기",
+      "category": "모바일 가이드",
+      "tags": [
+        "모바일 PDF",
+        "Android",
+        "iPhone",
+        "HEIC PDF",
+        "JPG PDF"
+      ],
+      "seoTitle": "모바일에서 PDF 만드는 법 — Android & iPhone 가이드",
+      "seoDescription": "별도 스캐너 앱을 설치하지 않고도 Android·iPhone 모바일 브라우저에서 사진, HEIC 원본, Word 파일로 깔끔한 PDF를 만들고 압축하세요.",
+      "keywords": [
+        "모바일 PDF 만들기",
+        "휴대폰 PDF 제작",
+        "안드로이드 사진 PDF",
+        "아이폰 HEIC PDF"
+      ],
+      "featuredImageAlt": "Android와 iPhone 브라우저에서 단계별로 PDF 문서를 만드는 가이드",
+      "visualGuideAlt": "브라우저 사진 변환과 iOS Safari·Android Chrome 인쇄 단축키를 비교하는 스마트폰 PDF 가이드",
+      "visualGuideCaption": "Android Chrome이나 iOS Safari에서 사진, HEIC, PDF 인쇄로 워터마크 없는 선명한 PDF를 만듭니다.",
+      "excerpt": "노트북이 없나요? Android Chrome과 iOS Safari에서 바로 PDF 생성, 병합, 아이폰 HEIC 변환, 용량 압축까지 끝내는 방법을 안내합니다.",
+      "readTime": "4분",
+      "intro": [
+        "대학생과 프리랜서, 취업 준비생들은 이제 급한 서류를 스마트폰에서 바로 처리합니다. 손글씨 필기 과제, 서명한 임대 계약서, 신분증 사본 묶음, 마감 직전 이력서 제출까지 노트북을 켜기 기다리다가는 제출 기한을 놓치기 쉽습니다.",
+        "하지만 출처가 불분명한 스캐너 앱은 광고와 유료 구독, 지저분한 워터마크, 개인 사진의 클라우드 업로드 위험을 안고 있습니다. 최신 Android·iPhone 브라우저는 별도 앱 설치 없이도 로컬 메모리에서 PDF 제작과 압축을 완벽히 해냅니다."
+      ],
+      "sections": [
+        {
+          "heading": "모바일 원본 사진이 접수 포털에서 자주 거절되는 이유",
+          "paragraphs": [
+            "대학 입학처, 정부 채용 사이트, 금융 본인 확인 포털은 두 가지 이유로 원본 휴대폰 사진을 거절합니다. 첫째, 아이폰은 기본적으로 .heic 형식으로 저장해 구형 Windows 서버와 맞지 않으며 둘째, 여러 장의 낱장 사진 대신 정렬된 단 하나의 통합 문서를 요구합니다.",
+            "촬영한 사진을 표준 A4 또는 US Letter PDF로 묶어 제출하면 두 문제를 한 번에 해결하고 모든 화면에서 올바른 방향과 여백을 고정할 수 있습니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "웹페이지를 PDF로 저장하는 스마트폰 기본 기능",
+              "paragraphs": [
+                "아이폰 Safari에서는 공유 > 옵션 > PDF > 파일에 저장을 누르면 되고, 안드로이드 Chrome에서는 점 세 개 메뉴 > 공유 > 인쇄 > PDF로 저장을 고르면 기차표나 영수증 화면을 앱 없이 보관할 수 있습니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별: 휴대폰 카메라 사진(JPG, PNG, HEIC)을 PDF로 변환",
+          "paragraphs": [
+            "카메라 촬영본이나 메신저 이미지를 외부 서버로 보내지 않고 기기 메모리에서 변환하세요."
+          ],
+          "bullets": [
+            "1단계: 그림자가 적은 밝은 자연광 아래서 종이를 정면으로 촬영하고 갤러리에서 책상 테두리를 잘라냅니다.",
+            "2단계: 모바일 브라우저에서 PDF-Converter7을 열고 JPG to PDF, HEIC to PDF, Image to PDF 중 알맞은 도구를 고릅니다.",
+            "3단계: 정확한 순서대로 사진을 고르고 신분증 앞뒤는 Image to PDF의 2-Up 배치로 한 장에 묶습니다.",
+            "4단계: A4 또는 US Letter와 작은 여백을 선택한 뒤 휴대폰 RAM에서 PDF를 생성합니다.",
+            "5단계: 워터마크 없는 완성 파일을 Android 다운로드나 iPhone 파일 앱에 곧바로 저장합니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "200 KB·2 MB 제한에 맞춘 압축과 개인정보 보호",
+          "paragraphs": [
+            "최신 1,200만~4,800만 화소 카메라는 10~18 MB짜리 PDF를 만들어 버려 포털에서 바로 거절됩니다. Compress PDF에서 목표 파일 크기를 켜고 200 KB, 500 KB, 1 MB, 2 MB 버튼을 누르면 화질과 용량을 자동으로 맞춰 줍니다.",
+            "또한 .docx 이력서는 Word to PDF로 고정하고 증명서는 Merge PDF로 합치며 스캔 테두리는 Crop PDF로 자르고 누운 사진은 Rotate PDF로 바로잡으면 모든 과정이 휴대폰 안에서 안전하게 끝납니다."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Android나 iPhone에서 PDF를 만들 때 앱 설치가 필요한가요?",
+          "answer": "아니요. Chrome, Safari, Edge, Firefox 모바일 브라우저가 PDF-Converter7을 로컬 메모리에서 바로 실행합니다."
+        },
+        {
+          "question": "아이폰 HEIC 사진도 휴대폰에서 바로 PDF로 바꿀 수 있나요?",
+          "answer": "네. HEIC to PDF 또는 Image to PDF 도구를 열면 브라우저가 .heic·.heif를 직접 해독합니다."
+        },
+        {
+          "question": "모바일 PDF 용량을 200 KB 아래로 줄이는 법은?",
+          "answer": "Compress PDF에서 목표 파일 크기 옵션을 켜고 200 KB 프리셋을 선택해 내려받으면 됩니다."
+        }
+      ],
+      "conclusion": [
+        "깨끗한 촬영, 브라우저 로컬 변환, 스마트 목표 압축만 조합하면 스마트폰에서도 1분 안에 포털용 PDF가 완성됩니다. 지금 PDF-Converter7을 모바일에서 무료로 사용해 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "hi",
+      "slug": "mobile-se-pdf-kaise-banaye-android-iphone",
+      "title": "मोबाइल से PDF कैसे बनाएं (Android और iPhone गाइड)",
+      "shortTitle": "मोबाइल से PDF बनाएं",
+      "category": "मोबाइल गाइड",
+      "tags": [
+        "मोबाइल PDF",
+        "Android",
+        "iPhone",
+        "HEIC to PDF",
+        "JPG to PDF"
+      ],
+      "seoTitle": "मोबाइल से PDF कैसे बनाएं — Android & iPhone गाइड",
+      "seoDescription": "बिना अतिरिक्त स्कैनर ऐप के सीधे Android या iPhone मोबाइल ब्राउज़र में फोटो, HEIC इमेज और Word फाइलों से साफ PDF बनाएं व 200KB तक कंप्रेस करें।",
+      "keywords": [
+        "मोबाइल से PDF कैसे बनाएं",
+        "फोन में PDF बनाएं",
+        "Android फोटो से PDF",
+        "iPhone HEIC to PDF"
+      ],
+      "featuredImageAlt": "Android और iPhone ब्राउज़र में चरण-दर-चरण PDF दस्तावेज़ बनाने की गाइड",
+      "visualGuideAlt": "ब्राउज़र फोटो कन्वर्ज़न और iOS Safari व Android Chrome प्रिंट शॉर्टकट की तुलना",
+      "visualGuideCaption": "Android Chrome या iOS Safari में फोटो, HEIC या Print-to-PDF से बिना वॉटरमार्क साफ PDF बनाएं।",
+      "excerpt": "पास कंप्यूटर नहीं है? सीधे Android Chrome या iOS Safari में PDF बनाएं, जोड़ें, iPhone HEIC बदलें और साइज घटाएं।",
+      "readTime": "4 मिनट",
+      "intro": [
+        "छात्र, फ्रीलांसर और नौकरी के आवेदक अब ज़रूरी कागज़ सीधे स्मार्टफोन से भेजते हैं—चाहे हाथ के नोट्स हों, साइन कॉन्ट्रैक्ट, पहचान पत्र या अपडेटेड रिज़्यूमे।",
+        "अनजान स्कैनर ऐप्स अक्सर वॉटरमार्क लगाते हैं या निजी तस्वीरें क्लाउड पर अपलोड कर देते हैं। आधुनिक मोबाइल ब्राउज़र बिना कोई ऐप डाउनलोड किए लोकली साफ PDF बना सकते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "मोबाइल की कच्ची फोटो अपलोड पोर्टल पर क्यों फेल होती हैं",
+          "paragraphs": [
+            "कॉलेज, बैंक और सरकारी फॉर्म अक्सर दो कारणों से फोटो खारिज करते हैं: iPhone की .heic फाइल पुराने सर्वर नहीं पढ़ पाते और पोर्टल छह अलग तस्वीरों की जगह एक क्रमबद्ध दस्तावेज़ मांगते हैं।",
+            "सारी तस्वीरें एक मानक A4 या US Letter PDF में जोड़ देने से दोनों समस्याएं खत्म हो जाती हैं और हर स्क्रीन पर दिशा सही रहती है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "वेबपेज को PDF सेव करने के इन-बिल्ट तरीके",
+              "paragraphs": [
+                "iPhone Safari में Share > Options > PDF > Save to Files दबाएं। Android Chrome में तीन-बिंदु मेनू > Share > Print > Save as PDF से टिकट व रसीद तुरंत सेव करें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: फोन कैमरा फोटो (JPG, PNG, HEIC) को PDF बनाएं",
+          "paragraphs": [
+            "कैमरा फोटो या WhatsApp इमेज को बिना सर्वर पर भेजे फोन मेमोरी में बदलें:"
+          ],
+          "bullets": [
+            "स्टेप 1: तेज प्राकृतिक रोशनी में बिना परछाई के सीधी फोटो लें और गैलरी में मेज़ के किनारे काटें।",
+            "स्टेप 2: मोबाइल ब्राउज़र पर PDF-Converter7 खोलें और JPG to PDF, HEIC to PDF या Image to PDF चुनें।",
+            "स्टेप 3: सही क्रम में फोटो चुनें; आईडी कार्ड के दोनों हिस्से के लिए Image to PDF का 2-Up मोड उपयोग करें।",
+            "स्टेप 4: A4 या US Letter और छोटा मार्जिन चुनकर फोन की RAM में PDF बनाएं।",
+            "स्टेप 5: बिना वॉटरमार्क फाइल डाउनलोड्स या Files ऐप में सेव करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "बड़ी PDF को 200 KB या 2 MB से नीचे लाना और प्राइवेसी",
+          "paragraphs": [
+            "12 से 48 MP कैमरे से बनी PDF 10–18 MB की हो जाती हैं जिन्हें फॉर्म रिजेक्ट कर देते हैं। Compress PDF में Target File Size खोलकर 200 KB, 500 KB, 1 MB या 2 MB चुनें।",
+            "आप अपना .docx रिज़्यूमे Word to PDF से लॉक कर सकते हैं, प्रमाणपत्र Merge PDF से जोड़ सकते हैं, बॉर्डर Crop PDF से काटें और तिरछे पन्ने Rotate PDF से सीधे करें—सब कुछ लोकल और सुरक्षित।"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या Android या iPhone पर PDF बनाने हेतु ऐप चाहिए?",
+          "answer": "नहीं। Chrome, Safari, Edge और Firefox बिना स्कैनर ऐप के PDF-Converter7 लोकली चलाते हैं।"
+        },
+        {
+          "question": "क्या iPhone की HEIC फोटो सीधे मोबाइल पर PDF बन सकती हैं?",
+          "answer": "हाँ। HEIC to PDF या Image to PDF खोलकर ब्राउज़र के भीतर .heic/.heif डिकोड करें।"
+        },
+        {
+          "question": "मोबाइल PDF का साइज 200 KB से कम कैसे करें?",
+          "answer": "Compress PDF खोलें, Target File Size चुनें और 200 KB बटन दबाकर डाउनलोड करें।"
+        }
+      ],
+      "conclusion": [
+        "सही रोशनी, लोकल ब्राउज़र और स्मार्ट कम्प्रेशन से मोबाइल पर एक मिनट से कम में पोर्टल-रेडी PDF तैयार होती है। अभी PDF-Converter7 खोलें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "tr",
+      "slug": "telefondan-pdf-yapma-android-iphone-rehberi",
+      "title": "Telefondan PDF Yapma: Android ve iPhone İçin Tam Rehber",
+      "shortTitle": "Telefondan PDF Oluşturma",
+      "category": "Mobil Rehberler",
+      "tags": [
+        "Mobil PDF",
+        "Android",
+        "iPhone",
+        "HEIC PDF",
+        "JPG PDF"
+      ],
+      "seoTitle": "Telefondan PDF Yapma — Android ve iPhone Rehberi",
+      "seoDescription": "Ek uygulama yüklemeden Android veya iPhone mobil tarayıcınızda fotoğraflardan, HEIC dosyalarından ve Word belgelerinden temiz PDF oluşturun ve küçültün.",
+      "keywords": [
+        "telefondan PDF yapma",
+        "mobilde PDF oluşturma",
+        "Android fotoğraf PDF",
+        "iPhone HEIC PDF"
+      ],
+      "featuredImageAlt": "Android ve iPhone tarayıcılarında adım adım PDF belgesi oluşturma rehberi",
+      "visualGuideAlt": "Tarayıcı fotoğraf dönüşümünü iOS Safari ve Android Chrome yazdırma kısayollarıyla karşılaştıran rehber",
+      "visualGuideCaption": "Android Chrome veya iOS Safari içinde fotoğraflar, HEIC veya PDF Yazdır ile filigransız net PDF üretin.",
+      "excerpt": "Bilgisayarınız yanında değil mi? Android Chrome veya iOS Safari üzerinde doğrudan PDF oluşturun, birleştirin, HEIC çevirin ve boyut küçültün.",
+      "readTime": "4 dk",
+      "intro": [
+        "Öğrenciler, serbest çalışanlar ve iş arayanlar artık acil evrak işlerini doğrudan akıllı telefonlarından hallediyor: el yazısı ders notları teslim etmek, imzalı kira sözleşmesi göndermek, kimlik fotokopilerini birleştirmek veya son başvuru saatinden önce güncel özgeçmiş yüklemek günlük hâle geldi.",
+        "Bilinmeyen tarayıcı uygulamaları çoğu zaman tam ekran reklamlar, ücretli abonelikler, köşe filigranları veya kişisel fotoğrafların buluta yüklenmesi riskini getirir. Oysa modern Android ve iPhone tarayıcıları hiçbir ekstra uygulama indirmeden yerel bellekte temiz PDF üretip sıkıştırabilir."
+      ],
+      "sections": [
+        {
+          "heading": "Telefon Fotoğrafları Yükleme Portallarında Neden Başarısız Olur",
+          "paragraphs": [
+            "Üniversite başvuru siteleri, bankalar ve kamu portalları ham telefon fotoğraflarını genelde iki nedenle reddeder: iPhone kameraları eski sunucuların tanımadığı .heic formatını kullanır ve formlar altı ayrı görsel yerine sıralı tek bir belge talep eder.",
+            "Fotoğrafları standart bir A4 veya US Letter PDF içinde birleştirmek her iki sorunu kalıcı olarak çözer ve tüm ekranlarda aynı dikey düzeni garanti eder."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Web Sayfalarını PDF Kaydetmek İçin Yerleşik Kısayollar",
+              "paragraphs": [
+                "iPhone Safari'de Paylaş > Seçenekler > PDF > Dosyalara Kaydet adımlarını izleyin. Android Chrome'da ise üç nokta menüsü > Paylaş > Yazdır > PDF olarak kaydet seçerek bilet ve dekontları uygulama olmadan arşivleyebilirsiniz."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: Telefon Kamera Fotoğraflarını (JPG, PNG, HEIC) PDF Yapma",
+          "paragraphs": [
+            "Kamera çekimlerini ve WhatsApp görsellerini sunucuya göndermeden telefon belleğinde dönüştürün:"
+          ],
+          "bullets": [
+            "Adım 1: Kâğıdı gölgesiz aydınlık gün ışığında tam üstten çekin ve galeriden masa kenarlarını kırpın.",
+            "Adım 2: Mobil tarayıcınızda PDF-Converter7 açıp JPG to PDF, HEIC to PDF veya Image to PDF aracını seçin.",
+            "Adım 3: Fotoğrafları doğru sırayla seçin; kimlik ön-arka yüzü için Image to PDF içindeki 2-Up düzenini kullanın.",
+            "Adım 4: A4 veya US Letter boyutunu ve küçük kenar boşluğunu seçerek telefon RAM'inde PDF'i oluşturun.",
+            "Adım 5: Filigransız dosyanızı Android İndirilenler veya iPhone Dosyalar uygulamasına kaydedin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Büyük Kamera PDF'lerini 200 KB veya 2 MB Altına Düşürme",
+          "paragraphs": [
+            "12–48 MP telefon kameraları kolayca 10–18 MB boyutunda PDF üretir ve başvuru siteleri bu dosyaları reddeder. Compress PDF içinde Hedef Dosya Boyutu seçeneğini açıp 200 KB, 500 KB, 1 MB veya 2 MB ön ayarlarından birine dokunarak netliği koruyabilirsiniz.",
+            "Ayrıca .docx özgeçmişinizi Word to PDF ile sabitleyebilir, sertifikaları Merge PDF ile birleştirebilir, koyu kenarları Crop PDF ile kesebilir ve yan dönmüş sayfaları Rotate PDF ile düzeltebilirsiniz — tamamı cihazınızda gizli kalır."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Android veya iPhone'da PDF yapmak için uygulama yüklemeli miyim?",
+          "answer": "Hayır. Chrome, Safari, Edge ve Firefox mobil tarayıcıları PDF-Converter7 araçlarını yerel bellekte çalıştırır."
+        },
+        {
+          "question": "iPhone HEIC fotoğraflarını doğrudan telefonda PDF'ye çevirebilir miyim?",
+          "answer": "Evet. HEIC to PDF veya Image to PDF araçlarıyla .heic ve .heif dosyalarını tarayıcınızda güvenle çözebilirsiniz."
+        },
+        {
+          "question": "Mobil PDF boyutunu 200 KB altına nasıl indiririm?",
+          "answer": "Compress PDF aracında Hedef Dosya Boyutu seçeneğini işaretleyip 200 KB düğmesine dokunun."
+        }
+      ],
+      "conclusion": [
+        "İyi ışık, yerel mobil tarayıcı ve akıllı hedef sıkıştırmayı birleştirince bir dakikadan kısa sürede portal uyumlu PDF hazır olur. Hemen PDF-Converter7'yi telefonunuzda ücretsiz deneyin."
+      ]
+    },
+    "pl": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "pl",
+      "slug": "jak-zrobic-pdf-na-telefonie-android-iphone",
+      "title": "Jak zrobić PDF na telefonie (poradnik Android i iPhone)",
+      "shortTitle": "Tworzenie PDF na telefonie",
+      "category": "Poradniki mobilne",
+      "tags": [
+        "Mobilny PDF",
+        "Android",
+        "iPhone",
+        "HEIC do PDF",
+        "JPG do PDF"
+      ],
+      "seoTitle": "Jak zrobić PDF na telefonie — Android i iPhone",
+      "seoDescription": "Dowiedz się, jak bez instalowania dodatkowych aplikacji utworzyć czysty PDF ze zdjęć Android lub iPhone, plików HEIC i Worda prosto w przeglądarce.",
+      "keywords": [
+        "zrobić PDF na telefonie",
+        "utwórz PDF na smartfonie",
+        "zdjęcie do PDF Android",
+        "iPhone HEIC do PDF"
+      ],
+      "featuredImageAlt": "Instrukcja krok po kroku tworzenia dokumentów PDF w przeglądarkach Android i iPhone",
+      "visualGuideAlt": "Poradnik PDF w smartfonie porównujący konwersję w przeglądarce ze skrótami drukowania iOS i Android",
+      "visualGuideCaption": "Twórz ostre PDF bez znaku wodnego w Android Chrome lub iOS Safari ze zdjęć, HEIC albo Drukuj do PDF.",
+      "excerpt": "Nie masz komputera pod ręką? Twórz, łącz, konwertuj pliki HEIC z iPhone'a i kompresuj PDF prosto w Chrome lub Safari na telefonie.",
+      "readTime": "4 min",
+      "intro": [
+        "Studenci, freelancerzy i osoby szukające pracy coraz częściej załatwiają pilne dokumenty na smartfonie: oddają ręczne notatki, odsyłają podpisane umowy, łączą skany dowodu albo wysyłają aktualne CV przed zamknięciem formularza.",
+        "Nieznane aplikacje skanujące często dorzucają uciążliwe reklamy, subskrypcje, znaki wodne albo wysyłają prywatne zdjęcia do chmury. Tymczasem nowoczesne przeglądarki Android i iPhone potrafią samodzielnie i lokalnie zbudować oraz skompresować PDF bez instalowania dodatków."
+      ],
+      "sections": [
+        {
+          "heading": "Dlaczego surowe zdjęcia z telefonu bywają odrzucane przez portale",
+          "paragraphs": [
+            "Uczelnie, banki i portale urzędowe odrzucają zwykłe fotki z dwóch powodów: iPhone zapisuje je w formacie .heic nieobsługiwanym przez starsze serwery, a formularze wymagają jednego uporządkowanego pliku zamiast sześciu luźnych obrazów.",
+            "Zapisanie zdjęć jako standardowy PDF A4 lub US Letter usuwa oba ograniczenia i trwale blokuje poprawną orientację każdej strony."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Wbudowane skróty zapisywania stron internetowych jako PDF",
+              "paragraphs": [
+                "W Safari na iPhonie stuknij Udostępnij > Opcje > PDF > Zachowaj w Plikach. W Chrome na Androidzie wybierz menu trzech kropek > Udostępnij > Drukuj > Zapisz jako PDF, aby szybko archiwizować bilety i potwierdzenia."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: zdjęcia z aparatu (JPG, PNG, HEIC) do PDF",
+          "paragraphs": [
+            "Zamieniaj zdjęcia z galerii lub WhatsAppa bez przesyłania ich na serwer:"
+          ],
+          "bullets": [
+            "Krok 1: Zrób zdjęcie dokumentu równo z góry w jasnym świetle dziennym i przytnij krawędzie stołu w galerii.",
+            "Krok 2: Otwórz PDF-Converter7 w przeglądarce mobilnej i wybierz JPG to PDF, HEIC to PDF lub Image to PDF.",
+            "Krok 3: Wskaż obrazy w kolejności czytania; dla obu stron dokumentu użyj układu 2-Up w Image to PDF.",
+            "Krok 4: Wybierz format A4 lub US Letter z małym marginesem i utwórz PDF w pamięci telefonu.",
+            "Krok 5: Zapisz czysty plik bez znaku wodnego w folderze Pobrane lub aplikacji Pliki."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Zmniejszanie dużych PDF z aparatu poniżej 200 KB lub 2 MB",
+          "paragraphs": [
+            "Smartfonowe aparaty 12–48 MP szybko generują pliki PDF po 10–18 MB odrzucane przez systemy rekrutacyjne. Otwórz Compress PDF, włącz Docelowy rozmiar pliku i stuknij 200 KB, 500 KB, 1 MB albo 2 MB.",
+            "Dodatkowo CV .docx utrwalisz w Word to PDF, świadectwa połączysz w Merge PDF, ciemne ramki przytniesz przez Crop PDF, a przekrzywioną kartkę wyprostujesz w Rotate PDF — wszystko prywatnie na swoim telefonie."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy muszę instalować aplikację, aby utworzyć PDF na Androidzie lub iPhonie?",
+          "answer": "Nie. Mobilne przeglądarki Chrome, Safari, Edge i Firefox uruchamiają PDF-Converter7 lokalnie w pamięci."
+        },
+        {
+          "question": "Czy zmienię zdjęcia HEIC z iPhone'a w PDF bezpośrednio na telefonie?",
+          "answer": "Tak. Otwórz HEIC to PDF lub Image to PDF, aby zdekodować pliki .heic i .heif w przeglądarce."
+        },
+        {
+          "question": "Jak zmniejszyć mobilny PDF poniżej 200 KB?",
+          "answer": "Wejdź do Compress PDF, wybierz Docelowy rozmiar pliku i kliknij przycisk 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Stworzenie PDF zgodnego z wymogami portali na smartfonie zajmuje mniej niż minutę dzięki dobremu światłu, przeglądarce lokalnej i inteligentnej kompresji. Zacznij za darmo na PDF-Converter7."
+      ]
+    },
+    "id": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "id",
+      "slug": "cara-membuat-pdf-dari-hp-android-iphone",
+      "title": "Cara Membuat PDF dari HP (Panduan Android & iPhone Lengkap)",
+      "shortTitle": "Membuat PDF dari HP",
+      "category": "Panduan Seluler",
+      "tags": [
+        "PDF Seluler",
+        "Android",
+        "iPhone",
+        "HEIC ke PDF",
+        "JPG ke PDF"
+      ],
+      "seoTitle": "Cara Membuat PDF dari HP — Android & iPhone",
+      "seoDescription": "Pelajari cara membuat PDF rapi dari foto Android atau iPhone, file HEIC, dan dokumen Word langsung di browser ponsel tanpa memasang aplikasi tambahan.",
+      "keywords": [
+        "membuat PDF dari HP",
+        "bikin PDF di ponsel",
+        "gambar ke PDF Android",
+        "iPhone HEIC ke PDF"
+      ],
+      "featuredImageAlt": "Panduan langkah demi langkah membuat dokumen PDF di browser Android dan iPhone",
+      "visualGuideAlt": "Panduan PDF ponsel membandingkan konversi browser dengan pintasan cetak iOS dan Android",
+      "visualGuideCaption": "Buat PDF tajam tanpa watermark di Android Chrome atau iOS Safari memakai foto, HEIC, atau Simpan sebagai PDF.",
+      "excerpt": "Tidak ada laptop di dekat Anda? Buat, gabungkan, konversi HEIC iPhone, dan kompres PDF langsung di Chrome Android atau Safari iOS.",
+      "readTime": "4 mnt",
+      "intro": [
+        "Pelajar, pekerja lepas, dan pencari kerja kini mengurus dokumen penting langsung dari ponsel: mengumpulkan catatan tulisan tangan, mengirim kontrak bertanda tangan, menyatukan KTP, atau memperbarui CV sebelum batas waktu portal.",
+        "Aplikasi pemindai tak dikenal sering menaruh iklan mengganggu, watermark, atau mengunggah foto pribadi ke cloud. Untungnya browser Android dan iPhone modern sudah cukup kuat untuk menyusun dan mengompres PDF secara lokal tanpa aplikasi tambahan."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Foto Mentah Ponsel Sering Ditolak Portal Unggah",
+          "paragraphs": [
+            "Situs kampus, bank, dan portal pemerintah biasanya menolak foto kamera mentah karena dua hal: iPhone menyimpan format .heic yang gagal dibaca server lama, dan formulir meminta satu dokumen rapi alih-alih enam gambar terpisah.",
+            "Mengubah seluruh gambar ke satu PDF A4 atau US Letter menyelesaikan kedua kendala tersebut sekaligus mengunci orientasi halaman dengan rapi di semua layar."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Pintasan Bawaan untuk Menyimpan Halaman Web ke PDF",
+              "paragraphs": [
+                "Di Safari iPhone ketuk Bagikan > Opsi > PDF > Simpan ke File. Di Chrome Android pilih menu tiga titik > Bagikan > Cetak > Simpan sebagai PDF untuk menyimpan tiket atau bukti bayar tanpa aplikasi."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Foto Kamera (JPG, PNG, HEIC) ke PDF",
+          "paragraphs": [
+            "Konversi foto kamera atau gambar WhatsApp langsung di memori ponsel tanpa unggah:"
+          ],
+          "bullets": [
+            "Langkah 1: Foto kertas secara lurus di bawah cahaya alami tanpa bayangan lalu potong tepi meja di galeri.",
+            "Langkah 2: Buka PDF-Converter7 di browser ponsel lalu pilih JPG to PDF, HEIC to PDF, atau Image to PDF.",
+            "Langkah 3: Pilih gambar sesuai urutan baca; untuk KTP bolak-balik gunakan tata letak 2-Up di Image to PDF.",
+            "Langkah 4: Tentukan A4 atau US Letter dengan margin kecil dan buat PDF di RAM ponsel.",
+            "Langkah 5: Unduh file bersih tanpa watermark ke folder Unduhan atau aplikasi File."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Mengecilkan PDF Kamera Besar di Bawah 200 KB atau 2 MB",
+          "paragraphs": [
+            "Kamera ponsel 12–48 MP mudah menghasilkan PDF 10–18 MB yang ditolak portal pendaftaran. Buka Compress PDF, aktifkan Target Ukuran File, lalu pilih preset 200 KB, 500 KB, 1 MB, atau 2 MB.",
+            "Anda juga dapat mengunci CV .docx dengan Word to PDF, menggabung ijazah via Merge PDF, memangkas tepi gelap lewat Crop PDF, dan meluruskan halaman miring di Rotate PDF secara privat."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah perlu memasang aplikasi untuk membuat PDF di Android atau iPhone?",
+          "answer": "Tidak. Browser Chrome, Safari, Edge, dan Firefox menjalankan PDF-Converter7 secara lokal di memori."
+        },
+        {
+          "question": "Bisakah saya mengubah foto HEIC iPhone ke PDF langsung di HP?",
+          "answer": "Ya. Buka HEIC to PDF atau Image to PDF untuk mendekode .heic dan .heif di browser ponsel."
+        },
+        {
+          "question": "Bagaimana cara mengecilkan PDF ponsel hingga di bawah 200 KB?",
+          "answer": "Buka Compress PDF, pilih Target Ukuran File, lalu ketuk tombol preset 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Membuat PDF siap unggah dari ponsel hanya butuh kurang dari semenit dengan cahaya cukup, browser lokal, dan kompresi cerdas. Mulai gratis di PDF-Converter7."
+      ]
+    },
+    "th": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "th",
+      "slug": "withi-tham-pdf-jak-mue-thue-android-iphone",
+      "title": "วิธีทำ PDF จากมือถือ (คู่มือ Android และ iPhone)",
+      "shortTitle": "ทำ PDF จากมือถือ",
+      "category": "คู่มือมือถือ",
+      "tags": [
+        "PDF มือถือ",
+        "Android",
+        "iPhone",
+        "HEIC เป็น PDF",
+        "JPG เป็น PDF"
+      ],
+      "seoTitle": "วิธีทำ PDF จากมือถือ — Android และ iPhone ฟรี",
+      "seoDescription": "เรียนรู้วิธีสร้าง PDF คมชัดจากรูป Android หรือ iPhone ภาพ HEIC และไฟล์ Word บนเบราว์เซอร์มือถือโดยไม่ต้องลงแอปเพิ่ม พร้อมวิธีบีบไฟล์ใต้ 200KB",
+      "keywords": [
+        "ทำ PDF จากมือถือ",
+        "สร้าง PDF ในโทรศัพท์",
+        "รูปเป็น PDF Android",
+        "iPhone HEIC เป็น PDF"
+      ],
+      "featuredImageAlt": "คู่มือสร้างเอกสาร PDF ทีละขั้นบนเบราว์เซอร์ Android และ iPhone",
+      "visualGuideAlt": "คู่มือสร้าง PDF บนสมาร์ตโฟนเปรียบเทียบเว็บเบราว์เซอร์กับทางลัดพิมพ์ของ iOS และ Android",
+      "visualGuideCaption": "สร้าง PDF ไร้ลายน้ำบน Android Chrome หรือ iOS Safari ด้วยภาพถ่าย HEIC หรือบันทึกเป็น PDF",
+      "excerpt": "ไม่มีคอมพิวเตอร์อยู่ใกล้ๆ? สร้าง รวม แปลง HEIC ของ iPhone และบีบขนาด PDF บน Chrome หรือ Safari มือถือได้ทันที",
+      "readTime": "4 นาที",
+      "intro": [
+        "นักเรียน ฟรีแลนซ์ และผู้สมัครงานมักต้องส่งเอกสารด่วนจากมือถือ ไม่ว่าจะเป็นโน้ตลายมือ สัญญา บัตรประชาชน หรือเรซูเม่ก่อนหมดเขต",
+        "แอปสแกนทั่วไปมักใส่ลายน้ำหรืออัปโหลดภาพส่วนตัวขึ้นคลาวด์ แต่เบราว์เซอร์มือถือรุ่นใหม่สร้างและบีบอัด PDF ในเครื่องได้เองโดยไม่ต้องลงแอป"
+      ],
+      "sections": [
+        {
+          "heading": "เหตุใดภาพจากมือถือจึงมักไม่ผ่านเว็บอัปโหลด",
+          "paragraphs": [
+            "เว็บไซต์มหาวิทยาลัยและธนาคารมักปฏิเสธรูปดิบเพราะ iPhone ใช้ .heic และฟอร์มต้องการ PDF เดียวที่เรียงหน้าเรียบร้อยแทนรูปแยกหลายใบ",
+            "การแปลงเป็น PDF ขนาด A4 หรือ Letter แก้ได้ทั้งสองปัญหาและล็อกแนวตั้งแนวนอนได้คงที่"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ทางลัดในตัวเพื่อบันทึกหน้าเว็บเป็น PDF",
+              "paragraphs": [
+                "iPhone Safari แตะแชร์ > ตัวเลือก > PDF > บันทึกไปยังไฟล์ ส่วน Android Chrome แตะเมนูสามจุด > แชร์ > พิมพ์ > บันทึกเป็น PDF"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนแปลงรูปกล้องมือถือ (JPG, PNG, HEIC) เป็น PDF",
+          "paragraphs": [
+            "แปลงภาพถ่ายหรือรูปจากแชทในหน่วยความจำมือถือโดยไม่อัปโหลด:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: ถ่ายเอกสารในแสงธรรมชาติไร้เงาแล้วตัดขอบโต๊ะออกในแกลเลอรี",
+            "ขั้นที่ 2: เปิด PDF-Converter7 เลือก JPG to PDF, HEIC to PDF หรือ Image to PDF",
+            "ขั้นที่ 3: เลือกรูปตามลำดับ บัตรหน้าหลังให้ใช้โหมด 2-Up ใน Image to PDF",
+            "ขั้นที่ 4: เลือก A4 หรือ US Letter ขอบเล็กแล้วสร้างใน RAM ของเครื่อง",
+            "ขั้นที่ 5: บันทึกไฟล์ไร้ลายน้ำลงโฟลเดอร์ดาวน์โหลดหรือแอปไฟล์"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ลดขนาด PDF จากกล้องให้ต่ำกว่า 200 KB หรือ 2 MB",
+          "paragraphs": [
+            "กล้อง 12–48 MP สร้างไฟล์ขนาด 10–18 MB ได้ง่าย ให้เปิด Compress PDF เลือกขนาดเป้าหมายแล้วกด 200 KB, 500 KB, 1 MB หรือ 2 MB",
+            "และยังแปลงเรซูเม่ด้วย Word to PDF รวมใบรับรองด้วย Merge PDF ตัดขอบด้วย Crop PDF และหมุนหน้าด้วย Rotate PDF ได้อย่างเป็นส่วนตัว"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ต้องติดตั้งแอปเพื่อทำ PDF บน Android หรือ iPhone ไหม?",
+          "answer": "ไม่ต้อง เบราว์เซอร์ Chrome, Safari, Edge และ Firefox รัน PDF-Converter7 ในเครื่องได้เลย"
+        },
+        {
+          "question": "แปลงรูป HEIC จาก iPhone เป็น PDF บนมือถือได้หรือไม่?",
+          "answer": "ได้ ใช้ HEIC to PDF หรือ Image to PDF เพื่อถอดรหัส .heic และ .heif ในเบราว์เซอร์"
+        },
+        {
+          "question": "ทำอย่างไรให้ PDF จากมือถือเล็กกว่า 200 KB?",
+          "answer": "เปิด Compress PDF เลือกขนาดไฟล์เป้าหมาย แล้วแตะปุ่ม 200 KB"
+        }
+      ],
+      "conclusion": [
+        "สร้าง PDF พร้อมยื่นเอกสารจากมือถือได้ในไม่ถึงหนึ่งนาทีด้วยแสงดีๆ และเบราว์เซอร์ในเครื่อง ลองใช้ PDF-Converter7 ฟรีตอนนี้"
+      ]
+    },
+    "vi": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "vi",
+      "slug": "cach-tao-pdf-tu-dien-thoai-android-iphone",
+      "title": "Cách tạo PDF từ điện thoại (Hướng dẫn Android & iPhone)",
+      "shortTitle": "Tạo PDF trên điện thoại",
+      "category": "Hướng dẫn di động",
+      "tags": [
+        "PDF di động",
+        "Android",
+        "iPhone",
+        "HEIC sang PDF",
+        "JPG sang PDF"
+      ],
+      "seoTitle": "Cách tạo PDF từ điện thoại — Android & iPhone",
+      "seoDescription": "Hướng dẫn tạo PDF sạch từ ảnh Android hoặc iPhone, ảnh HEIC và file Word ngay trên trình duyệt điện thoại không cần cài ứng dụng quét ngoài.",
+      "keywords": [
+        "tạo PDF từ điện thoại",
+        "làm PDF trên smartphone",
+        "ảnh sang PDF Android",
+        "iPhone HEIC sang PDF"
+      ],
+      "featuredImageAlt": "Hướng dẫn từng bước tạo tài liệu PDF trên trình duyệt Android và iPhone",
+      "visualGuideAlt": "Hướng dẫn PDF trên điện thoại so sánh trình duyệt với lối tắt in của iOS và Android",
+      "visualGuideCaption": "Tạo PDF sắc nét không đóng dấu trên Android Chrome hoặc iOS Safari từ ảnh, HEIC hoặc Lưu thành PDF.",
+      "excerpt": "Không có máy tính gần bên? Tạo, ghép, chuyển ảnh HEIC iPhone và nén PDF ngay trong Chrome Android hoặc Safari iOS.",
+      "readTime": "4 phút",
+      "intro": [
+        "Sinh viên, người làm tự do và ứng viên thường xử lý giấy tờ gấp ngay trên điện thoại như bài ghi chép tay, hợp đồng đã ký, giấy tờ tùy thân hoặc CV mới.",
+        "Ứng dụng quét lạ hay gắn watermark và đẩy ảnh cá nhân lên đám mây. Trình duyệt di động hiện nay đã đủ mạnh để tạo và nén PDF cục bộ không cần cài app."
+      ],
+      "sections": [
+        {
+          "heading": "Vì sao ảnh chụp điện thoại hay bị cổng nộp từ chối",
+          "paragraphs": [
+            "Nhiều trang tuyển sinh và ngân hàng từ chối ảnh gốc vì iPhone lưu .heic khó đọc với máy chủ cũ và biểu mẫu cần một file PDF gọn gàng thay vì sáu ảnh rời.",
+            "Chuyển thành một file PDF A4 hoặc Letter giải quyết cả hai lỗi và khóa đúng chiều trang."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Lối tắt có sẵn để lưu trang web thành PDF",
+              "paragraphs": [
+                "Trên Safari iPhone nhấn Chia sẻ > Tùy chọn > PDF > Lưu vào Tệp. Trên Chrome Android chọn menu ba chấm > Chia sẻ > In > Lưu dưới dạng PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Từng bước: chuyển ảnh điện thoại (JPG, PNG, HEIC) sang PDF",
+          "paragraphs": [
+            "Chuyển ảnh máy ảnh hoặc ảnh chat ngay trong bộ nhớ máy không tải lên:"
+          ],
+          "bullets": [
+            "Bước 1: Chụp giấy tờ thẳng dưới ánh sáng tự nhiên không bóng râm và cắt viền bàn trong thư viện.",
+            "Bước 2: Mở PDF-Converter7 trên điện thoại rồi chọn JPG to PDF, HEIC to PDF hoặc Image to PDF.",
+            "Bước 3: Chọn ảnh đúng thứ tự; ghép hai mặt thẻ bằng chế độ 2-Up trong Image to PDF.",
+            "Bước 4: Chọn A4 hoặc US Letter kèm lề nhỏ và tạo PDF ngay trên RAM điện thoại.",
+            "Bước 5: Lưu file không đóng dấu vào thư mục Tải xuống hoặc ứng dụng Tệp."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Nén PDF từ camera xuống dưới 200 KB hoặc 2 MB",
+          "paragraphs": [
+            "Camera 12–48 MP dễ tạo file PDF 10–18 MB bị cổng nộp chặn. Mở Compress PDF, chọn Kích thước tệp mục tiêu rồi nhấn 200 KB, 500 KB, 1 MB hoặc 2 MB.",
+            "Bạn cũng có thể chốt CV .docx bằng Word to PDF, ghép bằng cấp với Merge PDF, cắt viền bằng Crop PDF và xoay ảnh ngang bằng Rotate PDF hoàn toàn riêng tư."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có cần cài ứng dụng để tạo PDF trên Android hay iPhone không?",
+          "answer": "Không. Chrome, Safari, Edge và Firefox chạy PDF-Converter7 cục bộ trong bộ nhớ máy."
+        },
+        {
+          "question": "Có đổi ảnh HEIC iPhone thành PDF ngay trên điện thoại không?",
+          "answer": "Có. Dùng HEIC to PDF hoặc Image to PDF để giải mã .heic và .heif trực tiếp."
+        },
+        {
+          "question": "Làm sao giảm PDF trên điện thoại dưới 200 KB?",
+          "answer": "Mở Compress PDF, bật Kích thước tệp mục tiêu rồi bấm nút 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Tạo PDF chuẩn cổng nộp từ điện thoại chỉ mất chưa đến một phút với ánh sáng tốt, trình duyệt cục bộ và nén thông minh. Thử PDF-Converter7 miễn phí ngay."
+      ]
+    },
+    "sv": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "sv",
+      "slug": "skapa-pdf-fran-mobilen-android-iphone-guide",
+      "title": "Skapa PDF från mobilen: komplett guide för Android och iPhone",
+      "shortTitle": "Skapa PDF i mobilen",
+      "category": "Mobilguider",
+      "tags": [
+        "Mobil PDF",
+        "Android",
+        "iPhone",
+        "HEIC till PDF",
+        "JPG till PDF"
+      ],
+      "seoTitle": "Skapa PDF från mobilen — Android & iPhone guide",
+      "seoDescription": "Lär dig hur du skapar en snygg PDF från Android- eller iPhone-foton, HEIC-bilder och Word-filer direkt i mobilens webbläsare utan extra appar.",
+      "keywords": [
+        "skapa PDF från mobilen",
+        "göra PDF i telefonen",
+        "bild till PDF Android",
+        "iPhone HEIC till PDF"
+      ],
+      "featuredImageAlt": "Steg-för-steg-guide för att skapa PDF-dokument i Android- och iPhone-webbläsare",
+      "visualGuideAlt": "Mobil PDF-guide som jämför webbläsarkonvertering med inbyggda utskriftsgenvägar på iOS och Android",
+      "visualGuideCaption": "Skapa skarpa PDF-filer utan vattenstämpel i Android Chrome eller iOS Safari med foton, HEIC eller Skriv ut till PDF.",
+      "excerpt": "Ingen dator i närheten? Skapa, slå ihop, konvertera HEIC från iPhone och komprimera PDF direkt i Android Chrome eller iOS Safari.",
+      "readTime": "4 min",
+      "intro": [
+        "Studenter, frilansare och arbetssökande sköter allt oftare brådskande pappersarbete direkt i mobilen: handskrivna anteckningar, påskrivna hyresavtal, ID-kopior eller ett uppdaterat CV innan ansökningstiden går ut.",
+        "Okända skannerappar fyller ofta filerna med reklam, vattenstämplar eller laddar upp privata bilder till molnet. Moderna mobilwebbläsare klarar i stället att bygga och komprimera PDF lokalt utan extra installation."
+      ],
+      "sections": [
+        {
+          "heading": "Varför råa mobilfoton ofta nekas av uppladdningsportaler",
+          "paragraphs": [
+            "Universitet, banker och myndigheter avvisar råa telefonbilder av två skäl: iPhone sparar .heic som äldre servrar inte känner igen, och formulär kräver en samlad fil i stället för sex lösa bilder.",
+            "Att konvertera bilderna till en standardiserad A4- eller Letter-PDF löser båda problemen och låser sidriktningen på alla skärmar."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Inbyggda genvägar för att spara webbsidor som PDF",
+              "paragraphs": [
+                "I iPhone Safari trycker du på Dela > Alternativ > PDF > Spara i Filer. I Android Chrome öppnar du trepunktsmenyn > Dela > Skriv ut > Spara som PDF för biljetter och kvitton."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: mobilfoton (JPG, PNG, HEIC) till PDF",
+          "paragraphs": [
+            "Konvertera kamerabilder och meddelandebilder helt lokalt i mobilens minne:"
+          ],
+          "bullets": [
+            "Steg 1: Fotografera dokumentet rakt uppifrån i jämnt dagsljus och beskär bordskanter i galleriet.",
+            "Steg 2: Öppna PDF-Converter7 i mobilen och välj JPG to PDF, HEIC to PDF eller Image to PDF.",
+            "Steg 3: Markera bilderna i rätt ordning; för fram- och baksida av kort väljer du 2-Up i Image to PDF.",
+            "Steg 4: Välj A4 eller US Letter med liten marginal och skapa PDF-filen i telefonens RAM.",
+            "Steg 5: Spara den rena filen utan vattenstämpel i Hämtade filer eller appen Filer."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Krympa stora kamera-PDF:er under 200 KB eller 2 MB",
+          "paragraphs": [
+            "Kameror på 12–48 MP ger snabbt PDF-filer på 10–18 MB som portaler säger nej till. Öppna Compress PDF, aktivera Målstorlek och välj 200 KB, 500 KB, 1 MB eller 2 MB för bästa skärpa.",
+            "Du kan också låsa ditt .docx-CV med Word to PDF, foga betyg via Merge PDF, trimma skannerkanter med Crop PDF och vända sneda blad i Rotate PDF — helt privat i din telefon."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Behöver jag installera en app för att skapa PDF i Android eller iPhone?",
+          "answer": "Nej. Chrome, Safari, Edge och Firefox kör PDF-Converter7 lokalt i minnet utan skannerappar."
+        },
+        {
+          "question": "Kan jag konvertera iPhone HEIC-foton direkt i mobilen?",
+          "answer": "Ja. HEIC to PDF och Image to PDF avkodar .heic och .heif säkert i din webbläsare."
+        },
+        {
+          "question": "Hur får jag en mobil PDF under 200 KB?",
+          "answer": "Öppna Compress PDF, välj Målstorlek och tryck på förvalet 200 KB."
+        }
+      ],
+      "conclusion": [
+        "En portalklar PDF direkt från mobilen tar under en minut med bra ljus, lokal webbläsare och smart målkomprimering. Testa PDF-Converter7 gratis direkt i telefonen."
+      ]
+    },
+    "ca": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "ca",
+      "slug": "com-fer-pdf-des-del-mobil-android-iphone",
+      "title": "Com fer un PDF des del mòbil (Android i iPhone)",
+      "shortTitle": "Crear PDF des del mòbil",
+      "category": "Guies mòbils",
+      "tags": [
+        "PDF mòbil",
+        "Android",
+        "iPhone",
+        "HEIC a PDF",
+        "JPG a PDF"
+      ],
+      "seoTitle": "Com fer un PDF des del mòbil — Android i iPhone",
+      "seoDescription": "Aprèn a crear un PDF net des de fotos d'Android o iPhone, imatges HEIC i fitxers Word directament al navegador del mòbil sense instal·lar aplicacions.",
+      "keywords": [
+        "fer PDF des del mòbil",
+        "crear PDF al telèfon",
+        "imatge a PDF Android",
+        "iPhone HEIC a PDF"
+      ],
+      "featuredImageAlt": "Guia pas a pas per crear documents PDF als navegadors d'Android i iPhone",
+      "visualGuideAlt": "Guia PDF per a mòbil que compara conversió al navegador amb dreceres d'impressió d'iOS i Android",
+      "visualGuideCaption": "Crea PDFs nítids sense marques d'aigua a Android Chrome o iOS Safari amb fotos, HEIC o Desa com a PDF.",
+      "excerpt": "Sense ordinador a prop? Crea, uneix, converteix HEIC d'iPhone i comprimeix PDFs directament a Chrome o Safari del mòbil.",
+      "readTime": "4 min",
+      "intro": [
+        "Estudiants, autònoms i candidats resolen cada cop més tràmits urgents des del telèfon: entregar apunts manuscrits, enviar contractes signats, agrupar còpies del DNI o enviar un CV actualitzat abans que tanqui un portal.",
+        "Les aplicacions d'escaneig desconegudes solen omplir el fitxer de marques d'aigua o pujar fotos personals al núvol. Els navegadors moderns d'Android i iPhone creen i comprimeixen PDFs localment sense instal·lar res."
+      ],
+      "sections": [
+        {
+          "heading": "Per què les fotos del mòbil solen fallar als portals",
+          "paragraphs": [
+            "Les universitats, bancs i webs públiques rebutgen sovint fotos crues per dos motius: l'iPhone desa .heic incompatible amb servidors antics i els formularis demanen un sol document ordenat en lloc de sis imatges soltes.",
+            "Convertir-les en un PDF A4 o Letter resol ambdós problemes i fixa la orientació correcta en qualsevol pantalla."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Dreceres integrades per desar webs com a PDF",
+              "paragraphs": [
+                "A Safari d'iPhone toca Comparteix > Opcions > PDF > Desa a Arxius. A Chrome d'Android obre el menú de tres punts > Comparteix > Imprimeix > Desa com a PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: fotos de mòbil (JPG, PNG, HEIC) a PDF",
+          "paragraphs": [
+            "Converteix fotos de càmera o descàrregues de WhatsApp sense pujar-les enlloc:"
+          ],
+          "bullets": [
+            "Pas 1: Fotografia el paper pla amb bona llum natural sense ombres i retalla la taula a la galeria.",
+            "Pas 2: Obre PDF-Converter7 al mòbil i tria JPG to PDF, HEIC to PDF o Image to PDF.",
+            "Pas 3: Selecciona les fotos en ordre; per a les dues cares d'un carnet usa 2-Up a Image to PDF.",
+            "Pas 4: Tria mida A4 o US Letter amb marge petit i crea el PDF a la RAM del telèfon.",
+            "Pas 5: Desa el fitxer net sense marques d'aigua a Baixades o Arxius."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Reduir PDFs de càmera sota 200 KB o 2 MB en privat",
+          "paragraphs": [
+            "Les càmeres de 12 a 48 MP generen PDFs de 10–18 MB que molts portals rebutgen. Obre Compress PDF, activa Mida de fitxer objectiu i prem 200 KB, 500 KB, 1 MB o 2 MB.",
+            "També pots convertir un CV .docx amb Word to PDF, unir certificats a Merge PDF, retallar vores amb Crop PDF i girar imatges amb Rotate PDF — tot privat dins el mòbil."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Cal instal·lar una aplicació per fer PDFs a Android o iPhone?",
+          "answer": "No. Chrome, Safari, Edge i Firefox executen PDF-Converter7 localment en memòria sense escàners extra."
+        },
+        {
+          "question": "Puc convertir fotos HEIC d'iPhone directament a PDF?",
+          "answer": "Sí. Utilitza HEIC to PDF o Image to PDF per descodificar .heic i .heif al navegador."
+        },
+        {
+          "question": "Com baixar un PDF del mòbil a menys de 200 KB?",
+          "answer": "Obre Compress PDF, tria Mida de fitxer objectiu i prem l'opció 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Crear PDFs vàlids per a portals des del mòbil triga menys d'un minut amb bona llum, navegador local i compressió intel·ligent. Comença avui a PDF-Converter7."
+      ]
+    },
+    "bg": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "bg",
+      "slug": "kak-da-napravite-pdf-ot-telefona-android-iphone",
+      "title": "Как да направите PDF от телефона (Android и iPhone)",
+      "shortTitle": "Създаване на PDF от телефон",
+      "category": "Мобилни ръководства",
+      "tags": [
+        "Мобилен PDF",
+        "Android",
+        "iPhone",
+        "HEIC в PDF",
+        "JPG в PDF"
+      ],
+      "seoTitle": "Как да направите PDF от телефона — Android и iPhone",
+      "seoDescription": "Научете как да създавате чисти PDF файлове от снимки на Android или iPhone, HEIC изображения и Word документи директно в мобилния браузър без приложения.",
+      "keywords": [
+        "PDF от телефона",
+        "създаване на PDF на смартфон",
+        "снимки в PDF Android",
+        "iPhone HEIC в PDF"
+      ],
+      "featuredImageAlt": "Ръководство стъпка по стъпка за създаване на PDF документи в браузъри за Android и iPhone",
+      "visualGuideAlt": "Мобилно ръководство за PDF, сравняващо конвертиране в браузър с вградените опции за печат на iOS и Android",
+      "visualGuideCaption": "Създавайте чисти PDF файлове без водни знаци в Android Chrome или iOS Safari от снимки, HEIC или печат в PDF.",
+      "excerpt": "Нямате компютър наблизо? Създавайте, обединявайте, преобразувайте HEIC от iPhone и компресирайте PDF директно в Chrome или Safari.",
+      "readTime": "4 мин",
+      "intro": [
+        "Студенти, фрийлансъри и кандидати за работа все по-често обработват спешни документи директно от телефона си: ръкописни бележки, подписани договори, копия на лични карти или актуализирано CV преди крайния срок.",
+        "Непознатите приложения за сканиране често добавят реклами, водни знаци или качват личните снимки в облак. Съвременните мобилни браузъри на Android и iPhone създават и компресират PDF изцяло локално без допълнителни програми."
+      ],
+      "sections": [
+        {
+          "heading": "Защо суровите снимки от телефона се отхвърлят от порталите",
+          "paragraphs": [
+            "Университети, банки и държавни сайтове отхвърлят обикновени снимки по две причини: iPhone запазва .heic, който старите сървъри не разпознават, а формулярите искат един подреден документ вместо шест отделни файла.",
+            "Превръщането на снимките в стандартен PDF формат A4 или US Letter решава и двата проблема и заключва правилната ориентация на всеки екран."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Вградени команди за запазване на уеб страници като PDF",
+              "paragraphs": [
+                "В Safari на iPhone натиснете Споделяне > Опции > PDF > Запази във Файлове. В Chrome на Android отворете менюто с три точки > Споделяне > Печат > Запазване като PDF за билети и разписки."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: снимки от камерата (JPG, PNG, HEIC) в PDF",
+          "paragraphs": [
+            "Преобразувайте кадри от камерата или WhatsApp директно в паметта на телефона:"
+          ],
+          "bullets": [
+            "Стъпка 1: Снимайте листа отгоре при ярка дневна светлина без сенки и изрежете краищата на масата в галерията.",
+            "Стъпка 2: Отворете PDF-Converter7 на телефона и изберете JPG to PDF, HEIC to PDF или Image to PDF.",
+            "Стъпка 3: Изберете снимките в точния ред; за двете страни на лична карта ползвайте 2-Up в Image to PDF.",
+            "Стъпка 4: Задайте A4 или US Letter с малко поле и генерирайте PDF в RAM паметта на смартфона.",
+            "Стъпка 5: Запазете чистия файл без воден знак в Изтегляния или приложението Файлове."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Смаляване на тежки PDF под 200 KB или 2 MB",
+          "paragraphs": [
+            "Камерите от 12–48 MP лесно правят PDF файлове от 10–18 MB, които сайтовете отхвърлят. Отворете Compress PDF, включете Целеви размер на файла и натиснете 200 KB, 500 KB, 1 MB или 2 MB.",
+            "Можете също да заключите .docx CV чрез Word to PDF, да обедините сертификати в Merge PDF, да изрежете рамки с Crop PDF и да изправите завъртяна снимка в Rotate PDF — всичко локално."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Трябва ли да инсталирам приложение за PDF на Android или iPhone?",
+          "answer": "Не. Chrome, Safari, Edge и Firefox стартират PDF-Converter7 локално в паметта без скенери."
+        },
+        {
+          "question": "Мога ли да преобразувам iPhone HEIC снимки директно от телефона?",
+          "answer": "Да. Използвайте HEIC to PDF или Image to PDF за локално декодиране на .heic и .heif."
+        },
+        {
+          "question": "Как да намаля мобилен PDF под 200 KB?",
+          "answer": "Отворете Compress PDF, изберете Целеви размер на файла и натиснете бутона 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Готов за портал PDF от телефона се прави за по-малко от минута с добра светлина, локален браузър и умно компресиране. Опитайте PDF-Converter7 безплатно сега."
+      ]
+    },
+    "el": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "el",
+      "slug": "pos-na-ftiaxete-pdf-apo-kinito-android-iphone",
+      "title": "Πώς να φτιάξετε PDF από το κινητό (Android και iPhone)",
+      "shortTitle": "Δημιουργία PDF από κινητό",
+      "category": "Οδηγοί κινητών",
+      "tags": [
+        "PDF κινητού",
+        "Android",
+        "iPhone",
+        "HEIC σε PDF",
+        "JPG σε PDF"
+      ],
+      "seoTitle": "Πώς να φτιάξετε PDF από κινητό — Android & iPhone",
+      "seoDescription": "Μάθετε πώς να δημιουργείτε καθαρά PDF από φωτογραφίες Android ή iPhone, εικόνες HEIC και αρχεία Word απευθείας στον περιηγητή κινητού χωρίς εφαρμογές.",
+      "keywords": [
+        "δημιουργία PDF από κινητό",
+        "φτιάξε PDF στο τηλέφωνο",
+        "εικόνα σε PDF Android",
+        "iPhone HEIC σε PDF"
+      ],
+      "featuredImageAlt": "Οδηγός βήμα προς βήμα για δημιουργία εγγράφων PDF σε περιηγητές Android και iPhone",
+      "visualGuideAlt": "Οδηγός PDF για smartphone που συγκρίνει τη μετατροπή στον browser με εκτύπωση σε PDF σε iOS και Android",
+      "visualGuideCaption": "Δημιουργήστε ευκρινή PDF χωρίς υδατογράφημα σε Android Chrome ή iOS Safari από φωτογραφίες, HEIC ή εκτύπωση PDF.",
+      "excerpt": "Χωρίς υπολογιστή κοντά; Δημιουργήστε, ενώστε, μετατρέψτε HEIC από iPhone και συμπιέστε PDF απευθείας σε Chrome ή Safari κινητού.",
+      "readTime": "4 λεπτά",
+      "intro": [
+        "Φοιτητές, ελεύθεροι επαγγελματίες και υποψήφιοι εργαζόμενοι διαχειρίζονται όλο και πιο συχνά επείγοντα έγγραφα από το smartphone: χειρόγραφες σημειώσεις, υπογεγραμμένα συμβόλαια, αντίγραφα ταυτότητας ή ενημερωμένο βιογραφικό πριν τη λήξη προθεσμίας.",
+        "Οι άγνωστες εφαρμογές σάρωσης προσθέτουν διαφημίσεις, υδατογραφήματα ή ανεβάζουν προσωπικές φωτογραφίες στο cloud. Αντίθετα, οι σύγχρονοι περιηγητές Android και iPhone φτιάχνουν και συμπιέζουν PDF τοπικά χωρίς εγκατάσταση εφαρμογών."
+      ],
+      "sections": [
+        {
+          "heading": "Γιατί οι απλές φωτογραφίες κινητού απορρίπτονται από πύλες",
+          "paragraphs": [
+            "Πανεπιστήμια, τράπεζες και δημόσιες πύλες απορρίπτουν ωμές φωτογραφίες για δύο λόγους: τα iPhone αποθηκεύουν .heic που παλιοί διακομιστές δεν διαβάζουν, και οι φόρμες ζητούν ένα ενιαίο τακτοποιημένο αρχείο αντί για έξι σκόρπιες εικόνες.",
+            "Η μετατροπή σε ένα πρότυπο PDF A4 ή US Letter λύνει και τα δύο προβλήματα και κλειδώνει τον σωστό προσανατολισμό σε κάθε οθόνη."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Ενσωματωμένες συντομεύσεις για αποθήκευση ιστοσελίδων σε PDF",
+              "paragraphs": [
+                "Στο Safari του iPhone πατήστε Κοινή χρήση > Επιλογές > PDF > Αποθήκευση στα Αρχεία. Στο Chrome του Android ανοίξτε το μενού > Κοινή χρήση > Εκτύπωση > Αποθήκευση ως PDF για εισιτήρια και αποδείξεις."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: φωτογραφίες κινητού (JPG, PNG, HEIC) σε PDF",
+          "paragraphs": [
+            "Μετατρέψτε λήψεις κάμερας ή εικόνες μηνυμάτων απευθείας στη μνήμη του τηλεφώνου:"
+          ],
+          "bullets": [
+            "Βήμα 1: Φωτογραφίστε το έγγραφο από πάνω σε καλό φυσικό φως χωρίς σκιές και κόψτε τα περιθώρια του τραπεζιού.",
+            "Βήμα 2: Ανοίξτε το PDF-Converter7 στο κινητό και διαλέξτε JPG to PDF, HEIC to PDF ή Image to PDF.",
+            "Βήμα 3: Επιλέξτε τις εικόνες με τη σωστή σειρά· για ταυτότητα μπρος-πίσω χρησιμοποιήστε διάταξη 2-Up.",
+            "Βήμα 4: Ορίστε A4 ή US Letter με μικρό περιθώριο και δημιουργήστε το PDF στη RAM του κινητού.",
+            "Βήμα 5: Αποθηκεύστε το καθαρό αρχείο χωρίς υδατογράφημα στις Λήψεις ή στα Αρχεία."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Συμπίεση μεγάλων PDF κάτω από 200 KB ή 2 MB",
+          "paragraphs": [
+            "Οι κάμερες 12–48 MP παράγουν εύκολα PDF 10–18 MB που οι πύλες απορρίπτουν. Ανοίξτε το Compress PDF, επιλέξτε Στόχος μεγέθους αρχείου και πατήστε 200 KB, 500 KB, 1 MB ή 2 MB.",
+            "Μπορείτε επίσης να κλειδώσετε βιογραφικό .docx με το Word to PDF, να ενώσετε πτυχία στο Merge PDF, να κόψετε σκούρα περιθώρια στο Crop PDF και να ισιώσετε πλαγιασμένες σελίδες στο Rotate PDF τοπικά."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Χρειάζεται να κατεβάσω εφαρμογή για PDF σε Android ή iPhone;",
+          "answer": "Όχι. Τα Chrome, Safari, Edge και Firefox εκτελούν το PDF-Converter7 τοπικά στη μνήμη."
+        },
+        {
+          "question": "Μπορώ να μετατρέψω φωτογραφίες HEIC iPhone απευθείας από κινητό;",
+          "answer": "Ναι. Χρησιμοποιήστε HEIC to PDF ή Image to PDF για αποκωδικοποίηση .heic και .heif."
+        },
+        {
+          "question": "Πώς κατεβάζω ένα κινητό PDF κάτω από 200 KB;",
+          "answer": "Ανοίξτε το Compress PDF, ενεργοποιήστε Στόχο μεγέθους αρχείου και πατήστε 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Η δημιουργία PDF έτοιμου για υποβολή από smartphone διαρκεί λιγότερο από ένα λεπτό με καλό φως, τοπικό browser και έξυπνη συμπίεση. Δοκιμάστε το PDF-Converter7 δωρεάν."
+      ]
+    },
+    "uk": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "uk",
+      "slug": "yak-zrobyty-pdf-z-telefona-android-iphone",
+      "title": "Як зробити PDF з телефона (посібник Android та iPhone)",
+      "shortTitle": "Створення PDF з телефона",
+      "category": "Мобільні посібники",
+      "tags": [
+        "Мобільний PDF",
+        "Android",
+        "iPhone",
+        "HEIC у PDF",
+        "JPG у PDF"
+      ],
+      "seoTitle": "Як зробити PDF з телефона — Android та iPhone",
+      "seoDescription": "Дізнайтеся, як без сторонніх додатків створити охайний PDF із фото Android або iPhone, файлів HEIC і Word прямо у мобільному браузері.",
+      "keywords": [
+        "зробити PDF з телефона",
+        "створити PDF на смартфоні",
+        "фото у PDF Android",
+        "iPhone HEIC у PDF"
+      ],
+      "featuredImageAlt": "Покрокова інструкція зі створення PDF-документів у браузерах Android та iPhone",
+      "visualGuideAlt": "Мобільний гід із PDF: порівняння браузерної конвертації із вбудованим друком iOS та Android",
+      "visualGuideCaption": "Створюйте чіткі PDF без водяних знаків у Android Chrome або iOS Safari з фото, HEIC або друку в PDF.",
+      "excerpt": "Немає ноутбука поруч? Створюйте, об'єднуйте, перетворюйте HEIC з iPhone і стискайте PDF прямо в Chrome або Safari на смартфоні.",
+      "readTime": "4 хв",
+      "intro": [
+        "Студенти, фрилансери й кандидати на роботу дедалі частіше оформлюють термінові документи просто зі смартфона: рукописні конспекти, підписані угоди, копії посвідчення чи оновлене резюме до закриття порталу.",
+        "Невідомі застосунки-сканери нерідко додають рекламу, водяні знаки або завантажують особисті фото в хмару. Сучасні браузери Android та iPhone дають змогу збирати й стискати PDF локально без встановлення програм."
+      ],
+      "sections": [
+        {
+          "heading": "Чому звичайні фото зі смартфона відхиляють на порталах",
+          "paragraphs": [
+            "Університети, банки та державні форми відхиляють сирі знімки з двох причин: iPhone зберігає .heic, який старі сервери не розпізнають, а сайти просять один упорядкований документ замість шести окремих зображень.",
+            "Перетворення фотографій у єдиний PDF формату A4 або US Letter вирішує обидві проблеми та надійно фіксує правильну орієнтацію на кожному екрані."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Вбудовані способи зберегти вебсторінку як PDF",
+              "paragraphs": [
+                "У Safari на iPhone натисніть Поділитися > Параметри > PDF > Зберегти у Файли. У Chrome на Android відкрийте меню > Поділитися > Друк > Зберегти як PDF — зручно для квитків і квитанцій."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покроково: фото з камери (JPG, PNG, HEIC) у PDF",
+          "paragraphs": [
+            "Конвертуйте знімки та картинки з месенджерів прямо в пам'яті телефона:"
+          ],
+          "bullets": [
+            "Крок 1: Сфотографуйте аркуш рівно за денного світла без тіней і обріжте краї столу в галереї.",
+            "Крок 2: Відкрийте PDF-Converter7 на смартфоні й виберіть JPG to PDF, HEIC to PDF або Image to PDF.",
+            "Крок 3: Позначте фото в правильному порядку; для обох боків картки використайте 2-Up в Image to PDF.",
+            "Крок 4: Оберіть A4 або US Letter із малим полем та створіть PDF в оперативній пам'яті.",
+            "Крок 5: Збережіть готовий файл без водяних знаків у Завантаження або Файли."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Стиснення великих PDF нижче 200 КБ або 2 МБ",
+          "paragraphs": [
+            "Камери на 12–48 Мп легко створюють PDF по 10–18 МБ, які сайти відхиляють. Відкрийте Compress PDF, увімкніть Цільовий розмір файлу й натисніть 200 КБ, 500 КБ, 1 МБ або 2 МБ.",
+            "Також зручно закріпити резюме .docx через Word to PDF, з'єднати дипломи в Merge PDF, обрізати рамки через Crop PDF і вирівняти повернуті кадри в Rotate PDF — усе локально."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи потрібно встановлювати додаток для PDF на Android або iPhone?",
+          "answer": "Ні. Chrome, Safari, Edge і Firefox запускають PDF-Converter7 локально в пам'яті без сканерів."
+        },
+        {
+          "question": "Чи можна одразу перетворити iPhone HEIC фото на PDF?",
+          "answer": "Так. HEIC to PDF та Image to PDF декодують .heic і .heif прямо в браузері."
+        },
+        {
+          "question": "Як зменшити мобільний PDF до менш ніж 200 КБ?",
+          "answer": "Відкрийте Compress PDF, увімкніть Цільовий розмір файлу та оберіть кнопку 200 КБ."
+        }
+      ],
+      "conclusion": [
+        "Створити придатний для будь-якого порталу PDF зі смартфона можна за хвилину за доброго світла й розумного стиснення. Спробуйте PDF-Converter7 безплатно зараз."
+      ]
+    },
+    "ms": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "ms",
+      "slug": "cara-buat-pdf-guna-telefon-android-iphone",
+      "title": "Cara Buat PDF Guna Telefon (Panduan Android & iPhone)",
+      "shortTitle": "Buat PDF dari Telefon",
+      "category": "Panduan Mudah Alih",
+      "tags": [
+        "PDF Mudah Alih",
+        "Android",
+        "iPhone",
+        "HEIC ke PDF",
+        "JPG ke PDF"
+      ],
+      "seoTitle": "Cara Buat PDF Guna Telefon — Android & iPhone",
+      "seoDescription": "Ketahui cara membuat PDF kemas daripada foto Android atau iPhone, fail HEIC dan dokumen Word terus di pelayar telefon tanpa aplikasi tambahan.",
+      "keywords": [
+        "cara buat PDF guna telefon",
+        "bina PDF di telefon",
+        "imej ke PDF Android",
+        "iPhone HEIC ke PDF"
+      ],
+      "featuredImageAlt": "Panduan langkah demi langkah membuat dokumen PDF dalam pelayar Android dan iPhone",
+      "visualGuideAlt": "Panduan PDF telefon membandingkan penukaran pelayar dengan pintasan cetak iOS dan Android",
+      "visualGuideCaption": "Hasilkan PDF tajam tanpa tera air di Android Chrome atau iOS Safari guna foto, HEIC atau Simpan sebagai PDF.",
+      "excerpt": "Tiada komputer berdekatan? Bina, cantum, tukar HEIC iPhone dan mampatkan PDF terus di Chrome Android atau Safari iOS.",
+      "readTime": "4 min",
+      "intro": [
+        "Pelajar, pekerja bebas dan pencari kerja kini kerap menguruskan dokumen penting terus dari telefon pintar: menghantar nota tulisan tangan, kontrak bertandatangan, salinan kad pengenalan atau resume terkini sebelum tarikh tutup portal.",
+        "Aplikasi pengimbas tidak dikenali sering memasukkan iklan, tera air atau memuat naik foto peribadi ke awan. Pelayar Android dan iPhone moden sudah mampu membina dan memampatkan PDF secara setempat tanpa pemasangan tambahan."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Foto Telefon Mentah Sering Ditolak Portal",
+          "paragraphs": [
+            "Laman universiti, bank dan portal kerajaan kerap menolak gambar kamera mentah kerana dua sebab: iPhone menyimpan format .heic yang gagal dibaca pelayan lama, dan borang meminta satu fail tersusun berbanding enam gambar berasingan.",
+            "Menukar semua foto kepada satu PDF A4 atau US Letter menyelesaikan kedua-dua masalah serta mengunci orientasi halaman pada setiap skrin."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Pintasan Terbina untuk Menyimpan Halaman Web sebagai PDF",
+              "paragraphs": [
+                "Di Safari iPhone ketik Kongsi > Pilihan > PDF > Simpan ke Fail. Di Chrome Android pilih menu tiga titik > Kongsi > Cetak > Simpan sebagai PDF untuk tiket dan resit."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Foto Kamera (JPG, PNG, HEIC) ke PDF",
+          "paragraphs": [
+            "Tukar gambar kamera atau muat turun WhatsApp terus dalam memori telefon:"
+          ],
+          "bullets": [
+            "Langkah 1: Ambil gambar kertas secara rata di bawah cahaya semula jadi tanpa bayang dan potong tepi meja di galeri.",
+            "Langkah 2: Buka PDF-Converter7 di pelayar telefon lalu pilih JPG to PDF, HEIC to PDF atau Image to PDF.",
+            "Langkah 3: Pilih foto mengikut urutan betul; untuk kad pengenalan depan-belakang guna mod 2-Up di Image to PDF.",
+            "Langkah 4: Pilih A4 atau US Letter dengan jidar kecil dan jana PDF di RAM telefon.",
+            "Langkah 5: Simpan fail bersih tanpa tera air ke Muat Turun atau aplikasi Fail."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Mengecilkan PDF Kamera Besar di Bawah 200 KB atau 2 MB",
+          "paragraphs": [
+            "Kamera telefon 12–48 MP mudah menghasilkan PDF bersaiz 10–18 MB yang ditolak portal. Buka Compress PDF, aktifkan Saiz Fail Sasaran lalu pilih 200 KB, 500 KB, 1 MB atau 2 MB.",
+            "Anda juga boleh mengunci resume .docx dengan Word to PDF, mencantum sijil di Merge PDF, memangkas bingkai gelap melalui Crop PDF dan meluruskan halaman senget di Rotate PDF secara peribadi."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Perlukah pasang aplikasi untuk buat PDF di Android atau iPhone?",
+          "answer": "Tidak. Pelayar Chrome, Safari, Edge dan Firefox menjalankan PDF-Converter7 secara setempat dalam memori."
+        },
+        {
+          "question": "Bolehkah foto HEIC iPhone ditukar ke PDF terus di telefon?",
+          "answer": "Ya. Buka HEIC to PDF atau Image to PDF untuk menyahkod .heic dan .heif di pelayar."
+        },
+        {
+          "question": "Bagaimana mengecilkan PDF telefon di bawah 200 KB?",
+          "answer": "Buka Compress PDF, pilih Saiz Fail Sasaran dan tekan butang praset 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Membina PDF sedia portal dari telefon hanya mengambil kurang seminit dengan cahaya baik, pelayar setempat dan pemampatan pintar. Cuba PDF-Converter7 percuma sekarang."
+      ]
+    },
+    "cs": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "cs",
+      "slug": "jak-vytvorit-pdf-v-mobilu-android-iphone",
+      "title": "Jak vytvořit PDF v mobilu (průvodce Android a iPhone)",
+      "shortTitle": "Tvorba PDF v mobilu",
+      "category": "Mobilní průvodce",
+      "tags": [
+        "Mobilní PDF",
+        "Android",
+        "iPhone",
+        "HEIC do PDF",
+        "JPG do PDF"
+      ],
+      "seoTitle": "Jak vytvořit PDF v mobilu — Android a iPhone",
+      "seoDescription": "Naučte se bez instalace dalších aplikací vytvořit čisté PDF z fotek na Androidu či iPhonu, souborů HEIC i Wordu přímo v mobilním prohlížeči.",
+      "keywords": [
+        "vytvořit PDF v mobilu",
+        "udělat PDF v telefonu",
+        "fotka do PDF Android",
+        "iPhone HEIC do PDF"
+      ],
+      "featuredImageAlt": "Podrobný návod na tvorbu PDF dokumentů v prohlížečích Android a iPhone",
+      "visualGuideAlt": "Mobilní průvodce PDF porovnávající převod v prohlížeči se zkratkami tisku na iOS a Androidu",
+      "visualGuideCaption": "Vytvářejte ostrá PDF bez vodoznaků v Android Chrome nebo iOS Safari z fotek, HEIC či Tisku do PDF.",
+      "excerpt": "Nemáte u sebe notebook? Vytvářejte, spojujte, převádějte iPhone HEIC a zmenšujte PDF přímo v Chrome nebo Safari v mobilu.",
+      "readTime": "4 min",
+      "intro": [
+        "Studenti, freelanceři i uchazeči o práci stále častěji vyřizují naléhavé dokumenty přímo v telefonu: ručně psané zápisky, podepsané smlouvy, kopie dokladů nebo aktualizovaný životopis před uzávěrkou portálu.",
+        "Neznámé skenovací aplikace často vkládají reklamy, vodoznaky nebo nahrávají soukromé fotky do cloudu. Moderní mobilní prohlížeče Android i iPhone přitom zvládnou PDF vytvořit a zmenšit lokálně bez instalace."
+      ],
+      "sections": [
+        {
+          "heading": "Proč portály často odmítají běžné fotky z mobilu",
+          "paragraphs": [
+            "Univerzity, banky i úřady odmítají surové snímky ze dvou důvodů: iPhone ukládá soubory .heic, které starší servery nepoznají, a formuláře chtějí jediný seřazený dokument místo šesti oddělených obrázků.",
+            "Převod fotek do standardního PDF A4 nebo US Letter vyřeší oba problémy a uzamkne správnou orientaci na každé obrazovce."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Vestavěné zkratky pro uložení webové stránky jako PDF",
+              "paragraphs": [
+                "V Safari na iPhonu klepněte na Sdílet > Možnosti > PDF > Uložit do Souborů. V Chrome na Androidu zvolte menu > Sdílet > Tisknout > Uložit jako PDF pro jízdenky a účtenky."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: fotky z telefonu (JPG, PNG, HEIC) do PDF",
+          "paragraphs": [
+            "Převeďte snímky z fotoaparátu či WhatsAppu bez nahrávání na server:"
+          ],
+          "bullets": [
+            "Krok 1: Vyfoťte list rovně shora za jasného denního světla bez stínů a ořízněte okraje stolu v galerii.",
+            "Krok 2: Otevřete PDF-Converter7 v mobilu a vyberte JPG to PDF, HEIC to PDF nebo Image to PDF.",
+            "Krok 3: Označte snímky v přesném pořadí; pro obě strany průkazu použijte rozvržení 2-Up v Image to PDF.",
+            "Krok 4: Zvolte A4 nebo US Letter s malým okrajem a vytvořte PDF v paměti telefonu.",
+            "Krok 5: Uložte čistý soubor bez vodoznaku do Stažených souborů nebo aplikace Soubory."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Zmenšení velkých PDF pod 200 KB nebo 2 MB",
+          "paragraphs": [
+            "Fotoaparáty s 12–48 MP snadno vyrobí PDF o velikosti 10–18 MB, které portály zamítají. Otevřete Compress PDF, zapněte Cílovou velikost souboru a klepněte na 200 KB, 500 KB, 1 MB nebo 2 MB.",
+            "Životopis .docx navíc uzamknete přes Word to PDF, vysvědčení spojíte v Merge PDF, tmavé okraje oříznete přes Crop PDF a otočený list narovnáte v Rotate PDF — vše soukromě."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Musím instalovat aplikaci pro tvorbu PDF na Androidu nebo iPhonu?",
+          "answer": "Ne. Prohlížeče Chrome, Safari, Edge i Firefox spouštějí PDF-Converter7 lokálně v paměti."
+        },
+        {
+          "question": "Převedu fotky HEIC z iPhonu rovnou v telefonu do PDF?",
+          "answer": "Ano. Otevřete HEIC to PDF nebo Image to PDF pro dekódování .heic a .heif přímo v prohlížeči."
+        },
+        {
+          "question": "Jak zmenším mobilní PDF pod 200 KB?",
+          "answer": "Otevřete Compress PDF, zapněte Cílovou velikost souboru a vyberte předvolbu 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Připravit PDF vhodné pro portály přímo v mobilu trvá méně než minutu díky dobrému světlu, prohlížeči a chytré kompresi. Vyzkoušejte PDF-Converter7 zdarma ještě dnes."
+      ]
+    },
+    "ur": {
+      "sourceId": "legacy-mobile-pdf",
+      "sourceSlug": "how-to-make-pdf-from-mobile",
+      "locale": "ur",
+      "slug": "mobile-se-pdf-kaise-banayen-android-iphone-guide",
+      "title": "موبائل سے PDF بنانے کا مکمل طریقہ (Android اور iPhone)",
+      "shortTitle": "موبائل سے PDF بنائیں",
+      "category": "موبائل گائیڈز",
+      "tags": [
+        "موبائل PDF",
+        "Android",
+        "iPhone",
+        "HEIC سے PDF",
+        "JPG سے PDF"
+      ],
+      "seoTitle": "موبائل سے PDF کیسے بنائیں — Android اور iPhone گائیڈ",
+      "seoDescription": "کسی اضافی ایپ کے بغیر براہ راست Android یا iPhone موبائل براؤزر میں تصاویر، HEIC فوٹو اور Word فائل سے صاف PDF بنائیں اور 200 KB تک کمپریس کریں۔",
+      "keywords": [
+        "mobile se PDF kaise banayen",
+        "Android phone PDF tarika",
+        "iPhone HEIC PDF Urdu",
+        "compress PDF 200kb"
+      ],
+      "featuredImageAlt": "Android اور iPhone براؤزر میں مرحلہ وار PDF بنانے کی مکمل گائیڈ",
+      "visualGuideAlt": "اسمارٹ فون PDF گائیڈ جس میں براؤزر کنورژن اور iOS و Android پرنٹ شارٹ کٹ کا موازنہ ہے",
+      "visualGuideCaption": "Android Chrome یا iOS Safari میں تصاویر، HEIC یا Print-to-PDF سے بغیر واٹر مارک صاف PDF بنائیں۔",
+      "excerpt": "کمپیوٹر پاس نہیں؟ Android Chrome یا iOS Safari میں براہ راست PDF بنائیں، جوڑیں، HEIC بدلیں اور 200 KB تک کمپریس کریں۔",
+      "readTime": "4 منٹ",
+      "intro": [
+        "طلبہ اور ملازمت کے امیدوار اب فوری دستاویزات موبائل سے ہی تیار karte ہیں، جیسے نوٹس، معاہدے، شناختی کارڈ یا تازہ CV۔",
+        "مجهول اسکینر ایپس اکثر واٹر مارک لگاتی ہیں یا تصاویر سرور پر اپلوڈ کر دیتی ہیں۔ جدید موبائل براؤزر بغیر کسی ایپ کے لوکل PDF بنا سکتے ہیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "موبائل کی تصاویر پورٹلز پر کیوں رد ہوتی ہیں",
+          "paragraphs": [
+            "یونیورسٹی اور سرکاری فارمز دو وجوہات سے خام تصاویر رد کرتے ہیں: آئی فون کی .heic فائل پرانے سرور نہیں سمجھتے اور فارم کئی تصاویر کے بجائے ایک ترتیب شدہ PDF مانگتے ہیں۔",
+            "انہیں A4 یا Letter PDF میں بدلنے سے دونوں مسائل ختم ہو جاتے ہیں۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ویب پیج کو PDF محفوظ کرنے کا شارٹ کٹ",
+              "paragraphs": [
+                "iPhone Safari میں Share > Options > PDF > Save to Files دبائیں۔ Android Chrome میں تین نقطوں کے مینو > Share > Print > Save as PDF منتخب کریں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار طریقہ: موبائل تصاویر سے PDF kaise banayen",
+          "paragraphs": [
+            "کیمرہ یا واٹس ایپ تصاویر بغیر اپلوڈ کیے فون میموری میں بدلنے کا آسان tarika:"
+          ],
+          "bullets": [
+            "مرحلہ 1: دن کی روشنی میں بغیر سائے سیدھی تصویر لیں اور گیلری میں فالتو کنارے کاٹ دیں۔",
+            "مرحلہ 2: موبائل براؤزر میں PDF-Converter7 کھولیں اور JPG to PDF، HEIC to PDF یا Image to PDF چنیں۔",
+            "مرحلہ 3: درست ترتیب سے تصاویر منتخب کریں؛ CNIC کے دونوں رخ کے لیے 2-Up لے آؤٹ چنیں۔",
+            "مرحلہ 4: A4 یا US Letter اور چھوٹے حاشیے منتخب کر کے RAM میں PDF بنائیں۔",
+            "مرحلہ 5: بغیر واٹر مارک صاف فائل اپنے ڈاؤن لوڈ فولڈر mein محفوظ کر لیں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "بڑی PDF کو 200 KB یا 2 MB سے کم کرنا",
+          "paragraphs": [
+            "آج کل کیمروں سے بنی PDF اکثر 10 سے 18 MB کی ہوتی ہیں۔ Compress PDF میں Target File Size کھول کر 200 KB، 500 KB یا 2 MB منتخب کریں۔",
+            "اسی طرح Word to PDF سے CV، Merge PDF سے اسناد اور Crop PDF یا Rotate PDF سے صفحات محفوظ طریقے سے درست کیے جا سکتے ہیں۔"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا موبائل پر PDF بنانے کے لیے ایپ ضروری ہے؟",
+          "answer": "نہیں، Chrome، Safari، Edge اور Firefox براہ راست PDF-Converter7 چلا دیتے ہیں۔"
+        },
+        {
+          "question": "کیا آئی فون کی HEIC تصاویر موبائل پر PDF بن سکتی ہیں؟",
+          "answer": "جی ہاں، HEIC to PDF یا Image to PDF سے .heic فائلیں براؤزر میں ڈیکوڈ ہو جاتی ہیں۔"
+        },
+        {
+          "question": "موبائل PDF کا سائز 200 KB سے کم کیسے کریں؟",
+          "answer": "Compress PDF کھولیں اور Target File Size میں 200 KB بٹن منتخب کریں۔"
+        }
+      ],
+      "conclusion": [
+        "صاف روشنی، لوکل براؤزر اور اسمارٹ کمپریشن سے ایک منٹ میں پورٹل کے قابل PDF تیار ہو جاتی ہے۔ ابھی PDF-Converter7 مفت آزمائیں۔"
+      ]
+    }
+  }
+}

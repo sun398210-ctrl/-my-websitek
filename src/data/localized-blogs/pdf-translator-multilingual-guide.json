@@ -1,0 +1,2280 @@
+{
+  "sourceId": "art-20",
+  "sourceSlug": "pdf-translator-multilingual-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "es",
+      "slug": "traductor-pdf-online-traducir-documentos-multilingues",
+      "title": "Traductor de PDF: traduce documentos PDF a varios idiomas",
+      "shortTitle": "Guía del traductor PDF",
+      "category": "Guías de IA e idiomas",
+      "tags": [
+        "Traductor PDF",
+        "PDF multilingüe",
+        "Traducción IA",
+        "OCR"
+      ],
+      "seoTitle": "Traductor de PDF: Traduce documentos online",
+      "seoDescription": "Traduce documentos PDF de varias páginas manteniendo párrafos completos y exporta archivos Word (.docx) o texto UTF-8 listos para editar en tu idioma.",
+      "keywords": [
+        "traductor PDF",
+        "traducir PDF online",
+        "traductor IA PDF",
+        "traducir PDF escaneado"
+      ],
+      "featuredImageAlt": "Traducción de documentos PDF de varias páginas a distintos idiomas",
+      "visualGuideAlt": "Flujo del traductor PDF con unión de frases, IA local de Chrome y soporte LTR/RTL",
+      "visualGuideCaption": "La reconstrucción de frases evita cortes rotos; la IA integrada de Chrome traduce en local salvo que elijas nube.",
+      "excerpt": "Deja de copiar líneas rotas en traductores: reconstruye párrafos, usa OCR en escaneos y exporta Word (.docx) o texto limpio.",
+      "readTime": "4 min",
+      "intro": [
+        "Trabajar con documentos en varios idiomas es habitual para estudiantes internacionales, investigadores, importadores y equipos remotos. Sin embargo, copiar texto desde un lector PDF suele cortar frases en cada margen y arruinar la gramática al pegarlas en un traductor.",
+        "Además, los certificados, facturas o capítulos escaneados guardan píxeles en vez de texto seleccionable, por lo que necesitan reconocimiento óptico previo antes de traducir."
+      ],
+      "sections": [
+        {
+          "heading": "Por qué los saltos de línea del PDF estropean la traducción",
+          "paragraphs": [
+            "Los modelos neuronales dependen de oraciones completas para acertar tiempos verbales, cláusulas y puntuación. Si el portapapeles añade saltos duros cada siete palabras, la traducción suena cortada y pierde precisión.",
+            "PDF-Converter7 recompone primero los fragmentos en párrafos lógicos según coordenadas locales antes de traducir, conservando el sentido original y el orden de lectura en cada página."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Traducción en el dispositivo frente a endpoints de IA",
+              "paragraphs": [
+                "Si tu navegador admite la API integrada Translator de Chrome, el proceso ocurre localmente sin enviar texto fuera; de lo contrario puedes usar un endpoint seguro configurado o tu propia clave de sesión Gemini u OpenAI con aviso transparente."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: traducir un PDF digital o escaneado",
+          "paragraphs": [
+            "Convierte documentos extranjeros en borradores editables listos para revisar:"
+          ],
+          "bullets": [
+            "Paso 1 (solo escaneos): Pasa primero el archivo por OCR PDF eligiendo el idioma original para obtener texto seleccionable.",
+            "Paso 2: Abre PDF Translator en PDF-Converter7 y carga tu documento .pdf digital o procesado con OCR.",
+            "Paso 3: Selecciona el idioma de destino, como español, inglés, francés, alemán, árabe, urdu, hindi, chino o japonés.",
+            "Paso 4: Ejecuta la traducción usando la IA integrada de Chrome, el servicio configurado o tu clave de sesión.",
+            "Paso 5: Revisa la vista previa y descarga el resultado en Word (.docx) editable o texto plano UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Consejos prácticos para RTL, tablas y privacidad",
+          "paragraphs": [
+            "En idiomas de derecha a izquierda como árabe o urdu, abre el .docx exportado en Word o Google Docs y activa la dirección de párrafo RTL para una lectura natural.",
+            "Para anexos numéricos y balances financieros, extrae las hojas aparte con PDF to Excel o Extract Tables From PDF para que los números nunca se mezclen con los párrafos. Y si el texto es confidencial, oculta datos sensibles con Redact Sensitive Information antes de usar cualquier servicio en la nube."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Puede PDF Translator traducir PDFs escaneados?",
+          "answer": "Sí: aplica primero OCR PDF eligiendo el idioma de origen y luego carga el PDF buscable en PDF Translator."
+        },
+        {
+          "question": "¿Qué formatos se descargan al terminar?",
+          "answer": "Obtienes tanto un archivo Microsoft Word (.docx) editable como un texto plano UTF-8 (.txt)."
+        },
+        {
+          "question": "¿Qué pasa si no hay IA local ni clave de servidor activa?",
+          "answer": "La herramienta te avisa con transparencia y permite usar tu propia clave Gemini u OpenAI sin devolver texto falso."
+        }
+      ],
+      "conclusion": [
+        "Reconstruir párrafos, usar OCR en escaneos y exportar .docx limpio hace que traducir PDFs largos sea rápido y fiable. Prueba PDF Translator en PDF-Converter7 hoy mismo."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "fr",
+      "slug": "traducteur-pdf-en-ligne-traduire-documents-multilingues",
+      "title": "Traducteur PDF : traduire des documents PDF en plusieurs langues",
+      "shortTitle": "Guide du traducteur PDF",
+      "category": "Guides IA et langues",
+      "tags": [
+        "Traducteur PDF",
+        "PDF multilingue",
+        "Traduction IA",
+        "OCR"
+      ],
+      "seoTitle": "Traducteur PDF : Traduire vos documents en ligne",
+      "seoDescription": "Traduisez des PDF multipages en gardant des paragraphes cohérents et exportez en Word (.docx) ou texte UTF-8 modifiable, avec conseils OCR et RTL.",
+      "keywords": [
+        "traducteur PDF",
+        "traduire PDF en ligne",
+        "traduction PDF IA",
+        "traduire PDF scanné"
+      ],
+      "featuredImageAlt": "Traduction de documents PDF multipages dans plusieurs langues",
+      "visualGuideAlt": "Flux du traducteur PDF avec reconstitution des phrases, IA locale Chrome et support LTR/RTL",
+      "visualGuideCaption": "La reconstruction des phrases évite les coupures ; l'IA locale de Chrome traduit sans nuage sauf choix contraire.",
+      "excerpt": "Fini les lignes coupées collées dans un traducteur : reconstituez les paragraphes, passez l'OCR et exportez en Word (.docx) ou texte.",
+      "readTime": "4 min",
+      "intro": [
+        "Travailler entre plusieurs langues est quotidien pour les étudiants, chercheurs, importateurs et équipes internationales. Pourtant, copier un texte PDF casse souvent chaque phrase au bout de la ligne et trouble les traducteurs automatiques.",
+        "De plus, les actes de naissance, factures douanières ou cours scannés ne contiennent que des pixels : une reconnaissance optique préalable est indispensable avant toute traduction."
+      ],
+      "sections": [
+        {
+          "heading": "Pourquoi les retours à la ligne PDF faussent la traduction",
+          "paragraphs": [
+            "Les moteurs neuronaux s'appuient sur la phrase entière pour accorder verbes, propositions et ponctuation. Les sauts de ligne forcés insérés par un simple copier-coller génèrent souvent des tournures hachées.",
+            "PDF-Converter7 commence donc par réassembler les lignes selon leurs coordonnées locales afin de reconstituer de vrais paragraphes fluides avant d'exécuter la traduction sur chaque page."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "IA intégrée à l'appareil contre API cloud",
+              "paragraphs": [
+                "Lorsque votre navigateur propose l'API locale Translator de Chrome, le texte reste sur votre poste ; sinon le service configure une passerelle IA sécurisée ou votre propre clé Gemini/OpenAI en toute transparence."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étape par étape : traduire un PDF numérique ou scanné",
+          "paragraphs": [
+            "Transformez un document étranger en brouillon Word prêt à relire :"
+          ],
+          "bullets": [
+            "Étape 1 (scans uniquement) : Lancez d'abord OCR PDF en choisissant la langue source pour créer du texte sélectionnable.",
+            "Étape 2 : Ouvrez PDF Translator sur PDF-Converter7 et déposez votre fichier .pdf.",
+            "Étape 3 : Choisissez la langue cible : français, anglais, espagnol, allemand, arabe, ourdou, hindi, chinois ou japonais.",
+            "Étape 4 : Traduisez via l'API locale de Chrome, le point d'accès configuré ou votre clé de session.",
+            "Étape 5 : Prévisualisez puis téléchargez le résultat en Word (.docx) ou texte UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Conseils pratiques : RTL, tableaux et confidentialité",
+          "paragraphs": [
+            "Pour l'arabe ou l'ourdou (écriture de droite à gauche), activez l'orientation de paragraphe RTL dans Word ou Google Docs après l'export .docx pour une mise en page naturelle.",
+            "Traitez les annexes chiffrées séparément avec PDF to Excel ou Extract Tables From PDF afin de ne jamais mélanger colonnes et texte. Pensez aussi à masquer les données sensibles via Redact Sensitive Information avant toute traduction cloud."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF Translator prend-il en charge les PDF scannés ?",
+          "answer": "Oui : exécutez d'abord OCR PDF avec la langue source puis importez le PDF interrogeable dans PDF Translator."
+        },
+        {
+          "question": "Quels formats puis-je télécharger après traduction ?",
+          "answer": "Vous obtenez un document Microsoft Word (.docx) modifiable ainsi qu'un export texte brut UTF-8 (.txt)."
+        },
+        {
+          "question": "Que se passe-t-il sans IA locale ni clé serveur ?",
+          "answer": "L'outil vous avertit honnêtement et propose d'utiliser votre clé Gemini ou OpenAI sans simuler de faux résultat."
+        }
+      ],
+      "conclusion": [
+        "Entre reconstruction de paragraphes, OCR et export .docx propre, traduire des PDF étrangers devient fiable et clair. Essayez PDF Translator sur PDF-Converter7 dès aujourd'hui."
+      ]
+    },
+    "de": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "de",
+      "slug": "pdf-uebersetzer-online-mehrsprachige-dokumente",
+      "title": "PDF-Übersetzer: PDF-Dokumente sauber in andere Sprachen übersetzen",
+      "shortTitle": "PDF-Übersetzer-Guide",
+      "category": "KI- & Sprachanleitungen",
+      "tags": [
+        "PDF-Übersetzer",
+        "Mehrsprachiges PDF",
+        "KI-Übersetzung",
+        "OCR"
+      ],
+      "seoTitle": "PDF-Übersetzer: PDF-Dokumente online übersetzen",
+      "seoDescription": "Übersetze mehrseitige PDF-Dateien mit intakten Absätzen und exportiere bearbeitbare Word- (.docx) oder UTF-8-Textdateien inklusive OCR- und RTL-Tipps.",
+      "keywords": [
+        "PDF Übersetzer",
+        "PDF online übersetzen",
+        "KI PDF Übersetzer",
+        "gescanntes PDF übersetzen"
+      ],
+      "featuredImageAlt": "Übersetzung mehrseitiger PDF-Dokumente in verschiedene Sprachen",
+      "visualGuideAlt": "PDF-Übersetzer-Pipeline mit Satzzusammenführung, lokalem Chrome-KI-Modul und LTR/RTL-Unterstützung",
+      "visualGuideCaption": "Absatzrekonstruktion verhindert abgehackte Zeilenumbrüche; Chromes lokale KI übersetzt datensparsam ohne Cloud-Zwang.",
+      "excerpt": "Schluss mit zerstückelten Copy-Paste-Zeilen: Absätze automatisch zusammenführen, Scans per OCR erfassen und sauber als Word (.docx) exportieren.",
+      "readTime": "4 Min.",
+      "intro": [
+        "Internationale Studien, Importe, juristische Prüfungen und globale Teams erfordern tägliches Arbeiten über Sprachgrenzen hinweg. Beim direkten Kopieren aus PDF-Readern brechen Sätze jedoch am Zeilenende ab, sodass Übersetzer den Kontext verlieren.",
+        "Eingescannte Urkunden, Rechnungen oder Lehrbuchkapitel bestehen zudem nur aus Pixeln — ohne vorherige Texterkennung (OCR) lassen sie sich überhaupt nicht übersetzen."
+      ],
+      "sections": [
+        {
+          "heading": "Warum harte PDF-Zeilenumbrüche Übersetzungen ruinieren",
+          "paragraphs": [
+            "Neuronale Übersetzungsmodelle brauchen vollständige Satzstrukturen für Zeitformen, Nebensätze und Zeichensetzung. Fügt die Zwischenablage nach sieben Wörtern einen Umbruch ein, entstehen holprige und ungenaue Sätze.",
+            "PDF-Converter7 setzt daher zunächst alle Textfragmente anhand ihrer Koordinaten lokal zu logischen, zusammenhängenden Absätzen zusammen, bevor die eigentliche Übersetzung jeder Seite beginnt."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Lokale Browser-KI im Vergleich zu Cloud-Endpunkten",
+              "paragraphs": [
+                "Unterstützt dein Browser Chromes eingebaute Translator-API, erfolgt die Übersetzung direkt auf dem Gerät; andernfalls stehen transparent ein sicherer KI-Endpunkt oder dein eigener Gemini- bzw. OpenAI-Sitzungsschlüssel bereit."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: digitale oder gescannte PDFs übersetzen",
+          "paragraphs": [
+            "Erstelle in wenigen Schritten einen editierbaren Word-Entwurf in der Zielsprache:"
+          ],
+          "bullets": [
+            "Schritt 1 (nur bei Scans): Erstelle zuerst mit OCR PDF in der Originalsprache eine durchsuchbare Textschicht.",
+            "Schritt 2: Öffne PDF Translator auf PDF-Converter7 und lade dein .pdf-Dokument hoch.",
+            "Schritt 3: Wähle die Zielsprache wie Deutsch, Englisch, Spanisch, Französisch, Arabisch, Urdu, Hindi, Chinesisch oder Japanisch.",
+            "Schritt 4: Starte die Übersetzung per Chrome-API, konfiguriertem Dienst oder eigenem Sitzungsschlüssel.",
+            "Schritt 5: Prüfe die Vorschau und lade das Ergebnis als editierbares Word (.docx) oder UTF-8-Text (.txt) herunter."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praxistipps zu RTL-Schriften, Tabellen und Datenschutz",
+          "paragraphs": [
+            "Bei Rechts-nach-links-Sprachen wie Arabisch oder Urdu schaltest du die Absatzrichtung nach dem Export in Word oder Google Docs einfach auf RTL um, damit Satzzeichen und Ausrichtung natürlich wirken.",
+            "Finanztabellen solltest du getrennt über PDF to Excel oder Extract Tables From PDF auslesen, damit Zahlen nie im Fließtext verrutschen. Vertrauliche Angaben schwärzt du vor einer Cloud-Übersetzung am besten mit Redact Sensitive Information.",
+            "Bei juristischen Verträgen, Zeugnissen oder medizinischen Unterlagen solltest du maschinelle Übersetzungen vor der offiziellen Einreichung stets gegenlesen lassen."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kann PDF Translator auch gescannte fremdsprachige PDFs übersetzen?",
+          "answer": "Ja — führe zuerst OCR PDF mit der passenden Ausgangssprache aus und lade das Ergebnis anschließend in PDF Translator."
+        },
+        {
+          "question": "Welche Dateiformate erhalte ich nach der Übersetzung?",
+          "answer": "Du bekommst sowohl ein bearbeitbares Microsoft-Word-Dokument (.docx) als auch eine reine UTF-8-Textdatei (.txt)."
+        },
+        {
+          "question": "Was passiert ohne lokale API oder aktiven Serverschlüssel?",
+          "answer": "Das Tool informiert offen darüber und erlaubt die Eingabe eines eigenen Gemini- oder OpenAI-Schlüssels statt Scheinergebnisse anzuzeigen."
+        }
+      ],
+      "conclusion": [
+        "Saubere Absatzrekonstruktion, ehrliche OCR-Vorverarbeitung und bearbeitbare .docx-Exporte machen PDF-Übersetzungen deutlich zuverlässiger. Teste PDF Translator auf PDF-Converter7 direkt im Browser."
+      ]
+    },
+    "it": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "it",
+      "slug": "traduttore-pdf-online-tradurre-documenti-multilingue",
+      "title": "Traduttore PDF: traduci documenti PDF in più lingue online",
+      "shortTitle": "Guida traduttore PDF",
+      "category": "Guide IA e lingue",
+      "tags": [
+        "Traduttore PDF",
+        "PDF multilingue",
+        "Traduzione IA",
+        "OCR"
+      ],
+      "seoTitle": "Traduttore PDF: Traduci documenti PDF online",
+      "seoDescription": "Traduci PDF multipagina mantenendo i paragrafi uniti ed esporta file Word (.docx) o testo UTF-8 modificabili, con consigli OCR per scansioni e RTL.",
+      "keywords": [
+        "traduttore PDF",
+        "traduci PDF online",
+        "traduttore IA PDF",
+        "traduci PDF scansionato"
+      ],
+      "featuredImageAlt": "Traduzione di documenti PDF multipagina in diverse lingue",
+      "visualGuideAlt": "Pipeline del traduttore PDF con unione frasi, IA locale Chrome e supporto LTR/RTL",
+      "visualGuideCaption": "La ricostruzione dei paragrafi evita interruzioni rotte; l'IA locale di Chrome mantiene i dati privati salvo scelta cloud.",
+      "excerpt": "Basta copiare righe spezzate nei traduttori: ricomponi i paragrafi, usa l'OCR sulle scansioni ed esporta Word (.docx) o testo pulito.",
+      "readTime": "4 min",
+      "intro": [
+        "Lavorare tra più lingue è quotidiano per studenti, ricercatori, importatori e team internazionali. Copiare testo direttamente da un lettore PDF spezza però le frasi a ogni margine, confondendo la grammatica dei traduttori.",
+        "Inoltre, certificati, fatture doganali e capitoli scansionati contengono solo pixel invece di parole selezionabili e richiedono quindi un passaggio OCR prima della traduzione."
+      ],
+      "sections": [
+        {
+          "heading": "Perché i ritorni a capo del PDF rovinano la traduzione",
+          "paragraphs": [
+            "I modelli neurali analizzano frasi complete per concordare verbi, subordinate e punteggiatura. Se il copia-incolla inserisce interruzioni rigide ogni sette parole, il testo tradotto risulta spezzettato.",
+            "PDF-Converter7 ricompone prima i frammenti in paragrafi logici tramite coordinate locali, preservando il senso e l'ordine di lettura pagina per pagina prima di tradurre."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Traduzione sul dispositivo rispetto agli endpoint IA",
+              "paragraphs": [
+                "Se il browser supporta l'API locale Translator di Chrome, l'operazione resta sul dispositivo; altrimenti puoi utilizzare un endpoint sicuro configurato o la tua chiave Gemini/OpenAI di sessione in modo trasparente."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo dopo passo: tradurre PDF digitali o scansionati",
+          "paragraphs": [
+            "Ottieni bozze Word modificabili pronte per la revisione:"
+          ],
+          "bullets": [
+            "Passo 1 (solo scansioni): Esegui prima OCR PDF selezionando la lingua originale per ottenere testo selezionabile.",
+            "Passo 2: Apri PDF Translator su PDF-Converter7 e carica il tuo documento .pdf.",
+            "Passo 3: Scegli la lingua di destinazione, ad esempio italiano, inglese, spagnolo, francese, tedesco, arabo, urdu, hindi, cinese o giapponese.",
+            "Passo 4: Avvia la traduzione con l'API integrata di Chrome, il servizio configurato o la tua chiave.",
+            "Passo 5: Controlla l'anteprima e scarica sia Word (.docx) modificabile sia testo semplice UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Suggerimenti pratici per RTL, tabelle e privacy",
+          "paragraphs": [
+            "Per lingue da destra a sinistra come arabo e urdu, imposta la direzione del paragrafo su RTL in Word o Google Docs dopo l'esportazione .docx per una lettura naturale.",
+            "Per tabelle numeriche e bilanci conviene usare a parte PDF to Excel o Extract Tables From PDF, così le cifre non si mescolano alla prosa. Per documenti riservati oscura i dati sensibili con Redact Sensitive Information prima di inviare testo al cloud."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF Translator gestisce anche PDF scansionati?",
+          "answer": "Sì: esegui prima OCR PDF scegliendo la lingua di partenza e poi apri il PDF ricercabile in PDF Translator."
+        },
+        {
+          "question": "Quali formati ottengo dopo la traduzione?",
+          "answer": "Ricevi sia un documento Microsoft Word (.docx) modificabile sia un file di testo UTF-8 (.txt)."
+        },
+        {
+          "question": "Cosa succede senza IA locale né chiave server?",
+          "answer": "Lo strumento ti avvisa chiaramente e consente di inserire la tua chiave Gemini o OpenAI senza simulare falsi testi."
+        }
+      ],
+      "conclusion": [
+        "Ricostruzione dei paragrafi, OCR trasparente ed esportazione .docx rendono semplice e affidabile tradurre PDF multipagina. Prova PDF Translator su PDF-Converter7 oggi."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "pt",
+      "slug": "tradutor-pdf-online-traduzir-documentos-multilingues",
+      "title": "Tradutor de PDF: traduza documentos PDF para vários idiomas",
+      "shortTitle": "Guia do tradutor PDF",
+      "category": "Guias de IA e idiomas",
+      "tags": [
+        "Tradutor PDF",
+        "PDF multilíngue",
+        "Tradução IA",
+        "OCR"
+      ],
+      "seoTitle": "Tradutor de PDF: Traduza documentos online",
+      "seoDescription": "Traduza PDFs de várias páginas preservando parágrafos inteiros e exporte arquivos Word (.docx) ou texto UTF-8 editáveis, com dicas de OCR e RTL.",
+      "keywords": [
+        "tradutor PDF",
+        "traduzir PDF online",
+        "tradutor IA PDF",
+        "traduzir PDF escaneado"
+      ],
+      "featuredImageAlt": "Tradução de documentos PDF de várias páginas para diversos idiomas",
+      "visualGuideAlt": "Fluxo do tradutor PDF com junção de frases, IA local do Chrome e suporte LTR/RTL",
+      "visualGuideCaption": "A reconstrução de frases corrige quebras de linha; a IA do Chrome traduz localmente salvo opção na nuvem.",
+      "excerpt": "Chega de colar linhas cortadas no tradutor: junte parágrafos, aplique OCR em digitalizações e baixe Word (.docx) ou texto limpo.",
+      "readTime": "4 min",
+      "intro": [
+        "Lidar com idiomas estrangeiros já faz parte da rotina de estudantes, pesquisadores, importadores e equipes remotas. Porém, copiar texto direto do leitor PDF quebra frases no meio da linha e confunde tradutores automáticos.",
+        "Além disso, certidões, faturas e capítulos escaneados guardam apenas pixels e precisam passar por OCR antes que qualquer tradução seja possível."
+      ],
+      "sections": [
+        {
+          "heading": "Por que quebras de linha do PDF prejudicam a tradução",
+          "paragraphs": [
+            "Modelos neurais dependem da frase completa para acertar concordância verbal, vírgulas e contexto. Quebras rígidas a cada sete palavras tornam o resultado truncado e pouco natural.",
+            "O PDF-Converter7 corrige isso reunindo primeiro os fragmentos pelas coordenadas locais em parágrafos contínuos antes de enviar o conteúdo de cada página para tradução."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "IA no dispositivo versus endpoints em nuvem",
+              "paragraphs": [
+                "Quando o navegador oferece a API local Translator do Chrome, tudo roda no seu aparelho; caso contrário você pode usar o endpoint seguro configurado ou sua própria chave Gemini/OpenAI com total transparência."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: traduzir PDFs digitais ou escaneados",
+          "paragraphs": [
+            "Gere rascunhos em Word editável prontos para revisão final:"
+          ],
+          "bullets": [
+            "Passo 1 (apenas escaneados): Passe primeiro pelo OCR PDF escolhendo o idioma original para criar texto selecionável.",
+            "Passo 2: Abra PDF Translator no PDF-Converter7 e envie seu arquivo .pdf.",
+            "Passo 3: Escolha o idioma de destino, como português, inglês, espanhol, francês, alemão, árabe, urdu, hindi, chinês ou japonês.",
+            "Passo 4: Execute com a API integrada do Chrome, o serviço configurado ou sua chave de sessão.",
+            "Passo 5: Revise a prévia e baixe tanto Word (.docx) editável quanto texto UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Dicas para idiomas RTL, tabelas e privacidade",
+          "paragraphs": [
+            "Para idiomas da direita para a esquerda como árabe e urdu, abra o .docx exportado no Word ou Google Docs e ative a direção RTL do parágrafo.",
+            "Em relatórios financeiros, extraia planilhas separadamente via PDF to Excel ou Extract Tables From PDF para proteger os números. Antes de traduzir documentos sigilosos na nuvem, remova dados sensíveis com Redact Sensitive Information."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "O PDF Translator traduz arquivos escaneados?",
+          "answer": "Sim: rode primeiro o OCR PDF no idioma de origem e depois carregue o PDF pesquisável no PDF Translator."
+        },
+        {
+          "question": "Quais formatos posso baixar ao concluir?",
+          "answer": "Você recebe um arquivo Microsoft Word (.docx) editável e um texto simples UTF-8 (.txt)."
+        },
+        {
+          "question": "E se não houver IA local nem chave do servidor?",
+          "answer": "A ferramenta informa com honestidade e deixa você inserir sua própria chave Gemini ou OpenAI sem gerar texto falso."
+        }
+      ],
+      "conclusion": [
+        "Com reconstrução de parágrafos, OCR honesto e exportação .docx, traduzir PDFs estrangeiros fica claro e prático. Teste PDF Translator no PDF-Converter7 agora."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "nl",
+      "slug": "pdf-vertaler-online-meertalige-documenten-vertalen",
+      "title": "PDF-vertaler: vertaal PDF-documenten naar andere talen",
+      "shortTitle": "Gids PDF-vertaler",
+      "category": "AI- & taalgidsen",
+      "tags": [
+        "PDF-vertaler",
+        "Meertalige PDF",
+        "AI-vertaling",
+        "OCR"
+      ],
+      "seoTitle": "PDF-vertaler: Vertaal PDF-documenten online",
+      "seoDescription": "Vertaal meerpagina-PDF's met intacte alinea's en exporteer bewerkbare Word- (.docx) of UTF-8-tekstbestanden inclusief OCR- en RTL-tips voor scans.",
+      "keywords": [
+        "PDF vertaler",
+        "PDF online vertalen",
+        "AI PDF vertaler",
+        "gescande PDF vertalen"
+      ],
+      "featuredImageAlt": "Vertaling van PDF-documenten met meerdere pagina's naar verschillende talen",
+      "visualGuideAlt": "PDF-vertalerpijplijn met zinsreconstructie, lokale Chrome-AI en LTR/RTL-ondersteuning",
+      "visualGuideCaption": "Zinsreconstructie voorkomt afgebroken regels; Chrome's lokale AI vertaalt privé tenzij je zelf kiest voor de cloud.",
+      "excerpt": "Stop met het plakken van gebroken zinnen: herstel alinea's, gebruik OCR voor scans en exporteer schoon naar Word (.docx) of tekst.",
+      "readTime": "4 min",
+      "intro": [
+        "Werken in meerdere talen is dagelijkse kost voor studenten, onderzoekers, importeurs en internationale teams. Toch breekt rechtstreeks kopiëren uit een PDF-lezer zinnen middenin af, waardoor vertaalprogramma's de grammatica verliezen.",
+        "Bovendien bevatten gescande akten, douanefacturen en studieboeken alleen pixels in plaats van selecteerbare letters, waardoor OCR vóór het vertalen onmisbaar is."
+      ],
+      "sections": [
+        {
+          "heading": "Waarom harde PDF-regeleinden vertalingen verstoren",
+          "paragraphs": [
+            "Neurale vertaalmodellen leunen sterk op volledige zinnen om werkwoordstijden, bijzinnen en interpunctie juist te kiezen. Harde regeleinden om de zeven woorden zorgen voor houterige resultaten.",
+            "PDF-Converter7 plakt daarom eerst lokaal alle fragmenten op basis van coördinaten terug tot logische, doorlopende alinea's voordat elke pagina wordt vertaald."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Lokale browser-AI versus beveiligde cloud-API",
+              "paragraphs": [
+                "Ondersteunt je browser Chrome's ingebouwde Translator-API, dan draait alles op je eigen apparaat; anders kies je transparant voor een geconfigureerd AI-eindpunt of je eigen Gemini/OpenAI-sessiesleutel."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap: digitale of gescande PDF's vertalen",
+          "paragraphs": [
+            "Maak binnen korte tijd een bewerkbaar Word-concept in de doeltaal:"
+          ],
+          "bullets": [
+            "Stap 1 (alleen scans): Verwerk de scan eerst met OCR PDF in de brontaal voor selecteerbare tekst.",
+            "Stap 2: Open PDF Translator op PDF-Converter7 en upload je .pdf-bestand.",
+            "Stap 3: Kies de doeltaal, zoals Nederlands, Engels, Spaans, Frans, Duits, Arabisch, Urdu, Hindi, Chinees of Japans.",
+            "Stap 4: Vertaal via de ingebouwde Chrome-API, het geconfigureerde eindpunt of je eigen sleutel.",
+            "Stap 5: Controleer het voorbeeld en download zowel Word (.docx) als platte UTF-8-tekst (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktische tips voor RTL, tabellen en privacy",
+          "paragraphs": [
+            "Schakel bij rechts-naar-linkstalen zoals Arabisch of Urdu na export in Word of Google Docs de alineag richting op RTL zodat interpunctie en uitlijning natuurlijk lezen.",
+            "Haal financiële tabellen afzonderlijk op met PDF to Excel of Extract Tables From PDF zodat cijfers nooit door lopende tekst schuiven. Bedek gevoelige persoonsgegevens vooraf via Redact Sensitive Information voordat je een clouddienst gebruikt.",
+            "Bij juridische contracten, medische verslagen of officiële akten blijft menselijke controle altijd verstandig voordat je een vertaald Word-bestand indient."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan PDF Translator omgaan met gescande PDF's?",
+          "answer": "Ja: voer eerst OCR PDF uit met de originele taal en open daarna het doorzoekbare bestand in PDF Translator."
+        },
+        {
+          "question": "Welke bestandsformaten kan ik downloaden?",
+          "answer": "Je ontvangt zowel een bewerkbaar Microsoft Word-bestand (.docx) als een UTF-8-tekstbestand (.txt)."
+        },
+        {
+          "question": "Wat gebeurt er zonder lokale API of serversleutel?",
+          "answer": "De tool meldt dit eerlijk en laat je een eigen Gemini- of OpenAI-sleutel invoeren zonder nepuitvoer te tonen."
+        }
+      ],
+      "conclusion": [
+        "Met alineaherstel, eerlijke OCR en nette .docx-export wordt het vertalen van PDF's eenvoudig en betrouwbaar. Probeer PDF Translator op PDF-Converter7 vandaag."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "ru",
+      "slug": "perevodchik-pdf-onlajn-perevod-dokumentov",
+      "title": "Переводчик PDF: перевод многостраничных документов на другие языки",
+      "shortTitle": "Гид по переводу PDF",
+      "category": "Руководства по ИИ и языкам",
+      "tags": [
+        "Переводчик PDF",
+        "Многоязычный PDF",
+        "ИИ-перевод",
+        "OCR"
+      ],
+      "seoTitle": "Переводчик PDF: Переведите документы онлайн",
+      "seoDescription": "Переводите многостраничные PDF с сохранением связных абзацев и скачивайте редактируемый Word (.docx) или UTF-8 текст, включая советы по OCR и RTL.",
+      "keywords": [
+        "переводчик PDF",
+        "перевести PDF онлайн",
+        "ИИ переводчик PDF",
+        "перевод скана PDF"
+      ],
+      "featuredImageAlt": "Перевод многостраничных PDF-документов на разные языки",
+      "visualGuideAlt": "Конвейер переводчика PDF: склейка фраз, локальный ИИ Chrome и поддержка LTR/RTL",
+      "visualGuideCaption": "Сборка абзацев убирает обрывы строк, а встроенный ИИ Chrome работает локально без отправки в облако.",
+      "excerpt": "Забудьте о разорванных строках при копировании: собирайте абзацы, запускайте OCR для сканов и экспортируйте редактируемый Word (.docx).",
+      "readTime": "4 мин",
+      "intro": [
+        "Работа на разных языках стала привычной для студентов, исследователей, импортёров и удалённых команд. Однако прямое копирование из PDF-просмотрщика разрывает предложения на краю строки и сбивает грамматику машинного перевода.",
+        "Кроме того, отсканированные справки, таможенные счета и главы учебников содержат только пиксели вместо текста и требуют предварительного распознавания OCR."
+      ],
+      "sections": [
+        {
+          "heading": "Почему переносы строк PDF портят машинный перевод",
+          "paragraphs": [
+            "Нейросетевым переводчикам важны цельные предложения, чтобы правильно согласовывать времена глаголов, придаточные части и знаки препинания. Жёсткие переносы через каждые семь слов делают текст рубленым и неестественным.",
+            "PDF-Converter7 сначала локально объединяет фрагменты по координатам в связные логические абзацы и лишь затем переводит каждую страницу с сохранением порядка чтения."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Встроенный ИИ браузера против облачного API",
+              "paragraphs": [
+                "Если браузер поддерживает встроенный API Translator в Chrome, перевод идёт локально на устройстве. Иначе прозрачно используется настроенный защищённый ИИ-шлюз или ваш личный ключ сессии Gemini либо OpenAI."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая инструкция: перевод цифровых и сканированных PDF",
+          "paragraphs": [
+            "Подготовьте аккуратный черновик Word для быстрой вычитки и правки:"
+          ],
+          "bullets": [
+            "Шаг 1 (только для сканов): Сначала обработайте файл в OCR PDF на языке оригинала, чтобы текст стал выделяемым.",
+            "Шаг 2: Откройте PDF Translator на PDF-Converter7 и загрузите ваш файл .pdf.",
+            "Шаг 3: Выберите язык перевода — русский, английский, испанский, немецкий, арабский, урду, хинди, китайский или японский.",
+            "Шаг 4: Запустите перевод через API Chrome, подключённый сервис или свой ключ сессии.",
+            "Шаг 5: Просмотрите результат и скачайте редактируемый Word (.docx) и текст UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Советы для RTL-языков, таблиц и конфиденциальности",
+          "paragraphs": [
+            "Для языков с письмом справа налево (арабский, урду) откройте скачанный .docx в Word или Google Docs и включите направление абзаца RTL для удобного чтения и выравнивания.",
+            "Таблицы с финансовыми показателями лучше извлекать отдельно через PDF to Excel или Extract Tables From PDF, чтобы числа не перемешивались с прозой. Перед облачным переводом конфиденциальных бумаг скройте личные данные в Redact Sensitive Information.",
+            "Для юридических договоров, медицинских заключений и официальных справок обязательно вычитайте готовый перевод перед отправкой — машинный ИИ отлично ускоряет черновик, но точность терминов лучше проверять."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Поддерживает ли PDF Translator отсканированные файлы?",
+          "answer": "Да: сначала прогоните скан через OCR PDF с нужным языком оригинала, а затем переведите полученный PDF."
+        },
+        {
+          "question": "В каких форматах можно скачать перевод?",
+          "answer": "Доступны редактируемый документ Microsoft Word (.docx) и простой текст UTF-8 (.txt)."
+        },
+        {
+          "question": "Что если нет локального ИИ и ключа сервера?",
+          "answer": "Инструмент честно уведомит об этом и позволит ввести свой ключ Gemini или OpenAI без подмены результата."
+        }
+      ],
+      "conclusion": [
+        "Сборка абзацев, честный OCR и экспорт в редактируемый .docx делают перевод многоязычных PDF быстрым и надёжным. Попробуйте PDF Translator на PDF-Converter7."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "ar",
+      "slug": "mutarjim-pdf-tarjamat-mustanadat-lughat",
+      "title": "مترجم PDF: ترجمة مستندات PDF إلى عدة لغات بدقة",
+      "shortTitle": "دليل مترجم PDF",
+      "category": "أدلة الذكاء الاصطناعي واللغات",
+      "tags": [
+        "مترجم PDF",
+        "PDF متعدد اللغات",
+        "ترجمة بالذكاء الاصطناعي",
+        "OCR"
+      ],
+      "seoTitle": "مترجم PDF: ترجمة مستندات PDF أونلاين بسهولة",
+      "seoDescription": "ترجم ملفات PDF متعددة الصفحات مع الحفاظ على تماسك الفقرات وصدّر ملفات Word (.docx) أو نص UTF-8 قابل للتعديل، مع نصائح OCR والكتابة من اليمين لليسار.",
+      "keywords": [
+        "مترجم PDF",
+        "ترجمة PDF أونلاين",
+        "ترجمة PDF بالذكاء الاصطناعي",
+        "ترجمة PDF ممسوح ضوئياً"
+      ],
+      "featuredImageAlt": "ترجمة مستندات PDF متعددة الصفحات إلى لغات مختلفة",
+      "visualGuideAlt": "مسار مترجم PDF لدمج الجمل واكتشاف الذكاء المحلي في Chrome ودعم LTR/RTL",
+      "visualGuideCaption": "إعادة بناء الجمل تمنع تقطيع الأسطر، بينما يعمل الذكاء المدمج في Chrome محلياً ما لم تختر السحابة.",
+      "excerpt": "تخلص من لصق الأسطر المقطوعة: أعد تركيب الفقرات وطبّق OCR للمسح الضوئي وصدّر ملف Word (.docx) أو نصاً نظيفاً.",
+      "readTime": "4 دقائق",
+      "intro": [
+        "أصبح العمل بعدة لغات أمراً يومياً للطلاب والباحثين والمستوردين والفرق العالمية. غير أن نسخ النص مباشرة من عارض PDF يقطع الجمل عند نهاية كل سطر فيربك قواعد الترجمة الآلية.",
+        "كما أن الشهادات والفواتير والكتب الممسوحة ضوئياً تحتوي على صور بكسل فقط وليس نصاً قابلاً للتحديد، لذلك لا بد من التعرف الضوئي OCR قبل الترجمة."
+      ],
+      "sections": [
+        {
+          "heading": "لماذا تفسد فواصل الأسطر في PDF الترجمة الآلية",
+          "paragraphs": [
+            "تعتمد نماذج الترجمة العصبية على الجملة الكاملة لضبط الأفعال والروابط وعلامات الترقيم. وعندما يضيف النسخ المباشر فواصل قاسية كل سبع كلمات تخرج الترجمة متقطعة وغير طبيعية.",
+            "يعالج PDF-Converter7 هذه المشكلة بإعادة تجميع المقاطع محلياً وفق إحداثياتها إلى فقرات منطقية مترابطة قبل ترجمة محتوى كل صفحة."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "الترجمة المحلية على الجهاز مقابل واجهات السحابة",
+              "paragraphs": [
+                "عندما يدعم متصفحك واجهة Translator المدمجة في Chrome تتم الترجمة محلياً بالكامل؛ وإلا يمكنك استخدام خدمة الذكاء الاصطناعي الآمنة المهيأة أو مفتاح جلسة Gemini أو OpenAI الخاص بك بشفافية."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوة بخطوة: ترجمة ملف PDF رقمي أو ممسوح ضوئياً",
+          "paragraphs": [
+            "حوّل المستندات الأجنبية إلى مسودات Word قابلة للتعديل والمراجعة:"
+          ],
+          "bullets": [
+            "الخطوة 1 (للمسح الضوئي فقط): مرّر الملف أولاً عبر OCR PDF باختيار اللغة الأصلية لإنشاء نص قابل للتحديد.",
+            "الخطوة 2: افتح PDF Translator في PDF-Converter7 وارفع ملف .pdf.",
+            "الخطوة 3: اختر اللغة الهدف مثل العربية أو الإنجليزية أو الإسبانية أو الفرنسية أو الألمانية أو الأردية أو الهندية أو الصينية أو اليابانية.",
+            "الخطوة 4: نفّذ الترجمة عبر API المحلي في Chrome أو الخدمة المهيأة أو مفتاح جلستك.",
+            "الخطوة 5: عاين الترجمة وحمّل ملف Word (.docx) أو نص UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "نصائح عملية للغة RTL والجداول وحماية الخصوصية",
+          "paragraphs": [
+            "للغات التي تُكتب من اليمين إلى اليسار مثل العربية والأردية، افتح ملف .docx في Word أو Google Docs واضبط اتجاه الفقرة RTL لقراءة سليمة ومنظمة.",
+            "استخرج الجداول الرقمية بشكل منفصل عبر PDF to Excel أو Extract Tables From PDF حتى لا تتداخل الأرقام مع السرد، واحجب البيانات الحساسة بـ Redact Sensitive Information قبل أي ترجمة سحابية.",
+            "عند ترجمة العقود القانونية أو التقارير الطبية أو الشهادات الرسمية، يُنصح بمراجعة المسودة الناتجة بشرياً للتحقق من دقة المصطلحات التخصصية."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يستطيع PDF Translator ترجمة الملفات الممسوحة ضوئياً؟",
+          "answer": "نعم: شغّل OCR PDF أولاً باللغة الأصلية ثم افتح الملف القابل للبحث داخل PDF Translator."
+        },
+        {
+          "question": "ما الصيغ التي أحصل عليها بعد الترجمة؟",
+          "answer": "تحصل على مستند Microsoft Word (.docx) قابل للتعديل وملف نصي UTF-8 (.txt)."
+        },
+        {
+          "question": "ماذا يحدث إذا لم تتوفر ترجمة محلية أو مفتاح خادم؟",
+          "answer": "تخبرك الأداة بصراحة وتتيح إدخال مفتاح Gemini أو OpenAI الخاص بك دون إظهار ترجمة وهمية."
+        }
+      ],
+      "conclusion": [
+        "إعادة بناء الفقرات مع OCR وتصدير .docx تجعل ترجمة ملفات PDF متعددة اللغات أسهل وأدق. جرّب PDF Translator على PDF-Converter7 اليوم."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "zh",
+      "slug": "pdf-fanyiqi-duoyuyan-wendang-fanyi",
+      "title": "PDF翻译器：高效翻译多页外语PDF并导出可编辑Word",
+      "shortTitle": "PDF翻译指南",
+      "category": "AI与语言指南",
+      "tags": [
+        "PDF翻译器",
+        "多语言PDF",
+        "AI翻译",
+        "OCR"
+      ],
+      "seoTitle": "PDF翻译器：在线精准翻译多页PDF文档",
+      "seoDescription": "按阅读顺序重组PDF完整段落后进行多语言翻译，支持OCR预处理扫描件并导出可编辑Word（.docx）与UTF-8纯文本，透明区分端侧与云端翻译。",
+      "keywords": [
+        "PDF翻译器",
+        "在线翻译PDF",
+        "AI PDF翻译",
+        "扫描PDF翻译"
+      ],
+      "featuredImageAlt": "将多页PDF文档翻译为多种语言",
+      "visualGuideAlt": "PDF翻译流程：句子合并、Chrome本地端侧AI检测及LTR/RTL排版支持",
+      "visualGuideCaption": "段落重组修复断行错误；若浏览器支持Chrome本地AI则无需上传云端即可翻译。",
+      "excerpt": "告别把碎裂换行粘贴进翻译框：先重组段落并OCR识别扫描件，再导出干净可编辑的Word或纯文本。",
+      "readTime": "4 分钟",
+      "intro": [
+        "跨语言阅读早已成为留学生、科研人员、外贸从业者与远程团队的日常。但直接从PDF复制文本经常在行尾强行断句，打乱机器翻译的语法语境。",
+        "而扫描版证书、报关单或教材只保存像素而非可选文字，必须先做OCR识别才能翻译。"
+      ],
+      "sections": [
+        {
+          "heading": "为什么PDF硬换行会影响翻译准确度",
+          "paragraphs": [
+            "神经网络翻译模型依赖完整句子来判断时态、从句和标点。复制粘贴每行插入的硬换行，常会让译文支离破碎。",
+            "PDF-Converter7会先在本地按坐标将断行拼接为逻辑连贯的段落，再逐页执行翻译。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "端侧浏览器AI与云端接口的透明区别",
+              "paragraphs": [
+                "若浏览器支持Chrome内置Translator API，翻译完全在本地设备运行；否则可按提示选用已配置的安全AI接口或自己的Gemini/OpenAI会话密钥。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步教程：翻译电子版或扫描版PDF",
+          "paragraphs": [
+            "几步即可获得便于审校的可编辑Word译稿："
+          ],
+          "bullets": [
+            "步骤1（仅扫描件）：先用OCR PDF选对原文语言生成可搜索文本层。",
+            "步骤2：打开PDF Translator并上传你的.pdf文档。",
+            "步骤3：选择目标语言（支持中、英、西、法、德、阿、乌尔都、印地、日、韩等）。",
+            "步骤4：通过Chrome本地API、已配置接口或会话密钥执行翻译。",
+            "步骤5：预览后下载可编辑Word（.docx）与UTF-8纯文本（.txt）。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "RTL排版、数据表格与隐私建议",
+          "paragraphs": [
+            "针对阿拉伯语、乌尔都语等从右到左文字，导出.docx后请在Word或Google Docs将段落方向切为RTL。",
+            "财报与数据表格建议单独走PDF to Excel或Extract Tables From PDF以免数字错乱；涉密合同发送云端前请先用Redact Sensitive Information涂黑敏感项。"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "能翻译外语扫描版PDF吗？",
+          "answer": "可以：先在OCR PDF选择原文语言识别，再把生成的可搜索PDF导入PDF Translator。"
+        },
+        {
+          "question": "翻译后能下载哪些格式？",
+          "answer": "同时提供可编辑Microsoft Word（.docx）和UTF-8纯文本（.txt）。"
+        },
+        {
+          "question": "没有本地AI或服务器密钥怎么办？",
+          "answer": "工具会如实提示，允许填入自己的Gemini或OpenAI密钥，绝不返回假译文。"
+        }
+      ],
+      "conclusion": [
+        "段落重建、OCR预处理与.docx导出让外语PDF审读更省心。立即体验PDF-Converter7的PDF Translator。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "ja",
+      "slug": "pdf-honyaku-guide-tashugo-word-shutsuryoku",
+      "title": "PDF翻訳ツール：多言語PDFを段落ごと翻訳しWord出力",
+      "shortTitle": "PDF翻訳ガイド",
+      "category": "AI・言語ガイド",
+      "tags": [
+        "PDF翻訳",
+        "多言語PDF",
+        "AI翻訳",
+        "OCR"
+      ],
+      "seoTitle": "PDF翻訳：多言語PDFをオンラインで正確に翻訳",
+      "seoDescription": "段落構造を保ったまま複数ページのPDFを翻訳し、編集可能なWord（.docx）やUTF-8テキストとして書き出せます。スキャンOCRやRTL設定のコツも解説。",
+      "keywords": [
+        "PDF 翻訳",
+        "PDF オンライン 翻訳",
+        "AI PDF 翻訳",
+        "スキャン PDF 翻訳"
+      ],
+      "featuredImageAlt": "複数ページのPDF文書を多言語へ翻訳するイメージ",
+      "visualGuideAlt": "文章結合・ChromeローカルAI検出・LTR/RTL対応を示すPDF翻訳パイプライン",
+      "visualGuideCaption": "座標解析で途切れた改行を結合し、ChromeローカルAI対応環境では外部送信せずに翻訳できます。",
+      "excerpt": "ぶつ切り改行のコピペ翻訳は不要。段落再構成とスキャンOCRを組み合わせ、編集できるWord（.docx）へ変換します。",
+      "readTime": "4分",
+      "intro": [
+        "多言語資料の読解は学生や研究者、貿易実務に欠かせません。しかしPDFからそのままコピーすると行末で文が途切れ、翻訳精度が大きく落ちてしまいます。",
+        "またスキャンした証明書や請求書は画像データのため、翻訳前にOCRで文字層を作る必要があります。"
+      ],
+      "sections": [
+        {
+          "heading": "PDF特有の改行が翻訳品質を下げる理由",
+          "paragraphs": [
+            "ニューラル翻訳は文全体の構造から時制や修飾関係を読み取ります。数語ごとに強制改行が入ると不自然な直訳になりがちです。",
+            "PDF-Converter7では翻訳前に座標情報から行を結合し、自然な段落へ復元してからページ順に処理します。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "端末内AIとクラウドAPIの違い",
+              "paragraphs": [
+                "Chrome内蔵のTranslator APIが使える環境では端末内で完結します。非対応時は安全なサーバーAIまたはご自身のGemini/OpenAIキーで透明に処理します。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "手順：デジタル・スキャンPDFを翻訳する流れ",
+          "paragraphs": [
+            "校正しやすい編集可能なWord下書きを数ステップで作成できます。"
+          ],
+          "bullets": [
+            "手順1（スキャンPDFのみ）：先にOCR PDFで元言語を選び検索可能テキストを作成します。",
+            "手順2：PDF Translatorを開き.pdfファイルを追加します。",
+            "手順3：翻訳先言語（日本語・英語・中国語・韓国語・スペイン語・アラビア語など）を選びます。",
+            "手順4：ChromeローカルAPI、設定済みAPI、またはセッションキーで実行します。",
+            "手順5：結果を確認しWord（.docx）とUTF-8テキスト（.txt）を保存します。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "RTL言語・表データ・プライバシーのコツ",
+          "paragraphs": [
+            "アラビア語やウルドゥー語などの右横書き言語は、WordやGoogle Docsで段落方向をRTLに切り替えると自然に読めます。",
+            "数値表はPDF to ExcelやExtract Tables From PDFで別に抽出し、機密項目はクラウド利用前にRedact Sensitive Informationで墨消ししましょう。"
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "スキャンした外国語PDFも翻訳できますか？",
+          "answer": "はい。先にOCR PDFで元言語を指定して文字化してからPDF Translatorで翻訳します。"
+        },
+        {
+          "question": "どの形式でダウンロードできますか？",
+          "answer": "編集可能なWord（.docx）とUTF-8テキスト（.txt）の両方を取得できます。"
+        },
+        {
+          "question": "ローカルAIもサーバーキーもない場合は？",
+          "answer": "誤魔化さずに状況を通知し、ご自身のGemini/OpenAIキーを入力して利用できるよう案内します。"
+        }
+      ],
+      "conclusion": [
+        "段落復元・OCR前処理・.docx出力で多言語PDFの翻訳作業が格段に快適になります。PDF-Converter7のPDF Translatorをぜひ試してください。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "ko",
+      "slug": "pdf-beonyeokgi-dagugeo-munseo-beonyeok-gaideu",
+      "title": "PDF 번역기: 여러 페이지 PDF를 다국어로 깔끔하게 번역하기",
+      "shortTitle": "PDF 번역 가이드",
+      "category": "AI 및 언어 가이드",
+      "tags": [
+        "PDF 번역기",
+        "다국어 PDF",
+        "AI 번역",
+        "OCR"
+      ],
+      "seoTitle": "PDF 번역기: 온라인에서 문서 깔끔하게 번역",
+      "seoDescription": "단락 흐름을 살려 여러 페이지 PDF 문서를 번역하고 편집 가능한 Word(.docx)와 UTF-8 텍스트로 내보내세요. 스캔 OCR과 RTL 팁까지 안내합니다.",
+      "keywords": [
+        "PDF 번역기",
+        "PDF 온라인 번역",
+        "AI PDF 번역",
+        "스캔 PDF 번역"
+      ],
+      "featuredImageAlt": "여러 페이지 PDF 문서를 다양한 언어로 번역하는 모습",
+      "visualGuideAlt": "문장 결합, Chrome 온디바이스 AI 감지 및 LTR/RTL 지원을 담은 PDF 번역 파이프라인",
+      "visualGuideCaption": "좌표 기반 문장 복원으로 끊긴 줄을 이어 주며 지원 브라우저에서는 Chrome 내장 AI로 로컬 번역합니다.",
+      "excerpt": "끊긴 줄을 번역기에 붙여 넣지 마세요. 문단 복원과 스캔 OCR을 거쳐 편집 가능한 Word(.docx)로 깔끔하게 내보냅니다.",
+      "readTime": "4분",
+      "intro": [
+        "해외 논문과 수입 서류, 글로벌 협업 문서를 다루는 일이 일상이 되었습니다. 하지만 PDF 뷰어에서 텍스트를 바로 복사하면 줄 끝마다 문장이 끊겨 번역기의 문맥 파악이 흐려집니다.",
+        "스캔된 증명서나 영수증, 교재 페이지는 선택 가능한 문자가 아닌 픽셀 이미지로 저장되어 있어 번역 전에 반드시 OCR 문자 인식을 거쳐야 합니다."
+      ],
+      "sections": [
+        {
+          "heading": "PDF의 줄바꿈이 기계 번역 품질을 망치는 이유",
+          "paragraphs": [
+            "신경망 번역 모델은 시제와 접속사, 문장 부호를 자연스럽게 옮기려고 완전한 문장 구조를 분석합니다. 몇 단어마다 강제 줄바꿈이 섞이면 어색하고 끊긴 문장이 나옵니다.",
+            "PDF-Converter7은 번역을 시작하기 전에 좌표 정보를 읽어 흩어진 줄을 자연스러운 논리 문단으로 먼저 로컬에서 재구성해 페이지 순서대로 정확한 문맥을 지켜 줍니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "기기 내장 AI와 클라우드 API의 투명한 차이",
+              "paragraphs": [
+                "브라우저가 Chrome 내장 Translator API를 지원하면 텍스트가 기기 밖으로 나가지 않습니다. 미지원 환경에서는 구성된 보안 AI 엔드포인트나 개인 Gemini/OpenAI 세션 키를 투명하게 선택할 수 있습니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 가이드: 디지털·스캔 PDF 번역하기",
+          "paragraphs": [
+            "검토와 편집이 편한 Word 초안을 단 몇 단계로 완성할 수 있습니다."
+          ],
+          "bullets": [
+            "1단계(스캔 문서만): 먼저 OCR PDF에서 원본 언어를 지정해 검색 가능한 텍스트 층을 생성합니다.",
+            "2단계: PDF-Converter7의 PDF Translator를 열고 .pdf 파일을 불러옵니다.",
+            "3단계: 한국어, 영어, 스페인어, 프랑스어, 독일어, 아랍어, 우르두어, 힌디어, 중국어, 일본어 등 목표 언어를 선택합니다.",
+            "4단계: Chrome 내장 API, 설정된 AI 서비스 또는 개인 세션 키로 번역을 실행합니다.",
+            "5단계: 미리보기를 확인한 뒤 편집 가능한 Word(.docx) 또는 UTF-8 텍스트(.txt)로 저장합니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "RTL 언어, 표 데이터 및 개인정보 보호 팁",
+          "paragraphs": [
+            "아랍어와 우르두어처럼 오른쪽에서 왼쪽으로 쓰는 언어는 .docx를 연 뒤 Word나 Google Docs에서 단락 방향을 RTL로 바꾸면 깔끔하게 정렬됩니다.",
+            "재무제표와 숫자 표는 문장과 섞이지 않도록 PDF to Excel 또는 Extract Tables From PDF로 따로 추출하세요. 민감한 정보는 클라우드 번역 전에 Redact Sensitive Information으로 먼저 가려 두는 것이 안전합니다.",
+            "법률 계약서, 의학 진단서, 공식 증명서처럼 전문 용어가 중요한 문서는 AI 초안을 빠르게 만든 뒤 최종 제출 전에 반드시 사람이 다시 검토해 표현과 숫자가 정확한지 확인하세요.",
+            "번역된 결과를 업무나 학습에 활용하기 전에는 고유 명사, 법률 용어, 날짜, 금액 같은 핵심 항목을 원문과 나란히 비교해 검토하세요. 아랍어나 우르두어처럼 오른쪽에서 왼쪽으로 읽는 문서는 문단 정렬과 괄호 방향까지 함께 살펴보면 훨씬 자연스럽고 완성도 높은 다국어 문서를 얻을 수 있습니다."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "외국어 스캔 PDF도 번역할 수 있나요?",
+          "answer": "네, 원본 언어로 OCR PDF를 먼저 실행해 검색 가능한 PDF를 만든 뒤 PDF Translator에서 번역하면 됩니다."
+        },
+        {
+          "question": "번역 후 어떤 파일 형식을 내려받을 수 있나요?",
+          "answer": "편집 가능한 Microsoft Word(.docx) 문서와 UTF-8 일반 텍스트(.txt) 파일을 모두 제공합니다."
+        },
+        {
+          "question": "내장 AI나 서버 키가 없으면 어떻게 되나요?",
+          "answer": "가짜 결과를 내보내지 않고 상태를 솔직하게 알려 드리며 직접 Gemini 또는 OpenAI 키를 입력할 수 있게 안내합니다."
+        }
+      ],
+      "conclusion": [
+        "문단 복원, 정직한 OCR 전처리, 편집 가능한 .docx 내보내기로 다국어 PDF 검토가 훨씬 쉬워집니다. 지금 PDF-Converter7에서 PDF Translator를 이용해 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "hi",
+      "slug": "pdf-translator-hindi-bahubhashi-anuvad-guide",
+      "title": "PDF ट्रांसलेटर: कई भाषाओं में PDF दस्तावेज़ अनुवाद करें",
+      "shortTitle": "PDF ट्रांसलेटर गाइड",
+      "category": "AI और भाषा गाइड",
+      "tags": [
+        "PDF ट्रांसलेटर",
+        "मल्टीलिंगुअल PDF",
+        "AI अनुवाद",
+        "OCR"
+      ],
+      "seoTitle": "PDF ट्रांसलेटर: PDF दस्तावेज़ ऑनलाइन अनुवाद करें",
+      "seoDescription": "पैराग्राफ संरचना सुरक्षित रखकर बहु-पृष्ठ PDF अनुवाद करें और संपादन योग्य Word (.docx) या UTF-8 टेक्स्ट पाएं—स्कैन OCR और RTL सुझावों के साथ।",
+      "keywords": [
+        "PDF Translator",
+        "PDF अनुवाद ऑनलाइन",
+        "AI PDF अनुवाद",
+        "स्कैन PDF अनुवाद"
+      ],
+      "featuredImageAlt": "बहु-पृष्ठ PDF दस्तावेज़ों का विभिन्न भाषाओं में अनुवाद",
+      "visualGuideAlt": "वाक्य जोड़, Chrome ऑन-डिवाइस AI पहचान और LTR/RTL सपोर्ट वाला ट्रांसलेटर फ्लो",
+      "visualGuideCaption": "वाक्य पुनर्निर्माण टूटी लाइनों को जोड़ता है; Chrome की स्थानीय AI बिना क्लाउड भेजे अनुवाद करती है।",
+      "excerpt": "टूटी हुई लाइनें कॉपी करना छोड़ें: पैराग्राफ जोड़ें, स्कैन पर OCR चलाएं और साफ Word (.docx) डाउनलोड करें।",
+      "readTime": "4 मिनट",
+      "intro": [
+        "अंतर्राष्ट्रीय छात्रों, शोधकर्ताओं और ग्लोबल टीमों को रोज़ कई भाषाओं के PDF पढ़ने पड़ते हैं। पर सीधे PDF से कॉपी करने पर लाइन के अंत में वाक्य टूट जाते हैं।",
+        "स्कैन किए गए प्रमाणपत्र और किताबें केवल पिक्सेल रखती हैं, इसलिए अनुवाद से पहले OCR चलाना ज़रूरी होता है।"
+      ],
+      "sections": [
+        {
+          "heading": "कच्चे PDF लाइन ब्रेक अनुवाद क्यों बिगाड़ते हैं",
+          "paragraphs": [
+            "न्यूरल अनुवाद मॉडल पूरे वाक्य की व्याकरण से सही अर्थ तय करते हैं। हर सात शब्दों में टूटी लाइनें अनुवाद को असहज बनाती हैं।",
+            "PDF-Converter7 पहले लोकल कोऑर्डिनेट से लाइनों को पूरे पैराग्राफ में जोड़ता है और फिर क्रमशः हर पेज का अनुवाद करता है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ऑन-डिवाइस AI बनाम क्लाउड एंडपॉइंट",
+              "paragraphs": [
+                "Chrome की अंतर्निर्मित Translator API उपलब्ध होने पर अनुवाद डिवाइस पर ही होता है; वरना सुरक्षित कॉन्फ़िगर सेवा या आपकी अपनी Gemini/OpenAI कुंजी इस्तेमाल की जाती है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: डिजिटल या स्कैन PDF का अनुवाद",
+          "paragraphs": [
+            "कुछ ही चरणों में संपादन योग्य Word ड्राफ्ट बनाएं:"
+          ],
+          "bullets": [
+            "स्टेप 1 (केवल स्कैन हेतु): मूल भाषा चुनकर पहले OCR PDF से चयन योग्य टेक्स्ट बनाएं।",
+            "स्टेप 2: PDF Translator खोलें और अपनी .pdf फाइल अपलोड करें।",
+            "स्टेप 3: लक्ष्य भाषा चुनें—हिंदी, अंग्रेज़ी, स्पेनिश, फ्रेंच, जर्मन, अरबी, उर्दू, चीनी या जापानी।",
+            "स्टेप 4: Chrome स्थानीय API, सेवा या अपनी सत्र कुंजी से अनुवाद शुरू करें।",
+            "स्टेप 5: प्रीव्यू देखें और संपादन योग्य Word (.docx) व UTF-8 टेक्स्ट (.txt) डाउनलोड करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "RTL भाषाओं, तालिकाओं और प्राइवेसी के लिए टिप्स",
+          "paragraphs": [
+            "अरबी और उर्दू जैसी दाएं-से-बाएं लिपियों के लिए .docx को Word या Google Docs में खोलकर पैराग्राफ दिशा RTL चुनें।",
+            "संख्यात्मक तालिकाओं को PDF to Excel या Extract Tables From PDF से अलग निकालें, और गोपनीय जानकारी क्लाउड अनुवाद से पहले Redact Sensitive Information से हटाएं।",
+            "कानूनी कॉन्ट्रैक्ट, मेडिकल रिपोर्ट या आधिकारिक प्रमाणपत्रों का अनुवाद तेज़ करने के बाद अंतिम जमा से पहले किसी योग्य व्यक्ति से शब्दावली ज़रूर जांच लें।"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या यह स्कैन किए गए विदेशी PDF का अनुवाद करता है?",
+          "answer": "हाँ, पहले मूल भाषा में OCR PDF चलाएं और फिर बनी सर्च योग्य फाइल PDF Translator में डालें।"
+        },
+        {
+          "question": "अनुवाद के बाद कौन से फॉर्मेट मिलते हैं?",
+          "answer": "आपको संपादन योग्य Microsoft Word (.docx) और सादा UTF-8 टेक्स्ट (.txt) दोनों मिलते हैं।"
+        },
+        {
+          "question": "यदि स्थानीय AI या सर्वर कुंजी न हो तो क्या होगा?",
+          "answer": "टूल ईमानदारी से सूचना देता है और नकली टेक्स्ट की जगह आपकी Gemini/OpenAI कुंजी स्वीकार करता है।"
+        }
+      ],
+      "conclusion": [
+        "पैराग्राफ सुधार, OCR और .docx एक्सपोर्ट से बहुभाषी PDF अनुवाद आसान और भरोसेमंद हो जाता है। आज ही PDF-Converter7 पर PDF Translator आज़माएं।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "tr",
+      "slug": "pdf-cevirici-online-cok-dilli-belge-cevirme",
+      "title": "PDF Çevirici: Çok Sayfalı PDF Belgelerini Farklı Dillere Çevirme",
+      "shortTitle": "PDF Çevirici Rehberi",
+      "category": "Yapay Zekâ ve Dil Rehberleri",
+      "tags": [
+        "PDF Çevirici",
+        "Çok Dilli PDF",
+        "AI Çeviri",
+        "OCR"
+      ],
+      "seoTitle": "PDF Çevirici: PDF Belgelerini Online Çevirin",
+      "seoDescription": "Paragraf bütünlüğünü koruyarak çok sayfalı PDF dosyalarını çevirin; düzenlenebilir Word (.docx) veya UTF-8 metin indirin. OCR ve RTL ipuçları dâhildir.",
+      "keywords": [
+        "PDF çevirici",
+        "PDF online çevir",
+        "AI PDF çevirici",
+        "taranmış PDF çevirme"
+      ],
+      "featuredImageAlt": "Çok sayfalı PDF belgelerinin farklı dillere çevrilmesi",
+      "visualGuideAlt": "Cümle birleştirme, Chrome cihaz içi AI tespiti ve LTR/RTL destekli PDF çeviri akışı",
+      "visualGuideCaption": "Koordinatlı paragraf birleştirme kopuk satırları düzeltir; Chrome yerel AI buluta göndermeden çevirir.",
+      "excerpt": "Parçalanmış satırları çeviri kutusuna yapıştırmaya son: paragrafları onarın, taramalara OCR uygulayın ve temiz Word (.docx) indirin.",
+      "readTime": "4 dk",
+      "intro": [
+        "Uluslararası öğrenciler, araştırmacılar, ithalatçılar ve uzaktan ekipler için farklı dillerde PDF okumak sıradandır. Ancak doğrudan kopyalama her satır sonunda cümleyi bölerek çeviri anlamını bozar.",
+        "Üstelik taranmış belgeler, gümrük faturaları ve ders kitapları metin yerine piksel içerir; çeviriden önce mutlaka OCR tanıma gerekir."
+      ],
+      "sections": [
+        {
+          "heading": "Ham PDF Satır Sonları Çeviriyi Neden Bozar",
+          "paragraphs": [
+            "Sinirsel çeviri modelleri fiil çekimlerini ve bağlaçları doğru kurmak için tam cümleye ihtiyaç duyar. Kopyala-yapıştır sırasında her birkaç kelimede bir giren sert satır sonları kopuk ifadeler üretir.",
+            "PDF-Converter7 önce yerel koordinat analiziyle kırık satırları mantıklı paragraflara birleştirir, ardından her sayfanın içeriğini okuma sırasını koruyarak çevirir."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Cihaz İçi AI ve Bulut Uç Noktası Farkı",
+              "paragraphs": [
+                "Tarayıcınız Chrome'un yerleşik Translator API özelliğini destekliyorsa çeviri tamamen cihazınızda kalır; aksi hâlde yapılandırılmış güvenli AI uç noktası veya kendi Gemini/OpenAI oturum anahtarınız şeffaf biçimde kullanılır."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: Dijital veya Taranmış PDF Çevirme",
+          "paragraphs": [
+            "Gözden geçirip düzenleyebileceğiniz temiz bir Word taslağı hazırlayın:"
+          ],
+          "bullets": [
+            "Adım 1 (yalnızca taramalarda): Kaynak dili seçerek önce OCR PDF ile seçilebilir metin katmanı oluşturun.",
+            "Adım 2: PDF-Converter7 üzerinde PDF Translator aracını açın ve .pdf dosyanızı yükleyin.",
+            "Adım 3: Hedef dili seçin: Türkçe, İngilizce, İspanyolca, Fransızca, Almanca, Arapça, Urduca, Hintçe, Çince veya Japonca.",
+            "Adım 4: Chrome yerel API, yapılandırılmış hizmet veya oturum anahtarınızla çeviriyi başlatın.",
+            "Adım 5: Ön izlemeyi kontrol edip düzenlenebilir Word (.docx) ya da UTF-8 metin (.txt) olarak indirin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "RTL Dilleri, Tablolar ve Gizlilik İpuçları",
+          "paragraphs": [
+            "Arapça ve Urduca gibi sağdan sola yazılan dillerde .docx dosyasını Word veya Google Docs içinde açıp paragraf yönünü RTL olarak ayarlayın.",
+            "Sayısal tabloların dağılmaması için mali ekleri PDF to Excel veya Extract Tables From PDF ile ayrı çıkarın. Gizli belgeleri bulut çeviriye göndermeden önce Redact Sensitive Information ile kişisel alanları kalıcı kapatın.",
+            "Hukuki sözleşmeler, tıbbi raporlar veya resmî belgeler için yapay zekâ çevirisini hızlı bir taslak olarak kullanıp son teslimden önce alan uzmanı tarafından gözden geçirmeniz önerilir.",
+            "Çeviriyi resmi amaçla kullanmadan önce özel adları, tarihleri, sözleşme maddelerini ve sayısal değerleri özgün belgeyle yan yana karşılaştırın; Arapça ve Urduca gibi sağdan sola dillerde paragraf hizalamasını ayrıca gözden geçirin."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF Translator taranmış yabancı PDF dosyalarını çevirebilir mi?",
+          "answer": "Evet: önce kaynak dilde OCR PDF çalıştırın, ardından aranabilir dosyayı PDF Translator aracına yükleyin."
+        },
+        {
+          "question": "Çeviri sonunda hangi dosya biçimlerini alırım?",
+          "answer": "Hem düzenlenebilir Microsoft Word (.docx) hem de düz UTF-8 metin (.txt) çıktısı indirirsiniz."
+        },
+        {
+          "question": "Yerel AI veya sunucu anahtarı yoksa ne olur?",
+          "answer": "Araç dürüstçe uyarı verir ve sahte sonuç döndürmek yerine kendi Gemini/OpenAI anahtarınızı girmenize izin verir."
+        }
+      ],
+      "conclusion": [
+        "Paragraf yeniden oluşturma, dürüst OCR ön işlemi ve .docx çıktısı sayesinde çok dilli PDF çevirisi kolaylaşır. PDF-Converter7 üzerindeki PDF Translator aracını bugün deneyin."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "pl",
+      "slug": "tlumacz-pdf-online-tlumaczenie-wielojezyczne",
+      "title": "Tłumacz PDF: tłumaczenie dokumentów wielostronicowych na różne języki",
+      "shortTitle": "Poradnik tłumacza PDF",
+      "category": "Poradniki AI i językowe",
+      "tags": [
+        "Tłumacz PDF",
+        "Wielojęzyczny PDF",
+        "Tłumaczenie AI",
+        "OCR"
+      ],
+      "seoTitle": "Tłumacz PDF: Przetłumacz dokumenty online",
+      "seoDescription": "Tłumacz wielostronicowe pliki PDF z zachowaniem całych akapitów i eksportuj edytowalne Word (.docx) lub tekst UTF-8, z poradami OCR i RTL.",
+      "keywords": [
+        "tłumacz PDF",
+        "przetłumacz PDF online",
+        "tłumacz AI PDF",
+        "tłumaczenie skanu PDF"
+      ],
+      "featuredImageAlt": "Tłumaczenie wielostronicowych dokumentów PDF na różne języki",
+      "visualGuideAlt": "Proces tłumacza PDF z łączeniem zdań, lokalnym AI Chrome i obsługą LTR/RTL",
+      "visualGuideCaption": "Rekonstrukcja zdań usuwa błędne podziały wierszy; wbudowane AI Chrome działa lokalnie bez chmury.",
+      "excerpt": "Koniec z wklejaniem urwanych wersów: łącz akapity, uruchamiaj OCR dla skanów i eksportuj czysty plik Word (.docx).",
+      "readTime": "4 min",
+      "intro": [
+        "Praca z dokumentami obcojęzycznymi to codzienność dla studentów, badaczy, importerów oraz zdalnych zespołów. Niestety zwykłe kopiowanie z czytnika PDF tnie zdania na końcu każdej linii i zaburza tłumaczenie maszynowe.",
+        "Co więcej, zeskanowane akty urodzenia, faktury czy podręczniki przechowują wyłącznie piksele zamiast tekstu, dlatego przed tłumaczeniem wymagają OCR."
+      ],
+      "sections": [
+        {
+          "heading": "Dlaczego twarde podziały wierszy psują tłumaczenie PDF",
+          "paragraphs": [
+            "Modele neuronowe potrzebują pełnych zdań, by poprawnie dopasować czasy gramatyczne, spójniki i interpunkcję. Wklejanie twardych łamań co kilka słów powoduje szarpany i nienaturalny przekład.",
+            "PDF-Converter7 najpierw lokalnie łączy fragmenty tekstu według współrzędnych w spójne akapity logiczne, a dopiero potem tłumaczy treść z zachowaniem kolejności stron."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Lokalne AI w przeglądarce a endpoint chmurowy",
+              "paragraphs": [
+                "Gdy przeglądarka wspiera wbudowane API Translator w Chrome, przekład odbywa się całkowicie lokalnie; w przeciwnym razie możesz przejrzyście użyć bezpiecznego punktu AI lub własnego klucza sesji Gemini albo OpenAI."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: tłumaczenie cyfrowego lub zeskanowanego PDF",
+          "paragraphs": [
+            "Stwórz gotowy do redakcji szkic w edytowalnym formacie Word:"
+          ],
+          "bullets": [
+            "Krok 1 (tylko skany): Najpierw przepuść plik przez OCR PDF z wyborem języka źródłowego, aby uzyskać tekst.",
+            "Krok 2: Otwórz PDF Translator w PDF-Converter7 i wgraj dokument .pdf.",
+            "Krok 3: Wskaż język docelowy — polski, angielski, hiszpański, francuski, niemiecki, arabski, urdu, hindi, chiński lub japoński.",
+            "Krok 4: Przetłumacz za pomocą API Chrome, skonfigurowanej usługi albo własnego klucza sesji.",
+            "Krok 5: Sprawdź podgląd i pobierz edytowalny Word (.docx) lub czysty tekst UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Wskazówki dla pisma RTL, tabel i ochrony prywatności",
+          "paragraphs": [
+            "Dla języków pisanych od prawej do lewej (arabski, urdu) po eksporcie .docx ustaw kierunek akapitu RTL w Wordzie lub Google Docs.",
+            "Zestawienia liczbowe najlepiej wyodrębniać osobno przez PDF to Excel lub Extract Tables From PDF, by liczby nie mieszały się z opisem. Dane wrażliwe przed tłumaczeniem w chmurze usuń w Redact Sensitive Information.",
+            "W przypadku umów prawnych, dokumentacji medycznej czy aktów urzędowych traktuj przekład AI jako szybki szkic i przed oficjalnym użyciem zawsze zweryfikuj terminologię."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy PDF Translator radzi sobie ze zeskanowanymi plikami?",
+          "answer": "Tak: najpierw uruchom OCR PDF z właściwym językiem źródłowym, a potem wrzuć plik z warstwą tekstu do PDF Translator."
+        },
+        {
+          "question": "Jakie formaty dostanę po tłumaczeniu?",
+          "answer": "Pobierzesz zarówno edytowalny dokument Microsoft Word (.docx), jak i zwykły tekst UTF-8 (.txt)."
+        },
+        {
+          "question": "Co jeśli brakuje lokalnego AI lub klucza serwera?",
+          "answer": "Narzędzie uczciwie o tym informuje i pozwala wpisać własny klucz Gemini lub OpenAI bez generowania fałszywej treści."
+        }
+      ],
+      "conclusion": [
+        "Rekonstrukcja akapitów, uczciwy OCR i eksport .docx sprawiają, że tłumaczenie długich PDF staje się proste i pewne. Wypróbuj PDF Translator w PDF-Converter7."
+      ]
+    },
+    "id": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "id",
+      "slug": "penerjemah-pdf-online-terjemahkan-dokumen-multibahasa",
+      "title": "Penerjemah PDF: Terjemahkan Dokumen PDF ke Berbagai Bahasa",
+      "shortTitle": "Panduan Penerjemah PDF",
+      "category": "Panduan AI & Bahasa",
+      "tags": [
+        "Penerjemah PDF",
+        "PDF Multibahasa",
+        "Terjemahan AI",
+        "OCR"
+      ],
+      "seoTitle": "Penerjemah PDF: Terjemahkan Dokumen Online",
+      "seoDescription": "Terjemahkan PDF banyak halaman sambil menjaga paragraf tetap utuh dan ekspor ke Word (.docx) atau teks UTF-8 editabel, lengkap dengan tips OCR dan RTL.",
+      "keywords": [
+        "penerjemah PDF",
+        "terjemahkan PDF online",
+        "AI penerjemah PDF",
+        "terjemahkan PDF scan"
+      ],
+      "featuredImageAlt": "Penerjemahan dokumen PDF banyak halaman ke berbagai bahasa",
+      "visualGuideAlt": "Alur penerjemah PDF dengan penggabungan kalimat, deteksi AI Chrome lokal, dan dukungan LTR/RTL",
+      "visualGuideCaption": "Rekonstruksi kalimat mencegah baris patah; AI lokal Chrome menerjemahkan tanpa mengunggah ke cloud kecuali diminta.",
+      "excerpt": "Berhenti menempel baris terpotong ke kotak terjemahan: satukan paragraf, pakai OCR pada pindaian, dan unduh Word (.docx) bersih.",
+      "readTime": "4 mnt",
+      "intro": [
+        "Bekerja lintas bahasa kini rutin bagi pelajar, peneliti, importir, dan tim global. Namun menyalin langsung dari pembaca PDF memotong kalimat di ujung baris sehingga mengacaukan konteks terjemahan mesin.",
+        "Selain itu, akta hasil pindai, faktur bea cukai, atau bab buku hanya menyimpan piksel bukan huruf yang bisa dipilih sehingga memerlukan OCR sebelum diterjemahkan."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Baris Patah PDF Merusak Hasil Terjemahan",
+          "paragraphs": [
+            "Model terjemahan saraf mengandalkan kalimat utuh agar bentuk kata kerja, anak kalimat, dan tanda baca tetap tepat. Pemisah baris keras setiap beberapa kata membuat hasil terasa kaku.",
+            "PDF-Converter7 menyambungkan kembali potongan baris secara lokal berdasarkan koordinat menjadi paragraf logis utuh sebelum menerjemahkan setiap halaman sesuai urutan baca."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "AI Perangkat Lokal vs Titik Akhir Cloud",
+              "paragraphs": [
+                "Jika browser mendukung API Translator bawaan Chrome, terjemahan berlangsung lokal di perangkat Anda; jika tidak, tersedia titik akhir AI aman yang dikonfigurasi atau kunci sesi Gemini/OpenAI pribadi secara transparan."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Terjemahkan PDF Digital atau Pindaian",
+          "paragraphs": [
+            "Siapkan draf Word yang rapi dan mudah ditinjau ulang:"
+          ],
+          "bullets": [
+            "Langkah 1 (khusus pindaian): Jalankan OCR PDF terlebih dahulu dengan bahasa asli agar teks dapat dipilih.",
+            "Langkah 2: Buka PDF Translator di PDF-Converter7 lalu unggah file .pdf Anda.",
+            "Langkah 3: Pilih bahasa target seperti Indonesia, Inggris, Spanyol, Prancis, Jerman, Arab, Urdu, Hindi, Mandarin, atau Jepang.",
+            "Langkah 4: Terjemahkan lewat API lokal Chrome, layanan terkonfigurasi, atau kunci sesi Anda.",
+            "Langkah 5: Tinjau pratinjau lalu unduh Word (.docx) editabel maupun teks UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Tips untuk Bahasa RTL, Tabel, dan Privasi",
+          "paragraphs": [
+            "Untuk bahasa kanan-ke-kiri seperti Arab dan Urdu, buka file .docx di Word atau Google Docs lalu aktifkan arah paragraf RTL agar pembacaan terasa alami.",
+            "Ekstrak tabel keuangan secara terpisah memakai PDF to Excel atau Extract Tables From PDF agar angka tak tercampur dengan paragraf. Tutupi data rahasia via Redact Sensitive Information sebelum mengirim ke layanan cloud.",
+            "Untuk kontrak hukum, laporan medis, atau dokumen resmi, selalu tinjau kembali draf terjemahan AI bersama ahlinya agar istilah khusus tetap akurat."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah PDF Translator bisa menerjemahkan PDF hasil scan?",
+          "answer": "Ya: proses dulu memakai OCR PDF sesuai bahasa sumber, lalu buka PDF yang sudah dapat dicari di PDF Translator."
+        },
+        {
+          "question": "Format file apa yang didapat setelah selesai?",
+          "answer": "Anda memperoleh dokumen Microsoft Word (.docx) yang dapat diedit sekaligus teks polos UTF-8 (.txt)."
+        },
+        {
+          "question": "Bagaimana jika AI lokal maupun kunci server tidak aktif?",
+          "answer": "Alat memberi tahu secara jujur dan memperbolehkan kunci Gemini atau OpenAI pribadi tanpa menampilkan teks palsu."
+        }
+      ],
+      "conclusion": [
+        "Rekonstruksi paragraf, OCR jujur, dan ekspor .docx menjadikan penerjemahan PDF multibahasa jauh lebih akurat. Coba PDF Translator di PDF-Converter7 hari ini."
+      ]
+    },
+    "th": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "th",
+      "slug": "plae-pdf-online-thuk-phasa-word-docx",
+      "title": "เครื่องมือแปล PDF: แปลเอกสาร PDF หลายหน้าเป็นภาษาต่างๆ",
+      "shortTitle": "คู่มือแปลเอกสาร PDF",
+      "category": "คู่มือ AI และภาษา",
+      "tags": [
+        "แปล PDF",
+        "PDF หลายภาษา",
+        "แปลด้วย AI",
+        "OCR"
+      ],
+      "seoTitle": "แปล PDF ออนไลน์: แปลเอกสารหลายหน้าส่งออก Word",
+      "seoDescription": "แปล PDF หลายหน้าโดยคงโครงสร้างย่อหน้าครบถ้วนและส่งออกไฟล์ Word (.docx) หรือข้อความ UTF-8 พร้อมคำแนะนำ OCR สำหรับไฟล์สแกนและการจัดหน้า RTL",
+      "keywords": [
+        "แปล PDF",
+        "แปลเอกสาร PDF ออนไลน์",
+        "AI แปล PDF",
+        "แปล PDF สแกน"
+      ],
+      "featuredImageAlt": "การแปลเอกสาร PDF หลายหน้าเป็นภาษาต่างๆ",
+      "visualGuideAlt": "ขั้นตอนแปล PDF พร้อมรวมประโยค ตรวจจับ Chrome AI ในเครื่อง และรองรับ LTR/RTL",
+      "visualGuideCaption": "รวมประโยคแก้ปัญหาบรรทัดขาด พร้อมรองรับ Chrome AI ในเครื่องโดยไม่ส่งออกคลาวด์หากไม่เลือก",
+      "excerpt": "ไม่ต้องคัดลอกบรรทัดขาดไปวางอีกต่อไป รวมย่อหน้า ใช้ OCR กับงานสแกน และส่งออก Word (.docx) แก้ไขได้ง่าย",
+      "readTime": "4 นาที",
+      "intro": [
+        "การทำงานข้ามภาษาเป็นเรื่องปกติของนักศึกษา นักวิจัย และทีมงานทั่วโลก แต่การคัดลอกจาก PDF มักตัดประโยคกลางบรรทัดจนทำให้ระบบแปลเข้าใจบริบทผิด",
+        "ส่วนไฟล์สแกนเก็บเป็นภาพพิกเซล จึงต้องผ่าน OCR ก่อนเริ่มแปลภาษาเสมอ"
+      ],
+      "sections": [
+        {
+          "heading": "เหตุใดการขึ้นบรรทัดใหม่ของ PDF จึงทำให้แปลเพี้ยน",
+          "paragraphs": [
+            "โมเดลแปลภาษาต้องการประโยคที่สมบูรณ์เพื่อเลือกไวยากรณ์และเครื่องหมายวรรคตอนที่ถูกต้อง",
+            "PDF-Converter7 จึงประกอบบรรทัดที่ขาดกลับเป็นย่อหน้าตามพิกัดในเครื่องก่อนแปลแต่ละหน้า"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "AI ในอุปกรณ์เทียบกับคลาวด์ API",
+              "paragraphs": [
+                "หากเบราว์เซอร์รองรับ Translator API ของ Chrome การแปลจะทำงานในเครื่อง หรือเลือกใช้คีย์ Gemini/OpenAI ของคุณเองอย่างโปร่งใส"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการแปล PDF ดิจิทัลหรือไฟล์สแกน",
+          "paragraphs": [
+            "สร้างไฟล์ Word ฉบับร่างที่แก้ไขต่อได้ในไม่กี่ขั้นตอน:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1 (เฉพาะไฟล์สแกน): รัน OCR PDF เลือกภาษาต้นฉบับก่อน",
+            "ขั้นที่ 2: เปิด PDF Translator และอัปโหลดไฟล์ .pdf",
+            "ขั้นที่ 3: เลือกภาษาปลายทางที่ต้องการ",
+            "ขั้นที่ 4: แปลด้วย Chrome API, บริการที่ตั้งค่า หรือคีย์เซสชันของคุณ",
+            "ขั้นที่ 5: ตรวจตัวอย่างแล้วดาวน์โหลด Word (.docx) หรือ UTF-8 (.txt)"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "เคล็ดลับ RTL ตาราง และความเป็นส่วนตัว",
+          "paragraphs": [
+            "สำหรับภาษาอาหรับและอูรดู ให้เปิด .docx ใน Word แล้วตั้งทิศทางย่อหน้าเป็น RTL",
+            "แยกตารางตัวเลขด้วย PDF to Excel และปิดข้อมูลลับด้วย Redact Sensitive Information ก่อนแปลผ่านคลาวด์",
+            "สำหรับสัญญาทางกฎหมาย เอกสารการแพทย์ หรือใบรับรองราชการ แนะนำให้ตรวจทานฉบับร่างจาก AI อีกครั้งก่อนใช้งานจริงเพื่อความถูกต้องของศัพท์เฉพาะและตัวเลขสำคัญ",
+            "ก่อนนำเอกสารที่แปลไปใช้งานจริง ควรตรวจทานชื่อเฉพาะ วันที่ ตัวเลข และคำศัพท์สำคัญเทียบกับต้นฉบับทีละย่อหน้า และตรวจสอบการจัดวางหน้าสำหรับภาษาที่อ่านจากขวาไปซ้ายอย่างอาหรับและอูรดูเสมอ"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "แปลไฟล์ PDF ที่สแกนได้ไหม?",
+          "answer": "ได้ ให้ผ่าน OCR PDF ก่อนแล้วจึงนำไฟล์มาแปล"
+        },
+        {
+          "question": "ดาวน์โหลดไฟล์รูปแบบใดได้บ้าง?",
+          "answer": "รับได้ทั้ง Word (.docx) และข้อความ UTF-8 (.txt)"
+        },
+        {
+          "question": "ถ้าไม่มี AI ในเครื่องหรือคีย์เซิร์ฟเวอร์ทำอย่างไร?",
+          "answer": "ระบบจะแจ้งตามจริงและให้ใส่คีย์ Gemini หรือ OpenAI ของคุณเองได้"
+        }
+      ],
+      "conclusion": [
+        "การประกอบย่อหน้า OCR และส่งออก .docx ทำให้การแปล PDF แม่นยำยิ่งขึ้น ลองใช้ PDF Translator บน PDF-Converter7 วันนี้"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "vi",
+      "slug": "dich-pdf-online-da-ngon-ngu-xuat-word",
+      "title": "Dịch PDF: chuyển ngữ tài liệu PDF nhiều trang sang Word",
+      "shortTitle": "Hướng dẫn dịch PDF",
+      "category": "Hướng dẫn AI & ngôn ngữ",
+      "tags": [
+        "Dịch PDF",
+        "PDF đa ngôn ngữ",
+        "Dịch AI",
+        "OCR"
+      ],
+      "seoTitle": "Dịch PDF online: Chuyển ngữ tài liệu sang Word",
+      "seoDescription": "Dịch file PDF nhiều trang giữ nguyên đoạn văn và xuất Word (.docx) hoặc văn bản UTF-8 chỉnh sửa được, kèm mẹo OCR cho bản quét và RTL.",
+      "keywords": [
+        "dịch PDF",
+        "dịch PDF online",
+        "AI dịch PDF",
+        "dịch PDF scan"
+      ],
+      "featuredImageAlt": "Dịch tài liệu PDF nhiều trang sang nhiều ngôn ngữ khác nhau",
+      "visualGuideAlt": "Quy trình dịch PDF gồm nối câu, AI cục bộ Chrome và hỗ trợ LTR/RTL",
+      "visualGuideCaption": "Tái tạo đoạn văn khắc phục dòng ngắt lỗi; AI cục bộ Chrome dịch riêng tư không đẩy lên đám mây.",
+      "excerpt": "Ngừng dán từng dòng đứt gãy: nối lại đoạn văn, chạy OCR bản quét và tải Word (.docx) chỉnh sửa dễ dàng.",
+      "readTime": "4 phút",
+      "intro": [
+        "Đọc tài liệu ngoại ngữ là việc quen thuộc với sinh viên, nhà nghiên cứu và doanh nghiệp. Tuy nhiên sao chép thẳng từ PDF thường làm đứt câu ở cuối dòng.",
+        "Tài liệu scan chỉ chứa điểm ảnh nên luôn cần OCR trước khi dịch."
+      ],
+      "sections": [
+        {
+          "heading": "Vì sao ngắt dòng PDF làm hỏng bản dịch",
+          "paragraphs": [
+            "Mô hình dịch nơ-ron cần cả câu trọn vẹn để chia thì và đặt dấu câu chuẩn xác.",
+            "PDF-Converter7 ghép lại các dòng theo tọa độ cục bộ thành đoạn văn liền mạch trước khi dịch từng trang."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "AI trên thiết bị so với API đám mây",
+              "paragraphs": [
+                "Khi trình duyệt hỗ trợ Translator API của Chrome, bản dịch chạy cục bộ; ngược lại bạn có thể dùng endpoint an toàn hoặc khóa Gemini/OpenAI riêng."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Từng bước: dịch PDF số hoặc PDF scan",
+          "paragraphs": [
+            "Tạo bản nháp Word dễ hiệu đính chỉ với vài bước:"
+          ],
+          "bullets": [
+            "Bước 1 (nếu là bản scan): Chạy OCR PDF theo đúng ngôn ngữ gốc trước.",
+            "Bước 2: Mở PDF Translator và tải tệp .pdf.",
+            "Bước 3: Chọn ngôn ngữ đích cần dịch.",
+            "Bước 4: Chạy bằng API Chrome, dịch vụ cấu hình hoặc khóa phiên riêng.",
+            "Bước 5: Xem trước rồi tải Word (.docx) hoặc UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Mẹo RTL, bảng số liệu và quyền riêng tư",
+          "paragraphs": [
+            "Với chữ phải sang trái như Ả Rập hoặc Urdu, mở file .docx trong Word và bật hướng đoạn RTL.",
+            "Tách riêng bảng số bằng PDF to Excel và che thông tin mật bằng Redact Sensitive Information trước khi gửi đám mây.",
+            "Đối với hợp đồng pháp lý, hồ sơ y tế hoặc giấy tờ công chứng, hãy xem bản dịch AI là bản nháp nhanh và kiểm tra lại thuật ngữ chuyên ngành cùng số liệu trước khi nộp chính thức.",
+            "Trước khi sử dụng bản dịch cho công việc chính thức, bạn nên đối chiếu tên riêng, ngày tháng, số liệu và thuật ngữ chuyên ngành với tài liệu gốc, đồng thời kiểm tra căn lề đoạn văn đối với các ngôn ngữ viết từ phải sang trái như tiếng Ả Rập hoặc Urdu."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có dịch được PDF scan ngoại ngữ không?",
+          "answer": "Có, chạy OCR PDF trước rồi mở file đã nhận dạng trong PDF Translator."
+        },
+        {
+          "question": "Tải về được định dạng nào?",
+          "answer": "Bạn nhận cả Word (.docx) chỉnh sửa được lẫn tệp UTF-8 (.txt)."
+        },
+        {
+          "question": "Không có AI cục bộ hay khóa máy chủ thì sao?",
+          "answer": "Công cụ báo rõ ràng và cho phép nhập khóa Gemini/OpenAI riêng."
+        }
+      ],
+      "conclusion": [
+        "Nối đoạn văn, OCR trung thực và xuất .docx giúp việc dịch PDF chính xác hơn. Thử PDF Translator trên PDF-Converter7 ngay."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "sv",
+      "slug": "pdf-oversattare-online-flersprakiga-dokument",
+      "title": "PDF-översättare: översätt PDF-dokument till andra språk",
+      "shortTitle": "Guide för PDF-översättare",
+      "category": "AI- och språkguider",
+      "tags": [
+        "PDF-översättare",
+        "Flerspråkig PDF",
+        "AI-översättning",
+        "OCR"
+      ],
+      "seoTitle": "PDF-översättare: Översätt PDF-dokument online",
+      "seoDescription": "Översätt flersidiga PDF-filer med hela stycken intakta och exportera redigerbar Word (.docx) eller UTF-8-text, med praktiska tips för OCR och RTL.",
+      "keywords": [
+        "PDF översättare",
+        "översätt PDF online",
+        "AI PDF översättare",
+        "översätt skannad PDF"
+      ],
+      "featuredImageAlt": "Översättning av flersidiga PDF-dokument till olika språk",
+      "visualGuideAlt": "PDF-översättarens flöde med meningssammanslagning, lokal Chrome-AI och LTR/RTL-stöd",
+      "visualGuideCaption": "Styckeåterställning lagar trasiga radbrytningar; Chromes inbyggda AI översätter lokalt utan molnuppladdning.",
+      "excerpt": "Sluta klistra in brutna rader i översättare: bygg ihop stycken, använd OCR på skanningar och exportera redigerbar Word (.docx).",
+      "readTime": "4 min",
+      "intro": [
+        "Att arbeta på flera språk är vardag för studenter, forskare, importörer och globala team. Ändå klipper vanlig kopiering ur PDF-läsare av meningarna vid varje radslut så att översättningsprogram tappar grammatiken.",
+        "Dessutom består skannade intyg, fakturor och läroböcker bara av pixlar i stället för markerbar text, vilket kräver OCR innan du kan översätta dem."
+      ],
+      "sections": [
+        {
+          "heading": "Varför hårda PDF-radbrytningar förstör maskinöversättning",
+          "paragraphs": [
+            "Neurala översättningsmodeller behöver hela meningar för att välja rätt tempus, bisatser och skiljetecken. Hårda radbrytningar var sjunde ord skapar hackiga och onaturliga översättningar.",
+            "PDF-Converter7 åtgärdar detta genom att först lokalt foga samman textfragment efter koordinater till sammanhängande stycken innan varje sida översätts i rätt läsordning."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Lokal enhets-AI jämfört med moln-API",
+              "paragraphs": [
+                "När din webbläsare stöder Chromes inbyggda Translator-API sker översättningen lokalt på datorn; annars används transparent en säker AI-slutpunkt eller din egen Gemini/OpenAI-nyckel för sessionen."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: översätt digitala eller skannade PDF-filer",
+          "paragraphs": [
+            "Skapa ett lättredigerat Word-utkast för smidig korrigering:"
+          ],
+          "bullets": [
+            "Steg 1 (endast skanningar): Kör först OCR PDF med källspråket valt så att texten blir markerbar.",
+            "Steg 2: Öppna PDF Translator på PDF-Converter7 och ladda upp din .pdf-fil.",
+            "Steg 3: Välj målspråk som svenska, engelska, spanska, franska, tyska, arabiska, urdu, hindi, kinesiska eller japanska.",
+            "Steg 4: Kör översättningen via Chromes lokala API, konfigurerad tjänst eller din egen sessionsnyckel.",
+            "Steg 5: Granska förhandsgranskningen och ladda ner både redigerbar Word (.docx) och UTF-8-text (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Tips för RTL-språk, tabeller och integritet",
+          "paragraphs": [
+            "För höger-till-vänsterspråk som arabiska och urdu öppnar du .docx-filen i Word eller Google Docs och slår om styckeriktningen till RTL för naturlig läsning.",
+            "Plocka ut ekonomiska tabeller separat via PDF to Excel eller Extract Tables From PDF så att siffror inte blandas med löptext. Dölj känsliga uppgifter med Redact Sensitive Information innan eventuell molnöversättning.",
+            "För juridiska avtal, medicinska intyg och officiella handlingar bör du alltid låta en människa kontrolläsa det översatta Word-utkastet så att facktermer och belopp blir helt korrekta.",
+            "Jämför alltid egennamn, datum, belopp och facktermer med originalet innan du delar översättningen, och kontrollera högerjusteringen för språk som arabiska och urdu."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan PDF Translator hantera skannade PDF-filer?",
+          "answer": "Ja: kör först OCR PDF med rätt originalspråk och öppna sedan den sökbara filen i PDF Translator."
+        },
+        {
+          "question": "Vilka filformat får jag efter översättningen?",
+          "answer": "Du får både ett redigerbart Microsoft Word-dokument (.docx) och vanlig UTF-8-text (.txt)."
+        },
+        {
+          "question": "Vad händer om lokal AI eller servernyckel saknas?",
+          "answer": "Verktyget meddelar detta ärligt och låter dig ange din egen Gemini- eller OpenAI-nyckel utan fejkad utdata."
+        }
+      ],
+      "conclusion": [
+        "Styckeåterställning, ärlig OCR och ren .docx-export gör flerspråkig PDF-översättning smidig och pålitlig. Testa PDF Translator på PDF-Converter7 i dag."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "ca",
+      "slug": "traductor-pdf-en-linia-traduir-documents-multilingues",
+      "title": "Traductor de PDF: tradueix documents PDF a diversos idiomes",
+      "shortTitle": "Guia del traductor PDF",
+      "category": "Guies d'IA i idiomes",
+      "tags": [
+        "Traductor PDF",
+        "PDF multilingüe",
+        "Traducció IA",
+        "OCR"
+      ],
+      "seoTitle": "Traductor de PDF: Tradueix documents en línia",
+      "seoDescription": "Tradueix PDF multipàgina mantenint paràgrafs sencers i exporta Word (.docx) o text UTF-8 editables, amb consells d'OCR per a escanejos i RTL.",
+      "keywords": [
+        "traductor PDF",
+        "traduir PDF en línia",
+        "traductor IA PDF",
+        "traduir PDF escanejat"
+      ],
+      "featuredImageAlt": "Traducció de documents PDF multipàgina a diverses llengües",
+      "visualGuideAlt": "Flux del traductor PDF amb unió de frases, IA local Chrome i suport LTR/RTL",
+      "visualGuideCaption": "La reconstrucció de frases arregla els salts trencats; la IA local de Chrome tradueix sense núvol si hi és disponible.",
+      "excerpt": "Deixa de copiar línies tallades: reconstrueix paràgrafs, aplica OCR a escanejos i exporta Word (.docx) o text net.",
+      "readTime": "4 min",
+      "intro": [
+        "Treballar amb documents en altres idiomes és habitual per a estudiants, investigadors, importadors i equips remots. Tot i això, copiar directament d'un lector PDF talla les frases al final de cada línia i confon els traductors.",
+        "A més, certificats, factures i capítols escanejats només guarden píxels i necessiten OCR previ abans de poder traduir-los."
+      ],
+      "sections": [
+        {
+          "heading": "Per què els salts de línia del PDF espatllen la traducció",
+          "paragraphs": [
+            "Els models neuronals necessiten frases completes per encertar temps verbals, subordinades i puntuació. Els salts rígids cada set paraules donen un resultat tallat i poc natural.",
+            "PDF-Converter7 recompone primer els fragments localment segons les seves coordenades en paràgrafs continus abans de traduir cada pàgina."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "IA integrada al dispositiu davant API al núvol",
+              "paragraphs": [
+                "Si el navegador admet l'API local Translator de Chrome, la traducció es fa localment; altrament pots fer servir el servei segur configurat o la teva pròpia clau Gemini/OpenAI de sessió amb transparència."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: traduir un PDF digital o escanejat",
+          "paragraphs": [
+            "Prepara un esborrany editable en Word llest per revisar:"
+          ],
+          "bullets": [
+            "Pas 1 (només escanejos): Executa primer OCR PDF amb l'idioma original per crear text seleccionable.",
+            "Pas 2: Obre PDF Translator a PDF-Converter7 i puja el document .pdf.",
+            "Pas 3: Tria l'idioma de destinació: català, anglès, espanyol, francès, alemany, àrab, urdú, hindi, xinès o japonès.",
+            "Pas 4: Tradueix amb l'API de Chrome, el servei configurat o la teva clau de sessió.",
+            "Pas 5: Revisa la previsualització i descarrega Word (.docx) o text UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Consells pràctics per a RTL, taules i privadesa",
+          "paragraphs": [
+            "Per a idiomes de dreta a esquerra com àrab o urdú, obre el .docx a Word o Google Docs i activa la direcció de paràgraf RTL per llegir amb comoditat.",
+            "Extreu les taules numèriques apart amb PDF to Excel o Extract Tables From PDF per evitar que les xifres es barregin. Tapa dades sensibles amb Redact Sensitive Information abans de fer servir serveis al núvol."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF Translator pot traduir PDFs escanejats?",
+          "answer": "Sí: passa primer OCR PDF amb l'idioma d'origen i després obre el fitxer cercable a PDF Translator."
+        },
+        {
+          "question": "Quins formats obtinc després de traduir?",
+          "answer": "Descarregues tant un document Microsoft Word (.docx) editable com text pla UTF-8 (.txt)."
+        },
+        {
+          "question": "Què passa sense IA local ni clau de servidor?",
+          "answer": "L'eina t'avisa sincerament i permet afegir la teva clau Gemini o OpenAI sense mostrar traducció falsa."
+        }
+      ],
+      "conclusion": [
+        "Reconstrucció de paràgrafs, OCR i exportació .docx fan que traduir PDFs llargs sigui segur i fiable. Prova PDF Translator a PDF-Converter7 avui."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "bg",
+      "slug": "prevodach-na-pdf-onlajn-prevod-dokumenti",
+      "title": "PDF преводач: превеждайте многостранични PDF документи",
+      "shortTitle": "Ръководство за PDF преводач",
+      "category": "Ръководства за ИИ и езици",
+      "tags": [
+        "PDF преводач",
+        "Многоезичен PDF",
+        "ИИ превод",
+        "OCR"
+      ],
+      "seoTitle": "PDF преводач: Преведете документи онлайн",
+      "seoDescription": "Превеждайте многостранични PDF със запазени абзаци и сваляйте редактируем Word (.docx) или UTF-8 текст, с практични съвети за OCR и RTL.",
+      "keywords": [
+        "PDF преводач",
+        "превод на PDF онлайн",
+        "ИИ преводач PDF",
+        "превод на сканиран PDF"
+      ],
+      "featuredImageAlt": "Превод на многостранични PDF документи на различни езици",
+      "visualGuideAlt": "Процес на PDF преводача със сливане на изречения, локален Chrome ИИ и поддръжка LTR/RTL",
+      "visualGuideCaption": "Възстановяването на абзаци премахва счупените редове; вграденият Chrome ИИ работи локално без облак.",
+      "excerpt": "Спрете да поставяте накъсани редове: съединете абзаците, пуснете OCR за сканове и изтеглете редактируем Word (.docx).",
+      "readTime": "4 мин",
+      "intro": [
+        "Работата с документи на различни езици е ежедневие за студенти, изследователи, вносители и международни екипи. Директното копиране от PDF четец обаче прекъсва изреченията в края на реда и обърква граматиката при превод.",
+        "Освен това сканираните удостоверения, фактури и учебници съдържат само пиксели вместо маркируем текст и изискват предварително OCR разпознаване."
+      ],
+      "sections": [
+        {
+          "heading": "Защо твърдите нови редове в PDF развалят превода",
+          "paragraphs": [
+            "Невронните модели за превод разчитат на пълни изречения за точно съгласуване на глаголните времена и пунктуацията. Грубите нови редове през няколко думи правят текста накъсан и неестествен.",
+            "PDF-Converter7 първо локално свързва текстовите фрагменти по координати в логически абзаци и едва след това превежда всяка страница в правилен ред на четене."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Локален ИИ в браузъра срещу облачен API",
+              "paragraphs": [
+                "Когато браузърът поддържа вградения Translator API на Chrome, преводът остава на устройството ви; иначе прозрачно се ползва защитена ИИ услуга или ваш собствен сесиен ключ за Gemini или OpenAI."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: превод на дигитален или сканиран PDF",
+          "paragraphs": [
+            "Получете редактируема чернова в Word, готова за проверка:"
+          ],
+          "bullets": [
+            "Стъпка 1 (само при сканове): Пуснете първо OCR PDF с изходния език, за да създадете маркируем текст.",
+            "Стъпка 2: Отворете PDF Translator в PDF-Converter7 и качете вашия .pdf файл.",
+            "Стъпка 3: Изберете целевия език — български, английски, испански, френски, немски, арабски, урду, хинди, китайски или японски.",
+            "Стъпка 4: Стартирайте чрез API на Chrome, конфигурирана услуга или собствен ключ за сесия.",
+            "Стъпка 5: Прегледайте резултата и изтеглете Word (.docx) и чист UTF-8 текст (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Съвети за RTL писменост, таблици и поверителност",
+          "paragraphs": [
+            "За езици отдясно наляво като арабски и урду отворете .docx в Word или Google Docs и превключете посоката на абзаца на RTL.",
+            "Финансовите таблици извличайте отделно чрез PDF to Excel или Extract Tables From PDF, за да не се смесват числа с текст. Скрийте личните данни с Redact Sensitive Information преди облачен превод.",
+            "При правни договори, медицински документи и официални удостоверения винаги преглеждайте машинния превод с човек, за да гарантирате точността на терминологията."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Поддържа ли PDF Translator сканирани чуждоезични PDF файлове?",
+          "answer": "Да: първо минете през OCR PDF с оригиналния език, после качете търсещия се PDF в PDF Translator."
+        },
+        {
+          "question": "Какви формати ще изтегля след превода?",
+          "answer": "Получавате както редактируем Microsoft Word (.docx), така и текстов файл UTF-8 (.txt)."
+        },
+        {
+          "question": "Какво става без локален ИИ или сървърен ключ?",
+          "answer": "Инструментът уведомява честно и позволява да въведете ваш ключ Gemini или OpenAI без фалшив превод."
+        }
+      ],
+      "conclusion": [
+        "Възстановяването на абзаци, честният OCR и износът в .docx правят превода на дълги PDF файлове надежден и удобен. Опитайте PDF Translator в PDF-Converter7 днес."
+      ]
+    },
+    "el": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "el",
+      "slug": "metafrastis-pdf-online-polygloossa-engrafa",
+      "title": "Μεταφραστής PDF: μεταφράστε πολυσέλιδα PDF σε άλλες γλώσσες",
+      "shortTitle": "Οδηγός μεταφραστή PDF",
+      "category": "Οδηγοί AI και γλωσσών",
+      "tags": [
+        "Μεταφραστής PDF",
+        "Πολύγλωσσο PDF",
+        "Μετάφραση AI",
+        "OCR"
+      ],
+      "seoTitle": "Μεταφραστής PDF: Μετάφραση εγγράφων online",
+      "seoDescription": "Μεταφράστε πολυσέλιδα PDF κρατώντας ενιαίες παραγράφους και εξάγετε επεξεργάσιμο Word (.docx) ή κείμενο UTF-8, με συμβουλές OCR και RTL.",
+      "keywords": [
+        "μεταφραστής PDF",
+        "μετάφραση PDF online",
+        "AI μεταφραστής PDF",
+        "μετάφραση σκαναρισμένου PDF"
+      ],
+      "featuredImageAlt": "Μετάφραση πολυσέλιδων εγγράφων PDF σε διαφορετικές γλώσσες",
+      "visualGuideAlt": "Διαδικασία μεταφραστή PDF με ένωση προτάσεων, τοπική AI του Chrome και υποστήριξη LTR/RTL",
+      "visualGuideCaption": "Η ανασύνθεση παραγράφων διορθώνει τις κομμένες γραμμές· η τοπική AI του Chrome μεταφράζει ιδιωτικά.",
+      "excerpt": "Σταματήστε να επικολλάτε σπασμένες γραμμές: ενώστε παραγράφους, εφαρμόστε OCR σε σαρώσεις και εξάγετε καθαρό Word (.docx).",
+      "readTime": "4 λεπτά",
+      "intro": [
+        "Η εργασία με ξενόγλωσσα έγγραφα είναι καθημερινή για φοιτητές, ερευνητές, εισαγωγείς και διεθνείς ομάδες. Όμως η απευθείας αντιγραφή από αναγνώστη PDF κόβει τις προτάσεις στο τέλος κάθε γραμμής και μπερδεύει τη μηχανική μετάφραση.",
+        "Επιπλέον, σκαναρισμένα πιστοποιητικά, τιμολόγια και κεφάλαια βιβλίων περιέχουν μόνο pixel αντί για κείμενο και απαιτούν OCR πριν μεταφραστούν."
+      ],
+      "sections": [
+        {
+          "heading": "Γιατί οι αλλαγές γραμμής του PDF χαλάνε τη μετάφραση",
+          "paragraphs": [
+            "Τα νευρωνικά μοντέλα μετάφρασης στηρίζονται σε πλήρεις προτάσεις για σωστή σύνταξη και στίξη. Οι σκληρές αλλαγές γραμμής ανά λίγες λέξεις δημιουργούν αποσπασματικό και αφύσικο κείμενο.",
+            "Το PDF-Converter7 συνδέει πρώτα τοπικά τα κομμένα τμήματα βάσει συντεταγμένων σε λογικές παραγράφους πριν προχωρήσει στη μετάφραση κάθε σελίδας με σωστή σειρά."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Τοπική AI στη συσκευή έναντι υπηρεσίας cloud",
+              "paragraphs": [
+                "Όταν ο browser υποστηρίζει το ενσωματωμένο Translator API του Chrome, η μετάφραση μένει στη συσκευή σας· αλλιώς χρησιμοποιείται διαφανώς μια ασφαλής πύλη AI ή το δικό σας κλειδί Gemini/OpenAI."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: μετάφραση ψηφιακού ή σκαναρισμένου PDF",
+          "paragraphs": [
+            "Δημιουργήστε ένα καθαρό προσχέδιο Word έτοιμο για έλεγχο:"
+          ],
+          "bullets": [
+            "Βήμα 1 (μόνο για σαρώσεις): Τρέξτε πρώτα το OCR PDF στη γλώσσα προέλευσης για αναγνώριση κειμένου.",
+            "Βήμα 2: Ανοίξτε το PDF Translator στο PDF-Converter7 και ανεβάστε το αρχείο .pdf.",
+            "Βήμα 3: Διαλέξτε γλώσσα στόχο όπως ελληνικά, αγγλικά, ισπανικά, γαλλικά, γερμανικά, αραβικά, ουρντού, χίντι, κινέζικα ή ιαπωνικά.",
+            "Βήμα 4: Εκτελέστε μέσω API του Chrome, ρυθμισμένης υπηρεσίας ή προσωπικού κλειδιού συνεδρίας.",
+            "Βήμα 5: Ελέγξτε την προεπισκόπηση και κατεβάστε Word (.docx) ή απλό κείμενο UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Συμβουλές για RTL, πίνακες και ιδιωτικότητα",
+          "paragraphs": [
+            "Για γλώσσες από δεξιά προς αριστερά όπως αραβικά και ουρντού, ανοίξτε το .docx στο Word ή στο Google Docs και ενεργοποιήστε κατεύθυνση παραγράφου RTL.",
+            "Εξάγετε χωριστά τους αριθμητικούς πίνακες μέσω PDF to Excel ή Extract Tables From PDF ώστε να μη μπερδεύονται τα ποσά. Καλύψτε ευαίσθητα στοιχεία με Redact Sensitive Information πριν από cloud μετάφραση.",
+            "Για νομικές συμβάσεις, ιατρικά έγγραφα και επίσημα πιστοποιητικά καλό είναι να γίνεται ανθρώπινη επιμέλεια του μεταφρασμένου προσχεδίου πριν από την υποβολή."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Μπορεί το PDF Translator να μεταφράσει σκαναρισμένα PDF;",
+          "answer": "Ναι: περάστε πρώτα τη σάρωση από το OCR PDF στη γλώσσα της και έπειτα ανοίξτε το αρχείο στο PDF Translator."
+        },
+        {
+          "question": "Ποιες μορφές αρχείων κατεβαίνουν στο τέλος;",
+          "answer": "Λαμβάνετε τόσο επεξεργάσιμο έγγραφο Microsoft Word (.docx) όσο και αρχείο κειμένου UTF-8 (.txt)."
+        },
+        {
+          "question": "Τι συμβαίνει αν δεν υπάρχει τοπική AI ή κλειδί διακομιστή;",
+          "answer": "Το εργαλείο ενημερώνει ειλικρινά και δέχεται το δικό σας κλειδί Gemini ή OpenAI χωρίς ψεύτικο κείμενο."
+        }
+      ],
+      "conclusion": [
+        "Η αναδόμηση παραγράφων, το OCR και η εξαγωγή .docx καθιστούν τη μετάφραση PDF εύκολη και αξιόπιστη. Δοκιμάστε το PDF Translator στο PDF-Converter7 σήμερα."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "uk",
+      "slug": "perekladach-pdf-onlajn-pereklad-dokumentiv",
+      "title": "Перекладач PDF: переклад багатосторінкових документів",
+      "shortTitle": "Гід із перекладу PDF",
+      "category": "Посібники з ШІ та мов",
+      "tags": [
+        "Перекладач PDF",
+        "Багатомовний PDF",
+        "ШІ-переклад",
+        "OCR"
+      ],
+      "seoTitle": "Перекладач PDF: Перекладіть документи онлайн",
+      "seoDescription": "Перекладайте багатосторінкові PDF зі збереженням цілісних абзаців і завантажуйте редагований Word (.docx) або UTF-8 текст, із порадами OCR та RTL.",
+      "keywords": [
+        "перекладач PDF",
+        "перекласти PDF онлайн",
+        "ШІ перекладач PDF",
+        "переклад скану PDF"
+      ],
+      "featuredImageAlt": "Переклад багатосторінкових PDF-документів різними мовами",
+      "visualGuideAlt": "Конвеєр перекладача PDF: злиття речень, локальний ШІ Chrome та підтримка LTR/RTL",
+      "visualGuideCaption": "Відновлення абзаців прибирає розриви рядків, а вбудований ШІ Chrome перекладає локально без хмари.",
+      "excerpt": "Досить вставляти обірвані рядки: збирайте абзаци, запускайте OCR для сканів і експортуйте редагований Word (.docx).",
+      "readTime": "4 хв",
+      "intro": [
+        "Робота кількома мовами стала буденною для студентів, науковців, імпортерів та віддалених команд. Проте звичайне копіювання з переглядача PDF обриває речення наприкінці рядка й ламає граматику машинного перекладу.",
+        "Крім того, скановані довідки, рахунки й підручники містять лише пікселі замість тексту, тож потребують попереднього розпізнавання OCR."
+      ],
+      "sections": [
+        {
+          "heading": "Чому переноси рядків PDF псують переклад",
+          "paragraphs": [
+            "Нейромережевим перекладачам потрібні цілі речення, щоб правильно узгодити часи дієслів, підрядні частини та розділові знаки. Жорсткі переноси через кілька слів роблять текст уривчастим.",
+            "PDF-Converter7 спочатку локально об'єднує фрагменти за координатами у зв'язні абзаци й лише потім перекладає кожну сторінку в правильному порядку читання."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Локальний ШІ у браузері проти хмарного API",
+              "paragraphs": [
+                "Коли браузер підтримує вбудований Translator API у Chrome, переклад іде локально на пристрої; інакше прозоро застосовується захищений ШІ-шлюз або ваш особистий ключ сесії Gemini чи OpenAI."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокова інструкція: переклад цифрових і сканованих PDF",
+          "paragraphs": [
+            "Підготуйте охайну чернетку Word для швидкої вичитки й редагування:"
+          ],
+          "bullets": [
+            "Крок 1 (лише скани): Спочатку пропустіть файл через OCR PDF мовою оригіналу, щоб текст виділявся.",
+            "Крок 2: Відкрийте PDF Translator на PDF-Converter7 і завантажте документ .pdf.",
+            "Крок 3: Оберіть цільову мову — українську, англійську, іспанську, німецьку, арабську, урду, гінді, китайську або японську.",
+            "Крок 4: Запустіть переклад через API Chrome, налаштований сервіс чи власний ключ сесії.",
+            "Крок 5: Перевірте перегляд і збережіть редагований Word (.docx) або текст UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Поради для RTL-мов, таблиць і приватності",
+          "paragraphs": [
+            "Для мов із письмом справа наліво (арабська, урду) відкрийте .docx у Word або Google Docs і ввімкніть напрямок абзацу RTL для зручного читання.",
+            "Фінансові таблиці варто діставати окремо через PDF to Excel або Extract Tables From PDF, щоб цифри не плуталися з прозою. Перед хмарним перекладом приховайте конфіденційні дані через Redact Sensitive Information.",
+            "Для юридичних договорів, медичних висновків і офіційних довідок використовуйте переклад ШІ як швидку чернетку та обов’язково перевірте точність спеціальних термінів і чисел перед поданням.",
+            "Перед офіційним використанням перекладеного файла звірте власні назви, дати, суми та спеціальні терміни з оригіналом. Для арабської чи урду додатково перевірте вирівнювання справа наліво, порядок дужок і переноси рядків на мобільному екрані."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи підтримує PDF Translator скановані файли?",
+          "answer": "Так: спершу обробіть скан в OCR PDF із потрібною мовою оригіналу, а потім перекладіть отриманий PDF."
+        },
+        {
+          "question": "У яких форматах можна завантажити переклад?",
+          "answer": "Доступні редагований файл Microsoft Word (.docx) і простий текст UTF-8 (.txt)."
+        },
+        {
+          "question": "Що робити, якщо немає локального ШІ чи ключа сервера?",
+          "answer": "Інструмент чесно попередить і дозволить ввести власний ключ Gemini або OpenAI без підроблених результатів."
+        }
+      ],
+      "conclusion": [
+        "Збирання абзаців, чесний OCR і експорт у .docx роблять переклад багатомовних PDF зручним та надійним. Спробуйте PDF Translator на PDF-Converter7."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "ms",
+      "slug": "penterjemah-pdf-dalam-talian-pelbagai-bahasa",
+      "title": "Penterjemah PDF: Terjemah Dokumen PDF Pelbagai Bahasa",
+      "shortTitle": "Panduan Penterjemah PDF",
+      "category": "Panduan AI & Bahasa",
+      "tags": [
+        "Penterjemah PDF",
+        "PDF Pelbagai Bahasa",
+        "Terjemahan AI",
+        "OCR"
+      ],
+      "seoTitle": "Penterjemah PDF: Terjemah Dokumen Dalam Talian",
+      "seoDescription": "Terjemah PDF berbilang halaman dengan mengekalkan perenggan utuh serta eksport fail Word (.docx) atau teks UTF-8, lengkap dengan tip OCR dan RTL.",
+      "keywords": [
+        "penterjemah PDF",
+        "terjemah PDF dalam talian",
+        "AI penterjemah PDF",
+        "terjemah PDF imbasan"
+      ],
+      "featuredImageAlt": "Penterjemahan dokumen PDF berbilang halaman ke pelbagai bahasa",
+      "visualGuideAlt": "Aliran penterjemah PDF dengan cantuman ayat, pengesanan AI Chrome setempat dan sokongan LTR/RTL",
+      "visualGuideCaption": "Pembinaan semula ayat membaiki baris terputus; AI setempat Chrome menterjemah secara peribadi tanpa awan.",
+      "excerpt": "Berhenti menampal baris terpotong: cantumkan perenggan, guna OCR pada imbasan dan eksport Word (.docx) bersih.",
+      "readTime": "4 min",
+      "intro": [
+        "Bekerja merentas bahasa kini rutin bagi pelajar, penyelidik, pengimport dan pasukan global. Namun menyalin terus daripada pembaca PDF memutuskan ayat di hujung baris lalu mengelirukan tatabahasa terjemahan mesin.",
+        "Selain itu, sijil imbasan, invois kastam dan bab buku hanya menyimpan piksel bukan teks boleh pilih, jadi OCR diperlukan sebelum diterjemahkan."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Baris Terputus PDF Merosakkan Terjemahan",
+          "paragraphs": [
+            "Model terjemahan saraf bergantung pada ayat lengkap untuk memelihara kata kerja, klausa dan tanda baca. Pemisah baris keras setiap beberapa patah perkataan menjadikan hasil terasa janggal.",
+            "PDF-Converter7 menyambung semula serpihan baris secara setempat berdasarkan koordinat menjadi perenggan logik utuh sebelum menterjemahkan setiap halaman mengikut urutan bacaan."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "AI Peranti Setempat vs Titik Akhir Awan",
+              "paragraphs": [
+                "Jika pelayar menyokong API Translator terbina dalam Chrome, proses berjalan setempat pada peranti anda; jika tidak, titik akhir AI selamat atau kunci sesi Gemini/OpenAI peribadi digunakan secara telus."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Terjemah PDF Digital atau Imbasan",
+          "paragraphs": [
+            "Hasilkan draf Word boleh sunting untuk semakan mudah:"
+          ],
+          "bullets": [
+            "Langkah 1 (imbasan sahaja): Jalankan OCR PDF dahulu dengan bahasa sumber supaya teks boleh dipilih.",
+            "Langkah 2: Buka PDF Translator di PDF-Converter7 dan muat naik fail .pdf anda.",
+            "Langkah 3: Pilih bahasa sasaran seperti Melayu, Inggeris, Sepanyol, Perancis, Jerman, Arab, Urdu, Hindi, Cina atau Jepun.",
+            "Langkah 4: Terjemah melalui API tempatan Chrome, perkhidmatan terkonfigurasi atau kunci sesi anda.",
+            "Langkah 5: Semak pratonton dan muat turun Word (.docx) atau teks UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Tip untuk Bahasa RTL, Jadual dan Privasi",
+          "paragraphs": [
+            "Untuk bahasa kanan-ke-kiri seperti Arab dan Urdu, buka fail .docx dalam Word atau Google Docs lalu aktifkan arah perenggan RTL untuk bacaan semula jadi.",
+            "Ekstrak jadual kewangan secara berasingan menggunakan PDF to Excel atau Extract Tables From PDF supaya angka tidak bercampur dengan perenggan. Padam data sulit dengan Redact Sensitive Information sebelum terjemahan awan.",
+            "Bagi kontrak undang-undang, laporan perubatan atau dokumen rasmi, semak semula draf terjemahan AI bersama penutur mahir bagi memastikan istilah tepat."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bolehkah PDF Translator menterjemahkan PDF hasil imbasan?",
+          "answer": "Ya: jalankan OCR PDF dahulu dengan bahasa asal, kemudian buka fail boleh cari tersebut di PDF Translator."
+        },
+        {
+          "question": "Format fail apakah yang saya terima selepas tamat?",
+          "answer": "Anda mendapat dokumen Microsoft Word (.docx) boleh sunting serta teks biasa UTF-8 (.txt)."
+        },
+        {
+          "question": "Apakah berlaku jika AI setempat atau kunci pelayan tiada?",
+          "answer": "Alat memaklumkan dengan jujur dan membenarkan kunci Gemini atau OpenAI peribadi tanpa menghasilkan teks palsu."
+        }
+      ],
+      "conclusion": [
+        "Pembinaan semula perenggan, OCR jujur dan eksport .docx menjadikan terjemahan PDF berbilang bahasa jauh lebih lancar. Cuba PDF Translator di PDF-Converter7 hari ini."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "cs",
+      "slug": "prekladac-pdf-online-preklad-dokumentu",
+      "title": "Překladač PDF: překlad vícestránkových dokumentů do jiných jazyků",
+      "shortTitle": "Průvodce překladačem PDF",
+      "category": "Průvodce AI a jazyky",
+      "tags": [
+        "Překladač PDF",
+        "Vícejazyčné PDF",
+        "AI překlad",
+        "OCR"
+      ],
+      "seoTitle": "Překladač PDF: Přeložte dokumenty online",
+      "seoDescription": "Překládejte vícestránkové soubory PDF se zachováním celých odstavců a exportujte upravitelný Word (.docx) nebo text UTF-8, včetně tipů pro OCR a RTL.",
+      "keywords": [
+        "překladač PDF",
+        "přeložit PDF online",
+        "AI překladač PDF",
+        "překlad skenovaného PDF"
+      ],
+      "featuredImageAlt": "Překlad vícestránkových dokumentů PDF do různých jazyků",
+      "visualGuideAlt": "Proces překladače PDF se spojováním vět, lokální AI Chrome a podporou LTR/RTL",
+      "visualGuideCaption": "Rekonstrukce vět opravuje rozbité zalomení řádků; vestavěná AI Chrome překládá lokálně bez cloudu.",
+      "excerpt": "Přestaňte vkládat utržené řádky: spojte odstavce, spusťte OCR na skeny a stáhněte čistý upravitelný Word (.docx).",
+      "readTime": "4 min",
+      "intro": [
+        "Práce s cizojazyčnými podklady je běžná pro studenty, výzkumníky, dovozce i vzdálené týmy. Přímé kopírování ze čtečky PDF však láme věty na konci řádku a narušuje gramatiku strojového překladu.",
+        "Naskenovaná potvrzení, celní faktury i kapitoly učebnic navíc obsahují jen pixely místo označitelného textu, takže před překladem vyžadují OCR."
+      ],
+      "sections": [
+        {
+          "heading": "Proč tvrdé konce řádků v PDF kazí překlad",
+          "paragraphs": [
+            "Neuronové překladové modely potřebují celé věty ke správné volbě časů, vedlejších vět i interpunkce. Tvrdé zalomení každých pár slov vede k trhanému a nepřirozenému výsledku.",
+            "PDF-Converter7 nejprve lokálně pospojuje fragmenty podle souřadnic do souvislých odstavců a teprve poté přeloží každou stránku v přirozeném pořadí čtení."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Lokální AI v prohlížeči oproti cloudovému API",
+              "paragraphs": [
+                "Pokud prohlížeč podporuje vestavěné API Translator v Chrome, překlad proběhne zcela lokálně; jinak lze transparentně využít zabezpečený AI endpoint nebo vlastní relační klíč Gemini či OpenAI."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: překlad digitálního nebo skenovaného PDF",
+          "paragraphs": [
+            "Vytvořte upravitelný koncept ve Wordu připravený ke kontrole:"
+          ],
+          "bullets": [
+            "Krok 1 (jen skeny): Nejdříve spusťte OCR PDF s původním jazykem, abyste získali označitelný text.",
+            "Krok 2: Otevřete PDF Translator na PDF-Converter7 a nahrajte soubor .pdf.",
+            "Krok 3: Zvolte cílový jazyk — češtinu, angličtinu, španělštinu, francouzštinu, němčinu, arabštinu, urdštinu, hindštinu, čínštinu nebo japonštinu.",
+            "Krok 4: Přeložte přes API Chrome, nastavenou službu nebo vlastní relační klíč.",
+            "Krok 5: Zkontrolujte náhled a stáhněte Word (.docx) nebo prostý text UTF-8 (.txt)."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Tipy pro RTL písmo, tabulky a ochranu soukromí",
+          "paragraphs": [
+            "Pro jazyky psané zprava doleva jako arabština a urdština otevřete .docx ve Wordu nebo Google Docs a přepněte směr odstavce na RTL.",
+            "Finanční tabulky extrahujte zvlášť nástrojem PDF to Excel nebo Extract Tables From PDF, aby se čísla nemíchala s textem. Citlivé údaje před cloudovým překladem začerněte přes Redact Sensitive Information.",
+            "U právních smluv, lékařských zpráv nebo úředních listin berte strojový překlad jako rychlý koncept a před oficiálním podáním vždy zkontrolujte odborné termíny i čísla.",
+            "Před oficiálním použitím přeloženého PDF porovnejte vlastní jména, data, částky a odborné výrazy s originálem a u jazyků psaných zprava doleva, jako je arabština nebo urdština, zkontrolujte také správné zarovnání odstavců."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Zvládne PDF Translator přeložit naskenovaná PDF?",
+          "answer": "Ano: nejdříve projděte OCR PDF se správným zdrojovým jazykem a poté vložte prohledávatelný soubor do PDF Translator."
+        },
+        {
+          "question": "Jaké formáty získám po dokončení překladu?",
+          "answer": "Stáhnete jak upravitelný dokument Microsoft Word (.docx), tak prostý text UTF-8 (.txt)."
+        },
+        {
+          "question": "Co když chybí lokální AI i klíč serveru?",
+          "answer": "Nástroj vás otevřeně upozorní a umožní zadat vlastní klíč Gemini nebo OpenAI bez falešných výstupů."
+        }
+      ],
+      "conclusion": [
+        "Rekonstrukce odstavců, poctivé OCR a export do .docx dělají překlad vícejazyčných PDF jednoduchý a spolehlivý. Vyzkoušejte PDF Translator na PDF-Converter7 dnes."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-20",
+      "sourceSlug": "pdf-translator-multilingual-guide",
+      "locale": "ur",
+      "slug": "pdf-translator-urdu-mukhtalif-zabanon-mein-tarjuma",
+      "title": "PDF ٹرانسلیٹر: مختلف زبانوں میں PDF کا درست ترجمہ کریں",
+      "shortTitle": "PDF ٹرانسلیٹر گائیڈ",
+      "category": "AI اور زبان گائیڈز",
+      "tags": [
+        "PDF ٹرانسلیٹر",
+        "ترجمہ",
+        "AI ٹرانسلیشن",
+        "OCR"
+      ],
+      "seoTitle": "PDF ٹرانسلیٹر: آن لائن PDF ترجمہ اور Word برآمد",
+      "seoDescription": "پیراگراف ترتیب برقرار رکھ کر PDF دستاویزات کا ترجمہ کریں اور قابلِ ترمیم Word (.docx) یا UTF-8 ٹیکسٹ حاصل کریں—اسکین OCR اور RTL رہنمائی کے ساتھ۔",
+      "keywords": [
+        "PDF translate kaise karen",
+        "PDF translator Urdu",
+        "scan PDF tarjuma tarika",
+        "AI PDF translator"
+      ],
+      "featuredImageAlt": "کثیر لسانی PDF دستاویزات کا مختلف زبانوں میں ترجمہ",
+      "visualGuideAlt": "جملوں کا جوڑ، Chrome لوکل AI اور LTR/RTL سپورٹ والا PDF ٹرانسلیٹر فلو",
+      "visualGuideCaption": "پیراگراف کی ازسرِنو ترتیب ٹوٹی سطریں درست کرتی ہے اور Chrome لوکل AI ڈیٹا محفوظ رکھتی ہے۔",
+      "excerpt": "ٹوٹی ہوئی سطریں کاپی karna چھوڑیں: پیراگراف جوڑیں، اسکین پر OCR چلائیں اور قابلِ ترمیم Word (.docx) حاصل کریں۔",
+      "readTime": "4 منٹ",
+      "intro": [
+        "مختلف زبانوں میں موجود PDF فائلیں پڑھنا طلبہ، محققین اور کاروباری افراد کی روزمرہ ضرورت ہے۔ مگر سیدھا کاپی کرنے پر سطر کے آخر mein جملہ ٹوٹ جاتا ہے۔",
+        "اسکین شدہ اسناد اور رسیدیں صرف تصویر ہوتی ہیں جنہیں ترجمے سے پہلے OCR سے گزارنا ضروری ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "PDF کے لائن بریک ترجمہ کیوں خراب کرتے ہیں",
+          "paragraphs": [
+            "جدید ترجمہ ماڈلز کو درست جملہ بنانے کے لیے مکمل عبارت درکار ہوتی ہے۔ ہر چند الفاظ بعد لائن ٹوٹنے سے مفہوم بگڑ جاتا ہے۔",
+            "PDF-Converter7 پہلے لوکل کوآرڈینیٹ سے ٹوٹی سطریں جوڑ کر مکمل پیراگراف بناتا ہے اور پھر صفحہ بہ صفحہ ترجمہ کرتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ڈیوائس AI بمقابلہ کلاؤڈ API",
+              "paragraphs": [
+                "Chrome کی بلٹ اِن Translator API دستیاب ہو تو ترجمہ لوکل چلتا ہے، ورنہ آپ محفوظ سرور سروس یا اپنی Gemini/OpenAI کلید استعمال کر سکتے ہیں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار طریقہ: PDF ترجمہ kaise karen",
+          "paragraphs": [
+            "چند آسان مراحل میں قابلِ ترمیم Word ڈرافٹ تیار کریں:"
+          ],
+          "bullets": [
+            "مرحلہ 1 (اسکین کے لیے): اصل زبان چن کر پہلے OCR PDF سے متن حاصل karen۔",
+            "مرحلہ 2: PDF Translator کھولیں اور اپنی .pdf فائل منتخب کریں۔",
+            "مرحلہ 3: مطلوبہ زبان چنیں—اردو، انگریزی، عربی، ہندی، چینی یا یورپی زبانیں۔",
+            "مرحلہ 4: Chrome لوکل API، سرور سروس یا اپنی کلید سے ترجمہ چلائیں۔",
+            "مرحلہ 5: جائزہ لے کر Word (.docx) یا UTF-8 ٹیکسٹ (.txt) ڈاؤن لوڈ کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "RTL سمت، جدول اور پرائیویسی تجاویز",
+          "paragraphs": [
+            "اردو اور عربی جیسی دائیں سے بائیں زبانوں کے لیے .docx کو Word یا Google Docs میں کھول کر RTL پیراگراف سمت آن کریں۔",
+            "حسابی جدول الگ سے PDF to Excel میں نکالیں اور حساس معلومات کلاؤڈ ترجمے سے پہلے Redact Sensitive Information سے مستقل چھپائیں۔",
+            "قانونی معاہدوں، میڈیکل رپورٹس یا سرکاری دستاویزات کے ترجمے کو حتمی استعمال سے پہلے کسی ماہر سے ضرور چیک کرا لیں تاکہ اصطلاحات اور اعداد بالکل درست رہیں۔"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا اسکین شدہ غیر ملکی PDF ترجمہ ہو سکتی ہے؟",
+          "answer": "جی ہاں، پہلے OCR PDF چلائیں اور پھر حاصل شدہ PDF کو PDF Translator میں کھولیں۔"
+        },
+        {
+          "question": "ترجمے کے بعد کون سی فائلیں ملتی ہیں؟",
+          "answer": "آپ کو قابلِ ترمیم Microsoft Word (.docx) اور سادہ UTF-8 ٹیکسٹ (.txt) دونوں ملتے ہیں۔"
+        },
+        {
+          "question": "اگر لوکل AI یا سرور کلید دستیاب نہ ہو تو؟",
+          "answer": "ٹول ایمانداری سے اطلاع دیتا ہے اور جعلی ترجمے کے بجائے آپ کی Gemini یا OpenAI کلید قبول کرتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "پیراگراف اصلاح، OCR اور .docx برآمد کی بدولت کثیر لسانی PDF کا ترجمہ اب آسان اور قابلِ اعتماد ہے۔ آج ہی PDF-Converter7 پر آزمائیں۔"
+      ]
+    }
+  }
+}

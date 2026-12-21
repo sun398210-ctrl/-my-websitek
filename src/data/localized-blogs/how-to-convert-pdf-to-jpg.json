@@ -1,0 +1,2688 @@
+{
+  "sourceId": "art-06",
+  "sourceSlug": "how-to-convert-pdf-to-jpg",
+  "translations": {
+    "es": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "es",
+      "slug": "convertir-pdf-a-jpg-alta-calidad",
+      "title": "PDF a JPG: convierte páginas PDF en imágenes nítidas",
+      "shortTitle": "Guía PDF a JPG de alta calidad",
+      "category": "Guías de conversión",
+      "tags": [
+        "PDF a JPG",
+        "DPI",
+        "Exportar JPEG",
+        "Imágenes"
+      ],
+      "seoTitle": "PDF a JPG: convierte páginas a imágenes nítidas",
+      "seoDescription": "Exporta imágenes JPG nítidas a 72, 144 o 216 DPI desde cualquier PDF sin fondos negros ni capturas borrosas. Guía paso a paso gratuita y privada.",
+      "keywords": [
+        "PDF a JPG",
+        "convertir PDF a JPG alta calidad",
+        "páginas PDF a JPEG",
+        "PDF a imagen ZIP",
+        "exportar PDF a JPG gratis"
+      ],
+      "featuredImageAlt": "Renderizado de páginas PDF a JPG en alto DPI en PDF-Converter7",
+      "visualGuideAlt": "Comparativa PDF a JPG a 72, 144 y 216 DPI con exportación de tres páginas sobre fondo blanco",
+      "visualGuideCaption": "El renderizado en lienzo con fondo blanco evita artefactos negros en transparencias; 144 DPI genera imágenes A4 nítidas de 1190×1683 px empaquetadas en ZIP.",
+      "excerpt": "Deja atrás las capturas borrosas de pantalla. Aprende cómo el escalado DPI exporta cada página PDF en archivos JPG nítidos sobre fondo blanco.",
+      "readTime": "4 min",
+      "intro": [
+        "Publicar un folleto, enviar un recibo o subir comprobantes JPEG requiere convertir páginas PDF a JPG nítidos.",
+        "En lugar de capturas borrosas, un conversor dedicado renderiza vectores a alto DPI. Esta guía explica el proceso y evita fondos negros."
+      ],
+      "sections": [
+        {
+          "heading": "Cómo funciona el renderizado de PDF a JPG",
+          "paragraphs": [
+            "Los PDF guardan vectores, no píxeles fijos. Una captura solo registra la pantalla (72–96 DPI) y se emborrona al ampliar.",
+            "Un conversor real usa Mozilla PDF.js para dibujar cada página vectorial sobre un lienzo HTML5 oculto escalado a 2x (144 DPI) o 3x (216 DPI) antes de codificar a JPEG, manteniendo textos y tablas nítidos en pantallas Retina."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Solución al fallo del fondo negro transparente",
+              "paragraphs": [
+                "Al renderizar desde vectores a 144 o 216 DPI las curvas y bordes siguen nítidos al ampliar."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: exportar páginas PDF a JPG",
+          "paragraphs": [
+            "Convierte una hoja suelta o una presentación completa directamente en tu navegador sin subir archivos:"
+          ],
+          "bullets": [
+            "Abre la herramienta PDF a JPG en PDF-Converter7 y arrastra tu archivo .pdf al área de trabajo.",
+            "Elige resolución: Compacto (72 DPI) para miniaturas ligeras, Estándar (144 DPI) equilibrado o Alta resolución (216 DPI) para textos densos e impresión.",
+            "Pulsa convertir ahora; cada página se dibuja sobre un fondo blanco en la memoria local del navegador.",
+            "Revisa las miniaturas generadas y descarga cada JPG individual o pulsa Descargar ZIP para guardarlos todos juntos."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Casos prácticos y comparación entre formatos",
+          "paragraphs": [
+            "Exporta folletos a 216 DPI para redes sociales sin recortes ni deformación.",
+            "Estudiantes y docentes transforman diagramas de libros en imágenes JPG listas para Notion, Google Slides o PowerPoint, conservando la legibilidad en proyectores de aula y portales que exigen exclusivamente .jpg."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Cuándo elegir JPG frente a PNG o extracción",
+              "paragraphs": [
+                "JPG usa compresión con pérdida ideal para fotos, folletos y correo ligero. Para logotipos, esquemas CAD o transparencias usa PNG sin pérdida, o extrae fotos incrustadas originales con PDF a Imagen."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Solución de problemas y privacidad local",
+          "paragraphs": [
+            "PDF-Converter7 procesa cada lienzo en tu navegador local: tus recibos nunca llegan a servidores externos."
+          ],
+          "bullets": [
+            "Texto borroso: cambia de 72 DPI a 144 DPI para redes sociales o 216 DPI para tablas pequeñas y notas al pie.",
+            "ZIP muy pesado: si solo necesitas dos páginas de cincuenta, usa primero Extraer páginas PDF para reducir el peso.",
+            "Volver a PDF: si deseas unir los JPG en un solo documento después, utiliza JPG a PDF con ajuste automático de orientación."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Qué ajuste DPI funciona mejor para WhatsApp e Instagram?",
+          "answer": "Estándar a 144 DPI ofrece nitidez óptima y poco peso; usa 216 DPI para contratos densos o folletos impresos."
+        },
+        {
+          "question": "¿Puedo descargar todas las páginas de un PDF juntas?",
+          "answer": "Sí. Los documentos de varias páginas generan automáticamente un archivo .zip junto a botones individuales por página."
+        },
+        {
+          "question": "¿Aparecerán fondos negros en PDF con transparencia?",
+          "answer": "No. PDF-Converter7 aplica automáticamente un fondo blanco opaco detrás de cada página antes de codificarla en JPG."
+        }
+      ],
+      "conclusion": [
+        "Abre [PDF a JPG](/pdf-to-jpg) para exportar imágenes nítidas de 72, 144 o 216 DPI."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "fr",
+      "slug": "convertir-pdf-en-jpg-haute-qualite",
+      "title": "PDF en JPG : convertir vos pages PDF en images nettes",
+      "shortTitle": "Guide PDF en JPG haute qualité",
+      "category": "Guides de conversion",
+      "tags": [
+        "PDF en JPG",
+        "DPI",
+        "Export JPEG",
+        "Images"
+      ],
+      "seoTitle": "PDF en JPG : convertir en images nettes sans flou",
+      "seoDescription": "Exportez des images JPG nettes en 72, 144 ou 216 DPI depuis tout PDF sans fond noir ni captures floues. Guide complet gratuit et privé.",
+      "keywords": [
+        "PDF en JPG",
+        "convertir PDF en JPG haute qualité",
+        "pages PDF en JPEG",
+        "PDF vers image ZIP",
+        "exporter PDF en JPG gratuit"
+      ],
+      "featuredImageAlt": "Rendu haute résolution de pages PDF en JPG sur PDF-Converter7",
+      "visualGuideAlt": "Comparaison des préréglages PDF en JPG à 72, 144 et 216 DPI avec export sur fond blanc",
+      "visualGuideCaption": "Le rendu sur canevas blanc élimine les fonds noirs transparents ; 144 DPI génère des JPG A4 nets de 1190×1683 px regroupés dans une archive ZIP.",
+      "excerpt": "Fini les captures d'écran floues de vos PDF. Découvrez comment la mise à l'échelle DPI produit des images JPG nettes sur fond blanc.",
+      "readTime": "4 min",
+      "intro": [
+        "Publier une affiche, envoyer un reçu ou déposer un justificatif JPEG exige de convertir vos pages PDF en JPG nets.",
+        "Au lieu de captures floues, un convertisseur spécialisé pixellise les vecteurs en haut DPI sans fond noir."
+      ],
+      "sections": [
+        {
+          "heading": "Comment fonctionne le rendu PDF vers JPG",
+          "paragraphs": [
+            "Un PDF stocke des vecteurs mathématiques. Une capture se limite à l'écran (72–96 DPI) et devient floue au zoom.",
+            "Un vrai moteur comme Mozilla PDF.js dessine chaque page vectorielle sur un canevas HTML5 hors écran à l'échelle 2x (144 DPI) ou 3x (216 DPI) avant l'encodage JPEG, préservant la netteté sur écrans Retina et 4K."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Correction du bug des fonds noirs transparents",
+              "paragraphs": [
+                "Le format JPEG ne gérant pas la transparence alpha, les convertisseurs basiques rendent les zones transparentes noires et illisibles. PDF-Converter7 applique un fond blanc opaque (#FFFFFF) avant chaque tracé."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Tutoriel : exporter vos pages PDF en JPG",
+          "paragraphs": [
+            "Exportez une page unique ou tout un diaporama directement depuis votre navigateur sans aucun téléversement :"
+          ],
+          "bullets": [
+            "Ouvrez l'outil PDF en JPG sur PDF-Converter7 puis déposez votre fichier .pdf dans la zone prévue.",
+            "Choisissez la résolution : Compact (72 DPI) pour miniatures légères, Standard (144 DPI) équilibré ou Haute rés. (216 DPI) pour textes denses et impression.",
+            "Lancez la conversion ; chaque page est tracée sur fond blanc dans la mémoire locale.",
+            "Prévisualisez les vignettes puis téléchargez chaque JPG séparément ou récupérez l'ensemble en une archive ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Cas pratiques et choix du bon format",
+          "paragraphs": [
+            "Exportez vos brochures en 216 DPI pour Instagram et Facebook sans recadrage raté.",
+            "Les étudiants et enseignants convertissent schémas et fiches en JPG pour Notion, Google Slides ou PowerPoint, afin d'assurer une lecture claire au vidéoprojecteur et sur les formulaires limités au .jpg."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG, PNG ou extraction des images intégrées",
+              "paragraphs": [
+                "Le JPG compresse légèrement pour rester léger sur photos et prospectus. Préférez le PNG sans perte pour logos, schémas CAO ou transparence, ou PDF vers Image pour extraire les photos brutes d'origine."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Dépannage et respect de la confidentialité",
+          "paragraphs": [
+            "PDF-Converter7 traite tout localement dans votre onglet : ni le PDF ni les JPG ne quittent l'appareil."
+          ],
+          "bullets": [
+            "Texte flou : passez de 72 DPI à 144 DPI pour le mobile ou 216 DPI pour les tableaux fins.",
+            "Archive volumineuse : extrayez d'abord les seules pages utiles avec Extraire des pages PDF avant de convertir.",
+            "Retour vers PDF : rassemblez ensuite vos JPG annotés grâce à JPG en PDF avec orientation automatique."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quel DPI choisir pour WhatsApp, Instagram et e-mail ?",
+          "answer": "Standard à 144 DPI offre un excellent équilibre netteté et poids ; choisissez 216 DPI pour petits tableaux ou impression."
+        },
+        {
+          "question": "Puis-je télécharger toutes les pages JPG en une fois ?",
+          "answer": "Oui. Les fichiers multipages créent automatiquement une archive .zip en complément des boutons de téléchargement individuels."
+        },
+        {
+          "question": "Un fond noir risque-t-il de masquer mon texte ?",
+          "answer": "Non. Un arrière-plan blanc pur est peint automatiquement derrière chaque page rendue avant l'encodage JPEG."
+        }
+      ],
+      "conclusion": [
+        "Essayez [PDF en JPG](/pdf-to-jpg) pour exporter en 72, 144 ou 216 DPI en privé."
+      ]
+    },
+    "de": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "de",
+      "slug": "pdf-in-jpg-umwandeln-hohe-qualitaet",
+      "title": "PDF in JPG: PDF-Seiten in scharfe Bilder umwandeln",
+      "shortTitle": "PDF in JPG Leitfaden",
+      "category": "Konvertierung",
+      "tags": [
+        "PDF in JPG",
+        "DPI",
+        "JPEG-Export",
+        "Bilder"
+      ],
+      "seoTitle": "PDF in JPG umwandeln: scharfe Bilder ohne Unschärfe",
+      "seoDescription": "Scharfe JPG-Bilder mit 72, 144 oder 216 DPI aus PDFs exportieren – ohne schwarzen Hintergrund oder unscharfe Screenshots. Lokal und kostenlos.",
+      "keywords": [
+        "PDF in JPG",
+        "PDF in JPG hohe Qualität umwandeln",
+        "PDF-Seiten als JPEG",
+        "PDF als Bild ZIP",
+        "PDF kostenlos in JPG exportieren"
+      ],
+      "featuredImageAlt": "Hochauflösende PDF-zu-JPG-Seitenausgabe auf PDF-Converter7",
+      "visualGuideAlt": "PDF-zu-JPG-DPI-Vergleich mit 72, 144 und 216 DPI sowie Export auf weißem Hintergrund",
+      "visualGuideCaption": "Weißes Canvas-Rendering verhindert schwarze Transparenzfehler; 144 DPI liefert scharfe A4-JPG-Dateien mit 1190×1683 px im ZIP-Archiv.",
+      "excerpt": "Schluss mit unscharfen PDF-Screenshots. Erfahren Sie, wie DPI-Skalierung jede PDF-Seite automatisch in gestochen scharfe JPG-Bilder auf weißem Grund verwandelt.",
+      "readTime": "4 min",
+      "intro": [
+        "Für Flyer, Belege oder Portale mit JPEG-Pflicht ist das Umwandeln von PDF in scharfe JPG-Bilder tägliche Routine.",
+        "Statt unscharfer Screenshots rastert ein echter Konverter Vektoren direkt mit hoher DPI-Zahl ohne schwarzen Hintergrund."
+      ],
+      "sections": [
+        {
+          "heading": "So funktioniert echtes PDF-zu-JPG-Rendering",
+          "paragraphs": [
+            "PDFs speichern Vektoren statt fester Pixel. Screenshots erfassen nur 72–96 DPI und verschwimmen beim Zoomen.",
+            "Mozilla PDF.js zeichnet jede Vektorseite stattdessen auf ein unsichtbares HTML5-Canvas mit 2x- (144 DPI) oder 3x-Skalierung (216 DPI), bevor JPEG kodiert wird. Buchstaben und Tabellenlinien bleiben selbst auf 4K- und Retina-Displays gestochen scharf."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kein schwarzer Hintergrund bei Transparenz",
+              "paragraphs": [
+                "Da JPEG keinen Alphakanal kennt, färben einfache Tools transparente PDF-Hintergründe schwarz – schwarzer Text verschwindet komplett. PDF-Converter7 legt vor dem Zeichnen automatisch eine reinweiße Fläche (#FFFFFF) unter jede Seite."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: PDF-Seiten als JPG speichern",
+          "paragraphs": [
+            "Exportieren Sie einzelne Blätter oder ganze Präsentationen direkt im Browser ohne Datei-Upload:"
+          ],
+          "bullets": [
+            "Öffnen Sie PDF in JPG auf PDF-Converter7 und legen Sie Ihre .pdf-Datei im Arbeitsbereich ab.",
+            "Wählen Sie die Auflösung: Kompakt (72 DPI) für Vorschaubilder, Standard (144 DPI) ausgewogen oder Hoch (216 DPI) für feinen Text und Druck.",
+            "Starten Sie die Umwandlung; jede Seite wird nacheinander lokal im Browser auf weißem Hintergrund gerendert.",
+            "Prüfen Sie alle Vorschauen im Raster und laden Sie Einzelbilder oder gemeinsam das komplette ZIP-Archiv herunter."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praxisbeispiele und die richtige Formatwahl",
+          "paragraphs": [
+            "Kleine Unternehmen exportieren Canva- oder Word-Broschüren mit 216 DPI als JPG-Folien für Instagram-Karussells, WhatsApp und Facebook – ohne verzerrtes Seitenverhältnis.",
+            "Studierende und Lehrkräfte wandeln Lehrbuchdiagramme in eigenständige JPGs für Notion, Google Slides oder PowerPoint um, damit Beschriftungen auch auf Beamer-Leinwänden und strengen .jpg-Uploadformularen sauber lesbar bleiben."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG vs. PNG vs. eingebettete Bilder",
+              "paragraphs": [
+                "JPG nutzt verlustbehaftete Kompression für kompakte Fotos und Flyer. Für scharfe Logos, CAD-Pläne oder Transparenz empfiehlt sich verlustfreies PNG; Originalfotos ohne Seitenrahmen liefert PDF zu Bild."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Fehlerbehebung und Datenschutz im Browser",
+          "paragraphs": [
+            "Quittungen, Tickets und Arztberichte enthalten vertrauliche Angaben. Da PDF-Converter7 jedes Canvas ausschließlich lokal in Ihrem Tab rendert, verlassen weder Original-PDF noch erzeugte JPG-Bilder jemals Ihr Gerät."
+          ],
+          "bullets": [
+            "Unscharfe Zahlen: Wechseln Sie von 72 DPI auf 144 DPI fürs Handy oder 216 DPI für dichte Tabellen.",
+            "Zu großes ZIP: Trennen Sie benötigte Seiten vorab mit PDF-Seiten extrahieren, um Dateigröße zu sparen.",
+            "Zurück zu PDF: Kombinieren Sie fertige JPGs später über JPG in PDF samt automatischer Ausrichtung."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welche DPI-Einstellung eignet sich für WhatsApp und E-Mail?",
+          "answer": "Standard mit 144 DPI bietet klare Lesbarkeit bei kleinem Volumen; 216 DPI ist ideal für Verträge oder Druckvorlagen."
+        },
+        {
+          "question": "Lassen sich alle JPG-Seiten gleichzeitig herunterladen?",
+          "answer": "Ja. Mehrseitige PDFs erzeugen automatisch ein gebündeltes ZIP-Archiv zusätzlich zu einzelnen Download-Schaltflächen."
+        },
+        {
+          "question": "Können transparente PDFs schwarz herauskommen?",
+          "answer": "Nein. PDF-Converter7 malt hinter jeder gerenderten Seite automatisch eine deckend weiße Hintergrundfläche."
+        }
+      ],
+      "conclusion": [
+        "Gestochen scharfe Bilder aus PDFs entstehen in Sekunden, sobald Sie manuelle Screenshots durch Vektor-Rendering auf weißem Grund ersetzen. Nutzen Sie jetzt [PDF in JPG](/pdf-to-jpg) auf PDF-Converter7 für private Exporte mit 72, 144 oder 216 DPI direkt im Browser."
+      ]
+    },
+    "it": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "it",
+      "slug": "convertire-pdf-in-jpg-alta-qualita",
+      "title": "PDF in JPG: converti pagine PDF in immagini nitide",
+      "shortTitle": "Guida PDF in JPG alta qualità",
+      "category": "Guide di conversione",
+      "tags": [
+        "PDF in JPG",
+        "DPI",
+        "Esporta JPEG",
+        "Immagini"
+      ],
+      "seoTitle": "PDF in JPG: converti pagine in immagini nitide",
+      "seoDescription": "Esporta immagini JPG nitide a 72, 144 o 216 DPI da qualsiasi PDF senza sfondi neri o screenshot sfocati. Guida gratuita e privata nel browser.",
+      "keywords": [
+        "PDF in JPG",
+        "convertire PDF in JPG alta qualità",
+        "pagine PDF in JPEG",
+        "PDF in immagine ZIP",
+        "esportare PDF in JPG gratis"
+      ],
+      "featuredImageAlt": "Rendering ad alto DPI di pagine PDF in JPG su PDF-Converter7",
+      "visualGuideAlt": "Confronto preset PDF in JPG a 72, 144 e 216 DPI con esportazione su sfondo bianco",
+      "visualGuideCaption": "Il canvas con sfondo bianco elimina gli artefatti neri trasparenti; 144 DPI produce JPG A4 nitidi da 1190×1683 px raccolti in un archivio ZIP.",
+      "excerpt": "Basta screenshot sfocati dei PDF. Scopri come il ridimensionamento DPI trasforma ogni pagina PDF in immagini JPG nitide su sfondo bianco.",
+      "readTime": "4 min",
+      "intro": [
+        "Condividere un volantino, inviare ricevute o caricare un JPEG richiede di convertire pagine PDF in JPG nitidi.",
+        "Un convertitore dedicato rasterizza i vettori ad alto DPI senza sfondi neri né screenshot sfocati."
+      ],
+      "sections": [
+        {
+          "heading": "Come funziona il rendering da PDF a JPG",
+          "paragraphs": [
+            "I PDF salvano vettori matematici. Uno screenshot cattura solo 72–96 DPI e perde dettaglio quando ingrandisci.",
+            "Mozilla PDF.js disegna invece ogni pagina vettoriale su un canvas HTML5 nascosto in scala 2x (144 DPI) o 3x (216 DPI) prima di codificare in JPEG, garantendo linee e testi chiari su schermi Retina e 4K."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Perché non compaiono sfondi neri trasparenti",
+              "paragraphs": [
+                "Poiché JPEG non supporta la trasparenza alfa, i convertitori basilari trasformano gli sfondi trasparenti in rettangoli neri illeggibili. PDF-Converter7 applica uno sfondo bianco opaco (#FFFFFF) prima di disegnare ogni pagina."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Procedura guidata: convertire pagine PDF in JPG",
+          "paragraphs": [
+            "Esporta una singola pagina o un'intera presentazione direttamente nel browser senza caricare file su server:"
+          ],
+          "bullets": [
+            "Apri lo strumento PDF in JPG su PDF-Converter7 e trascina il tuo file .pdf nell'area di lavoro.",
+            "Scegli la risoluzione: Compatta (72 DPI) per anteprime leggere, Standard (144 DPI) bilanciata o Alta (216 DPI) per testi fitti e stampa.",
+            "Avvia la conversione; ogni pagina viene disegnata su sfondo bianco nella memoria locale.",
+            "Controlla le miniature generate e scarica le immagini singole oppure il file ZIP completo."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Casi d'uso pratici e scelta del formato",
+          "paragraphs": [
+            "Aziende ed eventi esportano brochure a 216 DPI per Instagram e Facebook senza tagli indesiderati.",
+            "Studenti e docenti trasformano schemi dei libri in JPG autonomi per Notion, Google Slides o PowerPoint, mantenendo leggibilità perfetta anche su proiettori e moduli web limitati a .jpg."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG, PNG o estrazione delle immagini originali",
+              "paragraphs": [
+                "Il JPG offre ottima compressione leggera per foto e volantini. Per loghi, CAD o sfondi trasparenti scegli PNG senza perdita; usa PDF in Immagine per estrarre le foto originali incorporate."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Risoluzione problemi e tutela della privacy",
+          "paragraphs": [
+            "PDF-Converter7 elabora tutto localmente nella scheda: nessun file raggiunge server remoti."
+          ],
+          "bullets": [
+            "Caratteri sfocati: passa da 72 DPI a 144 DPI per i social oppure a 216 DPI per tabelle piccole.",
+            "ZIP troppo grande: isola prima le pagine utili con Estrai pagine PDF per ridurre il peso totale.",
+            "Ritorno a PDF: riunisci i tuoi JPG in seguito con JPG in PDF e orientamento automatico."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quale valore DPI è ideale per WhatsApp ed email?",
+          "answer": "Standard a 144 DPI garantisce nitidezza e file leggeri; scegli 216 DPI per documenti legali fitti o stampa."
+        },
+        {
+          "question": "Posso scaricare tutte le immagini JPG insieme?",
+          "answer": "Sì. I PDF multipagina creano automaticamente un archivio .zip oltre ai pulsanti di download per singola pagina."
+        },
+        {
+          "question": "Gli sfondi trasparenti diventeranno neri nel JPG?",
+          "answer": "No. PDF-Converter7 inserisce automaticamente uno sfondo bianco puro dietro ogni pagina prima della codifica."
+        }
+      ],
+      "conclusion": [
+        "Apri [PDF in JPG](/pdf-to-jpg) su PDF-Converter7 per esportare a 72, 144 o 216 DPI gratis."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "pt",
+      "slug": "converter-pdf-para-jpg-alta-qualidade",
+      "title": "PDF para JPG: converta páginas PDF em imagens nítidas",
+      "shortTitle": "Guia PDF para JPG alta qualidade",
+      "category": "Guias de conversão",
+      "tags": [
+        "PDF para JPG",
+        "DPI",
+        "Exportar JPEG",
+        "Imagens"
+      ],
+      "seoTitle": "PDF para JPG: converta páginas em imagens nítidas",
+      "seoDescription": "Exporte imagens JPG nítidas em 72, 144 ou 216 DPI de qualquer PDF sem fundo preto nem capturas borradas. Guia completo grátis e privado.",
+      "keywords": [
+        "PDF para JPG",
+        "converter PDF para JPG alta qualidade",
+        "páginas PDF em JPEG",
+        "PDF para imagem ZIP",
+        "exportar PDF para JPG grátis"
+      ],
+      "featuredImageAlt": "Renderização em alto DPI de páginas PDF para JPG no PDF-Converter7",
+      "visualGuideAlt": "Comparação de presets PDF para JPG em 72, 144 e 216 DPI com exportação em fundo branco",
+      "visualGuideCaption": "A renderização em tela branca evita fundos pretos em transparências; 144 DPI cria JPGs A4 nítidos de 1190×1683 px reunidos em arquivo ZIP.",
+      "excerpt": "Chega de capturas de tela borradas de PDFs. Veja como a escala DPI exporta cada página PDF em JPGs nítidos com fundo branco.",
+      "readTime": "4 min",
+      "intro": [
+        "Postar um panfleto, enviar comprovantes ou subir JPEG exige transformar páginas PDF em JPG nítidos.",
+        "Um conversor dedicado rasteriza vetores em alto DPI sem fundo preto nem capturas borradas."
+      ],
+      "sections": [
+        {
+          "heading": "Como funciona a renderização de PDF para JPG",
+          "paragraphs": [
+            "PDFs guardam vetores, não pixels fixos. Capturas registram apenas 72–96 DPI e borram ao ampliar.",
+            "Um conversor real usa Mozilla PDF.js para desenhar cada página vetorial em um canvas HTML5 oculto em escala 2x (144 DPI) ou 3x (216 DPI) antes de codificar em JPEG, preservando nitidez em telas Retina e 4K."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Solução para o erro de fundo preto transparente",
+              "paragraphs": [
+                "Como JPEG não aceita transparência alfa, conversores simples pintam fundos transparentes de preto e escondem o texto escuro. O PDF-Converter7 aplica automaticamente um fundo branco puro (#FFFFFF) antes de renderizar cada página."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: exportar páginas PDF para JPG",
+          "paragraphs": [
+            "Exporte uma única página ou apresentações inteiras diretamente no navegador sem enviar arquivos:"
+          ],
+          "bullets": [
+            "Abra a ferramenta PDF para JPG no PDF-Converter7 e arraste seu arquivo .pdf para a área de trabalho.",
+            "Escolha a resolução: Compacto (72 DPI) para miniaturas leves, Padrão (144 DPI) equilibrado ou Alta (216 DPI) para textos densos e impressão.",
+            "Inicie a conversão; cada página é desenhada em fundo branco na memória local do navegador.",
+            "Confira as miniaturas na tela e baixe páginas avulsas ou clique em Baixar ZIP para salvar tudo junto."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemplos práticos e escolha entre formatos",
+          "paragraphs": [
+            "Pequenos negócios exportam folhetos em 216 DPI para Instagram e WhatsApp sem distorção.",
+            "Estudantes e professores transformam diagramas em JPGs prontos para Notion, Google Slides ou PowerPoint, mantendo leitura clara em projetores e formulários restritos ao formato .jpg."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG, PNG ou extração de imagens embutidas",
+              "paragraphs": [
+                "JPG usa compressão leve ideal para fotos e panfletos. Para logotipos, CAD ou transparência prefira PNG sem perdas, ou use PDF para Imagem para extrair fotos originais."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Solução de problemas e privacidade local",
+          "paragraphs": [
+            "O PDF-Converter7 renderiza tudo na aba local: seus arquivos nunca chegam a servidores externos."
+          ],
+          "bullets": [
+            "Letras borradas: troque de 72 DPI para 144 DPI nas redes ou 216 DPI em tabelas pequenas.",
+            "Arquivo ZIP grande: se precisar só de algumas páginas, separe antes com Extrair Páginas PDF.",
+            "Converter de volta: depois junte seus JPGs em um PDF limpo usando JPG para PDF com orientação automática."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Qual DPI funciona melhor no WhatsApp e e-mail?",
+          "answer": "Padrão em 144 DPI entrega nitidez com arquivo leve; use 216 DPI para contratos densos ou panfletos impressos."
+        },
+        {
+          "question": "Posso baixar todas as páginas JPG de uma só vez?",
+          "answer": "Sim. PDFs multipáginas geram automaticamente um pacote .zip além dos botões individuais de download."
+        },
+        {
+          "question": "PDFs transparentes podem sair com fundo preto?",
+          "answer": "Não. O PDF-Converter7 preenche automaticamente um fundo branco opaco atrás de cada página antes de gerar o JPG."
+        }
+      ],
+      "conclusion": [
+        "Abra [PDF para JPG](/pdf-to-jpg) no PDF-Converter7 e exporte em 72, 144 ou 216 DPI com privacidade."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "nl",
+      "slug": "pdf-naar-jpg-omzetten-hoge-kwaliteit",
+      "title": "PDF naar JPG: zet PDF-pagina's om naar scherpe afbeeldingen",
+      "shortTitle": "PDF naar JPG gids",
+      "category": "Conversiegidsen",
+      "tags": [
+        "PDF naar JPG",
+        "DPI",
+        "JPEG-export",
+        "Afbeeldingen"
+      ],
+      "seoTitle": "PDF naar JPG omzetten: scherpe beelden zonder waas",
+      "seoDescription": "Exporteer scherpe JPG-afbeeldingen in 72, 144 of 216 DPI uit elke PDF zonder zwarte achtergrond of wazige screenshots. Gratis en privé in je browser.",
+      "keywords": [
+        "PDF naar JPG",
+        "PDF naar JPG hoge kwaliteit",
+        "PDF-pagina's naar JPEG",
+        "PDF naar afbeelding ZIP",
+        "PDF gratis naar JPG omzetten"
+      ],
+      "featuredImageAlt": "Hoge-DPI weergave van PDF naar JPG op PDF-Converter7",
+      "visualGuideAlt": "PDF naar JPG DPI-vergelijking met 72, 144 en 216 DPI en export op witte achtergrond",
+      "visualGuideCaption": "Witte canvasweergave voorkomt zwarte transparantiefouten; 144 DPI levert scherpe A4-JPG's van 1190×1683 px gebundeld in een ZIP-bestand.",
+      "excerpt": "Stop met wazige schermafbeeldingen van PDF-bestanden. Ontdek hoe DPI-schaling elke PDF-pagina exporteert als scherpe JPG met witte achtergrond.",
+      "readTime": "4 min",
+      "intro": [
+        "Voor flyers, bonnetjes of portalen met JPEG-eis wil je PDF-pagina's omzetten naar scherpe JPG-afbeeldingen.",
+        "Een echte converter rendert vectoren op hoge DPI zonder zwarte achtergronden of wazige screenshots."
+      ],
+      "sections": [
+        {
+          "heading": "Hoe echte PDF-naar-JPG-weergave werkt",
+          "paragraphs": [
+            "PDF's bevatten vectoren in plaats van pixels. Een screenshot pakt slechts 72–96 DPI en wordt wazig.",
+            "Mozilla PDF.js tekent elke vectorpagina op een verborgen HTML5-canvas op schaal 2x (144 DPI) of 3x (216 DPI) voordat deze naar JPEG wordt gecodeerd. Letters en tabelranden blijven haarscherp op Retina- en 4K-schermen."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Geen zwarte achtergrond bij transparantie",
+              "paragraphs": [
+                "Omdat JPEG geen alfakanaal ondersteunt, kleuren simpele tools transparante achtergronden zwart waardoor tekst wegvalt. PDF-Converter7 tekent eerst automatisch een puur wit vlak (#FFFFFF) onder elke pagina."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap: PDF-pagina's exporteren als JPG",
+          "paragraphs": [
+            "Exporteer losse pagina's of complete presentaties direct in je browser zonder bestanden te uploaden:"
+          ],
+          "bullets": [
+            "Open PDF naar JPG op PDF-Converter7 en sleep je .pdf-bestand naar het werkveld.",
+            "Kies je resolutie: Compact (72 DPI) voor lichte voorbeelden, Standaard (144 DPI) voor balans of Hoog (216 DPI) voor kleine tekst en drukwerk.",
+            "Klik op converteren; elke pagina wordt lokaal op een witte achtergrond in het browsergeheugen getekend.",
+            "Bekijk de miniaturen en download losse JPG-bestanden of het volledige ZIP-archief tegelijk."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktijkvoorbeelden en de juiste formaatkeuze",
+          "paragraphs": [
+            "Ondernemers exporteren brochures uit Canva of Word op 216 DPI als JPG-dia's voor Instagram-carrousels, WhatsApp en Facebook zonder rare uitsneden of vervorming.",
+            "Studenten en docenten zetten diagrammen om in losse JPG's voor Notion, Google Slides of PowerPoint, zodat bijschriften scherp blijven op beamers en formulieren die strikt .jpg vereisen."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG, PNG of originele afbeeldingen extraheren",
+              "paragraphs": [
+                "JPG houdt foto's en flyers compact met lichte compressie. Gebruik verliesvrij PNG voor logo's, CAD-tekeningen of transparantie, en PDF naar Afbeelding voor ingebedde originele foto's."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Probleemoplossing en lokale privacy",
+          "paragraphs": [
+            "Bonnetjes, tickets en medische stukken bevatten gevoelige informatie. PDF-Converter7 rendert elk canvas volledig lokaal in je tabblad: je PDF noch de geëxporteerde JPG's verlaten ooit je apparaat."
+          ],
+          "bullets": [
+            "Wazige cijfers: schakel van 72 DPI over naar 144 DPI voor mobiel of 216 DPI voor dichte tabellen.",
+            "Grote ZIP-download: gebruik eerst PDF-pagina's extraheren als je slechts enkele pagina's uit een groot bestand nodig hebt.",
+            "Terug naar PDF: bundel bewerkte JPG's achteraf via JPG naar PDF met automatische oriëntatie."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welke DPI is het beste voor WhatsApp en e-mail?",
+          "answer": "Standaard 144 DPI biedt scherpe leesbaarheid en compacte grootte; kies 216 DPI voor kleine tabellen of drukwerk."
+        },
+        {
+          "question": "Kan ik alle JPG-pagina's in één keer downloaden?",
+          "answer": "Ja. Meerdere pagina's worden automatisch gebundeld als .zip-bestand naast losse downloadknoppen per pagina."
+        },
+        {
+          "question": "Worden transparante PDF's ooit zwart weergegeven?",
+          "answer": "Nee. PDF-Converter7 plaatst automatisch een ondoorzichtige witte achtergrond achter iedere gerenderde pagina."
+        }
+      ],
+      "conclusion": [
+        "PDF's omzetten naar scherpe afbeeldingen kost seconden zodra je screenshots vervangt door vectorrendering op een witte achtergrond. Open nu [PDF naar JPG](/pdf-to-jpg) op PDF-Converter7 en exporteer veilig in 72, 144 of 216 DPI in je browser."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "ru",
+      "slug": "konvertirovat-pdf-v-jpg-vysokoe-kachestvo",
+      "title": "PDF в JPG: как превратить страницы PDF в чёткие изображения",
+      "shortTitle": "Руководство PDF в JPG",
+      "category": "Руководства по конвертации",
+      "tags": [
+        "PDF в JPG",
+        "DPI",
+        "Экспорт JPEG",
+        "Изображения"
+      ],
+      "seoTitle": "PDF в JPG: конвертация страниц в чёткие изображения",
+      "seoDescription": "Экспортируйте чёткие JPG на 72, 144 или 216 DPI из любого PDF без чёрного фона и размытых скриншотов. Полное руководство и приватная работа.",
+      "keywords": [
+        "PDF в JPG",
+        "конвертировать PDF в JPG высокое качество",
+        "страницы PDF в JPEG",
+        "PDF в изображение ZIP",
+        "перевести PDF в JPG бесплатно"
+      ],
+      "featuredImageAlt": "Рендеринг страниц PDF в JPG с высоким DPI на PDF-Converter7",
+      "visualGuideAlt": "Сравнение режимов PDF в JPG на 72, 144 и 216 DPI с экспортом на белом фоне",
+      "visualGuideCaption": "Отрисовка на белом холсте убирает чёрные артефакты прозрачности; 144 DPI создаёт чёткие кадры A4 1190×1683 px в архиве ZIP.",
+      "excerpt": "Хватит делать размытые скриншоты PDF. Узнайте, как масштабирование DPI экспортирует каждую страницу в чёткий JPG с белым фоном.",
+      "readTime": "4 мин",
+      "intro": [
+        "Для флаера, чека или портала, принимающего только JPEG, нужен перевод страниц PDF в чёткие JPG.",
+        "Конвертер растеризует векторы в высоком DPI на белом фоне без размытых скриншотов."
+      ],
+      "sections": [
+        {
+          "heading": "Как работает правильный рендеринг PDF в JPG",
+          "paragraphs": [
+            "Внутри PDF шрифты, линии и фигуры хранятся как математические векторы, а не фиксированные пиксели. Скриншот захватывает лишь грубую сетку монитора — обычно 72–96 DPI — поэтому мелкий текст быстро размывается при увеличении.",
+            "Настоящий конвертер через Mozilla PDF.js рисует каждую векторную страницу на скрытом холсте HTML5 в масштабе 2x (144 DPI) или 3x (216 DPI) перед сжатием в JPEG, сохраняя чёткость на Retina и 4K."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Почему пропадает проблема чёрного фона",
+              "paragraphs": [
+                "Формат JPEG не поддерживает прозрачность альфа-канала, поэтому простые утилиты заливают прозрачный PDF чёрным, делая текст невидимым. PDF-Converter7 заранее заливает холст чисто белым цветом (#FFFFFF)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая инструкция: экспорт страниц PDF в JPG",
+          "paragraphs": [
+            "Экспортируйте одну страницу или целую презентацию прямо в браузере без загрузки на сервер:"
+          ],
+          "bullets": [
+            "Откройте инструмент PDF в JPG на PDF-Converter7 и перетащите файл .pdf в рабочую область.",
+            "Выберите пресет DPI: Компакт (72 DPI) для лёгких превью, Стандарт (144 DPI) для баланса или Высокий (216 DPI) для мелких таблиц и печати.",
+            "Запустите конвертацию: страницы по очереди рисуются на белом фоне в памяти браузера.",
+            "Проверьте миниатюры и скачайте отдельные JPG либо весь пакет одним ZIP-архивом."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Примеры использования и выбор формата",
+          "paragraphs": [
+            "Малый бизнес и организаторы экспортируют брошюры из Canva или Word в 216 DPI для каруселей Instagram, мессенджеров и соцсетей без обрезанных краёв и искажённых пропорций.",
+            "Студенты и преподаватели переводят схемы из учебников в JPG для Notion, Google Slides или PowerPoint, чтобы подписи оставались разборчивыми на проекторе и на формах, требующих именно .jpg."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG, PNG или извлечение встроенных фото",
+              "paragraphs": [
+                "JPG хорошо сжимает фотографии и флаеры для пересылки. Для логотипов, чертежей CAD и прозрачности лучше PNG без потерь, а исходные фото без текста достаёт инструмент PDF в Изображение."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Решение частых проблем и приватность",
+          "paragraphs": [
+            "Чеки, билеты и медицинские выписки содержат личные данные. PDF-Converter7 обрабатывает каждый холст локально во вкладке: ни исходный PDF, ни готовые JPG не попадают на сторонние серверы."
+          ],
+          "bullets": [
+            "Размытый текст: переключитесь с 72 DPI на 144 DPI для смартфонов или 216 DPI для плотных таблиц.",
+            "Большой ZIP-архив: заранее отделите нужные страницы через извлечение страниц PDF.",
+            "Обратно в PDF: позже соберите JPG обратно в документ через JPG в PDF с автоориентацией."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Какое значение DPI выбрать для мессенджеров и почты?",
+          "answer": "Стандартные 144 DPI обеспечивают чёткость при небольшом весе файла; для мелких договоров и печати подойдут 216 DPI."
+        },
+        {
+          "question": "Можно ли скачать все страницы JPG разом?",
+          "answer": "Да. Многостраничный PDF автоматически формирует удобный ZIP-архив наряду с кнопками скачивания каждой страницы."
+        },
+        {
+          "question": "Не испортит ли чёрный фон прозрачные PDF?",
+          "answer": "Нет. PDF-Converter7 автоматически заполняет непрозрачный белый фон за каждой отрисованной страницей."
+        }
+      ],
+      "conclusion": [
+        "Преобразование PDF в чёткие картинки занимает секунды, если отказаться от скриншотов в пользу векторного рендеринга на белом фоне. Откройте [PDF в JPG](/pdf-to-jpg) на PDF-Converter7 и экспортируйте файлы на 72, 144 или 216 DPI бесплатно и приватно."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "ar",
+      "slug": "tahwil-pdf-ila-jpg-jawda-aliya",
+      "title": "تحويل PDF إلى JPG: استخرج صفحات PDF كصور واضحة وعالية الدقة",
+      "shortTitle": "دليل تحويل PDF إلى JPG",
+      "category": "أدلة التحويل",
+      "tags": [
+        "PDF إلى JPG",
+        "DPI",
+        "تصدير JPEG",
+        "صور"
+      ],
+      "seoTitle": "تحويل PDF إلى JPG: صور واضحة بدون خلفية سوداء",
+      "seoDescription": "حوّل صفحات PDF إلى صور JPG حادة بدقة 72 أو 144 أو 216 DPI بدون خلفية سوداء أو لقطات شاشة ضبابية. دليل شامل ومجاني مع خصوصية كاملة في المتصفح.",
+      "keywords": [
+        "تحويل PDF إلى JPG",
+        "PDF إلى JPG جودة عالية",
+        "تحويل صفحات PDF إلى JPEG",
+        "PDF إلى صور ZIP",
+        "استخراج صور PDF مجاناً"
+      ],
+      "featuredImageAlt": "تصيير صفحات PDF إلى JPG بدقة عالية على منصة PDF-Converter7",
+      "visualGuideAlt": "مقارنة دقة PDF إلى JPG عند 72 و144 و216 DPI مع تصدير ثلاث صفحات بخلفية بيضاء",
+      "visualGuideCaption": "الرسم على لوحة بخلفية بيضاء يمنع تشوهات الشفافية السوداء، وتنتج دقة 144 DPI صور A4 واضحة بأبعاد 1190×1683 بكسل داخل ملف ZIP.",
+      "excerpt": "توقف عن التقاط صور شاشة ضبابية لملفات PDF. تعرّف على آلية تكبير الدقة DPI لتحويل كل صفحة إلى صورة JPG نقية بخلفية بيضاء.",
+      "readTime": "4 دقائق",
+      "intro": [
+        "نشر إعلان أو إرسال إيصال أو رفع ملف JPEG يتطلب تحويل صفحات PDF إلى صور JPG واضحة.",
+        "المحوّل المتخصص يرسم المتجهات بدقة DPI عالية ويمنع مشكلة الخلفية السوداء."
+      ],
+      "sections": [
+        {
+          "heading": "كيف يعمل تصيير PDF إلى JPG بشكل احترافي",
+          "paragraphs": [
+            "تحفظ PDF الخطوط كمتجهات لا بكسلات؛ لقطة الشاشة تلتقط 72–96 DPI فقط وتبدو ضبابية عند التكبير.",
+            "يعتمد محوّل مثل Mozilla PDF.js على رسم كل صفحة متجهية فوق لوحة HTML5 مخفية بمقياس 2x (144 DPI) أو 3x (216 DPI) قبل التشفير إلى JPEG، فتبقى الحروف والجداول حادة على شاشات Retina و4K."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "حل مشكلة الخلفية السوداء مع الشفافية",
+              "paragraphs": [
+                "لا تدعم صيغة JPEG قناة الشفافية ألفا، لذا تظهر الملفات الشفافة بخلفية سوداء تخفي النص الأسود في المحوّلات البسيطة. يطلي PDF-Converter7 خلفية بيضاء نقية (#FFFFFF) تلقائياً قبل رسم كل صفحة."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات تحويل صفحات PDF إلى صور JPG عالية الجودة",
+          "paragraphs": [
+            "صدّر صفحة واحدة أو عرضاً كاملاً مباشرة داخل المتصفح دون رفع ملفاتك إلى أي خادم:"
+          ],
+          "bullets": [
+            "افتح أداة تحويل PDF إلى JPG على PDF-Converter7 وأسقط ملف .pdf داخل مساحة العمل.",
+            "اختر الدقة المناسبة: مدمج (72 DPI) للمعاينات الخفيفة، قياسي (144 DPI) للتوازن، أو عالٍ (216 DPI) للنصوص الدقيقة والطباعة.",
+            "ابدأ التحويل ليتم رسم كل صفحة تباعاً على خلفية بيضاء في ذاكرة المتصفح المحلية.",
+            "عاين الصور المصغرة ثم نزّل كل صفحة منفردة أو اضغط تنزيل ZIP لحفظها جميعاً."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "أمثلة عملية ومقارنة صيغ الصور",
+          "paragraphs": [
+            "تصدّر المتاجر ومنظمو الفعاليات منشورات Canva أو Word بدقة 216 DPI كشرائح JPG جاهزة لمنشورات إنستغرام وواتساب وفيسبوك دون اقتصاص خاطئ أو تشويه الأبعاد.",
+            "كما يحوّل الطلاب والمعلمون الرسوم التعليمية إلى صور مستقلة لإدراجها في Notion أو PowerPoint أو النماذج الإلكترونية التي تشترط رفع ملفات .jpg حصراً."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "المقارنة بين JPG وPNG واستخراج الصور المضمنة",
+              "paragraphs": [
+                "تناسب JPG الصور والمنشورات لصغر حجمها، بينما يُفضل PNG بدون فقدان للشعارات ومخططات CAD والشفافية، وتوفر أداة PDF إلى صورة استخراج الصور الأصلية المضمنة مباشرة."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "معالجة المشكلات وحماية الخصوصية",
+          "paragraphs": [
+            "تضم الإيصالات والتذاكر والسجلات الطبية بيانات خاصة. يعالج PDF-Converter7 كل صفحة محلياً في علامة التبويب دون أن يغادر الملف الأصلي أو الصور الناتجة جهازك إلى أي خادم."
+          ],
+          "bullets": [
+            "نص ضبابي: انتقل من 72 DPI إلى 144 DPI للمشاركة عبر الهاتف أو 216 DPI للجداول الصغيرة.",
+            "حجم ZIP كبير: استخرج الصفحات المطلوبة فقط أولاً باستخدام أداة استخراج صفحات PDF.",
+            "العودة إلى PDF: أعد جمع صور JPG لاحقاً عبر أداة JPG إلى PDF مع ضبط الاتجاه تلقائياً."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ما الدقة الأفضل لواتساب وإنستغرام والبريد؟",
+          "answer": "الدقة القياسية 144 DPI تمنح وضوحاً ممتازاً مع حجم خفيف؛ واختر 216 DPI للعقود الدقيقة أو الطباعة."
+        },
+        {
+          "question": "هل يمكن تحميل جميع صفحات JPG دفعة واحدة؟",
+          "answer": "نعم، ينشئ المحوّل أرشيف ZIP يضم كل الصفحات تلقائياً إلى جانب أزرار تنزيل فردية لكل صورة."
+        },
+        {
+          "question": "هل تفسد الخلفية السوداء ملفات PDF الشفافة؟",
+          "answer": "لا، يضيف PDF-Converter7 طبقة بيضاء نقية تلقائياً خلف كل صفحة قبل حفظها بصيغة JPG."
+        }
+      ],
+      "conclusion": [
+        "افتح الآن [PDF إلى JPG](/pdf-to-jpg) على PDF-Converter7 وصدّر بدقة 72 أو 144 أو 216 DPI مجاناً."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "zh",
+      "slug": "pdf-zhuan-jpg-gaoqing-tupian",
+      "title": "PDF 转 JPG：将 PDF 页面导出为高清清晰图片指南",
+      "shortTitle": "PDF 转 JPG 高清指南",
+      "category": "转换指南",
+      "tags": [
+        "PDF转JPG",
+        "DPI",
+        "JPEG导出",
+        "图片"
+      ],
+      "seoTitle": "PDF 转 JPG：无黑底高清图片导出完整指南",
+      "seoDescription": "将任意 PDF 页面导出为 72、144 或 216 DPI 的清晰 JPG 图片，彻底避免透明背景变黑和截图模糊。浏览器本地处理免费安全。",
+      "keywords": [
+        "PDF 转 JPG",
+        "PDF 转高清 JPG",
+        "PDF 页面转 JPEG",
+        "PDF 转图片 ZIP",
+        "免费在线 PDF 转 JPG"
+      ],
+      "featuredImageAlt": "PDF-Converter7 高 DPI 渲染 PDF 转 JPG 页面示意图",
+      "visualGuideAlt": "PDF 转 JPG 在 72、144 和 216 DPI 下的清晰度对比及白底三页导出效果",
+      "visualGuideCaption": "纯白画布渲染彻底消除透明黑底错误；144 DPI 可生成清晰的 1190×1683 像素 A4 JPG 图片并打包下载为 ZIP。",
+      "excerpt": "告别模糊的手动截图。了解 DPI 缩放原理，轻松将每页 PDF 导出为纯白背景的高清 JPG 图片。",
+      "readTime": "4 分钟",
+      "intro": [
+        "发布海报、发送收据或上传 JPEG 证明时，需将 PDF 页面转为清晰 JPG。",
+        "专业工具按高 DPI 渲染矢量并在纯白画布导出，避免截图模糊和黑底。"
+      ],
+      "sections": [
+        {
+          "heading": "为什么截图不如矢量渲染清晰",
+          "paragraphs": [
+            "PDF 内部用数学矢量保存文字、线条和图形而非固定像素，因此手动屏幕截图通常只有 72 至 96 DPI，放大查看小字细节时极易模糊发虚。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "修复透明背景变黑问题",
+              "paragraphs": [
+                "由于 JPEG 不支持透明通道，普通转换常把透明页渲染成纯黑底。PDF-Converter7 会先铺设纯白画布，保证黑字白底始终清晰可辨。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步将 PDF 转为 JPG",
+          "paragraphs": [
+            "支持单页与多页打包导出："
+          ],
+          "bullets": [
+            "第一步：打开 PDF 转 JPG 并拖入文件。",
+            "第二步：选择 72、144 或 216 DPI。",
+            "第三步：本地渲染每页预览缩略图。",
+            "第四步：单独下载或保存完整 ZIP。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "实用场景与 DPI 选择",
+          "paragraphs": [
+            "日常聊天、微信分享和文章配图推荐 144 DPI 标准档，兼顾体积与清晰度；印刷传单、复杂图表和密集表格则建议选择 216 DPI 高清档。"
+          ],
+          "bullets": [
+            "需要透明背景或矢量线条图时改用 PDF 转 PNG。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "本地隐私与体积建议",
+          "paragraphs": [
+            "所有 HTML5 画布渲染均在你的本地浏览器标签页完成，原 PDF 和导出 JPG 绝不会上传至远程服务器。只需部分页时可先拆分 PDF 再转换。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "提取原图还是整页渲染",
+              "paragraphs": [
+                "若要导出内嵌照片而非整页排版，请用 PDF 转图片工具。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "聊天和邮件选多少 DPI？",
+          "answer": "聊天软件和邮件分享推荐 144 DPI，画面清晰且下载快；若包含密集表格或印刷需求，请选择 216 DPI。"
+        },
+        {
+          "question": "能一次下载所有页吗？",
+          "answer": "可以，转换多页 PDF 时系统会自动生成打包好的 ZIP 压缩包，同时也支持单页逐张点击下载。"
+        },
+        {
+          "question": "会出现黑底 bug 吗？",
+          "answer": "不会，工具默认铺设纯白画布背景。"
+        }
+      ],
+      "conclusion": [
+        "抛开模糊的屏幕截图、改用纯白画布高分辨率矢量渲染，几秒钟即可获得干净清晰的 JPG 图片。立即打开 [PDF 转 JPG](/pdf-to-jpg) 工具，在浏览器中免费、安全地导出并打包下载。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "ja",
+      "slug": "pdf-jpg-henkan-kougashitsu",
+      "title": "PDF を JPG に変換：ページを鮮明な画像で書き出す方法",
+      "shortTitle": "PDF から JPG 高画質ガイド",
+      "category": "変換ガイド",
+      "tags": [
+        "PDF JPG変換",
+        "DPI",
+        "JPEG書き出し",
+        "画像"
+      ],
+      "seoTitle": "PDF を JPG に変換：黒背景を防ぎ高画質で出力",
+      "seoDescription": "72・144・216 DPI の鮮明な JPG 画像を PDF から書き出せます。透明背景の黒塗りやぼやけたスクショを回避し、ブラウザ内で安全に処理できます。",
+      "keywords": [
+        "PDF JPG 変換",
+        "PDF JPG 高画質 変換",
+        "PDF ページ JPEG 化",
+        "PDF 画像 ZIP ダウンロード",
+        "無料 PDF JPG 変換"
+      ],
+      "featuredImageAlt": "PDF-Converter7 で高 DPI の PDF ページを JPG に描画する様子",
+      "visualGuideAlt": "72・144・216 DPI の PDF JPG 比較と白背景での 3 ページ書き出し図",
+      "visualGuideCaption": "白背景キャンバス描画で透過の黒塗りを防止。144 DPI なら鮮明な 1190×1683 px の A4 JPG を ZIP にまとめて出力します。",
+      "excerpt": "ぼやけた手動スクリーンショットは不要です。DPI スケーリングの仕組みと、白背景の鮮明な JPG へ書き出す手順を解説します。",
+      "readTime": "4 分",
+      "intro": [
+        "チラシ投稿や領収書送信、JPEG 提出では PDF を鮮明な JPG へ変換します。",
+        "手動スクショではなく高 DPI の白背景描画で、黒背景やぼやけを防ぎます。"
+      ],
+      "sections": [
+        {
+          "heading": "スクショより高画質な理由",
+          "paragraphs": [
+            "PDF の文字や罫線は固定ピクセルではなく数学的なベクターデータです。スクリーンショットは 72〜96 DPI 程度の粗い画素しか捉えず、拡大すると小文字がぼやけます。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "透明背景が黒くなる不具合の防止",
+              "paragraphs": [
+                "JPEG は透過に対応しないため透明 PDF が真っ黒になりがちですが、PDF-Converter7 は先に白背景を塗りつぶしてから描画し黒字を鮮明に保ちます。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF を JPG に変換する手順",
+          "paragraphs": [
+            "複数ページも ZIP でまとめて保存可能です。"
+          ],
+          "bullets": [
+            "手順1：ツールを開き PDF を追加。",
+            "手順2：72・144・216 DPI を選択。",
+            "手順3：生成されたサムネイルを確認。",
+            "手順4：個別または ZIP でダウンロード。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "用途別 DPI 選び",
+          "paragraphs": [
+            "SNS 投稿やメール添付には画質と容量のバランスに優れた 144 DPI、印刷用チラシや細かい表には 216 DPI 高解像度プリセットが最適です。"
+          ],
+          "bullets": [
+            "透過や図面なら PDF から PNG を選択してください。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "安全性と軽量化のコツ",
+          "paragraphs": [
+            "描画処理はすべてお使いのブラウザ内ローカルで完結し、元ファイルや変換後 JPG が外部へ送られることはありません。一部だけなら先に分割すると軽量です。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "埋め込み写真の直接抽出",
+              "paragraphs": [
+                "ページ全体でなく中の写真だけ取り出す時は PDF から画像抽出を使います。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "最適な DPI は？",
+          "answer": "標準の 144 DPI が画質と容量の好バランスです。小さな表や印刷物なら 216 DPI を選んでください。"
+        },
+        {
+          "question": "一括ダウンロードできますか？",
+          "answer": "はい、複数ページ PDF を変換すると全ページをまとめた ZIP ファイルが自動生成され一括保存できます。"
+        },
+        {
+          "question": "背景が真っ黒になりませんか？",
+          "answer": "なりません。白キャンバスを自動で敷きます。"
+        }
+      ],
+      "conclusion": [
+        "手動スクショをやめて白背景のベクター描画に切り替えれば数秒で鮮明になります。今すぐ [PDF を JPG に変換](/pdf-to-jpg) を試してください。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "ko",
+      "slug": "pdf-jpg-byeonhwan-gohwajil",
+      "title": "PDF JPG 변환: PDF 페이지를 선명한 이미지로 저장하는 법",
+      "shortTitle": "PDF JPG 고화질 변환 가이드",
+      "category": "변환 가이드",
+      "tags": [
+        "PDF JPG 변환",
+        "DPI",
+        "JPEG 저장",
+        "이미지"
+      ],
+      "seoTitle": "PDF JPG 변환: 검은 배경 없이 고화질 이미지 추출",
+      "seoDescription": "72, 144, 216 DPI로 선명한 JPG 이미지를 PDF에서 직접 내보내세요. 검은 배경 오류와 흐린 스크린샷을 방지하며 브라우저에서 안전하게 변환합니다.",
+      "keywords": [
+        "PDF JPG 변환",
+        "PDF JPG 고화질 변환",
+        "PDF 페이지 JPEG 저장",
+        "PDF 이미지 ZIP 다운로드",
+        "무료 PDF JPG 변환"
+      ],
+      "featuredImageAlt": "PDF-Converter7에서 고 DPI로 PDF 페이지를 JPG로 렌더링하는 화면",
+      "visualGuideAlt": "72, 144, 216 DPI PDF JPG 비교 및 흰 배경 3페이지 내보내기 예시",
+      "visualGuideCaption": "순백색 캔버스 렌더링으로 투명 검은 배경 오류를 방지하며, 144 DPI는 선명한 1190×1683 px A4 JPG 파일을 ZIP으로 묶어 제공합니다.",
+      "excerpt": "흐릿한 화면 캡처는 이제 그만 사용하세요. DPI 배율 원리와 모든 PDF 페이지를 깨끗한 흰 배경 JPG로 내보내는 방법을 정리했습니다.",
+      "readTime": "4분",
+      "intro": [
+        "SNS에 전단지를 올리거나, 메신저로 영수증을 보내거나, 블로그에 도표를 넣고, JPEG만 허용하는 포털에 증빙 자료를 제출할 때 PDF 페이지를 선명한 JPG 이미지로 바꾸는 작업은 매우 자주 필요합니다.",
+        "많은 사용자가 화면을 축소해 직접 스크린샷을 찍다 보니 해상도가 낮아지고 여백이 잘리기 쉽습니다. 전용 변환기는 벡터 데이터를 높은 DPI로 직접 렌더링해 인쇄물처럼 뚜렷한 결과물을 만듭니다. 이 가이드에서는 해상도 선택과 검은 배경 해결법을 알려 드립니다."
+      ],
+      "sections": [
+        {
+          "heading": "PDF JPG 렌더링 원리와 스크린샷의 차이",
+          "paragraphs": [
+            "PDF 내부의 글꼴, 선, 도형은 고정 픽셀이 아니라 수학적 벡터 데이터로 저장됩니다. 화면 캡처는 모니터의 거친 격자(보통 72~96 DPI)만 담아 확대하면 작은 글씨가 금세 번집니다.",
+            "전용 도구는 Mozilla PDF.js로 각 벡터 페이지를 오프스크린 HTML5 캔버스에 2배(144 DPI) 또는 3배(216 DPI)로 그린 뒤 JPEG로 인코딩해 레티나와 4K 화면에서도 선명함을 유지합니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "투명 배경이 검게 변하는 오류 해결",
+              "paragraphs": [
+                "JPEG는 알파 투명도를 지원하지 않아 일반 변환기에서는 투명 배경이 검은색으로 채워져 글씨가 보이지 않게 됩니다. PDF-Converter7은 그리기 전에 순백색(#FFFFFF) 배경을 먼저 입혀 방지합니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 안내: 고화질 JPG 이미지 내보내기",
+          "paragraphs": [
+            "서버에 파일을 올리지 않고 브라우저에서 단일 페이지나 전체 문서를 깔끔하게 내보낼 수 있습니다."
+          ],
+          "bullets": [
+            "PDF-Converter7에서 PDF JPG 변환 도구를 열고 변환할 .pdf 파일을 올려 놓습니다.",
+            "해상도를 선택합니다. 가벼운 미리보기는 72 DPI, 균형 잡힌 표준 화질은 144 DPI, 작은 표와 인쇄물은 216 DPI가 알맞습니다.",
+            "변환 버튼을 누르면 브라우저 메모리 안에서 각 페이지가 흰 배경 캔버스에 차례로 렌더링됩니다.",
+            "생성된 썸네일 격자를 확인한 뒤 필요한 페이지를 개별 저장하거나 ZIP으로 한 번에 내려받습니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "실무 활용 사례와 이미지 형식 비교",
+          "paragraphs": [
+            "소상공인과 행사 담당자는 Canva나 Word에서 만든 안내 PDF를 216 DPI JPG로 내보내 비율 깨짐 없이 인스타그램 카드뉴스나 메신저 홍보 이미지로 바로 활용합니다.",
+            "학생과 교사도 교재 도표를 독립 JPG로 바꿔 노션이나 슬라이드에 삽입하면 강의실 프로젝터에서도 글씨가 또렷하며 .jpg 전용 제출 양식에도 문제없이 업로드됩니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG, PNG, 내장 이미지 추출 선택 기준",
+              "paragraphs": [
+                "사진과 컬러 전단지는 용량이 작은 JPG가 적합합니다. 로고, CAD 도면, 투명 배경이 필요하면 무손실 PNG를 쓰고, 원본 사진만 따로 뽑으려면 PDF 이미지 추출 도구를 선택하세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "문제 해결 팁과 개인정보 보호",
+          "paragraphs": [
+            "영수증, 티켓, 진단서에는 민감한 정보가 담기기 쉽습니다. PDF-Converter7은 HTML5 캔버스 처리를 현재 탭 내부에서만 실행하므로 원본 PDF와 변환된 JPG 모두 외부 서버로 전송되지 않습니다."
+          ],
+          "bullets": [
+            "작은 글씨 흐림: 72 DPI 대신 모바일 공유에는 144 DPI, 촘촘한 표에는 216 DPI를 사용하세요.",
+            "ZIP 용량 과다: 수십 페이지 중 일부만 필요하다면 먼저 PDF 페이지 추출로 원하는 페이지만 골라 변환하세요.",
+            "다시 PDF로 묶기: 편집한 JPG들은 JPG PDF 변환 도구로 자동 방향 맞추기와 함께 다시 합칠 수 있습니다."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "메신저와 SNS 공유에는 어떤 DPI가 좋나요?",
+          "answer": "표준 144 DPI가 선명도와 파일 크기의 균형이 뛰어납니다. 작은 약관이나 인쇄용 전단지는 216 DPI를 권장합니다."
+        },
+        {
+          "question": "여러 페이지 JPG를 한꺼번에 내려받을 수 있나요?",
+          "answer": "네. 다중 페이지 문서는 개별 다운로드 버튼과 함께 전체 ZIP 압축 파일을 자동으로 제공합니다."
+        },
+        {
+          "question": "투명한 PDF가 검은 배경으로 망가지지 않나요?",
+          "answer": "아니요. 모든 페이지를 렌더링할 때 불투명 흰 배경을 자동으로 채워 글씨를 또렷하게 유지합니다."
+        }
+      ],
+      "conclusion": [
+        "번거로운 화면 캡처 대신 흰 배경 벡터 렌더링을 쓰면 몇 초 만에 선명한 이미지를 얻을 수 있습니다. 지금 PDF-Converter7의 [PDF JPG 변환](/pdf-to-jpg) 도구를 열어 72, 144, 216 DPI 이미지를 브라우저에서 무료로 안전하게 저장해 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "hi",
+      "slug": "pdf-ko-jpg-mein-kaise-badle",
+      "title": "PDF को JPG में बदलें: हर पेज को स्पष्ट इमेज में सेव करें",
+      "shortTitle": "PDF से JPG हाई-क्वालिटी गाइड",
+      "category": "कन्वर्ज़न गाइड",
+      "tags": [
+        "PDF से JPG",
+        "DPI",
+        "JPEG एक्सपोर्ट",
+        "इमेज"
+      ],
+      "seoTitle": "PDF को JPG में बदलें: बिना काले बैकग्राउंड स्पष्ट इमेज",
+      "seoDescription": "किसी भी PDF से 72, 144 या 216 DPI की साफ़ JPG इमेज निकालें। काले बैकग्राउंड और धुंधले स्क्रीनशॉट से बचें। ब्राउज़र में मुफ़्त और सुरक्षित गाइड।",
+      "keywords": [
+        "PDF को JPG में बदलें",
+        "PDF to JPG हाई क्वालिटी",
+        "PDF पेज से JPEG",
+        "PDF इमेज ZIP डाउनलोड",
+        "मुफ़्त PDF से JPG कन्वर्टर"
+      ],
+      "featuredImageAlt": "PDF-Converter7 पर उच्च DPI PDF से JPG पेज रेंडरिंग का दृश्य",
+      "visualGuideAlt": "72, 144 और 216 DPI PDF से JPG तुलना तथा सफेद बैकग्राउंड पर तीन पेज एक्सपोर्ट",
+      "visualGuideCaption": "सफेद कैनवास रेंडरिंग पारदर्शी काले बैकग्राउंड को रोकती है; 144 DPI स्पष्ट 1190×1683 px A4 JPG बनाकर ZIP में देता है।",
+      "excerpt": "धुंधले स्क्रीनशॉट लेना बंद करें। जानें कि DPI स्केलिंग कैसे हर PDF पेज को साफ़ सफेद बैकग्राउंड वाले JPG में बदलती है।",
+      "readTime": "4 मिनट",
+      "intro": [
+        "सोशल मीडिया फ़्लायर, रसीद या केवल JPEG स्वीकारने वाले पोर्टल के लिए PDF को साफ़ JPG में बदलना ज़रूरी है।",
+        "स्क्रीनशॉट के बजाय समर्पित कन्वर्टर वेक्टर डेटा को उच्च DPI और सफेद बैकग्राउंड पर रेंडर करता है।"
+      ],
+      "sections": [
+        {
+          "heading": "PDF से JPG रेंडरिंग कैसे काम करती है",
+          "paragraphs": [
+            "PDF में फ़ॉन्ट वेक्टर होते हैं। स्क्रीनशॉट केवल 72–96 DPI पकड़ता है और ज़ूम पर धुंधला दिखता है।",
+            "सही कन्वर्टर Mozilla PDF.js से प्रत्येक वेक्टर पेज को HTML5 कैनवास पर 2x (144 DPI) या 3x (216 DPI) आकार में खींचता है और फिर JPEG बनाता है, ताकि हर रेखा साफ़ रहे।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "काले बैकग्राउंड की समस्या का समाधान",
+              "paragraphs": [
+                "JPEG पारदर्शिता सपोर्ट नहीं करता, इसलिए साधारण टूल पारदर्शी PDF को काला बना देते हैं। PDF-Converter7 हर पेज से पहले शुद्ध सफेद (#FFFFFF) बैकग्राउंड भरकर काला टेक्स्ट साफ़ रखता है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: PDF पेज को JPG में बदलें",
+          "paragraphs": [
+            "बिना किसी सर्वर अपलोड के अपने ब्राउज़र में एक पेज या पूरी प्रेजेंटेशन साफ़ रूप से एक्सपोर्ट करें:"
+          ],
+          "bullets": [
+            "PDF-Converter7 पर PDF से JPG टूल खोलें और अपनी .pdf फ़ाइल ड्रॉप करें।",
+            "सही DPI चुनें: हल्के थंबनेल के लिए 72 DPI, संतुलित गुणवत्ता के लिए 144 DPI और बारीक टेक्स्ट या प्रिंट के लिए 216 DPI।",
+            "कन्वर्ज़न शुरू करें; प्रत्येक पेज ब्राउज़र मेमोरी में सफेद कैनवास पर रेंडर होता है।",
+            "थंबनेल देखें और अलग-अलग JPG या पूरा ZIP पैक एक क्लिक में डाउनलोड करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "व्यावहारिक उपयोग और फ़ॉर्मेट तुलना",
+          "paragraphs": [
+            "व्यापारी Canva या Word ब्रोशर को 216 DPI JPG में एक्सपोर्ट कर सोशल मीडिया पर साझा करते हैं।",
+            "छात्र और शिक्षक किताब के डायग्राम को JPG बनाकर स्लाइड्स या नोट्स में डालते हैं, जहाँ प्रोजेक्टर और .jpg पोर्टल दोनों पर लिखावट साफ़ रहती है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG, PNG या मूल इमेज निकालने में अंतर",
+              "paragraphs": [
+                "फ़ोटो और रंगीन फ़्लायर के लिए छोटा JPG सही है। लोगो, CAD या पारदर्शिता के लिए लॉसलेस PNG चुनें, जबकि भीतर छिपी मूल तस्वीरों के लिए PDF से इमेज टूल उपयोग करें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "समस्या समाधान और लोकल प्राइवेसी",
+          "paragraphs": [
+            "PDF-Converter7 सारा काम ब्राउज़र में करता है, इसलिए फ़ाइलें किसी सर्वर पर नहीं जातीं।"
+          ],
+          "bullets": [
+            "धुंधला टेक्स्ट: 72 DPI से बदलकर मोबाइल के लिए 144 DPI या छोटी तालिकाओं के लिए 216 DPI चुनें।",
+            "बड़ी ZIP फ़ाइल: केवल दो पेज चाहिए हों तो पहले PDF पेज एक्सट्रैक्ट टूल से उन्हें अलग करें।",
+            "वापस PDF बनाना: तैयार JPG को JPG से PDF टूल से दोबारा एक फ़ाइल में जोड़ें।"
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "व्हाट्सऐप और ईमेल के लिए कौन सा DPI बेहतर है?",
+          "answer": "स्टैंडर्ड 144 DPI साफ़ पठनीयता और कम फ़ाइल साइज देता है; घने टेक्स्ट या प्रिंट के लिए 216 DPI चुनें।"
+        },
+        {
+          "question": "क्या सभी JPG पेज एक साथ डाउनलोड हो सकते हैं?",
+          "answer": "हाँ। मल्टी-पेज PDF में अलग-अलग बटन के साथ एक संयुक्त ZIP फ़ाइल अपने आप बनती है।"
+        },
+        {
+          "question": "क्या पारदर्शी PDF काले बैकग्राउंड में बदलेंगे?",
+          "answer": "नहीं। PDF-Converter7 हर पेज के पीछे अपने आप शुद्ध सफेद परत जोड़कर टेक्स्ट स्पष्ट रखता है।"
+        }
+      ],
+      "conclusion": [
+        "अभी [PDF से JPG](/pdf-to-jpg) खोलें और 72, 144 या 216 DPI इमेज सुरक्षित रूप से एक्सपोर्ट करें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "tr",
+      "slug": "pdf-jpg-cevirme-yuksek-kalite",
+      "title": "PDF'den JPG'ye: PDF Sayfalarını Net Görsellere Çevirin",
+      "shortTitle": "Yüksek Kaliteli PDF-JPG Rehberi",
+      "category": "Dönüştürme Rehberleri",
+      "tags": [
+        "PDF JPG",
+        "DPI",
+        "JPEG Aktarma",
+        "Görseller"
+      ],
+      "seoTitle": "PDF JPG Çevirme: Siyah Arka Plansız Net Görseller",
+      "seoDescription": "Herhangi bir PDF'den 72, 144 veya 216 DPI net JPG görseller dışa aktarın. Siyah arka plan ve bulanık ekran görüntüsüne son. Ücretsiz yerel rehber.",
+      "keywords": [
+        "PDF JPG çevirme",
+        "yüksek kaliteli PDF'den JPG'ye",
+        "PDF sayfalarını JPEG yapma",
+        "PDF görsel ZIP indirme",
+        "ücretsiz PDF JPG dönüştürücü"
+      ],
+      "featuredImageAlt": "PDF-Converter7 üzerinde yüksek DPI PDF'den JPG sayfa oluşturma görünümü",
+      "visualGuideAlt": "72, 144 ve 216 DPI PDF JPG karşılaştırması ve beyaz arka planlı üç sayfa dışa aktarımı",
+      "visualGuideCaption": "Beyaz tuval oluşturma şeffaf siyah arka plan hatalarını önler; 144 DPI net 1190×1683 px A4 JPG karelerini ZIP olarak paketler.",
+      "excerpt": "Bulanık ekran görüntüleri almayı bırakın. DPI ölçeklemenin her PDF sayfasını temiz beyaz arka planlı net JPG'lere nasıl çevirdiğini öğrenin.",
+      "readTime": "4 dk",
+      "intro": [
+        "Broşür paylaşmak veya yalnızca JPEG kabul eden portallara yüklemek için PDF'leri net JPG görsellere çevirin.",
+        "Özel dönüştürücü vektörleri yüksek DPI ile işleyerek siyah arka planı önler."
+      ],
+      "sections": [
+        {
+          "heading": "PDF'den JPG'ye Oluşturma Nasıl Çalışır?",
+          "paragraphs": [
+            "Bir PDF dosyasında yazı tipleri ve çizgiler sabit piksel yerine matematiksel vektör olarak tutulur. Ekran görüntüsü yalnızca monitörün kaba ızgarasını (72-96 DPI) yakalar; yakınlaştırınca küçük yazılar hızla bulanıklaşır.",
+            "Gerçek bir dönüştürücü Mozilla PDF.js kullanarak her vektör sayfasını gizli HTML5 tuvaline 2x (144 DPI) veya 3x (216 DPI) ölçekle çizer ve JPEG olarak kaydeder. Retina ve 4K ekranlarda bile çizgiler net kalır."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Şeffaf Siyah Arka Plan Hatasının Çözümü",
+              "paragraphs": [
+                "JPEG alfa şeffaflığını desteklemediği için basit araçlar şeffaf PDF arka planlarını siyah yapar ve metni gizler. PDF-Converter7 her çizimden önce opak beyaz (#FFFFFF) zemin uygular."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: PDF Sayfalarını JPG Olarak Kaydetme",
+          "paragraphs": [
+            "Dosya yüklemeden tek sayfayı veya uzun sunumları doğrudan tarayıcınızda temiz biçimde dışa aktarın:"
+          ],
+          "bullets": [
+            "PDF-Converter7 üzerinde PDF'den JPG aracını açın ve .pdf dosyanızı çalışma alanına bırakın.",
+            "Çözünürlüğü seçin: hafif önizleme için Kompakt (72 DPI), dengeli netlik için Standart (144 DPI) veya ince tablolar ve baskı için Yüksek (216 DPI).",
+            "Dönüştürmeyi başlatın; her sayfa tarayıcı belleğinde beyaz tuval üzerine sırayla çizilir.",
+            "Küçük resimleri inceleyip görselleri tek tek ya da toplu ZIP arşivi olarak indirin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Günlük Kullanım Örnekleri ve Format Seçimi",
+          "paragraphs": [
+            "İşletmeler Canva veya Word broşürlerini 216 DPI JPG slaytlarına çevirerek oran bozulmadan Instagram kaydırmalı gönderileri, WhatsApp ve Facebook paylaşımlarında kullanır.",
+            "Öğrenciler ve öğretmenler ders kitabı şemalarını JPG yapıp Notion veya PowerPoint'e ekler; projeksiyonda ve yalnızca .jpg kabul eden başvuru formlarında yazılar okunaklı kalır."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG, PNG veya Gömülü Görsel Çıkarma",
+              "paragraphs": [
+                "Fotoğraf ve broşürlerde küçük dosya boyutu için JPG uygundur. Logo, CAD çizimi veya şeffaflıkta kayıpsız PNG kullanın; sayfadaki ham fotoğraflar için PDF'den Görsele aracını seçin."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Sorun Giderme ve Yerel Gizlilik",
+          "paragraphs": [
+            "Makbuzlar, biletler ve sağlık raporları özel bilgiler içerir. PDF-Converter7 tüm HTML5 tuval işlemlerini yerel sekmenizde yürütür; ne PDF dosyanız ne de JPG görselleriniz uzak sunuculara gider."
+          ],
+          "bullets": [
+            "Bulanık küçük yazılar: 72 DPI yerine mobil için 144 DPI veya yoğun tablolar için 216 DPI seçin.",
+            "Büyük ZIP dosyası: yalnızca birkaç sayfa gerekiyorsa önce PDF Sayfa Ayır ile gereken sayfaları ayırın.",
+            "Tekrar PDF yapma: hazır JPG görselleri JPG'den PDF'ye aracıyla otomatik yön eşleştirerek birleştirin."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "WhatsApp ve Instagram için hangi DPI en iyisidir?",
+          "answer": "Standart 144 DPI net okunabilirlik ve küçük boyut sunar. Küçük sözleşme yazıları veya baskı broşürleri için 216 DPI seçin."
+        },
+        {
+          "question": "Çok sayfalı PDF'deki tüm JPG'ler tek seferde iner mi?",
+          "answer": "Evet. Tek tek indirme düğmelerine ek olarak tüm sayfaları içeren bir ZIP paketi otomatik hazırlanır."
+        },
+        {
+          "question": "Şeffaf PDF'ler siyah arka planlı çıkar mı?",
+          "answer": "Hayır. PDF-Converter7 her sayfa oluşturulmadan önce arkasına otomatik saf beyaz zemin ekler."
+        }
+      ],
+      "conclusion": [
+        "Manuel ekran görüntüsü yerine beyaz zeminli vektör çizimiyle saniyeler içinde keskin görseller alabilirsiniz. Şimdi PDF-Converter7 üzerindeki [PDF'den JPG'ye](/pdf-to-jpg) aracını açın ve 72, 144 veya 216 DPI görselleri ücretsiz ve gizli şekilde dışa aktarın."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "pl",
+      "slug": "konwertuj-pdf-na-jpg-wysoka-jakosc",
+      "title": "PDF na JPG: zamień strony PDF w wyraźne obrazy",
+      "shortTitle": "Poradnik PDF na JPG",
+      "category": "Poradniki konwersji",
+      "tags": [
+        "PDF na JPG",
+        "DPI",
+        "Eksport JPEG",
+        "Obrazy"
+      ],
+      "seoTitle": "PDF na JPG: wyraźne obrazy bez czarnego tła",
+      "seoDescription": "Eksportuj ostre obrazy JPG w 72, 144 lub 216 DPI z dowolnego PDF bez czarnego tła i rozmytych zrzutów ekranu. Darmowo i lokalnie w przeglądarce.",
+      "keywords": [
+        "PDF na JPG",
+        "konwertuj PDF na JPG wysoka jakość",
+        "strony PDF do JPEG",
+        "PDF na obraz ZIP",
+        "darmowy konwerter PDF na JPG"
+      ],
+      "featuredImageAlt": "Renderowanie stron PDF do JPG w wysokim DPI w PDF-Converter7",
+      "visualGuideAlt": "Porównanie DPI PDF na JPG przy 72, 144 i 216 DPI z eksportem na białym tle",
+      "visualGuideCaption": "Białe tło płótna eliminuje błędy czarnej przezroczystości; 144 DPI tworzy ostre obrazy A4 1190×1683 px spakowane w archiwum ZIP.",
+      "excerpt": "Koniec z rozmytymi zrzutami ekranu z PDF. Zobacz, jak skalowanie DPI eksportuje każdą stronę jako wyraźny JPG na białym tle.",
+      "readTime": "4 min",
+      "intro": [
+        "Ulotka, paragon czy portal przyjmujący wyłącznie JPEG wymagają zamiany stron PDF na ostre JPG.",
+        "Konwerter rasteryzuje wektory w wysokim DPI na białym tle zamiast rozmytych zrzutów."
+      ],
+      "sections": [
+        {
+          "heading": "Jak działa renderowanie PDF do JPG",
+          "paragraphs": [
+            "W pliku PDF czcionki, linie i kształty zapisane są jako wektory matematyczne, nie stałe piksele. Zrzut ekranu zapisuje tylko siatkę monitora (zwykle 72–96 DPI), dlatego mały tekst szybko traci ostrość przy powiększeniu.",
+            "Prawdziwy konwerter używa Mozilla PDF.js, aby narysować stronę wektorową na ukrytym płótnie HTML5 w skali 2x (144 DPI) lub 3x (216 DPI) przed zapisem JPEG. Linie i litery pozostają wyraźne nawet na ekranach 4K."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Naprawa błędu czarnego tła przezroczystości",
+              "paragraphs": [
+                "Ponieważ JPEG nie obsługuje kanału alfa, proste narzędzia zamieniają przezroczyste tło PDF na czarne i ukrywają napisy. PDF-Converter7 najpierw maluje czyste białe tło (#FFFFFF) pod każdą stroną."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: eksport stron PDF do JPG",
+          "paragraphs": [
+            "Wyeksportuj pojedynczą stronę lub całą prezentację w przeglądarce bez wysyłania plików na serwer:"
+          ],
+          "bullets": [
+            "Otwórz narzędzie PDF na JPG w PDF-Converter7 i upuść swój plik .pdf w obszarze roboczym.",
+            "Wybierz rozdzielczość: Kompakt (72 DPI) do lekkich miniatur, Standard (144 DPI) jako złoty środek lub Wysoka (216 DPI) do drobnego druku.",
+            "Rozpocznij konwersję; każda strona renderuje się na białym płótnie w pamięci lokalnej.",
+            "Sprawdź podgląd miniatur i pobierz pojedyncze pliki JPG lub całe archiwum ZIP naraz."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktyczne przykłady i wybór formatu obrazu",
+          "paragraphs": [
+            "Firmy i organizatorzy eksportują broszury z Canva lub Word w 216 DPI jako slajdy JPG na karuzele Instagrama czy Facebooka bez zniekształceń i dziwnego kadrowania.",
+            "Uczniowie i nauczyciele zamieniają schematy z podręczników na JPG do Notion lub PowerPointa, zachowując czytelność na rzutniku oraz w formularzach wymagających wyłącznie rozszerzenia .jpg."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG, PNG czy wyodrębnianie oryginalnych zdjęć",
+              "paragraphs": [
+                "JPG dobrze zmniejsza wagę zdjęć i ulotek. Do logo, rysunków CAD lub przezroczystości wybierz bezstratny PNG, a oryginalne osadzone zdjęcia pobierzesz narzędziem PDF na Obraz."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Rozwiązywanie problemów i prywatność",
+          "paragraphs": [
+            "Rachunki, bilety i wyniki badań zawierają dane wrażliwe. PDF-Converter7 wykonuje renderowanie HTML5 Canvas wyłącznie lokalnie w karcie przeglądarki: ani PDF, ani gotowe JPG nie trafiają na zewnętrzne serwery."
+          ],
+          "bullets": [
+            "Rozmyty tekst: przełącz się z 72 DPI na 144 DPI dla telefonu lub 216 DPI dla gęstych tabel.",
+            "Duży plik ZIP: jeśli potrzebujesz tylko kilku stron, najpierw wyodrębnij je narzędziem Wyodrębnij strony PDF.",
+            "Powrót do PDF: połącz gotowe obrazy z powrotem dzięki JPG na PDF z automatyczną orientacją."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jakie DPI wybrać do komunikatorów i e-maili?",
+          "answer": "Standardowe 144 DPI zapewnia dobrą czytelność i mały rozmiar; wybierz 216 DPI do drobnych umów i ulotek drukowanych."
+        },
+        {
+          "question": "Czy mogę pobrać wszystkie obrazy JPG naraz?",
+          "answer": "Tak. Dokumenty wielostronicowe automatycznie tworzą paczkę .zip oprócz osobnych przycisków pobierania."
+        },
+        {
+          "question": "Czy przezroczyste PDF wyjdą z czarnym tłem?",
+          "answer": "Nie. PDF-Converter7 automatycznie wypełnia białe nieprzezroczyste tło za każdą generowaną stroną."
+        }
+      ],
+      "conclusion": [
+        "Zamiana PDF na wyraźne obrazy zajmuje sekundy, gdy zamiast zrzutów ekranu użyjesz renderowania wektorów na białym tle. Otwórz teraz [PDF na JPG](/pdf-to-jpg) w PDF-Converter7 i eksportuj pliki 72, 144 lub 216 DPI bezpiecznie w przeglądarce."
+      ]
+    },
+    "id": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "id",
+      "slug": "cara-ubah-pdf-ke-jpg-jernih",
+      "title": "PDF ke JPG: Ubah Halaman PDF Menjadi Gambar Tajam",
+      "shortTitle": "Panduan PDF ke JPG Jernih",
+      "category": "Panduan Konversi",
+      "tags": [
+        "PDF ke JPG",
+        "DPI",
+        "Ekspor JPEG",
+        "Gambar"
+      ],
+      "seoTitle": "PDF ke JPG: Ekspor Gambar Tajam Tanpa Latar Hitam",
+      "seoDescription": "Ekspor gambar JPG tajam 72, 144, atau 216 DPI dari PDF tanpa bug latar hitam maupun tangkapan layar buram. Panduan lengkap gratis dan privat.",
+      "keywords": [
+        "PDF ke JPG",
+        "ubah PDF ke JPG kualitas tinggi",
+        "halaman PDF ke JPEG",
+        "PDF ke gambar ZIP",
+        "konversi PDF ke JPG gratis"
+      ],
+      "featuredImageAlt": "Render halaman PDF ke JPG DPI tinggi di PDF-Converter7",
+      "visualGuideAlt": "Perbandingan preset DPI PDF ke JPG 72, 144, dan 216 DPI dengan ekspor berlatar putih",
+      "visualGuideCaption": "Render kanvas berlatar putih mencegah artefak hitam transparan; 144 DPI menghasilkan JPG A4 tajam 1190×1683 px dalam file ZIP.",
+      "excerpt": "Berhenti mengambil tangkapan layar buram dari PDF. Pelajari cara penskalaan DPI mengekspor setiap halaman PDF ke JPG tajam berlatar putih.",
+      "readTime": "4 mnt",
+      "intro": [
+        "Untuk brosur, struk, atau portal khusus JPEG, ubah halaman PDF menjadi gambar JPG tajam.",
+        "Konverter khusus merender vektor pada DPI tinggi dengan latar putih bersih tanpa tangkapan layar buram."
+      ],
+      "sections": [
+        {
+          "heading": "Cara Kerja Render PDF ke JPG yang Benar",
+          "paragraphs": [
+            "PDF menyimpan vektor, bukan piksel tetap. Tangkapan layar hanya 72–96 DPI dan pecah saat diperbesar.",
+            "Konverter sejati memakai Mozilla PDF.js untuk menggambar halaman vektor ke kanvas HTML5 tersembunyi berskala 2x (144 DPI) atau 3x (216 DPI) sebelum dikodekan ke JPEG agar tetap tajam di layar 4K."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Mengatasi Bug Latar Belakang Hitam Transparan",
+              "paragraphs": [
+                "Karena JPEG tidak mendukung transparansi alfa, alat sederhana mengubah latar transparan menjadi hitam pekat sehingga tulisan hilang. PDF-Converter7 mengecat latar putih murni (#FFFFFF) sebelum menggambar setiap halaman."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Demi Langkah: Ekspor PDF ke JPG",
+          "paragraphs": [
+            "Ekspor satu halaman atau seluruh presentasi langsung di peramban tanpa mengunggah file ke server:"
+          ],
+          "bullets": [
+            "Buka alat PDF ke JPG di PDF-Converter7 lalu seret file .pdf Anda ke area kerja.",
+            "Pilih resolusi: Ringkas (72 DPI) untuk pratinjau ringan, Standar (144 DPI) seimbang, atau Tinggi (216 DPI) untuk teks kecil dan cetak.",
+            "Klik mulai konversi; setiap halaman dirender berurutan pada kanvas putih di memori lokal.",
+            "Periksa pratinjau gambar lalu unduh halaman satuan atau klik Unduh ZIP sekaligus."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Penggunaan dan Pemilihan Format",
+          "paragraphs": [
+            "Pelaku usaha dan panitia mengekspor brosur Canva atau Word pada 216 DPI sebagai slide JPG siap unggah ke karosel Instagram, WhatsApp, dan Facebook tanpa potongan aneh.",
+            "Pelajar dan guru mengubah diagram buku menjadi JPG untuk Notion atau PowerPoint agar tulisan tetap jelas di proyektor kelas maupun formulir yang mewajibkan format .jpg."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kapan Memilih JPG, PNG, atau Ekstrak Foto",
+              "paragraphs": [
+                "JPG ideal untuk foto dan brosur berukuran hemat. Untuk logo, gambar CAD, atau transparansi pilih PNG tanpa rugi; gunakan PDF ke Gambar untuk mengambil foto asli yang tertanam."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pemecahan Masalah dan Privasi Lokal",
+          "paragraphs": [
+            "Struk belanja, tiket, dan catatan medis memuat data pribadi. PDF-Converter7 menjalankan seluruh pemrosesan kanvas HTML5 secara lokal di tab Anda sehingga PDF maupun JPG tidak pernah dikirim ke server luar."
+          ],
+          "bullets": [
+            "Teks buram: naikkan dari 72 DPI ke 144 DPI untuk ponsel atau 216 DPI untuk tabel padat.",
+            "Ukuran ZIP besar: jika hanya butuh sebagian halaman, pisahkan dulu lewat Ekstrak Halaman PDF.",
+            "Kembali ke PDF: gabungkan lagi kumpulan JPG memakai JPG ke PDF dengan orientasi otomatis."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "DPI mana yang paling cocok untuk WhatsApp dan email?",
+          "answer": "Standar 144 DPI memberi ketajaman optimal dengan ukuran ringan. Pilih 216 DPI untuk dokumen padat atau cetakan."
+        },
+        {
+          "question": "Bisakah mengunduh semua JPG multi-halaman sekaligus?",
+          "answer": "Ya. Selain tombol unduh per halaman, seluruh hasil otomatis dibundel menjadi satu arsip ZIP."
+        },
+        {
+          "question": "Apakah PDF transparan akan berubah berlatar hitam?",
+          "answer": "Tidak. PDF-Converter7 otomatis memberi lapisan latar putih solid di belakang setiap halaman sebelum dikonversi."
+        }
+      ],
+      "conclusion": [
+        "Mengubah PDF menjadi gambar jernih hanya butuh hitungan detik saat Anda beralih dari tangkapan layar ke render vektor berlatar putih. Buka [PDF ke JPG](/pdf-to-jpg) di PDF-Converter7 sekarang untuk mengekspor gambar 72, 144, atau 216 DPI secara gratis dan privat."
+      ]
+    },
+    "th": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "th",
+      "slug": "plaeng-pdf-pen-jpg-khunnaphap-sung",
+      "title": "แปลง PDF เป็น JPG: เปลี่ยนหน้าเอกสารเป็นรูปภาพคมชัด",
+      "shortTitle": "คู่มือแปลง PDF เป็น JPG",
+      "category": "คู่มือการแปลงไฟล์",
+      "tags": [
+        "PDF เป็น JPG",
+        "DPI",
+        "ส่งออก JPEG",
+        "รูปภาพ"
+      ],
+      "seoTitle": "แปลง PDF เป็น JPG: ภาพคมชัดไร้พื้นหลังสีดำ",
+      "seoDescription": "ส่งออกรูปภาพ JPG คมชัด 72, 144 หรือ 216 DPI จากไฟล์ PDF โดยไม่เจอพื้นหลังดำหรือภาพแคปหน้าจอเบลอ ใช้งานฟรีและปลอดภัยในเบราว์เซอร์",
+      "keywords": [
+        "แปลง PDF เป็น JPG",
+        "PDF เป็น JPG คุณภาพสูง",
+        "แปลงหน้า PDF เป็น JPEG",
+        "PDF เป็นรูปภาพ ZIP",
+        "แปลงไฟล์ PDF เป็น JPG ฟรี"
+      ],
+      "featuredImageAlt": "การเรนเดอร์หน้า PDF เป็น JPG ความละเอียด DPI สูงบน PDF-Converter7",
+      "visualGuideAlt": "เปรียบเทียบความละเอียด PDF เป็น JPG ที่ 72, 144 และ 216 DPI พร้อมพื้นหลังสีขาว",
+      "visualGuideCaption": "การวาดลงแคนวาสพื้นสีขาวช่วยป้องกันพื้นหลังดำจากไฟล์โปร่งใส โดย 144 DPI ได้ภาพ A4 ขนาด 1190×1683 px รวมในไฟล์ ZIP",
+      "excerpt": "เลิกแคปหน้าจอ PDF แบบภาพเบลอ เรียนรู้วิธีปรับ DPI เพื่อแปลงทุกหน้า PDF เป็นภาพ JPG พื้นหลังสีขาวที่คมชัด",
+      "readTime": "4 นาที",
+      "intro": [
+        "การโพสต์ใบปลิวหรือส่งใบเสร็จแบบ JPEG ต้องแปลง PDF เป็นรูป JPG ที่คมชัด",
+        "เครื่องมือจะเรนเดอร์เวกเตอร์บนพื้นขาวความละเอียดสูงแทนการแคปหน้าจอที่เบลอ"
+      ],
+      "sections": [
+        {
+          "heading": "ทำไมไม่ควรใช้วิธีแคปหน้าจอ",
+          "paragraphs": [
+            "ไฟล์ PDF เก็บตัวอักษรและเส้นเป็นเวกเตอร์เชิงคณิตศาสตร์ไม่ใช่พิกเซลตายตัว การแคปหน้าจอจึงได้ความละเอียดแค่ 72–96 DPI ทำให้ตัวหนังสือเล็กแตกและอ่านยากเมื่อซูม"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "แก้ปัญหาพื้นหลังโปร่งใสเป็นสีดำ",
+              "paragraphs": [
+                "เพราะ JPEG ไม่รองรับพื้นโปร่งใส เครื่องมือทั่วไปจึงทำให้หน้าเอกสารกลายเป็นสีดำ PDF-Converter7 เทพื้นหลังสีขาวบริสุทธิ์ก่อนวาดทุกหน้าเพื่อให้ตัวอักษรคมชัดเสมอ"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนแปลง PDF เป็น JPG",
+          "paragraphs": [
+            "รองรับทั้งหน้าเดียวและหลายหน้าพร้อม ZIP:"
+          ],
+          "bullets": [
+            "ขั้น 1: เปิด PDF เป็น JPG และวางไฟล์",
+            "ขั้น 2: เลือก 72, 144 หรือ 216 DPI",
+            "ขั้น 3: ตรวจสอบภาพตัวอย่างทุกหน้า",
+            "ขั้น 4: ดาวน์โหลดแยกรูปหรือทั้ง ZIP"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "การเลือกค่า DPI ให้เหมาะงาน",
+          "paragraphs": [
+            "สำหรับแชท โซเชียล และอีเมลแนะนำ 144 DPI ที่ชัดกำลังดีและไฟล์ไม่ใหญ่เกินไป ส่วนงานพิมพ์ โบรชัวร์ และตารางละเอียดให้เลือกโหมด 216 DPI เพื่อความคมชัดสูงสุด"
+          ],
+          "bullets": [
+            "งานโลโก้หรือพื้นใสควรใช้ PDF เป็น PNG"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ความเป็นส่วนตัวและการลดขนาด",
+          "paragraphs": [
+            "การเรนเดอร์ HTML5 Canvas ทั้งหมดเกิดขึ้นในแท็บเบราว์เซอร์ของคุณเอง ไฟล์ต้นฉบับและภาพ JPG ไม่อัปโหลดขึ้นเซิร์ฟเวอร์ หากต้องการเพียงบางหน้าควรใช้ Split PDF แยกก่อนแปลง"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ดึงเฉพาะรูปภาพที่ฝังอยู่",
+              "paragraphs": [
+                "หากต้องการรูปต้นฉบับในไฟล์ ให้ใช้เครื่องมือ PDF to Image"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ควรใช้ DPI เท่าไหร่",
+          "answer": "โหมดมาตรฐาน 144 DPI คมชัดและขนาดไฟล์กำลังเหมาะสำหรับแชทและอีเมล ส่วนตารางเล็กหรือสื่อสิ่งพิมพ์ควรเลือก 216 DPI"
+        },
+        {
+          "question": "ดาวน์โหลดหลายหน้าทีเดียวได้ไหม",
+          "answer": "ได้ เมื่อแปลงไฟล์หลายหน้า ระบบจะรวมภาพ JPG ทั้งหมดเป็นไฟล์ ZIP ให้ดาวน์โหลดทีเดียวพร้อมปุ่มโหลดแยกหน้า"
+        },
+        {
+          "question": "พื้นหลังจะเป็นสีดำไหม",
+          "answer": "ไม่เป็น ระบบใส่พื้นขาวให้อัตโนมัติทุกหน้า"
+        }
+      ],
+      "conclusion": [
+        "เลิกแคปหน้าจอที่เบลอแล้วหันมาเรนเดอร์เวกเตอร์พื้นขาวที่คมชัดในไม่กี่วินาที เปิด [PDF เป็น JPG](/pdf-to-jpg) เพื่อส่งออกฟรีและปลอดภัย"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "vi",
+      "slug": "chuyen-pdf-sang-jpg-chat-luong-cao",
+      "title": "PDF sang JPG: chuyển trang PDF thành ảnh sắc nét",
+      "shortTitle": "Hướng dẫn PDF sang JPG rõ nét",
+      "category": "Hướng dẫn chuyển đổi",
+      "tags": [
+        "PDF sang JPG",
+        "DPI",
+        "Xuất JPEG",
+        "Hình ảnh"
+      ],
+      "seoTitle": "PDF sang JPG: xuất ảnh rõ nét không nền đen",
+      "seoDescription": "Xuất ảnh JPG sắc nét 72, 144 hoặc 216 DPI từ mọi PDF mà không bị nền đen hay ảnh chụp màn hình mờ. Hướng dẫn miễn phí và riêng tư ngay trên trình duyệt.",
+      "keywords": [
+        "PDF sang JPG",
+        "chuyển PDF sang JPG chất lượng cao",
+        "trang PDF sang JPEG",
+        "PDF sang ảnh ZIP",
+        "chuyển PDF sang JPG miễn phí"
+      ],
+      "featuredImageAlt": "Kết xuất trang PDF sang JPG DPI cao trên PDF-Converter7",
+      "visualGuideAlt": "So sánh DPI PDF sang JPG ở mức 72, 144 và 216 DPI với nền trắng",
+      "visualGuideCaption": "Vẽ trên nền trắng xóa bỏ lỗi nền đen trong suốt; mức 144 DPI tạo ảnh JPG A4 sắc nét 1190×1683 px đóng gói trong file ZIP.",
+      "excerpt": "Ngừng chụp màn hình PDF bị mờ. Tìm hiểu cách tăng tỷ lệ DPI để xuất mọi trang PDF thành ảnh JPG sắc nét trên nền trắng.",
+      "readTime": "4 phút",
+      "intro": [
+        "Đăng tờ rơi, gửi hóa đơn hay nộp cổng chỉ nhận JPEG cần chuyển PDF sang ảnh JPG sắc nét.",
+        "Công cụ chuyên dụng kết xuất vector trên nền trắng thay vì ảnh chụp mờ."
+      ],
+      "sections": [
+        {
+          "heading": "Cơ chế kết xuất PDF sang JPG hoạt động ra sao",
+          "paragraphs": [
+            "PDF lưu dạng vector; ảnh chụp chỉ 72–96 DPI nên dễ mờ.",
+            "Công cụ chuẩn dùng Mozilla PDF.js vẽ từng trang vector lên HTML5 Canvas ẩn ở tỷ lệ 2x (144 DPI) hoặc 3x (216 DPI) trước khi mã hóa JPEG, giữ đường nét sắc gọn trên màn hình Retina và 4K."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Khắc phục hoàn toàn lỗi nền đen trong suốt",
+              "paragraphs": [
+                "Canvas trắng ngăn nền đen khi chuyển PDF trong suốt."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước chuyển trang PDF sang JPG sắc nét",
+          "paragraphs": [
+            "Xuất ảnh JPG sạch nền trắng ngay trong trình duyệt:"
+          ],
+          "bullets": [
+            "Bước 1: Mở PDF sang JPG và chọn tệp .pdf.",
+            "Bước 2: Chọn 72, 144 hoặc 216 DPI.",
+            "Bước 3: Xem trước và tải lẻ hoặc ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ví dụ thực tế và cách chọn định dạng ảnh",
+          "paragraphs": [
+            "Xuất tờ rơi 216 DPI đăng mạng xã hội rõ nét.",
+            "Học sinh và giáo viên đổi sơ đồ sách giáo khoa sang JPG để chèn vào Notion hoặc PowerPoint, đảm bảo chữ vẫn rõ nét trên máy chiếu và các biểu mẫu bắt buộc đuôi .jpg."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Chọn JPG, PNG hay trích xuất ảnh gốc",
+              "paragraphs": [
+                "JPG gọn nhẹ cho ảnh chụp và tờ rơi. Với logo, bản vẽ CAD hoặc nền trong suốt hãy dùng PNG không mất dữ liệu; dùng PDF sang Ảnh nếu chỉ cần tách ảnh gốc bên trong."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Xử lý sự cố và bảo vệ quyền riêng tư",
+          "paragraphs": [
+            "PDF-Converter7 xử lý cục bộ trong tab nên không gửi tệp lên máy chủ."
+          ],
+          "bullets": [
+            "Chữ bị mờ: tăng từ 72 DPI lên 144 DPI cho điện thoại hoặc 216 DPI cho bảng dữ liệu nhỏ.",
+            "Tệp ZIP quá nặng: nếu chỉ cần vài trang, hãy tách trước bằng công cụ Trích xuất trang PDF.",
+            "Ghép lại PDF: gom các ảnh JPG vào một tệp bằng JPG sang PDF với chế độ tự khớp hướng."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Nên chọn mức DPI nào cho tin nhắn và email?",
+          "answer": "Chọn 144 DPI cho chat và email; 216 DPI cho in ấn."
+        },
+        {
+          "question": "Có tải tất cả ảnh JPG cùng lúc được không?",
+          "answer": "Có, nhiều trang tự động đóng thành ZIP."
+        },
+        {
+          "question": "PDF nền trong suốt có bị chuyển thành nền đen không?",
+          "answer": "Không. PDF-Converter7 tự động phủ lớp nền trắng đục phía sau mỗi trang trước khi xuất JPG."
+        }
+      ],
+      "conclusion": [
+        "Mở [PDF sang JPG](/pdf-to-jpg) để xuất ảnh 72, 144 hoặc 216 DPI miễn phí."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "sv",
+      "slug": "konvertera-pdf-till-jpg-hog-kvalitet",
+      "title": "PDF till JPG: konvertera PDF-sidor till skarpa bilder",
+      "shortTitle": "Guide för PDF till JPG",
+      "category": "Konverteringsguider",
+      "tags": [
+        "PDF till JPG",
+        "DPI",
+        "JPEG-export",
+        "Bilder"
+      ],
+      "seoTitle": "PDF till JPG: skarpa bilder utan svart bakgrund",
+      "seoDescription": "Exportera skarpa JPG-bilder i 72, 144 eller 216 DPI från valfri PDF utan svart bakgrund eller suddiga skärmdumpar. Gratis och privat i webbläsaren.",
+      "keywords": [
+        "PDF till JPG",
+        "konvertera PDF till JPG hög kvalitet",
+        "PDF-sidor till JPEG",
+        "PDF till bild ZIP",
+        "PDF till JPG gratis"
+      ],
+      "featuredImageAlt": "Högupplöst PDF till JPG-rendering på PDF-Converter7",
+      "visualGuideAlt": "DPI-jämförelse för PDF till JPG vid 72, 144 och 216 DPI med vit bakgrund",
+      "visualGuideCaption": "Vit canvasrendering förhindrar svarta transparensfel; 144 DPI ger skarpa A4-JPG-bilder på 1190×1683 px samlade i en ZIP-fil.",
+      "excerpt": "Slipp suddiga skärmdumpar av PDF-filer. Lär dig hur DPI-skalning exporterar varje PDF-sida till skarpa JPG-bilder med vit bakgrund.",
+      "readTime": "4 min",
+      "intro": [
+        "Behöver du dela en affisch eller skicka JPEG? Konvertera PDF-sidor direkt till skarpa JPG-bilder.",
+        "Konverteraren renderar vektorer i hög DPI på vit bakgrund i stället för suddiga skärmdumpar."
+      ],
+      "sections": [
+        {
+          "heading": "Så fungerar riktig PDF-till-JPG-rendering",
+          "paragraphs": [
+            "I en PDF lagras typsnitt och linjer som matematiska vektorer i stället för fasta pixlar. En skärmdump fångar bara skärmens grova rutnät på cirka 72 till 96 DPI, vilket gör liten text suddig när du zoomar.",
+            "Mozilla PDF.js ritar i stället varje vektorsida på en dold HTML5-canvas i 2x (144 DPI) eller 3x (216 DPI) före JPEG-kodning så att linjer och text förblir skarpa på 4K-skärmar."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Lösningen på svart bakgrund vid transparens",
+              "paragraphs": [
+                "Eftersom JPEG saknar alfakanal målar enkla verktyg transparenta PDF-bakgrunder svarta så att texten döljs. PDF-Converter7 fyller en helvit bakgrund (#FFFFFF) innan varje sida ritas ut."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: exportera PDF-sidor som JPG",
+          "paragraphs": [
+            "Exportera en enskild sida eller en hel presentation direkt i webbläsaren utan filuppladdning:"
+          ],
+          "bullets": [
+            "Öppna verktyget PDF till JPG på PDF-Converter7 och släpp din .pdf-fil i arbetsytan.",
+            "Välj upplösning: Kompakt (72 DPI) för lätta tumnaglar, Standard (144 DPI) för balans eller Hög (216 DPI) för tät text och tryck.",
+            "Starta konverteringen så renderas varje sida på vit bakgrund lokalt i minnet.",
+            "Granska förhandsgranskningarna och hämta bilder styckvis eller hela ZIP-paketet samtidigt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktiska exempel och rätt filformat",
+          "paragraphs": [
+            "Företag och arrangörer exporterar Canva- eller Word-broschyrer i 216 DPI som JPG-bilder redo för Instagramkaruseller och Facebook utan konstig beskärning.",
+            "Studenter och lärare gör om diagram till fristående JPG-filer för Notion eller PowerPoint så att texten syns tydligt på projektorer och i formulär som kräver .jpg."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG, PNG eller extrahera inbäddade foton",
+              "paragraphs": [
+                "JPG passar foton och flygblad med liten filstorlek. För logotyper, CAD-ritningar och transparens väljer du förlustfri PNG; originalfoton hämtas via PDF till Bild."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Felsökning och lokal integritet",
+          "paragraphs": [
+            "Kvitton, biljetter och sjukintyg innehåller känsliga uppgifter. PDF-Converter7 kör hela canvasbehandlingen lokalt i din flik så att varken original-PDF eller exporterade JPG-bilder lämnar enheten."
+          ],
+          "bullets": [
+            "Suddig text: byt från 72 DPI till 144 DPI för mobil eller 216 DPI för täta tabeller.",
+            "Tung ZIP-fil: extrahera först endast önskade sidor med Extrahera PDF-sidor för mindre nedladdning.",
+            "Tillbaka till PDF: slå ihop dina JPG-bilder igen med JPG till PDF och automatisk orientering."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Vilken DPI passar bäst för mobilappar och e-post?",
+          "answer": "Standard 144 DPI ger skarp läsbarhet och låg vikt; välj 216 DPI för avtal med liten text eller tryck."
+        },
+        {
+          "question": "Kan jag hämta alla JPG-sidor på en gång?",
+          "answer": "Ja. Flersidiga PDF-filer skapar automatiskt ett .zip-arkiv utöver enskilda hämtningsknappar."
+        },
+        {
+          "question": "Blir transparenta PDF-sidor svarta i JPG?",
+          "answer": "Nej. PDF-Converter7 lägger automatiskt en täckande vit bakgrund bakom varje renderad sida."
+        }
+      ],
+      "conclusion": [
+        "Att göra skarpa bilder av PDF-filer tar sekunder när du byter skärmdumpar mot vektorrendering på vit bakgrund. Öppna [PDF till JPG](/pdf-to-jpg) på PDF-Converter7 nu och exportera säkert i 72, 144 eller 216 DPI."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "ca",
+      "slug": "convertir-pdf-a-jpg-alta-qualitat",
+      "title": "PDF a JPG: converteix pàgines PDF en imatges nítides",
+      "shortTitle": "Guia PDF a JPG alta qualitat",
+      "category": "Guies de conversió",
+      "tags": [
+        "PDF a JPG",
+        "DPI",
+        "Exportar JPEG",
+        "Imatges"
+      ],
+      "seoTitle": "PDF a JPG: converteix pàgines a imatges nítides",
+      "seoDescription": "Exporta imatges JPG nítides a 72, 144 o 216 DPI des de qualsevol PDF sense fons negres ni captures borroses. Guia gratuïta i privada al navegador.",
+      "keywords": [
+        "PDF a JPG",
+        "convertir PDF a JPG alta qualitat",
+        "pàgines PDF a JPEG",
+        "PDF a imatge ZIP",
+        "exportar PDF a JPG gratis"
+      ],
+      "featuredImageAlt": "Renderització de pàgines PDF a JPG en alt DPI a PDF-Converter7",
+      "visualGuideAlt": "Comparativa DPI PDF a JPG a 72, 144 i 216 DPI amb exportació sobre fons blanc",
+      "visualGuideCaption": "La renderització sobre llenç blanc evita fons negres transparents; 144 DPI genera imatges A4 nítides de 1190×1683 px en ZIP.",
+      "excerpt": "Oblida les captures de pantalla borroses dels PDF. Descobreix com l'escalat DPI exporta cada pàgina PDF en JPG nítids amb fons blanc.",
+      "readTime": "4 min",
+      "intro": [
+        "Per a fulletons, rebuts o portals només JPEG, converteix les pàgines PDF en JPG nítids.",
+        "Un convertidor dedicat rasteritza vectors a alt DPI sobre fons blanc sense captures borroses."
+      ],
+      "sections": [
+        {
+          "heading": "Com funciona la renderització de PDF a JPG",
+          "paragraphs": [
+            "Els PDF desen vectors matemàtics. Una captura només dona 72–96 DPI i es difumina en ampliar.",
+            "Mozilla PDF.js dibuixa cada pàgina vectorial sobre un llenç HTML5 ocult escalat a 2x (144 DPI) o 3x (216 DPI) abans de codificar a JPEG, mantenint el text nítid en pantalles Retina i 4K."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Solució a l'error del fons negre transparent",
+              "paragraphs": [
+                "Com que JPEG no admet transparència alfa, els convertidors bàsics tornen negres els fons transparents i oculten el text. PDF-Converter7 aplica un fons blanc pur (#FFFFFF) abans de dibuixar cada pàgina."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: exportar pàgines PDF a JPG",
+          "paragraphs": [
+            "Exporta un full solt o tota una presentació directament al navegador sense pujar fitxers:"
+          ],
+          "bullets": [
+            "Obre l'eina PDF a JPG a PDF-Converter7 i arrossega el teu arxiu .pdf a l'àrea de treball.",
+            "Tria la resolució: Compacta (72 DPI) per a miniatures lleugeres, Estàndard (144 DPI) equilibrada o Alta (216 DPI) per a text dens i impressió.",
+            "Inicia la conversió; cada pàgina es dibuixa sobre fons blanc a la memòria local.",
+            "Revisa les miniatures i baixa els JPG individuals o tot el paquet ZIP de cop."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pràctics i elecció de format",
+          "paragraphs": [
+            "Comerços exporten fulletons a 216 DPI per a xarxes socials sense retalls estranys.",
+            "Estudiants i docents converteixen esquemes en JPG per a Notion o PowerPoint, conservant la llegibilitat en projectors i formularis que exigeixen exclusivament .jpg."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Quan escollir JPG, PNG o extreure fotos",
+              "paragraphs": [
+                "JPG usa compressió lleugera ideal per a fotos i fulletons. Per a logotips, plànols CAD o transparència tria PNG sense pèrdua, i per a fotos incrustades usa PDF a Imatge."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Resolució de problemes i privadesa local",
+          "paragraphs": [
+            "Rebuts, entrades i informes mèdics contenen dades sensibles. PDF-Converter7 processa cada llenç exclusivament a la teva pestanya local, sense enviar ni el PDF ni els JPG a servidors externs."
+          ],
+          "bullets": [
+            "Text borrós: canvia de 72 DPI a 144 DPI per al mòbil o 216 DPI per a taules petites.",
+            "ZIP massa pesant: si només vols poques pàgines, separa-les abans amb Extreure pàgines PDF.",
+            "Tornar a PDF: reuneix els JPG més tard mitjançant JPG a PDF amb orientació automàtica."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Quin DPI funciona millor per a WhatsApp i correu?",
+          "answer": "Estàndard a 144 DPI ofereix nitidesa i poc pes; usa 216 DPI per a contractes densos o impressió."
+        },
+        {
+          "question": "Puc descarregar totes les pàgines JPG juntes?",
+          "answer": "Sí. Els PDF multipàgina generen automàticament un fitxer .zip a més dels botons individuals."
+        },
+        {
+          "question": "Els PDF transparents sortiran amb fons negre?",
+          "answer": "No. PDF-Converter7 aplica automàticament un fons blanc opac darrere de cada pàgina renderitzada."
+        }
+      ],
+      "conclusion": [
+        "Obre ara [PDF a JPG](/pdf-to-jpg) i exporta imatges de 72, 144 o 216 DPI gratis."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "bg",
+      "slug": "konvertirane-pdf-v-jpg-visoko-kachestvo",
+      "title": "PDF в JPG: преобразувайте PDF страници в ясни изображения",
+      "shortTitle": "Ръководство PDF в JPG",
+      "category": "Ръководства за конвертиране",
+      "tags": [
+        "PDF в JPG",
+        "DPI",
+        "JPEG експорт",
+        "Изображения"
+      ],
+      "seoTitle": "PDF в JPG: ясни изображения без черен фон",
+      "seoDescription": "Експортирайте ясни JPG изображения на 72, 144 или 216 DPI от всеки PDF без черен фон и размазани снимки на екрана. Безплатно и локално в браузъра.",
+      "keywords": [
+        "PDF в JPG",
+        "конвертиране PDF в JPG високо качество",
+        "PDF страници в JPEG",
+        "PDF в изображение ZIP",
+        "безплатен PDF в JPG конвертор"
+      ],
+      "featuredImageAlt": "Рендиране на PDF страници в JPG с висок DPI в PDF-Converter7",
+      "visualGuideAlt": "Сравнение на DPI режими PDF в JPG при 72, 144 и 216 DPI с бял фон",
+      "visualGuideCaption": "Бялото платно предотвратява черни грешки при прозрачност; 144 DPI създава ясни A4 JPG кадри 1190×1683 px в ZIP архив.",
+      "excerpt": "Спрете да правите размазани екранни снимки на PDF файлове. Научете как DPI мащабирането експортира всяка страница в ясен JPG на бял фон.",
+      "readTime": "4 мин",
+      "intro": [
+        "За листовка, бележка или портал само за JPEG преобразувайте PDF страниците в ясни JPG изображения.",
+        "Конверторът растеризира векторите на висок DPI върху бял фон вместо размазани снимки."
+      ],
+      "sections": [
+        {
+          "heading": "Как работи рендирането от PDF в JPG",
+          "paragraphs": [
+            "В PDF файла шрифтовете и линиите се пазят като математически вектори вместо фиксирани пиксели. Екранната снимка улавя само грубата решетка на монитора (72–96 DPI) и размазва дребния текст при увеличение.",
+            "Mozilla PDF.js рисува всяка векторна страница върху скрито HTML5 платно в мащаб 2x (144 DPI) или 3x (216 DPI) преди JPEG кодиране, запазвайки остротата на 4K екрани."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Решение на проблема с черния фон",
+              "paragraphs": [
+                "Понеже JPEG не поддържа прозрачност, простите инструменти оцветяват прозрачните PDF фонове в черно и скриват текста. PDF-Converter7 рисува чисто бял фон (#FFFFFF) преди всяка страница."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: експорт на PDF в JPG",
+          "paragraphs": [
+            "Експортирайте отделна страница или цяла презентация директно в браузъра без качване на сървър:"
+          ],
+          "bullets": [
+            "Отворете инструмента PDF в JPG в PDF-Converter7 и пуснете вашия .pdf файл.",
+            "Изберете резолюция: Компакт (72 DPI) за леки прегледи, Стандарт (144 DPI) за баланс или Висока (216 DPI) за дребен текст и печат.",
+            "Стартирайте процеса; всяка страница се рендира на бял фон в локалната памет.",
+            "Прегледайте миниатюрите и изтеглете отделните JPG или целия ZIP архив наведнъж."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практически примери и избор на формат",
+          "paragraphs": [
+            "Малкият бизнес експортира брошури от Canva или Word на 216 DPI за публикации в Instagram и Facebook без изкривяване или отрязване.",
+            "Ученици и учители преобразуват учебни схеми в JPG за Notion или PowerPoint, запазвайки четливост на проектор и във формуляри, изискващи .jpg."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG, PNG или извличане на вградени снимки",
+              "paragraphs": [
+                "JPG поддържа малък размер за снимки и флаери. За лога, CAD чертежи и прозрачност изберете PNG без загуба, а за оригинални снимки използвайте PDF в Изображение."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Отстраняване на проблеми и поверителност",
+          "paragraphs": [
+            "Фактури, билети и медицински документи съдържат лични данни. PDF-Converter7 обработва платното изцяло локално в раздела на браузъра, без да изпраща PDF или JPG към сървъри."
+          ],
+          "bullets": [
+            "Размазан текст: преминете от 72 DPI на 144 DPI за телефон или 216 DPI за плътни таблици.",
+            "Голям ZIP архив: отделете предварително нужните страници чрез Извличане на PDF страници.",
+            "Обратно в PDF: съберете JPG файловете обратно с JPG в PDF с автоматична ориентация."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Кой DPI е най-подходящ за чат и имейл?",
+          "answer": "Стандартният 144 DPI дава яснота и малък размер; изберете 216 DPI за договори с дребен шрифт или печат."
+        },
+        {
+          "question": "Мога ли да изтегля всички JPG страници наведнъж?",
+          "answer": "Да. Многостраничните PDF файлове автоматично създават пакет .zip освен индивидуалните бутони."
+        },
+        {
+          "question": "Ще станат ли прозрачните PDF файлове черни?",
+          "answer": "Не. PDF-Converter7 автоматично поставя плътен бял фон зад всяка рендирана страница."
+        }
+      ],
+      "conclusion": [
+        "Преобразуването на PDF в ясни изображения отнема секунди, когато замените екранните снимки с векторно рендиране на бял фон. Отворете [PDF в JPG](/pdf-to-jpg) в PDF-Converter7 и експортирайте на 72, 144 или 216 DPI напълно безплатно и поверително."
+      ]
+    },
+    "el": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "el",
+      "slug": "metatropi-pdf-se-jpg-eikones-odigos",
+      "title": "PDF σε JPG: Μετατροπή σελίδων PDF σε ευκρινείς εικόνες JPEG",
+      "shortTitle": "Οδηγός PDF σε JPG υψηλής ποιότητας",
+      "category": "Οδηγοί μετατροπής",
+      "tags": [
+        "PDF σε JPG",
+        "DPI",
+        "Εξαγωγή JPEG",
+        "Εικόνες"
+      ],
+      "seoTitle": "PDF σε JPG: Μετατροπή σελίδων σε ευκρινείς εικόνες",
+      "seoDescription": "Εξάγετε ευκρινείς εικόνες JPG 72, 144 ή 216 DPI από κάθε PDF χωρίς μαύρο φόντο ή θολά screenshots. Πλήρης οδηγός και λύσεις προβλημάτων.",
+      "keywords": [
+        "μετατροπή PDF σε JPG δωρεάν",
+        "PDF σε JPEG υψηλής ποιότητας",
+        "αποθήκευση σελίδων PDF ως εικόνες",
+        "επιλογή DPI PDF σε JPG",
+        "PDF σε εικόνες ZIP"
+      ],
+      "featuredImageAlt": "Απόδοση σελίδων PDF σε ευκρινείς εικόνες JPG υψηλού DPI στο PDF-Converter7",
+      "visualGuideAlt": "Σύγκριση ρυθμίσεων DPI (72, 144 και 216) και ζωντανό αποτέλεσμα εξαγωγής 3 σελίδων PDF σε JPG",
+      "visualGuideCaption": "Η απόδοση σε λευκό καμβά αποτρέπει μαύρο φόντο σε διαφάνειες, ενώ τα 144 DPI δημιουργούν ευκρινείς σελίδες A4 JPG 1190×1683 px σε αρχείο ZIP.",
+      "excerpt": "Σταματήστε να τραβάτε θολά screenshots από PDF. Μάθετε πώς λειτουργεί το DPI και εξάγετε κάθε σελίδα σε καθαρές εικόνες JPG με λευκό φόντο.",
+      "readTime": "3 λεπτά",
+      "intro": [
+        "Είτε θέλετε να ανεβάσετε ένα φυλλάδιο στα κοινωνικά δίκτυα, είτε να στείλετε μια απόδειξη μέσω WhatsApp, είτε να ενσωματώσετε γράφημα σε άρθρο ιστολογίου, η μετατροπή σελίδων PDF σε JPG είναι πολύ πιο καθαρή και γρήγορη από τα πρόχειρα στιγμιότυπα οθόνης.",
+        "Τα screenshots περιορίζονται στην ανάλυση της οθόνης και συχνά κόβουν το κάτω μέρος των σελίδων. Με το PDF-Converter7 αποδίδετε απευθείας κάθε σελίδα σε ευκρινή εικόνα JPEG μέσα στον browser."
+      ],
+      "sections": [
+        {
+          "heading": "Πώς λειτουργεί η απόδοση PDF σε JPG",
+          "paragraphs": [
+            "Ο μηχανισμός απόδοσης του Mozilla PDF.js μεταφράζει τις γραμματοσειρές, τα διανυσματικά σχήματα και τις φωτογραφίες του PDF απευθείας σε έναν καμβά HTML5 στην επιλεγμένη ανάλυση DPI.",
+            "Πριν σχεδιαστεί το περιεχόμενο, ο καμβάς βάφεται με συμπαγές λευκό φόντο, λύνοντας το συχνό σφάλμα όπου οι διαφανείς περιοχές μετατρέπονται σε μαύρα τετράγωνα κατά την αποθήκευση σε JPEG."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Βήμα προς βήμα: Εξαγωγή σελίδων PDF σε JPG",
+          "paragraphs": [
+            "Ακολουθήστε αυτά τα απλά βήματα στον υπολογιστή ή το κινητό χωρίς να ανεβάσετε αρχεία:"
+          ],
+          "bullets": [
+            "Ανοίξτε το εργαλείο PDF σε JPG και σύρετε το αρχείο .pdf στην περιοχή φόρτωσης.",
+            "Επιλέξτε ανάλυση: 72 DPI για μικρό μέγεθος, 144 DPI για ισορροπημένη ευκρίνεια ή 216 DPI για λεπτομερή μικρά γράμματα.",
+            "Πατήστε μετατροπή ώστε όλες οι σελίδες να αποδοθούν με καθαρό λευκό φόντο.",
+            "Κατεβάστε μεμονωμένες εικόνες JPG ή ολόκληρο το πακέτο σε ένα οργανωμένο αρχείο ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Επιλογή DPI και σύγκριση με PNG ή WebP",
+          "paragraphs": [
+            "Η σωστή μορφή εικόνας εξασφαλίζει μικρό μέγεθος αρχείου χωρίς απώλεια αναγνωσιμότητας στις αναφορές και τα γραφήματα."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Πότε να διαλέξετε JPG αντί για PNG",
+              "paragraphs": [
+                "Το JPG είναι ιδανικό για φωτογραφικά φυλλάδια και γρήγορη κοινή χρήση με μικρό βάρος. Για λογότυπα, διαγράμματα ή διαφανές φόντο επιλέξτε το εργαλείο PDF σε PNG."
+              ]
+            },
+            {
+              "heading": "Ιδιωτικότητα στη μνήμη του προγράμματος περιήγησης",
+              "paragraphs": [
+                "Οι ταυτότητες, τα συμβόλαια και οι αποδείξεις επεξεργάζονται αποκλειστικά στη μνήμη RAM της συσκευής σας χωρίς μεταφόρτωση σε εξωτερικούς διακομιστές."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Επίλυση συχνών προβλημάτων και οργάνωση",
+          "paragraphs": [
+            "Αν το μέγεθος του αρχείου ZIP είναι μεγάλο για email, δοκιμάστε 72 ή 144 DPI ή απομονώστε πρώτα μόνο τις απαραίτητες σελίδες με το Split PDF. Εάν το κείμενο φαίνεται θολό σε πολύ μικρούς πίνακες, ανεβάστε τη ρύθμιση στα 216 DPI."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ποια ανάλυση DPI είναι καλύτερη για κοινή χρήση στο διαδίκτυο;",
+          "answer": "Τα 144 DPI προσφέρουν άριστη ισορροπία ανάμεσα σε ευανάγνωστο κείμενο και μικρό μέγεθος αρχείου για WhatsApp ή ιστοσελίδες."
+        },
+        {
+          "question": "Γιατί το PDF-Converter7 αποφεύγει το μαύρο φόντο στις εικόνες;",
+          "answer": "Επειδή γεμίζει αυτόματα τον καμβά με αδιαφανές λευκό πριν σχεδιάσει τη σελίδα PDF και την εξάγει σε JPEG."
+        },
+        {
+          "question": "Μπορώ να κατεβάσω όλες τις σελίδες JPG μαζί;",
+          "answer": "Ναι, τα πολυσέλιδα PDF πακετάρονται αυτόματα σε ένα αρχείο ZIP με μεμονωμένες επιλογές λήψης."
+        }
+      ],
+      "conclusion": [
+        "Η εξαγωγή σελίδων PDF σε ευκρινείς εικόνες JPG σάς απαλλάσσει από τα θολά στιγμιότυπα οθόνης και εξασφαλίζει σωστό λευκό φόντο σε κάθε σελίδα. Δοκιμάστε τώρα το δωρεάν εργαλείο [PDF σε JPG](/pdf-to-jpg) στο PDF-Converter7 για γρήγορες λήψεις χωρίς υδατογράφημα."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "uk",
+      "slug": "konvertuvaty-pdf-u-jpg-dpi-zobrazhennya",
+      "title": "PDF у JPG: як конвертувати сторінки PDF у чіткі зображення JPEG",
+      "shortTitle": "Посібник: PDF у JPG високої чіткості",
+      "category": "Гайди з конвертації",
+      "tags": [
+        "PDF у JPG",
+        "DPI",
+        "Експорт JPEG",
+        "Зображення"
+      ],
+      "seoTitle": "PDF у JPG: конвертуйте сторінки у чіткі зображення",
+      "seoDescription": "Зберігайте чіткі JPG 72, 144 або 216 DPI з будь-якого PDF без чорного фону та розмитих скриншотів. Повний гайд, налаштування DPI і поради.",
+      "keywords": [
+        "конвертувати PDF у JPG безкоштовно",
+        "PDF у JPEG високої якості",
+        "зберегти сторінки PDF як фото",
+        "вибір DPI PDF у JPG",
+        "завантажити JPG із PDF у ZIP"
+      ],
+      "featuredImageAlt": "Рендеринг сторінок PDF у чіткі зображення JPG високої роздільності в PDF-Converter7",
+      "visualGuideAlt": "Порівняння DPI 72, 144 та 216 і живий результат експорту 3 сторінок PDF у JPG",
+      "visualGuideCaption": "Білий фон полотна усуває чорні артефакти прозорості, а 144 DPI формує чіткі зображення A4 JPG 1190×1683 px в одному ZIP-архіві.",
+      "excerpt": "Досить робити розмиті скриншоти PDF. Дізнайтеся, як працює масштабування DPI, і перетворюйте кожну сторінку на чіткий JPG із білим фоном.",
+      "readTime": "3 хв",
+      "intro": [
+        "Коли потрібно опублікувати флаєр у соцмережах, надіслати квитанцію у месенджері, вставити графік у статтю або пройти портал, який приймає лише JPEG, перетворення сторінок PDF у JPG значно зручніше й якісніше за ручні знімки екрана на комп’ютері або смартфоні.",
+        "Скриншоти обмежуються роздільністю монітора та обрізають довгі сторінки. У PDF-Converter7 кожна сторінка рендериться напряму у чіткий JPEG прямо в браузері без жодних завантажень на сторонні сервери."
+      ],
+      "sections": [
+        {
+          "heading": "Як працює рендеринг PDF у JPG",
+          "paragraphs": [
+            "Рушій Mozilla PDF.js перетворює векторні шрифти, лінії та вбудовані фото на полотно HTML5 у точно заданій роздільності DPI.",
+            "Перед малюванням вмісту полотно заповнюється суцільним білим кольором, тому прозорі області не перетворюються на чорні прямокутники під час збереження у форматі JPEG."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Покрокова інструкція: збереження сторінок PDF у JPG",
+          "paragraphs": [
+            "Виконуйте експорт на комп'ютері чи смартфоні без передавання файлів на сервери:"
+          ],
+          "bullets": [
+            "Відкрийте інструмент PDF у JPG та перетягніть документ .pdf у робочу область.",
+            "Оберіть потрібне DPI: 72 DPI для мінімальної ваги, 144 DPI для балансу або 216 DPI для дрібних таблиць.",
+            "Запустіть конвертацію, щоб кожна сторінка отримала чистий білий фон.",
+            "Завантажте окремі JPG або весь багатосторінковий документ єдиним архівом ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Вибір DPI та порівняння JPG з PNG і WebP",
+          "paragraphs": [
+            "Правильний формат зображення дозволяє зберегти малий розмір файлу без втрати читабельності текстів і діаграм."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Коли обрати JPG замість PNG",
+              "paragraphs": [
+                "JPG найкраще підходить для брошур із фото та швидкого обміну поштою чи чатом. Для логотипів, схем і прозорого фону використовуйте PDF у PNG."
+              ]
+            },
+            {
+              "heading": "Приватність у пам'яті вашого пристрою",
+              "paragraphs": [
+                "Скани документів, чеки та контракти обробляються виключно в оперативній пам'яті браузера без завантаження на сторонні сервери."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Вирішення типових проблем під час експорту",
+          "paragraphs": [
+            "Якщо архів ZIP виходить занадто великим для пошти, знизьте якість до 72 або 144 DPI чи попередньо виділіть лише потрібні сторінки через Split PDF. Для дрібного тексту, таблиць та графіків із підписами оберіть 216 DPI."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Яке DPI краще обрати для вебу та месенджерів?",
+          "answer": "144 DPI забезпечує відмінну чіткість тексту за невеликого розміру файлів для WhatsApp, Telegram і блогів."
+        },
+        {
+          "question": "Чому не з'являється чорний фон замість прозорості?",
+          "answer": "PDF-Converter7 попередньо заливає полотно непрозорим білим кольором перед рендерингом сторінки у JPEG."
+        },
+        {
+          "question": "Чи можна завантажити всі сторінки JPG одним файлом?",
+          "answer": "Так, для багатосторінкових PDF автоматично формується ZIP-архів разом із кнопками окремих сторінок."
+        }
+      ],
+      "conclusion": [
+        "Пряме перетворення сторінок PDF у JPG забезпечує ідеально білий фон і високу чіткість без клопоту зі скриншотами. Спробуйте зараз безкоштовний інструмент [PDF у JPG](/pdf-to-jpg) у PDF-Converter7 і завантажуйте готові зображення без водяних знаків. Усе працює швидко, безкоштовно та приватно."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "ms",
+      "slug": "tukar-pdf-ke-jpg-imej-jelas-dpi",
+      "title": "PDF ke JPG: Tukar Halaman PDF kepada Imej JPEG Tajam",
+      "shortTitle": "Panduan PDF ke JPG Kualiti Tinggi",
+      "category": "Panduan Penukaran",
+      "tags": [
+        "PDF ke JPG",
+        "DPI",
+        "Eksport JPEG",
+        "Imej"
+      ],
+      "seoTitle": "PDF ke JPG: Tukar Halaman kepada Imej Tajam Percuma",
+      "seoDescription": "Eksport imej JPG 72, 144 atau 216 DPI yang tajam daripada mana-mana PDF tanpa latar hitam atau tangkapan skrin kabur. Panduan penuh DPI dan penyelesaian.",
+      "keywords": [
+        "tukar PDF ke JPG percuma",
+        "PDF ke JPEG kualiti tinggi",
+        "simpan halaman PDF sebagai gambar",
+        "pilih DPI PDF ke JPG",
+        "muat turun JPG dari PDF dalam ZIP"
+      ],
+      "featuredImageAlt": "Menukar halaman PDF kepada imej JPG beresolusi DPI tinggi dalam PDF-Converter7",
+      "visualGuideAlt": "Perbandingan pratetap DPI 72, 144 dan 216 dengan hasil eksport 3 halaman PDF ke JPG",
+      "visualGuideCaption": "Paparan berlatar putih mengelak kesan hitam lutsinar, dan 144 DPI menghasilkan bingkai JPG A4 1190×1683 px dalam satu fail ZIP.",
+      "excerpt": "Berhenti mengambil tangkapan skrin PDF yang kabur. Fahami skala DPI dan eksport setiap halaman PDF kepada imej JPG berlatar putih yang tajam.",
+      "readTime": "3 min",
+      "intro": [
+        "Sama ada anda mahu berkongsi risalah di media sosial, menghantar gambar resit melalui WhatsApp, memasukkan carta ke dalam artikel atau memuat naik bukti ke portal yang hanya menerima JPEG, menukar PDF ke JPG jauh lebih bersih berbanding tangkapan skrin.",
+        "Tangkapan skrin terhad kepada resolusi paparan dan kerap memotong bahagian bawah dokumen. PDF-Converter7 memaparkan setiap halaman terus kepada JPEG yang tajam di dalam pelayar."
+      ],
+      "sections": [
+        {
+          "heading": "Cara Penukaran PDF ke JPG Berfungsi Secara Teknikal",
+          "paragraphs": [
+            "Enjin Mozilla PDF.js memaparkan fon vektor, garisan dan foto dalam fail PDF terus ke atas kanvas HTML5 pada resolusi DPI pilihan anda.",
+            "Sebelum halaman dilukis, kanvas diisi latar belakang putih padu bagi menyelesaikan masalah biasa di mana kawasan lutsinar bertukar menjadi hitam pekat apabila disimpan sebagai JPEG."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Langkah demi Langkah: Tukar Halaman PDF ke JPG",
+          "paragraphs": [
+            "Lakukan eksport dengan mudah pada komputer atau telefon pintar tanpa memuat naik fail:"
+          ],
+          "bullets": [
+            "Buka alat PDF ke JPG dan seret fail .pdf ke ruang kerja pelayar.",
+            "Pilih resolusi DPI: 72 DPI untuk saiz ringan, 144 DPI untuk keseimbangan atau 216 DPI bagi teks kecil.",
+            "Mulakan penukaran agar setiap halaman dipaparkan di atas latar putih yang bersih.",
+            "Muat turun gambar JPG individu atau kesemua halaman sekali gus dalam satu arkib ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Pemilihan DPI dan Perbandingan Dengan PNG atau WebP",
+          "paragraphs": [
+            "Memilih format imej yang betul memastikan saiz fail kekal ringan tanpa mengorbankan kejelasan teks dan carta."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Bila Perlu Memilih JPG Berbanding PNG",
+              "paragraphs": [
+                "Gunakan JPG untuk risalah bergambar dan perkongsian pantas bersaiz kecil. Untuk logo, rajah garisan atau latar lutsinar, gunakan alat PDF ke PNG."
+              ]
+            },
+            {
+              "heading": "Privasi Penuh dalam Memori Peranti",
+              "paragraphs": [
+                "Salinan resit, kad pengenalan dan dokumen peribadi diproses sepenuhnya dalam RAM pelayar tanpa dihantar ke pelayan luar."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Menyelesaikan Masalah Saiz Fail dan Ketajaman",
+          "paragraphs": [
+            "Jika fail ZIP terlalu besar untuk e-mel, gunakan 72 atau 144 DPI atau asingkan halaman tertentu dahulu menggunakan Split PDF. Untuk jadual angka kecil dan nota halus, tingkatkan resolusi ke 216 DPI."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "DPI manakah paling sesuai untuk perkongsian web?",
+          "answer": "144 DPI memberi keseimbangan terbaik antara ketajaman teks dan saiz fail kecil untuk WhatsApp, e-mel serta blog."
+        },
+        {
+          "question": "Mengapa latar belakang JPG tidak bertukar hitam?",
+          "answer": "PDF-Converter7 mewarnakan kanvas dengan putih legap secara automatik sebelum mengeksport halaman PDF ke JPEG."
+        },
+        {
+          "question": "Bolehkah saya muat turun semua halaman JPG serentak?",
+          "answer": "Ya, fail PDF berbilang halaman dibungkus secara automatik dalam satu fail ZIP bersama pautan individu."
+        }
+      ],
+      "conclusion": [
+        "Menukar halaman PDF ke imej JPG beresolusi tepat memberikan hasil latar putih yang tajam tanpa kerumitan tangkapan skrin. Buka alat percuma [PDF ke JPG](/pdf-to-jpg) di PDF-Converter7 sekarang untuk penukaran pantas tanpa tera air."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "cs",
+      "slug": "prevod-pdf-do-jpg-ostre-obrazky-dpi",
+      "title": "PDF do JPG: převod stránek PDF na ostré obrázky JPEG",
+      "shortTitle": "Průvodce PDF do JPG ve vysokém DPI",
+      "category": "Návody k převodu",
+      "tags": [
+        "PDF do JPG",
+        "DPI",
+        "Export JPEG",
+        "Obrázky"
+      ],
+      "seoTitle": "PDF do JPG: převeďte stránky na ostré obrázky zdarma",
+      "seoDescription": "Exportujte ostré obrázky JPG v 72, 144 nebo 216 DPI z libovolného PDF bez černého pozadí a rozmazaných screenshotů. Kompletní návod a tipy.",
+      "keywords": [
+        "převod PDF do JPG zdarma",
+        "PDF do JPEG vysoká kvalita",
+        "uložit stránky PDF jako obrázky",
+        "výběr DPI PDF do JPG",
+        "stažení JPG z PDF v ZIP"
+      ],
+      "featuredImageAlt": "Vykreslování stránek PDF na ostré obrázky JPG s vysokým DPI v PDF-Converter7",
+      "visualGuideAlt": "Srovnání DPI 72, 144 a 216 s živou ukázkou exportu 3 stránek PDF do JPG",
+      "visualGuideCaption": "Bílé pozadí plátna brání černým okrajům průhlednosti a 144 DPI vytváří ostré snímky A4 JPG 1190×1683 px v archivu ZIP.",
+      "excerpt": "Přestaňte pořizovat rozmazané snímky obrazovky z PDF. Zjistěte, jak funguje DPI, a exportujte každou stránku jako ostré JPG na bílém pozadí.",
+      "readTime": "3 min",
+      "intro": [
+        "Ať už sdílíte leták na sociálních sítích, posíláte účtenku přes WhatsApp, vkládáte graf do článku nebo nahráváte doklad na portál přijímající jen JPEG, převod stránek PDF do JPG je mnohem čistší než ruční screenshoty.",
+        "Snímky obrazovky jsou omezeny rozlišením displeje a často ořezávají delší dokumenty. PDF-Converter7 vykreslí každou stránku přímo jako ostrý obrázek JPEG bezpečně ve vašem prohlížeči."
+      ],
+      "sections": [
+        {
+          "heading": "Jak funguje vykreslování PDF do JPG",
+          "paragraphs": [
+            "Vykreslovací jádro Mozilla PDF.js převede vektorová písma, křivky i fotografie z PDF přímo na plátno HTML5 ve vámi zvoleném rozlišení DPI.",
+            "Před vykreslením obsahu se plátno vyplní neprůhlednou bílou barvou, takže se průhledná místa při uložení do JPEG nikdy nezmění v nevzhledné černé plochy."
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "Krok za krokem: export stránek PDF do JPG",
+          "paragraphs": [
+            "Převeďte stránky na počítači nebo mobilu bez odesílání dokumentů na server:"
+          ],
+          "bullets": [
+            "Otevřete nástroj PDF do JPG a vložte soubor .pdf do pracovní oblasti.",
+            "Zvolte rozlišení: 72 DPI pro nejmenší velikost, 144 DPI pro vyváženou ostrost nebo 216 DPI pro drobné tabulky.",
+            "Spusťte převod, aby každá stránka získala jednotné čistě bílé pozadí.",
+            "Stáhněte jednotlivé soubory JPG nebo stáhněte celý vícestránkový výstup jako jeden archiv ZIP."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Výběr DPI a srovnání s formáty PNG a WebP",
+          "paragraphs": [
+            "Správný formát a rozlišení pomáhají udržet malý objem dat bez ztráty čitelnosti textu či grafů."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kdy zvolit JPG místo PNG",
+              "paragraphs": [
+                "JPG je ideální pro fotografické brožury a rychlé sdílení v malé velikosti. Pro loga, schémata a průhledné pozadí sáhněte po nástroji PDF do PNG."
+              ]
+            },
+            {
+              "heading": "Soukromí přímo v paměti prohlížeče",
+              "paragraphs": [
+                "Účtenky, doklady totožnosti i smlouvy se zpracovávají pouze v paměti RAM vašeho zařízení bez nahrávání na cizí servery."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Řešení běžných potíží při převodu",
+          "paragraphs": [
+            "Pokud je výsledný ZIP příliš velký pro e-mail, přepněte na 72 nebo 144 DPI případně vyberte jen nutné stránky pomocí Split PDF. U hustých tabulek a dokumentů s drobným písmem naopak zvolte 216 DPI."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jaké rozlišení DPI je nejlepší pro web a sdílení?",
+          "answer": "144 DPI nabízí skvělý poměr mezi ostrým textem a nízkou velikostí pro WhatsApp, e-mail i články."
+        },
+        {
+          "question": "Proč nevzniká černé pozadí místo průhlednosti?",
+          "answer": "PDF-Converter7 automaticky předvyplní plátno bílou barvou ještě před exportem stránky do JPEG."
+        },
+        {
+          "question": "Mohu stáhnout všechny stránky JPG najednou?",
+          "answer": "Ano, vícestránková PDF se automaticky zabalí do jediného souboru ZIP s tlačítky pro jednotlivé stránky."
+        }
+      ],
+      "conclusion": [
+        "Export stránek PDF do ostrých obrázků JPG s čistě bílým pozadím nahrazuje nepohodlné a rozmazané screenshoty. Otevřete nyní bezplatný nástroj [PDF do JPG](/pdf-to-jpg) v PDF-Converter7 a získejte výsledky okamžitě bez vodoznaku."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-06",
+      "sourceSlug": "how-to-convert-pdf-to-jpg",
+      "locale": "ur",
+      "slug": "pdf-ko-jpg-mein-kaise-convert-karen",
+      "title": "PDF سے JPG: صفحات کو صاف اور واضح JPEG تصاویر میں بدلیں",
+      "shortTitle": "PDF سے JPG مکمل گائیڈ",
+      "category": "کنورژن گائیڈز",
+      "tags": [
+        "PDF سے JPG",
+        "DPI",
+        "JPEG ایکسپورٹ",
+        "تصاویر"
+      ],
+      "seoTitle": "PDF ko JPG Mein Kaise Convert Karen | PDF-Converter7",
+      "seoDescription": "PDF pages ko bina kale background aur bina dhundle screenshots ke 72, 144 ya 216 DPI JPG images mein kaise convert karen. Mukammal Urdu guide.",
+      "keywords": [
+        "PDF ko JPG mein kaise convert karen",
+        "PDF se image kaise banayen",
+        "high quality PDF to JPG Urdu",
+        "PDF to JPEG white background",
+        "پی ڈی ایف کو جے پی جی بنانا"
+      ],
+      "featuredImageAlt": "PDF-Converter7 میں اعلیٰ DPI کے ساتھ PDF صفحات کو واضح JPG تصاویر میں تبدیل کرنے کا منظر",
+      "visualGuideAlt": "72، 144 اور 216 DPI کا موازنہ اور 3 صفحات کی PDF کا JPG نتیجہ",
+      "visualGuideCaption": "سفید کینوس شفاف حصوں کو کالا ہونے سے روکتا ہے اور 144 DPI پر صاف 1190×1683 px A4 JPG فائلیں ZIP میں تیار کرتا ہے۔",
+      "excerpt": "دھندلے اسکرین شاٹس لینا بند کریں۔ جانیں کہ DPI کیسے کام کرتا ہے اور ہر PDF صفحے کو صاف سفید بیک گراؤنڈ والی JPG تصویر میں بدلیں۔",
+      "readTime": "3 منٹ",
+      "intro": [
+        "چاہے آپ نے سوشل میڈیا پر فلائر شیئر کرنا ہو، واٹس ایپ پر رسید کی تصویر بھیجنی ہو یا کسی پورٹل پر صرف JPEG فائل اپ لوڈ کرنی ہو، اس لیے صارفین پوچھتے ہیں کہ PDF ko JPG mein kaise convert karen۔",
+        "اسکرین شاٹس کی کوالٹی کمزور ہوتی ہے اور لمبے صفحات کٹ جاتے ہیں، جبکہ PDF-Converter7 براہِ راست براؤزر میں ہر صفحہ واضح JPEG تصویر میں رینڈر کرتا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "PDF سے JPG رینڈرنگ کیسے کام کرتی ہے؟",
+          "paragraphs": [
+            "Mozilla PDF.js انجن PDF کے ویکٹر فونٹس، گرافکس اور تصاویر کو براہِ راست HTML5 کینوس پر منتخب کردہ DPI کوالٹی میں تیار کرتا ہے۔",
+            "مواد بنانے سے پہلے کینوس کو ٹھوس سفید رنگ دیا جاتا ہے تاکہ شفاف حصے JPEG بناتے وقت سیاہ نہ پڑیں۔"
+          ],
+          "bullets": [],
+          "subsections": []
+        },
+        {
+          "heading": "PDF-Converter7 پر PDF کو JPG میں بدلنے کا طریقہ",
+          "paragraphs": [
+            "بغیر کوئی فائل سرور پر اپ لوڈ کیے موبائل یا لیپ ٹاپ پر یہ آسان مراحل آزمائیں:"
+          ],
+          "bullets": [
+            "PDF to JPG ٹول کھولیں اور اپنی .pdf فائل ڈراپ زون میں منتخب کریں۔",
+            "ضرورت کے مطابق DPI چنیں: چھوٹی فائل کے لیے 72 DPI، متوازن کوالٹی کے لیے 144 DPI یا باریک لکھائی کے لیے 216 DPI۔",
+            "کنورٹ پر کلک کریں تاکہ تمام صفحات صاف سفید بیک گراؤنڈ کے ساتھ تیار ہوں۔",
+            "ہر تصویر الگ الگ ڈاؤن لوڈ کریں یا ایک کلک میں پورا ZIP بنڈل محفوظ کر لیں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "صحیح DPI اور فارمیٹ کا انتخاب",
+          "paragraphs": [
+            "مناسب DPI منتخب کرنے سے فائل کا حجم ہلکا رہتا ہے اور تحریر بالکل واضح نظر آتی ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "JPG بمقابلہ PNG کب استعمال کریں؟",
+              "paragraphs": [
+                "تصویری بروشرز اور واٹس ایپ شیئرنگ کے لیے JPG بہترین ہے، جبکہ لوگو، ڈایاگرام اور شفاف بیک گراؤنڈ کے لیے PDF to PNG استعمال کریں۔"
+              ]
+            },
+            {
+              "heading": "مکمل مقامی پرائیویسی",
+              "paragraphs": [
+                "آپ کے شناختی کارڈ، رسیدیں اور ذاتی دستاویزات براؤزر RAM میں ہی پراسیس ہوتے ہیں اور کسی بیرونی سرور پر محفوظ نہیں ہوتے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "عام مسائل اور فوری حل",
+          "paragraphs": [
+            "اگر ZIP فائل ای میل کے لیے بھاری ہو جائے تو 72 یا 144 DPI چنیں یا پہلے Split PDF سے صرف ضروری صفحات الگ کریں۔ باریک جدول اور اعداد و شمار کے لیے 216 DPI منتخب کریں۔"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ویب اور واٹس ایپ کے لیے کون سا DPI بہتر ہے؟",
+          "answer": "144 DPI واضح تحریر اور ہلکے فائل سائز کے درمیان بہترین توازن فراہم کرتا ہے۔"
+        },
+        {
+          "question": "تصویر کا بیک گراؤنڈ کالا کیوں نہیں ہوتا؟",
+          "answer": "PDF-Converter7 JPEG ایکسپورٹ سے پہلے خودکار طور پر کینوس کو سفید رنگ سے بھر دیتا ہے۔"
+        },
+        {
+          "question": "کیا تمام JPG صفحات ایک ساتھ ڈاؤن لوڈ ہو سکتے ہیں؟",
+          "answer": "جی ہاں، متعدد صفحات والی PDF خودکار طور پر ایک ZIP فائل میں پیک ہو جاتی ہے۔"
+        }
+      ],
+      "conclusion": [
+        "اب آپ آسانی سے سمجھ گئے ہیں کہ PDF ko JPG mein kaise convert karen۔ دھندلے اسکرین شاٹس چھوڑ کر صاف اور واضح سفید بیک گراؤنڈ والی تصاویر حاصل کرنے کے لیے ابھی PDF-Converter7 کا مفت [PDF to JPG](/pdf-to-jpg) ٹول آزمائیں۔"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2289 @@
+{
+  "sourceId": "art-18",
+  "sourceSlug": "sign-pdf-online-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "es",
+      "slug": "firmar-pdf-online-gratis-firma-electronica",
+      "title": "Firmar PDF online: firma electrónica dibujada o escrita",
+      "shortTitle": "Guía para firmar PDF",
+      "category": "Guías de seguridad",
+      "tags": [
+        "Firmar PDF",
+        "Firma electrónica",
+        "Contratos",
+        "Sin papel"
+      ],
+      "seoTitle": "Firmar PDF online gratis: Firma electrónica local",
+      "seoDescription": "Firma contratos, alquileres y permisos online dibujando, escribiendo o subiendo tu firma electrónica localmente en el navegador sin subidas ni marcas.",
+      "keywords": [
+        "firmar PDF online",
+        "firma electrónica PDF",
+        "firmar PDF gratis",
+        "dibujar firma en PDF"
+      ],
+      "featuredImageAlt": "Dibujo, escritura y colocación de firmas electrónicas sobre una página PDF",
+      "visualGuideAlt": "Interfaz de Firmar PDF online con modos Dibujar, Escribir y Subir junto a aviso legal",
+      "visualGuideCaption": "Inserta firmas electrónicas dibujadas, escritas o PNG transparentes localmente sin subir contratos.",
+      "excerpt": "Evita imprimir y escanear contratos. Dibuja, escribe o sube tu firma electrónica directamente sobre cualquier PDF en el navegador.",
+      "readTime": "4 min",
+      "intro": [
+        "Imprimir un contrato de alquiler solo para firmar con bolígrafo y volver a fotografiarlo consume papel y reduce la nitidez del texto.",
+        "La firma electrónica visual añade tu rúbrica directamente sobre la página PDF vectorial original manteniendo hipervínculos y márgenes intactos."
+      ],
+      "sections": [
+        {
+          "heading": "Firma electrónica visual frente a certificado digital",
+          "paragraphs": [
+            "Una firma electrónica visual inserta tu trazo, texto cursivo o PNG transparente en el PDF y suele aceptarse en contratos privados, alquileres y NDAs bajo leyes como ESIGN Act o eIDAS básico.",
+            "En cambio, una firma criptográfica PKCS#7 o X.509 usa un certificado emitido por una autoridad certificadora (CA), exigido en escrituras notariales o licitaciones oficiales."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Por qué firmar localmente protege tus contratos",
+              "paragraphs": [
+                "PDF-Converter7 procesa tu documento y tu firma dentro de la RAM del navegador: ningún acuerdo confidencial ni archivo de firma se guarda en servidores."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: firmar un PDF en PDF-Converter7",
+          "paragraphs": [
+            "Firma contratos desde ordenador o móvil en segundos:"
+          ],
+          "bullets": [
+            "Paso 1: Abre Sign PDF Online y arrastra tu contrato o formulario .pdf.",
+            "Paso 2: Elige Dibujar (ratón, dedo o lápiz), Escribir (cursiva con fecha) o Subir (PNG transparente).",
+            "Paso 3: Ve a la página correcta con Anterior y Siguiente.",
+            "Paso 4: Haz clic sobre la línea de firma y ajusta con Deshacer si hace falta.",
+            "Paso 5: Incrusta la firma con pdf-lib y descarga tu PDF limpio sin marcas de agua."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Flujos útiles y errores frecuentes al firmar",
+          "paragraphs": [
+            "Completa primero fechas y casillas en Fill PDF Forms (activando aplanar) antes de firmar. Tras firmar, puedes añadir contraseña en Protect PDF o adjuntar documentos con Merge PDF.",
+            "Si escaneas una firma sobre papel blanco, aparecerá un recuadro opaco que tapa la línea: dibújala en nuestro lienzo transparente o usa el generador de texto. Si el archivo tiene restricciones, desbloquéalo primero con Unlock PDF.",
+            "Antes de enviar el contrato firmado, abre el archivo descargado para comprobar que la firma está bien colocada, se lee la fecha y ninguna línea del documento quedó tapada."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Puedo firmar en la pantalla táctil del móvil?",
+          "answer": "Sí, el lienzo usa Pointer Events para firmar con dedo, Apple Pencil o stylus."
+        },
+        {
+          "question": "¿Se guarda una copia de mi firma en algún servidor?",
+          "answer": "Nunca. Todo permanece dentro de la memoria de tu sesión de navegador."
+        },
+        {
+          "question": "¿Tienen validez legal las firmas electrónicas cotidianas?",
+          "answer": "Suelen ser válidas en acuerdos comerciales y personales con consentimiento mutuo, salvo trámites que exijan certificado PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Firmar PDFs en local ahorra impresiones y resguarda tus acuerdos privados. Abre Sign PDF Online en PDF-Converter7 ahora y descarga tu contrato firmado al instante."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "fr",
+      "slug": "signer-pdf-en-ligne-signature-electronique-gratuite",
+      "title": "Signer un PDF en ligne : signature électronique simple et privée",
+      "shortTitle": "Guide Signer un PDF",
+      "category": "Guides de sécurité",
+      "tags": [
+        "Signer PDF",
+        "Signature électronique",
+        "Contrats",
+        "Zéro papier"
+      ],
+      "seoTitle": "Signer PDF en ligne gratuit : Signature locale",
+      "seoDescription": "Signez baux, contrats et formulaires PDF en dessinant, tapant ou important une signature électronique localement dans votre navigateur sans serveur.",
+      "keywords": [
+        "signer PDF en ligne",
+        "signature électronique PDF",
+        "signer PDF gratuit",
+        "dessiner signature PDF"
+      ],
+      "featuredImageAlt": "Dessin, saisie et placement de signatures électroniques sur un PDF",
+      "visualGuideAlt": "Interface Sign PDF Online avec modes Dessiner, Taper et Importer plus mention légale",
+      "visualGuideCaption": "Insérez une signature dessinée, tapée ou PNG transparente localement sans téléverser vos contrats.",
+      "excerpt": "Fini l'impression et le scan de biais : dessinez, tapez ou importez votre signature électronique directement sur vos PDF.",
+      "readTime": "4 min",
+      "intro": [
+        "Imprimer un bail uniquement pour signer au stylo puis tout rescanner en JPEG fait perdre du temps et alourdit le document.",
+        "La signature électronique visuelle place votre paraphe directement sur la page vectorielle d'origine sans dégrader le texte ni les liens."
+      ],
+      "sections": [
+        {
+          "heading": "Signature électronique visuelle vs certificat numérique",
+          "paragraphs": [
+            "Une signature visuelle insère votre image dessinée, tapée ou PNG transparente dans le PDF, couramment acceptée pour baux, devis et NDA selon l'ESIGN Act ou eIDAS simple.",
+            "Un certificat cryptographique PKCS#7 / X.509 est délivré par une autorité de certification (AC) et reste exigé pour certains actes notariés ou marchés publics."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Pourquoi signer en local protège vos contrats",
+              "paragraphs": [
+                "PDF-Converter7 intègre votre signature uniquement dans la mémoire vive du navigateur : aucun contrat ni tracé n'est stocké sur un serveur."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étape par étape : signer un PDF sur PDF-Converter7",
+          "paragraphs": [
+            "Finalisez vos documents sur ordinateur ou téléphone en quelques secondes :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez Sign PDF Online et déposez votre contrat .pdf.",
+            "Étape 2 : Choisissez Dessiner (souris, doigt ou stylet), Taper (cursif avec date) ou Importer (PNG transparent).",
+            "Étape 3 : Atteignez la bonne page grâce aux boutons Précédent et Suivant.",
+            "Étape 4 : Cliquez sur la ligne prévue et utilisez Annuler si besoin.",
+            "Étape 5 : Intégrez la signature avec pdf-lib puis téléchargez votre PDF sans filigrane."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Bonnes pratiques et erreurs courantes",
+          "paragraphs": [
+            "Remplissez d'abord les cases avec Fill PDF Forms (option aplatir) avant de signer. Ensuite, protégez le PDF via Protect PDF ou joignez des annexes avec Merge PDF.",
+            "Une signature papier scannée crée souvent un rectangle blanc opaque : préférez notre bloc transparent ou le générateur de signature tapée. Déverrouillez d'abord les fichiers restreints avec Unlock PDF.",
+            "Avant d'envoyer votre contrat signé, ouvrez le fichier téléchargé pour vérifier que le paraphe est bien placé, que la date reste lisible et qu'aucune ligne importante n'a été masquée. Conservez toujours une copie archivée sur votre appareil."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puis-je signer sur l'écran tactile d'un smartphone ?",
+          "answer": "Oui, grâce aux Pointer Events vous signez naturellement au doigt, à l'Apple Pencil ou au stylet."
+        },
+        {
+          "question": "Ma signature est-elle conservée sur un serveur ?",
+          "answer": "Jamais. Tout reste strictement dans la mémoire locale de votre navigateur."
+        },
+        {
+          "question": "Les signatures électroniques sont-elles valables pour les contrats courants ?",
+          "answer": "Elles sont largement reconnues entre parties consentantes, hors actes réglementés exigeant un certificat PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Signer localement évite les impressions inutiles et préserve la confidentialité de vos dossiers. Ouvrez Sign PDF Online sur PDF-Converter7 gratuitement dès maintenant."
+      ]
+    },
+    "de": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "de",
+      "slug": "pdf-online-unterschreiben-elektronische-signatur-frei",
+      "title": "PDF online unterschreiben: Elektronische Signatur sicher einfügen",
+      "shortTitle": "Anleitung PDF unterschreiben",
+      "category": "Sicherheitsanleitungen",
+      "tags": [
+        "PDF unterschreiben",
+        "E-Signatur",
+        "Verträge",
+        "Papierlos"
+      ],
+      "seoTitle": "PDF online unterschreiben: Kostenlose E-Signatur",
+      "seoDescription": "Unterschreibe Verträge, Mietverträge und Formulare direkt im Browser durch Zeichnen, Tippen oder Hochladen einer transparenten Signatur ohne Upload.",
+      "keywords": [
+        "PDF online unterschreiben",
+        "elektronische Signatur PDF",
+        "PDF gratis signieren",
+        "Unterschrift zeichnen PDF"
+      ],
+      "featuredImageAlt": "Zeichnen, Tippen und Platzieren elektronischer Unterschriften auf einer PDF-Seite",
+      "visualGuideAlt": "Sign PDF Online Oberfläche mit Zeichnen, Tippen und Hochladen plus rechtlichem Hinweis",
+      "visualGuideCaption": "Bette gezeichnete, getippte oder transparente PNG-Unterschriften lokal ein, ohne Verträge hochzuladen.",
+      "excerpt": "Spar dir Drucken und schiefes Einscannen: Zeichne, tippe oder lade deine elektronische Unterschrift direkt sicher im Browser auf jedes PDF.",
+      "readTime": "4 Min.",
+      "intro": [
+        "Einen Mietvertrag extra auszudrucken, handschriftlich zu unterzeichnen und erneut schief abzufotografieren verschwendet Papier und macht scharfen Text unscharf.",
+        "Eine visuelle elektronische Signatur legt deine Unterschrift direkt auf die originale Vektorseite, sodass Schrift, Links und Seitenränder gestochen scharf bleiben."
+      ],
+      "sections": [
+        {
+          "heading": "Visuelle E-Signatur vs. kryptografisches Zertifikat",
+          "paragraphs": [
+            "Eine visuelle E-Signatur fügt dein gezeichnetes, getipptes oder hochgeladenes PNG-Bild samt optionalem Datum ein und ist für Mietverträge, NDAs und Aufträge unter Regelwerken wie ESIGN oder einfacher eIDAS-Signatur üblich.",
+            "Ein kryptografisches PKCS#7- bzw. X.509-Zertifikat stammt von einer Zertifizierungsstelle (CA) und wird für notarielle Urkunden oder strenge Behördenverfahren verlangt."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Warum lokales Signieren Verträge schützt",
+              "paragraphs": [
+                "PDF-Converter7 verarbeitet Dokument und Unterschrift ausschließlich im RAM deines Browsers — keine Verträge oder Signaturbilder landen auf fremden Servern."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: PDF in PDF-Converter7 unterschreiben",
+          "paragraphs": [
+            "Erledige Unterschriften auf Laptop, Tablet oder Handy in Sekunden:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne Sign PDF Online und lege dein .pdf-Dokument ab.",
+            "Schritt 2: Wähle Zeichnen (Maus, Finger oder Stift), Tippen (Schreibschrift mit Datum) oder Hochladen (transparentes PNG).",
+            "Schritt 3: Springe über Zurück und Weiter zur passenden Unterschriftsseite.",
+            "Schritt 4: Klicke direkt auf die Unterschriftslinie und nutze bei Bedarf Rückgängig.",
+            "Schritt 5: Bette die Signatur via pdf-lib dauerhaft ein und lade das wasserzeichenfreie PDF herunter."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praxis-Workflows und häufige Fehler vermeiden",
+          "paragraphs": [
+            "Fülle zuerst Felder und Kontrollkästchen über Fill PDF Forms aus (inklusive Reduzieren/Flatten), bevor du unterschreibst. Anschließend schützt Protect PDF den Vertrag mit Passwort oder Merge PDF hängt Nachweise an.",
+            "Eingescannte Unterschriften auf weißem Papier erzeugen einen deckenden weißen Kasten über der Linie — nutze besser unser transparentes Zeichenpad oder den Textgenerator. Geschützte eigene Dateien entsperrst du vorab mit Unlock PDF.",
+            "Öffne das heruntergeladene signierte PDF vor dem Versand stets kurz in deinem Reader, um zu prüfen, ob die Unterschrift exakt auf der Linie sitzt, das Datum gut lesbar bleibt und kein Text verdeckt wurde. Bewahre zusätzlich eine unveränderte Sicherungskopie für deine Unterlagen lokal auf und schütze sensible Verträge anschließend bei Bedarf mit Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kann ich auf Smartphone oder Tablet mit dem Finger unterschreiben?",
+          "answer": "Ja, dank Pointer Events funktioniert die Zeichnen-Fläche flüssig mit Finger, Apple Pencil oder Stylus."
+        },
+        {
+          "question": "Speichert PDF-Converter7 meine Unterschrift auf einem Server?",
+          "answer": "Niemals. Signaturerstellung und Einbettung bleiben zu 100 % in deiner Browser-Sitzung."
+        },
+        {
+          "question": "Sind elektronische Signaturen für Alltagsverträge gültig?",
+          "answer": "Für übliche Verträge mit beiderseitiger Zustimmung ja — prüfe bei notariellen Dokumenten, ob ein PKCS#7-Zertifikat gefordert ist."
+        }
+      ],
+      "conclusion": [
+        "Lokales Unterschreiben ersetzt Papierstapel und hält sensible Vereinbarungen privat. Öffne jetzt Sign PDF Online auf PDF-Converter7 und speichere dein signiertes PDF direkt im Browser."
+      ]
+    },
+    "it": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "it",
+      "slug": "firmare-pdf-online-gratis-firma-elettronica",
+      "title": "Firmare PDF online: inserisci firma elettronica sicura",
+      "shortTitle": "Guida Firmare PDF",
+      "category": "Guide alla sicurezza",
+      "tags": [
+        "Firmare PDF",
+        "Firma elettronica",
+        "Contratti",
+        "Senza carta"
+      ],
+      "seoTitle": "Firmare PDF online gratis: Firma elettronica locale",
+      "seoDescription": "Firma contratti, affitti e moduli online disegnando, digitando o caricando una firma elettronica trasparente direttamente nel browser senza server.",
+      "keywords": [
+        "firmare PDF online",
+        "firma elettronica PDF",
+        "firmare PDF gratis",
+        "disegnare firma PDF"
+      ],
+      "featuredImageAlt": "Disegno, digitazione e posizionamento di firme elettroniche su una pagina PDF",
+      "visualGuideAlt": "Interfaccia Sign PDF Online con modalità Disegna, Digita e Carica e avviso legale",
+      "visualGuideCaption": "Applica firme disegnate, digitate o PNG trasparenti localmente senza caricare contratti online.",
+      "excerpt": "Basta stampare e scansionare storto: disegna, digita o carica una firma elettronica trasparente direttamente sui tuoi PDF nel browser.",
+      "readTime": "4 min",
+      "intro": [
+        "Stampare un contratto d'affitto solo per firmare a penna e fotografarlo di nuovo spreca carta e degrada la nitidezza del testo digitale.",
+        "La firma elettronica visiva inserisce la tua sigla sulla pagina vettoriale originale preservando link, caratteri nitidi e margini."
+      ],
+      "sections": [
+        {
+          "heading": "Firma elettronica visiva vs certificato crittografico",
+          "paragraphs": [
+            "Una firma elettronica visiva incorpora l'immagine disegnata, digitata o PNG trasparente con data opzionale ed è comunemente usata per contratti privati, affitti e NDA ai sensi di ESIGN o eIDAS base.",
+            "Un certificato PKCS#7 o X.509 è rilasciato invece da un'Autorità di Certificazione (CA) ed è richiesto per atti notarili o bandi regolamentati."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Perché firmare localmente protegge la privacy",
+              "paragraphs": [
+                "PDF-Converter7 elabora documento e firma nella memoria RAM del browser: nessun contratto né file firma raggiunge mai un server esterno."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo dopo passo: firmare un PDF su PDF-Converter7",
+          "paragraphs": [
+            "Applica firme pulite da computer o smartphone in pochi secondi:"
+          ],
+          "bullets": [
+            "Passo 1: Apri Sign PDF Online e trascina il tuo contratto .pdf.",
+            "Passo 2: Scegli Disegna (mouse, dito o pennino), Digita (corsivo con data) o Carica (PNG trasparente).",
+            "Passo 3: Raggiungi la pagina della firma con Indietro e Avanti.",
+            "Passo 4: Clicca sulla linea prevista e usa Annulla se serve riposizionare.",
+            "Passo 5: Incorpora la firma tramite pdf-lib e scarica il PDF senza filigrane."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Flussi pratici ed errori da evitare",
+          "paragraphs": [
+            "Compila prima campi e caselle con Fill PDF Forms (attivando appiattisci) prima di firmare. Dopo puoi proteggere il file con Protect PDF o unire allegati con Merge PDF.",
+            "Una firma scansionata su carta bianca lascia un rettangolo opaco che copre la riga: usa il nostro pannello trasparente o il testo corsivo. Sblocca prima eventuali PDF tuoi protetti con Unlock PDF.",
+            "Prima di inviare il contratto firmato, controlla sempre il file scaricato nel lettore PDF per assicurarti che la firma sia ben centrata sulla riga, che la data si legga chiaramente e che nessuna clausola sia coperta. Conserva una copia di backup sul tuo dispositivo."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso firmare sul touchscreen di iPhone o Android?",
+          "answer": "Sì, il pannello usa Pointer Events per firmare comodamente con dito, Apple Pencil o stilo."
+        },
+        {
+          "question": "La mia firma viene salvata su qualche server?",
+          "answer": "Mai. Tutto rimane confinato nella memoria temporanea del browser."
+        },
+        {
+          "question": "Le firme elettroniche valgono per i contratti quotidiani?",
+          "answer": "Sono generalmente valide tra parti consenzienti per accordi commerciali o personali, salvo atti che esigono certificato PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Firmare localmente elimina stampe inutili e mantiene privati i tuoi accordi. Apri subito Sign PDF Online su PDF-Converter7 e salva il documento firmato."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "pt",
+      "slug": "assinar-pdf-online-gratis-assinatura-eletronica",
+      "title": "Assinar PDF online: adicione assinatura eletrônica grátis",
+      "shortTitle": "Guia Assinar PDF",
+      "category": "Guias de segurança",
+      "tags": [
+        "Assinar PDF",
+        "Assinatura eletrônica",
+        "Contratos",
+        "Sem papel"
+      ],
+      "seoTitle": "Assinar PDF online grátis: Assinatura local segura",
+      "seoDescription": "Assine contratos, aluguéis e autorizações online desenhando, digitando ou enviando sua assinatura eletrônica localmente no navegador sem uploads.",
+      "keywords": [
+        "assinar PDF online",
+        "assinatura eletrônica PDF",
+        "assinar PDF grátis",
+        "desenhar assinatura PDF"
+      ],
+      "featuredImageAlt": "Desenho, digitação e posicionamento de assinaturas eletrônicas em PDF",
+      "visualGuideAlt": "Interface Sign PDF Online com modos Desenhar, Digitar e Enviar mais aviso legal",
+      "visualGuideCaption": "Insira assinaturas desenhadas, digitadas ou PNG transparentes localmente sem enviar contratos.",
+      "excerpt": "Chega de imprimir e escanear torto: desenhe, digite ou envie uma assinatura eletrônica transparente direto nos seus PDFs.",
+      "readTime": "4 min",
+      "intro": [
+        "Imprimir um contrato de locação só para assinar à caneta e fotografar de novo desperdiça papel e piora a nitidez do texto.",
+        "A assinatura eletrônica visual aplica sua rubrica na página vetorial original mantendo links, margens e texto selecionável intactos."
+      ],
+      "sections": [
+        {
+          "heading": "Assinatura eletrônica visual vs certificado digital",
+          "paragraphs": [
+            "Uma assinatura eletrônica visual incorpora a imagem desenhada, digitada ou PNG transparente com data opcional, amplamente aceita em contratos privados, aluguéis e NDAs sob normas como ESIGN ou eIDAS básico.",
+            "Já certificados criptográficos PKCS#7 / X.509 exigem Autoridade Certificadora (AC) e são usados em escrituras, cartórios ou licitações reguladas."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Por que assinar localmente protege seus contratos",
+              "paragraphs": [
+                "O PDF-Converter7 processa arquivo e assinatura direto na memória RAM do navegador: nenhum contrato ou assinatura é salvo em servidores."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: assinar um PDF no PDF-Converter7",
+          "paragraphs": [
+            "Assine documentos no computador ou celular em poucos segundos:"
+          ],
+          "bullets": [
+            "Passo 1: Abra Sign PDF Online e arraste seu contrato .pdf.",
+            "Passo 2: Escolha Desenhar (mouse, dedo ou caneta), Digitar (cursiva com data) ou Enviar (PNG transparente).",
+            "Passo 3: Navegue até a página certa usando Anterior e Próxima.",
+            "Passo 4: Clique sobre a linha de assinatura e use Desfazer se precisar ajustar.",
+            "Passo 5: Grave com pdf-lib e baixe seu PDF limpo sem marca d'água."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Fluxos práticos e erros comuns ao assinar",
+          "paragraphs": [
+            "Preencha datas e caixas primeiro no Fill PDF Forms (marcando achatar) antes de assinar. Depois você pode travar o arquivo em Protect PDF ou anexar documentos via Merge PDF.",
+            "Fotos de assinatura em papel branco criam um quadrado opaco cobrindo a linha: prefira nosso quadro transparente ou texto cursivo. Desbloqueie seus arquivos restritos antes com Unlock PDF.",
+            "Antes de enviar o contrato assinado, abra o arquivo baixado no leitor de PDF para conferir se a assinatura está bem posicionada sobre a linha, se a data permanece legível e se nenhum texto ficou coberto. Guarde sempre uma cópia segura no seu computador ou celular."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso assinar na tela sensível ao toque do celular?",
+          "answer": "Sim, o painel usa Pointer Events para assinar naturalmente com dedo, Apple Pencil ou stylus."
+        },
+        {
+          "question": "Minha assinatura fica salva em algum servidor?",
+          "answer": "Nunca. Todo o processo permanece exclusivamente na memória do navegador."
+        },
+        {
+          "question": "Assinaturas eletrônicas valem para contratos do dia a dia?",
+          "answer": "Sim, são amplamente válidas quando há consentimento entre as partes, exceto atos que exijam certificado PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Assinar PDFs localmente evita papelada e protege documentos confidenciais. Abra Sign PDF Online no PDF-Converter7 agora e finalize seu contrato grátis."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "nl",
+      "slug": "pdf-online-ondertekenen-elektronische-handtekening",
+      "title": "PDF online ondertekenen: zet direct een elektronische handtekening",
+      "shortTitle": "Gids PDF ondertekenen",
+      "category": "Beveiligingsgidsen",
+      "tags": [
+        "PDF ondertekenen",
+        "E-handtekening",
+        "Contracten",
+        "Papierloos"
+      ],
+      "seoTitle": "PDF online ondertekenen: Gratis e-handtekening",
+      "seoDescription": "Onderteken contracten, huuraktes en formulieren online door lokaal in je browser een transparante handtekening te tekenen, typen of uploaden zonder server.",
+      "keywords": [
+        "PDF online ondertekenen",
+        "elektronische handtekening PDF",
+        "gratis PDF tekenen",
+        "handtekening zetten PDF"
+      ],
+      "featuredImageAlt": "Tekenen, typen en plaatsen van elektronische handtekeningen op een PDF-pagina",
+      "visualGuideAlt": "Sign PDF Online interface met Tekenen, Typen en Uploaden plus juridische toelichting",
+      "visualGuideCaption": "Plaats getekende, getypte of transparante PNG-handtekeningen lokaal zonder contracten te uploaden.",
+      "excerpt": "Geen geprint of scheef scannen meer: teken, typ of upload een elektronische handtekening direct veilig in je browser op elke PDF.",
+      "readTime": "4 min",
+      "intro": [
+        "Een huurcontract printen om met pen te tekenen en vervolgens scheef te fotograferen verspilt papier en maakt scherpe tekst onscherp.",
+        "Een visuele elektronische handtekening plaatst je krabbel rechtstreeks op de originele vectorpagina terwijl links en marges intact blijven."
+      ],
+      "sections": [
+        {
+          "heading": "Visuele e-handtekening versus cryptografisch certificaat",
+          "paragraphs": [
+            "Een visuele handtekening sluit een getekend, getypt of transparant PNG-beeld met optionele datum in en wordt breed aanvaard voor contracten, NDA's en formulieren onder regels zoals ESIGN en basis-eIDAS.",
+            "Een cryptografisch PKCS#7- of X.509-certificaat vereist daarentegen een vertrouwde Certificate Authority (CA) voor notariële aktes of overheidsaanbestedingen."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Waarom lokaal ondertekenen contracten beschermt",
+              "paragraphs": [
+                "PDF-Converter7 verwerkt contract en handtekening uitsluitend in het RAM-geheugen van je browser: geen enkele handtekening verlaat jouw apparaat."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap: een PDF ondertekenen op PDF-Converter7",
+          "paragraphs": [
+            "Zet je handtekening op laptop, tablet of telefoon in enkele seconden:"
+          ],
+          "bullets": [
+            "Stap 1: Open Sign PDF Online en sleep je .pdf-contract in het venster.",
+            "Stap 2: Kies Tekenen (muis, vinger of stylus), Typen (sierlijk met datum) of Uploaden (transparante PNG).",
+            "Stap 3: Ga met Vorige en Volgende naar de juiste handtekeningenpagina.",
+            "Stap 4: Klik op de lijn en gebruik Ongedaan maken als je wilt verschuiven.",
+            "Stap 5: Sla op via pdf-lib en download je schone PDF zonder watermerk."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Slimme workflows en veelgemaakte fouten",
+          "paragraphs": [
+            "Vul datums en vinkjes eerst in met Fill PDF Forms (met afvlakken aan) voordat je ondertekent. Nadien kun je versleutelen met Protect PDF of bijlagen bundelen in Merge PDF.",
+            "Een gescande papieren handtekening legt vaak een wit blok over de lijn: gebruik liever ons transparante tekenvlak of de typgenerator. Ontgrendel eigen beveiligde bestanden vooraf met Unlock PDF.",
+            "Open de gedownloade ondertekende PDF altijd even in je PDF-lezer voordat je hem verstuurt. Controleer of je handtekening scherp op de lijn staat, of de datum goed leesbaar is en of geen enkele zin door een wit vlak wordt afgedekt. Bewaar een vaste kopie in je eigen map of vergrendel het contract daarna veilig met Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan ik tekenen op het touchscreen van mijn telefoon?",
+          "answer": "Ja, Pointer Events zorgen voor vloeiend ondertekenen met vinger, Apple Pencil of stylus."
+        },
+        {
+          "question": "Bewaart PDF-Converter7 mijn handtekening op een server?",
+          "answer": "Nooit. Alles blijft volledig binnen het geheugen van je browsersessie."
+        },
+        {
+          "question": "Zijn e-handtekeningen geldig voor alledaagse contracten?",
+          "answer": "Voor reguliere overeenkomsten met wederzijdse instemming meestal wel, behalve aktes die PKCS#7 eisen."
+        }
+      ],
+      "conclusion": [
+        "Lokaal ondertekenen bespaart printwerk en houdt afspraken strikt privé. Open Sign PDF Online op PDF-Converter7 en exporteer direct je ondertekende PDF."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "ru",
+      "slug": "podpisat-pdf-onlajn-elektronnaya-podpis",
+      "title": "Подписать PDF онлайн: поставьте электронную подпись безопасно",
+      "shortTitle": "Как подписать PDF",
+      "category": "Руководства по безопасности",
+      "tags": [
+        "Подписать PDF",
+        "Электронная подпись",
+        "Договоры",
+        "Без бумаги"
+      ],
+      "seoTitle": "Подписать PDF онлайн бесплатно: Локальная подпись",
+      "seoDescription": "Подписывайте договоры, счета и заявления онлайн: рисуйте, вводите курсивом или загружайте прозрачную электронную подпись прямо в браузере без сервера.",
+      "keywords": [
+        "подписать PDF онлайн",
+        "электронная подпись PDF",
+        "поставить подпись в PDF",
+        "подпись PDF бесплатно"
+      ],
+      "featuredImageAlt": "Рисование, ввод и размещение электронной подписи на странице PDF",
+      "visualGuideAlt": "Интерфейс Sign PDF Online: режимы Рисовать, Ввести и Загрузить с правовым пояснением",
+      "visualGuideCaption": "Вставляйте нарисованные, печатные или прозрачные PNG-подписи локально без отправки договоров.",
+      "excerpt": "Хватит печатать и криво сканировать договоры: ставьте чёткую электронную подпись прямо на PDF в памяти браузера.",
+      "readTime": "4 мин",
+      "intro": [
+        "Печатать двенадцать страниц договора только ради росчерка ручкой и повторного сканирования неэкономично: файл раздувается, а текст теряет резкость и возможность поиска.",
+        "Визуальная электронная подпись аккуратно накладывается прямо поверх исходной векторной страницы PDF без потери ссылок и качества шрифтов."
+      ],
+      "sections": [
+        {
+          "heading": "Визуальная электронная подпись против криптографического сертификата",
+          "paragraphs": [
+            "Визуальная подпись добавляет рисунок, курсивный шрифт или прозрачный PNG с датой. Она широко применяется для аренды, NDA и фриланс-соглашений в рамках базовых норм вроде ESIGN и eIDAS.",
+            "Напротив, криптографическая подпись PKCS#7 / X.509 требует сертификата от удостоверяющего центра (УЦ) и нужна для нотариальных сделок, гостендеров и регулируемых банковских актов."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Почему локальное подписание защищает документы",
+              "paragraphs": [
+                "PDF-Converter7 встраивает подпись исключительно в оперативной памяти браузера: ни сам договор, ни изображение вашей росписи никогда не отправляются на внешние серверы."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая инструкция: как подписать PDF в PDF-Converter7",
+          "paragraphs": [
+            "Подпишите нужные бумаги на компьютере, планшете или телефоне за пару секунд:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте Sign PDF Online и перетащите договор или счёт .pdf.",
+            "Шаг 2: Выберите способ: Рисовать (мышью, пальцем или стилусом), Ввести (курсив с датой) или Загрузить (прозрачный PNG).",
+            "Шаг 3: Перейдите на страницу подписи кнопками Назад и Далее.",
+            "Шаг 4: Нажмите прямо над строкой подписи; при промахе воспользуйтесь отменой.",
+            "Шаг 5: Закрепите подпись через pdf-lib и скачайте чистый PDF без водяных знаков."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практические сценарии и частые ошибки",
+          "paragraphs": [
+            "Сначала заполните даты и поля через Fill PDF Forms (включив сведение слоёв Flatten), а затем ставьте подпись. Готовый документ удобно защитить паролем в Protect PDF или объединить со сканами в Merge PDF.",
+            "Скан подписи на белой бумаге часто оставляет непрозрачный прямоугольник поверх линии. Пользуйтесь прозрачным холстом рисования или текстовым генератором, а собственные защищённые файлы предварительно открывайте в Unlock PDF.",
+            "Перед отправкой подписанного договора обязательно откройте сохранённый PDF в обычном просмотрщике. Убедитесь, что росчерк ровно расположен над строкой подписи, дата чётко читается, а важный текст ничем не перекрыт. Храните неизменную копию документа на своём устройстве и при необходимости закройте файл паролем в Protect PDF.",
+            "После размещения подписи увеличьте страницу и проверьте дату, имя и четкость линий перед отправкой документа; помните, что для нотариальных сделок требуется квалифицированная сертификатная подпись."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Можно ли расписаться пальцем на экране смартфона?",
+          "answer": "Да, холст поддерживает Pointer Events для естественной подписи пальцем, Apple Pencil или стилусом."
+        },
+        {
+          "question": "Сохраняется ли копия подписи на сервере?",
+          "answer": "Никогда. Создание и встраивание выполняются на 100 % локально в сессии браузера."
+        },
+        {
+          "question": "Действительны ли такие подписи для обычных договоров?",
+          "answer": "Для повседневных соглашений при взаимном согласии сторон обычно да, кроме сделок, строго требующих сертификат PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Локальное подписание избавляет от лишней печати и сохраняет конфиденциальность договоров. Откройте Sign PDF Online на PDF-Converter7 и подпишите свой документ бесплатно."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "ar",
+      "slug": "tawqi-pdf-online-majanan-tawqi-electroni",
+      "title": "توقيع PDF أونلاين: أضف توقيعك الإلكتروني بأمان داخل المتصفح",
+      "shortTitle": "دليل توقيع PDF",
+      "category": "أدلة الأمان",
+      "tags": [
+        "توقيع PDF",
+        "توقيع إلكتروني",
+        "عقود",
+        "بلا ورق"
+      ],
+      "seoTitle": "توقيع PDF أونلاين مجاناً: توقيع إلكتروني محلي",
+      "seoDescription": "وقّع العقود وعقود الإيجار والنماذج أونلاين برسم أو كتابة أو رفع توقيعك الإلكتروني الشفاف محلياً داخل المتصفح دون رفع أي ملف إلى الخوادم.",
+      "keywords": [
+        "توقيع PDF أونلاين",
+        "توقيع إلكتروني PDF",
+        "توقيع PDF مجاناً",
+        "رسم التوقيع على PDF"
+      ],
+      "featuredImageAlt": "رسم وكتابة ووضع التوقيع الإلكتروني على صفحة PDF",
+      "visualGuideAlt": "واجهة Sign PDF Online مع أوضاع الرسم والكتابة والرفع وتنبيه النطاق القانوني",
+      "visualGuideCaption": "أضف توقيعاً مرسوماً أو مكتوباً أو صورة PNG شفافة محلياً دون رفع العقود أو ملفات التوقيع.",
+      "excerpt": "توقف عن طباعة العقود وتصويرها بشكل مائل: ارسم أو اكتب أو ارفع توقيعك الإلكتروني مباشرة فوق أي ملف PDF داخل المتصفح.",
+      "readTime": "4 دقائق",
+      "intro": [
+        "طباعة عقد طويل فقط للتوقيع بالقلم ثم إعادة تصويره تهدر الورق وتحوّل النصوص الواضحة إلى صور ثقيلة غير قابلة للبحث.",
+        "التوقيع الإلكتروني المرئي يضع توقيعك مباشرة فوق صفحة PDF المتجهية الأصلية مع الحفاظ الكامل على وضوح النصوص والروابط والهوامش."
+      ],
+      "sections": [
+        {
+          "heading": "التوقيع الإلكتروني المرئي مقابل الشهادة الرقمية المشفّرة",
+          "paragraphs": [
+            "يدرج التوقيع المرئي رسمك أو خطك أو صورة PNG شفافة مع تاريخ اختياري، ويُقبل عادةً في عقود الإيجار واتفاقيات العمل وعدم الإفصاح وفق قوانين مثل ESIGN وeIDAS الأساسي.",
+            "أما التوقيع الرقمي المشفّر PKCS#7 / X.509 فيصدر عبر جهة تصديق معتمدة (CA) ويُطلب في المعاملات الحكومية والعقود الرسمية الموثقة."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "لماذا يحمي التوقيع المحلي سرية عقودك",
+              "paragraphs": [
+                "يعالج PDF-Converter7 المستند والتوقيع حصرياً داخل ذاكرة RAM للمتصفح فلا يغادر أي عقد أو ملف توقيع جهازك مطلقاً."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوة بخطوة: توقيع PDF عبر PDF-Converter7",
+          "paragraphs": [
+            "وقّع مستنداتك على الكمبيوتر أو الجوال في ثوانٍ معدودة:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح Sign PDF Online وأسقط ملف العقد بصيغة .pdf.",
+            "الخطوة 2: اختر الرسم (بالفأرة أو الإصبع أو القلم) أو الكتابة (بخط متصل مع التاريخ) أو رفع صورة PNG شفافة.",
+            "الخطوة 3: انتقل إلى صفحة التوقيع باستخدام زري السابق والتالي.",
+            "الخطوة 4: انقر فوق خط التوقيع واستخدم التراجع عند الحاجة لإعادة الضبط.",
+            "الخطوة 5: ثبّت التوقيع عبر pdf-lib وحمّل ملف PDF النظيف بدون علامة مائية."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "سير العمل العملي والأخطاء الشائعة",
+          "paragraphs": [
+            "املأ التواريخ والمربعات أولاً في Fill PDF Forms (مع تفعيل الدمج Flatten) قبل التوقيع. وبعده يمكنك قفل الملف في Protect PDF أو دمج المرفقات عبر Merge PDF.",
+            "مسح توقيع ورقي يترك أحياناً مربعاً أبيض يغطي السطر؛ استخدم لوحة الرسم الشفافة أو مولد الكتابة بدلاً من ذلك. وفك قفل الملفات التي تملكها أولاً عبر Unlock PDF.",
+            "قبل إرسال العقد الموقّع افتح الملف المحمّل في عارض PDF للتأكد من ثبات التوقيع فوق السطر المخصص ووضوح التاريخ وعدم تغطية أي نص أو بند مهم. احتفظ بنسخة أصلية محفوظة على جهازك دائماً، ويمكنك حماية العقود الحساسة بكلمة مرور عبر Protect PDF بعد التوقيع.",
+            "بعد وضع التوقيع، كبّر الصفحة للتحقق من وضوح الخطوط والتاريخ ومكان الاسم قبل إرسال الملف، وتذكّر أن العقود الرسمية قد تتطلب شهادة رقمية معتمدة من جهة موثقة."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يمكنني التوقيع بإصبعي على شاشة الهاتف؟",
+          "answer": "نعم، تدعم اللوحة تقنية Pointer Events للتوقيع السلس بالإصبع أو Apple Pencil أو القلم."
+        },
+        {
+          "question": "هل يتم حفظ نسخة من توقيعي على أي خادم؟",
+          "answer": "أبداً، يتم إنشاء التوقيع ودمجه داخل ذاكرة جلسة المتصفح فقط."
+        },
+        {
+          "question": "هل التوقيع الإلكتروني مقبول قانونياً للعقود اليومية؟",
+          "answer": "نعم في معظم الاتفاقيات التجارية والشخصية بموافقة الطرفين، باستثناء العقود الرسمية التي تشترط شهادة PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "التوقيع المحلي يغنيك عن الطباعة ويحمي سرية اتفاقياتك. افتح أداة Sign PDF Online في PDF-Converter7 الآن ووقّع مستندك مجاناً خلال ثوانٍ."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "zh",
+      "slug": "zaixian-qianshu-pdf-dianzi-qianming-zhinan",
+      "title": "在线签署PDF：在浏览器中安全添加电子签名",
+      "shortTitle": "PDF电子签名指南",
+      "category": "安全指南",
+      "tags": [
+        "PDF签名",
+        "电子签名",
+        "合同签署",
+        "无纸化"
+      ],
+      "seoTitle": "在线签署PDF：免费本地添加电子签名",
+      "seoDescription": "直接在浏览器本地通过手写绘制、输入花体文字或上传透明PNG为PDF合同、租约与表单添加电子签名，全程零上传、无水印，充分保护商业与个人隐私。",
+      "keywords": [
+        "在线签署PDF",
+        "PDF电子签名",
+        "免费签PDF",
+        "手写签名PDF"
+      ],
+      "featuredImageAlt": "在PDF页面上绘制、输入并定位电子签名",
+      "visualGuideAlt": "Sign PDF Online界面展示手绘、文字输入与上传签名模式及法律说明",
+      "visualGuideCaption": "在本地嵌入绘制、文字生成或透明PNG视觉签名，合同与签名文件不离开设备。",
+      "excerpt": "不必再打印签字再拍歪照片：直接在浏览器本地绘制、输入或上传透明电子签名并写入PDF合同。",
+      "readTime": "4 分钟",
+      "intro": [
+        "为了在最后一页签个名而打印整份合同再重新拍照，不仅浪费纸张，还会让清晰文字变成笨重图片。",
+        "可视化电子签名能直接落到原始矢量PDF页面上，完整保留清晰字体、超链接与页边距。"
+      ],
+      "sections": [
+        {
+          "heading": "可视化电子签名与数字证书的区别",
+          "paragraphs": [
+            "可视化电子签名会将绘制、输入或透明PNG签名及可选日期嵌入PDF，广泛用于租房、NDA及日常协议（如ESIGN法案及基础eIDAS）。",
+            "而PKCS#7/X.509密码学数字签名需由权威CA机构签发，适用于公证契约、政府投标等强监管场景。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "为何本地签署更能保护隐私",
+              "paragraphs": [
+                "PDF-Converter7完全在浏览器内存中完成嵌入，未签合同与个人签名绝不离开您的设备或留存服务器。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步教程：使用PDF-Converter7签署PDF",
+          "paragraphs": [
+            "电脑、平板和手机均可在数秒内完成签署："
+          ],
+          "bullets": [
+            "步骤1：打开Sign PDF Online并拖入.pdf合同或申请表。",
+            "步骤2：选择手绘签名（鼠标/手指/触控笔）、输入签名（花体配日期）或上传透明PNG。",
+            "步骤3：用上一页/下一页切至签名页。",
+            "步骤4：点击签名线位置放置，放偏可随时点撤销调整。",
+            "步骤5：使用pdf-lib写入并下载无水印成品PDF。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "实用流程与常见错误",
+          "paragraphs": [
+            "签署前先用Fill PDF Forms填写日期和勾选框（建议勾选扁平化Flatten）；完成后可用Protect PDF加密或用Merge PDF合并附件。",
+            "白纸扫描签名会留下遮挡横线的白框，建议改用透明画板或文字签名生成器；带限制的自有文档请先用Unlock PDF解锁。"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "能在手机触屏上直接手写签名吗？",
+          "answer": "可以，画板基于Pointer Events，支持手指、Apple Pencil及触控笔自然书写。"
+        },
+        {
+          "question": "工具会保存我的签名副本吗？",
+          "answer": "绝不会。创建与嵌入全程停留在当前浏览器会话内存中。"
+        },
+        {
+          "question": "电子签名在日常合同中有效吗？",
+          "answer": "双方同意的普通商业与个人协议通常有效，公证或法定文书请确认是否要求PKCS#7证书。"
+        }
+      ],
+      "conclusion": [
+        "本地签署既省纸张又守护合同机密。立即打开PDF-Converter7的Sign PDF Online免费完成签署。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "ja",
+      "slug": "pdf-online-shomei-denshi-sign-muryo",
+      "title": "PDFにオンライン署名：ブラウザ内で電子署名を安全に追加",
+      "shortTitle": "PDF電子署名ガイド",
+      "category": "セキュリティガイド",
+      "tags": [
+        "PDF署名",
+        "電子署名",
+        "契約書",
+        "ペーパーレス"
+      ],
+      "seoTitle": "PDFオンライン署名無料：ローカル電子サイン",
+      "seoDescription": "契約書や申請書PDFに手書き・入力・透過PNGの電子署名をブラウザ内だけで安全に追加できます。外部サーバー送信なし・透かしなしでスマホからも簡単です。",
+      "keywords": [
+        "PDF オンライン 署名",
+        "PDF 電子署名",
+        "PDF サイン 無料",
+        "手書き 署名 PDF"
+      ],
+      "featuredImageAlt": "PDFページ上に電子署名を描画・入力・配置する画面",
+      "visualGuideAlt": "描画・入力・アップロードの3モードと法的説明を示すSign PDF Online画面",
+      "visualGuideCaption": "契約書をサーバー送信せず、手書き・入力・透過PNGの電子サインをローカルで配置します。",
+      "excerpt": "印刷して斜めにスキャンする手間は不要です。ブラウザ上で安全に手書き・入力・透過PNG署名をPDFに配置できます。",
+      "readTime": "4分",
+      "intro": [
+        "署名欄に書くためだけに契約書を印刷して撮り直すと、紙も無駄になり文字が粗く肥大化してしまいます。",
+        "視覚的な電子署名なら元のベクターPDFに直接サインを埋め込めるため、文字やリンクの鮮明さを保てます。"
+      ],
+      "sections": [
+        {
+          "heading": "視覚的電子署名と暗号デジタル証明書の違い",
+          "paragraphs": [
+            "視覚的電子署名は手書きや入力、透過PNG画像と日付をPDFに配置する方式で、賃貸契約やNDAなど日常の合意で広く使われています。",
+            "一方、PKCS#7 / X.509の暗号デジタル署名は認証局（CA）の証明書を用い、公正証書や厳格な官公庁手続きで求められます。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ローカル署名が契約書を守る理由",
+              "paragraphs": [
+                "PDF-Converter7はブラウザRAM上だけで署名処理を行うため、未署名契約もサイン画像も外部サーバーへ送信されません。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "手順：PDF-Converter7でPDFに署名する流れ",
+          "paragraphs": [
+            "パソコンでもスマホでも数秒で完了します。"
+          ],
+          "bullets": [
+            "手順1：Sign PDF Onlineを開き、契約書などの.pdfを追加します。",
+            "手順2：描画（マウス・指・ペン）、入力（筆記体＋日付）、透過PNGアップロードから選択します。",
+            "手順3：前へ／次へボタンで署名ページへ移動します。",
+            "手順4：署名欄をクリックして配置し、ずれたら「元に戻す」でやり直します。",
+            "手順5：pdf-libで埋め込み、透かしなしのPDFをダウンロードします。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "実務のコツとよくあるミス",
+          "paragraphs": [
+            "先にFill PDF Formsで日付やチェック欄を入力（フラット化推奨）してから署名しましょう。完了後はProtect PDFで保護したりMerge PDFで添付をまとめたりできます。",
+            "白い紙をスキャンした署名は下線を隠す白い四角ができやすいため、透過パッドか入力生成を使うのが綺麗です。制限付きPDFは先にUnlock PDFで解除してください。"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "スマホやタブレットの画面に指で署名できますか？",
+          "answer": "はい。Pointer Events対応なので指・Apple Pencil・スタイラスで滑らかに書けます。"
+        },
+        {
+          "question": "署名のコピーがサーバーに保存されますか？",
+          "answer": "いいえ。作成から埋め込みまでブラウザのメモリ内だけで完結します。"
+        },
+        {
+          "question": "日常的な契約で電子署名は有効ですか？",
+          "answer": "双方の同意があれば一般に広く認められますが、法令でPKCS#7証明書必須の書類は提出先規定を確認してください。"
+        }
+      ],
+      "conclusion": [
+        "ローカル電子署名なら印刷不要で機密契約も安心です。PDF-Converter7のSign PDF Onlineを今すぐ無料で利用してください。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "ko",
+      "slug": "pdf-onlin-seomyeong-jeonjaseomyeong-mulyo",
+      "title": "PDF 온라인 서명: 브라우저에서 전자서명 안전하게 넣기",
+      "shortTitle": "PDF 온라인 서명 가이드",
+      "category": "보안 가이드",
+      "tags": [
+        "PDF 서명",
+        "전자서명",
+        "계약서",
+        "종이 절약"
+      ],
+      "seoTitle": "PDF 온라인 서명 무료: 로컬 전자서명 넣기",
+      "seoDescription": "계약서나 임대차 동의서 PDF에 그리기, 입력, 투명 PNG 업로드를 이용해 서버 전송 없이 브라우저 메모리에서 안전하고 깔끔하게 전자서명을 추가하세요.",
+      "keywords": [
+        "PDF 온라인 서명",
+        "PDF 전자서명",
+        "PDF 무료 사인",
+        "PDF 서명 그리기"
+      ],
+      "featuredImageAlt": "PDF 페이지 위에 전자서명을 그리거나 입력해 배치하는 화면",
+      "visualGuideAlt": "그리기, 입력, 업로드 모드와 법적 안내가 포함된 Sign PDF Online 인터페이스",
+      "visualGuideCaption": "계약서와 서명 이미지를 업로드하지 않고 브라우저 로컬에서 전자서명을 직접 삽입합니다.",
+      "excerpt": "인쇄해서 펜으로 쓰고 비뚤게 스캔하지 마세요. 브라우저에서 직접 투명 전자서명을 PDF 계약서에 바로 넣는 방법을 안내합니다.",
+      "readTime": "4분",
+      "intro": [
+        "12쪽짜리 근로계약서 마지막 장에 사인하려고 종이를 뽑고 다시 사진으로 찍으면 시간과 용지가 낭비될 뿐 아니라 텍스트 검색 기능까지 사라집니다.",
+        "시각적 전자서명은 원본 벡터 PDF 페이지에 서명만 깔끔하게 덧입혀 선명한 글자와 하이퍼링크, 여백을 그대로 유지합니다."
+      ],
+      "sections": [
+        {
+          "heading": "시각적 전자서명과 암호학적 디지털 인증서의 차이",
+          "paragraphs": [
+            "시각적 전자서명은 직접 그린 서명, 필기체 입력 또는 투명 PNG와 날짜를 문서에 넣는 방식입니다. 임대 계약, 비밀유지계약서, 동의서 등 일상 합의에서는 ESIGN이나 기본 eIDAS 기준처럼 폭넓게 활용됩니다.",
+            "반면 PKCS#7 / X.509 암호화 디지털 서명은 공인인증기관(CA)이 발급한 인증서를 사용하여 공증 문서나 엄격한 공공 입찰에 주로 요구됩니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "로컬 서명이 민감한 계약서를 지키는 이유",
+              "paragraphs": [
+                "PDF-Converter7은 문서와 서명 처리를 브라우저 RAM 안에서만 실행하므로 계약서나 개인 서명 파일이 외부 서버에 남지 않습니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 가이드: PDF-Converter7에서 PDF 서명하기",
+          "paragraphs": [
+            "노트북과 태블릿, 스마트폰 어디서나 몇 초 만에 깔끔하게 서명을 마칠 수 있습니다."
+          ],
+          "bullets": [
+            "1단계: Sign PDF Online을 열고 서명할 .pdf 계약서나 신청서를 불러옵니다.",
+            "2단계: 마우스·손가락·스타일러스로 그리기, 자동 날짜가 포함된 필기체 입력, 투명 PNG 업로드 중 하나를 고릅니다.",
+            "3단계: 이전/다음 버튼으로 서명할 페이지로 이동합니다.",
+            "4단계: 서명란 위를 직접 클릭해 배치하고 잘못 찍었다면 실행 취소를 누릅니다.",
+            "5단계: pdf-lib로 서명을 영구 삽입하고 워터마크 없는 깨끗한 PDF를 내려받습니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "유용한 활용 흐름과 자주 하는 실수 방지",
+          "paragraphs": [
+            "입사 제안서나 양식은 먼저 Fill PDF Forms로 날짜와 체크박스를 채운 뒤(병합 Flatten 권장) 서명하세요. 이후 Protect PDF로 암호를 걸거나 Merge PDF로 신분증 사본을 붙일 수 있습니다.",
+            "흰 종이에 쓴 서명을 스캔해 올리면 불투명한 흰 네모가 밑줄을 가립니다. 투명 서명 패드나 입력 생성기를 쓰면 깔끔하며, 편집이 막힌 본인 문서는 Unlock PDF로 먼저 해제하세요.",
+            "서명한 계약서를 상대방에게 보내기 전에 저장된 PDF 파일을 뷰어로 직접 열어 확인하는 습관이 중요합니다. 서명이 서명란 위에 정확하게 자리 잡았는지, 작성 날짜가 또렷하게 보이는지, 아래쪽 글자가 불투명하게 가려지지 않았는지 꼼꼼히 점검하세요. 완성된 계약서 사본은 개인 기기에 안전하게 보관하고, 민감한 급여·법무 문서는 마지막으로 Protect PDF로 암호를 걸어 전송하면 한층 안심할 수 있습니다.",
+            "서명 배치를 마친 뒤에는 저장된 PDF를 확대해서 서명 선이 선명한지, 날짜와 이름이 정확한 위치에 놓였는지, 본문 문장을 가리지 않는지 꼼꼼하게 확인하세요. 전자 이미지 서명은 일상적인 동의서나 신청서에는 매우 편리하지만, 법적 인증서가 필요한 공증 계약이나 정부 제출 문서에는 별도의 공인 전자서명을 사용해야 합니다."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "아이폰이나 안드로이드 터치스크린에서 서명할 수 있나요?",
+          "answer": "네, 그리기 패드가 Pointer Events를 지원해 손가락과 Apple Pencil, 스타일러스로 자연스럽게 서명됩니다."
+        },
+        {
+          "question": "내 서명 사본이 서버에 저장되나요?",
+          "answer": "전혀 아닙니다. 서명 생성과 삽입은 100% 브라우저 세션 메모리 안에서만 이뤄집니다."
+        },
+        {
+          "question": "일반 계약서에 전자서명을 써도 법적 효력이 있나요?",
+          "answer": "당사자 동의가 있는 일반 상업·개인 계약에서는 널리 인정되지만 공증 문서 등 특수 서류는 PKCS#7 인증서 필요 여부를 확인하세요."
+        }
+      ],
+      "conclusion": [
+        "로컬 전자서명으로 불필요한 출력을 줄이고 중요한 계약 내용을 안전하게 보호하세요. 지금 PDF-Converter7의 Sign PDF Online을 무료로 열어 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "hi",
+      "slug": "pdf-online-sign-kaise-karen-electronic-signature",
+      "title": "PDF ऑनलाइन साइन करें: सुरक्षित इलेक्ट्रॉनिक हस्ताक्षर जोड़ें",
+      "shortTitle": "PDF साइन गाइड",
+      "category": "सिक्योरिटी गाइड",
+      "tags": [
+        "PDF साइन",
+        "इलेक्ट्रॉनिक हस्ताक्षर",
+        "कॉन्ट्रैक्ट",
+        "पेपरलेस"
+      ],
+      "seoTitle": "PDF ऑनलाइन साइन मुफ्त: लोकल ई-सिग्नेचर",
+      "seoDescription": "ब्राउज़र में बिना फाइल अपलोड किए ड्रॉ, टाइप या पारदर्शी PNG अपलोड करके कॉन्ट्रैक्ट, रेंट एग्रीमेंट और फॉर्म PDF पर सुरक्षित इलेक्ट्रॉनिक साइन जोड़ें।",
+      "keywords": [
+        "Sign PDF Online",
+        "PDF इलेक्ट्रॉनिक साइन",
+        "PDF पर साइन कैसे करें",
+        "मुफ्त ई-साइन PDF"
+      ],
+      "featuredImageAlt": "PDF पेज पर इलेक्ट्रॉनिक हस्ताक्षर ड्रॉ, टाइप और लगाने का दृश्य",
+      "visualGuideAlt": "ड्रॉ, टाइप और अपलोड मोड के साथ Sign PDF Online इंटरफेस और कानूनी नोट",
+      "visualGuideCaption": "बिना सर्वर अपलोड किए सीधे लोकल ब्राउज़र में खींचे गए, टाइप किए या पारदर्शी PNG हस्ताक्षर जोड़ें।",
+      "excerpt": "प्रिंट निकालकर साइन और टेढ़ी स्कैनिंग छोड़ें: ब्राउज़र में ही PDF पर साफ इलेक्ट्रॉनिक हस्ताक्षर लगाने का तरीका जानें।",
+      "readTime": "4 मिनट",
+      "intro": [
+        "सिर्फ आखिरी पन्ने पर हस्ताक्षर करने के लिए पूरा कॉन्ट्रैक्ट प्रिंट करना और दोबारा फोटो खींचना समय व कागज़ दोनों खराब करता है।",
+        "विज़ुअल इलेक्ट्रॉनिक हस्ताक्षर सीधे मूल वेक्टर PDF पर लगता है जिससे टेक्स्ट, लिंक और मार्जिन बिल्कुल साफ रहते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "विज़ुअल ई-सिग्नेचर बनाम क्रिप्टोग्राफिक डिजिटल सर्टिफिकेट",
+          "paragraphs": [
+            "विज़ुअल ई-सिग्नेचर आपका ड्रॉ, टाइप या पारदर्शी PNG साइन और तारीख जोड़ता है और किरायानामा, NDA व आम समझौतों में मान्य माना जाता है।",
+            "वहीं PKCS#7 / X.509 डिजिटल सर्टिफिकेट किसी CA संस्था द्वारा जारी होता है और नोटरी या सरकारी टेंडरों में मांगा जाता है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "लोकल साइनिंग से गोपनीयता क्यों रहती है",
+              "paragraphs": [
+                "PDF-Converter7 पूरी प्रोसेसिंग आपकी ब्राउज़र RAM में करता है—कोई कॉन्ट्रैक्ट या हस्ताक्षर फाइल कभी सर्वर पर नहीं जाती।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: PDF-Converter7 पर PDF साइन करें",
+          "paragraphs": [
+            "लैपटॉप, टैबलेट या फोन से सेकंडों में सुरक्षित हस्ताक्षर करें:"
+          ],
+          "bullets": [
+            "स्टेप 1: Sign PDF Online खोलें और अपनी .pdf फाइल जोड़ें।",
+            "स्टेप 2: ड्रॉ (माउस/उंगली/स्टायलस), टाइप (तारीख सहित कर्सिव) या पारदर्शी PNG अपलोड चुनें।",
+            "स्टेप 3: Prev / Next बटन से साइन करने वाले पेज पर जाएं।",
+            "स्टेप 4: साइन लाइन पर क्लिक करें और ज़रूरत हो तो Undo दबाएं।",
+            "स्टेप 5: pdf-lib से साइन सेव करें और बिना वॉटरमार्क PDF डाउनलोड करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "स्मार्ट वर्कफ़्लो और आम गलतियों से बचाव",
+          "paragraphs": [
+            "पहले Fill PDF Forms में तारीख व बॉक्स भरकर Flatten करें, फिर साइन करें। बाद में Protect PDF से लॉक या Merge PDF से डॉक्यूमेंट जोड़ सकते हैं।",
+            "सफेद कागज़ पर स्कैन किया साइन लाइन पर सफेद बॉक्स छोड़ देता है—हमारे पारदर्शी पैड या टाइप जेनरेटर का उपयोग करें। लॉक फाइलों के लिए पहले Unlock PDF चलाएं।",
+            "साइन किया हुआ कॉन्ट्रैक्ट भेजने से पहले डाउनलोड की गई PDF को व्यूअर में खोलकर ज़रूर देख लें कि हस्ताक्षर सही लाइन पर है, तारीख साफ दिख रही है और कोई महत्वपूर्ण शब्द छुप नहीं गया। अपने रिकॉर्ड के लिए एक सुरक्षित कॉपी हमेशा डिवाइस में सहेजें और ज़रूरी हो तो Protect PDF से लॉक लगाकर ही ईमेल करें।"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या मैं मोबाइल टचस्क्रीन पर उंगली से साइन कर सकता हूँ?",
+          "answer": "हाँ, Pointer Events पैड उंगली, Apple Pencil और स्टायलस से सहज साइनिंग सपोर्ट करता है।"
+        },
+        {
+          "question": "क्या मेरे हस्ताक्षर की कॉपी सर्वर पर सेव होती है?",
+          "answer": "कभी नहीं। साइन बनाना और जोड़ना पूरी तरह आपकी ब्राउज़र मेमोरी में रहता है।"
+        },
+        {
+          "question": "क्या आम समझौतों में इलेक्ट्रॉनिक साइन मान्य है?",
+          "answer": "दोनों पक्षों की सहमति से अधिकांश सामान्य समझौतों में हाँ, परंतु विशेष नोटरी कार्यों में PKCS#7 सर्टिफिकेट आवश्यक हो सकता है।"
+        }
+      ],
+      "conclusion": [
+        "लोकल ई-साइनिंग कागज़ बचाती है और आपके कॉन्ट्रैक्ट निजी रखती है। अभी PDF-Converter7 पर Sign PDF Online मुफ्त खोलें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "tr",
+      "slug": "pdf-online-imzalama-ucretsiz-elektronik-imza",
+      "title": "PDF Online İmzalama: Elektronik İmza Eklemenin Güvenli Yolu",
+      "shortTitle": "PDF İmzalama Rehberi",
+      "category": "Güvenlik Rehberleri",
+      "tags": [
+        "PDF İmzala",
+        "E-İmza",
+        "Sözleşmeler",
+        "Kağıtsız"
+      ],
+      "seoTitle": "PDF Online İmzala: Ücretsiz Yerel E-İmza",
+      "seoDescription": "Sözleşme, kira kontratı ve formları sunucuya yüklemeden tarayıcınızda çizerek, yazarak veya şeffaf PNG yükleyerek ücretsiz elektronik imzalayın.",
+      "keywords": [
+        "PDF online imzala",
+        "PDF elektronik imza",
+        "ücretsiz PDF imzalama",
+        "PDF imza çizme"
+      ],
+      "featuredImageAlt": "PDF sayfasına elektronik imza çizme, yazma ve yerleştirme",
+      "visualGuideAlt": "Çiz, Yaz ve Yükle modları ile yasal bilgi notu içeren Sign PDF Online arayüzü",
+      "visualGuideCaption": "Sözleşmeleri yüklemeden çizilen, yazılan veya şeffaf PNG imzaları doğrudan tarayıcıda ekleyin.",
+      "excerpt": "Yazdırıp kalemle imzalama ve eğri tarama derdine son: tarayıcı belleğinde doğrudan PDF üzerine güvenli elektronik imza ekleyin.",
+      "readTime": "4 dk",
+      "intro": [
+        "Sadece imza satırını doldurmak için on iki sayfalık sözleşmeyi yazdırıp yeniden fotoğraflamak hem kâğıt israfı hem de kalite kaybı yaratır.",
+        "Görsel elektronik imza doğrudan orijinal vektör PDF sayfasına eklenir; keskin yazı tipleri, bağlantılar ve kenar boşlukları aynen korunur."
+      ],
+      "sections": [
+        {
+          "heading": "Görsel E-İmza ve Kriptografik Dijital Sertifika Farkı",
+          "paragraphs": [
+            "Görsel e-imza çizilen, yazılan veya şeffaf PNG imzanızı ve isteğe bağlı tarihi belgeye yerleştirir; kira, NDA ve rutin onaylarda ESIGN veya temel eIDAS gibi çerçevelerde yaygın kabul görür.",
+            "PKCS#7 / X.509 kriptografik imza ise bir Sertifika Otoritesi (CA) tarafından verilir ve noter onaylı işlemler ya da kamu ihalelerinde zorunlu olabilir."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Yerel İmzalama Sözleşmeleri Nasıl Korur",
+              "paragraphs": [
+                "PDF-Converter7 belgeyi ve imzanızı yalnızca tarayıcı RAM belleğinde işler; hiçbir sözleşme ya da imza dosyası sunucuya gitmez."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: PDF-Converter7 ile PDF İmzalama",
+          "paragraphs": [
+            "Bilgisayar, tablet veya telefondan saniyeler içinde imzalayın:"
+          ],
+          "bullets": [
+            "Adım 1: Sign PDF Online aracını açın ve .pdf sözleşmenizi bırakın.",
+            "Adım 2: Çiz (fare, parmak veya kalem), Yaz (tarihli el yazısı) veya şeffaf PNG Yükle seçin.",
+            "Adım 3: Önceki ve Sonraki düğmeleriyle imza sayfasına gidin.",
+            "Adım 4: İmza çizgisine tıklayıp konumlandırın; gerekirse Geri Al kullanın.",
+            "Adım 5: pdf-lib ile kalıcı ekleyip filigransız PDF indirin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Pratik Akışlar ve Sık Yapılan Hatalar",
+          "paragraphs": [
+            "İmza öncesi Fill PDF Forms ile tarih ve kutuları doldurup Düzleştir (Flatten) yapın. Sonrasında Protect PDF ile şifre koyabilir veya Merge PDF ile ek belge birleştirebilirsiniz.",
+            "Beyaz kâğıttan taranan imza alt çizgiyi örten beyaz kutu bırakır: şeffaf çizim alanımızı ya da yazı üreticimizi tercih edin. Kısıtlı kendi dosyalarınızı önce Unlock PDF ile açın.",
+            "İmzalanan sözleşmeyi göndermeden önce indirilen PDF dosyasını mutlaka okuyucuda açarak kontrol edin. İmzanızın çizgi üzerinde doğru durduğundan, tarihin net okunduğundan ve hiçbir maddenin kapanmadığından emin olun. Kendi arşivinizde değişmemiş bir kopya saklayın; hassas belgeleri paylaşmadan önce Protect PDF ile parola koyarak ek koruma sağlayabilirsiniz. Böylece hem düzenli hem güvenli bir teslim süreci elde edersiniz.",
+            "İmzayı yerleştirdikten sonra dosyayı kaydedip büyüterek çizgi netliğini, tarih bilgisini ve ad soyad hizalamasını son kez kontrol edin. Görsel elektronik imza günlük formlar ve onaylar için pratik olsa da noter onaylı veya resmi işlemlerde nitelikli dijital sertifika gerekebileceğini unutmayın."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Telefon dokunmatik ekranında parmakla imza atabilir miyim?",
+          "answer": "Evet, Pointer Events desteği sayesinde parmak, Apple Pencil veya kalemle doğal imza atabilirsiniz."
+        },
+        {
+          "question": "İmzamın kopyası bir sunucuda saklanıyor mu?",
+          "answer": "Asla. Oluşturma ve yerleştirme tamamen tarayıcı oturum belleğinizde kalır."
+        },
+        {
+          "question": "Elektronik imzalar günlük sözleşmelerde geçerli mi?",
+          "answer": "Tarafların rızasıyla sıradan ticari ve kişisel anlaşmalarda genelde geçerlidir; noterlik işlerde PKCS#7 sertifikası gerekebilir."
+        }
+      ],
+      "conclusion": [
+        "Yerel imzalama gereksiz çıktıyı bitirir ve sözleşmelerinizi gizli tutar. PDF-Converter7 üzerindeki Sign PDF Online aracını hemen ücretsiz açın."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "pl",
+      "slug": "podpisz-pdf-online-podpis-elektroniczny-za-darmo",
+      "title": "Podpisz PDF online: bezpieczny podpis elektroniczny w przeglądarce",
+      "shortTitle": "Jak podpisać PDF",
+      "category": "Poradniki bezpieczeństwa",
+      "tags": [
+        "Podpisz PDF",
+        "E-podpis",
+        "Umowy",
+        "Bez papieru"
+      ],
+      "seoTitle": "Podpisz PDF online za darmo: Lokalny e-podpis",
+      "seoDescription": "Podpisuj umowy, najmy i zgody online, rysując, wpisując lub wgrywając przezroczysty podpis elektroniczny lokalnie w przeglądarce bez wysyłania plików.",
+      "keywords": [
+        "podpisz PDF online",
+        "podpis elektroniczny PDF",
+        "darmowy podpis PDF",
+        "rysuj podpis w PDF"
+      ],
+      "featuredImageAlt": "Rysowanie, wpisywanie i umieszczanie podpisu elektronicznego na stronie PDF",
+      "visualGuideAlt": "Interfejs Sign PDF Online z trybami Rysuj, Wpisz i Wgraj oraz uwagą prawną",
+      "visualGuideCaption": "Osadzaj rysowane, wpisywane lub przezroczyste podpisy PNG lokalnie bez wysyłania umów na serwer.",
+      "excerpt": "Koniec z drukowaniem i krzywym skanowaniem: narysuj, wpisz lub wgraj podpis elektroniczny prosto na plik PDF w pamięci przeglądarki.",
+      "readTime": "4 min",
+      "intro": [
+        "Drukowanie całej umowy tylko po to, by złożyć parafę długopisem i znowu zrobić zdjęcie, marnuje papier i pozbawia dokument możliwości wyszukiwania.",
+        "Wizualny podpis elektroniczny trafia bezpośrednio na oryginalną wektorową stronę PDF, zachowując ostry tekst, linki i marginesy."
+      ],
+      "sections": [
+        {
+          "heading": "Wizualny e-podpis a certyfikat kryptograficzny",
+          "paragraphs": [
+            "Wizualny e-podpis umieszcza rysunek, tekst kursywą lub przezroczysty PNG z datą i jest szeroko stosowany w umowach najmu, NDA czy zgodach w świetle ESIGN i podstawowego eIDAS.",
+            "Z kolei kryptograficzny certyfikat PKCS#7 / X.509 wydaje urząd certyfikacji (CA) i jest wymagany przy aktach notarialnych oraz przetargach."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Dlaczego lokalne podpisywanie chroni prywatność",
+              "paragraphs": [
+                "PDF-Converter7 działa wyłącznie w pamięci RAM przeglądarki: ani niepodpisana umowa, ani obraz podpisu nie trafiają na serwer."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: podpisanie PDF w PDF-Converter7",
+          "paragraphs": [
+            "Podpisz dokument na komputerze lub smartfonie w kilka sekund:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz Sign PDF Online i upuść swoją umowę .pdf.",
+            "Krok 2: Wybierz Rysuj (mysz, palec lub rysik), Wpisz (kursywa z datą) lub Wgraj (przezroczysty PNG).",
+            "Krok 3: Przejdź do właściwej strony przyciskami Poprzednia i Następna.",
+            "Krok 4: Kliknij nad linią podpisu; w razie błędu użyj Cofnij.",
+            "Krok 5: Zapisz przez pdf-lib i pobierz czysty PDF bez znaku wodnego."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Dobre praktyki i częste błędy",
+          "paragraphs": [
+            "Najpierw uzupełnij pola w Fill PDF Forms (z opcją spłaszczenia Flatten), a potem się podpisz. Następnie możesz zaszyfrować plik w Protect PDF lub połączyć załączniki w Merge PDF.",
+            "Skan podpisu z białej kartki zostawia nieprzezroczysty prostokąt zasłaniający linię — lepiej użyj naszego przezroczystego pola albo generatora tekstu. Ograniczone własne pliki odblokuj najpierw w Unlock PDF.",
+            "Przed wysłaniem podpisanego dokumentu zawsze otwórz pobrany plik PDF w czytniku i sprawdź jego wygląd. Upewnij się, że podpis znajduje się dokładnie nad linią, data jest wyraźna, a żaden fragment umowy nie został przypadkowo zakryty. Zachowaj nienaruszoną kopię w własnym archiwum na urządzeniu i w razie potrzeby zaszyfruj plik hasłem w Protect PDF przed wysłaniem e-mailem.",
+            "Po umieszczeniu podpisu powiększ zapisany plik PDF, aby sprawdzić ostrość linii, datę oraz czy podpis nie zasłania tekstu umowy. Pamiętaj, że wizualny podpis elektroniczny nie zastępuje kwalifikowanego podpisu certyfikowanego w sprawach urzędowych."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy mogę podpisać dokument palcem na ekranie telefonu?",
+          "answer": "Tak, panel wykorzystuje Pointer Events i obsługuje palec, Apple Pencil oraz rysik."
+        },
+        {
+          "question": "Czy mój podpis jest zapisywany na serwerze?",
+          "answer": "Nigdy. Tworzenie i osadzanie podpisu zostają w 100% w pamięci sesji przeglądarki."
+        },
+        {
+          "question": "Czy e-podpis wystarcza w codziennych umowach?",
+          "answer": "W większości umów prywatnych i biznesowych za zgodą stron tak, z wyjątkiem dokumentów wymagających certyfikatu PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Lokalne podpisywanie oszczędza papier i chroni poufne umowy. Otwórz Sign PDF Online w PDF-Converter7 za darmo i zapisz gotowy plik."
+      ]
+    },
+    "id": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "id",
+      "slug": "tanda-tangan-pdf-online-gratis-elektronik",
+      "title": "Tanda Tangan PDF Online: Tambahkan E-Signature Aman di Browser",
+      "shortTitle": "Panduan Tanda Tangan PDF",
+      "category": "Panduan Keamanan",
+      "tags": [
+        "Tanda Tangan PDF",
+        "E-Signature",
+        "Kontrak",
+        "Tanpa Kertas"
+      ],
+      "seoTitle": "Tanda Tangan PDF Online Gratis: E-Sign Lokal",
+      "seoDescription": "Tanda tangani kontrak, sewa, dan formulir PDF secara online dengan menggambar, mengetik, atau mengunggah PNG transparan langsung di browser tanpa server.",
+      "keywords": [
+        "tanda tangan PDF online",
+        "e-signature PDF",
+        "tanda tangan PDF gratis",
+        "gambar tanda tangan PDF"
+      ],
+      "featuredImageAlt": "Menggambar, mengetik, dan menempatkan tanda tangan elektronik pada PDF",
+      "visualGuideAlt": "Antarmuka Sign PDF Online dengan mode Gambar, Ketik, dan Unggah serta catatan hukum",
+      "visualGuideCaption": "Sematkan tanda tangan gambar, ketikan, atau PNG transparan secara lokal tanpa mengunggah kontrak.",
+      "excerpt": "Tak perlu cetak dan pindai miring lagi: gambar, ketik, atau unggah tanda tangan elektronik transparan langsung di atas PDF.",
+      "readTime": "4 mnt",
+      "intro": [
+        "Mencetak kontrak panjang hanya untuk membubuhkan tinta lalu memotretnya kembali membuang kertas dan merusak ketajaman teks.",
+        "Tanda tangan elektronik visual menyisipkan goresan langsung ke halaman vektor PDF asli sehingga teks, tautan, dan margin tetap rapi."
+      ],
+      "sections": [
+        {
+          "heading": "E-Signature Visual vs Sertifikat Digital Kriptografis",
+          "paragraphs": [
+            "Tanda tangan visual menambahkan gambar, ketikan miring, atau PNG transparan dengan tanggal opsional—umum dipakai untuk sewa, NDA, dan persetujuan di bawah standar seperti ESIGN dan eIDAS dasar.",
+            "Sebaliknya, tanda tangan kriptografis PKCS#7 / X.509 diterbitkan otoritas sertifikat (CA) untuk akta notaris atau tender resmi."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Mengapa Penandatanganan Lokal Melindungi Kontrak",
+              "paragraphs": [
+                "PDF-Converter7 memproses kontrak dan tanda tangan sepenuhnya di RAM browser sehingga tidak ada berkas yang tersimpan di server luar."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Menandatangani PDF di PDF-Converter7",
+          "paragraphs": [
+            "Tanda tangani dokumen dari laptop maupun ponsel dalam hitungan detik:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka Sign PDF Online dan jatuhkan kontrak .pdf Anda.",
+            "Langkah 2: Pilih Gambar (mouse, jari, stylus), Ketik (kursif bertanggal), atau Unggah PNG transparan.",
+            "Langkah 3: Buka halaman tanda tangan lewat tombol Sebelumnya dan Berikutnya.",
+            "Langkah 4: Klik tepat di garis tanda tangan; gunakan Urungkan bila kurang pas.",
+            "Langkah 5: Sematkan via pdf-lib dan unduh PDF bersih tanpa watermark."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Alur Kerja Praktis dan Kesalahan Umum",
+          "paragraphs": [
+            "Isi tanggal dan kotak centang lebih dulu di Fill PDF Forms (aktifkan ratakan/Flatten) sebelum menandatangani. Setelah selesai, kunci dengan Protect PDF atau gabung lampiran memakai Merge PDF.",
+            "Foto tanda tangan di kertas putih meninggalkan kotak buram yang menutupi garis: pakai papan transparan atau teks ketikan kami. Buka kunci file milik Anda dulu lewat Unlock PDF.",
+            "Sebelum mengirim kontrak yang sudah ditandatangani, buka kembali file PDF hasil unduhan di pembaca PDF Anda. Pastikan tanda tangan berada pas di atas garis, tanggal mudah dibaca, serta tidak ada isi perjanjian yang tertutup kotak putih. Simpan satu salinan arsip di perangkat pribadi dan gunakan Protect PDF apabila dokumen memuat informasi sensitif yang memerlukan kata sandi.",
+            "Setelah tanda tangan ditempatkan, perbesar halaman hasil simpan untuk memeriksa ketajaman garis, tanggal, serta posisi nama agar tidak menutupi isi dokumen penting sebelum dikirim kepada penerima."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bisakah saya tanda tangan di layar sentuh ponsel?",
+          "answer": "Ya, papan gambar mendukung Pointer Events untuk jari, Apple Pencil, maupun stylus."
+        },
+        {
+          "question": "Apakah salinan tanda tangan saya disimpan di server?",
+          "answer": "Tidak pernah. Semuanya tetap berada di memori sesi browser Anda."
+        },
+        {
+          "question": "Apakah tanda tangan elektronik sah untuk kontrak sehari-hari?",
+          "answer": "Umumnya diakui untuk perjanjian pribadi dan bisnis bila kedua pihak sepakat, kecuali akta yang mewajibkan sertifikat PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Tanda tangan lokal menghemat kertas dan menjaga kerahasiaan kontrak Anda. Buka Sign PDF Online di PDF-Converter7 gratis sekarang."
+      ]
+    },
+    "th": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "th",
+      "slug": "sen-pdf-online-free-laiset-electronic",
+      "title": "เซ็น PDF ออนไลน์: วางลายเซ็นอิเล็กทรอนิกส์อย่างปลอดภัย",
+      "shortTitle": "คู่มือเซ็นเอกสาร PDF",
+      "category": "คู่มือความปลอดภัย",
+      "tags": [
+        "เซ็น PDF",
+        "ลายเซ็นอิเล็กทรอนิกส์",
+        "สัญญา",
+        "ไร้กระดาษ"
+      ],
+      "seoTitle": "เซ็น PDF ออนไลน์ฟรี: ลายเซ็นอิเล็กทรอนิกส์ในเครื่อง",
+      "seoDescription": "เซ็นสัญญา สัญญาเช่า และแบบฟอร์ม PDF ออนไลน์ด้วยการวาด พิมพ์ หรืออัปโหลด PNG โปร่งใสในเบราว์เซอร์โดยไม่อัปโหลดไฟล์ขึ้นเซิร์ฟเวอร์",
+      "keywords": [
+        "เซ็น PDF ออนไลน์",
+        "ลายเซ็นอิเล็กทรอนิกส์ PDF",
+        "เซ็น PDF ฟรี",
+        "วาดลายเซ็น PDF"
+      ],
+      "featuredImageAlt": "การวาด พิมพ์ และวางลายเซ็นอิเล็กทรอนิกส์ลงบนหน้า PDF",
+      "visualGuideAlt": "หน้าจอ Sign PDF Online แสดงโหมดวาด พิมพ์ อัปโหลด และหมายเหตุด้านกฎหมาย",
+      "visualGuideCaption": "ฝังลายเซ็นแบบวาด พิมพ์ หรือ PNG โปร่งใสในเครื่องโดยไม่ต้องอัปโหลดสัญญา",
+      "excerpt": "ไม่ต้องพิมพ์แล้วถ่ายรูปเอียงๆ อีกต่อไป: วาด พิมพ์ หรืออัปโหลดลายเซ็นอิเล็กทรอนิกส์ลงบน PDF ได้โดยตรงในเบราว์เซอร์",
+      "readTime": "4 นาที",
+      "intro": [
+        "การพิมพ์สัญญาหลายหน้าเพียงเพื่อเซ็นชื่อแล้วถ่ายรูปใหม่ทำให้เปลืองกระดาษและข้อความไม่คมชัด",
+        "ลายเซ็นอิเล็กทรอนิกส์แบบมองเห็นจะฝังลงบนหน้าเวกเตอร์ต้นฉบับโดยรักษาลิงก์และขอบหน้าไว้อย่างครบถ้วน"
+      ],
+      "sections": [
+        {
+          "heading": "ลายเซ็นอิเล็กทรอนิกส์แบบภาพ vs ใบรับรองดิจิทัล",
+          "paragraphs": [
+            "ลายเซ็นแบบภาพฝังรูปลายเซ็นหรือ PNG โปร่งใสพร้อมวันที่ เหมาะกับสัญญาเช่า NDA และแบบฟอร์มทั่วไปตามกรอบกฎหมายอย่าง ESIGN และ eIDAS ขั้นพื้นฐาน",
+            "ส่วนใบรับรอง PKCS#7 / X.509 ออกโดยหน่วยงานรับรอง (CA) ใช้กับเอกสารราชการหรือสัญญาที่กฎหมายกำหนดเฉพาะ"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ทำไมการเซ็นในเครื่องจึงปลอดภัยกว่า",
+              "paragraphs": [
+                "PDF-Converter7 ทำงานในหน่วยความจำ RAM ของเบราว์เซอร์เท่านั้น สัญญาและลายเซ็นจะไม่ถูกส่งขึ้นเซิร์ฟเวอร์ใดๆ"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนการเซ็น PDF บน PDF-Converter7",
+          "paragraphs": [
+            "เซ็นเอกสารจากคอมพิวเตอร์หรือมือถือได้ภายในไม่กี่วินาที:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด Sign PDF Online แล้ววางไฟล์สัญญา .pdf",
+            "ขั้นที่ 2: เลือกวาดลายเซ็น พิมพ์ตัวเขียนพร้อมวันที่ หรืออัปโหลด PNG โปร่งใส",
+            "ขั้นที่ 3: เลื่อนไปยังหน้าที่ต้องการด้วยปุ่มก่อนหน้าและถัดไป",
+            "ขั้นที่ 4: คลิกบนเส้นลายเซ็น และกดย้อนกลับได้หากวางคลาดเคลื่อน",
+            "ขั้นที่ 5: บันทึกด้วย pdf-lib และดาวน์โหลด PDF ไร้ลายน้ำ"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "เคล็ดลับและข้อผิดพลาดที่พบบ่อย",
+          "paragraphs": [
+            "กรอกวันที่และช่องติ๊กก่อนด้วย Fill PDF Forms (แนะนำเปิด Flatten) จากนั้นจึงเซ็น แล้วล็อกไฟล์ด้วย Protect PDF หรือรวมแนบด้วย Merge PDF",
+            "ภาพลายเซ็นจากกระดาษขาวมักมีกรอบสี่เหลี่ยมทึบบังเส้น แนะนำให้ใช้แผ่นวาดโปร่งใสหรือตัวสร้างลายเซ็นแบบพิมพ์ และปลดล็อกไฟล์ตนเองก่อนด้วย Unlock PDF"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "เซ็นบนหน้าจอสัมผัสมือถือได้ไหม?",
+          "answer": "ได้ แผ่นวาดรองรับ Pointer Events ใช้ได้ทั้งนิ้ว Apple Pencil และปากกาสไตลัส"
+        },
+        {
+          "question": "ลายเซ็นของฉันถูกเก็บบนเซิร์ฟเวอร์หรือไม่?",
+          "answer": "ไม่เคย ทุกขั้นตอนอยู่เฉพาะในหน่วยความจำเบราว์เซอร์ของคุณ"
+        },
+        {
+          "question": "ลายเซ็นอิเล็กทรอนิกส์ใช้ได้กับสัญญาทั่วไปไหม?",
+          "answer": "ใช้ได้ทั่วไปเมื่อทั้งสองฝ่ายยินยอม ยกเว้นเอกสารที่กฎหมายบังคับใช้ใบรับรอง PKCS#7"
+        }
+      ],
+      "conclusion": [
+        "การเซ็นในเครื่องช่วยลดกระดาษและรักษาความลับของสัญญา เปิด Sign PDF Online บน PDF-Converter7 ฟรีได้ทันที"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "vi",
+      "slug": "ky-pdf-online-mien-phi-chu-ky-dien-tu",
+      "title": "Ký PDF online: thêm chữ ký điện tử an toàn ngay trên trình duyệt",
+      "shortTitle": "Hướng dẫn ký PDF",
+      "category": "Hướng dẫn bảo mật",
+      "tags": [
+        "Ký PDF",
+        "Chữ ký điện tử",
+        "Hợp đồng",
+        "Không giấy tờ"
+      ],
+      "seoTitle": "Ký PDF online miễn phí: Chữ ký điện tử cục bộ",
+      "seoDescription": "Ký hợp đồng thuê nhà và biểu mẫu PDF online bằng cách vẽ, gõ hoặc tải lên PNG trong suốt ngay trong trình duyệt mà không gửi tệp lên máy chủ.",
+      "keywords": [
+        "ký PDF online",
+        "chữ ký điện tử PDF",
+        "ký PDF miễn phí",
+        "vẽ chữ ký trên PDF"
+      ],
+      "featuredImageAlt": "Vẽ, gõ và đặt chữ ký điện tử trực tiếp lên trang PDF",
+      "visualGuideAlt": "Giao diện Sign PDF Online với chế độ Vẽ, Gõ và Tải lên kèm lưu ý pháp lý",
+      "visualGuideCaption": "Chèn chữ ký vẽ, gõ hoặc PNG trong suốt cục bộ mà không tải hợp đồng lên mạng.",
+      "excerpt": "Không cần in ra ký tay rồi chụp méo: vẽ, gõ hoặc tải chữ ký điện tử trong suốt trực tiếp lên PDF ngay tại trình duyệt.",
+      "readTime": "4 phút",
+      "intro": [
+        "In cả hợp đồng dài chỉ để ký mực rồi chụp ảnh lại gây tốn giấy và làm mất khả năng tìm kiếm chữ.",
+        "Chữ ký điện tử trực quan chèn thẳng lên trang PDF vector gốc giúp giữ nguyên độ nét, liên kết và lề giấy."
+      ],
+      "sections": [
+        {
+          "heading": "Chữ ký điện tử trực quan và chứng thư số mã hóa",
+          "paragraphs": [
+            "Chữ ký trực quan nhúng nét vẽ, chữ thảo hoặc PNG trong suốt kèm ngày ký, phổ biến cho hợp đồng thuê, NDA theo luật ESIGN và eIDAS cơ bản.",
+            "Chứng thư PKCS#7 / X.509 do tổ chức chứng thực (CA) cấp, thường bắt buộc cho văn bản công chứng hoặc đấu thầu."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Vì sao ký cục bộ bảo mật hợp đồng",
+              "paragraphs": [
+                "PDF-Converter7 chỉ xử lý trong RAM trình duyệt nên hợp đồng và chữ ký không bao giờ lưu trên máy chủ."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Từng bước: ký PDF trên PDF-Converter7",
+          "paragraphs": [
+            "Ký nhanh trên máy tính hoặc điện thoại chỉ trong vài giây:"
+          ],
+          "bullets": [
+            "Bước 1: Mở Sign PDF Online và thả file hợp đồng .pdf.",
+            "Bước 2: Chọn Vẽ (chuột, tay, bút), Gõ (chữ thảo kèm ngày) hoặc Tải lên PNG trong suốt.",
+            "Bước 3: Chuyển tới trang cần ký bằng nút Trước và Sau.",
+            "Bước 4: Nhấp lên dòng chữ ký; bấm Hoàn tác nếu cần đặt lại.",
+            "Bước 5: Ghi bằng pdf-lib và tải PDF sạch không đóng dấu."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Quy trình hữu ích và lỗi thường gặp",
+          "paragraphs": [
+            "Hãy điền biểu mẫu trước bằng Fill PDF Forms (bật Flatten) rồi mới ký. Sau đó khóa file với Protect PDF hoặc nối phụ lục nhờ Merge PDF.",
+            "Ảnh chữ ký chụp trên giấy trắng dễ che dòng kẻ bằng ô trắng đục; hãy dùng khung vẽ trong suốt hoặc chữ ký gõ. Mở khóa file của bạn trước bằng Unlock PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Tôi có thể ký bằng tay trên điện thoại không?",
+          "answer": "Có, khung vẽ hỗ trợ Pointer Events cho ngón tay, Apple Pencil và bút cảm ứng."
+        },
+        {
+          "question": "Chữ ký có bị lưu lại trên máy chủ không?",
+          "answer": "Không bao giờ. Mọi thao tác đều ở trong bộ nhớ phiên trình duyệt."
+        },
+        {
+          "question": "Chữ ký điện tử có hợp lệ cho hợp đồng thường ngày không?",
+          "answer": "Thường được chấp nhận khi hai bên đồng thuận, trừ giao dịch bắt buộc chứng thư PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Ký cục bộ giúp bỏ in ấn rườm rà và giữ kín thỏa thuận. Mở Sign PDF Online trên PDF-Converter7 miễn phí ngay hôm nay."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "sv",
+      "slug": "signera-pdf-online-gratis-elektronisk-underskrift",
+      "title": "Signera PDF online: lägg till elektronisk underskrift säkert",
+      "shortTitle": "Guide Signera PDF",
+      "category": "Säkerhetsguider",
+      "tags": [
+        "Signera PDF",
+        "E-signatur",
+        "Avtal",
+        "Papperslöst"
+      ],
+      "seoTitle": "Signera PDF online gratis: Lokal e-underskrift",
+      "seoDescription": "Signera hyresavtal, kontrakt och blanketter online genom att rita, skriva eller ladda upp en transparent elektronisk underskrift lokalt i webbläsaren.",
+      "keywords": [
+        "signera PDF online",
+        "elektronisk underskrift PDF",
+        "signera PDF gratis",
+        "rita signatur PDF"
+      ],
+      "featuredImageAlt": "Rita, skriva och placera elektroniska underskrifter på en PDF-sida",
+      "visualGuideAlt": "Sign PDF Online gränssnitt med lägena Rita, Skriv och Ladda upp samt juridisk notis",
+      "visualGuideCaption": "Bädda in ritade, skrivna eller transparenta PNG-underskrifter lokalt utan att ladda upp avtal.",
+      "excerpt": "Slipp skriva ut och skanna snett: rita, skriv eller ladda upp en transparent e-underskrift direkt på PDF-filen i webbläsaren.",
+      "readTime": "4 min",
+      "intro": [
+        "Att skriva ut ett långt kontrakt bara för att sätta en bläcksignatur på sista sidan och fotografera om allt slösar papper och förstör skärpan i texten.",
+        "En visuell elektronisk underskrift placeras direkt på den ursprungliga vektorsidan i PDF-filen så att både länkar och tydlig text bevaras."
+      ],
+      "sections": [
+        {
+          "heading": "Visuell e-signatur jämfört med kryptografiskt certifikat",
+          "paragraphs": [
+            "En visuell e-signatur infogar en ritad, skriven eller transparent PNG-bild med valfritt datum och godtas ofta för hyresavtal, NDA och vardagsavtal under ESIGN och grundläggande eIDAS.",
+            "Ett kryptografiskt PKCS#7 / X.509-certifikat utfärdas däremot av en certifikatutfärdare (CA) och krävs ibland för lagfarter eller offentliga upphandlingar."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Varför lokal signering skyddar känsliga avtal",
+              "paragraphs": [
+                "PDF-Converter7 hanterar avtal och underskrift enbart i webbläsarens RAM-minne — inga kontrakt eller signaturfiler lämnar någonsin din enhet."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: signera en PDF på PDF-Converter7",
+          "paragraphs": [
+            "Skriv under dokument från dator, surfplatta eller mobil på sekunder:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna Sign PDF Online och släpp ditt .pdf-avtal.",
+            "Steg 2: Välj Rita (mus, finger eller penna), Skriv (skrivstil med datum) eller Ladda upp transparent PNG.",
+            "Steg 3: Bläddra till signatursidan med Föregående och Nästa.",
+            "Steg 4: Klicka över signaturlinjen och använd Ångra om du vill flytta den.",
+            "Steg 5: Bädda in med pdf-lib och ladda ner din vattenstämpelfria PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Smarta arbetsflöden och vanliga misstag",
+          "paragraphs": [
+            "Fyll först i datum och kryssrutor med Fill PDF Forms (aktivera Flatten) innan du signerar. Efteråt kan du skydda filen i Protect PDF eller foga bilagor via Merge PDF.",
+            "En skannad namnteckning på vitt papper skapar ofta en vit ruta som döljer linjen: använd vår transparenta rityta eller textgenerator. Egna låsta filer låser du upp först med Unlock PDF.",
+            "Öppna alltid den signerade PDF-filen i din läsare innan du skickar den vidare. Kontrollera att namnteckningen sitter rakt över linjen, att datumet går lätt att läsa och att ingen viktig avtalstext har täckts över. Spara en oförändrad säkerhetskopia på din enhet och lägg vid behov till ett starkt lösenord via Protect PDF innan du mejlar känsliga kontrakt.",
+            "Zooma in i den sparade filen efter signeringen för att kontrollera linjeskärpa, datum och placering, och kom ihåg att vissa avtal kräver kvalificerad digital certifiering."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan jag signera med fingret på mobilskärmen?",
+          "answer": "Ja, ritplattan stöder Pointer Events för finger, Apple Pencil och stylus."
+        },
+        {
+          "question": "Sparar PDF-Converter7 min signatur på någon server?",
+          "answer": "Aldrig. Skapande och inbäddning stannar helt i din webbläsares minne."
+        },
+        {
+          "question": "Gäller elektroniska underskrifter för vardagliga avtal?",
+          "answer": "Vanligtvis ja när båda parter samtycker, förutom handlingar som kräver PKCS#7-certifikat."
+        }
+      ],
+      "conclusion": [
+        "Lokal signering sparar papper och håller dina överenskommelser privata. Öppna Sign PDF Online på PDF-Converter7 gratis nu."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "ca",
+      "slug": "signar-pdf-en-linia-gratis-signatura-electronica",
+      "title": "Signar PDF en línia: afegeix una signatura electrònica segura",
+      "shortTitle": "Guia Signar PDF",
+      "category": "Guies de seguretat",
+      "tags": [
+        "Signar PDF",
+        "Signatura electrònica",
+        "Contractes",
+        "Sense paper"
+      ],
+      "seoTitle": "Signar PDF en línia gratis: Signatura local",
+      "seoDescription": "Signa contractes, lloguers i formularis PDF dibuixant, escrivint o pujant una signatura electrònica transparent localment al navegador sense servidors.",
+      "keywords": [
+        "signar PDF en línia",
+        "signatura electrònica PDF",
+        "signar PDF gratis",
+        "dibuixar signatura PDF"
+      ],
+      "featuredImageAlt": "Dibuix, escriptura i col·locació de signatures electròniques en un PDF",
+      "visualGuideAlt": "Interfície Sign PDF Online amb modes Dibuixar, Escriure i Pujar i avís legal",
+      "visualGuideCaption": "Insereix signatures dibuixades, escrites o PNG transparents localment sense pujar contractes.",
+      "excerpt": "Oblida imprimir i escanejar tort: dibuixa, escriu o puja una signatura electrònica transparent directament sobre qualsevol PDF.",
+      "readTime": "4 min",
+      "intro": [
+        "Imprimir un contracte llarg només per signar amb bolígraf i tornar a fotografiar-lo malgasta paper i espatlla la nitidesa del text.",
+        "La signatura electrònica visual s'insereix directament a la pàgina vectorial original conservant enllaços, marges i claredat."
+      ],
+      "sections": [
+        {
+          "heading": "Signatura electrònica visual davant certificat criptogràfic",
+          "paragraphs": [
+            "La signatura visual afegeix el traç, text cursiva o PNG transparent amb data opcional i s'accepta sovint en lloguers, NDA i acords quotidians sota ESIGN o eIDAS bàsic.",
+            "Un certificat PKCS#7 / X.509 prové d'una Autoritat de Certificació (CA) i és necessari en escriptures notarials o licitacions regulades."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Per què signar en local protegeix la privadesa",
+              "paragraphs": [
+                "PDF-Converter7 processa el contracte i la signatura només dins la memòria RAM del navegador: cap fitxer no arriba a servidors externs."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: signar un PDF a PDF-Converter7",
+          "paragraphs": [
+            "Signa documents des d'ordinador o mòbil en pocs segons:"
+          ],
+          "bullets": [
+            "Pas 1: Obre Sign PDF Online i arrossega el contracte .pdf.",
+            "Pas 2: Tria Dibuixar (ratolí, dit o llapis), Escriure (cursiva amb data) o Pujar PNG transparent.",
+            "Pas 3: Ves a la pàgina correcta amb Anterior i Següent.",
+            "Pas 4: Fes clic sobre la línia de signatura i usa Desfer si cal ajustar.",
+            "Pas 5: Incorpora-la amb pdf-lib i descarrega el PDF net sense marques d'aigua."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Fluxos útils i errors habituals",
+          "paragraphs": [
+            "Omple primer dates i caselles amb Fill PDF Forms (activant aplanar) abans de signar. Després pots xifrar el fitxer a Protect PDF o annexar documents amb Merge PDF.",
+            "Una signatura escanejada sobre paper blanc deixa un rectangle opac que tapa la línia: fes servir el llenç transparent o el generador de text. Desbloqueja primer els teus fitxers restringits amb Unlock PDF.",
+            "Abans d'enviar el contracte signat, obre el fitxer descarregat al lector per comprovar que la signatura queda ben centrada sobre la línia, la data és llegible i cap clàusula ha quedat tapada. Desa sempre una còpia al teu dispositiu i protegeix els acords confidencials amb Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puc signar a la pantalla tàctil del mòbil?",
+          "answer": "Sí, el llenç fa servir Pointer Events per signar amb dit, Apple Pencil o llapis tàctil."
+        },
+        {
+          "question": "Es desa alguna còpia de la signatura en un servidor?",
+          "answer": "Mai. Tot resta estrictament a la memòria de la sessió del navegador."
+        },
+        {
+          "question": "Tenen validesa legal les signatures electròniques quotidianes?",
+          "answer": "Sovint són vàlides amb consentiment mutu en acords habituals, tret de tràmits que demanin certificat PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Signar localment estalvia paper i manté confidencials els teus acords. Obre Sign PDF Online a PDF-Converter7 gratis ara."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "bg",
+      "slug": "podpisvane-na-pdf-online-elektronen-podpis",
+      "title": "Подписване на PDF онлайн: електронен подпис без качване",
+      "shortTitle": "Ръководство за подпис в PDF",
+      "category": "Ръководства за сигурност",
+      "tags": [
+        "Подписване PDF",
+        "Е-подпис",
+        "Договори",
+        "Без хартия"
+      ],
+      "seoTitle": "Подпиши PDF онлайн безплатно: Локален е-подпис",
+      "seoDescription": "Подписвайте договори, наеми и декларации онлайн чрез рисуване, изписване или прозрачен PNG подпис локално в браузъра без качване на сървър.",
+      "keywords": [
+        "подписване на PDF онлайн",
+        "електронен подпис PDF",
+        "безплатен подпис PDF",
+        "рисуване на подпис PDF"
+      ],
+      "featuredImageAlt": "Рисуване, изписване и поставяне на електронен подпис върху страница на PDF",
+      "visualGuideAlt": "Интерфейс Sign PDF Online с режими Рисуване, Въвеждане и Качване плюс правно пояснение",
+      "visualGuideCaption": "Вграждайте нарисуван, изписан или прозрачен PNG подпис локално без изпращане на договори.",
+      "excerpt": "Спрете да печатате и сканирате криво: добавете прозрачен електронен подпис директно върху PDF в паметта на браузъра.",
+      "readTime": "4 мин",
+      "intro": [
+        "Разпечатването на цял договор само за подпис с химикалка и повторното снимане хаби хартия и прави текста тежък и неясен.",
+        "Визуалният електронен подпис се добавя директно върху оригиналната векторна PDF страница, като запазва линковете, шрифта и полетата."
+      ],
+      "sections": [
+        {
+          "heading": "Визуален е-подпис срещу криптографски сертификат",
+          "paragraphs": [
+            "Визуалният подпис вгражда нарисувано, изписано или прозрачно PNG изображение с дата и се използва широко за наеми, NDA и ежедневни договори по рамки като ESIGN и базовия eIDAS.",
+            "Криптографският PKCS#7 / X.509 сертификат се издава от удостоверяващ орган (CA) и се изисква при нотариални сделки или обществени поръчки."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Защо локалното подписване пази поверителността",
+              "paragraphs": [
+                "PDF-Converter7 обработва договора и подписа единствено в RAM паметта на браузъра — нито файлът, нито подписът напускат устройството ви."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: подписване на PDF в PDF-Converter7",
+          "paragraphs": [
+            "Подпишете документи на компютър или телефон за секунди:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете Sign PDF Online и добавете вашия договор .pdf.",
+            "Стъпка 2: Изберете Рисуване (мишка, пръст, стилус), Въвеждане (ръкописно с дата) или Качване на прозрачен PNG.",
+            "Стъпка 3: Преминете на точната страница с Назад и Напред.",
+            "Стъпка 4: Щракнете над линията за подпис и използвайте Отмяна при нужда.",
+            "Стъпка 5: Вградете чрез pdf-lib и изтеглете чист PDF без воден знак."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Полезни процеси и чести грешки",
+          "paragraphs": [
+            "Попълнете първо датите и отметките в Fill PDF Forms (включете Flatten), след което подпишете. После защитете с Protect PDF или съберете приложения с Merge PDF.",
+            "Сканиран подпис на бял лист оставя непрозрачно правоъгълниче върху линията — ползвайте прозрачния ни панел или текстовия генератор. Собствени защитени файлове отключете първо с Unlock PDF.",
+            "Преди да изпратите подписания договор, задължително отворете готовия PDF файл в четец, за да се уверите, че подписът стои точно върху линията, датата е ясна и няма скрит текст. Съхранявайте непроменено копие на устройството си и при нужда заключете поверителните споразумения с парола в Protect PDF преди изпращане по имейл.",
+            "След като поставите подписа, увеличете запазения файл и проверете яснотата на линиите, датата и точното разположение, без да закрива текст. Не забравяйте, че за нотариални или официални договори може да е нужен квалифициран електронен подпис."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Мога ли да се подпиша с пръст на телефон?",
+          "answer": "Да, платното използва Pointer Events за удобно подписване с пръст, Apple Pencil или стилус."
+        },
+        {
+          "question": "Пази ли се копие на подписа ми на сървър?",
+          "answer": "Никога. Създаването и вграждането остават напълно в паметта на браузъра."
+        },
+        {
+          "question": "Валидни ли са електронните подписи за обичайни договори?",
+          "answer": "При взаимно съгласие обикновено да, освен за актове, изискващи изричен сертификат PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Локалното подписване спестява печат и пази договорите ви поверителни. Отворете Sign PDF Online в PDF-Converter7 безплатно сега."
+      ]
+    },
+    "el": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "el",
+      "slug": "ypografi-pdf-online-dorean-ilektroniki-ypografi",
+      "title": "Υπογραφή PDF online: βάλτε ηλεκτρονική υπογραφή με ασφάλεια",
+      "shortTitle": "Οδηγός υπογραφής PDF",
+      "category": "Οδηγοί ασφάλειας",
+      "tags": [
+        "Υπογραφή PDF",
+        "Ηλεκτρονική υπογραφή",
+        "Συμβόλαια",
+        "Χωρίς χαρτί"
+      ],
+      "seoTitle": "Υπογραφή PDF online δωρεάν: Τοπική ε-υπογραφή",
+      "seoDescription": "Υπογράψτε μισθωτήρια, συμβάσεις και έντυπα PDF online σχεδιάζοντας, πληκτρολογώντας ή ανεβάζοντας διαφανή εικόνα PNG τοπικά στον browser χωρίς διακομιστή.",
+      "keywords": [
+        "υπογραφή PDF online",
+        "ηλεκτρονική υπογραφή PDF",
+        "δωρεάν υπογραφή PDF",
+        "σχεδίαση υπογραφής PDF"
+      ],
+      "featuredImageAlt": "Σχεδίαση, πληκτρολόγηση και τοποθέτηση ηλεκτρονικής υπογραφής σε PDF",
+      "visualGuideAlt": "Διεπαφή Sign PDF Online με λειτουργίες Σχεδίαση, Πληκτρολόγηση και Μεταφόρτωση",
+      "visualGuideCaption": "Ενσωματώστε σχεδιασμένη, γραμμένη ή διαφανή PNG υπογραφή τοπικά χωρίς αποστολή συμβάσεων.",
+      "excerpt": "Σταματήστε να τυπώνετε και να σκανάρετε στραβά: τοποθετήστε διαφανή ηλεκτρονική υπογραφή απευθείας στο PDF μέσα στον περιηγητή.",
+      "readTime": "4 λεπτά",
+      "intro": [
+        "Η εκτύπωση ενός μακροσκελούς συμβολαίου μόνο για μια υπογραφή με στυλό σπαταλά χαρτί και αλλοιώνει την ευκρίνεια του ψηφιακού κειμένου.",
+        "Η οπτική ηλεκτρονική υπογραφή προστίθεται απευθείας στην αρχική διανυσματική σελίδα PDF κρατώντας συνδέσμους, περιθώρια και γράμματα καθαρά."
+      ],
+      "sections": [
+        {
+          "heading": "Οπτική ε-υπογραφή έναντι κρυπτογραφικού πιστοποιητικού",
+          "paragraphs": [
+            "Η οπτική υπογραφή ενσωματώνει σχέδιο, γραμμή κειμένου ή διαφανές PNG με προαιρετική ημερομηνία και γίνεται ευρέως δεκτή σε μισθωτήρια, NDA και καθημερινές συμφωνίες βάσει ESIGN και βασικού eIDAS.",
+            "Ένα κρυπτογραφικό πιστοποιητικό PKCS#7 / X.509 εκδίδεται από αρχή πιστοποίησης (CA) και ζητείται σε συμβολαιογραφικές πράξεις ή δημόσιους διαγωνισμούς."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Γιατί η τοπική υπογραφή προστατεύει τα συμβόλαια",
+              "paragraphs": [
+                "Το PDF-Converter7 εκτελεί τα πάντα στη μνήμη RAM του περιηγητή σας: κανένα συμβόλαιο ή αρχείο υπογραφής δεν ανεβαίνει σε εξωτερικούς διακομιστές."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: υπογραφή PDF στο PDF-Converter7",
+          "paragraphs": [
+            "Υπογράψτε από υπολογιστή ή κινητό μέσα σε λίγα δευτερόλεπτα:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το Sign PDF Online και σύρετε το συμβόλαιο .pdf.",
+            "Βήμα 2: Επιλέξτε Σχεδίαση (ποντίκι, δάχτυλο ή γραφίδα), Πληκτρολόγηση με ημερομηνία ή ανέβασμα διαφανούς PNG.",
+            "Βήμα 3: Μεταβείτε στη σελίδα υπογραφής με Προηγούμενη και Επόμενη.",
+            "Βήμα 4: Πατήστε πάνω στη γραμμή υπογραφής και χρησιμοποιήστε Αναίρεση αν χρειαστεί.",
+            "Βήμα 5: Ενσωματώστε με pdf-lib και κατεβάστε καθαρό PDF χωρίς υδατογράφημα."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Χρήσιμες ροές και συχνά λάθη",
+          "paragraphs": [
+            "Συμπληρώστε πρώτα ημερομηνίες και πεδία με το Fill PDF Forms (με επιλογή Flatten) προτού υπογράψετε. Έπειτα ασφαλίστε με Protect PDF ή ενώστε συνημμένα στο Merge PDF.",
+            "Μια σκαναρισμένη υπογραφή σε λευκό χαρτί αφήνει λευκό κουτί πάνω στη γραμμή: χρησιμοποιήστε το διαφανές πλαίσιο ή τη γεννήτρια κειμένου. Ξεκλειδώστε πρώτα δικά σας αρχεία με το Unlock PDF.",
+            "Πριν στείλετε το υπογεγραμμένο συμβόλαιο, ανοίξτε το ληφθέν PDF στον αναγνώστη για να επιβεβαιώσετε ότι η υπογραφή κάθεται σωστά πάνω στη γραμμή, η ημερομηνία διαβάζεται καθαρά και καμία φράση δεν καλύφθηκε. Κρατήστε πάντα ένα αντίγραφο στο αρχείο σας και προστατεύστε ευαίσθητες συμβάσεις με κωδικό στο Protect PDF.",
+            "Αφού τοποθετήσετε την υπογραφή, μεγεθύνετε το αποθηκευμένο αρχείο για να ελέγξετε την καθαρότητα, την ημερομηνία και τη θέση ώστε να μην καλύπτει κείμενο πριν από την αποστολή."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Μπορώ να υπογράψω με το δάχτυλο σε κινητό τηλέφωνο;",
+          "answer": "Ναι, το πλαίσιο χρησιμοποιεί Pointer Events για ομαλή υπογραφή με δάχτυλο, Apple Pencil ή γραφίδα."
+        },
+        {
+          "question": "Αποθηκεύεται αντίγραφο της υπογραφής σε διακομιστή;",
+          "answer": "Ποτέ. Όλη η διαδικασία παραμένει 100% στη μνήμη της συνεδρίας του περιηγητή."
+        },
+        {
+          "question": "Ισχύουν οι ηλεκτρονικές υπογραφές για καθημερινές συμβάσεις;",
+          "answer": "Συνήθως ναι με αμοιβαία συναίνεση, εκτός πράξεων που απαιτούν ρητά πιστοποιητικό PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Η τοπική υπογραφή καταργεί τις περιττές εκτυπώσεις και κρατά τις συμφωνίες σας ιδιωτικές. Ανοίξτε το Sign PDF Online στο PDF-Converter7 δωρεάν τώρα."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "uk",
+      "slug": "pidpysaty-pdf-onlajn-elektronnyj-pidpys",
+      "title": "Підписати PDF онлайн: додайте електронний підпис безпечно",
+      "shortTitle": "Як підписати PDF",
+      "category": "Посібники з безпеки",
+      "tags": [
+        "Підписати PDF",
+        "Електронний підпис",
+        "Договори",
+        "Без паперу"
+      ],
+      "seoTitle": "Підписати PDF онлайн безплатно: Локальний підпис",
+      "seoDescription": "Підписуйте договори, оренду та заяви онлайн: малюйте, вводьте курсивом або завантажуйте прозорий PNG-підпис локально в браузері без завантаження на сервер.",
+      "keywords": [
+        "підписати PDF онлайн",
+        "електронний підпис PDF",
+        "підпис PDF безплатно",
+        "намалювати підпис PDF"
+      ],
+      "featuredImageAlt": "Малювання, введення та розміщення електронного підпису на сторінці PDF",
+      "visualGuideAlt": "Інтерфейс Sign PDF Online з режимами Малювати, Ввести та Завантажити і правовою приміткою",
+      "visualGuideCaption": "Вбудовуйте намальовані, друковані або прозорі PNG-підписи локально без передавання договорів.",
+      "excerpt": "Годі друкувати й криво сканувати: намалюйте, введіть або завантажте прозорий електронний підпис прямо поверх PDF у браузері.",
+      "readTime": "4 хв",
+      "intro": [
+        "Друкувати довгий договір лише заради розчерку ручкою і потім знову фотографувати сторінки марнує папір та знижує чіткість цифрового тексту.",
+        "Візуальний електронний підпис лягає безпосередньо на вихідну векторну сторінку PDF, повністю зберігаючи пошук, посилання та поля."
+      ],
+      "sections": [
+        {
+          "heading": "Візуальний е-підпис проти криптографічного сертифіката",
+          "paragraphs": [
+            "Візуальний підпис додає малюнок, курсивний напис або прозорий PNG із датою і широко застосовується для оренди, NDA та побутових угод згідно з нормами на кшталт ESIGN і базового eIDAS.",
+            "Криптографічний сертифікат PKCS#7 / X.509 видає центр сертифікації (CA), і його зазвичай вимагають нотаріальні акти чи державні тендери."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Чому локальне підписання захищає документи",
+              "paragraphs": [
+                "PDF-Converter7 виконує обробку виключно в оперативній пам'яті браузера: ні договір, ні ваш підпис не залишають пристрій."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокова інструкція: підписати PDF у PDF-Converter7",
+          "paragraphs": [
+            "Підписуйте файли з ноутбука або телефона за кілька секунд:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте Sign PDF Online і перетягніть договір .pdf.",
+            "Крок 2: Оберіть Малювати (мишею, пальцем, стилусом), Ввести (курсив із датою) або Завантажити прозорий PNG.",
+            "Крок 3: Перейдіть на потрібну сторінку кнопками Назад і Далі.",
+            "Крок 4: Клацніть над лінією підпису; за потреби натисніть Скасувати.",
+            "Крок 5: Закріпіть підпис через pdf-lib і збережіть чистий PDF без водяних знаків."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практичні поради й типові помилки",
+          "paragraphs": [
+            "Спершу заповніть дати та поля у Fill PDF Forms (увімкнувши Flatten), а вже потім підписуйте. Після цього захистіть файл у Protect PDF або додайте копії в Merge PDF.",
+            "Скан підпису на білому папері утворює непрозорий квадрат поверх лінії — краще використовуйте прозоре полотно або текстовий генератор. Власні обмежені файли відкрийте спершу в Unlock PDF.",
+            "Перед надсиланням підписаного договору обов’язково відкрийте збережений файл PDF у звичайному переглядачі. Переконайтеся, що підпис рівно стоїть над лінією, дата добре читається, а жоден пункт угоди не виявився перекритим. Зберігайте незмінну копію на власному пристрої, а конфіденційні документи додатково захистіть надійним паролем у Protect PDF перед відправленням електронною поштою.",
+            "Після розміщення підпису збільште збережений PDF-файл, щоб перевірити чіткість ліній, правильність дати та відсутність перекриття важливого тексту або печаток. Пам'ятайте, що візуальний електронний підпис зручний для щоденних заяв, погоджень і внутрішніх документів, але для нотаріальних угод чи офіційної державної звітності може знадобитися кваліфікований електронний підпис із криптографічним сертифікатом."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи можна розписатися пальцем на сенсорному екрані?",
+          "answer": "Так, панель працює на базі Pointer Events для пальця, Apple Pencil або стилуса."
+        },
+        {
+          "question": "Чи зберігається копія підпису на сервері?",
+          "answer": "Ніколи. Створення і вбудовування лишаються на 100% у пам'яті сесії браузера."
+        },
+        {
+          "question": "Чи дійсні електронні підписи для щоденних угод?",
+          "answer": "За взаємною згодою сторін зазвичай так, окрім документів, що вимагають сертифікат PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Локальне підписання економить папір і береже таємницю договорів. Відкрийте Sign PDF Online на PDF-Converter7 безплатно просто зараз."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "ms",
+      "slug": "tandatangan-pdf-dalam-talian-percuma-elektronik",
+      "title": "Tandatangan PDF Dalam Talian: E-Tandatangan Selamat di Pelayar",
+      "shortTitle": "Panduan Tandatangan PDF",
+      "category": "Panduan Keselamatan",
+      "tags": [
+        "Tandatangan PDF",
+        "E-Tandatangan",
+        "Kontrak",
+        "Tanpa Kertas"
+      ],
+      "seoTitle": "Tandatangan PDF Percuma: E-Tandatangan Setempat",
+      "seoDescription": "Tandatangani kontrak sewa dan borang PDF dalam talian dengan melukis, menaip atau memuat naik PNG lut sinar terus di dalam pelayar tanpa pelayan.",
+      "keywords": [
+        "tandatangan PDF dalam talian",
+        "e-tandatangan PDF",
+        "tandatangan PDF percuma",
+        "lukis tandatangan PDF"
+      ],
+      "featuredImageAlt": "Melukis, menaip dan meletakkan tandatangan elektronik pada halaman PDF",
+      "visualGuideAlt": "Antara muka Sign PDF Online dengan mod Lukis, Taip dan Muat Naik beserta notis undang-undang",
+      "visualGuideCaption": "Benamkan tandatangan lukisan, taipan atau PNG lut sinar secara setempat tanpa memuat naik kontrak.",
+      "excerpt": "Tidak perlu cetak dan imbas senget lagi: lukis, taip atau muat naik tandatangan elektronik lut sinar terus pada PDF anda.",
+      "readTime": "4 min",
+      "intro": [
+        "Mencetak kontrak panjang semata-mata untuk menurunkan tandatangan pena kemudian mengambil gambar semula membazirkan kertas dan mengaburkan teks.",
+        "Tandatangan elektronik visual meletakkan coretan terus di atas halaman vektor PDF asal supaya pautan dan tulisan kekal tajam."
+      ],
+      "sections": [
+        {
+          "heading": "E-Tandatangan Visual vs Sijil Digital Kriptografi",
+          "paragraphs": [
+            "Tandatangan visual menambah lukisan, gaya tulisan atau PNG lut sinar berserta tarikh dan diterima meluas untuk sewaan, NDA serta persetujuan harian di bawah rangka kerja seperti ESIGN dan eIDAS asas.",
+            "Sebaliknya, sijil kriptografi PKCS#7 / X.509 dikeluarkan pihak berkuasa sijil (CA) untuk urusan notari atau tender rasmi."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Mengapa Tandatangan Setempat Melindungi Kontrak",
+              "paragraphs": [
+                "PDF-Converter7 memproses dokumen dan tandatangan hanya di dalam RAM pelayar sehingga tiada kontrak atau imej tandatangan dihantar ke pelayan luar."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Tandatangan PDF di PDF-Converter7",
+          "paragraphs": [
+            "Lengkapkan tandatangan dari komputer atau telefon dalam beberapa saat:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka Sign PDF Online dan jatuhkan kontrak .pdf anda.",
+            "Langkah 2: Pilih Lukis (tetikus, jari, stilus), Taip (bertarikh) atau Muat Naik PNG lut sinar.",
+            "Langkah 3: Pergi ke halaman tandatangan menggunakan butang Sebelumnya dan Seterusnya.",
+            "Langkah 4: Klik tepat pada garis tandatangan; guna Buat Asal jika mahu ubah posisi.",
+            "Langkah 5: Benamkan dengan pdf-lib dan muat turun PDF bersih tanpa tera air."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Aliran Kerja Berguna dan Kesilapan Biasa",
+          "paragraphs": [
+            "Isi tarikh dan kotak semak terlebih dahulu di Fill PDF Forms (aktifkan rata/Flatten) sebelum menandatangani. Selepas itu kunci fail dengan Protect PDF atau cantum lampiran dalam Merge PDF.",
+            "Imbasan tandatangan di atas kertas putih meninggalkan petak putih legap yang menutup garisan: gunakan pad lut sinar atau penjana teks kami. Nyahkunci fail milik anda dahulu dengan Unlock PDF.",
+            "Sebelum menghantar kontrak yang telah ditandatangani, buka semula fail PDF yang dimuat turun di dalam pembaca PDF anda. Pastikan tandatangan terletak tepat pada garisan, tarikh jelas dibaca dan tiada sebarang teks penting tertutup. Simpan satu salinan arkib di peranti peribadi dan kunci dokumen sulit dengan kata laluan melalui Protect PDF jika diperlukan.",
+            "Selepas meletakkan tandatangan, zum masuk fail yang disimpan untuk menyemak kejelasan garisan, tarikh dan kedudukan nama supaya tidak menutup teks penting sebelum menghantar dokumen kepada penerima."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bolehkah saya menandatangani pada skrin sentuh telefon?",
+          "answer": "Ya, pad lukisan menyokong Pointer Events untuk jari, Apple Pencil atau stilus."
+        },
+        {
+          "question": "Adakah salinan tandatangan saya disimpan di pelayan?",
+          "answer": "Tidak sesekali. Semuanya kekal 100% di dalam memori sesi pelayar anda."
+        },
+        {
+          "question": "Adakah e-tandatangan sah untuk kontrak harian?",
+          "answer": "Lazimnya sah jika kedua-dua pihak bersetuju, kecuali urusan rasmi yang mewajibkan sijil PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Tandatangan setempat menjimatkan kertas dan menjaga kerahsiaan kontrak anda. Buka Sign PDF Online di PDF-Converter7 secara percuma sekarang."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "cs",
+      "slug": "podepsat-pdf-online-zdarma-elektronicky-podpis",
+      "title": "Podepsat PDF online: vložte elektronický podpis bezpečně",
+      "shortTitle": "Jak podepsat PDF",
+      "category": "Bezpečnostní průvodce",
+      "tags": [
+        "Podepsat PDF",
+        "E-podpis",
+        "Smlouvy",
+        "Bez papíru"
+      ],
+      "seoTitle": "Podepsat PDF online zdarma: Lokální e-podpis",
+      "seoDescription": "Podepisujte smlouvy, nájmy a formuláře PDF online kreslením, psaním nebo nahráním průhledného PNG podpisu lokálně v prohlížeči bez odesílání na server.",
+      "keywords": [
+        "podepsat PDF online",
+        "elektronický podpis PDF",
+        "podpis PDF zdarma",
+        "nakreslit podpis PDF"
+      ],
+      "featuredImageAlt": "Kreslení, psaní a umístění elektronického podpisu na stránku PDF",
+      "visualGuideAlt": "Rozhraní Sign PDF Online s režimy Nakreslit, Napsat a Nahrát včetně právní poznámky",
+      "visualGuideCaption": "Vkládejte nakreslené, psané nebo průhledné PNG podpisy lokálně bez odesílání smluv.",
+      "excerpt": "Už žádné tisknutí a křivé skenování: nakreslete, napište nebo nahrajte průhledný elektronický podpis rovnou na PDF v prohlížeči.",
+      "readTime": "4 min",
+      "intro": [
+        "Tisknout dlouhou smlouvu jen kvůli podpisu propiskou a pak ji znovu fotit zbytečně plýtvá papírem a zhoršuje ostrost digitálního textu.",
+        "Vizuální elektronický podpis se vkládá přímo na původní vektorovou stránku PDF, takže odkazy, okraje i čitelnost zůstávají perfektní."
+      ],
+      "sections": [
+        {
+          "heading": "Vizuální e-podpis oproti kryptografickému certifikátu",
+          "paragraphs": [
+            "Vizuální podpis vloží kresbu, kurzivní text nebo průhledné PNG s volitelným datem a běžně se používá pro nájmy, NDA a soukromé smlouvy podle norem typu ESIGN a základního eIDAS.",
+            "Kryptografický certifikát PKCS#7 / X.509 vydává certifikační autorita (CA) a vyžaduje se u notářských úkonů nebo veřejných zakázek."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Proč lokální podepisování chrání smlouvy",
+              "paragraphs": [
+                "PDF-Converter7 pracuje výhradně v paměti RAM vašeho prohlížeče — žádná smlouva ani obrázek podpisu neputují na cizí server."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: podpis PDF v PDF-Converter7",
+          "paragraphs": [
+            "Podepište dokument na počítači nebo telefonu během pár sekund:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete Sign PDF Online a přetáhněte smlouvu .pdf.",
+            "Krok 2: Zvolte Nakreslit (myš, prst, stylus), Napsat (kurziva s datem) nebo Nahrát průhledný PNG.",
+            "Krok 3: Přejděte na stránku s podpisovým polem tlačítky Předchozí a Další.",
+            "Krok 4: Klikněte nad podpisovou linku; při chybě použijte Zpět.",
+            "Krok 5: Uložte přes pdf-lib a stáhněte čisté PDF bez vodoznaku."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktické postupy a časté chyby",
+          "paragraphs": [
+            "Datum a políčka vyplňte nejdřív ve Fill PDF Forms (se zapnutým sloučením Flatten) a teprve pak podepište. Poté lze soubor zamknout v Protect PDF nebo spojit přílohy v Merge PDF.",
+            "Sken podpisu na bílém papíru tvoří neprůhledný bílý obdélník přes řádek: použijte raději náš průhledný panel nebo textový generátor. Vlastní zamčené soubory nejprve odemkněte v Unlock PDF.",
+            "Před odesláním podepsané smlouvy vždy otevřete stažené PDF v běžné čtečce a pečlivě jej zkontrolujte. Ověřte, zda podpis sedí přesně nad linkou, datum zůstalo čitelné a žádné ustanovení není zakryté. Uchovávejte si neměnnou kopii na vlastním zařízení a citlivé smlouvy před odesláním e-mailem navíc zabezpečte silným heslem v Protect PDF.",
+            "Po vložení podpisu přibližte uložené PDF a ověřte ostrost tahů, správné datum i přesné umístění, aby podpis nezakrýval text smlouvy nebo formuláře. Zároveň myslete na to, že vizuální elektronický podpis je vhodný pro běžné souhlasy, nikoli jako náhrada kvalifikovaného certifikovaného podpisu vyžadovaného u úředních listin."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mohu se podepsat prstem na dotykovém telefonu?",
+          "answer": "Ano, plátno podporuje Pointer Events pro prst, Apple Pencil i stylus."
+        },
+        {
+          "question": "Ukládá se kopie mého podpisu na server?",
+          "answer": "Nikdy. Vytvoření i vložení probíhá stoprocentně v paměti prohlížeče."
+        },
+        {
+          "question": "Jsou elektronické podpisy platné pro běžné smlouvy?",
+          "answer": "Při vzájemném souhlasu obvykle ano, kromě listin vyžadujících certifikát PKCS#7."
+        }
+      ],
+      "conclusion": [
+        "Lokální podepisování šetří papír a chrání soukromí vašich dohod. Otevřete Sign PDF Online na PDF-Converter7 zdarma ještě dnes."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-18",
+      "sourceSlug": "sign-pdf-online-guide",
+      "locale": "ur",
+      "slug": "pdf-online-sign-karen-electronic-dastakhat",
+      "title": "PDF آن لائن سائن کریں: محفوظ الیکٹرانک دستخط لگانے کا طریقہ",
+      "shortTitle": "PDF سائن گائیڈ",
+      "category": "سیکیورٹی گائیڈز",
+      "tags": [
+        "PDF سائن",
+        "الیکٹرانک دستخط",
+        "معاہدے",
+        "بغیر پرنٹ"
+      ],
+      "seoTitle": "PDF آن لائن سائن: مفت لوکل الیکٹرانک دستخط",
+      "seoDescription": "اپنے معاہدے، کرایہ نامے اور فارم PDF پر براؤزر کے اندر ہی ڈرا کر کے، ٹائپ کر کے یا شفاف PNG اپلوڈ کر کے محفوظ دستخط لگائیں—بغیر کسی سرور اپلوڈ کے۔",
+      "keywords": [
+        "PDF sign kaise karen",
+        "online PDF dastakhat tarika",
+        "electronic signature Urdu",
+        "Sign PDF"
+      ],
+      "featuredImageAlt": "PDF صفحے پر الیکٹرانک دستخط بنانے، ٹائپ کرنے اور لگانے کا منظر",
+      "visualGuideAlt": "ڈرا، ٹائپ اور اپلوڈ موڈز اور قانونی وضاحت کے ساتھ Sign PDF Online انٹرفیس",
+      "visualGuideCaption": "معاہدے اپلوڈ کیے بغیر لوکل براؤزر میں ڈرا کیے گئے، ٹائپ شدہ یا شفاف PNG دستخط لگائیں۔",
+      "excerpt": "پرنٹ نکال کر قلم سے دستخط اور ٹیڑھی اسکیننگ سے نجات پائیں: براؤزر میں براہ راست PDF پر صاف الیکٹرانک دستخط لگائیں۔",
+      "readTime": "4 منٹ",
+      "intro": [
+        "صرف دستخط کرنے کے لیے پورا معاہدہ پرنٹ کرنا اور دوبارہ تصویر کھینچنا وقت اور کاغذ ضائع karta hai اور تحریر دھندلی کر دیتا ہے۔",
+        "الیکٹرانک دستخط سیدھا اصل ویکٹر PDF صفحے پر لگتا ہے جس سے لنکس، تحریر اور حاشیے بالکل محفوظ رہتے ہیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "بصری الیکٹرانک دستخط بمقابلہ ڈیجیٹل سرٹیفکیٹ",
+          "paragraphs": [
+            "بصری دستخط آپ کی ڈرائنگ، ٹائپ شدہ نام یا شفاف PNG مع تاریخ PDF mein شامل کرتا ہے اور عام معاہدوں اور کرایہ ناموں میں قبول کیا جاتا ہے۔",
+            "جبکہ PKCS#7 / X.509 ڈیجیٹل سرٹیفکیٹ سرکاری اداروں یا خاص قانونی دستاویزات میں کسی CA اتھارٹی سے درکار ہوتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "لوکل سائننگ کیوں محفوظ ہے",
+              "paragraphs": [
+                "PDF-Converter7 تمام کام آپ کے براؤزر RAM میں کرتا hai تاکہ کوئی معاہدہ یا دستخط سرور پر نہ جائے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار طریقہ: PDF پر دستخط kaise karen",
+          "paragraphs": [
+            "کمپیوٹر یا موبائل سے چند سیکنڈوں میں PDF سائن کرنے کا آسان tarika:"
+          ],
+          "bullets": [
+            "مرحلہ 1: Sign PDF Online کھولیں اور اپنی .pdf فائل منتخب کریں۔",
+            "مرحلہ 2: ڈرا (ماؤس، انگلی، قلم)، ٹائپ (تاریخ کے ساتھ) یا شفاف PNG اپلوڈ چنیں۔",
+            "مرحلہ 3: Prev / Next سے درست صفحے پر جائیں۔",
+            "مرحلہ 4: دستخط لائن پر کلک کریں اور غلطی پر Undo دبائیں۔",
+            "مرحلہ 5: pdf-lib سے محفوظ کر کے بغیر واٹر مارک PDF ڈاؤن لوڈ کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "مفید مشورے اور عام غلطیاں",
+          "paragraphs": [
+            "پہلے Fill PDF Forms میں تاریخ اور خانے پر کر ke Flatten کریں پھر دستخط کریں۔ بعد میں Protect PDF سے پاس ورڈ لگائیں یا Merge PDF سے کاغذات جوڑیں۔",
+            "سفید کاغذ سے اسکین کیے دستخط کے پیچھے سفید ڈبہ آجاتا ہے؛ اس کی جگہ شفاف پیڈ یا ٹائپ ٹول استعمال کریں۔ بند فائل کے لیے پہلے Unlock PDF چلائیں۔",
+            "دستخط شدہ معاہدہ بھیجنے سے پہلے ڈاؤن لوڈ کی گئی PDF فائل کو کھول کر ضرور چیک کریں کہ دستخط درست جگہ پر لگے ہیں اور تاریخ واضح نظر آ رہی ہے۔ اہم دستاویزات کی ایک محفوظ کاپی اپنے ڈیوائس میں رکھیں اور ضرورت پڑنے پر Protect PDF سے پاس ورڈ لگا کر ای میل کریں۔"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا موبائل کی اسکرین پر انگلی سے دستخط ہو سکتے ہیں؟",
+          "answer": "جی ہاں، Pointer Events پیڈ پر انگلی، Apple Pencil یا اسٹائلس سے آسانی سے دستخط کیے جا سکتے ہیں۔"
+        },
+        {
+          "question": "کیا میرے دستخط سرور پر محفوظ رہتے ہیں؟",
+          "answer": "ہرگز نہیں۔ تمام پروسیسنگ صرف براؤزر میموری میں رہتی ہے۔"
+        },
+        {
+          "question": "کیا عام معاہدوں میں الیکٹرانک دستخط کارآمد ہیں؟",
+          "answer": "فریقین کی رضامندی سے عام کاروباری اور نجی معاہدوں میں ہاں، البتہ سرٹیفکیٹ لازمی ہونے پر PKCS#7 چیک کریں۔"
+        }
+      ],
+      "conclusion": [
+        "لوکل سائننگ کاغذ بچاتی ہے اور آپ کی نجی معلومات کو محفوظ رکھتی ہے۔ ابھی PDF-Converter7 پر Sign PDF Online مفت کھولیں۔"
+      ]
+    }
+  }
+}

@@ -90,6 +90,8 @@ export default async function LocalizedBlogIndexPage({
     excerpt: p.excerpt,
     relatedToolSlug: p.relatedToolSlug,
     relatedToolName: p.relatedToolName,
+    featuredImage: p.featuredImage,
+    featuredImageAlt: p.featuredImageAlt,
     wordCount: countLocalizedWords(p, locale),
   }));
 
@@ -150,6 +152,7 @@ export default async function LocalizedBlogIndexPage({
         searchPlaceholder={labels.searchPlaceholder}
         readLabel={labels.readAction}
         wordsUnit=""
+        uiLabels={labels}
       />
     </div>
   );

@@ -1,0 +1,2281 @@
+{
+  "sourceId": "legacy-urdu-guide",
+  "sourceSlug": "pdf-kaise-banaye-in-urdu",
+  "translations": {
+    "es": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "es",
+      "slug": "como-crear-pdf-en-urdu-guia-movil-pc",
+      "title": "Cómo crear PDF en urdu desde móvil y PC (guía fácil)",
+      "shortTitle": "Crear PDF en urdu",
+      "category": "Guía en urdu / bilingüe",
+      "tags": [
+        "Guía urdu",
+        "PDF móvil",
+        "JPG a PDF",
+        "HEIC a PDF",
+        "Comprimir PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye en urdu — Guía móvil y PC",
+      "seoDescription": "Aprende gratis en esta guía bilingüe a crear PDFs desde fotos, HEIC de iPhone, ambas caras del CNIC en una hoja y archivos Word ajustados a 200 KB.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "crear pdf desde movil urdu",
+        "imagen a pdf guia urdu",
+        "comprimir pdf 200kb urdu"
+      ],
+      "featuredImageAlt": "Guía PDF Kaise Banaye en urdu para Android, iPhone, HEC, FPSC y trámites de oficina",
+      "visualGuideAlt": "Lista para portales en urdu: fotos de cámara, CNIC 2-up, Merge PDF y compresión a 200 KB",
+      "visualGuideCaption": "Flujo sencillo para portales HEC, FPSC, PPSC, NTS y universidades: fotos, CNIC 2-up, unión y límite de 200 KB.",
+      "excerpt": "Guía práctica para convertir fotos, CNIC, tareas o currículums Word a PDF gratis, sin marca de agua y listos para portales académicos y laborales.",
+      "readTime": "4 min",
+      "intro": [
+        "Hoy en día, universidades (como HEC, AIOU o VU) y portales de empleo (FPSC, PPSC, NTS o SPSC) exigen todos los documentos en formato PDF. Tanto si envías una tarea, un CV, ambas caras del CNIC en una página o apuntes fotografiados, puedes hacerlo gratis desde el navegador.",
+        "Muchas aplicaciones de escaneo añaden marcas de agua grandes o suben tus tarjetas de identidad a servidores remotos. PDF-Converter7 funciona localmente en la memoria de tu móvil o portátil."
+      ],
+      "sections": [
+        {
+          "heading": "1. Convertir fotos de móvil (JPG, PNG y HEIC) a PDF",
+          "paragraphs": [
+            "Si fotografiaste apuntes, boletines o formularios con el móvil, abre JPG to PDF (o HEIC to PDF para iPhone). Toma las fotos con buena luz y recorta bordes sobrantes en la galería antes de empezar.",
+            "Para colocar el anverso y reverso del CNIC en una sola hoja A4, selecciona el diseño 2-Up dentro de Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Unir CNIC y certificados en un solo PDF",
+              "paragraphs": [
+                "Cuando un portal solo admite un archivo adjunto, convierte primero tus fotos a PDF y luego únelas con CV y diplomas en Merge PDF usando las flechas para ordenarlas correctamente."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pasos rápidos para portales de 200 KB o 1 MB y archivos Word",
+          "paragraphs": [
+            "Prepara un expediente completo y ligero sin instalar aplicaciones:"
+          ],
+          "bullets": [
+            "Paso 1: Abre PDF-Converter7 en Chrome o Safari y elige JPG to PDF, HEIC to PDF o Image to PDF.",
+            "Paso 2: Sube las fotos en orden y selecciona tamaño A4 con margen pequeño.",
+            "Paso 3: Si pesa 4–12 MB, abre Compress PDF, elige Tamaño objetivo y pulsa 200 KB, 500 KB o 1 MB.",
+            "Paso 4: Convierte currículums y cartas escritas en urdu o inglés mediante Word to PDF respetando la dirección RTL.",
+            "Paso 5: Revisa cada hoja antes de enviar; usa Crop PDF para recortar sombras y Rotate PDF si alguna página quedó girada."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidad, seguridad y descargas sin marca de agua",
+          "paragraphs": [
+            "Tus títulos académicos, extractos bancarios y copias del CNIC nunca se almacenan en servidores externos porque las herramientas principales corren en la memoria local de tu navegador.",
+            "Si un PDF propio tiene contraseña y el portal lo rechaza, desbloquéalo tras confirmar autorización en Unlock PDF; para proteger un archivo antes de enviarlo, aplica cifrado AES-256 con Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Añade PDF-Converter7 alguna marca de agua?",
+          "answer": "No. Todos los PDF convertidos, unidos o comprimidos se descargan completamente limpios y sin logotipos."
+        },
+        {
+          "question": "¿Funciona en el móvil sin instalar aplicaciones?",
+          "answer": "Sí, funciona gratis en Android Chrome e iPhone Safari sin registro ni descargas adicionales."
+        },
+        {
+          "question": "¿Cómo dejo un PDF por debajo de 200 KB para portales?",
+          "answer": "Abre Compress PDF, activa Tamaño de archivo objetivo y selecciona el botón de 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Ya no necesitas tiendas ni apps de pago para crear, unir, recortar o comprimir documentos PDF para portales HEC, FPSC o universitarios. Abre PDF-Converter7 hoy mismo."
+      ]
+    },
+    "fr": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "fr",
+      "slug": "creer-pdf-guide-ourdou-mobile-pc",
+      "title": "Créer un PDF en ourdou sur mobile et PC (guide simple)",
+      "shortTitle": "Créer un PDF (guide ourdou)",
+      "category": "Guide ourdou / bilingue",
+      "tags": [
+        "Guide ourdou",
+        "PDF mobile",
+        "JPG en PDF",
+        "HEIC en PDF",
+        "Compresser PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye en ourdou — Guide mobile et PC",
+      "seoDescription": "Guide complet pour créer gratuitement des PDF à partir de photos, HEIC iPhone, CNIC recto-verso sur une page et Word compressés à 200 Ko.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "créer pdf mobile ourdou",
+        "image en pdf guide ourdou",
+        "compresser pdf 200kb"
+      ],
+      "featuredImageAlt": "Guide PDF Kaise Banaye en ourdou pour Android, iPhone, HEC, FPSC et bureau",
+      "visualGuideAlt": "Checklist portails en ourdou : photos, CNIC 2-up, Merge PDF et compression 200 Ko",
+      "visualGuideCaption": "Flux simple pour portails HEC, FPSC, PPSC, NTS et universités : photos, CNIC 2-up, fusion et limite 200 Ko.",
+      "excerpt": "Transformez gratuitement photos, CNIC, devoirs et CV Word en PDF sans filigrane prêts pour les portails universitaires et administratifs.",
+      "readTime": "4 min",
+      "intro": [
+        "Les universités (HEC, AIOU, VU) et portails d'emploi (FPSC, PPSC, NTS, SPSC) exigent presque tous des documents au format PDF. Devoirs, CV, CNIC recto-verso sur une feuille ou notes photographiées : tout se prépare gratuitement depuis votre navigateur.",
+        "De nombreuses applications ajoutent des filigranes ou envoient vos cartes d'identité sur des serveurs tiers. PDF-Converter7 traite vos fichiers localement dans la RAM du téléphone ou du PC."
+      ],
+      "sections": [
+        {
+          "heading": "1. Convertir des photos mobiles (JPG, PNG, HEIC) en PDF",
+          "paragraphs": [
+            "Pour des notes, relevés ou formulaires photographiés, ouvrez JPG to PDF (ou HEIC to PDF pour iPhone). Prenez la photo à la lumière naturelle et recadrez les bords inutiles dans la galerie.",
+            "Pour placer le recto et le verso d'un CNIC sur une seule page A4, choisissez la disposition 2-Up dans Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Fusionner CNIC et certificats en un seul PDF",
+              "paragraphs": [
+                "Lorsqu'un portail n'accepte qu'un seul fichier, convertissez vos images en PDF puis assemblez CV, diplômes et CNIC dans Merge PDF avec les flèches de tri."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes rapides pour portails 200 Ko / 1 Mo et fichiers Word",
+          "paragraphs": [
+            "Assemblez un dossier léger et conforme sans installer d'application :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez PDF-Converter7 dans Chrome ou Safari puis choisissez JPG to PDF, HEIC to PDF ou Image to PDF.",
+            "Étape 2 : Importez vos photos dans l'ordre et sélectionnez A4 avec petite marge.",
+            "Étape 3 : Si le fichier atteint 4–12 Mo, ouvrez Compress PDF, choisissez Taille cible puis 200 Ko, 500 Ko ou 1 Mo.",
+            "Étape 4 : Convertissez vos documents Word en ourdou ou anglais via Word to PDF en respectant le sens RTL.",
+            "Étape 5 : Vérifiez chaque page : rognez les ombres avec Crop PDF et redressez une vue couchée avec Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Confidentialité, sécurité et absence de filigrane",
+          "paragraphs": [
+            "Diplômes, relevés bancaires et copies de CNIC ne sont jamais stockés sur des serveurs externes puisque les outils de base tournent uniquement dans votre navigateur.",
+            "Si un de vos PDF est verrouillé, retirez le mot de passe après confirmation dans Unlock PDF ; pour sécuriser un dossier avant envoi, activez le chiffrement AES-256 via Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF-Converter7 ajoute-t-il un filigrane ou logo ?",
+          "answer": "Non. Tous les PDF convertis, fusionnés ou compressés sont totalement propres et sans filigrane."
+        },
+        {
+          "question": "Cela fonctionne-t-il sur mobile sans installer d'application ?",
+          "answer": "Oui, l'outil fonctionne gratuitement sur Android Chrome et iPhone Safari sans inscription."
+        },
+        {
+          "question": "Comment passer un PDF sous 200 Ko pour un portail ?",
+          "answer": "Ouvrez Compress PDF, activez Taille de fichier cible puis appuyez sur 200 Ko."
+        }
+      ],
+      "conclusion": [
+        "Vous n'avez plus besoin de boutique ni d'application payante pour préparer vos dossiers HEC, FPSC ou universitaires. Lancez PDF-Converter7 dès maintenant."
+      ]
+    },
+    "de": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "de",
+      "slug": "pdf-erstellen-urdu-anleitung-handy-pc",
+      "title": "PDF erstellen auf Urdu: Einfache Anleitung für Handy & PC",
+      "shortTitle": "PDF erstellen (Urdu-Guide)",
+      "category": "Urdu- / zweisprachiger Guide",
+      "tags": [
+        "Urdu-Guide",
+        "Mobiles PDF",
+        "JPG in PDF",
+        "HEIC in PDF",
+        "PDF komprimieren"
+      ],
+      "seoTitle": "PDF Kaise Banaye auf Urdu — Handy- & PC-Guide",
+      "seoDescription": "Kostenlose Urdu-Anleitung für Handy und PC: Fotos, iPhone HEIC, CNIC Vorder- & Rückseite auf einer Seite, Word in PDF und 200 KB Portal-Komprimierung.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "pdf auf handy erstellen urdu",
+        "bild in pdf urdu anleitung",
+        "pdf 200kb komprimieren"
+      ],
+      "featuredImageAlt": "PDF Kaise Banaye Urdu-Anleitung für Android, iPhone, HEC, FPSC und Bürodokumente",
+      "visualGuideAlt": "Zweisprachige Portal-Checkliste: Kamerafotos, 2-up CNIC, Merge PDF und 200 KB Zielkomprimierung",
+      "visualGuideCaption": "Einfacher Ablauf für HEC-, FPSC-, PPSC-, NTS- und Uni-Portale: Fotos, 2-up CNIC, Verbinden und 200 KB Limit.",
+      "excerpt": "Wandle Fotos, CNIC-Ausweise, Hausaufgaben oder Word-Lebensläufe gratis, ohne Wasserzeichen und sicher im Browser in PDF um.",
+      "readTime": "4 Min.",
+      "intro": [
+        "Hochschulen (HEC, AIOU, VU) und Bewerbungsportale (FPSC, PPSC, NTS, SPSC) verlangen Unterlagen fast immer im PDF-Format. Ob Hausaufgabe, Lebenslauf, beide Seiten des CNIC auf einem Blatt oder abfotografierte Notizen — all das gelingt kostenlos im Browser.",
+        "Unbekannte Scanner-Apps setzen oft große Wasserzeichen oder laden Ausweiskopien auf fremde Server. PDF-Converter7 arbeitet dagegen direkt lokal im Arbeitsspeicher deines Smartphones oder Laptops."
+      ],
+      "sections": [
+        {
+          "heading": "1. Handyfotos (JPG, PNG und iPhone HEIC) in PDF umwandeln",
+          "paragraphs": [
+            "Für abfotografierte Zettel, Zeugnisse oder Rechnungen öffnest du JPG to PDF (bzw. HEIC to PDF für iPhones). Fotografiere bei hellem Licht gerade von oben und schneide Tischränder in der Galerie weg.",
+            "Sollen Vorder- und Rückseite des CNIC auf eine einzige A4-Seite passen, wählst du in Image to PDF einfach das Layout 2-Up."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. CNIC und Zeugnisse in einer einzigen PDF-Datei verbinden",
+              "paragraphs": [
+                "Lässt ein Portal nur einen Datei-Upload zu, wandelst du zuerst die Fotos um und verbindest anschließend Lebenslauf, Zeugnisse und CNIC in Merge PDF per Pfeiltasten in richtiger Reihenfolge."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schnelle Schritte für 200 KB / 1 MB Portale und Word-Dateien",
+          "paragraphs": [
+            "Erstelle ein leichtes, vollständiges Paket ohne App-Installation:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne PDF-Converter7 in Chrome oder Safari und wähle JPG to PDF, HEIC to PDF oder Image to PDF.",
+            "Schritt 2: Wähle deine Fotos in richtiger Reihenfolge sowie A4-Format mit kleinem Rand.",
+            "Schritt 3: Ist die Datei 4–12 MB groß, öffne Compress PDF, wähle Zielgröße und tippe 200 KB, 500 KB oder 1 MB.",
+            "Schritt 4: Wandle Word-Bewerbungen auf Urdu oder Englisch via Word to PDF samt korrekter RTL-Richtung um.",
+            "Schritt 5: Prüfe jede Seite; nutze Crop PDF gegen Scanner-Schatten und Rotate PDF für gedrehte Bilder."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privatsphäre, Sicherheit und Downloads ohne Wasserzeichen",
+          "paragraphs": [
+            "Zeugnisse, Kontoauszüge und CNIC-Scans werden niemals extern gespeichert, weil die Kernwerkzeuge ausschließlich im lokalen Browser-Speicher arbeiten.",
+            "Eigene geschützte PDFs entsperrst du nach Bestätigung in Unlock PDF; vor dem Versenden schützt du vertrauliche Unterlagen mit AES-256 in Protect PDF.",
+            "Prüfe vor dem Hochladen kurz alle Seiten auf Lesbarkeit und Dateigröße."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Setzt PDF-Converter7 Wasserzeichen oder Logos auf Dateien?",
+          "answer": "Nein. Alle konvertierten, verbundenen und komprimierten PDFs bleiben komplett sauber und wasserzeichenfrei."
+        },
+        {
+          "question": "Läuft das Tool am Handy ohne App-Installation?",
+          "answer": "Ja, es funktioniert kostenlos in Android Chrome und iPhone Safari ohne Anmeldung."
+        },
+        {
+          "question": "Wie halte ich mein PDF für Portale unter 200 KB?",
+          "answer": "Öffne Compress PDF, wähle Zielgröße und tippe auf die Vorgabe 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Du brauchst weder Copyshop noch Bezahl-App für HEC-, FPSC- oder Uni-Einreichungen. Starte jetzt direkt auf PDF-Converter7."
+      ]
+    },
+    "it": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "it",
+      "slug": "come-creare-pdf-in-urdu-guida-mobile-pc",
+      "title": "Come creare PDF in urdu da telefono e PC (guida facile)",
+      "shortTitle": "Creare PDF in urdu",
+      "category": "Guida urdu / bilingue",
+      "tags": [
+        "Guida urdu",
+        "PDF mobile",
+        "JPG in PDF",
+        "HEIC in PDF",
+        "Comprimi PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye in urdu — Guida mobile e PC",
+      "seoDescription": "Guida bilingue gratuita per creare PDF da foto, HEIC iPhone, fronte-retro CNIC su una pagina e Word compressi sotto 200 KB per portali ufficiali.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "creare pdf da cellulare urdu",
+        "immagine in pdf urdu",
+        "comprimere pdf 200kb"
+      ],
+      "featuredImageAlt": "Guida PDF Kaise Banaye in urdu per Android, iPhone, HEC, FPSC e documenti d'ufficio",
+      "visualGuideAlt": "Checklist portali in urdu: foto fotocamera, CNIC 2-up, Merge PDF e compressione a 200 KB",
+      "visualGuideCaption": "Flusso pratico per portali HEC, FPSC, PPSC, NTS e università: foto, CNIC 2-up, unione e limite 200 KB.",
+      "excerpt": "Trasforma gratis foto, CNIC, compiti o CV Word in PDF privi di filigrana e pronti per i portali universitari e lavorativi.",
+      "readTime": "4 min",
+      "intro": [
+        "Oggi università (HEC, AIOU, VU) e portali di lavoro (FPSC, PPSC, NTS, SPSC) chiedono quasi tutto in PDF. Che tu debba inviare appunti, un CV, fronte e retro del CNIC su una sola pagina o foto della camera, puoi farlo gratis dal browser.",
+        "Molte app di scansione aggiungono loghi invadenti o inviano carte d'identità a server remoti. PDF-Converter7 elabora tutto localmente nella memoria del telefono o del computer."
+      ],
+      "sections": [
+        {
+          "heading": "1. Convertire foto mobile (JPG, PNG e HEIC) in PDF",
+          "paragraphs": [
+            "Per appunti, certificati o moduli fotografati apri JPG to PDF (o HEIC to PDF per iPhone). Scatta in luce naturale e ritaglia i bordi inutili dalla galleria.",
+            "Se vuoi fronte e retro del CNIC sulla stessa pagina A4, seleziona la disposizione 2-Up in Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Unire CNIC e certificati in un unico file PDF",
+              "paragraphs": [
+                "Quando un portale accetta un solo allegato, converti prima le foto e poi unisci CV, diplomi e CNIC in Merge PDF usando le frecce per l'ordine."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passaggi rapidi per portali da 200 KB / 1 MB e file Word",
+          "paragraphs": [
+            "Prepara un fascicolo completo e leggero senza installare app:"
+          ],
+          "bullets": [
+            "Passo 1: Apri PDF-Converter7 su Chrome o Safari e scegli JPG to PDF, HEIC to PDF o Image to PDF.",
+            "Passo 2: Carica le foto in ordine e scegli il formato A4 con margine piccolo.",
+            "Passo 3: Se il file pesa 4–12 MB, apri Compress PDF, scegli Dimensione target e premi 200 KB, 500 KB o 1 MB.",
+            "Passo 4: Converti CV e lettere in urdu o inglese tramite Word to PDF mantenendo direzione RTL.",
+            "Passo 5: Controlla ogni pagina; usa Crop PDF per ombre e Rotate PDF per fogli ruotati."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacy, sicurezza e download senza filigrane",
+          "paragraphs": [
+            "Diplomi, estratti conto e copie CNIC non vengono mai salvati online perché gli strumenti principali girano direttamente nella memoria locale del browser.",
+            "Se un tuo PDF è protetto, rimuovi la password confermando l'autorizzazione in Unlock PDF; per bloccare un documento usa la crittografia AES-256 di Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF-Converter7 aggiunge filigrane o loghi?",
+          "answer": "No. Tutti i file convertiti, uniti o compressi vengono scaricati puliti e senza loghi."
+        },
+        {
+          "question": "Funziona su smartphone senza installare app?",
+          "answer": "Sì, è gratuito su Android Chrome e iPhone Safari senza registrazione."
+        },
+        {
+          "question": "Come riduco un PDF sotto i 200 KB per i portali?",
+          "answer": "Apri Compress PDF, seleziona Dimensione file target e premi 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Non servono negozi né app a pagamento per preparare file HEC, FPSC o universitari. Apri PDF-Converter7 ora."
+      ]
+    },
+    "pt": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "pt",
+      "slug": "como-criar-pdf-em-urdu-guia-celular-pc",
+      "title": "Como criar PDF em urdu no celular e PC (guia fácil)",
+      "shortTitle": "Criar PDF em urdu",
+      "category": "Guia em urdu / bilíngue",
+      "tags": [
+        "Guia urdu",
+        "PDF celular",
+        "JPG para PDF",
+        "HEIC para PDF",
+        "Comprimir PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye em urdu — Guia celular e PC",
+      "seoDescription": "Guia bilíngue gratuito para criar PDFs de fotos, HEIC do iPhone, frente e verso do CNIC na mesma página e Word compactados abaixo de 200 KB.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "criar pdf pelo celular urdu",
+        "imagem para pdf guia urdu",
+        "comprimir pdf 200kb"
+      ],
+      "featuredImageAlt": "Guia PDF Kaise Banaye em urdu para Android, iPhone, HEC, FPSC e escritório",
+      "visualGuideAlt": "Checklist para portais em urdu: fotos, CNIC 2-up, Merge PDF e compressão para 200 KB",
+      "visualGuideCaption": "Fluxo simples para portais HEC, FPSC, PPSC, NTS e universidades: fotos, CNIC 2-up, fusão e limite de 200 KB.",
+      "excerpt": "Converta fotos, CNIC, trabalhos e currículos Word em PDF grátis, sem marca d'água e pronto para portais acadêmicos e de emprego.",
+      "readTime": "4 min",
+      "intro": [
+        "Universidades (HEC, AIOU, VU) e portais de emprego (FPSC, PPSC, NTS, SPSC) exigem documentos em PDF. Seja tarefa escolar, currículo, frente e verso do CNIC na mesma folha ou notas fotografadas, dá para fazer tudo grátis no navegador.",
+        "Muitos apps de scanner colocam marcas d'água enormes ou enviam documentos para servidores externos. O PDF-Converter7 opera localmente na memória do celular ou notebook."
+      ],
+      "sections": [
+        {
+          "heading": "1. Converter fotos do celular (JPG, PNG e HEIC) em PDF",
+          "paragraphs": [
+            "Para cadernos, boletins ou formulários fotografados, abra JPG to PDF (ou HEIC to PDF para iPhone). Tire fotos sob boa luz e corte bordas da mesa na galeria.",
+            "Para colocar frente e verso do CNIC em uma folha A4, escolha o layout 2-Up dentro de Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Unir CNIC e certificados em um único PDF",
+              "paragraphs": [
+                "Quando o site aceita apenas um arquivo, converta primeiro as imagens e depois junte CV, diplomas e CNIC no Merge PDF usando as setas de ordem."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos rápidos para portais de 200 KB / 1 MB e Word",
+          "paragraphs": [
+            "Monte um pacote completo e leve sem instalar aplicativos:"
+          ],
+          "bullets": [
+            "Passo 1: Abra o PDF-Converter7 no Chrome ou Safari e escolha JPG to PDF, HEIC to PDF ou Image to PDF.",
+            "Passo 2: Selecione as fotos na ordem e defina A4 com margem pequena.",
+            "Passo 3: Se ficar entre 4–12 MB, abra Compress PDF, marque Tamanho alvo e toque em 200 KB, 500 KB ou 1 MB.",
+            "Passo 4: Converta arquivos Word em urdu ou inglês via Word to PDF mantendo leitura RTL.",
+            "Passo 5: Revise as páginas; use Crop PDF contra sombras e Rotate PDF se algo ficar virado."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidade, segurança e arquivos sem marca d'água",
+          "paragraphs": [
+            "Diplomas, extratos bancários e cópias de CNIC nunca ficam em servidores externos porque as ferramentas principais rodam na memória local do navegador.",
+            "Para destravar um PDF seu com senha use Unlock PDF; para proteger antes do envio aplique AES-256 no Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "O PDF-Converter7 coloca marca d'água nos arquivos?",
+          "answer": "Não. Todos os PDFs convertidos, unidos ou comprimidos são baixados totalmente limpos."
+        },
+        {
+          "question": "Funciona no celular sem instalar aplicativo?",
+          "answer": "Sim, roda grátis no Android Chrome e iPhone Safari sem cadastro."
+        },
+        {
+          "question": "Como reduzir o PDF abaixo de 200 KB para portais?",
+          "answer": "Abra Compress PDF, escolha Tamanho de arquivo alvo e clique em 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Você não precisa de gráfica nem apps pagos para enviar arquivos ao HEC, FPSC ou faculdades. Use o PDF-Converter7 agora."
+      ]
+    },
+    "nl": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "nl",
+      "slug": "pdf-maken-urdu-gids-mobiel-en-pc",
+      "title": "PDF maken in het Urdu: makkelijke gids voor mobiel en pc",
+      "shortTitle": "PDF maken (Urdu-gids)",
+      "category": "Urdu / tweetalige gids",
+      "tags": [
+        "Urdu-gids",
+        "Mobiele PDF",
+        "JPG naar PDF",
+        "HEIC naar PDF",
+        "PDF comprimeren"
+      ],
+      "seoTitle": "PDF Kaise Banaye in het Urdu — Mobiel & PC gids",
+      "seoDescription": "Gratis tweetalige gids om PDF's te maken van foto's, iPhone HEIC, voor- en achterkant van CNIC op één vel en Word, gecomprimeerd onder 200 KB.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "pdf maken mobiel urdu",
+        "afbeelding naar pdf urdu",
+        "pdf 200kb comprimeren"
+      ],
+      "featuredImageAlt": "PDF Kaise Banaye Urdu-gids voor Android, iPhone, HEC, FPSC en kantoordocumenten",
+      "visualGuideAlt": "Tweetalige portaalchecklist: camerafoto's, 2-up CNIC, Merge PDF en 200 KB compressie",
+      "visualGuideCaption": "Handige workflow voor HEC-, FPSC-, PPSC-, NTS- en universiteitsportalen: foto's, 2-up CNIC, samenvoegen en 200 KB.",
+      "excerpt": "Zet foto's, CNIC-kaarten, opdrachten of Word-cv's gratis, zonder watermerk en veilig om naar PDF voor studie- en banenportalen.",
+      "readTime": "4 min",
+      "intro": [
+        "Tegenwoordig vragen universiteiten (zoals HEC, AIOU en VU) en sollicitatieportalen (FPSC, PPSC, NTS en SPSC) bijna elk document in PDF-formaat. Of je nu huiswerk wilt inleveren, een cv verstuurt, beide kanten van een CNIC op één pagina wilt plaatsen of foto's van aantekeningen bundelt — het kan helemaal gratis in je browser.",
+        "Veel scanner-apps uit de winkel zetten grote watermerken op je bestanden of sturen identiteitskaarten naar externe servers. PDF-Converter7 verwerkt alles lokaal in het werkgeheugen van jouw telefoon of laptop."
+      ],
+      "sections": [
+        {
+          "heading": "1. Telefoonfoto's (JPG, PNG en iPhone HEIC) omzetten naar PDF",
+          "paragraphs": [
+            "Voor foto's van schriften, formulieren of diploma's open je JPG to PDF (of HEIC to PDF voor iPhone). Fotografeer bij helder licht recht van boven en snijd overbodige tafelranden weg in je galerij.",
+            "Wil je voor- en achterkant van een CNIC op één A4-pagina hebben, kies dan de indeling 2-Up binnen Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. CNIC en certificaten samenvoegen tot één PDF",
+              "paragraphs": [
+                "Wanneer een aanmeldportaal maar één bestand toestaat, zet je eerst je foto's om naar PDF en voeg je daarna cv, diploma's en CNIC samen in Merge PDF met de pijltjes voor de juiste volgorde."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Snelle stappen voor portalen van 200 KB / 1 MB en Word",
+          "paragraphs": [
+            "Stel een licht en compleet pakket samen zonder apps te installeren:"
+          ],
+          "bullets": [
+            "Stap 1: Open PDF-Converter7 in Chrome of Safari en kies JPG to PDF, HEIC to PDF of Image to PDF.",
+            "Stap 2: Voeg de foto's op volgorde toe en stel A4-formaat in met een kleine marge.",
+            "Stap 3: Wordt de PDF 4–12 MB groot, open dan Compress PDF, kies Doelgrootte en tik op 200 KB, 500 KB of 1 MB.",
+            "Stap 4: Zet Word-bestanden in het Urdu of Engels om met Word to PDF met behoud van RTL-tekst.",
+            "Stap 5: Controleer elke pagina; gebruik Crop PDF voor schaduwen en Rotate PDF voor scheve foto's."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacy, veiligheid en volledig watermerkvrije bestanden",
+          "paragraphs": [
+            "Diploma's, bankafschriften en CNIC-kopieën worden nooit extern opgeslagen omdat de belangrijkste hulpmiddelen puur in je lokale browsergeheugen draaien.",
+            "Een eigen vergrendelde PDF open je eerst na bevestiging in Unlock PDF; voor beveiliging gebruik je AES-256-encryptie in Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Plaatst PDF-Converter7 watermerken of logo's op bestanden?",
+          "answer": "Helemaal niet. Alle geconverteerde, samengevoegde en gecomprimeerde PDF's blijven volledig schoon."
+        },
+        {
+          "question": "Werkt het op mobiel zonder app-installatie?",
+          "answer": "Ja, het draait gratis op Android Chrome en iPhone Safari zonder account."
+        },
+        {
+          "question": "Hoe breng ik een PDF onder de 200 KB voor portalen?",
+          "answer": "Open Compress PDF, schakel Doelgrootte in en kies de voorinstelling van 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Je hebt geen printshop of betaalde app meer nodig voor HEC-, FPSC- of universiteitsaanvragen. Open PDF-Converter7 vandaag nog gratis."
+      ]
+    },
+    "ru": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "ru",
+      "slug": "kak-sdelat-pdf-na-urdu-telefon-i-pk",
+      "title": "Как сделать PDF (гид на урду) с телефона и компьютера",
+      "shortTitle": "Создание PDF (гид урду)",
+      "category": "Двуязычный гид / урду",
+      "tags": [
+        "Гид урду",
+        "Мобильный PDF",
+        "JPG в PDF",
+        "HEIC в PDF",
+        "Сжатие PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye на урду — гид для телефона и ПК",
+      "seoDescription": "Бесплатное руководство по созданию PDF из фото, iPhone HEIC, двух сторон CNIC на одном листе и файлов Word со сжатием под лимит 200 КБ.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "создать pdf на телефоне урду",
+        "фото в pdf гид урду",
+        "сжать pdf 200kb"
+      ],
+      "featuredImageAlt": "Руководство PDF Kaise Banaye на урду для Android, iPhone, HEC, FPSC и офиса",
+      "visualGuideAlt": "Чек-лист для порталов на урду: фото, 2-up CNIC, Merge PDF и сжатие до 200 КБ",
+      "visualGuideCaption": "Простой порядок действий для порталов HEC, FPSC, PPSC, NTS и вузов: фото, CNIC 2-up, объединение и 200 КБ.",
+      "excerpt": "Преобразуйте фотографии, CNIC, учебные задания и резюме Word в PDF бесплатно, без водяных знаков и безопасно для подачи на порталы.",
+      "readTime": "4 мин",
+      "intro": [
+        "Сегодня университеты (HEC, AIOU, VU) и порталы вакансий (FPSC, PPSC, NTS, SPSC) требуют практически все документы в формате PDF. Будь то домашнее задание, резюме, обе стороны удостоверения CNIC на одном листе или конспект с камеры — всё делается бесплатно в браузере.",
+        "Сторонние приложения-сканеры часто ставят крупные водяные знаки или загружают личные удостоверения на удалённые серверы. PDF-Converter7 обрабатывает файлы исключительно локально в памяти вашего телефона или ноутбука."
+      ],
+      "sections": [
+        {
+          "heading": "1. Перевод мобильных фото (JPG, PNG и iPhone HEIC) в PDF",
+          "paragraphs": [
+            "Если вы сняли конспекты, бланки или дипломы на камеру, откройте JPG to PDF (или HEIC to PDF для iPhone). Снимайте при хорошем освещении прямо сверху и обрежьте лишний край стола в галерее.",
+            "Чтобы разместить лицевую и оборотную стороны CNIC на одном листе A4, выберите раскладку 2-Up внутри Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Объединение CNIC и сертификатов в один PDF",
+              "paragraphs": [
+                "Когда сайт разрешает загрузить только один файл, сначала переведите снимки в PDF, а затем соберите резюме, дипломы и CNIC вместе в Merge PDF, задав порядок стрелками."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Быстрые шаги для порталов 200 КБ / 1 МБ и документов Word",
+          "paragraphs": [
+            "Подготовьте компактный и аккуратный пакет без установки программ:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте PDF-Converter7 в Chrome или Safari и выберите JPG to PDF, HEIC to PDF или Image to PDF.",
+            "Шаг 2: Добавьте фотографии по порядку и задайте лист A4 с небольшим полем.",
+            "Шаг 3: Если вес достиг 4–12 МБ, откройте Compress PDF, выберите Целевой размер и нажмите 200 КБ, 500 КБ или 1 МБ.",
+            "Шаг 4: Переводите резюме Word на урду или английском через Word to PDF с сохранением RTL.",
+            "Шаг 5: Проверьте страницы; используйте Crop PDF от теней и Rotate PDF для повёрнутых листов."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Приватность, безопасность и отсутствие водяных знаков",
+          "paragraphs": [
+            "Дипломы, банковские выписки и копии CNIC не сохраняются на чужих серверах, так как основные инструменты работают полностью в оперативной памяти браузера.",
+            "Свой запароленный PDF можно открыть в Unlock PDF после подтверждения прав, а закрыть конфиденциальный документ — шифрованием AES-256 в Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ставит ли PDF-Converter7 водяной знак или логотип?",
+          "answer": "Нет. Все преобразованные, объединённые и сжатые PDF сохраняются полностью чистыми."
+        },
+        {
+          "question": "Работает ли инструмент на телефоне без установки приложений?",
+          "answer": "Да, он бесплатно работает в Android Chrome и iPhone Safari без регистрации."
+        },
+        {
+          "question": "Как уменьшить PDF меньше 200 КБ для порталов?",
+          "answer": "Откройте Compress PDF, включите Целевой размер файла и выберите кнопку 200 КБ."
+        }
+      ],
+      "conclusion": [
+        "Вам больше не нужны копицентры и платные приложения для подачи документов в HEC, FPSC или вузы. Начните прямо сейчас на PDF-Converter7."
+      ]
+    },
+    "ar": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "ar",
+      "slug": "kayfiyat-insha-pdf-dalil-urdu-jawal-pc",
+      "title": "كيفية إنشاء PDF بالأردية من الجوال والكمبيوتر بسهولة",
+      "shortTitle": "دليل PDF بالأردية",
+      "category": "دليل أردي / ثنائي اللغة",
+      "tags": [
+        "دليل أردو",
+        "PDF الجوال",
+        "JPG إلى PDF",
+        "HEIC إلى PDF",
+        "ضغط PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye بالأردية — دليل الجوال والكمبيوتر",
+      "seoDescription": "دليل مجاني لإنشاء ملفات PDF من الصور وHEIC آيفون ووجه وظهر بطاقة CNIC في صفحة واحدة وملفات Word مع ضغطها تحت 200 كيلوبايت للبوابات.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "عمل pdf من الجوال أردو",
+        "تحويل الصور إلى pdf أردو",
+        "ضغط pdf 200kb"
+      ],
+      "featuredImageAlt": "دليل PDF Kaise Banaye بالأردية لأندرويد وآيفون وبوابات HEC وFPSC والمكاتب",
+      "visualGuideAlt": "قائمة تحقق لبوابات الأردية: صور الكاميرا وCNIC 2-up ودمج PDF وضغط 200 كيلوبايت",
+      "visualGuideCaption": "سير عمل مبسط لبوابات HEC وFPSC وPPSC وNTS والجامعات: صور وCNIC 2-up ودمج وحجم 200 كيلوبايت.",
+      "excerpt": "حوّل الصور وبطاقة CNIC والواجبات وسير Word الذاتية إلى PDF مجاناً بلا علامة مائية وجاهزاً لبوابات القبول والتوظيف.",
+      "readTime": "4 دقائق",
+      "intro": [
+        "تطلب الجامعات (مثل HEC وAIOU وVU) وبوابات التوظيف (FPSC وPPSC وNTS وSPSC) اليوم جميع المستندات بصيغة PDF. وسواء كنت تسلّم واجباً أو سيرة ذاتية أو تضيف وجه وظهر CNIC في صفحة واحدة أو تجمع صوراً للملاحظات، يمكنك فعل ذلك مجاناً عبر المتصفح.",
+        "كثيراً ما تضع تطبيقات المسح الضوئي علامات مائية مزعجة أو ترفع بطاقات الهوية إلى خوادم خارجية. أما PDF-Converter7 فيعمل محلياً بالكامل داخل ذاكرة هاتفك أو حاسوبك."
+      ],
+      "sections": [
+        {
+          "heading": "1. تحويل صور الهاتف (JPG وPNG وiPhone HEIC) إلى PDF",
+          "paragraphs": [
+            "عند تصوير دفاتر أو استمارات أو شهادات، افتح JPG to PDF (أو HEIC to PDF لآيفون). التقط الصورة في إضاءة واضحة واقطع حواف الطاولة في معرض الصور.",
+            "ولوضع وجه وظهر بطاقة CNIC في ورقة A4 واحدة اختر تخطيط 2-Up داخل أداة Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. دمج بطاقة CNIC والشهادات في ملف PDF واحد",
+              "paragraphs": [
+                "حين لا تسمح البوابة إلا برفع ملف واحد، حوّل صورك أولاً ثم اجمع السيرة الذاتية والشهادات وCNIC معاً في Merge PDF ورتّبها بالأسهم."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات سريعة لبوابات 200 كيلوبايت / 1 ميجابايت وملفات Word",
+          "paragraphs": [
+            "جهّز ملفاً متكاملاً وخفيفاً دون تثبيت أي تطبيق:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح PDF-Converter7 في Chrome أو Safari واختر JPG to PDF أو HEIC to PDF أو Image to PDF.",
+            "الخطوة 2: ارفع الصور بالترتيب وحدد مقاس A4 مع هامش صغير.",
+            "الخطوة 3: إن وصل الحجم إلى 4–12 ميجابايت افتح Compress PDF واختر الحجم المستهدف ثم 200 KB أو 500 KB أو 1 MB.",
+            "الخطوة 4: حوّل ملفات Word بالأردية أو الإنجليزية عبر Word to PDF مع الحفاظ على اتجاه RTL.",
+            "الخطوة 5: راجع الصفحات واستخدم Crop PDF لإزالة الظلال وRotate PDF لتعديل الميل."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "الخصوصية والأمان والتنزيل بدون علامات مائية",
+          "paragraphs": [
+            "لا تُحفظ شهاداتك أو كشوف حسابك أو صور CNIC على أي خادم خارجي لأن الأدوات الأساسية تعمل داخل ذاكرة متصفحك فقط.",
+            "إذا كان لديك PDF محمي بكلمة مرور تعرفها فأزله بأمان عبر Unlock PDF، ولقفل أي مستند قبل الإرسال استخدم تشفير AES-256 في Protect PDF.",
+            "راجع جميع الصفحات قبل الرفع للتأكد من الوضوح والحجم المطلوب."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يضع PDF-Converter7 علامة مائية أو شعاراً؟",
+          "answer": "لا أبداً، تُنزّل كل ملفات PDF المحوّلة والمدمجة والمضغوطة نظيفة تماماً."
+        },
+        {
+          "question": "هل يعمل على الجوال دون تنزيل تطبيقات؟",
+          "answer": "نعم، يعمل مجاناً في Android Chrome وiPhone Safari بدون تسجيل."
+        },
+        {
+          "question": "كيف أجعل حجم PDF أقل من 200 كيلوبايت للبوابات؟",
+          "answer": "افتح Compress PDF وحدد خيار الحجم المستهدف ثم اضغط زر 200 KB."
+        }
+      ],
+      "conclusion": [
+        "لم تعد بحاجة لمتاجر أو تطبيقات مدفوعة لإعداد ملفات HEC أو FPSC أو الجامعات. ابدأ الآن مجاناً على PDF-Converter7."
+      ]
+    },
+    "zh": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "zh",
+      "slug": "wuerduyu-pdf-zhizuo-zhinan-shouji-pc",
+      "title": "乌尔都语用户PDF制作指南：手机与电脑轻松完成",
+      "shortTitle": "乌尔都语PDF制作指南",
+      "category": "乌尔都语 / 双语指南",
+      "tags": [
+        "乌尔都语指南",
+        "手机PDF",
+        "JPG转PDF",
+        "HEIC转PDF",
+        "压缩PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye 乌尔都语指南 — 手机与电脑",
+      "seoDescription": "免费双语教程：教你在手机和电脑上用相机照片、iPhone HEIC、CNIC双面拼页与Word制作PDF，并压缩至200KB以下适应报名网站。",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "乌尔都语手机做PDF",
+        "图片转PDF双语",
+        "压缩PDF 200kb"
+      ],
+      "featuredImageAlt": "面向Android、iPhone、HEC、FPSC和办公文档的乌尔都语PDF制作指南",
+      "visualGuideAlt": "乌尔都语双语门户清单：拍照、CNIC双面2-up、合并PDF与200 KB压缩",
+      "visualGuideCaption": "面向HEC、FPSC、PPSC、NTS及高校报名网站的简明流程：拍照、CNIC双面、合并及200 KB压缩。",
+      "excerpt": "零水印、全免费在浏览器里将照片、CNIC证件、作业和Word简历制作成符合高校与求职门户要求的PDF。",
+      "readTime": "4 分钟",
+      "intro": [
+        "如今各类大学（HEC、AIOU、VU）和求职网站（FPSC、PPSC、NTS、SPSC）普遍要求提交PDF文件。无论是作业、简历、CNIC正反面拼一页还是笔记拍照，都能在浏览器免费完成。",
+        "不少扫描App不仅打上大水印，还会把身份证上传至远程服务器。PDF-Converter7全程只在手机或电脑本地内存运行。"
+      ],
+      "sections": [
+        {
+          "heading": "1. 把手机照片（JPG、PNG、iPhone HEIC）做成PDF",
+          "paragraphs": [
+            "拍好作业、成绩单或表格后打开JPG to PDF（iPhone选HEIC to PDF）。建议在明亮光线正对拍摄并先裁掉多余桌面边框。",
+            "若要把CNIC正反面放在同一张A4纸上，直接在Image to PDF里选择2-Up布局即可。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. 将CNIC与证书合并为一份PDF",
+              "paragraphs": [
+                "若报名网站只允许上传一个附件，请先把图片转为PDF，再打开Merge PDF把简历、学历与CNIC按顺序合并。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "200 KB / 1 MB 网站限额与Word转PDF快捷步骤",
+          "paragraphs": [
+            "无需装App也能快速准备好轻量合格的提交包："
+          ],
+          "bullets": [
+            "步骤1：在Chrome或Safari打开PDF-Converter7，按需选JPG to PDF、HEIC to PDF或Image to PDF。",
+            "步骤2：按顺序选择照片并设为A4尺寸及小页边距。",
+            "步骤3：若体积达4–12 MB，打开Compress PDF勾选目标文件大小并点击200 KB、500 KB或1 MB。",
+            "步骤4：乌尔都语或英语Word简历通过Word to PDF转换，保留正确RTL方向。",
+            "步骤5：提交前检查每一页，用Crop PDF剪掉阴影、Rotate PDF扶正页面。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "隐私安全与全程无水印下载",
+          "paragraphs": [
+            "学历证书、银行账单与CNIC照片绝不会保存在外部服务器，核心工具全部在本地浏览器内存中完成。",
+            "若自有PDF带密码可在Unlock PDF确认权限后解锁；需要加密发送时可用Protect PDF开启AES-256。"
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF-Converter7会添加水印或标志吗？",
+          "answer": "绝不会。所有转换、合并和压缩后的PDF均干净无水印。"
+        },
+        {
+          "question": "手机上不装App也能用吗？",
+          "answer": "可以，Android Chrome和iPhone Safari均免注册免费使用。"
+        },
+        {
+          "question": "怎么把报名PDF压到200 KB以下？",
+          "answer": "打开Compress PDF，开启目标文件大小并点击200 KB预设按钮。"
+        }
+      ],
+      "conclusion": [
+        "准备HEC、FPSC或大学申报材料再也不必跑打印店或买收费App。现在就打开PDF-Converter7免费操作。"
+      ]
+    },
+    "ja": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "ja",
+      "slug": "urdu-guide-pdf-sakusei-sumaho-pc",
+      "title": "ウルドゥー語対応PDF作成ガイド：スマホ・PCで簡単作成",
+      "shortTitle": "PDF作成（ウルドゥー語ガイド）",
+      "category": "ウルドゥー語／バイリンガルガイド",
+      "tags": [
+        "ウルドゥー語ガイド",
+        "スマホPDF",
+        "JPG PDF",
+        "HEIC PDF",
+        "PDF圧縮"
+      ],
+      "seoTitle": "PDF Kaise Banaye ウルドゥー語ガイド — スマホ・PC",
+      "seoDescription": "写真やiPhone HEIC、CNIC両面1ページ配置、Word文書を無料・透かしなしでPDF化し、200KB以下へ圧縮する手順を分かりやすく解説します。",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "スマホ PDF ウルドゥー",
+        "画像 PDF ガイド",
+        "PDF 200KB 圧縮"
+      ],
+      "featuredImageAlt": "Android・iPhone・HEC・FPSC・事務書類向けウルドゥー語PDF作成ガイド",
+      "visualGuideAlt": "カメラ写真・CNIC 2-up・Merge PDF・200 KB圧縮を示すウルドゥー語向けチェックリスト",
+      "visualGuideCaption": "HEC・FPSC・PPSC・NTS・大学提出ポータル向けの手順：写真・CNIC 2-up・結合・200 KB圧縮。",
+      "excerpt": "写真・CNIC・課題・Word履歴書を透かしゼロで安全にPDF化し、大学や就職ポータルの規定サイズへ収める方法です。",
+      "readTime": "4分",
+      "intro": [
+        "大学（HEC・AIOU・VU）や採用ポータル（FPSC・PPSC・NTS・SPSC）ではほとんどの書類をPDFで求められます。課題や履歴書、CNIC両面1枚配置、ノートの写真化もブラウザだけで無料完結します。",
+        "怪しいスキャンアプリは透かしや身分証のクラウド送信が心配です。PDF-Converter7ならスマホやPCのローカルメモリ内で安全に処理できます。"
+      ],
+      "sections": [
+        {
+          "heading": "1. スマホ写真（JPG・PNG・iPhone HEIC）をPDFにする",
+          "paragraphs": [
+            "ノートや申請書を撮ったらJPG to PDF（iPhoneはHEIC to PDF）を開きます。明るい場所で真上から撮りギャラリーで机の縁を切り抜くと綺麗です。",
+            "CNICの裏表を1枚のA4に並べる場合はImage to PDFの2-Upレイアウトを選択してください。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. CNICと証明書を1つのPDFへ結合する",
+              "paragraphs": [
+                "提出先が1ファイル制限の場合は画像を先にPDF化し、Merge PDFで履歴書・卒業証書・CNICを矢印で並べて結合します。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "200 KB／1 MB制限への圧縮とWord変換の手順",
+          "paragraphs": [
+            "アプリ不要で軽量かつ整った提出PDFを作れます。"
+          ],
+          "bullets": [
+            "手順1：ChromeまたはSafariでPDF-Converter7を開きJPG/HEIC/Image to PDFを選択。",
+            "手順2：写真を順番どおりに選びA4サイズ・小余白を指定。",
+            "手順3：4〜12 MBある時はCompress PDFで目標サイズを選び200 KB・500 KB・1 MBを指定。",
+            "手順4：ウルドゥー語や英語のWord文書はWord to PDFでRTL方向を保ったまま変換。",
+            "手順5：最後に全ページ確認し影はCrop PDF、傾きはRotate PDFで調整。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "プライバシー保護と透かしなしのダウンロード",
+          "paragraphs": [
+            "学位記・銀行明細・CNICは外部サーバーへ一切保存されません。主要ツールはブラウザのメモリ内だけで動作します。",
+            "自分のロックPDFはUnlock PDFで権利確認後に解除でき、送信前の保護にはProtect PDFのAES-256暗号化が使えます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "透かしやロゴは入りませんか？",
+          "answer": "一切入りません。変換・結合・圧縮したPDFはすべて綺麗なまま保存されます。"
+        },
+        {
+          "question": "アプリを入れずスマホだけで使えますか？",
+          "answer": "はい。Android Chrome・iPhone Safariとも登録不要・無料で動きます。"
+        },
+        {
+          "question": "提出用に200 KB以下にするには？",
+          "answer": "Compress PDFで目標ファイルサイズを開き200 KBボタンを押してください。"
+        }
+      ],
+      "conclusion": [
+        "HECやFPSC、大学提出用のPDF準備に印刷ショップや有料アプリは不要です。今すぐPDF-Converter7を無料で試してください。"
+      ]
+    },
+    "ko": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "ko",
+      "slug": "urdueo-pdf-mandeulgi-mobail-pc-gaideu",
+      "title": "우르두어 사용자용 PDF 만들기 가이드 (모바일·PC)",
+      "shortTitle": "PDF 만들기(우르두 가이드)",
+      "category": "우르두어 / 이중언어 가이드",
+      "tags": [
+        "우르두어 가이드",
+        "모바일 PDF",
+        "JPG PDF",
+        "HEIC PDF",
+        "PDF 압축"
+      ],
+      "seoTitle": "PDF Kaise Banaye 우르두어 가이드 — 모바일 & PC",
+      "seoDescription": "카메라 사진, 아이폰 HEIC, 신분증 CNIC 앞뒤 한 페이지 배치, Word 문서를 워터마크 없이 무료 PDF로 만들고 200KB 이하로 압축하세요.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "모바일 pdf 만들기 우르두",
+        "이미지 pdf 가이드",
+        "pdf 200kb 압축"
+      ],
+      "featuredImageAlt": "Android, iPhone, HEC, FPSC 및 사무용 문서를 위한 우르두어 PDF Kaise Banaye 가이드",
+      "visualGuideAlt": "카메라 사진, 2-up CNIC, Merge PDF, 200 KB 압축을 담은 우르두어 포털 체크리스트",
+      "visualGuideCaption": "HEC, FPSC, PPSC, NTS 및 대학 포털을 위한 간편 흐름: 사진, 2-up CNIC, 병합, 200 KB 제한.",
+      "excerpt": "사진, CNIC, 과제, Word 이력서를 워터마크 없이 무료로 안전하게 PDF로 변환해 대학·취업 포털에 바로 제출하세요.",
+      "readTime": "4분",
+      "intro": [
+        "오늘날 대학(HEC, AIOU, VU)과 채용 포털(FPSC, PPSC, NTS, SPSC)은 거의 모든 제출 서류를 PDF 형식으로 요구합니다. 과제물, 이력서, CNIC 앞뒷면 한 장 배치, 손필기 사진까지 모두 브라우저에서 무료로 만들 수 있습니다.",
+        "출처가 불분명한 스캐너 앱은 큰 워터마크를 박거나 신분증을 외부 서버에 올리기 쉽습니다. PDF-Converter7은 휴대폰이나 노트북 브라우저 메모리 안에서만 안전하게 작동합니다."
+      ],
+      "sections": [
+        {
+          "heading": "1. 모바일 카메라 사진(JPG, PNG, iPhone HEIC)을 PDF로 만들기",
+          "paragraphs": [
+            "필기 노트나 성적표, 신청서를 휴대폰으로 찍었다면 JPG to PDF(아이폰은 HEIC to PDF)를 여세요. 밝은 조명에서 정면으로 촬영하고 갤러리에서 책상 테두리를 잘라내면 더 선명해집니다.",
+            "CNIC 앞면과 뒷면을 한 장의 A4 용지에 함께 담으려면 Image to PDF에서 2-Up 레이아웃을 고르면 깔끔하게 정렬됩니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. CNIC와 증명서를 하나의 PDF 파일로 합치기",
+              "paragraphs": [
+                "한 개 파일만 업로드할 수 있는 포털에서는 먼저 사진을 PDF로 바꾼 뒤 Merge PDF에서 이력서, 졸업장, CNIC를 화살표로 정렬해 한 번에 병합하세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "200 KB·1 MB 포털 제한 및 Word 파일 빠른 변환 단계",
+          "paragraphs": [
+            "별도 앱 설치 없이 가볍고 깔끔한 제출 패키지를 완성하는 순서입니다."
+          ],
+          "bullets": [
+            "1단계: Chrome이나 Safari에서 PDF-Converter7을 열고 JPG to PDF, HEIC to PDF, Image to PDF 중 하나를 고릅니다.",
+            "2단계: 사진을 순서대로 선택하고 A4 크기와 작은 여백을 지정합니다.",
+            "3단계: 파일이 4~12 MB라면 Compress PDF에서 목표 파일 크기를 켜고 200 KB, 500 KB, 1 MB를 누릅니다.",
+            "4단계: 우르두어·영어 Word 문서는 Word to PDF로 변환해 RTL 방향까지 깔끔하게 유지합니다.",
+            "5단계: 제출 전 모든 페이지를 확인하고 그림자는 Crop PDF, 돌아간 쪽은 Rotate PDF로 수정합니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "개인정보 보호, 보안 및 워터마크 없는 무료 다운로드",
+          "paragraphs": [
+            "학위 증명서, 은행 내역서, CNIC 사본은 핵심 도구가 로컬 브라우저 메모리에서만 돌기 때문에 외부 서버에 절대 저장되지 않습니다.",
+            "내가 소유한 암호 PDF가 포털에서 거부되면 Unlock PDF에서 권한 확인 후 해제하고, 보낼 파일은 Protect PDF의 AES-256으로 잠글 수 있습니다.",
+            "포털에 올리기 전에 내려받은 PDF를 열어 모든 페이지가 또렷하고 순서가 맞는지, 그리고 파일 용량이 제출 기준 안에 들어오는지 한 번 더 확인하세요. 문제가 없으면 HEC, FPSC, 대학 접수처 어디든 바로 제출할 수 있습니다.",
+            "우르두어 문서를 PDF로 저장한 뒤에는 반드시 PDF 뷰어에서 오른쪽에서 왼쪽으로 이어지는 줄 순서와 글꼴이 깨지지 않았는지 확인하세요. 모바일 화면에서도 확대해 읽었을 때 작은 발음 기호와 문장 부호가 또렷하게 보이면 공식 제출이나 공유에 안심하고 사용할 수 있습니다."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF-Converter7을 쓰면 워터마크나 로고가 찍히나요?",
+          "answer": "전혀 아닙니다. 변환·병합·압축한 모든 PDF는 로고나 워터마크 없이 깨끗하게 저장됩니다."
+        },
+        {
+          "question": "앱을 설치하지 않고 스마트폰에서 바로 되나요?",
+          "answer": "네, Android Chrome과 iPhone Safari 모두 회원가입 없이 무료로 실행됩니다."
+        },
+        {
+          "question": "포털 제출용 PDF를 200 KB 이하로 줄이는 방법은?",
+          "answer": "Compress PDF에서 목표 파일 크기 옵션을 켜고 200 KB 프리셋 버튼을 누르세요."
+        }
+      ],
+      "conclusion": [
+        "HEC, FPSC, 대학 서류 준비 때문에 인쇄소나 유료 앱을 찾을 필요가 없습니다. 지금 PDF-Converter7에서 무료로 시작하세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "hi",
+      "slug": "pdf-kaise-banaye-urdu-guide-mobile-pc-hindi",
+      "title": "PDF कैसे बनाएं (उर्दू / हिंदी गाइड) — मोबाइल और PC से",
+      "shortTitle": "PDF कैसे बनाएं गाइड",
+      "category": "उर्दू / द्विभाषी गाइड",
+      "tags": [
+        "उर्दू गाइड",
+        "मोबाइल PDF",
+        "JPG to PDF",
+        "HEIC to PDF",
+        "Compress PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye उर्दू गाइड — मोबाइल और PC",
+      "seoDescription": "मोबाइल या PC से मुफ्त PDF कैसे बनाएं? कैमरा फोटो, iPhone HEIC, CNIC दोनों साइड एक पेज पर, Word से PDF और 200 KB कंप्रेस करने की आसान गाइड।",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "mobile se pdf kaise banaye",
+        "image to pdf urdu guide",
+        "compress pdf 200kb urdu"
+      ],
+      "featuredImageAlt": "Android, iPhone, HEC, FPSC और ऑफिस दस्तावेज़ों के लिए PDF Kaise Banaye गाइड",
+      "visualGuideAlt": "पोर्टल चेकलिस्ट: कैमरा फोटो, 2-up CNIC, Merge PDF और 200 KB टार्गेट साइज़ कम्प्रेशन",
+      "visualGuideCaption": "HEC, FPSC, PPSC, NTS व यूनिवर्सिटी पोर्टल्स के लिए फोटो, CNIC 2-up, मर्ज और 200 KB कम्प्रेशन का आसान तरीका।",
+      "excerpt": "मोबाइल या कंप्यूटर से फोटो, CNIC, असाइनमेंट और Word रिज़्यूमे को बिना वॉटरमार्क मुफ्त और सुरक्षित तरीके से PDF बनाएं।",
+      "readTime": "4 मिनट",
+      "intro": [
+        "आजकल हर स्कूल, कॉलेज, यूनिवर्सिटी (HEC, AIOU, VU) और जॉब पोर्टल (FPSC, PPSC, NTS, SPSC) पर सभी कागज़ PDF फॉर्मेट में मांगे जाते हैं। असाइनमेंट, CV, CNIC की दोनों साइड एक पन्ने पर या नोट्स की फोटो—सब आप ब्राउज़र में मुफ्त बना सकते हैं।",
+        "कई स्कैनर ऐप फाइल पर बड़ा वॉटरमार्क लगा देते हैं या पहचान पत्र बाहरी सर्वर पर अपलोड कर देते हैं। PDF-Converter7 सीधे आपके फोन या लैपटॉप की ब्राउज़र मेमोरी में चलता है।"
+      ],
+      "sections": [
+        {
+          "heading": "1. मोबाइल कैमरा फोटो (JPG, PNG और HEIC) से PDF कैसे बनाएं",
+          "paragraphs": [
+            "कॉपी के पेज, मार्कशीट या फॉर्म की फोटो ली हो तो JPG to PDF (या iPhone के लिए HEIC to PDF) खोलें। साफ रोशनी में सीधी फोटो लें और गैलरी से फालतू किनारे काट लें।",
+            "अगर एक ही A4 पेज पर CNIC का फ्रंट और बैक लगाना हो तो Image to PDF में 2-Up लेआउट चुनें।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. CNIC और सर्टिफिकेट को एक ही PDF में मर्ज करना",
+              "paragraphs": [
+                "जब पोर्टल सिर्फ एक फाइल लेता हो तो पहले फोटो की PDF बनाएं और फिर Merge PDF में CV, डिग्री और CNIC को सही क्रम में जोड़ दें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "200 KB / 1 MB पोर्टल साइज़ और Word से PDF बनाने के चरण",
+          "paragraphs": [
+            "बिना ऐप डाउनलोड किए हल्की और साफ सबमिशन फाइल तैयार करें:"
+          ],
+          "bullets": [
+            "स्टेप 1: Chrome या Safari में PDF-Converter7 खोलकर JPG to PDF, HEIC to PDF या Image to PDF चुनें।",
+            "स्टेप 2: क्रम से फोटो चुनें और छोटे मार्जिन के साथ A4 साइज़ सेट करें।",
+            "स्टेप 3: फाइल 4–12 MB की हो जाए तो Compress PDF में Target File Size खोलकर 200 KB, 500 KB या 1 MB दबाएं।",
+            "स्टेप 4: उर्दू या अंग्रेज़ी Word फाइल को Word to PDF से RTL दिशा के साथ बदलें।",
+            "स्टेप 5: अपलोड से पहले हर पेज देखें; बॉर्डर हेतु Crop PDF और तिरछे पन्ने हेतु Rotate PDF उपयोग करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "प्राइवेसी, सुरक्षा और वॉटरमार्क से आज़ादी",
+          "paragraphs": [
+            "डिग्रियां, बैंक स्टेटमेंट और CNIC कॉपी किसी बाहरी सर्वर पर नहीं जातीं क्योंकि कोर टूल आपकी लोकल ब्राउज़र मेमोरी में ही काम करते हैं।",
+            "अपनी पासवर्ड वाली PDF को Unlock PDF से अधिकार पुष्टि करके खोलें और नई सुरक्षा के लिए Protect PDF में AES-256 लगाएं।"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या PDF-Converter7 पर फाइलों में वॉटरमार्क लगता है?",
+          "answer": "बिल्कुल नहीं। सभी कन्वर्ट, मर्ज और कंप्रेस की गई PDF बिना किसी लोगो या वॉटरमार्क के मिलती हैं।"
+        },
+        {
+          "question": "क्या यह बिना ऐप इंस्टॉल किए मोबाइल पर चलता है?",
+          "answer": "हाँ, Android Chrome और iPhone Safari दोनों पर बिना लॉगिन मुफ्त चलता है।"
+        },
+        {
+          "question": "पोर्टल के लिए PDF 200 KB से कम कैसे करें?",
+          "answer": "Compress PDF खोलें, Target File Size चुनें और 200 KB बटन दबाएं।"
+        }
+      ],
+      "conclusion": [
+        "अब HEC, FPSC या यूनिवर्सिटी फॉर्म हेतु दुकान या पेड ऐप की ज़रूरत नहीं। आज ही PDF-Converter7 पर अपनी पहली मुफ्त PDF बनाएं।"
+      ]
+    },
+    "tr": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "tr",
+      "slug": "urduca-pdf-nasil-yapilir-mobil-pc-rehberi",
+      "title": "Urduca PDF Nasıl Yapılır: Mobil ve PC İçin Kolay Rehber",
+      "shortTitle": "PDF Oluşturma (Urduca Rehber)",
+      "category": "Urduca / Çift Dilli Rehber",
+      "tags": [
+        "Urduca Rehber",
+        "Mobil PDF",
+        "JPG PDF",
+        "HEIC PDF",
+        "PDF Sıkıştırma"
+      ],
+      "seoTitle": "PDF Kaise Banaye Urduca — Mobil ve PC Rehberi",
+      "seoDescription": "Fotoğraflar, iPhone HEIC, tek sayfada önlü-arkalı CNIC ve Word dosyalarından ücretsiz PDF yapıp 200 KB portal sınırına indirme rehberi.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "telefondan pdf yapma urduca",
+        "gorselden pdf urduca",
+        "pdf 200kb sikistirma"
+      ],
+      "featuredImageAlt": "Android, iPhone, HEC, FPSC ve ofis belgeleri için PDF Kaise Banaye Urduca rehberi",
+      "visualGuideAlt": "Urduca portal kontrol listesi: kamera fotoğrafları, 2-up CNIC, Merge PDF ve 200 KB sıkıştırma",
+      "visualGuideCaption": "HEC, FPSC, PPSC, NTS ve üniversite portalları için pratik akış: fotoğraflar, 2-up CNIC, birleştirme ve 200 KB.",
+      "excerpt": "Fotoğraf, CNIC, ödev ve Word özgeçmişlerini filigransız, ücretsiz ve güvenli biçimde üniversite veya iş portalları için PDF yapın.",
+      "readTime": "4 dk",
+      "intro": [
+        "Günümüzde üniversiteler (HEC, AIOU, VU) ve iş başvuru portalları (FPSC, PPSC, NTS, SPSC) neredeyse tüm belgeleri PDF formatında ister. Ödev teslimi, özgeçmiş gönderimi, CNIC ön-arka yüzünü tek sayfaya yerleştirme veya not fotoğraflarını toplama işlerinin tamamı tarayıcıda ücretsiz yapılabilir.",
+        "Çoğu tarayıcı uygulaması köşelere büyük filigranlar ekler ya da kimlik kartlarınızı uzak sunuculara yükler. PDF-Converter7 ise tüm işlemleri doğrudan telefonunuzun veya bilgisayarınızın tarayıcı belleğinde yürütür."
+      ],
+      "sections": [
+        {
+          "heading": "1. Mobil Kamera Fotoğraflarından (JPG, PNG ve HEIC) PDF Yapma",
+          "paragraphs": [
+            "Defter sayfaları, not dökümleri veya formların fotoğrafını çektiyseniz JPG to PDF (iPhone için HEIC to PDF) aracını açın. İyi ışıkta tam üstten çekim yapıp masa kenarlarını galeriden kırpmanız sonucu belirgin şekilde iyileştirir.",
+            "CNIC kimliğinin ön ve arka yüzünü tek bir A4 sayfasına koymak için Image to PDF içindeki 2-Up düzenini seçmeniz yeterlidir."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. CNIC ve Sertifikaları Tek Bir PDF Dosyasında Birleştirme",
+              "paragraphs": [
+                "Başvuru portalı yalnızca tek dosya kabul ediyorsa önce fotoğrafları PDF yapın, ardından Merge PDF ile özgeçmiş, diploma ve CNIC dosyalarını ok tuşlarıyla sıralayarak birleştirin."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "200 KB / 1 MB Portal Sınırları ve Word Dönüşüm Adımları",
+          "paragraphs": [
+            "Ek uygulama kurmadan hafif ve eksiksiz bir başvuru dosyası hazırlayın:"
+          ],
+          "bullets": [
+            "Adım 1: Chrome veya Safari'de PDF-Converter7'yi açıp JPG to PDF, HEIC to PDF veya Image to PDF seçin.",
+            "Adım 2: Fotoğrafları sırayla ekleyin ve küçük kenar boşluğuyla A4 boyutunu belirleyin.",
+            "Adım 3: Dosya 4–12 MB olursa Compress PDF içinde Hedef Dosya Boyutu seçeneğinden 200 KB, 500 KB veya 1 MB tıklayın.",
+            "Adım 4: Urduca veya İngilizce Word belgelerini Word to PDF ile RTL yönünü koruyarak çevirin.",
+            "Adım 5: Göndermeden önce sayfaları kontrol edin; gölgeler için Crop PDF, eğik sayfalar için Rotate PDF kullanın."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Gizlilik, Güvenlik ve Filigransız İndirme",
+          "paragraphs": [
+            "Diplomalar, banka ekstreleri ve CNIC taramaları temel araçlar yerel tarayıcı belleğinde çalıştığı için hiçbir harici sunucuda saklanmaz.",
+            "Kendi şifreli dosyanızı yetki onayıyla Unlock PDF üzerinden açabilir, göndermeden önce Protect PDF ile AES-256 koruması ekleyebilirsiniz.",
+            "Yüklemeden önce tüm sayfaların netliğini, yönünü ve dosya boyutunu kısaca kontrol edin.",
+            "Urduca PDF dosyasını oluşturduktan sonra metnin sağdan sola doğru aktığını, harf birleşimlerinin bozulmadığını ve noktalama işaretlerinin doğru yerde durduğunu mutlaka kontrol ederek paylaşın."
+          ],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF-Converter7 dosyalara filigran veya logo ekliyor mu?",
+          "answer": "Kesinlikle hayır. Tüm dönüştürülen, birleştirilen ve sıkıştırılan PDF'ler tamamen temiz indirilir."
+        },
+        {
+          "question": "Uygulama yüklemeden telefonda çalışıyor mu?",
+          "answer": "Evet, Android Chrome ve iPhone Safari'de üyelik gerektirmeden ücretsiz çalışır."
+        },
+        {
+          "question": "Portal için PDF boyutunu 200 KB altına nasıl düşürürüm?",
+          "answer": "Compress PDF aracını açın, Hedef Dosya Boyutu'nu seçip 200 KB düğmesine dokunun."
+        }
+      ],
+      "conclusion": [
+        "HEC, FPSC veya üniversite başvuruları için kırtasiye ya da ücretli uygulamalara gerek kalmadı. Hemen PDF-Converter7 üzerinde başlayın."
+      ]
+    },
+    "pl": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "pl",
+      "slug": "jak-zrobic-pdf-poradnik-urdu-telefon-pc",
+      "title": "Jak zrobić PDF (poradnik urdu) na telefonie i komputerze",
+      "shortTitle": "Tworzenie PDF (poradnik urdu)",
+      "category": "Poradnik urdu / dwujęzyczny",
+      "tags": [
+        "Poradnik urdu",
+        "Mobilny PDF",
+        "JPG do PDF",
+        "HEIC do PDF",
+        "Kompresja PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye po urdu — poradnik telefon i PC",
+      "seoDescription": "Darmowy poradnik dwujęzyczny: jak zrobić PDF ze zdjęć, iPhone HEIC, dwóch stron CNIC na jednej kartce i Worda ze zmniejszeniem do 200 KB.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "jak zrobić pdf telefon urdu",
+        "obraz do pdf urdu",
+        "kompresja pdf 200kb"
+      ],
+      "featuredImageAlt": "Poradnik PDF Kaise Banaye w urdu dla Android, iPhone, HEC, FPSC i dokumentów biurowych",
+      "visualGuideAlt": "Lista kontrolna dla portali urdu: zdjęcia, 2-up CNIC, Merge PDF i kompresja 200 KB",
+      "visualGuideCaption": "Prosty schemat dla portali HEC, FPSC, PPSC, NTS i uczelni: zdjęcia, CNIC 2-up, łączenie i limit 200 KB.",
+      "excerpt": "Zamieniaj zdjęcia, CNIC, zadania i CV z Worda na PDF za darmo, bez znaku wodnego i bezpiecznie na portale rekrutacyjne oraz uczelniane.",
+      "readTime": "4 min",
+      "intro": [
+        "Dziś uczelnie (HEC, AIOU, VU) i portale pracy (FPSC, PPSC, NTS, SPSC) wymagają niemal wszystkich dokumentów w formacie PDF. Niezależnie od tego, czy oddajesz zadanie, CV, obie strony CNIC na jednej kartce czy zdjęcia notatek — zrobisz to za darmo w przeglądarce.",
+        "Wiele aplikacji skanujących dodaje duże znaki wodne albo wysyła skany dowodów na zewnętrzne serwery. PDF-Converter7 przetwarza pliki lokalnie w pamięci Twojego telefonu lub laptopa."
+      ],
+      "sections": [
+        {
+          "heading": "1. Zdjęcia z telefonu (JPG, PNG i iPhone HEIC) do PDF",
+          "paragraphs": [
+            "Gdy sfotografowałeś notatki, formularze lub świadectwa, otwórz JPG to PDF (lub HEIC to PDF dla iPhone'a). Rób zdjęcia w dobrym świetle z góry i przytnij w galerii zbędne krawędzie stołu.",
+            "Aby umieścić przód i tył CNIC na jednej stronie A4, wybierz układ 2-Up w narzędziu Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Łączenie CNIC i certyfikatów w jeden plik PDF",
+              "paragraphs": [
+                "Jeśli portal pozwala wgrać tylko jeden plik, najpierw zamień zdjęcia na PDF, a następnie w Merge PDF połącz CV, dyplomy i CNIC w właściwej kolejności za pomocą strzałek."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Szybkie kroki dla portali 200 KB / 1 MB i plików Word",
+          "paragraphs": [
+            "Przygotuj lekki i kompletny zestaw zgłoszeniowy bez instalowania aplikacji:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz PDF-Converter7 w Chrome lub Safari i wybierz JPG to PDF, HEIC to PDF albo Image to PDF.",
+            "Krok 2: Dodaj zdjęcia po kolei i wybierz rozmiar A4 z małym marginesem.",
+            "Krok 3: Jeśli plik waży 4–12 MB, wejdź do Compress PDF, wybierz Docelowy rozmiar i kliknij 200 KB, 500 KB lub 1 MB.",
+            "Krok 4: Przekonwertuj CV Word w urdu lub po angielsku przez Word to PDF z zachowaniem układu RTL.",
+            "Krok 5: Sprawdź każdą stronę; użyj Crop PDF na cienie oraz Rotate PDF dla obróconych zdjęć."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Prywatność, bezpieczeństwo i brak znaków wodnych",
+          "paragraphs": [
+            "Dyplomy, wyciągi bankowe i kopie CNIC nigdy nie trafiają na zewnętrzne serwery, ponieważ podstawowe narzędzia działają w pamięci lokalnej przeglądarki.",
+            "Własny chroniony plik otworzysz w Unlock PDF po potwierdzeniu uprawnień, a przed wysłaniem zabezpieczysz szyfrowaniem AES-256 w Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy PDF-Converter7 dodaje znaki wodne lub logo?",
+          "answer": "W ogóle nie. Wszystkie przekonwertowane, połączone i skompresowane PDF pobierają się zupełnie czyste."
+        },
+        {
+          "question": "Czy narzędzie działa na telefonie bez instalowania aplikacji?",
+          "answer": "Tak, działa bezpłatnie w Android Chrome i iPhone Safari bez logowania."
+        },
+        {
+          "question": "Jak zmniejszyć PDF poniżej 200 KB dla portalu?",
+          "answer": "Otwórz Compress PDF, wybierz Docelowy rozmiar pliku i naciśnij przycisk 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Do złożenia dokumentów w HEC, FPSC lub na uczelni nie potrzebujesz już punktów ksero ani płatnych aplikacji. Zacznij za darmo na PDF-Converter7."
+      ]
+    },
+    "id": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "id",
+      "slug": "cara-membuat-pdf-panduan-urdu-hp-pc",
+      "title": "Cara Membuat PDF (Panduan Urdu) dari HP dan PC",
+      "shortTitle": "Membuat PDF (Panduan Urdu)",
+      "category": "Panduan Urdu / Dwibahasa",
+      "tags": [
+        "Panduan Urdu",
+        "PDF Seluler",
+        "JPG ke PDF",
+        "HEIC ke PDF",
+        "Kompres PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye Bahasa Urdu — Panduan HP & PC",
+      "seoDescription": "Panduan dwibahasa gratis membuat PDF dari foto kamera, iPhone HEIC, depan-belakang CNIC di satu halaman, dan Word lalu dikompres di bawah 200 KB.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "buat pdf dari hp urdu",
+        "gambar ke pdf panduan urdu",
+        "kompres pdf 200kb"
+      ],
+      "featuredImageAlt": "Panduan PDF Kaise Banaye bahasa Urdu untuk Android, iPhone, HEC, FPSC, dan kantor",
+      "visualGuideAlt": "Daftar periksa portal Urdu: foto kamera, 2-up CNIC, Merge PDF, dan kompresi 200 KB",
+      "visualGuideCaption": "Alur mudah untuk portal HEC, FPSC, PPSC, NTS, dan universitas: foto, 2-up CNIC, gabung, dan batas 200 KB.",
+      "excerpt": "Ubah foto, CNIC, tugas, dan CV Word menjadi PDF gratis tanpa watermark serta siap diunggah ke portal kampus maupun lamaran kerja.",
+      "readTime": "4 mnt",
+      "intro": [
+        "Kini hampir semua universitas (HEC, AIOU, VU) dan portal kerja (FPSC, PPSC, NTS, SPSC) meminta dokumen dalam format PDF. Baik tugas kuliah, CV, dua sisi CNIC dalam satu halaman, maupun foto catatan, semuanya bisa dibuat gratis di browser.",
+        "Banyak aplikasi pemindai menambahkan watermark besar atau mengunggah kartu identitas ke server asing. PDF-Converter7 memproses seluruh file secara lokal di memori ponsel atau laptop Anda."
+      ],
+      "sections": [
+        {
+          "heading": "1. Mengubah Foto Kamera HP (JPG, PNG, dan HEIC) ke PDF",
+          "paragraphs": [
+            "Jika Anda memotret buku catatan, transkrip, atau formulir, buka JPG to PDF (atau HEIC to PDF untuk iPhone). Ambil foto di tempat terang dan potong tepi meja lewat galeri terlebih dahulu.",
+            "Untuk menaruh sisi depan dan belakang CNIC pada satu lembar A4, pilih tata letak 2-Up di Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Menggabungkan CNIC dan Sertifikat ke Satu PDF",
+              "paragraphs": [
+                "Ketika portal hanya menerima satu file unggahan, ubah foto menjadi PDF terlebih dahulu lalu satukan CV, ijazah, dan CNIC di Merge PDF memakai panah pengurut."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Cepat Portal 200 KB / 1 MB dan File Word",
+          "paragraphs": [
+            "Siapkan berkas ringan yang rapi tanpa menginstal aplikasi tambahan:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka PDF-Converter7 di Chrome atau Safari lalu pilih JPG to PDF, HEIC to PDF, atau Image to PDF.",
+            "Langkah 2: Masukkan foto berurutan dan pilih ukuran A4 dengan margin kecil.",
+            "Langkah 3: Jika file berukuran 4–12 MB, buka Compress PDF, aktifkan Target Ukuran File, lalu klik 200 KB, 500 KB, atau 1 MB.",
+            "Langkah 4: Ubah dokumen Word berbahasa Urdu atau Inggris lewat Word to PDF dengan arah RTL tepat.",
+            "Langkah 5: Periksa semua halaman; pakai Crop PDF untuk bayangan dan Rotate PDF bagi foto miring."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi, Keamanan, dan Unduhan Tanpa Watermark",
+          "paragraphs": [
+            "Ijazah, rekening koran, dan salinan CNIC tidak pernah disimpan di server luar karena alat inti berjalan sepenuhnya di memori browser lokal.",
+            "PDF milik sendiri yang terkunci dapat dibuka lewat Unlock PDF setelah konfirmasi izin, sedangkan perlindungan AES-256 tersedia di Protect PDF."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah PDF-Converter7 menambahkan watermark atau logo?",
+          "answer": "Tidak sama sekali. Semua PDF hasil konversi, gabungan, maupun kompresi tetap bersih tanpa logo."
+        },
+        {
+          "question": "Apakah bisa dipakai di HP tanpa menginstal aplikasi?",
+          "answer": "Ya, berjalan gratis di Android Chrome maupun iPhone Safari tanpa daftar akun."
+        },
+        {
+          "question": "Bagaimana menurunkan ukuran PDF di bawah 200 KB untuk portal?",
+          "answer": "Buka Compress PDF, pilih Target Ukuran File, lalu ketuk tombol 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Anda tak lagi butuh warnet atau aplikasi berbayar untuk menyiapkan berkas HEC, FPSC, atau universitas. Buka PDF-Converter7 gratis sekarang."
+      ]
+    },
+    "th": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "th",
+      "slug": "withi-tham-pdf-khumue-urdu-mue-thue-pc",
+      "title": "วิธีทำ PDF (คู่มือภาษาอูรดู) จากมือถือและคอมพิวเตอร์",
+      "shortTitle": "ทำ PDF (คู่มืออูรดู)",
+      "category": "คู่มือภาษาอูรดู / สองภาษา",
+      "tags": [
+        "คู่มืออูรดู",
+        "PDF มือถือ",
+        "JPG เป็น PDF",
+        "HEIC เป็น PDF",
+        "บีบอัด PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye ภาษาอูรดู — คู่มือมือถือและ PC",
+      "seoDescription": "คู่มือฟรีสองภาษาสำหรับสร้าง PDF จากรูปถ่าย iPhone HEIC บัตร CNIC หน้าหลังในหน้าเดียว และ Word พร้อมบีบขนาดใต้ 200 KB สำหรับเว็บสมัคร",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "ทำ pdf มือถือ อูรดู",
+        "รูปเป็น pdf คู่มือ",
+        "บีบอัด pdf 200kb"
+      ],
+      "featuredImageAlt": "คู่มือ PDF Kaise Banaye ภาษาอูรดูสำหรับ Android, iPhone, HEC, FPSC และสำนักงาน",
+      "visualGuideAlt": "รายการตรวจสำหรับพอร์ทัลอูรดู: รูปกล้อง บัตร CNIC 2-up รวมไฟล์ Merge PDF และบีบขนาด 200 KB",
+      "visualGuideCaption": "ขั้นตอนง่ายสำหรับเว็บ HEC, FPSC, PPSC, NTS และมหาวิทยาลัย: รูปถ่าย CNIC 2-up รวมไฟล์ และบีบ 200 KB",
+      "excerpt": "เปลี่ยนรูปถ่าย CNIC การบ้าน และเรซูเม่ Word เป็น PDF ฟรีไร้ลายน้ำและปลอดภัยพร้อมยื่นเข้าพอร์ทัลมหาวิทยาลัยและสมัครงาน",
+      "readTime": "4 นาที",
+      "intro": [
+        "มหาวิทยาลัย (HEC, AIOU, VU) และเว็บสมัครงาน (FPSC, PPSC, NTS, SPSC) ล้วนต้องการไฟล์ PDF ไม่ว่าจะเป็นการบ้าน เรซูเม่ บัตร CNIC หน้าหลัง หรือโน้ตจากกล้อง ก็สร้างฟรีได้ในเบราว์เซอร์",
+        "แอปสแกนหลายตัวใส่ลายน้ำหรืออัปโหลดบัตรประชาชนขึ้นเซิร์ฟเวอร์ แต่ PDF-Converter7 ทำงานในหน่วยความจำมือถือหรือคอมพิวเตอร์ของคุณเองทั้งหมด"
+      ],
+      "sections": [
+        {
+          "heading": "1. แปลงรูปกล้องมือถือ (JPG, PNG และ HEIC) เป็น PDF",
+          "paragraphs": [
+            "เปิด JPG to PDF (หรือ HEIC to PDF สำหรับ iPhone) ควรถ่ายในที่แสงสว่างและตัดขอบโต๊ะออกในแกลเลอรี",
+            "หากต้องการใส่หน้าและหลังบัตร CNIC ลงในกระดาษ A4 แผ่นเดียวให้เลือกโหมด 2-Up ใน Image to PDF"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. รวม CNIC และใบรับรองเป็นไฟล์ PDF เดียว",
+              "paragraphs": [
+                "เมื่อพอร์ทัลรับเพียงไฟล์เดียว ให้แปลงรูปก่อนแล้วรวม CV ใบปริญญา และ CNIC ด้วย Merge PDF พร้อมจัดลำดับด้วยลูกศร"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนย่อไฟล์ 200 KB / 1 MB และแปลง Word",
+          "paragraphs": [
+            "เตรียมเอกสารขนาดเบาเรียบร้อยโดยไม่ต้องลงแอปเพิ่ม:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด PDF-Converter7 ใน Chrome หรือ Safari แล้วเลือก JPG to PDF, HEIC to PDF หรือ Image to PDF",
+            "ขั้นที่ 2: เลือกรูปตามลำดับและตั้งขนาด A4 พร้อมขอบเล็ก",
+            "ขั้นที่ 3: หากไฟล์หนัก 4–12 MB เปิด Compress PDF เลือกขนาดเป้าหมายแล้วกด 200 KB, 500 KB หรือ 1 MB",
+            "ขั้นที่ 4: แปลงไฟล์ Word ภาษาอูรดูหรืออังกฤษด้วย Word to PDF โดยคงทิศทาง RTL",
+            "ขั้นที่ 5: ตรวจทุกหน้า ใช้ Crop PDF ตัดเงาและ Rotate PDF หมุนภาพให้ตรง"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ความเป็นส่วนตัว ความปลอดภัย และไร้ลายน้ำ",
+          "paragraphs": [
+            "ปริญญา รายการเดินบัญชี และสำเนา CNIC ไม่ถูกเก็บไว้บนเซิร์ฟเวอร์ภายนอกเพราะทำงานในเบราว์เซอร์ของคุณเท่านั้น",
+            "ปลดล็อกไฟล์ตนเองที่รู้รหัสได้ด้วย Unlock PDF และเข้ารหัส AES-256 ก่อนส่งด้วย Protect PDF"
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF-Converter7 ใส่ลายน้ำหรือโลโก้หรือไม่?",
+          "answer": "ไม่ใส่เลย ไฟล์ PDF ที่แปลง รวม และบีบอัดทั้งหมดสะอาดไร้ลายน้ำ"
+        },
+        {
+          "question": "ใช้งานบนมือถือโดยไม่ลงแอปได้ไหม?",
+          "answer": "ได้ ใช้งานฟรีบน Android Chrome และ iPhone Safari ไม่ต้องสมัครสมาชิก"
+        },
+        {
+          "question": "ลดขนาด PDF ให้ต่ำกว่า 200 KB ได้อย่างไร?",
+          "answer": "เปิด Compress PDF เลือกขนาดไฟล์เป้าหมายแล้วแตะปุ่ม 200 KB"
+        }
+      ],
+      "conclusion": [
+        "ไม่จำเป็นต้องเข้าร้านหรือซื้อแอปแพงๆ เพื่อเตรียมเอกสาร HEC, FPSC หรือมหาวิทยาลัย เริ่มใช้งานฟรีบน PDF-Converter7 ได้ทันที"
+      ]
+    },
+    "vi": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "vi",
+      "slug": "cach-tao-pdf-huong-dan-urdu-dien-thoai-pc",
+      "title": "Cách tạo PDF (hướng dẫn tiếng Urdu) từ điện thoại và PC",
+      "shortTitle": "Tạo PDF (hướng dẫn Urdu)",
+      "category": "Hướng dẫn Urdu / song ngữ",
+      "tags": [
+        "Hướng dẫn Urdu",
+        "PDF di động",
+        "JPG sang PDF",
+        "HEIC sang PDF",
+        "Nén PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye tiếng Urdu — Hướng dẫn điện thoại & PC",
+      "seoDescription": "Hướng dẫn song ngữ miễn phí tạo PDF từ ảnh, iPhone HEIC, ghép hai mặt CNIC trên một trang và Word kèm nén dưới 200 KB cho cổng nộp hồ sơ.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "tao pdf dien thoai urdu",
+        "anh sang pdf huong dan",
+        "nen pdf 200kb"
+      ],
+      "featuredImageAlt": "Hướng dẫn PDF Kaise Banaye tiếng Urdu cho Android, iPhone, HEC, FPSC và văn phòng",
+      "visualGuideAlt": "Danh sách kiểm tra cổng nộp Urdu: ảnh camera, CNIC 2-up, Merge PDF và nén 200 KB",
+      "visualGuideCaption": "Quy trình gọn cho cổng HEC, FPSC, PPSC, NTS và đại học: ảnh, CNIC 2-up, ghép file và giới hạn 200 KB.",
+      "excerpt": "Đổi ảnh chụp, CNIC, bài tập và CV Word sang PDF miễn phí, không đóng dấu và an toàn cho cổng tuyển sinh, xin việc.",
+      "readTime": "4 phút",
+      "intro": [
+        "Các trường đại học (HEC, AIOU, VU) và cổng việc làm (FPSC, PPSC, NTS, SPSC) đều yêu cầu nộp hồ sơ dạng PDF. Dù là bài tập, CV, hai mặt CNIC trên một tờ hay ảnh vở ghi, bạn đều làm miễn phí ngay trên trình duyệt.",
+        "Nhiều app quét gắn watermark lớn hoặc đẩy ảnh giấy tờ lên máy chủ lạ. PDF-Converter7 chạy cục bộ ngay trong RAM điện thoại hoặc máy tính của bạn."
+      ],
+      "sections": [
+        {
+          "heading": "1. Chuyển ảnh điện thoại (JPG, PNG, HEIC) sang PDF",
+          "paragraphs": [
+            "Mở JPG to PDF (hoặc HEIC to PDF với iPhone). Nên chụp dưới ánh sáng rõ và cắt bớt viền bàn trong thư viện trước khi ghép.",
+            "Muốn xếp mặt trước và sau CNIC lên chung một tờ A4, chọn chế độ 2-Up trong Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Ghép CNIC và bằng cấp thành một file PDF",
+              "paragraphs": [
+                "Nếu cổng nộp chỉ cho phép một tệp, hãy chuyển ảnh sang PDF trước rồi ghép cùng CV và bằng cấp bằng Merge PDF theo đúng thứ tự mũi tên."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước nhanh cho giới hạn 200 KB / 1 MB và file Word",
+          "paragraphs": [
+            "Chuẩn bị bộ hồ sơ gọn nhẹ mà không cần cài ứng dụng:"
+          ],
+          "bullets": [
+            "Bước 1: Mở PDF-Converter7 trên Chrome hoặc Safari rồi chọn JPG to PDF, HEIC to PDF hoặc Image to PDF.",
+            "Bước 2: Chọn ảnh theo thứ tự và đặt khổ A4 lề nhỏ.",
+            "Bước 3: Nếu nặng 4–12 MB, mở Compress PDF, chọn Kích thước mục tiêu rồi bấm 200 KB, 500 KB hoặc 1 MB.",
+            "Bước 4: Chuyển file Word tiếng Urdu hoặc tiếng Anh qua Word to PDF giữ nguyên chiều RTL.",
+            "Bước 5: Kiểm tra từng trang, dùng Crop PDF cắt bóng mờ và Rotate PDF xoay trang lệch."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Bảo mật, riêng tư và tải sạch không đóng dấu",
+          "paragraphs": [
+            "Bằng cấp, sao kê ngân hàng và ảnh CNIC không bao giờ lưu trên máy chủ ngoài vì công cụ cốt lõi chạy cục bộ trong trình duyệt.",
+            "Mở khóa file có mật khẩu của bạn bằng Unlock PDF sau khi xác nhận quyền, hoặc bảo vệ trước khi gửi với AES-256 ở Protect PDF."
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF-Converter7 có chèn watermark hay logo không?",
+          "answer": "Không hề. Toàn bộ file PDF chuyển đổi, ghép và nén đều sạch sẽ 100%."
+        },
+        {
+          "question": "Có chạy trên điện thoại không cần cài app không?",
+          "answer": "Có, chạy miễn phí trên Android Chrome và iPhone Safari không cần đăng ký."
+        },
+        {
+          "question": "Làm sao giảm PDF dưới 200 KB cho cổng nộp?",
+          "answer": "Mở Compress PDF, chọn Kích thước tệp mục tiêu rồi bấm nút 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Bạn không còn phải ra tiệm hay mua app đắt tiền cho hồ sơ HEC, FPSC hay đại học. Mở PDF-Converter7 miễn phí ngay hôm nay."
+      ]
+    },
+    "sv": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "sv",
+      "slug": "skapa-pdf-urdu-guide-mobil-och-dator",
+      "title": "Skapa PDF på urdu: enkel guide för mobil och dator",
+      "shortTitle": "Skapa PDF (urduguide)",
+      "category": "Urdu / tvåspråkig guide",
+      "tags": [
+        "Urduguide",
+        "Mobil PDF",
+        "JPG till PDF",
+        "HEIC till PDF",
+        "Komprimera PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye på urdu — mobil- och PC-guide",
+      "seoDescription": "Gratis tvåspråkig guide för att skapa PDF från foton, iPhone HEIC, båda sidor av CNIC på ett blad och Word komprimerat under 200 KB.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "skapa pdf mobil urdu",
+        "bild till pdf urduguide",
+        "komprimera pdf 200kb"
+      ],
+      "featuredImageAlt": "PDF Kaise Banaye urduguide för Android, iPhone, HEC, FPSC och kontorsdokument",
+      "visualGuideAlt": "Checklista för portaler på urdu: kamerafoton, 2-up CNIC, Merge PDF och 200 KB komprimering",
+      "visualGuideCaption": "Enkelt flöde för HEC-, FPSC-, PPSC-, NTS- och universitetsportaler: foton, 2-up CNIC, sammanslagning och 200 KB.",
+      "excerpt": "Gör om foton, CNIC, uppgifter och Word-CV till PDF gratis utan vattenstämpel, redo för studie- och jobbportaler.",
+      "readTime": "4 min",
+      "intro": [
+        "Numera kräver universitet (HEC, AIOU, VU) och jobbportaler (FPSC, PPSC, NTS, SPSC) nästan alla dokument i PDF-format. Oavsett om du ska lämna in läxor, skicka CV, sätta båda sidor av CNIC på samma blad eller samla anteckningsfoton går allt gratis i webbläsaren.",
+        "Många skannerappar stämplar stora vattenstämplar eller skickar ID-kort till fjärrservrar. PDF-Converter7 arbetar i stället lokalt direkt i telefonens eller datorns webbläsarminne."
+      ],
+      "sections": [
+        {
+          "heading": "1. Omvandla mobilfoton (JPG, PNG och iPhone HEIC) till PDF",
+          "paragraphs": [
+            "Om du fotograferat anteckningar, betyg eller blanketter öppnar du JPG to PDF (eller HEIC to PDF för iPhone). Fota i bra ljus rakt uppifrån och beskär bordskanter i galleriet.",
+            "För att få fram- och baksida av CNIC på samma A4-blad väljer du layouten 2-Up i Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Slå ihop CNIC och intyg till en enda PDF",
+              "paragraphs": [
+                "När en portal bara tar emot en fil konverterar du först bilderna och fogar sedan samman CV, examensbevis och CNIC i Merge PDF med pilarna i rätt ordning."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Snabba steg för 200 KB / 1 MB-portaler och Word-filer",
+          "paragraphs": [
+            "Förbered ett lätt och komplett ansökningspaket utan appar:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna PDF-Converter7 i Chrome eller Safari och välj JPG to PDF, HEIC to PDF eller Image to PDF.",
+            "Steg 2: Välj foton i ordning och ställ in A4-format med liten marginal.",
+            "Steg 3: Hamnar filen på 4–12 MB öppnar du Compress PDF, väljer Målstorlek och trycker 200 KB, 500 KB eller 1 MB.",
+            "Steg 4: Konvertera Word-filer på urdu eller engelska via Word to PDF med bevarad RTL-riktning.",
+            "Steg 5: Granska alla sidor; använd Crop PDF mot skuggor och Rotate PDF för sneda sidor."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Integritet, säkerhet och vattenstämpelfria nedladdningar",
+          "paragraphs": [
+            "Examensbevis, kontoutdrag och CNIC-kopior sparas aldrig på externa servrar eftersom kärnverktygen körs i lokal webbläsar-RAM.",
+            "Egna låsta PDF-filer öppnar du efter bekräftelse i Unlock PDF, och nya dokument skyddar du med AES-256 i Protect PDF.",
+            "Kontrollera alltid läsbarhet, sidordning och filstorlek kort innan du laddar upp.",
+            "Öppna den färdiga urduspråkiga PDF-filen efter skapandet för att bekräfta att höger-till-vänster-flödet, bokstavsformerna och skiljetecknen visas korrekt på både dator och mobil."
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Lägger PDF-Converter7 till vattenstämplar eller logotyper?",
+          "answer": "Nej, aldrig. Alla konverterade, sammanslagna och komprimerade PDF-filer laddas ner helt rena."
+        },
+        {
+          "question": "Fungerar det på mobilen utan att installera en app?",
+          "answer": "Ja, det körs gratis i Android Chrome och iPhone Safari utan konto."
+        },
+        {
+          "question": "Hur krymper jag en PDF under 200 KB för portaler?",
+          "answer": "Öppna Compress PDF, aktivera Målstorlek och välj förvalet 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Du behöver varken kopieringsbutik eller betalappar för HEC-, FPSC- eller universitetsansökningar. Öppna PDF-Converter7 gratis idag."
+      ]
+    },
+    "ca": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "ca",
+      "slug": "com-crear-pdf-guia-urdu-mobil-pc",
+      "title": "Com crear PDF en urdú des del mòbil i PC (guia fàcil)",
+      "shortTitle": "Crear PDF (guia urdú)",
+      "category": "Guia urdú / bilingüe",
+      "tags": [
+        "Guia urdú",
+        "PDF mòbil",
+        "JPG a PDF",
+        "HEIC a PDF",
+        "Comprimir PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye en urdú — Guia mòbil i PC",
+      "seoDescription": "Guia bilingüe gratuïta per crear PDFs des de fotos, HEIC d'iPhone, dues cares del CNIC en una pàgina i Word comprimits sota 200 KB.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "crear pdf des del mobil urdu",
+        "imatge a pdf guia urdu",
+        "comprimir pdf 200kb"
+      ],
+      "featuredImageAlt": "Guia PDF Kaise Banaye en urdú per a Android, iPhone, HEC, FPSC i oficina",
+      "visualGuideAlt": "Llista de portals en urdú: fotos de càmera, 2-up CNIC, Merge PDF i compressió 200 KB",
+      "visualGuideCaption": "Flux senzill per a portals HEC, FPSC, PPSC, NTS i universitats: fotos, 2-up CNIC, unió i límit de 200 KB.",
+      "excerpt": "Converteix fotos, CNIC, deures i CV Word en PDF gratis, sense marca d'aigua i preparats per a portals acadèmics i laborals.",
+      "readTime": "4 min",
+      "intro": [
+        "Avui dia universitats (HEC, AIOU, VU) i portals de feina (FPSC, PPSC, NTS, SPSC) demanen gairebé tots els documents en PDF. Ja siguin apunts, CV, les dues cares del CNIC en un full o fotos, tot es fa gratis al navegador.",
+        "Moltes apps d'escaneig afegeixen marques d'aigua o pugen carnets d'identitat a servidors remots. PDF-Converter7 treballa localment dins la memòria del telèfon o portàtil."
+      ],
+      "sections": [
+        {
+          "heading": "1. Convertir fotos del mòbil (JPG, PNG i HEIC) a PDF",
+          "paragraphs": [
+            "Si has fotografiat apunts, notes o formularis, obre JPG to PDF (o HEIC to PDF per a iPhone). Fes fotos amb bona llum i retalla vores de taula a la galeria.",
+            "Per posar l'anvers i revers del CNIC en un únic full A4, tria el disseny 2-Up dins Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Unir CNIC i certificats en un sol PDF",
+              "paragraphs": [
+                "Quan el portal només accepti un fitxer, converteix primer les fotos i després uneix CV, diplomes i CNIC a Merge PDF ordenant-los amb les fletxes."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passos ràpids per a portals de 200 KB / 1 MB i Word",
+          "paragraphs": [
+            "Prepara un expedient complet i lleuger sense instal·lar aplicacions:"
+          ],
+          "bullets": [
+            "Pas 1: Obre PDF-Converter7 a Chrome o Safari i tria JPG to PDF, HEIC to PDF o Image to PDF.",
+            "Pas 2: Puja les fotos en ordre i tria mida A4 amb marge petit.",
+            "Pas 3: Si pesa 4–12 MB, obre Compress PDF, marca Mida objectiu i prem 200 KB, 500 KB o 1 MB.",
+            "Pas 4: Converteix currículums Word en urdú o anglès via Word to PDF respectant la direcció RTL.",
+            "Pas 5: Revisa cada pàgina; usa Crop PDF per a ombres i Rotate PDF per a imatges girades."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privadesa, seguretat i descàrregues sense marques",
+          "paragraphs": [
+            "Títols acadèmics, extractes bancaris i còpies del CNIC no s'emmagatzemen mai fora perquè les eines principals corren a la memòria local del navegador.",
+            "Desbloqueja PDFs propis amb contrasenya a Unlock PDF i protegeix nous arxius amb AES-256 a Protect PDF."
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Afegeix PDF-Converter7 alguna marca d'aigua o logotip?",
+          "answer": "No. Tots els PDFs convertits, units o comprimits es descarreguen nets i sense marques."
+        },
+        {
+          "question": "Funciona al mòbil sense instal·lar cap aplicació?",
+          "answer": "Sí, funciona gratis a Android Chrome i iPhone Safari sense registre."
+        },
+        {
+          "question": "Com baixo un PDF per sota de 200 KB per als portals?",
+          "answer": "Obre Compress PDF, activa Mida de fitxer objectiu i prem 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Ja no cal anar a copisteries ni pagar apps per preparar documents HEC, FPSC o universitaris. Obre PDF-Converter7 avui."
+      ]
+    },
+    "bg": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "bg",
+      "slug": "kak-da-napravite-pdf-rakovodstvo-urdu-telefon-pc",
+      "title": "Как да направите PDF (ръководство на урду) от телефон и PC",
+      "shortTitle": "Създаване на PDF (урду гид)",
+      "category": "Урду / двуезично ръководство",
+      "tags": [
+        "Урду гид",
+        "Мобилен PDF",
+        "JPG в PDF",
+        "HEIC в PDF",
+        "Компресиране PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye на урду — гид телефон и PC",
+      "seoDescription": "Безплатно двуезично ръководство за PDF от снимки, iPhone HEIC, двете страни на CNIC на един лист и Word със смаляване под 200 KB за портали.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "създаване на pdf телефон урду",
+        "снимки в pdf урду",
+        "компресиране pdf 200kb"
+      ],
+      "featuredImageAlt": "Ръководство PDF Kaise Banaye на урду за Android, iPhone, HEC, FPSC и офиса",
+      "visualGuideAlt": "Контролен списък за портали на урду: снимки, 2-up CNIC, Merge PDF и 200 KB компресия",
+      "visualGuideCaption": "Лесен процес за портали HEC, FPSC, PPSC, NTS и университети: снимки, 2-up CNIC, обединяване и 200 KB.",
+      "excerpt": "Превръщайте снимки, CNIC, задачи и Word автобиографии в PDF безплатно, без воден знак и готови за университетски и трудови портали.",
+      "readTime": "4 мин",
+      "intro": [
+        "Днес университетите (HEC, AIOU, VU) и порталите за работа (FPSC, PPSC, NTS, SPSC) изискват почти всички документи в PDF. Било то домашна работа, CV, двете страни на CNIC на една страница или снимани бележки — всичко става безплатно в браузъра.",
+        "Много приложения за сканиране слагат големи водни знаци или качват лични карти на чужди сървъри. PDF-Converter7 работи изцяло локално в паметта на вашия телефон или лаптоп."
+      ],
+      "sections": [
+        {
+          "heading": "1. Преобразуване на мобилни снимки (JPG, PNG и HEIC) в PDF",
+          "paragraphs": [
+            "Ако сте снимали тетрадки, бележки или формуляри, отворете JPG to PDF (или HEIC to PDF за iPhone). Снимайте на ярка светлина и изрежете излишните краища на масата в галерията.",
+            "За да съберете лицето и гърба на CNIC върху един лист A4, изберете оформлението 2-Up в Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Обединяване на CNIC и сертификати в един PDF",
+              "paragraphs": [
+                "Когато порталът допуска само един файл, първо превърнете снимките в PDF, а после съберете CV, дипломи и CNIC в Merge PDF със стрелките за подредба."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Бързи стъпки за портали 200 KB / 1 MB и Word файлове",
+          "paragraphs": [
+            "Подгответе лек и пълен пакет без инсталиране на приложения:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете PDF-Converter7 в Chrome или Safari и изберете JPG to PDF, HEIC to PDF или Image to PDF.",
+            "Стъпка 2: Качете снимките по ред и задайте формат A4 с малко поле.",
+            "Стъпка 3: Ако файлът е 4–12 MB, отворете Compress PDF, изберете Целеви размер и натиснете 200 KB, 500 KB или 1 MB.",
+            "Стъпка 4: Преобразувайте Word файлове на урду или английски чрез Word to PDF с правилна RTL посока.",
+            "Стъпка 5: Проверете всяка страница; ползвайте Crop PDF за сенки и Rotate PDF за завъртени кадри."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Поверителност, сигурност и изтегляния без водни знаци",
+          "paragraphs": [
+            "Дипломи, банкови извлечения и копия на CNIC никога не се запазват на външни сървъри, понеже основните инструменти работят в локалната памет на браузъра.",
+            "Собствен защитен PDF отключете с потвърждение в Unlock PDF, а за нова защита приложете AES-256 в Protect PDF."
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Добавя ли PDF-Converter7 воден знак или лого?",
+          "answer": "Не. Всички преобразувани, обединени и компресирани PDF файлове се свалят напълно чисти."
+        },
+        {
+          "question": "Работи ли на телефон без инсталиране на приложение?",
+          "answer": "Да, работи безплатно в Android Chrome и iPhone Safari без регистрация."
+        },
+        {
+          "question": "Как да сваля размера на PDF под 200 KB за портали?",
+          "answer": "Отворете Compress PDF, включете Целеви размер на файла и натиснете бутона 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Вече не са ви нужни копирни центрове или платени приложения за документи за HEC, FPSC и университети. Започнете на PDF-Converter7 сега."
+      ]
+    },
+    "el": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "el",
+      "slug": "pos-na-ftiaxete-pdf-odigos-urdu-kinito-pc",
+      "title": "Πώς να φτιάξετε PDF (οδηγός ουρντού) από κινητό και PC",
+      "shortTitle": "Δημιουργία PDF (οδηγός ουρντού)",
+      "category": "Οδηγός ουρντού / δίγλωσσος",
+      "tags": [
+        "Οδηγός ουρντού",
+        "PDF κινητού",
+        "JPG σε PDF",
+        "HEIC σε PDF",
+        "Συμπίεση PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye στα ουρντού — οδηγός κινητού και PC",
+      "seoDescription": "Δωρεάν δίγλωσσος οδηγός για PDF από φωτογραφίες, iPhone HEIC, δύο όψεις CNIC σε μία σελίδα και Word με συμπίεση κάτω από 200 KB για πύλες.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "δημιουργία pdf κινητό ουρντού",
+        "εικόνα σε pdf ουρντού",
+        "συμπίεση pdf 200kb"
+      ],
+      "featuredImageAlt": "Οδηγός PDF Kaise Banaye στα ουρντού για Android, iPhone, HEC, FPSC και γραφείο",
+      "visualGuideAlt": "Λίστα ελέγχου πυλών ουρντού: φωτογραφίες, 2-up CNIC, Merge PDF και συμπίεση 200 KB",
+      "visualGuideCaption": "Απλή ροή για πύλες HEC, FPSC, PPSC, NTS και πανεπιστήμια: φωτογραφίες, 2-up CNIC, ένωση και όριο 200 KB.",
+      "excerpt": "Μετατρέψτε φωτογραφίες, CNIC, εργασίες και βιογραφικά Word σε PDF δωρεάν χωρίς υδατογράφημα, έτοιμα για πανεπιστημιακές και εργασιακές πύλες.",
+      "readTime": "4 λεπτά",
+      "intro": [
+        "Σήμερα πανεπιστήμια (HEC, AIOU, VU) και πύλες εργασίας (FPSC, PPSC, NTS, SPSC) ζητούν σχεδόν όλα τα έγγραφα σε μορφή PDF. Είτε στέλνετε εργασία, βιογραφικό, τις δύο όψεις CNIC σε μία σελίδα είτε σημειώσεις από κάμερα, όλα γίνονται δωρεάν στον browser.",
+        "Πολλές εφαρμογές σάρωσης βάζουν μεγάλα υδατογραφήματα ή ανεβάζουν ταυτότητες σε ξένους διακομιστές. Το PDF-Converter7 λειτουργεί τοπικά στη μνήμη του τηλεφώνου ή του υπολογιστή σας."
+      ],
+      "sections": [
+        {
+          "heading": "1. Μετατροπή φωτογραφιών κινητού (JPG, PNG και HEIC) σε PDF",
+          "paragraphs": [
+            "Αν φωτογραφίσατε τετράδια, αναλυτικές βαθμολογίες ή έντυπα, ανοίξτε το JPG to PDF (ή HEIC to PDF για iPhone). Φωτογραφίστε σε καλό φως και κόψτε τα περιθώρια του τραπεζιού στη γκαλερί.",
+            "Για να τοποθετήσετε μπροστινή και πίσω όψη CNIC σε ένα φύλλο A4, επιλέξτε διάταξη 2-Up στο Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Ένωση CNIC και πιστοποιητικών σε ένα PDF",
+              "paragraphs": [
+                "Όταν η πύλη δέχεται μόνο ένα αρχείο, μετατρέψτε πρώτα τις φωτογραφίες και έπειτα ενώστε CV, πτυχία και CNIC στο Merge PDF με τα βελάκια ταξινόμησης."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Γρήγορα βήματα για πύλες 200 KB / 1 MB και Word",
+          "paragraphs": [
+            "Ετοιμάστε έναν ελαφρύ και πλήρη φάκελο χωρίς εγκατάσταση εφαρμογών:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το PDF-Converter7 σε Chrome ή Safari και διαλέξτε JPG to PDF, HEIC to PDF ή Image to PDF.",
+            "Βήμα 2: Ανεβάστε τις φωτογραφίες με τη σειρά και ορίστε μέγεθος A4 με μικρό περιθώριο.",
+            "Βήμα 3: Αν φτάσει 4–12 MB, ανοίξτε Compress PDF, επιλέξτε Στόχο μεγέθους και πατήστε 200 KB, 500 KB ή 1 MB.",
+            "Βήμα 4: Μετατρέψτε αρχεία Word σε ουρντού ή αγγλικά μέσω Word to PDF με σωστή κατεύθυνση RTL.",
+            "Βήμα 5: Ελέγξτε κάθε σελίδα· χρησιμοποιήστε Crop PDF για σκιές και Rotate PDF για πλαγιασμένα φύλλα."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Απόρρητο, ασφάλεια και λήψεις χωρίς υδατογραφήματα",
+          "paragraphs": [
+            "Πτυχία, τραπεζικές κινήσεις και αντίγραφα CNIC δεν αποθηκεύονται ποτέ σε εξωτερικούς διακομιστές επειδή τα βασικά εργαλεία εκτελούνται τοπικά στον browser.",
+            "Ξεκλειδώστε δικά σας κλειδωμένα PDF με επιβεβαίωση στο Unlock PDF και ασφαλίστε νέα έγγραφα με AES-256 στο Protect PDF.",
+            "Ελέγξτε σύντομα όλες τις σελίδες για ευκρίνεια και μέγεθος πριν από την υποβολή."
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Βάζει το PDF-Converter7 υδατογράφημα ή λογότυπο;",
+          "answer": "Όχι. Όλα τα PDF που μετατρέπονται, ενώνονται ή συμπιέζονται κατεβαίνουν απολύτως καθαρά."
+        },
+        {
+          "question": "Λειτουργεί σε κινητό χωρίς εγκατάσταση εφαρμογής;",
+          "answer": "Ναι, λειτουργεί δωρεάν σε Android Chrome και iPhone Safari χωρίς εγγραφή."
+        },
+        {
+          "question": "Πώς κατεβάζω ένα PDF κάτω από 200 KB για πύλες;",
+          "answer": "Ανοίξτε το Compress PDF, επιλέξτε Στόχος μεγέθους αρχείου και πατήστε 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Δεν χρειάζεστε φωτοτυπάδικα ή πληρωμένες εφαρμογές για φακέλους HEC, FPSC ή πανεπιστημίων. Ξεκινήστε δωρεάν στο PDF-Converter7."
+      ]
+    },
+    "uk": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "uk",
+      "slug": "yak-zrobyty-pdf-posibnyk-urdu-telefon-pk",
+      "title": "Як зробити PDF (посібник урду) з телефона та ПК",
+      "shortTitle": "Створення PDF (урду гід)",
+      "category": "Двомовний гід / урду",
+      "tags": [
+        "Урду гід",
+        "Мобільний PDF",
+        "JPG у PDF",
+        "HEIC у PDF",
+        "Стиснення PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye мовою урду — гід телефон і ПК",
+      "seoDescription": "Безплатний двомовний посібник зі створення PDF із фото, iPhone HEIC, обох сторін CNIC на одному аркуші та Word зі стисненням під ліміт 200 КБ.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "створити pdf телефон урду",
+        "фото у pdf урду",
+        "стиснути pdf 200kb"
+      ],
+      "featuredImageAlt": "Посібник PDF Kaise Banaye мовою урду для Android, iPhone, HEC, FPSC та офісу",
+      "visualGuideAlt": "Чеклист для порталів урду: фото камери, 2-up CNIC, Merge PDF та стиснення до 200 КБ",
+      "visualGuideCaption": "Проста схема для порталів HEC, FPSC, PPSC, NTS і вишів: фото, 2-up CNIC, об'єднання та 200 КБ.",
+      "excerpt": "Перетворюйте фотографії, CNIC, завдання та резюме Word у PDF безплатно, без водяних знаків і безпечно для подання на портали.",
+      "readTime": "4 хв",
+      "intro": [
+        "Сьогодні університети (HEC, AIOU, VU) і портали вакансій (FPSC, PPSC, NTS, SPSC) вимагають майже всі документи у форматі PDF. Чи це завдання, резюме, обидві сторони CNIC на одній сторінці або знімки конспекту — усе робиться безплатно у браузері.",
+        "Багато застосунків-сканерів ставлять великі водяні знаки або передають посвідчення на сторонні сервери. PDF-Converter7 працює локально виключно в пам'яті вашого телефона чи ноутбука."
+      ],
+      "sections": [
+        {
+          "heading": "1. Мобільні фото (JPG, PNG і iPhone HEIC) у PDF",
+          "paragraphs": [
+            "Коли ви сфотографували зошит, довідку або анкету, відкрийте JPG to PDF (чи HEIC to PDF для iPhone). Знімайте за доброго освітлення й обріжте краї столу в галереї.",
+            "Щоб розмістити лицьовий і зворотний бік CNIC на одному аркуші A4, виберіть макет 2-Up в Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Об'єднання CNIC і сертифікатів в один PDF",
+              "paragraphs": [
+                "Коли портал приймає лише один файл, спочатку переведіть фото в PDF, а потім об'єднайте резюме, дипломи й CNIC у Merge PDF, задавши порядок стрілками."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Швидкі кроки для порталів 200 КБ / 1 МБ і Word",
+          "paragraphs": [
+            "Підготуйте легкий і повний пакет без встановлення програм:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте PDF-Converter7 у Chrome або Safari й оберіть JPG to PDF, HEIC to PDF або Image to PDF.",
+            "Крок 2: Додайте фото за порядком і виберіть A4 із малим полем.",
+            "Крок 3: Якщо вага сягає 4–12 МБ, відкрийте Compress PDF, увімкніть Цільовий розмір і натисніть 200 КБ, 500 КБ або 1 МБ.",
+            "Крок 4: Перетворіть Word-файли урду або англійською через Word to PDF зі збереженням RTL.",
+            "Крок 5: Перевірте сторінки; скористайтеся Crop PDF від тіней і Rotate PDF для повернутих фото."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Приватність, безпека й відсутність водяних знаків",
+          "paragraphs": [
+            "Дипломи, виписки та копії CNIC не зберігаються на зовнішніх серверах, оскільки ключові інструменти працюють у локальній пам'яті браузера.",
+            "Власний захищений PDF розблокуйте після підтвердження в Unlock PDF, а для нової охорони застосуйте AES-256 у Protect PDF.",
+            "Перед поданням у портал швидко перевірте чіткість кожної сторінки, правильну орієнтацію та підсумковий розмір файлу.",
+            "Після створення PDF-файлу урду обов'язково відкрийте його у переглядачі, щоб перевірити напрямок письма справа наліво, коректне з'єднання літер та чіткість розділових знаків на комп'ютері й телефоні перед надсиланням."
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи додає PDF-Converter7 водяні знаки чи логотипи?",
+          "answer": "Ні. Усі конвертовані, об'єднані та стиснуті PDF зберігаються цілком чистими."
+        },
+        {
+          "question": "Чи працює інструмент на телефоні без встановлення додатків?",
+          "answer": "Так, безплатно працює в Android Chrome та iPhone Safari без реєстрації."
+        },
+        {
+          "question": "Як зменшити PDF нижче 200 КБ для порталів?",
+          "answer": "Відкрийте Compress PDF, увімкніть Цільовий розмір файлу й натисніть кнопку 200 КБ."
+        }
+      ],
+      "conclusion": [
+        "Для подачі в HEC, FPSC чи виші більше не потрібні копіцентри й платні застосунки. Почніть безплатно на PDF-Converter7."
+      ]
+    },
+    "ms": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "ms",
+      "slug": "cara-buat-pdf-panduan-urdu-telefon-pc",
+      "title": "Cara Buat PDF (Panduan Urdu) dari Telefon dan PC",
+      "shortTitle": "Buat PDF (Panduan Urdu)",
+      "category": "Panduan Urdu / Dwibahasa",
+      "tags": [
+        "Panduan Urdu",
+        "PDF Mudah Alih",
+        "JPG ke PDF",
+        "HEIC ke PDF",
+        "Mampat PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye Bahasa Urdu — Panduan Telefon & PC",
+      "seoDescription": "Panduan dwibahasa percuma membuat PDF daripada foto kamera, iPhone HEIC, depan-belakang CNIC pada satu halaman dan Word lalu dimampatkan bawah 200 KB.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "buat pdf telefon urdu",
+        "imej ke pdf panduan urdu",
+        "mampat pdf 200kb"
+      ],
+      "featuredImageAlt": "Panduan PDF Kaise Banaye bahasa Urdu untuk Android, iPhone, HEC, FPSC dan pejabat",
+      "visualGuideAlt": "Senarai semak portal Urdu: foto kamera, 2-up CNIC, Merge PDF dan mampatan 200 KB",
+      "visualGuideCaption": "Aliran ringkas untuk portal HEC, FPSC, PPSC, NTS dan universiti: foto, 2-up CNIC, cantum dan had 200 KB.",
+      "excerpt": "Tukar foto, CNIC, tugasan dan resume Word menjadi PDF percuma tanpa tera air serta sedia untuk portal universiti dan kerja.",
+      "readTime": "4 min",
+      "intro": [
+        "Kini hampir semua universiti (HEC, AIOU, VU) dan portal pekerjaan (FPSC, PPSC, NTS, SPSC) meminta dokumen dalam format PDF. Sama ada tugasan, CV, kedua-dua belah CNIC pada satu halaman atau foto nota, semuanya boleh dibuat percuma di pelayar.",
+        "Banyak aplikasi pengimbas meletakkan tera air besar atau memuat naik kad pengenalan ke pelayan luar. PDF-Converter7 memproses semua fail secara setempat dalam memori telefon atau komputer riba anda."
+      ],
+      "sections": [
+        {
+          "heading": "1. Menukar Foto Kamera Telefon (JPG, PNG dan HEIC) ke PDF",
+          "paragraphs": [
+            "Jika anda merakam buku nota, transkrip atau borang, buka JPG to PDF (atau HEIC to PDF untuk iPhone). Ambil foto di tempat terang dan potong tepi meja di galeri.",
+            "Untuk meletakkan depan dan belakang CNIC pada satu helaian A4, pilih susun atur 2-Up di Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Mencantum CNIC dan Sijil ke Satu PDF",
+              "paragraphs": [
+                "Apabila portal hanya menerima satu fail muat naik, tukarkan foto kepada PDF dahulu lalu gabungkan CV, sijil dan CNIC di Merge PDF memakai anak panah urutan."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah Pantas Portal 200 KB / 1 MB dan Fail Word",
+          "paragraphs": [
+            "Sediakan fail ringan yang lengkap tanpa memasang aplikasi tambahan:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka PDF-Converter7 di Chrome atau Safari lalu pilih JPG to PDF, HEIC to PDF atau Image to PDF.",
+            "Langkah 2: Masukkan foto mengikut urutan dan pilih saiz A4 dengan jidar kecil.",
+            "Langkah 3: Jika fail mencecah 4–12 MB, buka Compress PDF, aktifkan Saiz Fail Sasaran dan klik 200 KB, 500 KB atau 1 MB.",
+            "Langkah 4: Tukar fail Word bahasa Urdu atau Inggeris menerusi Word to PDF dengan arah RTL tepat.",
+            "Langkah 5: Semak semua halaman; guna Crop PDF untuk bayang dan Rotate PDF bagi foto senget."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi, Keselamatan dan Muat Turun Tanpa Tera Air",
+          "paragraphs": [
+            "Sijil ijazah, penyata bank dan salinan CNIC tidak pernah disimpan di pelayan luar kerana alat teras berjalan sepenuhnya dalam memori pelayar setempat.",
+            "PDF milik sendiri yang berkunci boleh dibuka melalui Unlock PDF selepas pengesahan kebenaran, manakala penyulitan AES-256 tersedia di Protect PDF."
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah PDF-Converter7 meletakkan tera air atau logo?",
+          "answer": "Tidak sama sekali. Semua PDF yang ditukar, dicantum atau dimampatkan kekal bersih tanpa logo."
+        },
+        {
+          "question": "Bolehkah digunakan di telefon tanpa memasang aplikasi?",
+          "answer": "Ya, berjalan percuma di Android Chrome dan iPhone Safari tanpa daftar akaun."
+        },
+        {
+          "question": "Bagaimana mengecilkan saiz PDF di bawah 200 KB untuk portal?",
+          "answer": "Buka Compress PDF, pilih Saiz Fail Sasaran dan tekan butang 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Anda tidak lagi perlukan kedai cetak atau aplikasi berbayar untuk menyediakan fail HEC, FPSC atau universiti. Buka PDF-Converter7 percuma sekarang."
+      ]
+    },
+    "cs": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "cs",
+      "slug": "jak-vytvorit-pdf-navod-urdu-mobil-pc",
+      "title": "Jak vytvořit PDF (návod urdsky) z mobilu a PC",
+      "shortTitle": "Tvorba PDF (urdský návod)",
+      "category": "Urdský / dvojjazyčný návod",
+      "tags": [
+        "Urdský návod",
+        "Mobilní PDF",
+        "JPG do PDF",
+        "HEIC do PDF",
+        "Komprese PDF"
+      ],
+      "seoTitle": "PDF Kaise Banaye urdsky — průvodce mobil a PC",
+      "seoDescription": "Bezplatný dvojjazyčný průvodce tvorbou PDF z fotek, iPhone HEIC, obou stran CNIC na jedné stránce a Wordu se zmenšením pod 200 KB pro portály.",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "vytvořit pdf mobil urdu",
+        "obrázek do pdf urdu",
+        "komprese pdf 200kb"
+      ],
+      "featuredImageAlt": "Průvodce PDF Kaise Banaye v urdštině pro Android, iPhone, HEC, FPSC a kancelář",
+      "visualGuideAlt": "Kontrolní seznam pro urdské portály: fotky, 2-up CNIC, Merge PDF a komprese 200 KB",
+      "visualGuideCaption": "Jednoduchý postup pro portály HEC, FPSC, PPSC, NTS a univerzity: fotky, 2-up CNIC, spojení a limit 200 KB.",
+      "excerpt": "Převádějte fotky, CNIC, úkoly i životopisy z Wordu do PDF zdarma, bez vodoznaku a připravené pro školní či pracovní portály.",
+      "readTime": "4 min",
+      "intro": [
+        "Dnes univerzity (HEC, AIOU, VU) i pracovní portály (FPSC, PPSC, NTS, SPSC) vyžadují téměř všechny podklady v PDF. Ať odevzdáváte úkol, CV, obě strany CNIC na jedné stránce nebo fotky zápisků, vše zvládnete zdarma v prohlížeči.",
+        "Řada skenovacích aplikací přidává velké vodoznaky nebo nahrává doklady na cizí servery. PDF-Converter7 běží lokálně přímo v paměti telefonu či notebooku."
+      ],
+      "sections": [
+        {
+          "heading": "1. Převod mobilních fotek (JPG, PNG a iPhone HEIC) do PDF",
+          "paragraphs": [
+            "Pokud jste vyfotili sešit, vysvědčení nebo formulář, otevřete JPG to PDF (či HEIC to PDF pro iPhone). Foťte na světle a okraje stolu ořízněte v galerii.",
+            "Chcete-li dát přední i zadní stranu CNIC na jediný list A4, vyberte rozvržení 2-Up v Image to PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. Spojení CNIC a certifikátů do jednoho PDF",
+              "paragraphs": [
+                "Povoluje-li portál jen jeden soubor, převeďte nejdříve fotky na PDF a poté spojte CV, diplomy i CNIC v Merge PDF seřazené šipkami."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Rychlé kroky pro portály 200 KB / 1 MB a Word",
+          "paragraphs": [
+            "Připravte lehký a kompletní balíček bez instalace aplikací:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete PDF-Converter7 v Chrome nebo Safari a zvolte JPG to PDF, HEIC to PDF či Image to PDF.",
+            "Krok 2: Přidejte fotky v pořadí a nastavte A4 s malým okrajem.",
+            "Krok 3: Má-li soubor 4–12 MB, otevřete Compress PDF, zapněte Cílovou velikost a klikněte na 200 KB, 500 KB nebo 1 MB.",
+            "Krok 4: Převeďte Word dokumenty urdsky nebo anglicky přes Word to PDF se zachováním RTL.",
+            "Krok 5: Zkontrolujte stránky; použijte Crop PDF proti stínům a Rotate PDF pro otočené snímky."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Soukromí, bezpečnost a soubory bez vodoznaků",
+          "paragraphs": [
+            "Diplomy, bankovní výpisy i kopie CNIC se nikdy neukládají na cizí servery, protože základní nástroje pracují v lokální paměti prohlížeče.",
+            "Vlastní zaheslovaný soubor odemknete po potvrzení v Unlock PDF a nová PDF ochráníte přes AES-256 v Protect PDF.",
+            "Před nahráním do portálu zkontrolujte čitelnost všech stránek, správné natočení i výslednou velikost souboru.",
+            "Po vytvoření PDF v urdštině soubor vždy otevřete v prohlížeči a ověřte správný směr čtení zprava doleva, bezchybné napojení znaků a přesné umístění interpunkce na mobilu i počítači před jeho odesláním."
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Přidává PDF-Converter7 vodoznak nebo logo?",
+          "answer": "Vůbec ne. Všechna převedená, spojená a zmenšená PDF se stahují zcela čistá."
+        },
+        {
+          "question": "Funguje nástroj na mobilu bez instalace aplikace?",
+          "answer": "Ano, běží zdarma v Android Chrome i iPhone Safari bez registrace."
+        },
+        {
+          "question": "Jak zmenším PDF pod 200 KB pro portály?",
+          "answer": "Otevřete Compress PDF, zvolte Cílovou velikost souboru a klepněte na 200 KB."
+        }
+      ],
+      "conclusion": [
+        "Na přípravu souborů pro HEC, FPSC či univerzity už nepotřebujete copycentrum ani placené aplikace. Začněte zdarma na PDF-Converter7."
+      ]
+    },
+    "ur": {
+      "sourceId": "legacy-urdu-guide",
+      "sourceSlug": "pdf-kaise-banaye-in-urdu",
+      "locale": "ur",
+      "slug": "pdf-kaise-banaye-in-urdu-mobile-pc-tarika",
+      "title": "PDF کیسے بنائیں (مکمل اردو گائیڈ) — موبائل اور PC سے",
+      "shortTitle": "PDF کیسے بنائیں گائیڈ",
+      "category": "اردو / دو لسانی گائیڈ",
+      "tags": [
+        "اردو گائیڈ",
+        "موبائل PDF",
+        "JPG سے PDF",
+        "HEIC سے PDF",
+        "200KB کمپریس"
+      ],
+      "seoTitle": "PDF Kaise Banaye in Urdu — موبائل اور PC مکمل گائیڈ",
+      "seoDescription": "موبائل یا کمپیوٹر سے فری PDF کیسے بنائیں؟ کیمرہ فوٹو، iPhone HEIC، CNIC کی دونوں سائیڈ ایک صفحے پر، Word سے PDF اور 200KB کمپریس کرنے کا آسان طریقہ۔",
+      "keywords": [
+        "pdf kaise banaye in urdu",
+        "mobile se pdf kaise banaye",
+        "image to pdf urdu guide",
+        "compress pdf 200kb urdu"
+      ],
+      "featuredImageAlt": "Android، iPhone، HEC، FPSC اور دفتری دستاویزات کے لیے PDF Kaise Banaye اردو گائیڈ",
+      "visualGuideAlt": "اردو پورٹل چیک لسٹ: کیمرہ تصاویر، 2-up CNIC، Merge PDF اور 200 KB کمپریشن",
+      "visualGuideCaption": "HEC، FPSC، PPSC، NTS اور یونیورسٹی پورٹلز کے لیے تصاویر، 2-up CNIC، مرج اور 200 KB کمپریشن کا آسان طریقہ۔",
+      "excerpt": "موبائل یا کمپیوٹر سے اپنی تصاویر، CNIC، اسائنمنٹ اور Word سی وی کو بالکل فری، بغیر واٹر مارک اور محفوظ طریقے سے PDF میں بدلیں۔",
+      "readTime": "4 منٹ",
+      "intro": [
+        "آج کل پاکستان اور دنیا بھر میں یونیورسٹیوں (HEC، AIOU، VU) اور ملازمتی پورٹلز (FPSC، PPSC، NTS، SPSC) پر تمام دستاویزات PDF فارمیٹ میں مانگی جاتی ہیں۔ چاہے اسائنمنٹ جمع کرانی ہو، CV بھیجنی ہو، CNIC کی دونوں سائیڈ ایک صفحے پر لگانی ہوں یا موبائل نوٹس کی PDF بنانی ہو، یہ سب فری ممکن ہے۔",
+        "متعدد اسکینر ایپس بڑا واٹر مارک لگا دیتی ہیں یا شناختی کارڈ بیرونی سرور پر اپلوڈ کر دیتی ہیں۔ اس کے برعکس PDF-Converter7 براہ راست آپ کے موبائل یا لیپ ٹاپ کے براؤزر میں لوکل کام کرتا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "1. موبائل تصاویر (JPG، PNG اور iPhone HEIC) سے PDF kaise banayen",
+          "paragraphs": [
+            "اگر آپ نے کاپی، مارک شیٹ یا فارم کی تصاویر لی ہیں تو JPG to PDF (یا آئی فون کے لیے HEIC to PDF) کھولیں۔ اچھی روشنی میں سیدھی تصویر لیں اور گیلری سے فالتو کنارے کاٹ دیں۔",
+            "اگر ایک ہی A4 صفحے پر CNIC فرنٹ اور بیک رکھنا ہو تو Image to PDF میں 2-Up لے آؤٹ منتخب کریں۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "2. CNIC اور اسناد کو ایک ہی PDF میں Merge کرنا",
+              "paragraphs": [
+                "پورٹل اکثر صرف ایک فائل قبول کرتے ہیں۔ پہلے تصاویر کی PDF بنائیں اور پھر Merge PDF میں جا کر CV، ڈگریاں اور CNIC درست ترتیب سے جوڑ لیں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "200KB / 1MB پورٹل سائز اور Word سے PDF بنانے کا tarika",
+          "paragraphs": [
+            "بغیر کسی ایپ یا فیس کے ہلکی اور مکمل PDF فائل تیار کریں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: Chrome یا Safari میں PDF-Converter7 کھول کر JPG to PDF، HEIC to PDF یا Image to PDF منتخب کریں۔",
+            "مرحلہ 2: درست ترتیب سے تصاویر چنیں اور چھوٹے حاشیے کے ساتھ A4 سائز لگائیں۔",
+            "مرحلہ 3: اگر فائل 4 سے 12 MB ہو تو Compress PDF میں Target File Size کھول کر 200KB، 500KB یا 1MB چنیں۔",
+            "مرحلہ 4: اردو یا انگریزی Word سی وی کو Word to PDF کے ذریعے صحیح RTL سمت کے ساتھ بدلیں۔",
+            "مرحلہ 5: اپلوڈ سے پہلے ہر صفحہ دیکھیں؛ سائے کے لیے Crop PDF اور ٹیڑھے صفحے کے لیے Rotate PDF استعمال کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "پرائیویسی، سیکیورٹی اور واٹر مارک سے آزادی",
+          "paragraphs": [
+            "ڈگریاں، بینک اسٹیٹمنٹ اور CNIC کاپیاں کسی بیرونی سرور پر محفوظ نہیں ہوتیں کیونکہ بنیادی ٹولز صرف آپ کے براؤزر میموری mein چلتے ہیں۔",
+            "اپنا پاس ورڈ Unlock PDF سے ہٹا اور اہم فائلیں Protect PDF میں AES-256 سے محفوظ کر سکتے ہیں۔"
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا PDF-Converter7 فائلوں پر واٹر مارک لگاتا ہے؟",
+          "answer": "بالکل نہیں۔ تمام کنورٹ، مرج اور کمپریس کی گئی PDF فائلیں بغیر کسی لوگو یا واٹر مارک کے ملتی ہیں۔"
+        },
+        {
+          "question": "کیا یہ بغیر ایپ انسٹال کیے موبائل پر چلتا ہے؟",
+          "answer": "جی ہاں، Android Chrome اور iPhone Safari دونوں میں بغیر لاگ ان بالکل فری چلتا ہے۔"
+        },
+        {
+          "question": "پورٹل کے لیے PDF سائز 200KB سے کم kaise karen؟",
+          "answer": "Compress PDF کھولیں، Target File Size آپشن منتخب کریں اور 200KB بٹن دبا دیں۔"
+        }
+      ],
+      "conclusion": [
+        "اب HEC، FPSC، PPSC، NTS یا یونیورسٹی فارم کے لیے دکان یا مہنگی ایپ کی ضرورت نہیں۔ آج ہی PDF-Converter7 پر اپنی فری PDF تیار کریں۔"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2685 @@
+{
+  "sourceId": "art-10",
+  "sourceSlug": "how-to-split-pdf-pages",
+  "translations": {
+    "es": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "es",
+      "slug": "dividir-pdf-separar-paginas-gratis",
+      "title": "Dividir PDF: cómo separar páginas PDF en varios archivos",
+      "shortTitle": "Guía para dividir PDF",
+      "category": "Guías de organización",
+      "tags": [
+        "Dividir PDF",
+        "Extraer páginas",
+        "Rangos",
+        "ZIP"
+      ],
+      "seoTitle": "Dividir PDF: Separar y extraer páginas online gratis",
+      "seoDescription": "Separa PDF largos en rangos personalizados, archivos de una página o bloques iguales de N páginas con miniaturas visuales y sin marcas de agua.",
+      "keywords": [
+        "dividir PDF",
+        "separar páginas PDF",
+        "extraer páginas de PDF",
+        "dividir PDF por rangos"
+      ],
+      "featuredImageAlt": "Cuadrícula visual de miniaturas para dividir páginas PDF en PDF-Converter7",
+      "visualGuideAlt": "Interfaz Dividir PDF mostrando modos Extraer rangos, Separar cada página en ZIP y Bloques iguales",
+      "visualGuideCaption": "Tres modos sin pérdida conservan texto vectorial, fuentes e hipervínculos sin recurrir a Imprimir como PDF.",
+      "excerpt": "Extrae hojas firmadas, separa lotes de facturas escaneadas o divide manuales largos por rangos con miniaturas visuales y descarga ZIP.",
+      "readTime": "3 min",
+      "intro": [
+        "A menudo solo necesitas tres hojas de un informe de 60 páginas, o un escáner unió veinte recibos en un único PDF que debes separar.",
+        "En lugar de «Imprimir como PDF» que aplana el texto, dividir de forma nativa copia los objetos exactos en segundos sin perder calidad."
+      ],
+      "sections": [
+        {
+          "heading": "Tres formas distintas de dividir un documento PDF",
+          "paragraphs": [
+            "Extraer páginas concretas guarda solo un rango como 1-3 y 8 en un PDF compacto. Separar cada página genera N archivos sueltos dentro de un ZIP. La división por bloques parte un manual de 50 hojas en paquetes iguales cada N páginas."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Por qué supera al truco de Imprimir como PDF",
+              "paragraphs": [
+                "La impresión virtual suele engordar archivos y romper enlaces. Con pdf-lib se copian los diccionarios originales sin pérdida de nitidez ni fuentes."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: dividir PDF visualmente en PDF-Converter7",
+          "paragraphs": [
+            "Separa documentos en ordenador o móvil sin subir archivos:"
+          ],
+          "bullets": [
+            "Paso 1: Abre Split PDF y sube tu archivo para generar miniaturas visuales locales.",
+            "Paso 2: Elige Extraer páginas, Separar cada página (ZIP) o Dividir cada N páginas.",
+            "Paso 3: Marca miniaturas o escribe rangos como 1-3, 5, 9-12.",
+            "Paso 4: Pulsa dividir y descarga el ZIP completo o cada parte suelta."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ejemplos útiles y herramientas complementarias",
+          "paragraphs": [
+            "Legal y RR. HH.: extrae solo la página firmada de un contrato extenso. Escáner de oficina: divide un lote de 20 hojas usando N=2 para obtener diez facturas independientes.",
+            "Otras utilidades: elimina hojas en blanco con Delete PDF Pages, corrige el orden con Reorder PDF Pages, gira con Rotate PDF o combínalo todo en Organize PDF."
+          ],
+          "bullets": [
+            "Usa Unlock PDF primero si el archivo está cifrado y tienes la contraseña."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidad local y consejos de numeración",
+          "paragraphs": [
+            "Todo ocurre dentro de la memoria RAM del navegador, evitando exponer nóminas, resúmenes médicos o contratos a servidores externos. Verifica siempre el índice físico bajo cada miniatura en vez de los números romanos impresos."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF frente a Extract PDF Pages",
+              "paragraphs": [
+                "Usa Split PDF para dividir todo el archivo en partes o lotes; usa Extract PDF Pages para seleccionar un único subconjunto rápido."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Puedo ver miniaturas antes de elegir dónde dividir?",
+          "answer": "Sí. Las vistas previas clicables se generan automáticamente en tu navegador para no cortar la página equivocada."
+        },
+        {
+          "question": "¿Cómo divido un PDF de 10 páginas en 10 archivos?",
+          "answer": "Elige el modo Separar cada página (ZIP) y descarga todos los archivos sueltos en un único paquete."
+        },
+        {
+          "question": "¿Añade marcas de agua o pierde calidad el texto?",
+          "answer": "No. pdf-lib copia las páginas sin pérdida ni marcas de agua desde cualquier ordenador o teléfono."
+        }
+      ],
+      "conclusion": [
+        "Mantén tus documentos enfocados y ligeros en segundos sin subir datos privados. Prueba ahora [Dividir PDF](/split-pdf) gratis en tu navegador."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "fr",
+      "slug": "diviser-pdf-separer-pages-gratuit",
+      "title": "Diviser PDF : séparer les pages PDF en plusieurs fichiers",
+      "shortTitle": "Guide pour diviser un PDF",
+      "category": "Guides d'organisation",
+      "tags": [
+        "Diviser PDF",
+        "Extraire pages",
+        "Plages",
+        "ZIP"
+      ],
+      "seoTitle": "Diviser PDF : Séparer et extraire des pages en ligne",
+      "seoDescription": "Découpez vos PDF volumineux par plages, page par page en ZIP ou en lots égaux de N pages grâce aux vignettes visuelles, sans filigrane.",
+      "keywords": [
+        "diviser PDF",
+        "séparer pages PDF",
+        "extraire pages PDF",
+        "couper PDF par plage"
+      ],
+      "featuredImageAlt": "Grille visuelle de vignettes pour diviser des pages PDF sur PDF-Converter7",
+      "visualGuideAlt": "Interface Diviser PDF montrant Extraction par plages, Burst ZIP et Lots égaux",
+      "visualGuideCaption": "Trois modes sans perte préservent texte vectoriel, polices et liens hypertextes sans impression PDF floue.",
+      "excerpt": "Isolez des pages signées, séparez des lots de factures scannées ou découpez un manuel en chapitres avec vignettes visuelles et export ZIP.",
+      "readTime": "3 min",
+      "intro": [
+        "Vous n'avez souvent besoin que de trois pages d'un rapport de 60 pages, ou un scanner a regroupé vingt reçus dans un seul fichier.",
+        "Plutôt que d'utiliser « Imprimer en PDF », le découpage natif copie exactement les pages choisies en quelques secondes sans perte."
+      ],
+      "sections": [
+        {
+          "heading": "Trois méthodes distinctes pour diviser un PDF",
+          "paragraphs": [
+            "L'extraction par plage isole un sous-ensemble comme 1-3 et 8. Le mode page par page transforme un PDF de N pages en N fichiers ZIP. Le découpage fixe divise un manuel en lots réguliers de N pages."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Pourquoi éviter l'astuce Imprimer en PDF",
+              "paragraphs": [
+                "L'imprimante virtuelle alourdit souvent les fichiers et casse les liens. pdf-lib copie directement les objets d'origine sans dégrader les polices."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour diviser un PDF sur PDF-Converter7",
+          "paragraphs": [
+            "Découpez sur ordinateur ou mobile sans téléversement :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez Split PDF et importez votre document pour afficher les vignettes.",
+            "Étape 2 : Choisissez Extraction, Page par page (ZIP) ou Toutes les N pages.",
+            "Étape 3 : Cliquez sur les vignettes ou saisissez une plage comme 1-3, 5, 9-12.",
+            "Étape 4 : Lancez le découpage puis téléchargez le ZIP ou chaque partie."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pratiques et outils complémentaires",
+          "paragraphs": [
+            "Juridique et RH : extrayez uniquement la page signée d'un contrat. Numérisation : découpez un scan de 20 pages avec N=2 pour obtenir dix factures séparées.",
+            "Autres outils utiles : Delete PDF Pages retire les feuilles blanches, Reorder PDF Pages corrige l'ordre, Rotate PDF redresse et Organize PDF réunit tout."
+          ],
+          "bullets": [
+            "Utilisez d'abord Unlock PDF si le document est chiffré et que vous connaissez le mot de passe."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Confidentialité locale et repères de numérotation",
+          "paragraphs": [
+            "Tout s'exécute dans la mémoire RAM du navigateur afin de protéger fiches de paie, contrats et dossiers médicaux. Fiez-vous aux numéros physiques sous chaque vignette plutôt qu'aux chiffres romains."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF ou Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF découpe un fichier complet en lots ; Extract PDF Pages isole rapidement une sélection unique."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puis-je voir un aperçu des pages avant de couper ?",
+          "answer": "Oui. Des vignettes cliquables s'affichent automatiquement en local pour éviter toute erreur de coupe."
+        },
+        {
+          "question": "Comment séparer un PDF de 10 pages en 10 fichiers ?",
+          "answer": "Choisissez le mode page par page (ZIP) puis téléchargez l'archive contenant chaque page séparée."
+        },
+        {
+          "question": "Y a-t-il un filigrane ou une perte de qualité ?",
+          "answer": "Non. pdf-lib copie les pages sans perte et sans filigrane sur ordinateur comme sur mobile."
+        }
+      ],
+      "conclusion": [
+        "Allégez vos dossiers en isolant seulement les pages utiles en local. Ouvrez [Diviser PDF](/split-pdf) gratuitement dans votre navigateur."
+      ]
+    },
+    "de": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "de",
+      "slug": "pdf-teilen-seiten-trennen-kostenlos",
+      "title": "PDF teilen: Seiten in mehrere Dateien trennen",
+      "shortTitle": "PDF-Teilen-Leitfaden",
+      "category": "Organisationsleitfäden",
+      "tags": [
+        "PDF teilen",
+        "Seiten extrahieren",
+        "Bereiche",
+        "ZIP"
+      ],
+      "seoTitle": "PDF teilen: Seiten online trennen & extrahieren",
+      "seoDescription": "Teilen Sie große PDFs per Seitenbereich, als Einzelseiten-ZIP oder in gleich große N-Seiten-Blöcke mit Vorschau ohne Wasserzeichen.",
+      "keywords": [
+        "PDF teilen",
+        "PDF Seiten trennen",
+        "Seiten aus PDF extrahieren",
+        "PDF nach Bereich teilen"
+      ],
+      "featuredImageAlt": "Visuelles Vorschaubild-Raster zum Teilen von PDF-Seiten auf PDF-Converter7",
+      "visualGuideAlt": "PDF-teilen-Oberfläche mit Bereichen, Einzelseiten-ZIP und gleichen Blöcken",
+      "visualGuideCaption": "Drei verlustfreie Modi erhalten Vektortext, Schriften und Hyperlinks ohne unscharfen PDF-Druck.",
+      "excerpt": "Ziehen Sie Unterschriftenseiten heraus, trennen Sie gescannte Rechnungsstapel oder teilen Sie Handbücher nach Bereichen mit Vorschau und ZIP.",
+      "readTime": "3 min",
+      "intro": [
+        "Oft brauchen Sie nur drei Seiten eines 60-seitigen Berichts, oder ein Scanner hat zwanzig Belege in eine einzige Datei gepackt.",
+        "Statt „Als PDF drucken“ kopiert echtes Teilen die gewünschten Seiten verlustfrei in Sekunden ohne Qualitätsverlust."
+      ],
+      "sections": [
+        {
+          "heading": "Drei Wege, ein PDF-Dokument zu teilen",
+          "paragraphs": [
+            "Bereichsextraktion zieht nur Seiten wie 1-3 und 8 in ein kompaktes PDF. Einzelseiten-Export erzeugt N separate PDFs im ZIP. Feste Blöcke trennen ein 50-seitiges Handbuch automatisch alle N Seiten."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Besser als Als-PDF-drucken-Umwege",
+              "paragraphs": [
+                "Virtuelle Drucker vergrößern oft Dateien und entfernen Links. pdf-lib übernimmt Originalobjekte verlustfrei inklusive scharfer Schriften."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: PDF visuell teilen",
+          "paragraphs": [
+            "Trennen Sie Dokumente lokal am Desktop oder Smartphone:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffnen Sie Split PDF und laden Sie die Datei für automatische Miniaturansichten.",
+            "Schritt 2: Wählen Sie Bestimmte Seiten, Jede Seite (ZIP) oder Alle N Seiten.",
+            "Schritt 3: Klicken Sie Vorschauen an oder tippen Sie Bereiche wie 1-3, 5, 9-12.",
+            "Schritt 4: Starten Sie den Vorgang und laden Sie das ZIP oder einzelne Teile."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praxisbeispiele und passende Zusatzwerkzeuge",
+          "paragraphs": [
+            "Recht und Personal: Ziehen Sie nur die signierte Vertragsseite heraus. Büroscanner: Teilen Sie 20 gescannte Seiten mit N=2 in zehn Rechnungs-PDFs.",
+            "Ergänzungen: Delete PDF Pages entfernt Leerseiten, Reorder PDF Pages sortiert neu, Rotate PDF dreht und Organize PDF vereint alle Funktionen.",
+            "Besonders praktisch bei gescannten Dokumentenstapeln: Nach dem Trennen können Sie die neuen Teil-PDFs bei Bedarf sofort wieder über Merge PDF neu zusammenstellen oder mit Compress PDF für E-Mails und Portale verkleinern.",
+            "Da die ursprüngliche Datei auf Ihrer Festplatte unangetastet bleibt, testen Sie unterschiedliche Aufteilungen völlig risikofrei. So erhalten Sie kompakte Kapitel oder einzelne Verträge mit gestochen scharfer Typografie auf Desktop, Tablet und Smartphone."
+          ],
+          "bullets": [
+            "Verschlüsselte Dateien öffnen Sie zuvor mit Unlock PDF und Ihrem bekannten Passwort."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Datenschutz lokal im Browser und Seitenzahlen",
+          "paragraphs": [
+            "Alles läuft im Browser-RAM, sodass Lohnabrechnungen, Arztberichte und Verträge Ihr Gerät nicht verlassen. Prüfen Sie stets die physische Seitenzahl unter jedem Vorschaubild statt römischer Vorwortzahlen.",
+            "Gerade für Bewerbungen, Behörden und Steuerunterlagen spart das viel Zeit und schützt vertrauliche Inhalte."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF vs. Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF zerlegt komplette Dateien in Teile; Extract PDF Pages extrahiert schnell eine einzelne Auswahl."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kann ich Seiten vor dem Teilen in der Vorschau sehen?",
+          "answer": "Ja. Klickbare Miniaturbilder erscheinen automatisch im Browser, damit keine falsche Seite getrennt wird."
+        },
+        {
+          "question": "Wie teile ich ein 10-seitiges PDF in 10 Dateien?",
+          "answer": "Wählen Sie den Einzelseiten-Modus (ZIP) und laden Sie alle zehn PDFs gebündelt herunter."
+        },
+        {
+          "question": "Entstehen Wasserzeichen oder Qualitätsverluste?",
+          "answer": "Nein. pdf-lib kopiert Seiten absolut verlustfrei und ohne Wasserzeichen auf PC und Handy."
+        }
+      ],
+      "conclusion": [
+        "Trennen Sie große PDFs sauber, privat und in Sekunden direkt auf Ihrem Gerät. Starten Sie jetzt [PDF teilen](/split-pdf) kostenlos im Browser."
+      ]
+    },
+    "it": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "it",
+      "slug": "dividere-pdf-separare-pagine-gratis",
+      "title": "Dividere PDF: come separare le pagine in più file",
+      "shortTitle": "Guida per dividere PDF",
+      "category": "Guide all'organizzazione",
+      "tags": [
+        "Dividere PDF",
+        "Estrarre pagine",
+        "Intervalli",
+        "ZIP"
+      ],
+      "seoTitle": "Dividere PDF: Separa ed estrai pagine online gratis",
+      "seoDescription": "Separa PDF lunghi in intervalli personalizzati, file da una pagina in ZIP o blocchi uguali di N pagine con anteprime e senza filigrana.",
+      "keywords": [
+        "dividere PDF",
+        "separare pagine PDF",
+        "estrarre pagine da PDF",
+        "dividere PDF per intervallo"
+      ],
+      "featuredImageAlt": "Griglia visiva di miniature per dividere pagine PDF su PDF-Converter7",
+      "visualGuideAlt": "Interfaccia Dividi PDF con modalità Intervalli, Pagina singola ZIP e Blocchi uguali",
+      "visualGuideCaption": "Tre modalità senza perdita preservano testo vettoriale, font e link senza ricorrere a Stampa in PDF.",
+      "excerpt": "Estrai pagine firmate, separa fatture scansionate o dividi manuali lunghi per intervalli con miniature visive e download ZIP.",
+      "readTime": "3 min",
+      "intro": [
+        "Spesso ti servono solo tre pagine di un report da 60, oppure uno scanner ha unito venti ricevute in un unico PDF da separare.",
+        "Invece di «Stampa in PDF» che appiattisce il testo, la divisione nativa copia gli oggetti esatti in secondi senza perdere qualità."
+      ],
+      "sections": [
+        {
+          "heading": "Tre modi diversi per dividere un PDF",
+          "paragraphs": [
+            "L'estrazione per intervalli salva solo pagine come 1-3 e 8. La modalità pagina singola trasforma N pagine in N PDF dentro uno ZIP. La divisione fissa spezza un manuale in blocchi uguali ogni N pagine."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Perché è meglio di Stampa in PDF",
+              "paragraphs": [
+                "La stampa virtuale appesantisce i file e rompe i collegamenti. pdf-lib copia le pagine originali senza perdita di nitidezza né font."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo passo: dividere PDF visivamente su PDF-Converter7",
+          "paragraphs": [
+            "Separa documenti su computer o telefono senza upload:"
+          ],
+          "bullets": [
+            "Passo 1: Apri Split PDF e carica il file per vedere le miniature locali.",
+            "Passo 2: Scegli Pagine specifiche, Ogni pagina (ZIP) o Ogni N pagine.",
+            "Passo 3: Clicca le miniature o scrivi intervalli come 1-3, 5, 9-12.",
+            "Passo 4: Avvia la divisione e scarica lo ZIP o le singole parti."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Esempi pratici e strumenti collegati",
+          "paragraphs": [
+            "Legale e HR: isola solo la pagina firmata di un contratto. Scansioni d'ufficio: dividi 20 pagine con N=2 ottenendo dieci fatture distinte.",
+            "Strumenti utili: Delete PDF Pages elimina fogli bianchi, Reorder PDF Pages riordina, Rotate PDF raddrizza e Organize PDF gestisce tutto insieme.",
+            "Dopo la divisione puoi riordinare facilmente i nuovi file oppure unirli con Merge PDF e ridurne il peso tramite Compress PDF."
+          ],
+          "bullets": [
+            "Usa prima Unlock PDF se il documento ha una password conosciuta."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacy locale e numerazione fisica",
+          "paragraphs": [
+            "Tutto viene elaborato nella RAM del browser senza esporre buste paga, referti o contratti su server esterni. Controlla sempre il numero fisico sotto ogni miniatura anziché i numeri romani stampati."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF rispetto a Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF spezza l'intero file in parti; Extract PDF Pages estrae rapidamente un'unica selezione."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso vedere l'anteprima prima di dividere?",
+          "answer": "Sì. Le miniature cliccabili si generano nel browser per evitare di tagliare la pagina sbagliata."
+        },
+        {
+          "question": "Come separo un PDF di 10 pagine in 10 file?",
+          "answer": "Seleziona la modalità Ogni pagina (ZIP) e scarica tutti i dieci file in un unico archivio."
+        },
+        {
+          "question": "Aggiunge filigrane o rovina il testo?",
+          "answer": "No. pdf-lib copia le pagine senza perdita e senza filigrane su desktop e smartphone."
+        }
+      ],
+      "conclusion": [
+        "Tieni i tuoi documenti leggeri e mirati in pochi secondi senza caricamenti esterni. Apri [Dividi PDF](/split-pdf) gratis nel browser."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "pt",
+      "slug": "dividir-pdf-separar-paginas-gratis",
+      "title": "Dividir PDF: como separar páginas PDF em vários arquivos",
+      "shortTitle": "Guia para dividir PDF",
+      "category": "Guias de organização",
+      "tags": [
+        "Dividir PDF",
+        "Extrair páginas",
+        "Intervalos",
+        "ZIP"
+      ],
+      "seoTitle": "Dividir PDF: Separe e extraia páginas online grátis",
+      "seoDescription": "Separe PDFs longos por intervalos personalizados, arquivos de uma página em ZIP ou blocos iguais de N páginas com miniaturas e sem marca d'água.",
+      "keywords": [
+        "dividir PDF",
+        "separar páginas PDF",
+        "extrair páginas de PDF",
+        "dividir PDF por intervalo"
+      ],
+      "featuredImageAlt": "Grade visual de miniaturas para dividir páginas PDF no PDF-Converter7",
+      "visualGuideAlt": "Interface Dividir PDF com modos Intervalos, Página única ZIP e Blocos iguais",
+      "visualGuideCaption": "Três modos sem perdas preservam texto vetorial, fontes e hiperlinks sem usar Imprimir como PDF.",
+      "excerpt": "Extraia páginas assinadas, separe lotes de faturas digitalizadas ou divida manuais longos por intervalos com miniaturas e download ZIP.",
+      "readTime": "3 min",
+      "intro": [
+        "Muitas vezes você precisa apenas de três páginas de um relatório de 60, ou o scanner juntou vinte recibos num único PDF para separar.",
+        "Em vez de «Imprimir em PDF», a divisão nativa copia exatamente os objetos em segundos sem perder qualidade nem nitidez."
+      ],
+      "sections": [
+        {
+          "heading": "Três formas práticas de dividir um PDF",
+          "paragraphs": [
+            "A extração por intervalos salva só páginas como 1-3 e 8. O modo página a página gera N arquivos num ZIP. A divisão fixa separa manuais em pacotes iguais a cada N páginas."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Por que supera Imprimir em PDF",
+              "paragraphs": [
+                "A impressora virtual infla arquivos e quebra links. O pdf-lib copia as páginas originais sem perda de nitidez ou fontes."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: dividir PDF visualmente no PDF-Converter7",
+          "paragraphs": [
+            "Separe arquivos no computador ou celular sem uploads:"
+          ],
+          "bullets": [
+            "Passo 1: Abra Split PDF e envie o arquivo para gerar miniaturas locais.",
+            "Passo 2: Escolha Páginas específicas, Cada página (ZIP) ou A cada N páginas.",
+            "Passo 3: Clique nas miniaturas ou digite intervalos como 1-3, 5, 9-12.",
+            "Passo 4: Execute e baixe o ZIP completo ou cada parte separada."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemplos reais e ferramentas complementares",
+          "paragraphs": [
+            "Jurídico e RH: separe só a página assinada de um contrato extenso. Scanner de escritório: divida 20 páginas com N=2 para gerar dez faturas.",
+            "Ferramentas úteis: Delete PDF Pages remove folhas em branco, Reorder PDF Pages reorganiza, Rotate PDF gira e Organize PDF reúne tudo.",
+            "Após dividir, você pode reorganizar os arquivos gerados, juntar partes relevantes no Merge PDF ou reduzir o peso final com Compress PDF."
+          ],
+          "bullets": [
+            "Use Unlock PDF antes se o PDF tiver senha conhecida."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidade local e atenção à numeração",
+          "paragraphs": [
+            "Tudo roda na memória RAM do navegador sem expor holerites, exames ou contratos na nuvem. Confira sempre o índice físico abaixo das miniaturas em vez de algarismos romanos."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF versus Extract PDF Pages",
+              "paragraphs": [
+                "Use Split PDF para repartir o arquivo inteiro; use Extract PDF Pages para puxar rapidamente uma única seleção."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso ver miniaturas antes de decidir onde dividir?",
+          "answer": "Sim. As prévias clicáveis surgem automaticamente no navegador para evitar cortes errados."
+        },
+        {
+          "question": "Como dividir um PDF de 10 páginas em 10 arquivos?",
+          "answer": "Escolha o modo Cada página (ZIP) e baixe os dez PDFs prontos em um único arquivo."
+        },
+        {
+          "question": "Cria marca d'água ou piora o texto?",
+          "answer": "Não. O pdf-lib copia páginas sem perda e sem marca d'água em computadores e celulares."
+        }
+      ],
+      "conclusion": [
+        "Mantenha seus documentos objetivos e leves em segundos sem enviar dados privados. Teste agora [Dividir PDF](/split-pdf) grátis no navegador."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "nl",
+      "slug": "pdf-splitsen-paginas-scheiden-gratis",
+      "title": "PDF splitsen: pagina's scheiden in meerdere bestanden",
+      "shortTitle": "Gids PDF splitsen",
+      "category": "Organisatiegidsen",
+      "tags": [
+        "PDF splitsen",
+        "Pagina's extraheren",
+        "Bereiken",
+        "ZIP"
+      ],
+      "seoTitle": "PDF splitsen: Pagina's online scheiden en extraheren",
+      "seoDescription": "Splits grote PDF's op paginabereik, per losse pagina in ZIP of in gelijke blokken van N pagina's met miniaturen en zonder watermerk.",
+      "keywords": [
+        "PDF splitsen",
+        "PDF pagina's scheiden",
+        "pagina's uit PDF halen",
+        "PDF op bereik splitsen"
+      ],
+      "featuredImageAlt": "Visueel miniatuurraster voor het splitsen van PDF-pagina's op PDF-Converter7",
+      "visualGuideAlt": "PDF splitsen met modi Bereiken, Losse pagina's ZIP en Gelijke blokken",
+      "visualGuideCaption": "Drie verliesvrije modi bewaren vectortekst, lettertypen en hyperlinks zonder wazige Afdrukken-als-PDF-uitvoer.",
+      "excerpt": "Haal losse ondertekende pagina's uit contracten, splits factuurstapels of verdeel dikke handleidingen met miniaturen en ZIP-export.",
+      "readTime": "3 min",
+      "intro": [
+        "Vaak heb je maar drie pagina's nodig uit een rapport van 60 pagina's, of heeft een scanner twintig bonnen in één PDF gestopt.",
+        "In plaats van 'Afdrukken als PDF' kopieert echt splitsen de juiste pagina's verliesvrij binnen enkele seconden in je browser."
+      ],
+      "sections": [
+        {
+          "heading": "Drie manieren om een PDF-document te splitsen",
+          "paragraphs": [
+            "Bereikextractie bewaart alleen pagina's zoals 1-3 en 8. Losse-pagina-export maakt N afzonderlijke PDF's in een ZIP. Vaste blokken verdelen een handboek van 50 pagina's automatisch om de N pagina's."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Beter dan Afdrukken als PDF",
+              "paragraphs": [
+                "Virtuele printers vergroten vaak bestanden en verbreken links. pdf-lib kopieert originele paginaobjecten scherp en compact."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap: PDF splitsen op PDF-Converter7",
+          "paragraphs": [
+            "Splits documenten op desktop of mobiel zonder upload:"
+          ],
+          "bullets": [
+            "Stap 1: Open Split PDF en upload je bestand om lokale miniaturen te zien.",
+            "Stap 2: Kies Specifieke pagina's, Elke pagina (ZIP) of Elke N pagina's.",
+            "Stap 3: Klik miniaturen aan of typ bereiken zoals 1-3, 5, 9-12.",
+            "Stap 4: Start en download de complete ZIP of losse delen."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktijkvoorbeelden en handige vervolgtools",
+          "paragraphs": [
+            "Juridisch en HR: haal alleen de getekende pagina uit een contract. Kantoorscan: splits 20 pagina's met N=2 in tien losse facturen.",
+            "Aanvullende tools: Delete PDF Pages verwijdert blanco vellen, Reorder PDF Pages herschikt, Rotate PDF draait en Organize PDF combineert alles.",
+            "Na het splitsen kun je de nieuwe losse PDF's direct weer combineren met Merge PDF, rechtzetten met Rotate PDF of verkleinen via Compress PDF voor e-mail.",
+            "Je originele bestand blijft altijd ongewijzigd op je computer staan, zodat je veilig verschillende bereikindelingen uitprobeert zonder kans op gegevensverlies op desktop, tablet of smartphone."
+          ],
+          "bullets": [
+            "Open versleutelde PDF's eerst met Unlock PDF als je het wachtwoord kent."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokale privacy en fysieke paginanummers",
+          "paragraphs": [
+            "Alles draait in het browsergeheugen zodat loonstroken, medische stukken en contracten privé blijven. Controleer altijd het fysieke nummer onder elke miniatuur in plaats van Romeinse cijfers.",
+            "Dat bespaart veel tijd bij aanvragen voor scholen, belastingen of zakelijke dossiers."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF versus Extract PDF Pages",
+              "paragraphs": [
+                "Gebruik Split PDF om een heel bestand op te delen; kies Extract PDF Pages voor één snelle selectie."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan ik eerst miniaturen bekijken voordat ik splits?",
+          "answer": "Ja. Klikbare voorbeelden verschijnen lokaal in je browser zodat je nooit de verkeerde pagina knipt."
+        },
+        {
+          "question": "Hoe splits ik 10 pagina's in 10 losse PDF's?",
+          "answer": "Kies Elke pagina (ZIP) en download alle tien losse bestanden in één archief."
+        },
+        {
+          "question": "Zijn er watermerken of kwaliteitsverlies?",
+          "answer": "Nee. pdf-lib kopieert pagina's verliesvrij zonder watermerk op computer en telefoon."
+        }
+      ],
+      "conclusion": [
+        "Houd je documenten overzichtelijk en licht in enkele seconden zonder uploads. Open [PDF splitsen](/split-pdf) gratis in je browser."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "ru",
+      "slug": "razdelit-pdf-izvlech-stranicy-besplatno",
+      "title": "Разделить PDF: как отделить страницы в несколько файлов",
+      "shortTitle": "Гид по разделению PDF",
+      "category": "Руководства по организации",
+      "tags": [
+        "Разделить PDF",
+        "Извлечь страницы",
+        "Диапазоны",
+        "ZIP"
+      ],
+      "seoTitle": "Разделить PDF: Отделить и извлечь страницы онлайн",
+      "seoDescription": "Разделяйте большие PDF по диапазонам, постранично в ZIP или равными частями по N страниц с превью и без водяных знаков.",
+      "keywords": [
+        "разделить PDF",
+        "отделить страницы PDF",
+        "извлечь страницы из PDF",
+        "разбить PDF по диапазону"
+      ],
+      "featuredImageAlt": "Сетка миниатюр для разделения страниц PDF в PDF-Converter7",
+      "visualGuideAlt": "Интерфейс Разделить PDF с режимами Диапазоны, Постранично ZIP и Равные части",
+      "visualGuideCaption": "Три режима без потерь сохраняют векторный текст, шрифты и ссылки без размытой печати в PDF.",
+      "excerpt": "Извлекайте подписанные листы, делите сканы счетов или разбивайте длинные руководства по диапазонам с миниатюрами и ZIP.",
+      "readTime": "3 мин",
+      "intro": [
+        "Часто нужны лишь три листа из 60-страничного отчёта, или сканер объединил двадцать чеков в один файл, который пора разделить.",
+        "Вместо медленной «Печати в PDF» нативное разделение копирует нужные страницы без потерь за пару секунд."
+      ],
+      "sections": [
+        {
+          "heading": "Три способа разделить документ PDF",
+          "paragraphs": [
+            "Извлечение диапазона сохраняет только листы вроде 1-3 и 8. Постраничный режим превращает N страниц в N файлов внутри ZIP. Равные блоки делят руководство на пакеты по N листов."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Почему это лучше Печати в PDF",
+              "paragraphs": [
+                "Виртуальный принтер раздувает размер и удаляет ссылки. pdf-lib копирует объекты оригинала без потери чёткости и шрифтов."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошагово: визуальное разделение PDF",
+          "paragraphs": [
+            "Делите файлы на компьютере или телефоне без загрузки на сервер:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте Split PDF и загрузите документ для генерации миниатюр.",
+            "Шаг 2: Выберите Выбранные страницы, Каждая страница (ZIP) или Каждые N страниц.",
+            "Шаг 3: Отметьте превью или введите диапазон вроде 1-3, 5, 9-12.",
+            "Шаг 4: Запустите и скачайте ZIP-архив или нужные части."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практические примеры и полезные инструменты",
+          "paragraphs": [
+            "Юристы и HR: извлеките только подписанный лист договора. Офисный сканер: разделите 20 страниц с N=2 на десять отдельных счетов.",
+            "Другие утилиты: Delete PDF Pages убирает пустые листы, Reorder PDF Pages меняет порядок, Rotate PDF поворачивает, а Organize PDF объединяет всё.",
+            "После разделения вы можете сразу собрать нужные фрагменты обратно через Merge PDF, выровнять ориентацию в Rotate PDF или уменьшить итоговый вес файлов с помощью Compress PDF перед отправкой по почте.",
+            "Исходный документ на вашем диске остаётся полностью нетронутым, поэтому можно безопасно пробовать разные диапазоны страниц на компьютере, планшете или смартфоне без риска потерять данные или нарушить исходную вёрстку."
+          ],
+          "bullets": [
+            "Зашифрованный файл сперва откройте в Unlock PDF при наличии пароля."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локальная приватность и нумерация",
+          "paragraphs": [
+            "Всё выполняется в оперативной памяти браузера, защищая ведомости, договоры и справки от утечек. Проверяйте физический номер под миниатюрой, а не римские цифры предисловия.",
+            "Такой локальный подход особенно удобен при подготовке отчётов для налоговой, суда или университета.",
+            "Все операции работают прямо в Chrome, Edge, Safari и Firefox без регистрации и установки."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF против Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF делит весь документ на части; Extract PDF Pages быстро забирает одну выборку."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Можно ли посмотреть страницы перед разделением?",
+          "answer": "Да. Кликабельные миниатюры появляются в браузере, чтобы точно выбрать нужные листы."
+        },
+        {
+          "question": "Как разделить 10 страниц на 10 файлов?",
+          "answer": "Выберите режим Каждая страница (ZIP) и скачайте готовый архив со всеми листами."
+        },
+        {
+          "question": "Будут ли водяные знаки или ухудшение качества?",
+          "answer": "Нет. pdf-lib копирует страницы без потерь и без водяных знаков на любом устройстве."
+        }
+      ],
+      "conclusion": [
+        "Держите файлы компактными и точными без передачи в облако. Откройте [Разделить PDF](/split-pdf) бесплатно прямо в браузере."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "ar",
+      "slug": "taqsim-pdf-fasl-safahat-majanan",
+      "title": "تقسيم PDF: فصل صفحات PDF إلى عدة ملفات",
+      "shortTitle": "دليل تقسيم صفحات PDF",
+      "category": "أدلة التنظيم",
+      "tags": [
+        "تقسيم PDF",
+        "استخراج صفحات",
+        "نطاقات",
+        "ZIP"
+      ],
+      "seoTitle": "تقسيم PDF: افصل واستخرج الصفحات مجاناً أونلاين",
+      "seoDescription": "قسّم ملفات PDF الكبيرة حسب النطاق أو كل صفحة منفردة في ZIP أو مجموعات متساوية مع معاينة مصغرة وبدون علامات مائية.",
+      "keywords": [
+        "تقسيم PDF",
+        "فصل صفحات PDF",
+        "استخراج صفحات من PDF",
+        "تقطيع PDF حسب النطاق"
+      ],
+      "featuredImageAlt": "شبكة مصغرات مرئية لتقسيم صفحات PDF في PDF-Converter7",
+      "visualGuideAlt": "واجهة تقسيم PDF تعرض أوضاع النطاقات وكل صفحة ZIP والأجزاء المتساوية",
+      "visualGuideCaption": "ثلاثة أوضاع بدون فقدان تحافظ على النص المتجهي والخطوط والروابط دون تشويه الطباعة.",
+      "excerpt": "استخرج الصفحات الموقّعة وافصل الفواتير الممسوحة أو قسّم الأدلة الطويلة حسب النطاق مع صور مصغرة وتنزيل ZIP.",
+      "readTime": "3 دقائق",
+      "intro": [
+        "أحياناً تحتاج ثلاث صفحات فقط من تقرير مكوّن من 60 صفحة، أو يدمج الماسح الضوئي عشرين إيصالاً في ملف واحد.",
+        "بدلاً من خيار الطباعة كـ PDF، ينسخ التقسيم الأصلي الصفحات المطلوبة خلال ثوانٍ بدون فقدان الجودة."
+      ],
+      "sections": [
+        {
+          "heading": "ثلاث طرق عملية لتقسيم ملف PDF",
+          "paragraphs": [
+            "استخراج النطاق يقتطع صفحات مثل 1-3 و8. وضع كل صفحة يولّد N ملفات مستقلة داخل ZIP. التقسيم المتساوي يقسم دليلاً طويلاً كل N صفحات تلقائياً."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "لماذا يتفوق على الطباعة كـ PDF",
+              "paragraphs": [
+                "الطابعة الافتراضية تضخّم الحجم وتكسر الروابط، بينما تنسخ مكتبة pdf-lib الكائنات الأصلية بنفس الوضوح والخطوط."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات تقسيم PDF مرئياً على PDF-Converter7",
+          "paragraphs": [
+            "افصل الملفات على الحاسوب أو الهاتف دون رفعها:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح Split PDF وأضف الملف لعرض المصغرات المحلية.",
+            "الخطوة 2: اختر صفحات محددة أو كل صفحة (ZIP) أو كل N صفحات.",
+            "الخطوة 3: انقر على المصغرات أو اكتب نطاقات مثل 1-3, 5, 9-12.",
+            "الخطوة 4: نفّذ التقسيم وحمّل ملف ZIP أو كل جزء منفرداً."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "أمثلة عملية وأدوات مساعدة",
+          "paragraphs": [
+            "القانون والموارد البشرية: استخرج صفحة التوقيع فقط من العقد. الماسح المكتبي: قسّم 20 صفحة بـ N=2 إلى عشر فواتير.",
+            "أدوات أخرى: Delete PDF Pages لحذف الفارغ، وReorder PDF Pages لإعادة الترتيب، وRotate PDF للتدوير، وOrganize PDF لتنظيم الكل.",
+            "بعد الانتهاء من التقسيم يمكنك دمج الأجزاء المطلوبة مجدداً عبر Merge PDF أو تعديل الاتجاه باستخدام Rotate PDF أو تصغير الحجم بواسطة Compress PDF قبل إرسالها بالبريد الإلكتروني.",
+            "يبقى ملفك الأصلي محفوظاً دون أي تغيير على جهازك، مما يتيح لك تجربة نطاقات تقسيم مختلفة بأمان تام على الحاسوب أو الهاتف دون فقدان أي صفحة أو جودة."
+          ],
+          "bullets": [
+            "افتح الملفات المحمية بكلمة مرور معروفة أولاً باستخدام Unlock PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "خصوصية محلية وترقيم دقيق",
+          "paragraphs": [
+            "تتم المعالجة في ذاكرة المتصفح لحماية الرواتب والتقارير الطبية والعقود. اعتمد دائماً على الرقم الفعلي أسفل المصغرة بدلاً من الأرقام الرومانية المطبوعة.",
+            "يساعد هذا الأسلوب المحلي كثيراً عند تجهيز ملفات الضرائب والمحاكم والجامعات بسرعة وأمان.",
+            "يعمل ذلك مباشرة داخل Chrome وEdge وSafari وFirefox دون الحاجة إلى تسجيل أو تثبيت."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "الفرق بين Split PDF وExtract PDF Pages",
+              "paragraphs": [
+                "Split PDF يقسم المستند كله إلى أجزاء؛ بينما Extract PDF Pages يلتقط مجموعة محددة بسرعة."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل أستطيع معاينة الصفحات قبل التقسيم؟",
+          "answer": "نعم، تظهر مصغرات قابلة للنقر داخل المتصفح لتجنب قص الصفحة الخاطئة."
+        },
+        {
+          "question": "كيف أفصل 10 صفحات إلى 10 ملفات؟",
+          "answer": "اختر وضع كل صفحة (ZIP) وحمّل جميع الملفات الفردية في أرشيف واحد."
+        },
+        {
+          "question": "هل تُضاف علامة مائية أو تقل الجودة؟",
+          "answer": "لا، تنسخ pdf-lib الصفحات دون فقدان أو علامات مائية على أي جهاز."
+        }
+      ],
+      "conclusion": [
+        "أبقِ ملفاتك مختصرة وآمنة دون رفعها إلى الإنترنت. افتح أداة [تقسيم PDF](/split-pdf) مجاناً في متصفحك."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "zh",
+      "slug": "chaifen-pdf-fenge-yemian-mianfei",
+      "title": "拆分 PDF：将 PDF 页面拆分为多个独立文件",
+      "shortTitle": "PDF 拆分页面指南",
+      "category": "文件整理指南",
+      "tags": [
+        "拆分PDF",
+        "提取页面",
+        "页码范围",
+        "ZIP"
+      ],
+      "seoTitle": "拆分 PDF：免费在线提取和分割 PDF 页面",
+      "seoDescription": "使用浏览器缩略图预览将大型 PDF 文件按自定义页码范围、逐页打包 ZIP 或等分每 N 页无损拆分，全程本地内存处理，保护隐私绝不上传服务器且无水印。",
+      "keywords": [
+        "拆分 PDF",
+        "分割 PDF 页面",
+        "提取 PDF 页面",
+        "PDF 按范围拆分"
+      ],
+      "featuredImageAlt": "PDF-Converter7 中用于拆分 PDF 页面的可视化缩略图网格",
+      "visualGuideAlt": "拆分 PDF 界面展示提取范围、逐页 ZIP 与等分模式",
+      "visualGuideCaption": "三种无损拆分模式完整保留矢量文字、字体和超链接，优于打印为 PDF。",
+      "excerpt": "提取签字页、分离批量扫描发票或按章节拆分手册，支持缩略图预览与 ZIP 下载。",
+      "readTime": "3 分钟",
+      "intro": [
+        "有时你只需 60 页报告中的三页，或扫描仪把二十张发票并成了一个大文件。",
+        "相比容易丢失链接的“打印为 PDF”，原生拆分可在几秒内无损复制目标页面并保持原排版。"
+      ],
+      "sections": [
+        {
+          "heading": "三种常用的 PDF 拆分方式",
+          "paragraphs": [
+            "按范围提取只保留如 1-3 和 8 页；逐页拆分会把 N 页文件变成 ZIP 内的 N 个单页 PDF；固定等分则能自动每 N 页拆出章节包，省去手动输入页码的麻烦。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "为何优于打印为 PDF",
+              "paragraphs": [
+                "虚拟打印常会放大体积并破坏超链接。pdf-lib 直接复制原始页面对象，文字清晰度和字体完全无损。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步在浏览器拆分 PDF",
+          "paragraphs": [
+            "电脑和手机均可在本地无水印完成拆分："
+          ],
+          "bullets": [
+            "第一步：打开 Split PDF 上传文件，浏览器自动生成页码缩略图。",
+            "第二步：选择提取指定页、逐页拆分（ZIP）或每 N 页拆分。",
+            "第三步：点击缩略图或输入范围如 1-3, 5, 9-12。",
+            "第四步：执行拆分后下载完整 ZIP 或单独文件。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "实用场景与配套工具",
+          "paragraphs": [
+            "法务与人事可只提取合同签字页；财务可将 20 页扫描件按 N=2 一键拆成十份双页发票，高效省时。"
+          ],
+          "bullets": [
+            "搭配删除空白页、旋转、重排或整理 PDF 工具继续优化。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "本地隐私保护与页码提示",
+          "paragraphs": [
+            "所有拆分都在浏览器内存中运行，工资表、病历和合同绝不上传远程服务器。请认准缩略图下的实际物理页码，而非前言罗马数字。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "拆分 PDF 与提取页面区别",
+              "paragraphs": [
+                "拆分适合将整份文档切分成多份；提取页面适合快速另存单个子集。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "拆分前能预览页面吗？",
+          "answer": "可以，工具会自动渲染可点击的缩略图，避免误拆页码并节省反复返工时间。"
+        },
+        {
+          "question": "如何把 10 页拆成 10 个文件？",
+          "answer": "选择逐页拆分（ZIP）模式即可一次性打包下载全部十个单页 PDF。"
+        },
+        {
+          "question": "会加水印或降低画质吗？",
+          "answer": "不会，pdf-lib 无损复制页面，干净无水印且兼容手机与电脑。"
+        }
+      ],
+      "conclusion": [
+        "立即打开 [拆分 PDF](/split-pdf)，在浏览器中安全、快速地分离所需页面并免费下载。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "ja",
+      "slug": "pdf-bunkatsu-page-chushutsu-muryo",
+      "title": "PDF 分割：ページを複数ファイルに分ける方法",
+      "shortTitle": "PDF 分割ページガイド",
+      "category": "整理ガイド",
+      "tags": [
+        "PDF分割",
+        "ページ抽出",
+        "範囲指定",
+        "ZIP"
+      ],
+      "seoTitle": "PDF 分割：ページを無料で分離・抽出する方法",
+      "seoDescription": "サムネイルプレビューを確認しながら、大きな PDF ファイルを範囲指定、全ページ個別 ZIP、または N ページごとの等分割で劣化なく分けられます。送信不要・透かしなし。",
+      "keywords": [
+        "PDF 分割",
+        "PDF ページ 分離",
+        "PDF ページ 抽出",
+        "PDF 範囲 分割"
+      ],
+      "featuredImageAlt": "PDF-Converter7 で PDF ページを分割するためのサムネイルグリッド",
+      "visualGuideAlt": "範囲抽出・個別ページ ZIP・等分割の 3 モードを表示する PDF 分割画面",
+      "visualGuideCaption": "3 つの可逆モードでベクター文字・フォント・リンクを印刷劣化なく保持します。",
+      "excerpt": "署名ページの抽出やスキャン領収書の分離、長文マニュアルの章分けをサムネイルと ZIP で素早く行えます。",
+      "readTime": "3 分",
+      "intro": [
+        "60 ページの報告書から 3 ページだけ欲しい時や、スキャンで 20 枚の請求書が 1 本にまとまった時に分割が必要です。",
+        "リンクが消えやすい「PDF に印刷」ではなく、ネイティブ分割なら劣化なしで数秒でページをコピーできます。"
+      ],
+      "sections": [
+        {
+          "heading": "PDF を分割する 3 つの方法",
+          "paragraphs": [
+            "範囲抽出は 1-3 や 8 だけを取り出します。個別ページモードは N ページを N 個の単一 PDF にして ZIP 化。等分割は 50 ページ資料を自動で N ページごとに分けます。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "PDF に印刷より優れる理由",
+              "paragraphs": [
+                "仮想印刷は容量が増えやすくリンクも切れます。pdf-lib は元オブジェクトをそのままコピーし鮮明さを保ちます。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PDF 分割のステップ手順",
+          "paragraphs": [
+            "PC でもスマホでも送信なしで安全に分割できます："
+          ],
+          "bullets": [
+            "手順1：Split PDF を開きファイルを入れるとサムネイルが表示されます。",
+            "手順2：範囲選択・個別ページ（ZIP）・N ページごとを選択。",
+            "手順3：サムネイルをクリックするか 1-3, 5, 9-12 と入力。",
+            "手順4：実行して ZIP または各ファイルをダウンロード。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "活用例と関連整理ツール",
+          "paragraphs": [
+            "契約書から署名ページだけを抜いたり、20 ページのスキャン請求書を N=2 で 10 冊の請求書 PDF に分けたりできます。"
+          ],
+          "bullets": [
+            "空白ページ削除・回転・並べ替え・整理ツールと併用できます。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ローカル安全性とページ番号の注意",
+          "paragraphs": [
+            "処理はすべてブラウザ内メモリで完結し、給与明細や医療書類も外部に出ません。ローマ数字ではなくサムネイル下の物理番号を確認してください。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF と Extract PDF Pages",
+              "paragraphs": [
+                "全体を複数へ分けるなら Split PDF、一部を素早く抜くなら Extract PDF Pages が便利です。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "分割前にプレビューできますか？",
+          "answer": "はい。クリック可能なサムネイルが自動生成され、切り間違いを防げます。"
+        },
+        {
+          "question": "10 ページを 10 個に分けられますか？",
+          "answer": "個別ページ（ZIP）モードを選べば 10 本の単一 PDF をまとめて保存できます。"
+        },
+        {
+          "question": "透かしや劣化はありますか？",
+          "answer": "ありません。pdf-lib が可逆コピーし、透かしゼロで保存されます。"
+        }
+      ],
+      "conclusion": [
+        "今すぐ [PDF 分割](/split-pdf) を開き、ブラウザ上で安全・迅速に必要なページを分離しましょう。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "ko",
+      "slug": "pdf-bunhal-peiji-nanugi-muryo",
+      "title": "PDF 분할: PDF 페이지를 여러 파일로 나누는 방법",
+      "shortTitle": "PDF 분할 페이지 가이드",
+      "category": "정리 가이드",
+      "tags": [
+        "PDF 분할",
+        "페이지 추출",
+        "범위",
+        "ZIP"
+      ],
+      "seoTitle": "PDF 분할: 페이지를 무료로 나누고 추출하기",
+      "seoDescription": "미리보기 썸네일을 보고 대용량 PDF를 범위 지정, 낱장 ZIP, N페이지 균등 분할로 워터마크 없이 브라우저에서 분리하세요.",
+      "keywords": [
+        "PDF 분할",
+        "PDF 페이지 나누기",
+        "PDF 페이지 추출",
+        "PDF 범위 분할"
+      ],
+      "featuredImageAlt": "PDF-Converter7에서 PDF 페이지를 분할하는 시각적 썸네일 그리드",
+      "visualGuideAlt": "범위 추출, 개별 페이지 ZIP, 균등 분할 모드를 보여주는 PDF 분할 화면",
+      "visualGuideCaption": "세 가지 무손실 모드로 흐릿한 PDF 인쇄 없이 벡터 텍스트, 글꼴, 하이퍼링크를 유지합니다.",
+      "excerpt": "서명 페이지 추출, 스캔 영수증 분리, 긴 매뉴얼 챕터 분할을 썸네일과 ZIP 다운로드로 간편하게 처리하세요.",
+      "readTime": "3분",
+      "intro": [
+        "60페이지 보고서에서 3장만 필요하거나 스캐너가 20장의 영수증을 한 파일로 묶었을 때 깔끔한 분할이 필요합니다.",
+        "링크가 깨지는 'PDF로 인쇄' 대신 네이티브 분할을 쓰면 화질 저하 없이 몇 초 만에 원하는 페이지만 복사합니다."
+      ],
+      "sections": [
+        {
+          "heading": "PDF 문서를 나누는 세 가지 방법",
+          "paragraphs": [
+            "범위 추출은 1-3, 8 같은 일부 페이지만 저장합니다. 낱장 분할은 N페이지를 ZIP 안의 개별 PDF로 분리하며, 균등 분할은 매뉴얼을 N페이지 묶음으로 자동 나눕니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "PDF로 인쇄보다 나은 이유",
+              "paragraphs": [
+                "가상 인쇄는 파일 크기를 키우고 링크를 깨뜨립니다. pdf-lib는 원본 객체와 글꼴을 무손실로 그대로 복사합니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 안내: PDF-Converter7에서 시각적으로 분할하기",
+          "paragraphs": [
+            "PC와 모바일에서 업로드 없이 분리하세요:"
+          ],
+          "bullets": [
+            "1단계: Split PDF를 열고 파일을 추가해 썸네일 미리보기를 생성합니다.",
+            "2단계: 특정 페이지 선택, 모든 페이지(ZIP), N페이지마다 분할 중 하나를 고릅니다.",
+            "3단계: 썸네일을 클릭하거나 1-3, 5, 9-12 형식으로 범위를 입력합니다.",
+            "4단계: 분할을 실행하고 전체 ZIP 또는 개별 파일을 받습니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "실전 예시와 함께 쓰는 정리 도구",
+          "paragraphs": [
+            "법무·인사팀은 계약서 서명면만 분리할 수 있고, 20장 스캔 청구서는 N=2로 설정해 10개 파일로 즉시 나눌 수 있습니다.",
+            "빈 페이지 삭제는 Delete PDF Pages, 순서 변경은 Reorder PDF Pages, 회전은 Rotate PDF, 통합 정리는 Organize PDF를 활용하세요.",
+            "분할 후에는 필요한 파일만 골라 Merge PDF로 다시 합치거나 Rotate PDF로 방향을 바로잡고 Compress PDF로 이메일 전송용 크기로 손쉽게 줄일 수 있습니다. 또한 데스크톱과 모바일 모두에서 원본 파일은 전혀 변경되지 않으므로 여러 범위 조합을 안심하고 테스트해 보세요.",
+            "대용량 교재나 스캔한 계약서를 깔끔한 챕터 단위로 정리해 두면 검색과 공유 속도가 크게 빨라지며, 불필요한 민감 페이지를 제외하고 전달할 수 있어 보안에도 훨씬 유리합니다."
+          ],
+          "bullets": [
+            "암호화된 PDF는 비밀번호를 알 때 먼저 Unlock PDF로 해제하세요."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "로컬 개인정보 보호와 페이지 번호 팁",
+          "paragraphs": [
+            "모든 작업이 브라우저 RAM에서 진행되어 급여 명세서나 의료 문서가 외부에 노출되지 않습니다. 인쇄된 로마 숫자 대신 썸네일 아래 실제 페이지 번호를 확인하세요.",
+            "또한 학업 과제나 법무 자료에서 필요한 페이지 번호를 미리 확인해 실수를 줄일 수 있습니다.",
+            "별도의 회원가입이나 프로그램 설치 없이 Chrome, Edge, Safari, Firefox 브라우저에서 바로 실행되며 결과 파일을 안전하게 보관할 수 있습니다. 학교 과제나 업무 보고서에도 안심하고 활용해 보세요."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF와 Extract PDF Pages 비교",
+              "paragraphs": [
+                "파일 전체를 여러 조각으로 나눌 때는 Split PDF, 일부만 빠르게 뽑을 때는 Extract PDF Pages가 편리합니다."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "나누기 전에 페이지 미리보기가 가능한가요?",
+          "answer": "네. 클릭 가능한 썸네일이 자동 표시되어 잘못된 위치를 자르는 실수를 막아줍니다."
+        },
+        {
+          "question": "10페이지 PDF를 10개 파일로 분리하려면?",
+          "answer": "모든 페이지(ZIP) 모드를 고르면 10개의 단일 PDF가 담긴 ZIP을 바로 받을 수 있습니다."
+        },
+        {
+          "question": "워터마크나 화질 저하가 생기나요?",
+          "answer": "아니요. pdf-lib가 페이지를 무손실 복사하므로 PC와 모바일 모두 워터마크가 없습니다."
+        }
+      ],
+      "conclusion": [
+        "민감한 문서를 외부 업로드 없이 깔끔하고 가볍게 나누세요. 지금 [PDF 분할](/split-pdf)을 브라우저에서 무료로 열어 보세요. 워터마크 없이 무료입니다."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "hi",
+      "slug": "pdf-split-page-alag-kaise-karen",
+      "title": "PDF स्प्लिट: PDF पेजों को अलग-अलग फ़ाइलों में कैसे बाँटें",
+      "shortTitle": "PDF स्प्लिट पेज गाइड",
+      "category": "ऑर्गनाइज़ेशन गाइड",
+      "tags": [
+        "PDF स्प्लिट",
+        "पेज निकालें",
+        "पेज रेंज",
+        "ZIP"
+      ],
+      "seoTitle": "PDF स्प्लिट: पेज ऑनलाइन अलग करें और निकालें मुफ़्त",
+      "seoDescription": "बड़ी PDF को थंबनेल प्रीव्यू देखकर कस्टम रेंज, सिंगल-पेज ZIP या बराबर N-पेज हिस्सों में बिना वॉटरमार्क लोकली बाँटें।",
+      "keywords": [
+        "PDF स्प्लिट",
+        "PDF पेज अलग करें",
+        "PDF से पेज निकालें",
+        "रेंज से PDF बाँटें"
+      ],
+      "featuredImageAlt": "PDF-Converter7 पर PDF पेज बाँटने का विज़ुअल थंबनेल ग्रिड",
+      "visualGuideAlt": "रेंज एक्सट्रैक्ट, हर पेज ZIP और बराबर हिस्सों वाला Split PDF इंटरफ़ेस",
+      "visualGuideCaption": "तीन लॉसलेस मोड वेक्टर टेक्स्ट, फ़ॉन्ट और लिंक को बिना धुंधला किए सुरक्षित रखते हैं।",
+      "excerpt": "हस्ताक्षर पेज निकालें, स्कैन बिल अलग करें या लंबी गाइड को रेंज से बाँटें—थंबनेल और ZIP डाउनलोड के साथ।",
+      "readTime": "3 मिनट",
+      "intro": [
+        "कई बार 60 पेज की रिपोर्ट में से केवल तीन पेज चाहिए होते हैं या स्कैनर ने बीस रसीदें एक PDF में जोड़ दी होती हैं।",
+        "Print to PDF के बजाय नेटिव स्प्लिटिंग बिना क्वालिटी घटाए सेकंडों में सही पेज कॉपी करती है।"
+      ],
+      "sections": [
+        {
+          "heading": "PDF दस्तावेज़ बाँटने के तीन तरीके",
+          "paragraphs": [
+            "रेंज एक्सट्रैक्ट सिर्फ़ 1-3 व 8 जैसे पेज बचाता है। बस्ट मोड N पेजों को ZIP के भीतर N अलग PDF बनाता है। फ़िक्स्ड चंक हर N पेज पर अपने आप बराबर पैकेट बनाता है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Print to PDF से बेहतर क्यों है",
+              "paragraphs": [
+                "वर्चुअल प्रिंट फ़ाइल भारी करता है और लिंक तोड़ देता है। pdf-lib असली ऑब्जेक्ट और फ़ॉन्ट बिना नुकसान कॉपी करता है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: PDF-Converter7 में विज़ुअली स्प्लिट करें",
+          "paragraphs": [
+            "कंप्यूटर या मोबाइल पर बिना अपलोड पेज अलग करें:"
+          ],
+          "bullets": [
+            "चरण 1: Split PDF खोलें और थंबनेल देखने के लिए फ़ाइल डालें।",
+            "चरण 2: चुनिंदा पेज, हर पेज (ZIP) या हर N पेज मोड चुनें।",
+            "चरण 3: थंबनेल क्लिक करें या 1-3, 5, 9-12 रेंज लिखें।",
+            "चरण 4: स्प्लिट दबाएँ और ZIP या अलग हिस्से डाउनलोड करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "व्यावहारिक उदाहरण और सहायक टूल",
+          "paragraphs": [
+            "कानूनी व HR टीम कॉन्ट्रैक्ट का सिर्फ़ साइन पेज निकाल सकती हैं। 20 पेज के बिल स्कैन को N=2 से 10 फ़ाइलों में तुरंत बाँटें।",
+            "खाली पेज के लिए Delete PDF Pages, क्रम के लिए Reorder PDF Pages, घुमाने को Rotate PDF और पूरे कंट्रोल को Organize PDF इस्तेमाल करें।",
+            "विभाजन के बाद आप नए हिस्सों को Merge PDF से जोड़ सकते हैं या Compress PDF से छोटा बना सकते हैं।"
+          ],
+          "bullets": [
+            "लॉक PDF को पहले अपने पासवर्ड से Unlock PDF में खोलें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "लोकल प्राइवेसी और सही पेज नंबरिंग",
+          "paragraphs": [
+            "सब कुछ ब्राउज़र RAM में चलता है जिससे सैलरी शीट व मेडिकल रिपोर्ट बाहर नहीं जातीं। रोमन अंकों के बजाय थंबनेल के नीचे भौतिक पेज नंबर ज़रूर देखें।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF बनाम Extract PDF Pages",
+              "paragraphs": [
+                "पूरी फ़ाइल को हिस्सों में बाँटने हेतु Split PDF और सिर्फ़ एक हिस्सा निकालने हेतु Extract PDF Pages चुनें।"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या बाँटने से पहले पेज प्रीव्यू दिखता है?",
+          "answer": "हाँ। ब्राउज़र में क्लिक करने लायक थंबनेल तुरंत बन जाते हैं ताकि गलत पेज न कटे।"
+        },
+        {
+          "question": "10 पेज की PDF को 10 अलग फ़ाइलें कैसे बनाएँ?",
+          "answer": "Burst Every Page (ZIP) चुनें और सभी सिंगल-पेज PDF एक ZIP में डाउनलोड करें।"
+        },
+        {
+          "question": "क्या वॉटरमार्क या क्वालिटी नुकसान होता है?",
+          "answer": "नहीं। pdf-lib बिना वॉटरमार्क और बिना नुकसान पेज कॉपी करता है।"
+        }
+      ],
+      "conclusion": [
+        "बड़ी PDF को सुरक्षित व हल्का बनाएँ बिना क्लाउड अपलोड किए। अभी ब्राउज़र में मुफ़्त [Split PDF](/split-pdf) आज़माएँ।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "tr",
+      "slug": "pdf-bolme-sayfa-ayirma-ucretsiz",
+      "title": "PDF Bölme: PDF Sayfalarını Birden Fazla Dosyaya Ayırma",
+      "shortTitle": "PDF Bölme Rehberi",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF Bölme",
+        "Sayfa Ayırma",
+        "Aralık",
+        "ZIP"
+      ],
+      "seoTitle": "PDF Bölme: Sayfaları Online Ayırın ve Çıkarın",
+      "seoDescription": "Büyük PDF dosyalarını küçük resim önizlemesiyle özel aralıklara, tek sayfalık ZIP'e veya eşit N sayfalık parçalara filigransız bölün.",
+      "keywords": [
+        "PDF bölme",
+        "PDF sayfa ayırma",
+        "PDF sayfa çıkarma",
+        "aralığa göre PDF böl"
+      ],
+      "featuredImageAlt": "PDF-Converter7 üzerinde PDF sayfalarını bölmek için küçük resim ızgarası",
+      "visualGuideAlt": "Aralık çıkarma, tek sayfa ZIP ve eşit parçaları gösteren PDF Bölme ekranı",
+      "visualGuideCaption": "Üç kayıpsız mod vektör metni, yazı tiplerini ve bağlantıları bulanık PDF yazdırma olmadan korur.",
+      "excerpt": "İmzalı sayfaları ayırın, taranmış fatura yığınlarını bölün veya uzun kılavuzları küçük resimler ve ZIP ile bölümlere ayırın.",
+      "readTime": "3 dk",
+      "intro": [
+        "Çoğu zaman 60 sayfalık bir rapordan yalnızca üç sayfaya ihtiyaç duyarsınız ya da tarayıcı yirmi makbuzu tek dosyada birleştirir.",
+        "Metni düzleştiren «PDF olarak yazdır» yerine yerel bölme, kalite kaybı olmadan saniyeler içinde tam sayfaları kopyalar."
+      ],
+      "sections": [
+        {
+          "heading": "PDF Belgesini Bölmenin Üç Farklı Yolu",
+          "paragraphs": [
+            "Aralık çıkarma 1-3 ve 8 gibi belirli sayfaları kaydeder. Tek sayfa modu N sayfayı ZIP içinde N dosyaya ayırır. Sabit parçalama kılavuzları her N sayfada otomatik böler."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "PDF Olarak Yazdırmaktan Neden İyidir?",
+              "paragraphs": [
+                "Sanal yazıcı boyutu şişirir ve bağlantıları bozar. pdf-lib orijinal sayfa nesnelerini ve yazı tiplerini kayıpsız korur."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: Görsel PDF Bölme",
+          "paragraphs": [
+            "Bilgisayar veya telefonda yükleme yapmadan ayırın:"
+          ],
+          "bullets": [
+            "Adım 1: Split PDF aracını açın ve önizleme için dosyanızı ekleyin.",
+            "Adım 2: Belirli sayfalar, Her sayfa (ZIP) veya Her N sayfada bir modunu seçin.",
+            "Adım 3: Küçük resimlere tıklayın ya da 1-3, 5, 9-12 gibi aralık yazın.",
+            "Adım 4: Bölmeyi başlatıp ZIP'i veya tekil parçaları indirin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Pratik Örnekler ve Yardımcı Araçlar",
+          "paragraphs": [
+            "Hukuk ve İK ekipleri sözleşmeden yalnızca imza sayfasını çıkarabilir. 20 sayfalık taramayı N=2 ile on ayrı faturaya dönüştürün.",
+            "Boş sayfalar için Delete PDF Pages, sıra için Reorder PDF Pages, yön için Rotate PDF ve tüm işlemler için Organize PDF kullanın.",
+            "Bölme işleminden sonra oluşan parçaları Merge PDF ile yeniden birleştirebilir, Rotate PDF ile yön düzeltebilir veya Compress PDF ile e-posta boyutuna kolayca küçültebilirsiniz.",
+            "Orijinal dosyanız cihazınızda hiç değişmeden kaldığı için farklı sayfa aralıklarını veri kaybı riski olmadan bilgisayar, tablet ve telefonda güvenle deneyebilirsiniz."
+          ],
+          "bullets": [
+            "Şifreli PDF'leri bilinen parolanızla önce Unlock PDF üzerinden açın."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Yerel Gizlilik ve Doğru Numaralandırma",
+          "paragraphs": [
+            "Her işlem tarayıcı belleğinde yürür; bordro, sağlık raporu ve sözleşmeler cihazınızdan çıkmaz. Basılı Roma rakamları yerine küçük resim altındaki fiziksel sayfa numarasını kontrol edin.",
+            "Bu yöntem vergi, mahkeme veya üniversite başvuruları için belge hazırlarken büyük hız kazandırır.",
+            "Kayıt veya kurulum gerekmeden Chrome, Edge, Safari ve Firefox tarayıcılarında doğrudan çalışır; okul ve iş belgeleri için her cihazda hızlı sonuç verir."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF ve Extract PDF Pages Farkı",
+              "paragraphs": [
+                "Tüm dosyayı parçalara ayırmak için Split PDF, tek bir alt küme seçmek için Extract PDF Pages idealdir."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bölmeden önce sayfaların önizlemesini görebilir miyim?",
+          "answer": "Evet. Tıklanabilir küçük resimler tarayıcıda oluşturularak yanlış sayfa kesilmesini önler."
+        },
+        {
+          "question": "10 sayfalık PDF'i 10 dosyaya nasıl bölerim?",
+          "answer": "Her sayfa (ZIP) modunu seçin ve tüm tek sayfalık PDF'leri tek arşivde indirin."
+        },
+        {
+          "question": "Filigran veya kalite kaybı olur mu?",
+          "answer": "Hayır. pdf-lib sayfaları masaüstü ve mobilde kayıpsız ve filigransız kopyalar."
+        }
+      ],
+      "conclusion": [
+        "Dosyalarınızı buluta göndermeden saniyeler içinde hafifletin. Şimdi tarayıcıda ücretsiz [PDF Bölme](/split-pdf) aracını deneyin."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "pl",
+      "slug": "dzielenie-pdf-rozdzielanie-stron-za-darmo",
+      "title": "Dzielenie PDF: jak rozdzielić strony na kilka plików",
+      "shortTitle": "Poradnik dzielenia PDF",
+      "category": "Poradniki organizacji",
+      "tags": [
+        "Dzielenie PDF",
+        "Wyodrębnianie",
+        "Zakresy",
+        "ZIP"
+      ],
+      "seoTitle": "Dzielenie PDF: Rozdziel i wyodrębnij strony online",
+      "seoDescription": "Podziel duże pliki PDF według zakresów, po jednej stronie w ZIP lub na równe paczki po N stron dzięki miniaturom bez znaków wodnych.",
+      "keywords": [
+        "dzielenie PDF",
+        "rozdzielanie stron PDF",
+        "wyodrębnij strony z PDF",
+        "podziel PDF według zakresu"
+      ],
+      "featuredImageAlt": "Siatka miniatur do dzielenia stron PDF w PDF-Converter7",
+      "visualGuideAlt": "Interfejs Dzielenie PDF pokazujący zakresy, pojedyncze strony ZIP i równe bloki",
+      "visualGuideCaption": "Trzy bezstratne tryby zachowują tekst wektorowy, czcionki i linki bez rozmytego Drukuj do PDF.",
+      "excerpt": "Wyciągaj podpisane strony, rozdzielaj zeskanowane faktury lub dziel długie instrukcje z podglądem miniatur i eksportem ZIP.",
+      "readTime": "3 min",
+      "intro": [
+        "Często potrzebujesz tylko trzech stron z 60-stronicowego raportu albo skaner złączył dwadzieścia paragonów w jeden plik.",
+        "Zamiast wolnego «Drukuj do PDF» natywne dzielenie kopiuje wybrane strony bezstratnie w kilka sekund."
+      ],
+      "sections": [
+        {
+          "heading": "Trzy sposoby na podzielenie pliku PDF",
+          "paragraphs": [
+            "Wybór zakresu zapisuje tylko strony jak 1-3 i 8. Tryb pojedynczych stron dzieli N stron na N plików w ZIP. Stałe paczki rozbijają instrukcję co N stron automatycznie."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Dlaczego jest lepsze niż Drukuj do PDF",
+              "paragraphs": [
+                "Wirtualna drukarka powiększa pliki i usuwa linki. pdf-lib kopiuje oryginalne obiekty wraz z ostrymi czcionkami."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: wizualne dzielenie PDF",
+          "paragraphs": [
+            "Rozdzielaj dokumenty lokalnie na komputerze lub telefonie:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz Split PDF i dodaj plik, by zobaczyć lokalne miniatury.",
+            "Krok 2: Wybierz Wybrane strony, Każda strona (ZIP) lub Co N stron.",
+            "Krok 3: Kliknij miniatury lub wpisz zakresy jak 1-3, 5, 9-12.",
+            "Krok 4: Podziel plik i pobierz pełne archiwum ZIP lub części."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Przykłady użycia i dodatkowe narzędzia",
+          "paragraphs": [
+            "Dział prawny i HR może wyciągnąć samą stronę z podpisem. Zeskanowany plik 20 stron podzielisz z N=2 na dziesięć osobnych faktur.",
+            "Puste strony usunie Delete PDF Pages, kolejność poprawi Reorder PDF Pages, obrót wykona Rotate PDF, a całość ogarnie Organize PDF.",
+            "Po podziale możesz łatwo połączyć wybrane fragmenty w Merge PDF, obrócić krzywe strony w Rotate PDF albo zmniejszyć rozmiar plików przez Compress PDF przed wysyłką e-mailem.",
+            "Oryginalny dokument pozostaje nienaruszony na dysku, więc możesz bezpiecznie testować różne zakresy stron na komputerze, tablecie lub telefonie bez ryzyka utraty danych."
+          ],
+          "bullets": [
+            "Plik z hasłem odblokuj najpierw przez Unlock PDF, jeśli znasz hasło."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokalna prywatność i numeracja stron",
+          "paragraphs": [
+            "Przetwarzanie trwa w pamięci przeglądarki, chroniąc umowy, płace i dokumenty medyczne. Zawsze sprawdzaj fizyczny numer pod miniaturą zamiast cyfr rzymskich.",
+            "Taka lokalna praca szczególnie przyspiesza przygotowanie pakietów do urzędu, sądu lub na uczelnię.",
+            "Wszystko działa od razu w przeglądarkach Chrome, Edge, Safari i Firefox bez rejestracji ani instalacji programów, zapewniając szybki wynik na każdym urządzeniu."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF kontra Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF dzieli cały plik na części; Extract PDF Pages szybko wydziela pojedynczy wybór."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy zobaczę podgląd stron przed podziałem?",
+          "answer": "Tak. Klikalne miniatury pojawiają się od razu w przeglądarce, aby nie pomylić strony."
+        },
+        {
+          "question": "Jak rozdzielić 10 stron na 10 osobnych plików?",
+          "answer": "Wybierz tryb Każda strona (ZIP) i pobierz wszystkie pliki w jednej paczce."
+        },
+        {
+          "question": "Czy pojawiają się znaki wodne lub spadek jakości?",
+          "answer": "Nie. pdf-lib kopiuje strony bezstratnie i bez znaków wodnych na każdym urządzeniu."
+        }
+      ],
+      "conclusion": [
+        "Zachowaj tylko potrzebne strony bez wysyłania plików do chmury. Otwórz [Dzielenie PDF](/split-pdf) bezpłatnie w przeglądarce."
+      ]
+    },
+    "id": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "id",
+      "slug": "pisah-pdf-bagi-halaman-gratis",
+      "title": "Pisah PDF: Cara Memisahkan Halaman PDF Jadi Banyak File",
+      "shortTitle": "Panduan Pisah Halaman PDF",
+      "category": "Panduan Organisasi",
+      "tags": [
+        "Pisah PDF",
+        "Ekstrak Halaman",
+        "Rentang",
+        "ZIP"
+      ],
+      "seoTitle": "Pisah PDF: Bagi & Ekstrak Halaman Online Gratis",
+      "seoDescription": "Pisahkan PDF besar berdasarkan rentang khusus, satu halaman per file ZIP, atau potongan rata N halaman dengan pratinjau tanpa watermark.",
+      "keywords": [
+        "pisah PDF",
+        "memisahkan halaman PDF",
+        "ekstrak halaman PDF",
+        "bagi PDF per rentang"
+      ],
+      "featuredImageAlt": "Kisi pratinjau visual untuk memisahkan halaman PDF di PDF-Converter7",
+      "visualGuideAlt": "Antarmuka Pisah PDF dengan mode Rentang, Satu Halaman ZIP, dan Potongan Rata",
+      "visualGuideCaption": "Tiga mode tanpa kehilangan menjaga teks vektor, font, dan tautan tanpa Print to PDF buram.",
+      "excerpt": "Ambil halaman tanda tangan, pisahkan tumpukan faktur hasil pindai, atau bagi buku panduan dengan pratinjau visual dan unduhan ZIP.",
+      "readTime": "3 menit",
+      "intro": [
+        "Sering kali Anda hanya butuh tiga halaman dari laporan 60 halaman, atau pemindai menggabungkan dua puluh struk ke satu PDF.",
+        "Daripada memakai Print to PDF yang merusak tautan, pemisahan asli menyalin halaman tepat dalam hitungan detik tanpa turun kualitas."
+      ],
+      "sections": [
+        {
+          "heading": "Tiga Cara Praktis Memisahkan Dokumen PDF",
+          "paragraphs": [
+            "Ekstrak rentang hanya menyimpan halaman seperti 1-3 dan 8. Mode pecah tiap halaman membuat N file tunggal dalam ZIP. Mode blok tetap membagi otomatis setiap N halaman."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Mengapa Lebih Baik dari Print to PDF",
+              "paragraphs": [
+                "Printer virtual sering memperbesar file dan menghilangkan tautan. pdf-lib menyalin objek asli dengan font tetap tajam."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Memisahkan PDF",
+          "paragraphs": [
+            "Pisahkan file di komputer atau ponsel tanpa unggah:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka Split PDF lalu masukkan file untuk memuat pratinjau.",
+            "Langkah 2: Pilih Halaman tertentu, Pecah tiap halaman (ZIP), atau Tiap N halaman.",
+            "Langkah 3: Klik gambar mini atau ketik rentang seperti 1-3, 5, 9-12.",
+            "Langkah 4: Jalankan lalu unduh ZIP penuh atau bagian terpisah."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktis dan Alat Pelengkap",
+          "paragraphs": [
+            "Tim hukum dan HR cukup mengambil halaman tanda tangan kontrak. Pindaian 20 halaman dapat dibagi N=2 menjadi sepuluh faktur terpisah.",
+            "Gunakan Delete PDF Pages untuk lembar kosong, Reorder PDF Pages untuk urutkan, Rotate PDF untuk putar, dan Organize PDF untuk semua sekaligus.",
+            "Setelah dipisahkan, file baru bisa langsung digabung ulang lewat Merge PDF, diputar menggunakan Rotate PDF, atau diperkecil memakai Compress PDF agar mudah dikirim lewat email.",
+            "File asli di perangkat Anda tetap utuh tanpa berubah sehingga Anda bebas mencoba beberapa rentang halaman secara aman di komputer, tablet, maupun ponsel."
+          ],
+          "bullets": [
+            "Buka file bersandi terlebih dulu lewat Unlock PDF bila Anda mengetahui sandinya."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Lokal dan Tips Penomoran",
+          "paragraphs": [
+            "Semua proses berjalan di RAM peramban sehingga slip gaji, rekam medis, dan kontrak aman di perangkat. Selalu cek nomor fisik di bawah pratinjau bukan angka Romawi.",
+            "Cara lokal ini sangat menghemat waktu saat menyiapkan berkas resmi, pajak, atau tugas kuliah."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF vs Extract PDF Pages",
+              "paragraphs": [
+                "Pilih Split PDF untuk membelah seluruh dokumen; gunakan Extract PDF Pages untuk mengambil satu pilihan cepat."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bisakah melihat pratinjau sebelum memisahkan halaman?",
+          "answer": "Ya. Pratinjau mini yang bisa diklik langsung muncul agar tidak salah memotong."
+        },
+        {
+          "question": "Bagaimana memisah PDF 10 halaman menjadi 10 file?",
+          "answer": "Pilih mode Pecah tiap halaman (ZIP) lalu unduh semua PDF tunggal dalam satu arsip."
+        },
+        {
+          "question": "Apakah ada watermark atau penurunan mutu?",
+          "answer": "Tidak. pdf-lib menyalin halaman tanpa kehilangan kualitas dan tanpa watermark."
+        }
+      ],
+      "conclusion": [
+        "Jaga dokumen tetap ringkas tanpa mengirim ke cloud. Coba [Pisah PDF](/split-pdf) gratis langsung di peramban Anda."
+      ]
+    },
+    "th": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "th",
+      "slug": "yaek-pdf-baeng-na-pdf-fri",
+      "title": "แยก PDF: วิธีแบ่งหน้า PDF ออกเป็นหลายไฟล์",
+      "shortTitle": "คู่มือแยกหน้า PDF",
+      "category": "คู่มือการจัดระเบียบ",
+      "tags": [
+        "แยก PDF",
+        "ดึงหน้า PDF",
+        "ช่วงหน้า",
+        "ZIP"
+      ],
+      "seoTitle": "แยก PDF: แบ่งและดึงหน้า PDF ออนไลน์ฟรี",
+      "seoDescription": "แยกไฟล์ PDF ใหญ่ตามช่วงหน้า แยกทีละหน้าเป็น ZIP หรือแบ่งเท่ากันทุก N หน้า พร้อมภาพตัวอย่างและไร้ลายน้ำในเบราว์เซอร์",
+      "keywords": [
+        "แยก PDF",
+        "แบ่งหน้า PDF",
+        "ดึงหน้าจาก PDF",
+        "แยก PDF ตามช่วงหน้า"
+      ],
+      "featuredImageAlt": "ตารางภาพตัวอย่างสำหรับแยกหน้า PDF บน PDF-Converter7",
+      "visualGuideAlt": "หน้าจอ Split PDF แสดงโหมดเลือกช่วงหน้า แยกทุกหน้า ZIP และแบ่งชุดเท่ากัน",
+      "visualGuideCaption": "โหมดไม่สูญเสียทั้ง 3 แบบรักษาข้อความเวกเตอร์ ฟอนต์ และลิงก์ได้ดีกว่าการพิมพ์เป็น PDF",
+      "excerpt": "ดึงเฉพาะหน้าลายเซ็น แยกสแกนใบแจ้งหนี้ หรือแบ่งคู่มือยาวตามช่วงหน้าพร้อมภาพตัวอย่างและไฟล์ ZIP",
+      "readTime": "3 นาที",
+      "intro": [
+        "หลายครั้งคุณต้องการเพียง 3 หน้าจากรายงาน 60 หน้า หรือสแกนเนอร์รวมใบเสร็จ 20 ใบเป็นไฟล์ PDF เดียว",
+        "แทนที่จะใช้ Print to PDF ที่ทำให้ลิงก์เสีย การแยกแบบเนทีฟจะคัดลอกหน้าตรงจุดได้ในไม่กี่วินาทีโดยไม่ลดคุณภาพ"
+      ],
+      "sections": [
+        {
+          "heading": "สามวิธีในการแยกเอกสาร PDF",
+          "paragraphs": [
+            "การเลือกช่วงหน้าจะเก็บเฉพาะเช่น 1-3 และ 8 โหมดแยกทุกหน้าจะสร้าง N ไฟล์ใน ZIP เดียว ส่วนการแบ่งคงที่จะแยกคู่มือยาวออกเป็นชุดเท่ากันทุก N หน้าโดยอัตโนมัติ"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ดีกว่าการพิมพ์เป็น PDF อย่างไร",
+              "paragraphs": [
+                "เครื่องพิมพ์เสมือนมักทำให้ไฟล์บวมและตัดลิงก์ทิ้ง แต่ pdf-lib คัดลอกอ็อบเจ็กต์เดิมพร้อมฟอนต์คมชัด"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนแยกหน้า PDF บน PDF-Converter7",
+          "paragraphs": [
+            "แบ่งไฟล์ได้ทั้งคอมและมือถือโดยไม่อัปโหลด:"
+          ],
+          "bullets": [
+            "ขั้น 1: เปิด Split PDF แล้ววางไฟล์เพื่อดูภาพตัวอย่าง",
+            "ขั้น 2: เลือกช่วงหน้า แยกทุกหน้า (ZIP) หรือแบ่งทุก N หน้า",
+            "ขั้น 3: คลิกภาพตัวอย่างหรือพิมพ์เช่น 1-3, 5, 9-12",
+            "ขั้น 4: กดแยกแล้วดาวน์โหลด ZIP หรือแยกทีละไฟล์"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ตัวอย่างการใช้งานและเครื่องมือเสริม",
+          "paragraphs": [
+            "ฝ่ายกฎหมายดึงเฉพาะหน้าลายเซ็นออกจากสัญญา ส่วนไฟล์สแกน 20 หน้าสามารถแบ่ง N=2 เพื่อแยกเป็นใบแจ้งหนี้ 10 ไฟล์ได้ทันที"
+          ],
+          "bullets": [
+            "ใช้ลบหน้าว่าง หมุนหน้า เรียงลำดับ หรือจัดการใน Organize PDF ได้ต่อ"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ความเป็นส่วนตัวและเคล็ดลับเลขหน้า",
+          "paragraphs": [
+            "ทำงานใน RAM เบราว์เซอร์ทั้งหมด ข้อมูลสำคัญจึงไม่ออกนอกเครื่อง ให้ดูเลขหน้าจริงใต้ภาพตัวอย่างแทนเลขโรมันที่พิมพ์บนเอกสาร"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF กับ Extract PDF Pages",
+              "paragraphs": [
+                "ใช้ Split PDF เมื่อแบ่งไฟล์เป็นหลายส่วน และใช้ Extract PDF Pages เพื่อดึงชุดเดียวอย่างรวดเร็ว"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ดูตัวอย่างหน้าก่อนแยกได้ไหม",
+          "answer": "ได้ ระบบสร้างภาพตัวอย่างแบบคลิกได้ในเบราว์เซอร์เพื่อป้องกันการแยกผิดหน้า"
+        },
+        {
+          "question": "แยก PDF 10 หน้าเป็น 10 ไฟล์ได้ไหม",
+          "answer": "ได้ เลือกโหมดแยกทุกหน้า (ZIP) แล้วดาวน์โหลดไฟล์ทั้งหมดรวมใน ZIP เดียว"
+        },
+        {
+          "question": "มีลายน้ำหรือคุณภาพลดลงไหม",
+          "answer": "ไม่มี pdf-lib คัดลอกหน้าแบบไม่สูญเสียและไม่มีลายน้ำ"
+        }
+      ],
+      "conclusion": [
+        "เปิดใช้ [แยก PDF](/split-pdf) ฟรีในเบราว์เซอร์เพื่อแบ่งหน้าอย่างรวดเร็วและปลอดภัย"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "vi",
+      "slug": "tach-pdf-chia-trang-mien-phi",
+      "title": "Tách PDF: Cách chia trang PDF thành nhiều tệp",
+      "shortTitle": "Hướng dẫn tách trang PDF",
+      "category": "Hướng dẫn sắp xếp",
+      "tags": [
+        "Tách PDF",
+        "Trích trang",
+        "Khoảng trang",
+        "ZIP"
+      ],
+      "seoTitle": "Tách PDF: Chia và trích xuất trang online miễn phí",
+      "seoDescription": "Tách PDF lớn theo khoảng trang tùy chỉnh, từng trang lẻ trong ZIP hoặc cụm N trang bằng nhau với ảnh xem trước và không hình mờ.",
+      "keywords": [
+        "tách PDF",
+        "chia trang PDF",
+        "trích xuất trang PDF",
+        "cắt PDF theo khoảng"
+      ],
+      "featuredImageAlt": "Lưới ảnh thu nhỏ trực quan để tách trang PDF trên PDF-Converter7",
+      "visualGuideAlt": "Giao diện Tách PDF hiển thị khoảng trang, tách từng trang ZIP và chia đều",
+      "visualGuideCaption": "Ba chế độ không mất dữ liệu giữ nguyên chữ vector, phông và liên kết thay vì In ra PDF.",
+      "excerpt": "Lấy riêng trang ký, tách lô hóa đơn scan hoặc chia sổ tay dài theo chương với ảnh thu nhỏ và tải ZIP.",
+      "readTime": "3 phút",
+      "intro": [
+        "Nhiều khi bạn chỉ cần 3 trang từ báo cáo 60 trang, hoặc máy scan gộp 20 hóa đơn vào một PDF cần tách rời.",
+        "Thay vì dùng Print to PDF làm mất liên kết, tách gốc bằng pdf-lib sao chép trang chính xác trong vài giây mà không giảm chất lượng."
+      ],
+      "sections": [
+        {
+          "heading": "Ba cách tách tài liệu PDF hiệu quả",
+          "paragraphs": [
+            "Trích khoảng trang chỉ giữ trang như 1-3 và 8. Chế độ tách lẻ tạo N tệp PDF đơn trong ZIP. Chia đều tự động tách mỗi N trang rất nhanh."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Tốt hơn Print to PDF ở điểm nào",
+              "paragraphs": [
+                "Máy in ảo dễ làm phình tệp và mất liên kết. pdf-lib giữ nguyên đối tượng gốc và phông sắc nét."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước tách PDF trực quan trên PDF-Converter7",
+          "paragraphs": [
+            "Thực hiện trên máy tính hoặc điện thoại không cần tải lên:"
+          ],
+          "bullets": [
+            "Bước 1: Mở Split PDF và thêm tệp để hiện ảnh thu nhỏ.",
+            "Bước 2: Chọn Chọn trang cụ thể, Tách từng trang (ZIP) hoặc Mỗi N trang.",
+            "Bước 3: Bấm ảnh thu nhỏ hoặc nhập khoảng 1-3, 5, 9-12.",
+            "Bước 4: Chạy tách rồi tải ZIP hoặc từng phần lẻ."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ví dụ thực tế và công cụ bổ trợ",
+          "paragraphs": [
+            "Nhân sự và pháp chế trích riêng trang ký từ hợp đồng. Tệp scan 20 trang tách N=2 thành 10 hóa đơn độc lập.",
+            "Xóa trang trắng bằng Delete PDF Pages, đổi thứ tự bằng Reorder PDF Pages, xoay bằng Rotate PDF hay gọn hơn với Organize PDF."
+          ],
+          "bullets": [
+            "Tệp có mật khẩu cần mở trước qua Unlock PDF nếu bạn biết mật khẩu."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Bảo mật cục bộ và lưu ý đánh số",
+          "paragraphs": [
+            "Toàn bộ thao tác chạy trong RAM trình duyệt giúp bảo vệ bảng lương và hợp đồng. Hãy nhìn số thứ tự thực dưới ảnh thu nhỏ thay vì số La Mã in trên giấy."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF so với Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF chia toàn bộ tệp thành nhiều phần; Extract PDF Pages rút nhanh một nhóm trang."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có xem trước trang trước khi tách không?",
+          "answer": "Có. Ảnh thu nhỏ có thể bấm ngay trên trình duyệt để tránh cắt nhầm trang."
+        },
+        {
+          "question": "Làm sao tách PDF 10 trang thành 10 tệp?",
+          "answer": "Chọn chế độ Tách từng trang (ZIP) rồi tải toàn bộ trong một tệp nén."
+        },
+        {
+          "question": "Có bị hình mờ hay giảm nét không?",
+          "answer": "Không. pdf-lib sao chép trang không mất chất lượng và không hình mờ."
+        }
+      ],
+      "conclusion": [
+        "Giữ tài liệu gọn gàng mà không gửi lên đám mây. Mở [Tách PDF](/split-pdf) miễn phí ngay trong trình duyệt."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "sv",
+      "slug": "dela-pdf-separera-sidor-gratis",
+      "title": "Dela PDF: separera PDF-sidor till flera filer",
+      "shortTitle": "Guide för att dela PDF",
+      "category": "Organisationsguider",
+      "tags": [
+        "Dela PDF",
+        "Extrahera sidor",
+        "Intervall",
+        "ZIP"
+      ],
+      "seoTitle": "Dela PDF: Separera och extrahera sidor gratis",
+      "seoDescription": "Dela stora PDF-filer efter sidintervall, en sida per fil i ZIP eller jämna N-sidorsblock med förhandsvisning utan vattenstämpel.",
+      "keywords": [
+        "dela PDF",
+        "separera PDF-sidor",
+        "extrahera sidor ur PDF",
+        "dela PDF efter intervall"
+      ],
+      "featuredImageAlt": "Visuellt miniatyrrutnät för att dela PDF-sidor på PDF-Converter7",
+      "visualGuideAlt": "Gränssnitt för Dela PDF med lägena Intervall, Varje sida ZIP och Jämna block",
+      "visualGuideCaption": "Tre förlustfria lägen bevarar vektortext, typsnitt och länkar utan suddig Skriv ut till PDF.",
+      "excerpt": "Plocka ut signerade sidor, dela upp skannade fakturor eller klyv långa handböcker med miniatyrer och ZIP-nedladdning.",
+      "readTime": "3 min",
+      "intro": [
+        "Ofta behöver du bara tre sidor ur en 60-sidig rapport, eller så skannades tjugo kvitton ihop till en enda PDF.",
+        "I stället för 'Skriv ut till PDF' kopierar riktig delning exakta sidor förlustfritt på några sekunder."
+      ],
+      "sections": [
+        {
+          "heading": "Tre olika sätt att dela en PDF-fil",
+          "paragraphs": [
+            "Intervalluttag sparar bara sidor som 1-3 och 8. Ensidigt läge gör N sidor till N filer i en ZIP. Fasta block delar en manual jämnt var N:e sida automatiskt."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Varför det slår Skriv ut till PDF",
+              "paragraphs": [
+                "Virtuella skrivare blåser upp filen och sabbar länkar. pdf-lib kopierar originalobjekten med knivskarp text."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: dela PDF visuellt",
+          "paragraphs": [
+            "Separera dokument lokalt på dator eller mobil:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna Split PDF och släpp filen för lokala miniatyrer.",
+            "Steg 2: Välj Specifika sidor, Varje sida (ZIP) eller Var N:e sida.",
+            "Steg 3: Klicka på miniatyrer eller skriv intervall som 1-3, 5, 9-12.",
+            "Steg 4: Kör delningen och hämta ZIP-arkivet eller enskilda delar."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktiska exempel och kompletterande verktyg",
+          "paragraphs": [
+            "Juridik och HR: hämta bara underskriftssidan ur ett avtal. Kontorsskanner: dela 20 sidor med N=2 till tio separata fakturor.",
+            "Fler verktyg: Delete PDF Pages tar bort tomma ark, Reorder PDF Pages ändrar ordning, Rotate PDF vrider och Organize PDF samlar allt.",
+            "Efter delningen kan du enkelt slå ihop utvalda delar igen med Merge PDF, räta upp sneda sidor i Rotate PDF eller minska filstorleken med Compress PDF före e-postutskick.",
+            "Originalfilen på din enhet rörs aldrig, så du kan lugnt prova olika sidintervall på dator, surfplatta eller mobil utan risk att förlora viktiga sidor."
+          ],
+          "bullets": [
+            "Lås först upp skyddade PDF-filer i Unlock PDF om du har lösenordet."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokal integritet och fysisk sidnumrering",
+          "paragraphs": [
+            "Allt körs i webbläsarens minne så lönespecifikationer, journaler och avtal stannar privat. Kontrollera alltid den fysiska siffran under miniatyren i stället för romerska siffror.",
+            "Det sparar mycket tid när du förbereder bilagor till skola, myndighet eller kunder."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF jämfört med Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF delar hela filen i delar; Extract PDF Pages tar snabbt ut ett enda urval."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan jag förhandsgranska sidorna innan delning?",
+          "answer": "Ja. Klickbara miniatyrer skapas direkt i webbläsaren så att du slipper kapa fel sida."
+        },
+        {
+          "question": "Hur delar jag 10 sidor i 10 filer?",
+          "answer": "Välj läget Varje sida (ZIP) och ladda ner alla tio filer samlat."
+        },
+        {
+          "question": "Läggs det på vattenstämpel eller försämrad text?",
+          "answer": "Nej. pdf-lib kopierar sidorna förlustfritt utan vattenstämpel på alla enheter."
+        }
+      ],
+      "conclusion": [
+        "Håll filerna fokuserade och lätta utan uppladdningar. Öppna [Dela PDF](/split-pdf) gratis i webbläsaren nu."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "ca",
+      "slug": "dividir-pdf-separar-pagines-gratis",
+      "title": "Dividir PDF: com separar pàgines PDF en diversos fitxers",
+      "shortTitle": "Guia per dividir PDF",
+      "category": "Guies d'organització",
+      "tags": [
+        "Dividir PDF",
+        "Extreure pàgines",
+        "Intervals",
+        "ZIP"
+      ],
+      "seoTitle": "Dividir PDF: Separa i extreu pàgines online gratis",
+      "seoDescription": "Separa PDF llargs per intervals, pàgina a pàgina en ZIP o blocs iguals de N pàgines amb miniatures visuals i sense marca d'aigua.",
+      "keywords": [
+        "dividir PDF",
+        "separar pàgines PDF",
+        "extreure pàgines PDF",
+        "tallar PDF per rang"
+      ],
+      "featuredImageAlt": "Graella visual de miniatures per dividir pàgines PDF a PDF-Converter7",
+      "visualGuideAlt": "Interfície Dividir PDF amb modes Intervals, Pàgina única ZIP i Blocs iguals",
+      "visualGuideCaption": "Tres modes sense pèrdua preserven text vectorial, fonts i enllaços sense Imprimir com a PDF.",
+      "excerpt": "Extreu pàgines signades, separa factures escanejades o divideix manuals llargs amb miniatures i descàrrega ZIP.",
+      "readTime": "3 min",
+      "intro": [
+        "Sovint només necessites tres pàgines d'un informe de 60, o un escàner ha unit vint rebuts en un sol arxiu.",
+        "En comptes d'Imprimir com a PDF, la divisió nativa copia les pàgines exactes en segons sense perdre qualitat."
+      ],
+      "sections": [
+        {
+          "heading": "Tres maneres pràctiques de dividir un PDF",
+          "paragraphs": [
+            "L'extracció per intervals desa només pàgines com 1-3 i 8. El mode pàgina a pàgina genera N arxius en ZIP. La divisió fixa separa manuals en blocs iguals cada N pàgines."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Per què supera Imprimir com a PDF",
+              "paragraphs": [
+                "La impressora virtual infla arxius i trenca enllaços. pdf-lib copia els objectes originals amb total nitidesa."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: dividir PDF visualment",
+          "paragraphs": [
+            "Separa documents a l'ordinador o al mòbil sense pujades:"
+          ],
+          "bullets": [
+            "Pas 1: Obre Split PDF i puja el fitxer per generar miniatures locals.",
+            "Pas 2: Tria Pàgines específiques, Cada pàgina (ZIP) o Cada N pàgines.",
+            "Pas 3: Marca miniatures o escriu rangs com 1-3, 5, 9-12.",
+            "Pas 4: Prem dividir i baixa el ZIP o cada part."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pràctics i eines complementàries",
+          "paragraphs": [
+            "Legal i RR. HH.: extreu només la pàgina signada d'un contracte. Escàner: divideix 20 pàgines amb N=2 en deu factures.",
+            "Més eines: Delete PDF Pages treu fulls blancs, Reorder PDF Pages reordena, Rotate PDF gira i Organize PDF ho agrupa tot.",
+            "Després de dividir, pots tornar a combinar les parts útils amb Merge PDF, girar pàgines amb Rotate PDF o reduir el pes amb Compress PDF abans d'enviar-les per correu.",
+            "L'arxiu original roman intacte al teu dispositiu perquè provis diferents rangs amb seguretat total."
+          ],
+          "bullets": [
+            "Obre primer els arxius xifrats amb Unlock PDF si tens la contrasenya."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privadesa local i numeració física",
+          "paragraphs": [
+            "Tot s'executa a la RAM del navegador per protegir nòmines, informes mèdics i contractes. Mira sempre l'índex físic sota cada miniatura en lloc dels nombres romans.",
+            "Funciona directament a Chrome, Edge, Safari i Firefox sense registre ni instal·lació."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF versus Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF reparteix tot el document; Extract PDF Pages extreu ràpidament una selecció concreta."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puc veure miniatures abans de dividir?",
+          "answer": "Sí. Les vistes prèvies clicables es creen localment per evitar tallar la pàgina equivocada."
+        },
+        {
+          "question": "Com divideixo 10 pàgines en 10 arxius?",
+          "answer": "Tria el mode Cada pàgina (ZIP) i descarrega els deu arxius en un únic paquet."
+        },
+        {
+          "question": "Afegeix marca d'aigua o perd qualitat?",
+          "answer": "No. pdf-lib copia les pàgines sense pèrdua ni marques d'aigua a qualsevol dispositiu."
+        }
+      ],
+      "conclusion": [
+        "Mantén els documents lleugers i privats en segons. Prova ara [Dividir PDF](/split-pdf) gratis al navegador."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "bg",
+      "slug": "razdeljane-pdf-otdeljane-stranici-bezplatno",
+      "title": "Разделяне на PDF: как да отделите страници в отделни файлове",
+      "shortTitle": "Ръководство за разделяне на PDF",
+      "category": "Ръководства за организация",
+      "tags": [
+        "Разделяне на PDF",
+        "Извличане",
+        "Диапазони",
+        "ZIP"
+      ],
+      "seoTitle": "Разделяне на PDF: Отделяне на страници онлайн",
+      "seoDescription": "Разделяйте големи PDF по диапазони, всяка страница в ZIP или равни части от N страници с миниатюри без водни знаци.",
+      "keywords": [
+        "разделяне на PDF",
+        "отделяне на страници PDF",
+        "извличане на страници PDF",
+        "разбиване на PDF по диапазон"
+      ],
+      "featuredImageAlt": "Мрежа от миниатюри за разделяне на PDF страници в PDF-Converter7",
+      "visualGuideAlt": "Интерфейс Разделяне на PDF с режими Диапазони, Всяка страница ZIP и Равни части",
+      "visualGuideCaption": "Три режима без загуба пазят векторния текст, шрифтовете и връзките без размазан печат в PDF.",
+      "excerpt": "Изваждайте подписани листи, разделяйте сканирани фактури или делете дълги наръчници с миниатюри и ZIP.",
+      "readTime": "3 мин",
+      "intro": [
+        "Често са нужни само три страници от доклад от 60 страници или скенер е събрал двадесет бележки в един файл.",
+        "Вместо бавното „Печат в PDF“, директното разделяне копира точните страници без загуба за секунди."
+      ],
+      "sections": [
+        {
+          "heading": "Три начина да разделите PDF документ",
+          "paragraphs": [
+            "Изборът на диапазон запазва само страници като 1-3 и 8. Режимът за всяка страница прави N файла в ZIP. Фиксираните блокове делят наръчника автоматично на всеки N страници."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Защо е по-добро от Печат в PDF",
+              "paragraphs": [
+                "Виртуалният принтер увеличава размера и чупи линковете. pdf-lib копира оригиналните обекти с ясен текст."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: визуално разделяне",
+          "paragraphs": [
+            "Разделяйте файлове на компютър или телефон без качване:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете Split PDF и добавете документа за локални миниатюри.",
+            "Стъпка 2: Изберете Конкретни страници, Всяка страница (ZIP) или Всеки N страници.",
+            "Стъпка 3: Кликнете миниатюрите или въведете 1-3, 5, 9-12.",
+            "Стъпка 4: Стартирайте и изтеглете ZIP или отделните части."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практически примери и полезни инструменти",
+          "paragraphs": [
+            "Правен отдел и HR изваждат само подписаната страница на договор. Сканирани 20 страници с N=2 стават десет отделни фактури.",
+            "Delete PDF Pages маха празни листи, Reorder PDF Pages пренарежда, Rotate PDF завърта, а Organize PDF събира всичко.",
+            "След разделянето можете лесно да съберете нужните части отново чрез Merge PDF, да изправите страниците с Rotate PDF или да намалите размера с Compress PDF преди изпращане по имейл.",
+            "Оригиналният файл остава непокътнат на устройството ви, така че спокойно можете да пробвате различни диапазони на компютър, таблет или телефон без риск от загуба на данни."
+          ],
+          "bullets": [
+            "Първо отключете защитени файлове с Unlock PDF, ако знаете паролата."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локална поверителност и номерация",
+          "paragraphs": [
+            "Обработката става в паметта на браузъра, като пази договори и медицински документи. Гледайте физическия номер под миниатюрата вместо римски цифри.",
+            "Този локален подход значително улеснява подготовката на пакети за институции, съд или университет.",
+            "Всичко работи директно в Chrome, Edge, Safari и Firefox без регистрация и без инсталиране на програми на компютър или телефон."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF срещу Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF дели целия файл на части; Extract PDF Pages бързо отделя един избор."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Мога ли да видя преглед преди разделяне?",
+          "answer": "Да. Появяват се кликаеми миниатюри в браузъра, за да не отрежете грешна страница."
+        },
+        {
+          "question": "Как да разделя 10 страници в 10 файла?",
+          "answer": "Изберете Всяка страница (ZIP) и изтеглете всички файлове наведнъж."
+        },
+        {
+          "question": "Има ли водни знаци или спад в качеството?",
+          "answer": "Не. pdf-lib копира страниците без загуба и без водни знаци на всяко устройство."
+        }
+      ],
+      "conclusion": [
+        "Дръжте документите кратки и защитени без облачно качване. Отворете [Разделяне на PDF](/split-pdf) безплатно сега."
+      ]
+    },
+    "el": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "el",
+      "slug": "diairesi-pdf-diaxorismos-selidon-dorean",
+      "title": "Διαίρεση PDF: διαχωρισμός σελίδων PDF σε πολλά αρχεία",
+      "shortTitle": "Οδηγός διαίρεσης PDF",
+      "category": "Οδηγοί οργάνωσης",
+      "tags": [
+        "Διαίρεση PDF",
+        "Εξαγωγή σελίδων",
+        "Εύρος",
+        "ZIP"
+      ],
+      "seoTitle": "Διαίρεση PDF: Διαχωρίστε και εξάγετε σελίδες δωρεάν",
+      "seoDescription": "Χωρίστε μεγάλα PDF ανά εύρος σελίδων, μία σελίδα ανά αρχείο ZIP ή ίσα τμήματα N σελίδων με μικρογραφίες χωρίς υδατογράφημα.",
+      "keywords": [
+        "διαίρεση PDF",
+        "διαχωρισμός σελίδων PDF",
+        "εξαγωγή σελίδων PDF",
+        "κοπή PDF ανά εύρος"
+      ],
+      "featuredImageAlt": "Πλέγμα μικρογραφιών για διαίρεση σελίδων PDF στο PDF-Converter7",
+      "visualGuideAlt": "Διεπαφή Διαίρεσης PDF με λειτουργίες Εύρους, Κάθε σελίδα ZIP και Ίσα τμήματα",
+      "visualGuideCaption": "Τρεις λειτουργίες χωρίς απώλεια διατηρούν διανυσματικό κείμενο, γραμματοσειρές και συνδέσμους.",
+      "excerpt": "Απομονώστε υπογεγραμμένες σελίδες, χωρίστε σαρωμένα τιμολόγια ή διασπάστε εγχειρίδια με μικρογραφίες και ZIP.",
+      "readTime": "3 λεπτά",
+      "intro": [
+        "Συχνά χρειάζεστε μόνο τρεις σελίδες από μια έκθεση 60 σελίδων ή ένας σαρωτής ένωσε είκοσι αποδείξεις σε ένα αρχείο.",
+        "Αντί για Εκτύπωση σε PDF που χαλάει συνδέσμους, ο εγγενής διαχωρισμός αντιγράφει τις σωστές σελίδες σε δευτερόλεπτα χωρίς απώλεια."
+      ],
+      "sections": [
+        {
+          "heading": "Τρεις τρόποι να διαιρέσετε ένα έγγραφο PDF",
+          "paragraphs": [
+            "Η εξαγωγή εύρους κρατά σελίδες όπως 1-3 και 8. Η λειτουργία κάθε σελίδας φτιάχνει N αρχεία μέσα σε ZIP. Τα ίσα τμήματα κόβουν αυτόματα ένα εγχειρίδιο ανά N σελίδες."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Γιατί υπερέχει της Εκτύπωσης σε PDF",
+              "paragraphs": [
+                "Ο εικονικός εκτυπωτής μεγαλώνει το αρχείο και κόβει συνδέσμους. Το pdf-lib αντιγράφει αυτούσια τα αρχικά αντικείμενα."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: οπτική διαίρεση PDF",
+          "paragraphs": [
+            "Χωρίστε αρχεία σε υπολογιστή ή κινητό χωρίς ανέβασμα:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το Split PDF και ανεβάστε το αρχείο για μικρογραφίες.",
+            "Βήμα 2: Επιλέξτε Συγκεκριμένες σελίδες, Κάθε σελίδα (ZIP) ή Ανά N σελίδες.",
+            "Βήμα 3: Κάντε κλικ στις μικρογραφίες ή γράψτε 1-3, 5, 9-12.",
+            "Βήμα 4: Εκτελέστε και κατεβάστε το ZIP ή τα επιμέρους αρχεία."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Πρακτικά παραδείγματα και βοηθητικά εργαλεία",
+          "paragraphs": [
+            "Νομικά και HR: βγάλτε μόνο τη σελίδα υπογραφής από συμβόλαιο. Σάρωση 20 σελίδων με N=2 γίνεται δέκα ξεχωριστά τιμολόγια.",
+            "Το Delete PDF Pages σβήνει λευκά φύλλα, το Reorder PDF Pages αναδιατάσσει, το Rotate PDF γυρίζει και το Organize PDF τα συγκεντρώνει.",
+            "Μετά τη διαίρεση μπορείτε να ενώσετε ξανά τα χρήσιμα μέρη με το Merge PDF, να περιστρέψετε σελίδες με το Rotate PDF ή να μειώσετε το μέγεθος με το Compress PDF πριν από την αποστολή.",
+            "Το αρχικό αρχείο παραμένει ανέπαφο στη συσκευή σας ώστε να δοκιμάζετε με ασφάλεια διαφορετικά εύρη σε υπολογιστή, tablet ή κινητό χωρίς κίνδυνο απώλειας."
+          ],
+          "bullets": [
+            "Ξεκλειδώστε πρώτα κρυπτογραφημένα αρχεία με το Unlock PDF αν έχετε κωδικό."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Τοπικό απόρρητο και φυσική αρίθμηση",
+          "paragraphs": [
+            "Όλα τρέχουν στη μνήμη του browser προστατεύοντας μισθοδοσίες και συμβόλαια. Ελέγχετε πάντα τον φυσικό αριθμό κάτω από τη μικρογραφία αντί για λατινικούς.",
+            "Αυτή η τοπική προσέγγιση εξοικονομεί χρόνο σε αιτήσεις για πανεπιστήμια, τράπεζες και δημόσιες υπηρεσίες."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF έναντι Extract PDF Pages",
+              "paragraphs": [
+                "Το Split PDF χωρίζει όλο το αρχείο· το Extract PDF Pages εξάγει γρήγορα μία επιλογή."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Μπορώ να δω προεπισκόπηση πριν διαιρέσω;",
+          "answer": "Ναι. Εμφανίζονται μικρογραφίες με κλικ μέσα στον browser για να μην κοπεί λάθος σελίδα."
+        },
+        {
+          "question": "Πώς χωρίζω 10 σελίδες σε 10 αρχεία;",
+          "answer": "Επιλέξτε Κάθε σελίδα (ZIP) και κατεβάστε όλα τα αρχεία σε ένα πακέτο."
+        },
+        {
+          "question": "Υπάρχει υδατογράφημα ή μείωση ποιότητας;",
+          "answer": "Όχι. Το pdf-lib αντιγράφει τις σελίδες χωρίς απώλεια και χωρίς υδατογράφημα."
+        }
+      ],
+      "conclusion": [
+        "Κρατήστε τα αρχεία σας ελαφριά και ασφαλή χωρίς cloud. Ανοίξτε το [Διαίρεση PDF](/split-pdf) δωρεάν τώρα."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "uk",
+      "slug": "rozdilyty-pdf-viddilyty-storinky-bezkoshtovno",
+      "title": "Розділити PDF: як поділити сторінки на кілька файлів",
+      "shortTitle": "Посібник розділення PDF",
+      "category": "Посібники з організації",
+      "tags": [
+        "Розділити PDF",
+        "Витягти сторінки",
+        "Діапазони",
+        "ZIP"
+      ],
+      "seoTitle": "Розділити PDF: Відокремити й витягти сторінки онлайн",
+      "seoDescription": "Діліть великі PDF за діапазонами, по одній сторінці в ZIP або рівними блоками по N сторінок із мініатюрами без водяного знака.",
+      "keywords": [
+        "розділити PDF",
+        "відокремити сторінки PDF",
+        "витягти сторінки з PDF",
+        "поділити PDF за діапазоном"
+      ],
+      "featuredImageAlt": "Сітка мініатюр для розділення сторінок PDF у PDF-Converter7",
+      "visualGuideAlt": "Інтерфейс Розділити PDF із режимами Діапазони, Кожна сторінка ZIP та Рівні блоки",
+      "visualGuideCaption": "Три режими без втрат зберігають векторний текст, шрифти й посилання без розмитого друку в PDF.",
+      "excerpt": "Витягуйте підписані аркуші, розділяйте скановані чеки або діліть довгі інструкції з мініатюрами й ZIP.",
+      "readTime": "3 хв",
+      "intro": [
+        "Часто потрібні лише три сторінки із 60-сторінкового звіту або сканер зліпив двадцять рахунків в один файл.",
+        "Замість «Друк у PDF» нативне розділення копіює точні сторінки без втрат за лічені секунди."
+      ],
+      "sections": [
+        {
+          "heading": "Три способи поділити документ PDF",
+          "paragraphs": [
+            "Вибір діапазону залишає лише аркуші як 1-3 і 8. Посторінковий режим перетворює N сторінок на N файлів у ZIP. Фіксовані блоки ділять посібник кожні N сторінок."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Чому це краще за Друк у PDF",
+              "paragraphs": [
+                "Віртуальний принтер роздуває файл і ламає посилання. pdf-lib копіює оригінальні об’єкти з чіткими шрифтами."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Крок за кроком: візуальне розділення PDF",
+          "paragraphs": [
+            "Поділіть файли на комп’ютері чи телефоні без завантаження:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте Split PDF і додайте файл для генерації мініатюр.",
+            "Крок 2: Оберіть Конкретні сторінки, Кожна сторінка (ZIP) або Кожні N сторінок.",
+            "Крок 3: Натисніть мініатюри або введіть діапазони 1-3, 5, 9-12.",
+            "Крок 4: Запустіть і завантажте ZIP або окремі файли."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практичні приклади та додаткові інструменти",
+          "paragraphs": [
+            "Юристи й HR витягують лише сторінку підпису з договору. 20 сканованих сторінок із N=2 дають десять окремих рахунків.",
+            "Delete PDF Pages видаляє порожні аркуші, Reorder PDF Pages змінює порядок, Rotate PDF обертає, а Organize PDF поєднує все.",
+            "Після розділення ви можете одразу об’єднати потрібні фрагменти через Merge PDF, вирівняти сторінки у Rotate PDF або зменшити розмір файлів через Compress PDF перед відправкою поштою.",
+            "Вихідний документ на вашому диску лишається повністю незмінним, тож можна безпечно тестувати різні діапазони сторінок на комп’ютері, планшеті чи смартфоні без ризику втрати даних або якості."
+          ],
+          "bullets": [
+            "Зашифрований файл спершу розблокуйте в Unlock PDF, якщо знаєте пароль."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локальна приватність і нумерація",
+          "paragraphs": [
+            "Усе виконується в пам’яті браузера, захищаючи договори та медичні довідки. Завжди перевіряйте фізичний номер під мініатюрою замість римських цифр.",
+            "Такий локальний підхід значно прискорює підготовку пакетів документів для податкової, суду або університету.",
+            "Усе працює прямо в Chrome, Edge, Safari та Firefox без реєстрації та без встановлення додатків на комп’ютер або смартфон, гарантуючи швидкий та чистий результат для навчання й роботи."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF проти Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF розбиває весь файл на частини; Extract PDF Pages швидко вибирає одну підгрупу."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи можна переглянути сторінки перед розділенням?",
+          "answer": "Так. У браузері одразу з’являються клікабельні мініатюри, щоб не помилитись зі сторінкою."
+        },
+        {
+          "question": "Як розділити 10 сторінок на 10 файлів?",
+          "answer": "Оберіть Кожна сторінка (ZIP) і завантажте всі файли одним архівом."
+        },
+        {
+          "question": "Чи є водяний знак або втрата якості?",
+          "answer": "Ні. pdf-lib копіює сторінки без втрат і без водяних знаків на будь-якому пристрої."
+        }
+      ],
+      "conclusion": [
+        "Залишайте файли компактними без хмарних завантажень. Відкрийте [Розділити PDF](/split-pdf) безкоштовно зараз."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "ms",
+      "slug": "pisah-pdf-bahagi-halaman-percuma",
+      "title": "Pisah PDF: Cara Memisahkan Halaman PDF kepada Banyak Fail",
+      "shortTitle": "Panduan Pisah Halaman PDF",
+      "category": "Panduan Organisasi",
+      "tags": [
+        "Pisah PDF",
+        "Ekstrak Halaman",
+        "Julat",
+        "ZIP"
+      ],
+      "seoTitle": "Pisah PDF: Bahagi & Ekstrak Halaman Online Percuma",
+      "seoDescription": "Pisahkan PDF besar mengikut julat tersuai, setiap halaman dalam ZIP atau blok sama N halaman dengan pratonton tanpa tera air.",
+      "keywords": [
+        "pisah PDF",
+        "asingkan halaman PDF",
+        "ekstrak halaman PDF",
+        "bahagi PDF ikut julat"
+      ],
+      "featuredImageAlt": "Grid lakaran kecil visual untuk memisahkan halaman PDF di PDF-Converter7",
+      "visualGuideAlt": "Antaramuka Pisah PDF menunjukkan Julat, Setiap halaman ZIP dan Blok sama",
+      "visualGuideCaption": "Tiga mod tanpa kehilangan mengekalkan teks vektor, fon dan pautan tanpa Cetak ke PDF.",
+      "excerpt": "Ambil halaman tandatangan, asingkan himpunan invois imbasan atau bahagi manual panjang dengan pratonton dan muat turun ZIP.",
+      "readTime": "3 min",
+      "intro": [
+        "Selalunya anda cuma perlukan tiga halaman daripada laporan 60 halaman, atau pengimbas menggabungkan dua puluh resit menjadi satu PDF.",
+        "Daripada menggunakan Print to PDF yang merosakkan pautan, pemisahan asli menyalin halaman tepat dalam beberapa saat tanpa turun kualiti."
+      ],
+      "sections": [
+        {
+          "heading": "Tiga Cara Praktikal Memisahkan Dokumen PDF",
+          "paragraphs": [
+            "Ekstrak julat hanya menyimpan halaman seperti 1-3 dan 8. Mod setiap halaman menghasilkan N fail dalam ZIP. Blok tetap membahagi manual secara automatik setiap N halaman."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Mengapa Lebih Baik daripada Print to PDF",
+              "paragraphs": [
+                "Pencetak maya membesarkan fail dan membuang pautan. pdf-lib menyalin objek asal dengan fon yang kekal tajam."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Memisahkan PDF",
+          "paragraphs": [
+            "Asingkan fail pada komputer atau telefon tanpa muat naik:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka Split PDF dan masukkan fail untuk memuat pratonton.",
+            "Langkah 2: Pilih Halaman tertentu, Setiap halaman (ZIP) atau Setiap N halaman.",
+            "Langkah 3: Klik lakaran kecil atau taip julat seperti 1-3, 5, 9-12.",
+            "Langkah 4: Jalankan lalu muat turun ZIP penuh atau bahagian berasingan."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktikal dan Alat Sokongan",
+          "paragraphs": [
+            "Peguam dan HR boleh mengambil halaman tandatangan sahaja daripada kontrak. Imbasan 20 halaman dibahagi N=2 menjadi sepuluh invois.",
+            "Gunakan Delete PDF Pages untuk helaian kosong, Reorder PDF Pages untuk susun semula, Rotate PDF untuk putar dan Organize PDF untuk semua sekaligus.",
+            "Selepas dipisahkan, fail baharu boleh digabungkan semula dengan Merge PDF, diputar melalui Rotate PDF atau dikecilkan menggunakan Compress PDF sebelum dihantar melalui e-mel.",
+            "Fail asal pada peranti anda kekal tidak berubah supaya anda boleh mencuba pelbagai julat halaman dengan selamat di komputer, tablet atau telefon tanpa risiko kehilangan data."
+          ],
+          "bullets": [
+            "Buka fail berkatalaluan dahulu melalui Unlock PDF jika anda tahu kata laluannya."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Tempatan dan Tips Penomboran",
+          "paragraphs": [
+            "Semua proses berjalan dalam RAM pelayar supaya slip gaji, rekod perubatan dan kontrak kekal peribadi. Sentiasa rujuk nombor fizikal di bawah pratonton.",
+            "Pendekatan tempatan ini amat menjimatkan masa ketika menyediakan dokumen rasmi atau tugasan universiti.",
+            "Semuanya berfungsi terus dalam Chrome, Edge, Safari dan Firefox tanpa pendaftaran."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF berbanding Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF membelah keseluruhan fail; Extract PDF Pages mengambil satu pilihan pantas."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bolehkah melihat pratonton sebelum memisah?",
+          "answer": "Ya. Pratonton boleh klik muncul terus dalam pelayar supaya tidak tersalah potong."
+        },
+        {
+          "question": "Bagaimana memisah PDF 10 halaman kepada 10 fail?",
+          "answer": "Pilih mod Setiap halaman (ZIP) dan muat turun semua PDF tunggal dalam satu arkib."
+        },
+        {
+          "question": "Adakah terdapat tera air atau penurunan kualiti?",
+          "answer": "Tidak. pdf-lib menyalin halaman tanpa kehilangan mutu dan tanpa tera air."
+        }
+      ],
+      "conclusion": [
+        "Pastikan dokumen ringkas tanpa dihantar ke awan. Buka [Pisah PDF](/split-pdf) percuma terus di pelayar anda."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "cs",
+      "slug": "rozdelit-pdf-oddelit-stranky-zdarma",
+      "title": "Rozdělit PDF: jak oddělit stránky do více souborů",
+      "shortTitle": "Průvodce dělením PDF",
+      "category": "Průvodce organizací",
+      "tags": [
+        "Rozdělit PDF",
+        "Extrakce stránek",
+        "Rozsahy",
+        "ZIP"
+      ],
+      "seoTitle": "Rozdělit PDF: Oddělit a vyjmout stránky online",
+      "seoDescription": "Dělte velká PDF podle rozsahů, po jedné stránce do ZIP nebo na stejné bloky po N stránkách s náhledy bez vodoznaku.",
+      "keywords": [
+        "rozdělit PDF",
+        "oddělit stránky PDF",
+        "vyjmout stránky z PDF",
+        "rozdělit PDF podle rozsahu"
+      ],
+      "featuredImageAlt": "Vizuální mřížka náhledů pro dělení stránek PDF v PDF-Converter7",
+      "visualGuideAlt": "Rozhraní Rozdělit PDF s režimy Rozsahy, Jednotlivé stránky ZIP a Stejné bloky",
+      "visualGuideCaption": "Tři bezztrátové režimy zachovávají vektorový text, písma i odkazy bez rozmazaného Tisk do PDF.",
+      "excerpt": "Vyjměte podepsané listy, rozdělte naskenované faktury nebo rozdělte dlouhé návody pomocí náhledů a ZIP.",
+      "readTime": "3 min",
+      "intro": [
+        "Často potřebujete jen tři listy z 60stránkové zprávy, nebo skener spojil dvacet účtenek do jednoho souboru.",
+        "Namísto „Tisk do PDF“ nativní dělení zkopíruje přesné stránky během sekund zcela bez ztráty kvality."
+      ],
+      "sections": [
+        {
+          "heading": "Tři způsoby jak rozdělit dokument PDF",
+          "paragraphs": [
+            "Výběr rozsahu uloží jen stránky jako 1-3 a 8. Režim každé stránky vytvoří N souborů v ZIP. Pevné bloky rozdělí návod automaticky po N stránkách."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Proč je lepší než Tisk do PDF",
+              "paragraphs": [
+                "Virtuální tiskárna zvětšuje objem a ruší odkazy. pdf-lib kopíruje původní objekty s ostrým písmem."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: vizuální rozdělení PDF",
+          "paragraphs": [
+            "Rozdělujte soubory na počítači nebo mobilu bez nahrávání:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete Split PDF a přidejte soubor pro náhledy.",
+            "Krok 2: Zvolte Konkrétní stránky, Každá stránka (ZIP) nebo Každých N stránek.",
+            "Krok 3: Klikněte na náhledy nebo napište rozsah 1-3, 5, 9-12.",
+            "Krok 4: Spusťte a stáhněte ZIP nebo jednotlivé části."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktické příklady a doplňkové nástroje",
+          "paragraphs": [
+            "Právní a HR oddělení vytáhnou jen podpisovou stranu smlouvy. 20 naskenovaných stránek s N=2 rozdělíte na deset faktur.",
+            "Delete PDF Pages maže prázdné listy, Reorder PDF Pages mění pořadí, Rotate PDF otáčí a Organize PDF spojí vše.",
+            "Po rozdělení můžete vybrané části snadno znovu sloučit v Merge PDF, otočit stránky přes Rotate PDF nebo zmenšit výslednou velikost pomocí Compress PDF před odesláním e-mailem.",
+            "Původní soubor na vašem disku zůstává beze změny, takže můžete bezpečně vyzkoušet různé rozsahy stránek na počítači, tabletu i mobilu bez rizika ztráty dat nebo kvality."
+          ],
+          "bullets": [
+            "Zaheslovaný dokument nejprve otevřete v Unlock PDF, znáte-li heslo."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Místní soukromí a správné číslování",
+          "paragraphs": [
+            "Vše běží v paměti prohlížeče a chrání výplatní pásky, smlouvy i lékařské zprávy. Sledujte vždy fyzické číslo pod náhledem místo římských číslic.",
+            "Tento lokální postup výrazně urychluje přípravu podkladů pro úřady, soudy i univerzitní portály.",
+            "Vše funguje přímo v prohlížečích Chrome, Edge, Safari a Firefox bez registrace i bez instalace programů na počítač nebo mobil, což zajišťuje rychlý výsledek pro školu i kancelář."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF proti Extract PDF Pages",
+              "paragraphs": [
+                "Split PDF rozdělí celý soubor na díly; Extract PDF Pages rychle vytáhne jeden výběr."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mohu vidět náhled stránek před dělením?",
+          "answer": "Ano. Klikací miniatury se vykreslí v prohlížeči, abyste neodřízli špatnou stránku."
+        },
+        {
+          "question": "Jak rozdělím 10 stránek na 10 souborů?",
+          "answer": "Zvolte režim Každá stránka (ZIP) a stáhněte všechny soubory v jednom archivu."
+        },
+        {
+          "question": "Přidá se vodoznak nebo klesne kvalita?",
+          "answer": "Ne. pdf-lib kopíruje stránky bezztrátově a bez vodoznaku na každém zařízení."
+        }
+      ],
+      "conclusion": [
+        "Udržujte soubory krátké a chráněné bez cloudu. Otevřete [Rozdělit PDF](/split-pdf) zdarma v prohlížeči."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-10",
+      "sourceSlug": "how-to-split-pdf-pages",
+      "locale": "ur",
+      "slug": "pdf-split-alag-pages-kaise-karen",
+      "title": "PDF اسپلٹ: PDF صفحات کو کئی فائلوں میں کیسے تقسیم کریں",
+      "shortTitle": "PDF اسپلٹ پیجز گائیڈ",
+      "category": "تنظیمی گائیڈز",
+      "tags": [
+        "PDF اسپلٹ",
+        "صفحات نکالیں",
+        "رینج",
+        "ZIP"
+      ],
+      "seoTitle": "PDF اسپلٹ: صفحات آن لائن الگ کرنے کا مفت طریقہ",
+      "seoDescription": "بڑی PDF فائل کو تھمب نیل پریویو دیکھ کر رینج، سنگل پیج ZIP یا برابر N صفحوں کے حصوں میں بغیر واٹر مارک تقسیم کریں۔",
+      "keywords": [
+        "PDF split kaise karen",
+        "PDF pages alag karna",
+        "PDF se page nikalne ka tarika",
+        "split PDF Urdu free"
+      ],
+      "featuredImageAlt": "PDF-Converter7 پر PDF صفحات تقسیم کرنے کی تھمب نیل گرڈ",
+      "visualGuideAlt": "رینج، ہر صفحہ ZIP اور برابر حصوں کے موڈز دکھانے والا Split PDF انٹرفیس",
+      "visualGuideCaption": "تین لاس لیس موڈز پرنٹ ٹو PDF کی دھندلاہٹ کے بغیر ویکٹر ٹیکسٹ، فونٹس اور لنکس محفوظ رکھتے ہیں۔",
+      "excerpt": "دستخط شدہ صفحہ نکالیں، اسکین بل الگ کریں یا بڑی کتاب کو رینج mein تقسیم کریں—تھمب نیل اور ZIP ڈاؤن لوڈ کے ساتھ۔",
+      "readTime": "3 منٹ",
+      "intro": [
+        "اکثر 60 صفحوں کی رپورٹ میں سے صرف تین صفحات درکار ہوتے ہیں یا اسکینر بیس رسیدوں کو ایک PDF میں جوڑ دیتا ہے۔",
+        "Print to PDF کے بجائے اصلی تقسیم سیکنڈوں میں بغیر کوالٹی خراب ہوئے مطلوبہ صفحات الگ کرنے کا بہترین tarika ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "PDF دستاویز تقسیم کرنے کے تین طریقے",
+          "paragraphs": [
+            "رینج موڈ صرف 1-3 یا 8 جیسے صفحات محفوظ کرتا ہے۔ ہر صفحہ موڈ N صفحات کو ZIP میں الگ فائلیں بناتا ہے جبکہ برابر موڈ ہر N صفحے پر خودکار پیکٹ بناتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Print to PDF سے بہتر کیوں ہے",
+              "paragraphs": [
+                "ورچوئل پرنٹ فائل بھاری کرتا اور لنکس توڑ دیتا ہے، جبکہ pdf-lib اصلی آبجیکٹس اور فونٹس محفوظ رکھتا ہے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار: PDF-Converter7 پر صفحات تقسیم کریں",
+          "paragraphs": [
+            "کمپیوٹر یا موبائل پر بغیر اپ لوڈ الگ karen:"
+          ],
+          "bullets": [
+            "مرحلہ 1: Split PDF کھولیں اور تھمب نیلز دیکھنے کے لیے فائل ڈالیں۔",
+            "مرحلہ 2: مخصوص صفحات، ہر صفحہ (ZIP) یا ہر N صفحات منتخب کریں۔",
+            "مرحلہ 3: تھمب نیلز پر کلک کریں یا 1-3, 5, 9-12 رینج لکھیں۔",
+            "مرحلہ 4: اسپلٹ دبائیں اور ZIP یا الگ حصے ڈاؤن لوڈ کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "عملی مثالیں اور معاون ٹولز",
+          "paragraphs": [
+            "معاہدے سے صرف دستخط کا صفحہ نکالیں یا 20 صفحوں کے بل اسکین کو N=2 کے ذریعے 10 الگ فائلوں میں بدلیں۔",
+            "خالی صفحات کے لیے Delete PDF Pages، ترتیب کے لیے Reorder PDF Pages اور گھمانے کے لیے Rotate PDF استعمال کریں۔"
+          ],
+          "bullets": [
+            "پاس ورڈ والی PDF پہلے درست پاس ورڈ سے Unlock PDF میں کھولیں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "لوکل رازداری اور درست نمبرنگ",
+          "paragraphs": [
+            "تمام کام براؤزر RAM میں ہوتا ہے، لہٰذا معاہدے اور تنخواہ ریکارڈ باہر نہیں جاتے۔ رومن نمبروں کے بجائے تھمب نیل کے نیچے اصلی صفحہ نمبر ضرور دیکھیں۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Split PDF بمقابلہ Extract PDF Pages",
+              "paragraphs": [
+                "پوری فائل حصوں میں بانٹنے کے لیے Split PDF اور صرف ایک حصہ نکالنے کے لیے Extract PDF Pages بہترین ہے۔"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا تقسیم سے پہلے صفحات دیکھ سکتے ہیں؟",
+          "answer": "جی ہاں۔ براؤزر میں کلک ایبل تھمب نیلز فوراً بن جاتے ہیں تاکہ غلط صفحہ نہ کٹے۔"
+        },
+        {
+          "question": "10 صفحوں کی PDF کو 10 فائلوں میں کیسے بدلیں؟",
+          "answer": "Burst Every Page (ZIP) منتخب کریں اور دسوں الگ PDF فائلیں ایک ZIP میں حاصل کریں۔"
+        },
+        {
+          "question": "کیا واٹر مارک یا کوالٹی میں کمی آتی ہے؟",
+          "answer": "نہیں۔ pdf-lib بغیر واٹر مارک اور بغیر نقصان صفحات کاپی کرتا ہے۔"
+        }
+      ],
+      "conclusion": [
+        "اپنی PDF فائلیں کلاؤڈ پر بھیجے بغیر صاف اور ہلکی بنائیں۔ ابھی براؤزر میں مفت [Split PDF](/split-pdf) استعمال کریں۔"
+      ]
+    }
+  }
+}

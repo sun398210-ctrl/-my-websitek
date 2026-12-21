@@ -51,12 +51,15 @@ export async function POST(request: Request) {
     }
 
     const seoTitle = sanitizeTextInput(body.seoTitle ?? title, 160);
+    const seoDescription = sanitizeTextInput(body.seoDescription ?? body.excerpt ?? "", 260);
     const titleKey = normalizePostKey(title);
     const seoTitleKey = normalizePostKey(seoTitle);
+    const descKey = normalizePostKey(seoDescription);
     const conflictingPost = store.posts.find(
       (p) =>
         normalizePostKey(p.title) === titleKey ||
-        normalizePostKey(p.seoTitle || p.title) === seoTitleKey
+        normalizePostKey(p.seoTitle || p.title) === seoTitleKey ||
+        (descKey.length >= 40 && normalizePostKey(p.seoDescription || "") === descKey)
     );
     if (conflictingPost) {
       return NextResponse.json(
@@ -94,7 +97,7 @@ export async function POST(request: Request) {
       publishedAt: body.publishedAt || today,
       updatedAt: today,
       seoTitle,
-      seoDescription: sanitizeTextInput(body.seoDescription ?? body.excerpt ?? "", 260),
+      seoDescription,
       keywords: Array.isArray(body.keywords)
         ? body.keywords.map((k) => sanitizeTextInput(String(k), 60)).filter(Boolean)
         : [slug.replace(/-/g, " ")],

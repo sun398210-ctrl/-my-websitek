@@ -1,0 +1,2282 @@
+{
+  "sourceId": "art-22",
+  "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+  "translations": {
+    "es": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "es",
+      "slug": "ocr-pdf-online-convertir-escaneados-a-texto-buscable",
+      "title": "OCR PDF online: convierte escaneos en texto buscable",
+      "shortTitle": "Guía de OCR PDF",
+      "category": "Guías de IA y OCR",
+      "tags": [
+        "OCR PDF",
+        "PDF escaneado",
+        "Tesseract",
+        "PDF buscable"
+      ],
+      "seoTitle": "OCR PDF gratis: Haz escaneos buscables en local",
+      "seoDescription": "Convierte PDFs escaneados y fotos de documentos en PDFs buscables, texto copiable y Word editable usando Tesseract WebAssembly OCR dentro de tu navegador.",
+      "keywords": [
+        "OCR PDF online gratis",
+        "hacer PDF escaneado buscable",
+        "convertir PDF escaneado a texto",
+        "editar texto en PDF escaneado"
+      ],
+      "featuredImageAlt": "Reconocimiento óptico de caracteres convirtiendo páginas PDF escaneadas en texto buscable",
+      "visualGuideAlt": "Diagrama OCR PDF antes y después comparando escaneos planos con capas de texto Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly añade una capa invisible alineada para activar Ctrl+F y exportar facturas o archivos a Word.",
+      "excerpt": "¿No puedes seleccionar ni buscar texto en un PDF escaneado? Descubre cómo el OCR WebAssembly en local recupera texto sin subir archivos.",
+      "readTime": "4 min",
+      "intro": [
+        "Todo usuario se topa alguna vez con un PDF que parece texto normal pero no deja seleccionar palabras, devuelve cero resultados con Ctrl+F y genera un aviso vacío al pasarlo a Word.",
+        "Eso sucede cuando el PDF viene de un escáner, fotocopia o foto de móvil: solo guarda píxeles. Tesseract WebAssembly OCR añade una capa invisible de texto directamente en tu navegador sin enviar escaneos privados a terceros."
+      ],
+      "sections": [
+        {
+          "heading": "Cómo conecta el OCR los escaneos planos con el flujo digital",
+          "paragraphs": [
+            "Cada página se renderiza a alta nitidez (~144–200 DPI) para que tildes, signos y cifras pequeñas resalten con claridad sobre el fondo blanco.",
+            "Luego el motor Tesseract WebAssembly analiza líneas horizontales con diccionarios de idioma (español, inglés, francés, alemán, árabe, urdu, hindi o chino) y genera un PDF buscable más texto plano y Word editable."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "OCR local gratis frente a SaaS de pago en la nube",
+              "paragraphs": [
+                "Muchas plataformas bloquean el OCR tras suscripciones mensuales y almacenan tus escaneos en servidores externos. El procesamiento local elimina ese coste y protege datos fiscales o médicos; para libros de 50+ páginas, divide primero capítulos con Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: ejecutar OCR en un PDF escaneado",
+          "paragraphs": [
+            "Recupera texto seleccionable y búsquedas en PDF-Converter7:"
+          ],
+          "bullets": [
+            "Paso 1: Abre OCR PDF (o Image to Text para fotos sueltas JPG/PNG).",
+            "Paso 2: Sube tu documento y elige el idioma exacto del texto original para mejorar tildes y signos.",
+            "Paso 3: Pulsa iniciar OCR; la primera vez se descarga el diccionario ligero en caché del navegador.",
+            "Paso 4: Revisa el texto reconocido junto al nivel de confianza y copia en un clic.",
+            "Paso 5: Descarga el PDF buscable o pásalo después a AI PDF Summarizer, Chat With PDF o PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Consejos para lograr mayor precisión en escaneos pobres",
+          "paragraphs": [
+            "Si las páginas están giradas 90° o boca abajo, enderézalas primero con Rotate PDF. Recorta también bordes oscuros o sombras del escáner con Crop PDF para evitar lecturas erróneas como '8' en lugar de 'B'.",
+            "En contabilidad o investigación, pasar facturas y artículos antiguos por OCR PDF desbloquea búsquedas, citas y extracción en PDF to Excel o Extract Tables From PDF sin teclear datos a mano."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Por qué falló antes mi PDF escaneado en PDF to Word?",
+          "answer": "Los escaneos solo guardan imágenes sin fuentes codificadas. Al aplicar OCR PDF primero, los píxeles se vuelven texto seleccionable."
+        },
+        {
+          "question": "¿Se suben mis declaraciones fiscales o recetas al servidor?",
+          "answer": "No. Tesseract WebAssembly reconoce los caracteres dentro de tu propia pestaña del navegador."
+        },
+        {
+          "question": "¿Qué hago si el OCR tarda mucho en un libro de 80 páginas?",
+          "answer": "Usa Split PDF para separar solo las 5–10 páginas que necesitas antes de ejecutar OCR en la RAM."
+        }
+      ],
+      "conclusion": [
+        "Los escaneos en papel no tienen por qué quedar atrapados como imágenes sin búsqueda. Abre OCR PDF en PDF-Converter7 para convertirlos gratis en local."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "fr",
+      "slug": "ocr-pdf-en-ligne-rendre-scans-recherchables",
+      "title": "OCR PDF en ligne : rendre vos scans recherchables et copiables",
+      "shortTitle": "Guide OCR PDF",
+      "category": "Guides IA et OCR",
+      "tags": [
+        "OCR PDF",
+        "PDF scanné",
+        "Tesseract",
+        "PDF interrogeable"
+      ],
+      "seoTitle": "OCR PDF gratuit : Rendez vos scans interrogeables",
+      "seoDescription": "Transformez des PDF scannés et photos en PDF recherchables, texte copiable et Word éditable via Tesseract WebAssembly OCR localement dans le navigateur.",
+      "keywords": [
+        "OCR PDF gratuit",
+        "rendre PDF scanné recherchable",
+        "convertir PDF scanné en texte",
+        "modifier PDF scanné"
+      ],
+      "featuredImageAlt": "Reconnaissance optique de caractères transformant un PDF scanné en texte recherchable",
+      "visualGuideAlt": "Schéma OCR PDF avant et après comparant un scan plat à une couche texte Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly ajoute une couche texte invisible alignée pour activer Ctrl+F et l'export Word.",
+      "excerpt": "Impossible de sélectionner ou rechercher dans un PDF scanné ? Découvrez l'OCR WebAssembly local sans téléverser vos documents sensibles.",
+      "readTime": "4 min",
+      "intro": [
+        "Chacun rencontre un PDF qui ressemble à du texte net mais interdit toute sélection, renvoie zéro résultat avec Ctrl+F et reste vide dans PDF to Word.",
+        "Cela arrive lorsqu'un fichier provient d'un scanner, d'une photocopie ou d'un téléphone : il ne contient que des pixels. Tesseract WebAssembly OCR ajoute une couche texte invisible dans le navigateur sans envoi serveur."
+      ],
+      "sections": [
+        {
+          "heading": "Comment l'OCR relie scans plats et flux numériques",
+          "paragraphs": [
+            "Chaque page est affichée en haute résolution (~144–200 DPI) afin que ponctuation, accents et petits chiffres se détachent nettement sur fond blanc.",
+            "Tesseract WebAssembly analyse ensuite les lignes à l'aide de dictionnaires multilingues (français, anglais, espagnol, allemand, arabe, ourdou, hindi, chinois) pour produire un PDF recherchable, du texte brut et du Word éditable."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "OCR local gratuit contre SaaS cloud payant",
+              "paragraphs": [
+                "Bien des sites réservent l'OCR aux abonnements et stockent vos scans à distance. L'exécution locale évite abonnement et transfert de dossiers fiscaux ; pour un livre de 50+ pages, découpez d'abord les chapitres avec Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étape par étape : lancer l'OCR sur un PDF scanné",
+          "paragraphs": [
+            "Récupérez du texte copiable et recherchable sur PDF-Converter7 :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez OCR PDF (ou Image to Text pour une photo JPG/PNG isolée).",
+            "Étape 2 : Déposez votre scan et sélectionnez exactement la langue d'origine pour améliorer les accents.",
+            "Étape 3 : Lancez l'OCR ; le pack linguistique léger se met en cache dès le premier passage.",
+            "Étape 4 : Vérifiez le texte reconnu avec son score de confiance et copiez en un clic.",
+            "Étape 5 : Téléchargez le PDF interrogeable ou enchaînez avec AI PDF Summarizer, Chat With PDF ou PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Astuces pour une meilleure précision sur scans moyens",
+          "paragraphs": [
+            "Redressez d'abord toute page tournée à 90° ou à l'envers via Rotate PDF et rognez les ombres de scanner avec Crop PDF pour limiter les confusions comme « 8 » et « B ».",
+            "Comptables et chercheurs rendent ainsi factures et articles scannés cherchables et exploitables dans PDF to Excel ou Extract Tables From PDF sans ressaisie manuelle."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Pourquoi mon scan échouait-il auparavant dans PDF to Word ?",
+          "answer": "Un scan plat ne stocke que des pixels sans polices encodées. Lancer OCR PDF crée la couche de caractères nécessaire."
+        },
+        {
+          "question": "Mes avis d'impôts ou ordonnances sont-ils envoyés en ligne ?",
+          "answer": "Non. Tesseract WebAssembly exécute la reconnaissance localement dans votre onglet."
+        },
+        {
+          "question": "Que faire si l'OCR ralentit sur un livre de 80 pages ?",
+          "answer": "Isolez les 5 à 10 pages utiles avec Split PDF avant de lancer l'OCR en mémoire."
+        }
+      ],
+      "conclusion": [
+        "Ne laissez plus vos scans papier bloqués en images non recherchables. Ouvrez OCR PDF sur PDF-Converter7 pour les convertir gratuitement en local."
+      ]
+    },
+    "de": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "de",
+      "slug": "ocr-pdf-online-gescannte-dokumente-durchsuchbar",
+      "title": "OCR PDF online: Gescannte PDFs durchsuchbar und kopierbar machen",
+      "shortTitle": "OCR-PDF-Anleitung",
+      "category": "KI- & OCR-Anleitungen",
+      "tags": [
+        "OCR PDF",
+        "Gescanntes PDF",
+        "Tesseract",
+        "Durchsuchbares PDF"
+      ],
+      "seoTitle": "OCR PDF kostenlos: Gescannte PDFs durchsuchbar",
+      "seoDescription": "Verwandle flache PDF-Scans und Fotos direkt im Browser mithilfe von Tesseract WebAssembly OCR in durchsuchbare PDFs, kopierbaren Text und Word-Dateien.",
+      "keywords": [
+        "OCR PDF online kostenlos",
+        "gescanntes PDF durchsuchbar machen",
+        "Scan PDF in Text",
+        "Text in Scan PDF bearbeiten"
+      ],
+      "featuredImageAlt": "Texterkennung wandelt gescannte PDF-Bildseiten in durchsuchbaren Text um",
+      "visualGuideAlt": "Vorher-Nachher-Diagramm für OCR PDF mit unsichtbarer Tesseract-WebAssembly-Textebene",
+      "visualGuideCaption": "Tesseract WebAssembly legt eine unsichtbare Textschicht an, sodass Strg+F und Word-Export auf Scans funktionieren.",
+      "excerpt": "Lässt sich Text im Scan-PDF weder markieren noch suchen? Lokales WebAssembly-OCR erkennt Text ganz ohne Server-Upload.",
+      "readTime": "4 Min.",
+      "intro": [
+        "Fast jeder kennt dieses PDF-Problem: Der Text sieht gestochen scharf aus, aber die Maus markiert kein einziges Wort, Strg+F liefert null Treffer und PDF to Word warnt vor einem leeren Dokument.",
+        "Die Ursache ist simpel: Scans, Kopien und Handyfotos speichern nur Pixel. Tesseract WebAssembly OCR ergänzt lokal im Browser eine unsichtbare Textschicht, ohne sensible Unterlagen hochzuladen."
+      ],
+      "sections": [
+        {
+          "heading": "Wie OCR flache Scans mit digitalen Workflows verbindet",
+          "paragraphs": [
+            "Jede Seite wird hochauflösend (~144–200 DPI) gerendert, damit Umlaute, Satzzeichen und feine Tabellenzahlen sauber vom weißen Hintergrund abheben.",
+            "Danach wertet Tesseract WebAssembly die Textzeilen anhand von Sprachwörterbüchern (Deutsch, Englisch, Spanisch, Französisch, Arabisch, Urdu, Hindi, Chinesisch) aus und erstellt ein durchsuchbares PDF samt Text- und Word-Export."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kostenloses lokales OCR vs. bezahlte Cloud-Dienste",
+              "paragraphs": [
+                "Viele Online-Plattformen sperren OCR hinter teuren Monatsabos und speichern deine Scans auf fremden Servern. Lokales WebAssembly vermeidet beides; bei dicken Büchern ab 50 Seiten teilst du Kapitel vorab mit Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: Browser-OCR auf ein Scan-PDF anwenden",
+          "paragraphs": [
+            "So machst du Papier-Scans in wenigen Minuten durchsuchbar:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne OCR PDF (oder Image to Text für einzelne JPG/PNG-Fotos).",
+            "Schritt 2: Ziehe den Scan hinein und wähle exakt die passende Dokumentsprache für saubere Umlaute.",
+            "Schritt 3: Starte OCR; das schlanke Sprachpaket wird einmalig im Browser zwischengespeichert.",
+            "Schritt 4: Prüfe den erkannten Text samt Konfidenz-Anzeige und kopiere per Klick.",
+            "Schritt 5: Lade das durchsuchbare PDF herunter oder übernimm es in AI PDF Summarizer, Chat With PDF oder PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Tipps für deutlich höhere OCR-Genauigkeit",
+          "paragraphs": [
+            "Drehe seitwärts oder verkehrt herum gescannte Seiten vorab mit Rotate PDF aufrecht und schneide graue Scanner-Ränder über Crop PDF ab — das verhindert Verwechslungen wie ‚8‘ und ‚B‘.",
+            "Buchhaltungs- und Forschungsteams können gescannte Rechnungen oder Archivartikel nach OCR gezielt durchsuchen und über PDF to Excel oder Extract Tables From PDF auswerten.",
+            "Teste anschließend mit Strg+F einige Schlüsselwörter im gespeicherten PDF, um die Erkennungsqualität direkt zu überprüfen."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Warum hat mein Scan früher in PDF to Word nicht funktioniert?",
+          "answer": "Scans enthalten nur Bilder ohne codierte Schriftzeichen. Erst OCR PDF macht die Pixel zu markierbarem Text."
+        },
+        {
+          "question": "Werden Steuer- oder Arztscans auf einen Server hochgeladen?",
+          "answer": "Nein. Tesseract WebAssembly führt die Zeichenerkennung vollständig in deinem Browser-Tab aus."
+        },
+        {
+          "question": "Was tun bei einem langen 80-Seiten-Scanbuch?",
+          "answer": "Trenne mit Split PDF gezielt die 5–10 benötigten Seiten ab, bevor du OCR lokal startest."
+        }
+      ],
+      "conclusion": [
+        "Gescannte Papierakten müssen keine unauffindbaren Bilder bleiben. Öffne OCR PDF auf PDF-Converter7 und verwandle Scans kostenlos und privat in durchsuchbare Dokumente."
+      ]
+    },
+    "it": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "it",
+      "slug": "ocr-pdf-online-rendere-scansioni-ricercabili",
+      "title": "OCR PDF online: rendi ricercabili e copiabili le scansioni",
+      "shortTitle": "Guida OCR PDF",
+      "category": "Guide IA e OCR",
+      "tags": [
+        "OCR PDF",
+        "PDF scansionato",
+        "Tesseract",
+        "PDF ricercabile"
+      ],
+      "seoTitle": "OCR PDF gratis: Rendi ricercabili i PDF scansionati",
+      "seoDescription": "Trasforma PDF scansionati e foto in documenti ricercabili, testo copiabile e Word modificabile usando Tesseract WebAssembly OCR direttamente nel browser.",
+      "keywords": [
+        "OCR PDF online gratis",
+        "rendere PDF scansionato ricercabile",
+        "convertire scan PDF in testo",
+        "modificare PDF scansionato"
+      ],
+      "featuredImageAlt": "Riconoscimento ottico dei caratteri che trasforma pagine PDF scansionate in testo ricercabile",
+      "visualGuideAlt": "Diagramma OCR PDF prima e dopo con livello testuale invisibile Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly aggiunge uno strato di testo allineato per abilitare Ctrl+F e l'esportazione Word.",
+      "excerpt": "Non riesci a selezionare o cercare testo in un PDF scansionato? Scopri l'OCR WebAssembly locale senza inviare documenti online.",
+      "readTime": "4 min",
+      "intro": [
+        "Capita spesso di aprire un PDF nitido che però non lascia evidenziare una sola parola, restituisce zero risultati con Ctrl+F e fallisce in PDF to Word.",
+        "Succede quando il file nasce da scanner, fotocopiatrice o fotocamera: contiene solo pixel. Tesseract WebAssembly OCR inserisce uno strato testuale invisibile direttamente nel browser senza inviare file riservati."
+      ],
+      "sections": [
+        {
+          "heading": "Come l'OCR collega le scansioni ai flussi digitali",
+          "paragraphs": [
+            "Ogni pagina viene renderizzata ad alta nitidezza (~144–200 DPI) affinché accenti, punteggiatura e piccole cifre risaltino chiaramente sullo sfondo bianco.",
+            "Tesseract WebAssembly esamina poi le righe con dizionari dedicati (italiano, inglese, spagnolo, francese, tedesco, arabo, urdu, hindi, cinese) generando un PDF ricercabile più testo e Word modificabile."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "OCR locale gratis contro SaaS cloud a pagamento",
+              "paragraphs": [
+                "Molti servizi bloccano l'OCR dietro abbonamenti mensili conservando i tuoi file su server remoti. L'elaborazione locale evita entrambi; per libri da 50+ pagine dividi prima i capitoli con Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo dopo passo: eseguire OCR su un PDF scansionato",
+          "paragraphs": [
+            "Ottieni testo selezionabile e ricercabile su PDF-Converter7:"
+          ],
+          "bullets": [
+            "Passo 1: Apri OCR PDF (o Image to Text per singole foto JPG/PNG).",
+            "Passo 2: Carica il documento e scegli con precisione la lingua originale per migliorare gli accenti.",
+            "Passo 3: Avvia OCR; al primo uso il dizionario leggero viene salvato nella cache del browser.",
+            "Passo 4: Controlla il testo riconosciuto con la statistica di confidenza e copia in un clic.",
+            "Passo 5: Scarica il PDF ricercabile o proseguilo in AI PDF Summarizer, Chat With PDF o PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Consigli per ottenere maggiore precisione sulle scansioni",
+          "paragraphs": [
+            "Raddrizza prima eventuali pagine ruotate di 90° o capovolte con Rotate PDF e ritaglia bordi scuri dello scanner con Crop PDF per evitare scambi come «8» al posto di «B».",
+            "Commercialisti e ricercatori trasformano così fatture e articoli archiviati in file ricercabili pronti anche per PDF to Excel o Extract Tables From PDF senza ridigitare i dati."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Perché prima la mia scansione non si convertiva in PDF to Word?",
+          "answer": "Le scansioni contengono immagini prive di font codificati. OCR PDF trasforma quei pixel in caratteri selezionabili."
+        },
+        {
+          "question": "Dichiarazioni fiscali o referti medici finiscono sul server?",
+          "answer": "No. Tesseract WebAssembly esegue il riconoscimento interamente nella scheda del browser."
+        },
+        {
+          "question": "Cosa fare se un libro scansionato ha 80 pagine?",
+          "answer": "Separa prima le 5–10 pagine che ti servono con Split PDF per accelerare l'OCR locale."
+        }
+      ],
+      "conclusion": [
+        "Le scansioni cartacee non devono restare immagini bloccate. Apri OCR PDF su PDF-Converter7 per renderle ricercabili gratis e in privato."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "pt",
+      "slug": "ocr-pdf-online-tornar-digitalizacoes-pesquisaveis",
+      "title": "OCR PDF online: torne PDFs escaneados pesquisáveis e copiáveis",
+      "shortTitle": "Guia OCR PDF",
+      "category": "Guias de IA e OCR",
+      "tags": [
+        "OCR PDF",
+        "PDF escaneado",
+        "Tesseract",
+        "PDF pesquisável"
+      ],
+      "seoTitle": "OCR PDF grátis: Torne PDFs escaneados pesquisáveis",
+      "seoDescription": "Converta PDFs escaneados e fotos em PDFs pesquisáveis, texto copiável e Word editável com Tesseract WebAssembly OCR direto no navegador sem uploads.",
+      "keywords": [
+        "OCR PDF online grátis",
+        "tornar PDF escaneado pesquisável",
+        "converter PDF escaneado em texto",
+        "editar texto PDF escaneado"
+      ],
+      "featuredImageAlt": "Reconhecimento óptico de caracteres convertendo páginas PDF escaneadas em texto pesquisável",
+      "visualGuideAlt": "Diagrama OCR PDF antes e depois comparando escaneamento plano com camada de texto Tesseract WebAssembly",
+      "visualGuideCaption": "O Tesseract WebAssembly adiciona uma camada invisível alinhada para habilitar Ctrl+F e exportação Word.",
+      "excerpt": "Não consegue selecionar nem buscar texto em um PDF escaneado? Veja como o OCR WebAssembly local recupera texto sem enviar arquivos.",
+      "readTime": "4 min",
+      "intro": [
+        "Quase todo mundo já abriu um PDF aparentemente nítido que não deixa selecionar nenhuma palavra, retorna zero em Ctrl+F e falha no PDF to Word.",
+        "Isso acontece quando o arquivo vem de scanner, fotocópia ou câmera: há apenas pixels. O Tesseract WebAssembly OCR adiciona uma camada invisível de texto no seu navegador sem enviar documentos privados."
+      ],
+      "sections": [
+        {
+          "heading": "Como o OCR liga digitalizações planas ao fluxo digital",
+          "paragraphs": [
+            "Cada página é renderizada em alta nitidez (~144–200 DPI) para que acentos, pontuação e números pequenos fiquem claros sobre o fundo branco.",
+            "Depois o Tesseract WebAssembly analisa linhas com dicionários de idiomas (português, inglês, espanhol, francês, alemão, árabe, urdu, hindi e chinês), gerando PDF pesquisável, texto puro e Word editável."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "OCR local grátis versus SaaS pago na nuvem",
+              "paragraphs": [
+                "Muitos sites prendem OCR atrás de assinaturas mensais e guardam escaneamentos em servidores externos. Rodar localmente evita ambos; para livros com 50+ páginas, separe capítulos antes com Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: rodar OCR em um PDF escaneado",
+          "paragraphs": [
+            "Recupere texto copiável e pesquisas diretamente no PDF-Converter7:"
+          ],
+          "bullets": [
+            "Passo 1: Abra OCR PDF (ou Image to Text para fotos soltas JPG/PNG).",
+            "Passo 2: Arraste seu scan e escolha o idioma exato do original para acertar acentos e símbolos.",
+            "Passo 3: Clique para iniciar OCR; o pacote de idioma leve fica em cache no navegador.",
+            "Passo 4: Revise o texto reconhecido com o índice de confiança e copie com um clique.",
+            "Passo 5: Baixe o PDF pesquisável ou siga para AI PDF Summarizer, Chat With PDF ou PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Dicas para melhorar a precisão em scans fracos",
+          "paragraphs": [
+            "Alinhe páginas giradas 90° ou de cabeça para baixo antes no Rotate PDF e corte bordas escuras do scanner com Crop PDF para evitar trocas como '8' e 'B'.",
+            "Contadores e pesquisadores transformam faturas e artigos antigos em documentos pesquisáveis prontos para PDF to Excel ou Extract Tables From PDF sem redigitar números."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Por que meu scan falhava antes no PDF to Word?",
+          "answer": "Arquivos escaneados guardam apenas imagens sem fontes codificadas. Rodar OCR PDF transforma os pixels em texto selecionável."
+        },
+        {
+          "question": "Declarações ou exames médicos vão para o servidor?",
+          "answer": "Não. O Tesseract WebAssembly executa o reconhecimento dentro da própria aba do navegador."
+        },
+        {
+          "question": "E se o OCR demorar em um livro de 80 páginas?",
+          "answer": "Separe apenas as 5–10 páginas necessárias usando Split PDF antes de rodar o OCR local."
+        }
+      ],
+      "conclusion": [
+        "Digitalizações em papel não precisam continuar presas como imagens sem busca. Abra OCR PDF no PDF-Converter7 e converta grátis no navegador."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "nl",
+      "slug": "ocr-pdf-online-gescande-pdf-doorzoekbaar-maken",
+      "title": "OCR PDF online: maak gescande PDF's doorzoekbaar en kopieerbaar",
+      "shortTitle": "Gids OCR PDF",
+      "category": "AI- & OCR-gidsen",
+      "tags": [
+        "OCR PDF",
+        "Gescande PDF",
+        "Tesseract",
+        "Doorzoekbare PDF"
+      ],
+      "seoTitle": "OCR PDF gratis: Maak gescande PDF's doorzoekbaar",
+      "seoDescription": "Zet vlakke PDF-scans en foto's direct in je browser met Tesseract WebAssembly OCR om naar doorzoekbare PDF's, kopieerbare tekst en bewerkbaar Word.",
+      "keywords": [
+        "OCR PDF online gratis",
+        "gescande PDF doorzoekbaar maken",
+        "scan PDF naar tekst",
+        "tekst in gescande PDF bewerken"
+      ],
+      "featuredImageAlt": "Optische tekenherkenning die gescande PDF-pagina's omzet in doorzoekbare tekst",
+      "visualGuideAlt": "OCR PDF voor-en-na schema van vlakke scan naar onzichtbare Tesseract WebAssembly tekstlaag",
+      "visualGuideCaption": "Tesseract WebAssembly voegt een onzichtbare tekstlaag toe zodat Ctrl+F en Word-export direct werken.",
+      "excerpt": "Kun je geen tekst markeren of zoeken in een scan-PDF? Ontdek hoe lokale WebAssembly-OCR tekst herstelt zonder documenten te uploaden.",
+      "readTime": "4 min",
+      "intro": [
+        "Iedereen stuit vroeg of laat op een PDF die er scherp uitziet maar geen enkele letter laat selecteren, nul hits geeft bij Ctrl+F en leeg blijft in PDF to Word.",
+        "Dat gebeurt wanneer een PDF afkomstig is van een scanner, kopieermachine of telefoonfoto: er zitten alleen pixels in. Tesseract WebAssembly OCR plaatst lokaal een onzichtbare tekstlaag zonder uploads."
+      ],
+      "sections": [
+        {
+          "heading": "Hoe OCR vlakke scans verbindt met digitaal werk",
+          "paragraphs": [
+            "Elke pagina wordt scherp gerenderd (~144–200 DPI) zodat accenten, leestekens en kleine cijfers helder afsteken tegen de witte achtergrond.",
+            "Vervolgens gebruikt Tesseract WebAssembly taalmodellen (Nederlands, Engels, Spaans, Frans, Duits, Arabisch, Urdu, Hindi en Chinees) voor een doorzoekbare PDF, platte tekst en bewerkbaar Word-bestand."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Gratis lokale OCR versus betaalde cloud-SaaS",
+              "paragraphs": [
+                "Veel sites verstoppen OCR achter abonnementen en bewaren scans op externe servers. Lokaal draaien voorkomt kosten en datalekken; knip dikke boeken van 50+ pagina's eerst op met Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap: browser-OCR op een gescande PDF",
+          "paragraphs": [
+            "Maak scans in enkele minuten weer kopieerbaar op PDF-Converter7:"
+          ],
+          "bullets": [
+            "Stap 1: Open OCR PDF (of Image to Text voor losse JPG/PNG-foto's).",
+            "Stap 2: Upload je scan en kies nauwkeurig de brontaal voor betere accentherkenning.",
+            "Stap 3: Start OCR; het lichte taalpakket wordt eenmalig gecachet in je browser.",
+            "Stap 4: Bekijk de herkende tekst inclusief betrouwbaarheidsscore en kopieer direct.",
+            "Stap 5: Download de doorzoekbare PDF of ga door naar AI PDF Summarizer, Chat With PDF of PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Tips voor veel betere OCR-nauwkeurigheid",
+          "paragraphs": [
+            "Zet gekantelde pagina's eerst recht met Rotate PDF en snijd donkere scannerranden weg via Crop PDF om fouten zoals '8' in plaats van 'B' te verminderen.",
+            "Boekhouders en onderzoekers maken zo oude facturen en archiefartikelen doorzoekbaar voor snelle verwerking in PDF to Excel of Extract Tables From PDF zonder handmatig overtypen.",
+            "Test daarna met Ctrl+F een paar trefwoorden in je opgeslagen PDF om de tekstherkenning direct te controleren."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Waarom mislukte mijn scan eerder in PDF to Word?",
+          "answer": "Scans bevatten alleen afbeeldingen zonder gecodeerde letters. OCR PDF zet die pixels eerst om in selecteerbare tekst."
+        },
+        {
+          "question": "Worden belasting- of medische scans naar een server gestuurd?",
+          "answer": "Nee. Tesseract WebAssembly voert de herkenning lokaal in je browsertabblad uit."
+        },
+        {
+          "question": "Wat als OCR traag is op een boek van 80 pagina's?",
+          "answer": "Haal eerst alleen de 5–10 benodigde pagina's eruit met Split PDF voordat je lokaal OCR draait."
+        }
+      ],
+      "conclusion": [
+        "Papieren scans hoeven geen ondoorzoekbare afbeeldingen te blijven. Open OCR PDF op PDF-Converter7 en maak ze gratis en privé doorzoekbaar."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "ru",
+      "slug": "ocr-pdf-onlajn-sdelat-skan-dostupnym-dlya-poiska",
+      "title": "OCR PDF онлайн: как сделать отсканированный PDF доступным для поиска",
+      "shortTitle": "Гид по OCR PDF",
+      "category": "Руководства по ИИ и OCR",
+      "tags": [
+        "OCR PDF",
+        "Скан PDF",
+        "Tesseract",
+        "Поисковый PDF"
+      ],
+      "seoTitle": "OCR PDF бесплатно: Поиск по тексту в сканах",
+      "seoDescription": "Превращайте плоские сканы PDF и фото документов в поисковые PDF, копируемый текст и редактируемый Word локально через Tesseract WebAssembly OCR.",
+      "keywords": [
+        "OCR PDF онлайн бесплатно",
+        "сделать скан PDF с поиском",
+        "конвертировать скан PDF в текст",
+        "распознать текст PDF"
+      ],
+      "featuredImageAlt": "Оптическое распознавание символов превращает отсканированные страницы PDF в текст с поиском",
+      "visualGuideAlt": "Схема OCR PDF до и после: сравнение плоского скана со слоем текста Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly добавляет невидимый слой текста для работы Ctrl+F и экспорта в Word.",
+      "excerpt": "Не получается выделить или найти текст в скане PDF? Узнайте, как локальное WebAssembly OCR извлекает текст без загрузки файлов.",
+      "readTime": "4 мин",
+      "intro": [
+        "Почти каждый сталкивался с PDF, который выглядит как чёткий печатный лист, но не даёт выделить ни слова, ничего не находит через Ctrl+F и выдаёт пустое окно в PDF to Word.",
+        "Так происходит со сканами, ксерокопиями и фото с телефона: внутри хранятся только пиксели. Tesseract WebAssembly OCR добавляет невидимый текстовый слой прямо в браузере без отправки сканов на сервер."
+      ],
+      "sections": [
+        {
+          "heading": "Как OCR превращает плоские сканы в рабочий документ",
+          "paragraphs": [
+            "Каждая страница рендерится в высоком разрешении (~144–200 DPI), чтобы знаки препинания и мелкие цифры чётко выделялись на белом фоне.",
+            "Затем движок Tesseract WebAssembly анализирует строки с языковыми словарями (русский, английский, испанский, французский, немецкий, арабский, урду, хинди, китайский) и создаёт поисковый PDF, простой текст и Word."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Бесплатный локальный OCR против платного облака",
+              "paragraphs": [
+                "Многие платформы прячут OCR за платными подписками и хранят копии на удалённых серверах. Локальная работа избавляет от обоих рисков; крупные книги от 50 страниц заранее делите в Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая инструкция: запуск OCR в браузере",
+          "paragraphs": [
+            "Верните выделение и поиск текста за несколько минут на PDF-Converter7:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте OCR PDF (или Image to Text для отдельных фото JPG/PNG).",
+            "Шаг 2: Перетащите скан и укажите точный язык оригинала для правильного распознавания букв.",
+            "Шаг 3: Запустите распознавание — компактный языковой пакет кэшируется один раз.",
+            "Шаг 4: Просмотрите результат с оценкой точности и скопируйте текст в один клик.",
+            "Шаг 5: Скачайте поисковый PDF либо передайте его в AI PDF Summarizer, Chat With PDF или PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Советы для максимальной точности на слабых сканах",
+          "paragraphs": [
+            "Сначала выровняйте повёрнутые листы в Rotate PDF и обрежьте серые поля сканера через Crop PDF — это резко снизит число ошибок вроде путаницы «8» и «B».",
+            "Бухгалтеры и исследователи используют OCR PDF для поиска по счетам и архивам, а затем извлекают таблицы через PDF to Excel или Extract Tables From PDF без ручного перепечатывания.",
+            "После завершения откройте готовый PDF и проверьте поиск через Ctrl+F по паре ключевых слов, чтобы убедиться в качестве слоя текста."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Почему мой скан раньше не распознавался в PDF to Word?",
+          "answer": "Сканы содержат картинки без шрифтов. OCR PDF сначала преобразует пиксели в выделяемые символы."
+        },
+        {
+          "question": "Загружаются ли налоговые или медицинские сканы на сервер?",
+          "answer": "Нет. Tesseract WebAssembly распознаёт символы локально внутри вашей вкладки браузера."
+        },
+        {
+          "question": "Что делать, если книга на 80 страниц обрабатывается долго?",
+          "answer": "Выделите нужные 5–10 страниц через Split PDF перед запуском локального OCR."
+        }
+      ],
+      "conclusion": [
+        "Отсканированные бумаги не должны оставаться мёртвыми картинками. Откройте OCR PDF на PDF-Converter7 бесплатно и сделайте их доступными для поиска."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "ar",
+      "slug": "ocr-pdf-online-tahwil-mash-dawyi-qabil-lilbahth",
+      "title": "OCR PDF أونلاين: حوّل الملفات الممسوحة إلى نص قابل للبحث",
+      "shortTitle": "دليل OCR PDF",
+      "category": "أدلة الذكاء الاصطناعي وOCR",
+      "tags": [
+        "OCR PDF",
+        "PDF ممسوح ضوئياً",
+        "Tesseract",
+        "بحث داخل PDF"
+      ],
+      "seoTitle": "OCR PDF مجاناً: اجعل ملفات المسح الضوئي قابلة للبحث",
+      "seoDescription": "حوّل ملفات PDF الممسوحة ضوئياً وصور المستندات إلى ملفات قابلة للبحث ونص قابل للنسخ وملف Word عبر Tesseract WebAssembly OCR داخل متصفحك.",
+      "keywords": [
+        "OCR PDF مجاناً",
+        "تحويل PDF ممسوح إلى نص",
+        "جعل PDF قابل للبحث",
+        "تعديل PDF ممسوح ضوئياً"
+      ],
+      "featuredImageAlt": "التعرف الضوئي على الحروف لتحويل صفحات PDF الممسوحة إلى نص قابل للبحث",
+      "visualGuideAlt": "مخطط OCR PDF قبل وبعد يقارن المسح المسطح بطبقة نص Tesseract WebAssembly",
+      "visualGuideCaption": "يضيف Tesseract WebAssembly طبقة نصية مخفية متطابقة لتفعيل البحث Ctrl+F والتصدير إلى Word.",
+      "excerpt": "هل يتعذر عليك تحديد أو البحث في ملف PDF ممسوح ضوئياً؟ تعرّف على كيف يستعيد OCR المحلي النص دون رفع الملفات.",
+      "readTime": "4 دقائق",
+      "intro": [
+        "يصادف الجميع ملف PDF يبدو كنص واضح لكن الفأرة لا تستطيع تظليل كلمة واحدة ويعيد البحث Ctrl+F صفراً ويظهر تحذيراً فارغاً داخل PDF to Word.",
+        "يحدث ذلك لأن المسح الضوئي أو الصورة يحفظ بكسلات فقط بلا أحرف مرمّزة. يضيف Tesseract WebAssembly OCR طبقة نصية مخفية داخل متصفحك دون رفع مستنداتك الخاصة."
+      ],
+      "sections": [
+        {
+          "heading": "كيف يحوّل OCR المسح الضوئي إلى ملف رقمي حي",
+          "paragraphs": [
+            "تُعرض كل صفحة بدقة مرتفعة (~144–200 DPI) حتى تبرز النقاط وعلامات الترقيم والأرقام الصغيرة بوضوح على الخلفية البيضاء.",
+            "ثم يفحص Tesseract WebAssembly السطور عبر قواميس اللغات (العربية والإنجليزية والإسبانية والفرنسية والألمانية والأردية والهندية والصينية) لإخراج PDF قابل للبحث ونص وWord."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "OCR المحلي المجاني مقابل خدمات السحابة المدفوعة",
+              "paragraphs": [
+                "تقفل كثير من المنصات ميزة OCR خلف اشتراكات شهرية وتخزن مستنداتك في خوادم خارجية. العمل المحلي يتجنب ذلك تماماً؛ وللكتب الكبيرة قسّم الفصول أولاً بـ Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوة بخطوة: تشغيل OCR على ملف PDF ممسوح",
+          "paragraphs": [
+            "استعد إمكانية النسخ والبحث بسهولة داخل PDF-Converter7:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح OCR PDF (أو Image to Text لصور JPG/PNG المفردة).",
+            "الخطوة 2: اسحب ملف المسح الضوئي واختر لغة المستند الأصلية بدقة عالية.",
+            "الخطوة 3: اضغط بدء OCR؛ تُحمّل حزمة اللغة الخفيفة مرة واحدة إلى ذاكرة المتصفح.",
+            "الخطوة 4: راجع النص المستخرج ونسبة الدقة وانسخه بنقرة واحدة.",
+            "الخطوة 5: نزّل PDF القابل للبحث أو مرّره إلى AI PDF Summarizer أو Chat With PDF أو PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "نصائح لرفع دقة التعرف في المسح الضعيف",
+          "paragraphs": [
+            "إذا كانت الصفحات مائلة أو مقلوبة فعدّلها أولاً باستخدام Rotate PDF واقطع الحواف الداكنة بـ Crop PDF لتقليل أخطاء القراءة مثل الخلط بين الرقمين والحروف.",
+            "يستطيع المحاسبون والباحثون بعد ذلك البحث في الفواتير والأبحاث القديمة وإخراج الجداول عبر PDF to Excel أو Extract Tables From PDF دون إعادة كتابة.",
+            "بعد حفظ ملف PDF القابل للبحث اختبر خاصية البحث Ctrl+F ببضع كلمات للتحقق من دقة الطبقة النصية المستخرجة قبل استخدامه في Word أو الملخصات.",
+            "بعد إتمام التعرف الضوئي، ابحث داخل الملف عن رقم أو اسم مهم وجرّب نسخ فقرة للتأكد من دقة طبقة النص قبل أرشفة المستند نهائياً أو مشاركته مع الآخرين."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "لماذا فشل ملفي الممسوح سابقاً في PDF to Word؟",
+          "answer": "لأن الصور الممسوحة تخلو من خطوط مرمّزة. تشغيل OCR PDF يحوّل البكسلات إلى أحرف قابلة للتحديد."
+        },
+        {
+          "question": "هل تُرفع الملفات الضريبية أو الطبية إلى خادم؟",
+          "answer": "لا، يعمل Tesseract WebAssembly بالكامل داخل تبويب متصفحك المحلي."
+        },
+        {
+          "question": "ماذا أفعل مع كتاب ممسوح من 80 صفحة؟",
+          "answer": "افصل فقط الصفحات الخمس أو العشر المطلوبة عبر Split PDF قبل تشغيل OCR."
+        }
+      ],
+      "conclusion": [
+        "لا تترك أوراقك الممسوحة حبيسة صور صماء بلا بحث. افتح OCR PDF في PDF-Converter7 الآن مجاناً وبخصوصية تامة."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "zh",
+      "slug": "ocr-pdf-saomiao-wendang-zhuan-kesousuo-wenzi",
+      "title": "OCR PDF：将扫描版PDF转换为可搜索、可复制文字",
+      "shortTitle": "OCR PDF识别指南",
+      "category": "AI与OCR指南",
+      "tags": [
+        "OCR PDF",
+        "扫描PDF",
+        "Tesseract",
+        "可搜索PDF"
+      ],
+      "seoTitle": "免费OCR PDF：本地识别扫描件并生成可搜索文字",
+      "seoDescription": "在浏览器本地使用Tesseract WebAssembly OCR将扫描版PDF和照片文档转换为可搜索复制的双层PDF、纯文本与可编辑Word，绝不上传敏感文件。",
+      "keywords": [
+        "免费OCR PDF",
+        "扫描PDF转可搜索",
+        "扫描PDF提取文字",
+        "编辑扫描PDF"
+      ],
+      "featuredImageAlt": "光学字符识别将扫描图片PDF转换为可搜索文本层",
+      "visualGuideAlt": "OCR PDF前后对比图：普通平面扫描与Tesseract WebAssembly隐藏文本层",
+      "visualGuideCaption": "Tesseract WebAssembly添加对齐的隐藏文字层，让扫描发票与档案支持Ctrl+F搜索和Word导出。",
+      "excerpt": "扫描PDF不能选中也不能搜索？使用本地WebAssembly OCR零上传恢复可选文字与双层PDF。",
+      "readTime": "4 分钟",
+      "intro": [
+        "很多人遇到过这种PDF：文字看起来很清晰，却无法拖动选中，Ctrl+F搜索为零，转Word也提示空白。",
+        "原因在于扫描仪或手机拍的PDF只存像素。Tesseract WebAssembly OCR可在浏览器内直接嵌入隐藏文字层，敏感文件不离开设备。"
+      ],
+      "sections": [
+        {
+          "heading": "OCR如何让平面扫描件重获数字能力",
+          "paragraphs": [
+            "引擎会先将页面渲染至高清晰度（~144–200 DPI），让标点和表格细小数字与白底清晰分离。",
+            "随后加载对应语言词典（中、英、西、法、德、阿、乌尔都、印地等）识别文字，导出可搜索PDF、纯文本和可编辑Word。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "免费本地OCR vs 付费云端SaaS",
+              "paragraphs": [
+                "许多平台把OCR锁进付费订阅且要将文档传上云端。本地运行零费用且更私密；超过50页的扫描书建议先用Split PDF拆分所需章节。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步教程：在浏览器中运行OCR",
+          "paragraphs": [
+            "几分钟内让扫描档案恢复搜索与复制："
+          ],
+          "bullets": [
+            "步骤1：打开OCR PDF（单张JPG/PNG照片则选Image to Text）。",
+            "步骤2：上传扫描件并准确选择原文语言以提升字符准确率。",
+            "步骤3：点击开始OCR，首次运行会将轻量语言包缓存至浏览器。",
+            "步骤4：预览识别结果与置信度并一键复制文字。",
+            "步骤5：下载可搜索PDF，或继续接入AI PDF Summarizer、Chat With PDF与PDF to Word。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "提升模糊扫描件准确率的技巧",
+          "paragraphs": [
+            "先用Rotate PDF扶正横置或倒置页面，再用Crop PDF裁掉黑边阴影，可显著减少“8”和“B”之类的误判。",
+            "财务与研究人员识别旧发票和文献后，即可配合PDF to Excel或Extract Tables From PDF快速提取数据。"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "为什么之前扫描PDF转Word会失败？",
+          "answer": "纯扫描件只有图片没有字符编码，先跑OCR PDF才能变成可选文字。"
+        },
+        {
+          "question": "税单或病历会上传到服务器吗？",
+          "answer": "不会，Tesseract WebAssembly在你的浏览器标签页内本地完成识别。"
+        },
+        {
+          "question": "80页的扫描书识别慢怎么办？",
+          "answer": "先用Split PDF切出最需要的5到10页再进行本地OCR。"
+        }
+      ],
+      "conclusion": [
+        "别让纸质扫描件困在无法搜索的图片里。打开PDF-Converter7的OCR PDF免费安全转换。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "ja",
+      "slug": "ocr-pdf-scan-kensaku-kanou-text-henkan",
+      "title": "OCR PDF：スキャンPDFを検索・コピー可能なテキストへ変換",
+      "shortTitle": "OCR PDFガイド",
+      "category": "AI・OCRガイド",
+      "tags": [
+        "OCR PDF",
+        "スキャンPDF",
+        "Tesseract",
+        "検索可能PDF"
+      ],
+      "seoTitle": "OCR PDF無料：スキャンPDFをローカルで検索可能化",
+      "seoDescription": "画像だけのスキャンPDFや写真をTesseract WebAssembly OCRでブラウザ内から安全に検索可能PDF・テキスト・編集用Wordへ変換します。",
+      "keywords": [
+        "OCR PDF 無料",
+        "スキャン PDF 検索可能",
+        "スキャン PDF テキスト変換",
+        "PDF 文字認識"
+      ],
+      "featuredImageAlt": "光学文字認識でスキャンPDFページを検索可能なテキストへ変換するイメージ",
+      "visualGuideAlt": "画像スキャンとTesseract WebAssembly透明テキスト層を比較するOCR PDF図解",
+      "visualGuideCaption": "Tesseract WebAssemblyが透明な文字層を追加し、スキャン書類でCtrl+F検索やWord変換が可能になります。",
+      "excerpt": "文字選択や検索ができないスキャンPDFを、外部送信なしのブラウザ内WebAssembly OCRで検索可能PDFに変換します。",
+      "readTime": "4分",
+      "intro": [
+        "見た目は綺麗な文字なのに選択できずCtrl+FもヒットしないPDFに出会ったことはありませんか。",
+        "スキャナーやスマホ撮影のPDFは画素データだけの状態です。Tesseract WebAssembly OCRなら端末外へ送らず透明テキスト層を追加できます。"
+      ],
+      "sections": [
+        {
+          "heading": "OCRが画像スキャンをデジタル化する仕組み",
+          "paragraphs": [
+            "各ページを高解像度（~144〜200 DPI）で描画し、記号や小さい数字を白背景から鮮明に分離します。",
+            "その後、日本語や英語・中国語・スペイン語・アラビア語等の辞書モデルで解析し、検索可能PDF・テキスト・Word形式で出力します。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "無料ローカルOCRと有料クラウドSaaSの比較",
+              "paragraphs": [
+                "有料サブスク制でサーバーに保管するサービスとは異なり、ローカル実行なら無料で機密書類も安全です。50頁超の本は先にSplit PDFで必要章を分けてください。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "手順：ブラウザでスキャンPDFにOCRを実行する",
+          "paragraphs": [
+            "PDF-Converter7上で数ステップでテキストを復元できます。"
+          ],
+          "bullets": [
+            "手順1：OCR PDFを開きます（単体写真はImage to Text）。",
+            "手順2：スキャンPDFを追加し元言語を正確に選択します。",
+            "手順3：実行すると初回のみ軽量言語パックがキャッシュされます。",
+            "手順4：認識結果と信頼度を確認してワンクリックコピーします。",
+            "手順5：検索可能PDFを保存し、必要に応じてAI PDF SummarizerやPDF to Wordへ連携します。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "スキャン精度を高める前処理のコツ",
+          "paragraphs": [
+            "横向きや上下逆のページはRotate PDFで直し、黒い余白はCrop PDFで切り取ると「8」と「B」の誤認が減ります。",
+            "請求書や過去資料をOCR化すればCtrl+F検索やPDF to Excel・Extract Tables From PDFへの展開も簡単です。"
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "以前PDF to Wordが空だった理由は？",
+          "answer": "スキャンには文字コードがないためです。先にOCR PDFで文字化すれば変換できます。"
+        },
+        {
+          "question": "確定申告書や医療書類はサーバー送信されますか？",
+          "answer": "いいえ。Tesseract WebAssemblyはブラウザタブ内だけで実行されます。"
+        },
+        {
+          "question": "80ページの本で時間がかかる時は？",
+          "answer": "先にSplit PDFで必要な5〜10ページだけを切り出して実行してください。"
+        }
+      ],
+      "conclusion": [
+        "紙スキャンをそのまま検索不能な画像にせず、PDF-Converter7の無料ローカルOCR PDFで快適に活用しましょう。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "ko",
+      "slug": "ocr-pdf-seukaen-munseo-geomsaek-text-byeonhwan",
+      "title": "OCR PDF 온라인: 스캔 PDF를 검색·복사 가능한 텍스트로 변환",
+      "shortTitle": "OCR PDF 가이드",
+      "category": "AI 및 OCR 가이드",
+      "tags": [
+        "OCR PDF",
+        "스캔 PDF",
+        "Tesseract",
+        "검색 가능 PDF"
+      ],
+      "seoTitle": "OCR PDF 무료: 스캔 문서를 로컬에서 검색 가능하게",
+      "seoDescription": "서버 업로드 없이 브라우저 안에서 Tesseract WebAssembly OCR을 실행해 스캔 PDF와 사진을 검색 가능한 PDF, 복사 가능한 텍스트, Word 파일로 바꾸세요.",
+      "keywords": [
+        "OCR PDF 무료",
+        "스캔 PDF 검색 가능",
+        "스캔 PDF 텍스트 변환",
+        "스캔 PDF 편집"
+      ],
+      "featuredImageAlt": "광학 문자 인식으로 스캔된 PDF 페이지를 검색 가능한 텍스트로 변환",
+      "visualGuideAlt": "일반 스캔과 Tesseract WebAssembly 투명 텍스트 층을 비교한 OCR PDF 도표",
+      "visualGuideCaption": "Tesseract WebAssembly가 보이지 않는 텍스트 층을 정렬해 Ctrl+F 검색과 Word 내보내기를 지원합니다.",
+      "excerpt": "스캔 PDF에서 글자 선택이나 검색이 안 되나요? 민감한 파일을 올리지 않고 브라우저 로컬 WebAssembly OCR로 해결하세요.",
+      "readTime": "4분",
+      "intro": [
+        "겉으로는 또렷한 인쇄물처럼 보이지만 마우스로 글자가 선택되지 않고 Ctrl+F 검색도 0건이며 PDF to Word에서 빈 경고만 나오는 문서를 누구나 한 번쯤 겪습니다.",
+        "스캐너, 복사기, 휴대폰 촬영으로 만든 PDF는 문자 코드 없이 픽셀만 저장합니다. Tesseract WebAssembly OCR은 외부 전송 없이 브라우저 안에서 보이지 않는 텍스트 층을 추가해 줍니다."
+      ],
+      "sections": [
+        {
+          "heading": "OCR이 평면 스캔을 디지털 문서로 바꾸는 원리",
+          "paragraphs": [
+            "각 페이지를 고해상도(~144–200 DPI)로 렌더링해 구두점과 작은 표 숫자까지 흰 배경에서 선명히 구분합니다.",
+            "이어서 Tesseract WebAssembly 엔진이 영어·스페인어·프랑스어·독일어·아랍어·우르두어·힌디어·중국어 등 언어 사전을 적용해 검색 가능 PDF, 텍스트, 편집용 Word를 만들어 냅니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "무료 로컬 OCR 대 유료 클라우드 SaaS",
+              "paragraphs": [
+                "많은 사이트가 OCR을 월정액 뒤에 숨기고 문서를 원격 서버에 보관합니다. 로컬 실행은 비용과 유출 우려를 모두 없애며, 50쪽 이상 두꺼운 책은 Split PDF로 먼저 나누면 빠릅니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 가이드: 브라우저에서 스캔 PDF OCR 실행하기",
+          "paragraphs": [
+            "PDF-Converter7에서 몇 분 만에 복사·검색 가능한 문서를 얻으세요."
+          ],
+          "bullets": [
+            "1단계: OCR PDF를 엽니다(단일 JPG/PNG 사진은 Image to Text).",
+            "2단계: 스캔 문서를 넣고 원본 언어를 정확히 지정해 인식률을 높입니다.",
+            "3단계: OCR을 실행하면 처음 한 번만 가벼운 언어 팩이 브라우저 캐시에 저장됩니다.",
+            "4단계: 인식된 텍스트와 신뢰도를 확인하고 한 번의 클릭으로 복사합니다.",
+            "5단계: 검색 가능 PDF를 받거나 AI PDF Summarizer, Chat With PDF, PDF to Word로 이어 갑니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "화질이 낮은 스캔의 인식률을 높이는 실전 팁",
+          "paragraphs": [
+            "90도 회전되거나 거꾸로 스캔된 쪽은 Rotate PDF로 먼저 바로 세우고, 어두운 스캐너 테두리는 Crop PDF로 잘라내면 '8'과 'B' 같은 오인식을 크게 줄일 수 있습니다.",
+            "회계나 연구 업무에서는 종이 영수증과 보관 논문을 OCR PDF로 바꾼 뒤 PDF to Excel 또는 Extract Tables From PDF에 연결해 수작업을 줄여 보세요.",
+            "OCR 변환을 마친 뒤에는 저장된 PDF 파일을 열어 Ctrl+F 검색으로 핵심 단어가 정확히 잡히는지 직접 확인하세요. 숫자나 고유명사에 오타가 있다면 Rotate PDF로 방향을 바로잡거나 Crop PDF로 어두운 테두리를 자른 뒤 다시 실행하면 인식 정확도가 뚜렷하게 높아집니다.",
+            "광학 문자 인식이 완료되면 PDF 뷰어에서 검색 단축키를 눌러 날짜, 계약 번호, 고유 명사 등을 직접 검색해 보세요. 또한 한 단락을 복사해 메모장에 붙여 넣어 줄 바꿈과 띄어쓰기가 자연스러운지 점검하고, 숫자나 기호에 오타가 없는지 확인하면 장기간 보관할 때도 훨씬 믿을 수 있는 검색 가능 문서를 완성할 수 있습니다."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "예전에 PDF to Word에서 스캔본이 실패한 이유는 무엇인가요?",
+          "answer": "평면 스캔에는 인코딩된 글꼴 대신 이미지만 들어 있습니다. 먼저 OCR PDF로 문자를 생성해야 합니다."
+        },
+        {
+          "question": "세금 서류나 진료 기록 스캔이 서버로 업로드되나요?",
+          "answer": "아니요. Tesseract WebAssembly는 브라우저 탭 메모리 안에서만 문자 인식을 실행합니다."
+        },
+        {
+          "question": "80쪽짜리 스캔 책이 너무 오래 걸리면 어떻게 하나요?",
+          "answer": "Split PDF로 필요한 5~10쪽만 먼저 분리해 로컬 OCR을 실행하세요."
+        }
+      ],
+      "conclusion": [
+        "종이 스캔을 검색 불가능한 그림으로 방치하지 마세요. PDF-Converter7의 OCR PDF에서 무료로 안전하게 변환해 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "hi",
+      "slug": "ocr-pdf-scan-document-searchable-text-banaye",
+      "title": "OCR PDF ऑनलाइन: स्कैन PDF को सर्च और कॉपी योग्य बनाएं",
+      "shortTitle": "OCR PDF गाइड",
+      "category": "AI और OCR गाइड",
+      "tags": [
+        "OCR PDF",
+        "स्कैन PDF",
+        "Tesseract",
+        "सर्च योग्य PDF"
+      ],
+      "seoTitle": "OCR PDF मुफ्त: स्कैन किए PDF को सर्च योग्य बनाएं",
+      "seoDescription": "ब्राउज़र में Tesseract WebAssembly OCR से स्कैन PDF और फोटो दस्तावेज़ों को बिना सर्वर अपलोड किए सर्च योग्य PDF, टेक्स्ट और Word में बदलें।",
+      "keywords": [
+        "OCR PDF ऑनलाइन मुफ्त",
+        "स्कैन PDF सर्च योग्य बनाएं",
+        "स्कैन PDF से टेक्स्ट",
+        "स्कैन PDF एडिट करें"
+      ],
+      "featuredImageAlt": "ऑप्टिकल कैरेक्टर रिकग्निशन द्वारा स्कैन PDF पेज को सर्च योग्य टेक्स्ट में बदलना",
+      "visualGuideAlt": "सादे स्कैन और Tesseract WebAssembly अदृश्य टेक्स्ट लेयर की तुलना वाला OCR PDF डायग्राम",
+      "visualGuideCaption": "Tesseract WebAssembly एक अदृश्य टेक्स्ट लेयर जोड़कर Ctrl+F सर्च और Word एक्सपोर्ट चालू करता है।",
+      "excerpt": "क्या स्कैन PDF में शब्द सेलेक्ट या सर्च नहीं होते? बिना फाइल अपलोड किए लोकल WebAssembly OCR से टेक्स्ट वापस पाएं।",
+      "readTime": "4 मिनट",
+      "intro": [
+        "हर किसी को कभी न कभी ऐसा PDF मिलता है जो साफ दिखता है पर माउस से सेलेक्ट नहीं होता, Ctrl+F शून्य दिखाता है और PDF to Word खाली चेतावनी देता है।",
+        "ऐसा स्कैनर, फोटोकॉपी या फोन फोटो वाले PDF में होता है जहाँ सिर्फ पिक्सेल होते हैं। Tesseract WebAssembly OCR आपके ब्राउज़र में ही अदृश्य टेक्स्ट लेयर जोड़ देता है।"
+      ],
+      "sections": [
+        {
+          "heading": "OCR कैसे सादे स्कैन को डिजिटल वर्कफ़्लो में लाता है",
+          "paragraphs": [
+            "हर पन्ना उच्च रिज़ॉल्यूशन (~144–200 DPI) पर रेंडर होता है जिससे छोटे अंक और मात्राएं सफेद बैकग्राउंड पर साफ दिखें।",
+            "फिर Tesseract WebAssembly हिंदी, अंग्रेज़ी, स्पेनिश, फ्रेंच, जर्मन, अरबी, उर्दू और चीनी भाषा पैक से सर्च योग्य PDF, सादा टेक्स्ट और संपादन योग्य Word तैयार करता है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "मुफ्त लोकल OCR बनाम पेड क्लाउड SaaS",
+              "paragraphs": [
+                "कई वेबसाइट OCR को मासिक सब्सक्रिप्शन में बंद रखती हैं और फाइल सर्वर पर सहेजती हैं। लोकल प्रोसेसिंग दोनों जोखिम खत्म करती है; 50+ पेज की किताबों के लिए पहले Split PDF चलाएं।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: स्कैन PDF पर ब्राउज़र OCR चलाएं",
+          "paragraphs": [
+            "PDF-Converter7 पर मिनटों में टेक्स्ट कॉपी और सर्च शुरू करें:"
+          ],
+          "bullets": [
+            "स्टेप 1: OCR PDF खोलें (अकेली JPG/PNG फोटो के लिए Image to Text)।",
+            "स्टेप 2: स्कैन जोड़ें और सही दस्तावेज़ भाषा चुनकर सटीकता बढ़ाएं।",
+            "स्टेप 3: OCR शुरू करें; पहली बार हल्का भाषा पैक ब्राउज़र कैश में सेव होता है।",
+            "स्टेप 4: कॉन्फिडेंस स्कोर के साथ टेक्स्ट जांचें और एक क्लिक में कॉपी करें।",
+            "स्टेप 5: सर्च योग्य PDF डाउनलोड करें या AI PDF Summarizer, Chat With PDF व PDF to Word में भेजें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "कमज़ोर स्कैन पर बेहतर सटीकता के सुझाव",
+          "paragraphs": [
+            "तिरछे या उल्टे पन्नों को पहले Rotate PDF से सीधा करें और गहरे स्कैनर बॉर्डर Crop PDF से काटें—इससे '8' और 'B' जैसी गलतियां घटती हैं।",
+            "लेखपाल और शोधकर्ता पुराने बिलों व लेखों को सर्च योग्य बनाकर PDF to Excel या Extract Tables From PDF में उपयोग कर सकते हैं।"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "पहले मेरा स्कैन PDF to Word में क्यों असफल हुआ था?",
+          "answer": "सादे स्कैन में एन्कोडेड फॉन्ट की जगह सिर्फ इमेज होती है। OCR PDF पहले उन्हें सेलेक्ट योग्य टेक्स्ट बनाता है।"
+        },
+        {
+          "question": "क्या टैक्स या मेडिकल स्कैन सर्वर पर अपलोड होते हैं?",
+          "answer": "नहीं, Tesseract WebAssembly पूरी पहचान आपके ब्राउज़र टैब के अंदर ही करता है।"
+        },
+        {
+          "question": "80 पेज की स्कैन किताब धीमी चले तो क्या करें?",
+          "answer": "Split PDF से सिर्फ जरूरी 5–10 पेज अलग निकालकर फिर लोकल OCR चलाएं।"
+        }
+      ],
+      "conclusion": [
+        "स्कैन किए कागज़ों को बिना सर्च वाली तस्वीर बने रहने न दें। आज ही PDF-Converter7 पर मुफ्त OCR PDF खोलें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "tr",
+      "slug": "ocr-pdf-online-taranmis-pdf-aranabilir-yapma",
+      "title": "OCR PDF Online: Taranmış PDF Belgelerini Aranabilir Metne Dönüştürün",
+      "shortTitle": "OCR PDF Rehberi",
+      "category": "Yapay Zekâ ve OCR Rehberleri",
+      "tags": [
+        "OCR PDF",
+        "Taranmış PDF",
+        "Tesseract",
+        "Aranabilir PDF"
+      ],
+      "seoTitle": "OCR PDF Ücretsiz: Taranmış PDF Dosyalarını Aranabilir Yapın",
+      "seoDescription": "Taranmış düz PDF belgelerini ve fotoğrafları sunucuya yüklemeden tarayıcıda Tesseract WebAssembly OCR ile aranabilir PDF, metin ve Word'e dönüştürün.",
+      "keywords": [
+        "ücretsiz OCR PDF",
+        "taranmış PDF aranabilir yapma",
+        "taranmış PDF metne çevirme",
+        "taranmış PDF düzenleme"
+      ],
+      "featuredImageAlt": "Optik karakter tanıma ile taranmış PDF sayfalarının aranabilir metne dönüşmesi",
+      "visualGuideAlt": "Düz taramaları Tesseract WebAssembly görünmez metin katmanıyla karşılaştıran OCR PDF şeması",
+      "visualGuideCaption": "Tesseract WebAssembly hizalanmış görünmez metin katmanı ekleyerek Ctrl+F ve Word aktarımını etkinleştirir.",
+      "excerpt": "Taranmış PDF içinde metin seçemiyor veya arayamıyor musunuz? Yerel WebAssembly OCR ile dosya yüklemeden metni kurtarın.",
+      "readTime": "4 dk",
+      "intro": [
+        "Görünüşte net bir yazı barındıran ancak tek bir kelime bile seçilemeyen, Ctrl+F aramasında sıfır sonuç veren ve PDF to Word içinde boş uyarı çıkaran PDF ile herkes karşılaşır.",
+        "Bu durum tarayıcı, fotokopi veya telefon kamerasından üretilen PDF'lerde görülür çünkü yalnızca piksel saklanır. Tesseract WebAssembly OCR gizli belgeleri sunucuya göndermeden tarayıcıda görünmez metin katmanı ekler."
+      ],
+      "sections": [
+        {
+          "heading": "OCR Düz Taramaları Dijital Akışa Nasıl Bağlar",
+          "paragraphs": [
+            "Her sayfa yüksek netlikte (~144–200 DPI) işlenerek noktalama işaretleri ve küçük tablo rakamları beyaz zeminden keskin biçimde ayrıştırılır.",
+            "Ardından Tesseract WebAssembly İngilizce, İspanyolca, Fransızca, Almanca, Arapça, Urduca, Hintçe ve Çince gibi dil sözlükleriyle aranabilir PDF, düz metin ve düzenlenebilir Word üretir."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Ücretsiz Yerel OCR ve Ücretli Bulut SaaS Karşılaştırması",
+              "paragraphs": [
+                "Birçok platform OCR özelliğini aylık abonelik arkasına kilitler ve taramaları uzak sunucularda tutar. Yerel çalıştırma iki sorunu da çözer; 50+ sayfalık kitapları önce Split PDF ile bölmeniz yeterlidir."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: Taranmış PDF Üzerinde Tarayıcı OCR",
+          "paragraphs": [
+            "PDF-Converter7 ile dakikalar içinde kopyalanabilir metin elde edin:"
+          ],
+          "bullets": [
+            "Adım 1: OCR PDF aracını açın (tekil JPG/PNG fotoğraf için Image to Text).",
+            "Adım 2: Taramayı sürükleyin ve aksan doğruluğu için belgenin gerçek dilini seçin.",
+            "Adım 3: OCR'ı başlatın; hafif dil paketi ilk seferde tarayıcı önbelleğine alınır.",
+            "Adım 4: Güven skoruyla tanınan metni inceleyip tek tıkla kopyalayın.",
+            "Adım 5: Aranabilir PDF'yi indirin veya AI PDF Summarizer, Chat With PDF ya da PDF to Word'e aktarın."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Düşük Kaliteli Taramalarda Daha Yüksek Doğruluk İpuçları",
+          "paragraphs": [
+            "90 derece eğik veya ters taranmış sayfaları önce Rotate PDF ile düzeltin ve koyu tarayıcı kenarlarını Crop PDF ile kırpın; bu adım '8' ile 'B' gibi karışıklıkları azaltır.",
+            "Muhasebe ve araştırma ekipleri eski fatura ile arşiv makalelerini aranabilir hâle getirip PDF to Excel veya Extract Tables From PDF ile zahmetsizce işleyebilir.",
+            "Dönüşüm bitince kaydedilen PDF dosyasında Ctrl+F ile birkaç anahtar kelime aratarak metin katmanının doğruluğunu hızlıca test edebilirsiniz.",
+            "OCR işlemi bittikten sonra PDF içinde tarih, sözleşme numarası veya özel isim aratarak metin katmanını test edin. Bir paragrafı kopyalayıp yapıştırarak satır sonlarını ve Türkçe karakterleri kontrol etmek, arşivleme öncesinde olası tanıma hatalarını hızlıca fark etmenizi sağlar."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Taranmış PDF'im daha önce PDF to Word'de neden başarısız oldu?",
+          "answer": "Düz taramalar kodlanmış yazı tipi yerine görüntü içerir. Önce OCR PDF çalıştırmak pikselleri seçilebilir metne çevirir."
+        },
+        {
+          "question": "Vergi veya sağlık taramaları sunucuya yükleniyor mu?",
+          "answer": "Hayır. Tesseract WebAssembly karakter tanımayı yalnızca tarayıcı sekmenizde yerel çalıştırır."
+        },
+        {
+          "question": "80 sayfalık büyük bir kitap yavaş işlenirse ne yapmalıyım?",
+          "answer": "Yerel OCR'dan önce Split PDF ile yalnızca gerekli 5–10 sayfayı ayırın."
+        }
+      ],
+      "conclusion": [
+        "Kâğıt taramaları aranamayan görüntüler olarak kalmak zorunda değil. PDF-Converter7 üzerinde OCR PDF'yi ücretsiz ve güvenli biçimde deneyin."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "pl",
+      "slug": "ocr-pdf-online-zeskanowane-dokumenty-z-wyszukiwaniem",
+      "title": "OCR PDF online: zamień skany w przeszukiwalny i kopiowalny tekst",
+      "shortTitle": "Poradnik OCR PDF",
+      "category": "Poradniki AI i OCR",
+      "tags": [
+        "OCR PDF",
+        "Skan PDF",
+        "Tesseract",
+        "Przeszukiwalny PDF"
+      ],
+      "seoTitle": "OCR PDF za darmo: Przeszukiwalne skany lokalnie",
+      "seoDescription": "Zamień płaskie skany PDF i zdjęcia dokumentów w przeszukiwalne PDF, kopiowalny tekst i edytowalny Word lokalnie przez Tesseract WebAssembly OCR.",
+      "keywords": [
+        "OCR PDF online za darmo",
+        "przeszukiwalny skan PDF",
+        "skan PDF na tekst",
+        "edycja tekstu w skanie PDF"
+      ],
+      "featuredImageAlt": "Optyczne rozpoznawanie znaków przekształcające zeskanowane strony PDF w przeszukiwalny tekst",
+      "visualGuideAlt": "Schemat OCR PDF porównujący płaski skan z niewidoczną warstwą tekstu Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly dodaje niewidoczną warstwę tekstu, odblokowując Ctrl+F oraz eksport do Worda.",
+      "excerpt": "Nie możesz zaznaczyć ani wyszukać tekstu w zeskanowanym PDF? Lokalne WebAssembly OCR odzyskuje tekst bez wysyłania plików.",
+      "readTime": "4 min",
+      "intro": [
+        "Każdy trafia w końcu na PDF, który wygląda ostro jak druk, lecz mysz nie zaznacza ani jednego słowa, Ctrl+F zwraca zero wyników, a PDF to Word zgłasza pusty plik.",
+        "Dzieje się tak przy skanach, kserokopiach i zdjęciach z telefonu przechowujących wyłącznie piksele. Tesseract WebAssembly OCR dodaje niewidoczną warstwę tekstu w przeglądarce bez wysyłania skanów online."
+      ],
+      "sections": [
+        {
+          "heading": "Jak OCR łączy płaskie skany z pracą cyfrową",
+          "paragraphs": [
+            "Każda strona jest renderowana w wysokiej ostrości (~144–200 DPI), aby znaki interpunkcyjne i drobne cyfry dobrze odróżniały się od białego tła.",
+            "Następnie silnik Tesseract WebAssembly stosuje słowniki językowe (polski, angielski, hiszpański, francuski, niemiecki, arabski, urdu, hindi, chiński), generując przeszukiwalny PDF, zwykły tekst oraz edytowalny Word."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Darmowy lokalny OCR a płatna chmura SaaS",
+              "paragraphs": [
+                "Wiele serwisów zamyka OCR za abonamentem i przechowuje skany na obcych serwerach. Przetwarzanie lokalne omija oba problemy; przy książkach powyżej 50 stron najpierw wydziel rozdziały w Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: uruchomienie OCR w przeglądarce",
+          "paragraphs": [
+            "Odzyskaj zaznaczalny tekst i wyszukiwanie w PDF-Converter7:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz OCR PDF (albo Image to Text dla pojedynczych zdjęć JPG/PNG).",
+            "Krok 2: Upuść skan i wskaż dokładny język dokumentu dla wysokiej trafności znaków.",
+            "Krok 3: Uruchom OCR; lekki pakiet językowy zapisuje się raz w pamięci podręcznej przeglądarki.",
+            "Krok 4: Przejrzyj rozpoznany tekst wraz ze wskaźnikiem pewności i skopiuj jednym kliknięciem.",
+            "Krok 5: Pobierz przeszukiwalny PDF albo prześlij dalej do AI PDF Summarizer, Chat With PDF czy PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Jak uzyskać wyższą dokładność na słabszych skanach",
+          "paragraphs": [
+            "Najpierw wyprostuj strony obrócone o 90° lub do góry nogami w Rotate PDF i przytnij ciemne ramki skanera narzędziem Crop PDF — to ogranicza pomyłki typu '8' i 'B'.",
+            "Księgowi i badacze szybko zamieniają dzięki temu faktury i archiwa w przeszukiwalne dokumenty gotowe do PDF to Excel lub Extract Tables From PDF bez ręcznego przepisywania.",
+            "Po zapisaniu pliku sprawdź działanie skrótu Ctrl+F na kilku słowach kluczowych, aby potwierdzić dokładność warstwy tekstowej."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Dlaczego mój skan wcześniej zawiódł w PDF to Word?",
+          "answer": "Płaskie skany zawierają obrazy zamiast zakodowanych fontów. Najpierw uruchom OCR PDF, aby utworzyć warstwę znaków."
+        },
+        {
+          "question": "Czy skany podatkowe lub medyczne trafiają na serwer?",
+          "answer": "Nie. Tesseract WebAssembly wykonuje rozpoznawanie wyłącznie w Twojej karcie przeglądarki."
+        },
+        {
+          "question": "Co zrobić, gdy OCR trwa długo na książce 80 stron?",
+          "answer": "Użyj Split PDF, aby wyciąć potrzebne 5–10 stron przed uruchomieniem lokalnego OCR."
+        }
+      ],
+      "conclusion": [
+        "Papierowe skany nie muszą być uwięzione w nieprzeszukiwalnych obrazach. Otwórz OCR PDF w PDF-Converter7 i zamień je za darmo lokalnie."
+      ]
+    },
+    "id": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "id",
+      "slug": "ocr-pdf-online-ubah-scan-jadi-teks-bisa-dicari",
+      "title": "OCR PDF Online: Ubah PDF Hasil Pindai Jadi Teks Bisa Dicari",
+      "shortTitle": "Panduan OCR PDF",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "OCR PDF",
+        "PDF Scan",
+        "Tesseract",
+        "PDF Bisa Dicari"
+      ],
+      "seoTitle": "OCR PDF Gratis: Jadikan Scan PDF Bisa Dicari Lokal",
+      "seoDescription": "Ubah PDF hasil scan dan foto dokumen menjadi PDF bisa dicari, teks salinable, serta Word editabel lewat Tesseract WebAssembly OCR langsung di browser.",
+      "keywords": [
+        "OCR PDF online gratis",
+        "jadikan PDF scan bisa dicari",
+        "ubah scan PDF ke teks",
+        "edit teks PDF scan"
+      ],
+      "featuredImageAlt": "Pengenalan karakter optik mengubah halaman PDF pindaian menjadi teks yang dapat dicari",
+      "visualGuideAlt": "Diagram sebelum dan sesudah OCR PDF membandingkan pindaian datar dengan lapisan teks Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly menambahkan lapisan teks tak terlihat agar Ctrl+F dan ekspor Word langsung aktif.",
+      "excerpt": "Tidak bisa menyorot atau mencari kata di PDF hasil scan? Pelajari cara OCR WebAssembly lokal memulihkan teks tanpa unggahan.",
+      "readTime": "4 mnt",
+      "intro": [
+        "Hampir semua orang pernah membuka PDF yang tampak tajam tetapi tidak bisa disorot satu kata pun, menghasilkan nol pencarian Ctrl+F, dan gagal saat masuk ke PDF to Word.",
+        "Ini terjadi karena file berasal dari scanner, fotokopi, atau kamera ponsel yang hanya menyimpan piksel. Tesseract WebAssembly OCR menambahkan lapisan teks tak terlihat di browser tanpa mengirim berkas."
+      ],
+      "sections": [
+        {
+          "heading": "Cara OCR Menghubungkan Scan Datar ke Alur Digital",
+          "paragraphs": [
+            "Setiap halaman dirender beresolusi tinggi (~144–200 DPI) agar tanda baca dan angka tabel kecil tampak kontras pada latar putih.",
+            "Mesin Tesseract WebAssembly lalu menerapkan kamus bahasa (Indonesia, Inggris, Spanyol, Prancis, Jerman, Arab, Urdu, Hindi, Mandarin) untuk membuat PDF bisa dicari, teks polos, dan Word editabel."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "OCR Lokal Gratis vs Cloud SaaS Berbayar",
+              "paragraphs": [
+                "Banyak situs mengunci OCR di balik langganan bulanan dan menyimpan scan di server jarak jauh. Eksekusi lokal menghilangkan biaya serta risiko itu; untuk buku 50+ halaman, pisahkan bab dulu lewat Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Jalankan OCR di Browser",
+          "paragraphs": [
+            "Dapatkan teks yang bisa disalin dan dicari dalam beberapa menit di PDF-Converter7:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka OCR PDF (atau Image to Text untuk foto JPG/PNG satuan).",
+            "Langkah 2: Seret scan Anda dan pilih bahasa dokumen asli yang tepat agar akurasi maksimal.",
+            "Langkah 3: Klik mulai OCR; paket bahasa ringan tersimpan satu kali di cache browser.",
+            "Langkah 4: Tinjau hasil teks bersama skor akurasi lalu salin satu klik.",
+            "Langkah 5: Unduh PDF bisa dicari atau lanjutkan ke AI PDF Summarizer, Chat With PDF, atau PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Tips Akurasi Tinggi pada Pindaian Kurang Tajam",
+          "paragraphs": [
+            "Luruskan halaman miring atau terbalik terlebih dahulu memakai Rotate PDF dan potong bayangan tepi scanner lewat Crop PDF untuk mengurangi salah baca seperti '8' dan 'B'.",
+            "Akuntan serta peneliti dapat mencari faktur maupun jurnal lama dan mengolah tabelnya via PDF to Excel atau Extract Tables From PDF tanpa mengetik ulang.",
+            "Setelah selesai, uji hasil PDF dengan pencarian Ctrl+F untuk memastikan lapisan teks bekerja akurat pada dokumen pindaian Anda."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mengapa PDF scan saya gagal di PDF to Word sebelumnya?",
+          "answer": "Scan datar hanya berisi gambar tanpa font terenkode. Jalankan OCR PDF dulu untuk mengubah piksel menjadi huruf."
+        },
+        {
+          "question": "Apakah scan pajak atau medis diunggah ke server?",
+          "answer": "Tidak. Tesseract WebAssembly mengenali karakter sepenuhnya di dalam tab browser Anda."
+        },
+        {
+          "question": "Bagaimana jika buku 80 halaman terasa lambat?",
+          "answer": "Pisahkan hanya 5–10 halaman yang dibutuhkan memakai Split PDF sebelum menjalankan OCR lokal."
+        }
+      ],
+      "conclusion": [
+        "Dokumen pindaian tak harus terkunci sebagai gambar bisu tanpa pencarian. Buka OCR PDF di PDF-Converter7 gratis sekarang."
+      ]
+    },
+    "th": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "th",
+      "slug": "ocr-pdf-online-plang-scan-pen-text-khon-ha-dai",
+      "title": "OCR PDF ออนไลน์: แปลงไฟล์สแกนให้ค้นหาและคัดลอกข้อความได้",
+      "shortTitle": "คู่มือ OCR PDF",
+      "category": "คู่มือ AI และ OCR",
+      "tags": [
+        "OCR PDF",
+        "PDF สแกน",
+        "Tesseract",
+        "PDF ค้นหาได้"
+      ],
+      "seoTitle": "OCR PDF ฟรี: แปลงเอกสารสแกนให้ค้นหาได้ในเครื่อง",
+      "seoDescription": "เปลี่ยนไฟล์ PDF สแกนและภาพถ่ายเอกสารเป็น PDF ค้นหาได้ ข้อความคัดลอกได้ และไฟล์ Word แก้ไขได้ด้วย Tesseract WebAssembly OCR ในเบราว์เซอร์",
+      "keywords": [
+        "OCR PDF ฟรี",
+        "แปลง PDF สแกนให้ค้นหาได้",
+        "ดึงข้อความจาก PDF สแกน",
+        "แก้ไข PDF สแกน"
+      ],
+      "featuredImageAlt": "ระบบรู้จำอักขระด้วยแสงเปลี่ยนหน้า PDF สแกนเป็นข้อความที่ค้นหาได้",
+      "visualGuideAlt": "แผนภาพ OCR PDF ก่อนและหลังเปรียบเทียบภาพสแกนกับเลเยอร์ข้อความ Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly เพิ่มเลเยอร์ข้อความซ่อนเพื่อใช้ Ctrl+F และส่งออกเป็น Word ได้ทันที",
+      "excerpt": "เลือกหรือค้นหาข้อความใน PDF สแกนไม่ได้ใช่ไหม? ใช้ WebAssembly OCR ในเครื่องเพื่อกู้คืนข้อความโดยไม่อัปโหลดไฟล์",
+      "readTime": "4 นาที",
+      "intro": [
+        "หลายคนเจอไฟล์ PDF ที่ตัวหนังสือคมชัดแต่คลุมดำไม่ได้ กด Ctrl+F ไม่เจอผลลัพธ์ และแปลง Word แล้วว่างเปล่า",
+        "สาเหตุคือไฟล์สแกนเก็บเป็นภาพพิกเซลเท่านั้น Tesseract WebAssembly OCR จึงเพิ่มเลเยอร์ข้อความซ่อนในเบราว์เซอร์โดยไม่ต้องส่งเอกสารออกนอกเครื่อง"
+      ],
+      "sections": [
+        {
+          "heading": "OCR เปลี่ยนภาพสแกนเป็นเอกสารดิจิทัลได้อย่างไร",
+          "paragraphs": [
+            "ระบบจะเรนเดอร์แต่ละหน้าด้วยความคมชัดสูง (~144–200 DPI) เพื่อแยกตัวอักษรและตัวเลขออกจากพื้นขาว",
+            "จากนั้น Tesseract WebAssembly ใช้พจนานุกรมภาษาสร้าง PDF ที่ค้นหาได้ ข้อความธรรมดา และไฟล์ Word"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "OCR ในเครื่องฟรีเทียบกับคลาวด์เสียเงิน",
+              "paragraphs": [
+                "หลายเว็บล็อก OCR ไว้ในแพ็กเกจรายเดือน การทำงานในเครื่องจึงประหยัดและปลอดภัยกว่า สำหรับหนังสือหนาให้แบ่งบทก่อนด้วย Split PDF"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนใช้งาน OCR บน PDF สแกน",
+          "paragraphs": [
+            "กู้คืนข้อความที่คัดลอกได้ภายในไม่กี่ขั้นตอน:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด OCR PDF (หรือ Image to Text สำหรับภาพถ่ายเดี่ยว)",
+            "ขั้นที่ 2: วางไฟล์สแกนแล้วเลือกภาษาต้นฉบับให้ตรง",
+            "ขั้นที่ 3: เริ่ม OCR เพื่อโหลดชุดภาษาลงแคชเบราว์เซอร์ครั้งแรก",
+            "ขั้นที่ 4: ตรวจผลลัพธ์พร้อมค่าความแม่นยำแล้วคัดลอกได้ทันที",
+            "ขั้นที่ 5: ดาวน์โหลด PDF ค้นหาได้หรือส่งต่อไปยัง AI PDF Summarizer หรือ PDF to Word"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "เคล็ดลับเพิ่มความแม่นยำกับงานสแกนคุณภาพต่ำ",
+          "paragraphs": [
+            "หมุนหน้าที่เอียงด้วย Rotate PDF และตัดขอบเงาดำด้วย Crop PDF ก่อนรัน OCR เพื่อลดการอ่านผิดพลาด",
+            "เมื่อได้ข้อความแล้วสามารถค้นหาใบแจ้งหนี้เก่าและนำไปแยกตารางต่อใน PDF to Excel ได้ทันที",
+            "หลังเสร็จสิ้นให้ลองกด Ctrl+F ค้นหาคำสำคัญในไฟล์ PDF ที่ได้เพื่อตรวจสอบความแม่นยำของเลเยอร์ข้อความ"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ทำไมไฟล์สแกนจึงแปลงใน PDF to Word ไม่ได้ก่อนหน้านี้?",
+          "answer": "เพราะไฟล์สแกนมีแต่ภาพไม่มีรหัสตัวอักษร ต้องผ่าน OCR PDF ก่อน"
+        },
+        {
+          "question": "เอกสารภาษีหรือการแพทย์ถูกส่งขึ้นเซิร์ฟเวอร์ไหม?",
+          "answer": "ไม่ Tesseract WebAssembly ทำงานภายในแท็บเบราว์เซอร์ของคุณเท่านั้น"
+        },
+        {
+          "question": "ถ้าหนังสือสแกน 80 หน้าประมวลผลช้าทำอย่างไร?",
+          "answer": "ใช้ Split PDF แยกเฉพาะ 5–10 หน้าที่ต้องการก่อนทำ OCR"
+        }
+      ],
+      "conclusion": [
+        "อย่ายอมให้เอกสารสแกนเป็นเพียงภาพที่ค้นหาไม่ได้ เปิด OCR PDF บน PDF-Converter7 ฟรีได้ทันที"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "vi",
+      "slug": "ocr-pdf-online-chuyen-ban-scan-thanh-van-ban",
+      "title": "OCR PDF online: biến file PDF scan thành văn bản tìm kiếm được",
+      "shortTitle": "Hướng dẫn OCR PDF",
+      "category": "Hướng dẫn AI & OCR",
+      "tags": [
+        "OCR PDF",
+        "PDF scan",
+        "Tesseract",
+        "PDF tìm kiếm"
+      ],
+      "seoTitle": "OCR PDF miễn phí: Biến bản scan thành chữ cục bộ",
+      "seoDescription": "Chuyển PDF scan và ảnh tài liệu thành PDF tìm kiếm được, văn bản sao chép và Word chỉnh sửa bằng Tesseract WebAssembly OCR ngay trong trình duyệt.",
+      "keywords": [
+        "OCR PDF miễn phí",
+        "tìm kiếm trong PDF scan",
+        "chuyển PDF scan thành chữ",
+        "sửa chữ PDF scan"
+      ],
+      "featuredImageAlt": "Nhận dạng ký tự quang học biến trang PDF scan thành văn bản có thể tìm kiếm",
+      "visualGuideAlt": "Sơ đồ OCR PDF trước và sau so sánh bản scan phẳng với lớp chữ Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly gắn lớp văn bản ẩn để bật Ctrl+F và xuất Word từ hóa đơn scan.",
+      "excerpt": "Không bôi đen hay tìm chữ trong PDF scan được? Khôi phục văn bản bằng WebAssembly OCR cục bộ không cần tải tệp lên.",
+      "readTime": "4 phút",
+      "intro": [
+        "Nhiều file PDF trông rất rõ chữ nhưng chuột không chọn được, nhấn Ctrl+F không thấy và đưa vào PDF to Word lại báo trống.",
+        "Đó là PDF scan hoặc ảnh chụp chỉ chứa điểm ảnh. Tesseract WebAssembly OCR thêm lớp chữ ẩn ngay trong trình duyệt mà không gửi tệp mật."
+      ],
+      "sections": [
+        {
+          "heading": "Cách OCR kết nối bản scan với quy trình số",
+          "paragraphs": [
+            "Từng trang được kết xuất độ nét cao (~144–200 DPI) giúp dấu câu và số nhỏ tách bạch khỏi nền trắng.",
+            "Tesseract WebAssembly áp dụng gói ngôn ngữ để xuất PDF tìm kiếm được, văn bản thuần và file Word."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "OCR cục bộ miễn phí so với SaaS trả phí",
+              "paragraphs": [
+                "Nhiều nền tảng khóa OCR sau gói tháng và lưu scan trên máy chủ. Chạy cục bộ giúp tiết kiệm và an toàn; sách trên 50 trang nên tách bằng Split PDF trước."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Từng bước: chạy OCR trên file PDF scan",
+          "paragraphs": [
+            "Khôi phục chữ sao chép và tìm kiếm chỉ với vài thao tác:"
+          ],
+          "bullets": [
+            "Bước 1: Mở OCR PDF (hoặc Image to Text cho ảnh lẻ JPG/PNG).",
+            "Bước 2: Tải bản scan và chọn đúng ngôn ngữ gốc.",
+            "Bước 3: Chạy OCR; gói ngôn ngữ nhẹ sẽ lưu cache trình duyệt lần đầu.",
+            "Bước 4: Xem văn bản kèm độ tin cậy và sao chép một chạm.",
+            "Bước 5: Tải PDF tìm kiếm được hoặc chuyển sang AI PDF Summarizer và PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Mẹo tăng độ chính xác cho bản scan mờ",
+          "paragraphs": [
+            "Xoay thẳng trang bị nghiêng bằng Rotate PDF và cắt viền tối bằng Crop PDF để hạn chế nhầm '8' với 'B'.",
+            "Sau OCR, bạn có thể tìm nhanh hóa đơn cũ và đưa bảng số vào PDF to Excel.",
+            "Sau khi xong hãy mở file PDF và nhấn Ctrl+F tìm thử vài từ khóa để kiểm chứng độ chính xác của lớp chữ vừa tạo."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Vì sao bản scan từng lỗi trong PDF to Word?",
+          "answer": "Vì bản scan chỉ là hình ảnh không có mã font. Chạy OCR PDF trước sẽ tạo chữ chọn được."
+        },
+        {
+          "question": "Hồ sơ thuế hoặc y tế có gửi lên máy chủ không?",
+          "answer": "Không. Tesseract WebAssembly xử lý cục bộ trong tab trình duyệt của bạn."
+        },
+        {
+          "question": "Sách scan 80 trang chạy chậm thì làm sao?",
+          "answer": "Dùng Split PDF tách riêng 5–10 trang cần thiết trước khi chạy OCR."
+        }
+      ],
+      "conclusion": [
+        "Đừng để tài liệu giấy mãi bị kẹt dạng ảnh không tìm kiếm được. Mở OCR PDF trên PDF-Converter7 miễn phí ngay."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "sv",
+      "slug": "ocr-pdf-online-gor-skannade-dokument-sokbara",
+      "title": "OCR PDF online: gör skannade PDF-filer sökbara och kopierbara",
+      "shortTitle": "Guide OCR PDF",
+      "category": "AI- och OCR-guider",
+      "tags": [
+        "OCR PDF",
+        "Skannad PDF",
+        "Tesseract",
+        "Sökbar PDF"
+      ],
+      "seoTitle": "OCR PDF gratis: Gör skannade PDF-filer sökbara",
+      "seoDescription": "Förvandla platta skannade PDF-filer och foton till sökbara PDF-filer, kopierbar text och redigerbar Word lokalt med Tesseract WebAssembly OCR.",
+      "keywords": [
+        "OCR PDF online gratis",
+        "gör skannad PDF sökbar",
+        "skannad PDF till text",
+        "redigera skannad PDF"
+      ],
+      "featuredImageAlt": "Optisk teckenigenkänning som förvandlar skannade PDF-sidor till sökbar text",
+      "visualGuideAlt": "OCR PDF-diagram före och efter med osynligt Tesseract WebAssembly-textlager",
+      "visualGuideCaption": "Tesseract WebAssembly lägger till ett osynligt textlager så att Ctrl+F och Word-export fungerar direkt.",
+      "excerpt": "Kan du inte markera eller söka i en skannad PDF? Lokal WebAssembly-OCR återställer text utan att ladda upp dina dokument.",
+      "readTime": "4 min",
+      "intro": [
+        "Alla stöter förr eller senare på en PDF som ser skarp ut men vägrar markera ord, ger noll träffar vid Ctrl+F och bara visar en tom varning i PDF to Word.",
+        "Det händer när en PDF kommer från skanner, kopiator eller mobilkamera och bara lagrar pixlar. Tesseract WebAssembly OCR skapar ett osynligt textlager direkt i webbläsaren utan uppladdning."
+      ],
+      "sections": [
+        {
+          "heading": "Hur OCR kopplar platta skanningar till digitala flöden",
+          "paragraphs": [
+            "Varje sida renderas skarpt (~144–200 DPI) så att prickar, skiljetecken och små siffror skiljer sig tydligt från vit bakgrund.",
+            "Därefter använder Tesseract WebAssembly språklexikon (svenska, engelska, spanska, franska, tyska, arabiska, urdu, hindi, kinesiska) för att leverera en sökbar PDF, ren text och redigerbar Word."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Gratis lokal OCR jämfört med betald moln-SaaS",
+              "paragraphs": [
+                "Många tjänster låser OCR bakom månadsabonnemang och sparar dina skanningar på fjärrservrar. Lokal körning tar bort båda problemen; dela gärna tjocka böcker över 50 sidor med Split PDF först."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: kör OCR i webbläsaren",
+          "paragraphs": [
+            "Få tillbaka kopierbar text och sökfunktion på PDF-Converter7:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna OCR PDF (eller Image to Text för enstaka JPG/PNG-foton).",
+            "Steg 2: Dra in skanningen och välj exakt källspråk för hög träffsäkerhet.",
+            "Steg 3: Starta OCR; det lätta språkpaketet sparas i webbläsarens cache första gången.",
+            "Steg 4: Granska den igenkända texten med konfidensvärde och kopiera med ett klick.",
+            "Steg 5: Ladda ner din sökbara PDF eller fortsätt till AI PDF Summarizer, Chat With PDF eller PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Tips för bättre precision på svaga skanningar",
+          "paragraphs": [
+            "Räta upp vridna sidor med Rotate PDF först och skär bort mörka skannerkanter via Crop PDF för att minska förväxlingar som ”8” och ”B”.",
+            "Redovisningsteam och forskare gör på så vis gamla fakturor och arkiv sökbara inför fortsatt arbete i PDF to Excel eller Extract Tables From PDF.",
+            "Testa sedan med Ctrl+F på några nyckelord i den sparade filen för att kontrollera att textlagret fungerar exakt.",
+            "Efter OCR-körningen bör du söka efter ett datum eller namn i filen och kopiera ett stycke till en textredigerare för att verifiera att teckenlagret är korrekt innan du arkiverar dokumentet."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Varför fungerade inte min skanning tidigare i PDF to Word?",
+          "answer": "Platta skanningar innehåller bilder utan teckenkodning. OCR PDF omvandlar pixlarna till markerbar text."
+        },
+        {
+          "question": "Laddas deklarationer eller vårdskanningar upp till servern?",
+          "answer": "Nej. Tesseract WebAssembly kör helaigenkänningen lokalt inne i din webbläsarflik."
+        },
+        {
+          "question": "Vad gör jag om en bok på 80 sidor tar lång tid?",
+          "answer": "Använd Split PDF för att plocka ut de 5–10 sidor du behöver innan lokal OCR."
+        }
+      ],
+      "conclusion": [
+        "Pappersskanningar behöver inte förbli icke-sökbara bilder. Öppna OCR PDF på PDF-Converter7 gratis och gör dem sökbara privat."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "ca",
+      "slug": "ocr-pdf-en-linia-convertir-escanejos-en-text-cercable",
+      "title": "OCR PDF en línia: converteix escanejos en text cercable",
+      "shortTitle": "Guia OCR PDF",
+      "category": "Guies d'IA i OCR",
+      "tags": [
+        "OCR PDF",
+        "PDF escanejat",
+        "Tesseract",
+        "PDF cercable"
+      ],
+      "seoTitle": "OCR PDF gratis: Fes cercables els PDF escanejats",
+      "seoDescription": "Converteix PDF escanejats i fotos de documents en PDF cercables, text copiable i Word editable amb Tesseract WebAssembly OCR localment al navegador.",
+      "keywords": [
+        "OCR PDF en línia gratis",
+        "fer PDF escanejat cercable",
+        "escaneig PDF a text",
+        "editar PDF escanejat"
+      ],
+      "featuredImageAlt": "Reconeixement òptic de caràcters convertint pàgines PDF escanejades en text cercable",
+      "visualGuideAlt": "Diagrama OCR PDF abans i després comparant escanejos plans amb capa Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly afegeix una capa invisible alineada per activar Ctrl+F i exportació Word.",
+      "excerpt": "No pots seleccionar ni cercar text en un PDF escanejat? Descobreix com l'OCR WebAssembly local recupera text sense pujar fitxers.",
+      "readTime": "4 min",
+      "intro": [
+        "Tothom es troba algun cop amb un PDF nítid que no deixa seleccionar paraules, dona zero resultats amb Ctrl+F i surt buit a PDF to Word.",
+        "Passa quan el fitxer ve d'un escàner, fotocòpia o foto mòbil amb només píxels. Tesseract WebAssembly OCR hi afegeix una capa de text invisible al navegador sense enviar res."
+      ],
+      "sections": [
+        {
+          "heading": "Com connecta l'OCR escanejos plans amb el flux digital",
+          "paragraphs": [
+            "Cada pàgina es renderitza a gran nitidesa (~144–200 DPI) perquè accents, puntuació i xifres petites ressortin sobre el fons blanc.",
+            "Tot seguit Tesseract WebAssembly aplica diccionaris d'idioma (català, espanyol, anglès, francès, alemany, àrab, urdú, hindi i xinès) per generar PDF cercable, text pla i Word."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "OCR local gratis davant SaaS al núvol de pagament",
+              "paragraphs": [
+                "Moltes plataformes tanquen l'OCR rere subscripcions i guarden els escanejos en servidors aliens. Executar-ho en local ho evita; per a llibres de 50+ pàgines usa primer Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: executar OCR en un PDF escanejat",
+          "paragraphs": [
+            "Recupera text copiable i cerques a PDF-Converter7:"
+          ],
+          "bullets": [
+            "Pas 1: Obre OCR PDF (o Image to Text per a fotos soltes JPG/PNG).",
+            "Pas 2: Puja el document i tria exactament l'idioma original per millorar els accents.",
+            "Pas 3: Inicia l'OCR; el paquet lleuger d'idioma queda en memòria cau la primera vegada.",
+            "Pas 4: Revisa el text reconegut amb el nivell de confiança i copia amb un clic.",
+            "Pas 5: Descarrega el PDF cercable o segueix a AI PDF Summarizer, Chat With PDF o PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Consells per a millor precisió en escanejos pobres",
+          "paragraphs": [
+            "Redreça pàgines girades amb Rotate PDF i retalla vores fosques d'escàner amb Crop PDF per reduir errors com «8» i «B».",
+            "Equips comptables i investigadors fan cercables factures i arxius antics per passar-los després a PDF to Excel o Extract Tables From PDF sense teclejar.",
+            "Després prova Ctrl+F amb algunes paraules clau al PDF desat per comprovar la precisió del text."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Per què abans fallava el meu escaneig a PDF to Word?",
+          "answer": "Els escanejos només guarden imatges sense tipografies codificades. OCR PDF converteix píxels en text seleccionable."
+        },
+        {
+          "question": "Es pugen declaracions fiscals o receptes al servidor?",
+          "answer": "No. Tesseract WebAssembly fa el reconeixement dins la pestanya del navegador."
+        },
+        {
+          "question": "Què faig si un llibre de 80 pàgines tarda massa?",
+          "answer": "Separa les 5–10 pàgines necessàries amb Split PDF abans d'executar l'OCR local."
+        }
+      ],
+      "conclusion": [
+        "Els escanejos no han de quedar atrapats com a imatges sense cerca. Obre OCR PDF a PDF-Converter7 gratis i en privat."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "bg",
+      "slug": "ocr-pdf-onlajn-skanirani-dokumenti-s-tarsene",
+      "title": "OCR PDF онлайн: превърнете скановете в текст с търсене",
+      "shortTitle": "Ръководство OCR PDF",
+      "category": "Ръководства за ИИ и OCR",
+      "tags": [
+        "OCR PDF",
+        "Сканиран PDF",
+        "Tesseract",
+        "PDF с търсене"
+      ],
+      "seoTitle": "OCR PDF безплатно: Търсене в сканирани PDF локално",
+      "seoDescription": "Преобразувайте плоски PDF сканове и снимки в PDF с търсене, копируем текст и редактируем Word чрез Tesseract WebAssembly OCR директно в браузъра.",
+      "keywords": [
+        "OCR PDF безплатно",
+        "сканиран PDF с търсене",
+        "сканиран PDF в текст",
+        "редактиране на скан PDF"
+      ],
+      "featuredImageAlt": "Оптично разпознаване на символи превръща сканирани PDF страници в текст с търсене",
+      "visualGuideAlt": "Диаграма OCR PDF преди и след, сравняваща плосък скан с текстов слой Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly добавя невидим текстов слой за Ctrl+F търсене и износ към Word.",
+      "excerpt": "Не можете да маркирате или търсите текст в сканиран PDF? Локалният WebAssembly OCR го възстановява без качване на файлове.",
+      "readTime": "4 мин",
+      "intro": [
+        "Всеки попада на PDF, който изглежда като ясен печатен лист, но не позволява маркиране на думи, връща нула резултати при Ctrl+F и остава празен в PDF to Word.",
+        "Това се случва при сканове, копия и телефонни снимки, съдържащи само пиксели. Tesseract WebAssembly OCR добавя невидим текстов слой локално в браузъра без качване."
+      ],
+      "sections": [
+        {
+          "heading": "Как OCR свързва плоските сканове с цифровата работа",
+          "paragraphs": [
+            "Всяка страница се рендира ясно (~144–200 DPI), за да изпъкнат препинателните знаци и дребните цифри върху белия фон.",
+            "След това Tesseract WebAssembly прилага езикови речници (български, английски, испански, френски, немски, арабски, урду, хинди, китайски) и създава PDF с търсене, прост текст и Word."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Безплатен локален OCR срещу платени облачни услуги",
+              "paragraphs": [
+                "Много платформи заключват OCR зад месечен абонамент и пазят скановете на чужди сървъри. Локалното изпълнение елиминира това; за книги над 50 страници разделете главите със Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: OCR върху сканиран PDF в браузъра",
+          "paragraphs": [
+            "Върнете търсенето и копирането на текст в PDF-Converter7:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете OCR PDF (или Image to Text за отделни JPG/PNG снимки).",
+            "Стъпка 2: Поставете скана и изберете точния език на документа.",
+            "Стъпка 3: Стартирайте OCR; лекият езиков пакет се кешира веднъж в браузъра.",
+            "Стъпка 4: Проверете текста и оценката на точност и копирайте с един клик.",
+            "Стъпка 5: Изтеглете PDF с търсене или продължете в AI PDF Summarizer, Chat With PDF или PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Съвети за по-висока точност при слаби сканове",
+          "paragraphs": [
+            "Изправете завъртени страници първо чрез Rotate PDF и изрежете тъмните рамки на скенера с Crop PDF, за да избегнете грешки като „8“ вместо „B“.",
+            "Счетоводители и изследователи правят стари фактури и статии търсими, след което ги обработват в PDF to Excel или Extract Tables From PDF.",
+            "След запазването тествайте търсенето с Ctrl+F по няколко ключови думи, за да се уверите в точността на разпознатия текстов слой и липсата на пропуски.",
+            "След приключване на OCR потърсете дата или номер в документа и копирайте един абзац в текстов редактор, за да проверите кирилицата и точността на разпознатия слой преди архивиране."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Защо преди сканът ми не работеше в PDF to Word?",
+          "answer": "Скановете пазят изображения без кодирани шрифтове. Първо пуснете OCR PDF, за да създадете маркируем текст."
+        },
+        {
+          "question": "Качват ли се данъчни или медицински сканове на сървър?",
+          "answer": "Не. Tesseract WebAssembly разпознава символите изцяло във вашия раздел на браузъра."
+        },
+        {
+          "question": "Какво да направя при бавна книга от 80 страници?",
+          "answer": "Изрежете само нужните 5–10 страници със Split PDF преди локалния OCR."
+        }
+      ],
+      "conclusion": [
+        "Хартиените сканове не трябва да остават снимки без търсене. Отворете OCR PDF в PDF-Converter7 безплатно и поверително."
+      ]
+    },
+    "el": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "el",
+      "slug": "ocr-pdf-online-metatropi-sarosis-se-anazitisimo-keimeno",
+      "title": "OCR PDF online: κάντε τα σκαναρισμένα PDF αναζητήσιμα",
+      "shortTitle": "Οδηγός OCR PDF",
+      "category": "Οδηγοί AI και OCR",
+      "tags": [
+        "OCR PDF",
+        "Σκαναρισμένο PDF",
+        "Tesseract",
+        "Αναζητήσιμο PDF"
+      ],
+      "seoTitle": "OCR PDF δωρεάν: Αναζητήσιμο κείμενο σε σαρώσεις τοπικά",
+      "seoDescription": "Μετατρέψτε επίπεδα σκαναρισμένα PDF και φωτογραφίες σε αναζητήσιμα PDF, αντιγράψιμο κείμενο και Word τοπικά στον browser με Tesseract WebAssembly OCR.",
+      "keywords": [
+        "OCR PDF online δωρεάν",
+        "σκαναρισμένο PDF αναζητήσιμο",
+        "σάρωση PDF σε κείμενο",
+        "επεξεργασία σκαναρισμένου PDF"
+      ],
+      "featuredImageAlt": "Οπτική αναγνώριση χαρακτήρων που μετατρέπει σκαναρισμένες σελίδες PDF σε αναζητήσιμο κείμενο",
+      "visualGuideAlt": "Διάγραμμα OCR PDF πριν και μετά με αόρατο επίπεδο κειμένου Tesseract WebAssembly",
+      "visualGuideCaption": "Το Tesseract WebAssembly προσθέτει αόρατη στρώση κειμένου ώστε να δουλεύει το Ctrl+F και η εξαγωγή σε Word.",
+      "excerpt": "Δεν μπορείτε να επιλέξετε ή να αναζητήσετε λέξεις σε ένα σκαναρισμένο PDF; Το τοπικό WebAssembly OCR ανακτά κείμενο χωρίς ανέβασμα.",
+      "readTime": "4 λεπτά",
+      "intro": [
+        "Όλοι συναντούν ένα PDF που δείχνει καθαρό κείμενο αλλά δεν επιλέγεται καμία λέξη, το Ctrl+F δεν βρίσκει τίποτα και το PDF to Word βγάζει κενή ειδοποίηση.",
+        "Αυτό συμβαίνει όταν το αρχείο προέρχεται από σαρωτή ή φωτογραφία κινητού και έχει μόνο pixel. Το Tesseract WebAssembly OCR προσθέτει αόρατο κείμενο τοπικά χωρίς αποστολή αρχείων."
+      ],
+      "sections": [
+        {
+          "heading": "Πώς το OCR συνδέει τις σαρώσεις με ψηφιακές ροές",
+          "paragraphs": [
+            "Κάθε σελίδα αποδίδεται με υψηλή ευκρίνεια (~144–200 DPI) ώστε σημεία στίξης και μικρά ψηφία να ξεχωρίζουν καθαρά στο λευκό φόντο.",
+            "Έπειτα το Tesseract WebAssembly εφαρμόζει γλωσσικά λεξικά (ελληνικά, αγγλικά, ισπανικά, γαλλικά, γερμανικά, αραβικά, ουρντού, χίντι, κινέζικα) παράγοντας αναζητήσιμο PDF, απλό κείμενο και Word."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Δωρεάν τοπικό OCR έναντι επί πληρωμή cloud SaaS",
+              "paragraphs": [
+                "Πολλές υπηρεσίες κλειδώνουν το OCR σε συνδρομές και αποθηκεύουν σαρώσεις σε διακομιστές. Η τοπική εκτέλεση τα αποφεύγει· για μεγάλα βιβλία 50+ σελίδων χωρίστε κεφάλαια με το Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: OCR σε σκαναρισμένο PDF",
+          "paragraphs": [
+            "Ανακτήστε αντιγράψιμο κείμενο και αναζήτηση στο PDF-Converter7:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το OCR PDF (ή το Image to Text για μεμονωμένες φωτογραφίες JPG/PNG).",
+            "Βήμα 2: Σύρετε τη σάρωση και διαλέξτε ακριβώς τη γλώσσα προέλευσης.",
+            "Βήμα 3: Ξεκινήστε το OCR· το ελαφρύ πακέτο γλώσσας αποθηκεύεται στην cache την πρώτη φορά.",
+            "Βήμα 4: Ελέγξτε το κείμενο μαζί με τη βαθμολογία αξιοπιστίας και αντιγράψτε άμεσα.",
+            "Βήμα 5: Κατεβάστε το αναζητήσιμο PDF ή συνεχίστε σε AI PDF Summarizer, Chat With PDF ή PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Συμβουλές για υψηλότερη ακρίβεια σε αδύναμες σαρώσεις",
+          "paragraphs": [
+            "Ισιώστε πλαγιασμένες σελίδες με το Rotate PDF και κόψτε σκοτεινά περιθώρια σαρωτή με το Crop PDF για να περιορίσετε λάθη όπως «8» και «B».",
+            "Λογιστές και ερευνητές κάνουν παλιά τιμολόγια και άρθρα αναζητήσιμα και εξάγουν πίνακες μέσω PDF to Excel ή Extract Tables From PDF.",
+            "Μετά την αποθήκευση δοκιμάστε το Ctrl+F με μερικές λέξεις-κλειδιά για να επιβεβαιώσετε την ακρίβεια του αναγνωρισμένου κειμένου.",
+            "Μετά την ολοκλήρωση του OCR, αναζητήστε έναν αριθμό ή ημερομηνία μέσα στο αρχείο και αντιγράψτε μια παράγραφο για να επιβεβαιώσετε την ορθότητα των ελληνικών χαρακτήρων πριν από την τελική αρχειοθέτηση."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Γιατί απέτυχε παλαιότερα η σάρωσή μου στο PDF to Word;",
+          "answer": "Οι σαρώσεις περιέχουν εικόνες αντί για κωδικοποιημένες γραμματοσειρές. Τρέξτε πρώτα το OCR PDF."
+        },
+        {
+          "question": "Ανεβαίνουν φορολογικά ή ιατρικά έγγραφα σε διακομιστή;",
+          "answer": "Όχι. Το Tesseract WebAssembly εκτελεί την αναγνώριση αποκλειστικά στην καρτέλα σας."
+        },
+        {
+          "question": "Τι κάνω αν αργεί ένα βιβλίο 80 σελίδων;",
+          "answer": "Απομονώστε τις 5–10 χρήσιμες σελίδες με το Split PDF πριν το τοπικό OCR."
+        }
+      ],
+      "conclusion": [
+        "Οι χάρτινες σαρώσεις δεν χρειάζεται να μένουν εικόνες χωρίς αναζήτηση. Ανοίξτε το OCR PDF στο PDF-Converter7 δωρεάν και ιδιωτικά."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "uk",
+      "slug": "ocr-pdf-onlajn-zrobyty-skan-poshukovym",
+      "title": "OCR PDF онлайн: зробіть скановані документи пошуковими",
+      "shortTitle": "Посібник OCR PDF",
+      "category": "Посібники з ШІ та OCR",
+      "tags": [
+        "OCR PDF",
+        "Скан PDF",
+        "Tesseract",
+        "Пошуковий PDF"
+      ],
+      "seoTitle": "OCR PDF безплатно: Пошук тексту у сканах локально",
+      "seoDescription": "Перетворюйте плоскі скани PDF і фото документів на пошукові PDF, текст для копіювання та редагований Word через Tesseract WebAssembly OCR у браузері.",
+      "keywords": [
+        "OCR PDF онлайн безплатно",
+        "зробити скан PDF пошуковим",
+        "скан PDF у текст",
+        "розпізнати текст PDF"
+      ],
+      "featuredImageAlt": "Оптичне розпізнавання символів перетворює скановані сторінки PDF на пошуковий текст",
+      "visualGuideAlt": "Схема OCR PDF до і після: порівняння плоского скану з текстовим шаром Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly додає невидимий шар тексту, відкриваючи Ctrl+F і експорт у Word.",
+      "excerpt": "Не вдається виділити чи знайти текст у скані PDF? Локальний WebAssembly OCR відновлює текст без передавання файлів.",
+      "readTime": "4 хв",
+      "intro": [
+        "Майже кожен бачив PDF, який виглядає як чіткий друк, але миша не виділяє жодного слова, Ctrl+F повертає нуль результатів, а PDF to Word показує порожнє попередження.",
+        "Так буває зі сканами, копіями та фото з телефона, які містять лише пікселі. Tesseract WebAssembly OCR додає невидимий текстовий шар прямо в браузері без надсилання файлів."
+      ],
+      "sections": [
+        {
+          "heading": "Як OCR перетворює плоскі скани на цифрові документи",
+          "paragraphs": [
+            "Кожна сторінка рендериться з високою чіткістю (~144–200 DPI), щоб розділові знаки й дрібні цифри чітко відділялися від білого тла.",
+            "Потім Tesseract WebAssembly застосовує мовні словники (українська, англійська, іспанська, французька, німецька, арабська, урду, гінді, китайська) для створення пошукового PDF, тексту та Word."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Безплатний локальний OCR проти платної хмари",
+              "paragraphs": [
+                "Багато сайтів ховають OCR за підпискою і зберігають скани на віддалених серверах. Локальна робота прибирає обидва ризики; книги від 50 сторінок заздалегідь поділіть у Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокова інструкція: запуск OCR у браузері",
+          "paragraphs": [
+            "Поверніть копіювання і пошук за кілька хвилин на PDF-Converter7:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте OCR PDF (або Image to Text для окремих фото JPG/PNG).",
+            "Крок 2: Додайте скан і точно оберіть мову оригіналу для якісного розпізнавання.",
+            "Крок 3: Запустіть OCR; легкий мовний пакет кешується один раз у браузері.",
+            "Крок 4: Перевірте розпізнаний текст із показником точності й скопіюйте в один клік.",
+            "Крок 5: Завантажте пошуковий PDF або передайте в AI PDF Summarizer, Chat With PDF чи PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Поради для вищої точності на слабких сканах",
+          "paragraphs": [
+            "Спочатку вирівняйте повернуті аркуші в Rotate PDF і обріжте темні поля сканера у Crop PDF, щоб зменшити помилки на кшталт «8» і «B».",
+            "Бухгалтери та дослідники роблять старі рахунки й статті пошуковими та за потреби витягають таблиці в PDF to Excel або Extract Tables From PDF.",
+            "Після збереження відкрийте готовий PDF і перевірте пошук через Ctrl+F за кількома ключовими словами, щоб переконатися в точності текстового шару. Якщо цифри чи літери розпізналися гірше, вирівняйте сторінки в Rotate PDF і повторіть OCR.",
+            "Після завершення OCR знайдіть у документі дату або номер договору та скопіюйте один абзац у редактор, щоб перевірити точність кирилиці та переносів перед довгостроковим зберіганням файла."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чому раніше мій скан не працював у PDF to Word?",
+          "answer": "Скани містять лише зображення без закодованих шрифтів. Спершу запустіть OCR PDF."
+        },
+        {
+          "question": "Чи завантажуються податкові чи медичні скани на сервер?",
+          "answer": "Ні. Tesseract WebAssembly виконує розпізнавання локально у вкладці браузера."
+        },
+        {
+          "question": "Що робити з великою книгою на 80 сторінок?",
+          "answer": "Відділіть потрібні 5–10 сторінок через Split PDF перед локальним запуском OCR."
+        }
+      ],
+      "conclusion": [
+        "Паперові скани не повинні лишатися німими картинками. Відкрийте OCR PDF на PDF-Converter7 безплатно та зробіть їх пошуковими."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "ms",
+      "slug": "ocr-pdf-dalam-talian-tukar-imbasan-jadi-teks-carian",
+      "title": "OCR PDF Dalam Talian: Tukar PDF Imbasan Jadi Teks Boleh Cari",
+      "shortTitle": "Panduan OCR PDF",
+      "category": "Panduan AI & OCR",
+      "tags": [
+        "OCR PDF",
+        "PDF Imbasan",
+        "Tesseract",
+        "PDF Boleh Cari"
+      ],
+      "seoTitle": "OCR PDF Percuma: Jadikan PDF Imbasan Boleh Cari Setempat",
+      "seoDescription": "Tukar PDF imbasan dan foto dokumen menjadi PDF boleh cari, teks boleh salin dan Word boleh sunting melalui Tesseract WebAssembly OCR dalam pelayar.",
+      "keywords": [
+        "OCR PDF dalam talian percuma",
+        "jadikan PDF imbasan boleh cari",
+        "tukar PDF imbasan ke teks",
+        "sunting PDF imbasan"
+      ],
+      "featuredImageAlt": "Pengecaman aksara optik menukar halaman PDF imbasan menjadi teks boleh cari",
+      "visualGuideAlt": "Gambar rajah sebelum dan selepas OCR PDF membandingkan imbasan rata dengan lapisan teks Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly menambah lapisan teks halimunan agar carian Ctrl+F dan eksport Word berfungsi terus.",
+      "excerpt": "Tidak boleh memilih atau mencari perkataan dalam PDF imbasan? Pelajari cara OCR WebAssembly setempat memulihkan teks tanpa muat naik.",
+      "readTime": "4 min",
+      "intro": [
+        "Ramai pernah membuka PDF yang kelihatan tajam tetapi tidak membenarkan teks disorot, carian Ctrl+F memaparkan sifar dan PDF to Word memberi amaran kosong.",
+        "Ini berlaku pada imbasan, fotokopi atau foto telefon yang hanya menyimpan piksel. Tesseract WebAssembly OCR menambah lapisan teks halimunan di pelayar tanpa menghantar fail keluar."
+      ],
+      "sections": [
+        {
+          "heading": "Cara OCR Menghubungkan Imbasan Rata kepada Aliran Digital",
+          "paragraphs": [
+            "Setiap halaman dipaparkan pada resolusi tinggi (~144–200 DPI) supaya tanda baca dan angka jadual kecil menonjol jelas di atas latar putih.",
+            "Enjin Tesseract WebAssembly kemudiannya menggunakan kamus bahasa (Melayu, Inggeris, Sepanyol, Perancis, Jerman, Arab, Urdu, Hindi, Cina) bagi menghasilkan PDF boleh cari, teks biasa dan Word."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "OCR Setempat Percuma vs Awan SaaS Berbayar",
+              "paragraphs": [
+                "Banyak laman mengunci OCR di belakang langganan bulanan dan menyimpan imbasan di pelayan jauh. Pemprosesan setempat mengelakkan kedua-duanya; bahagikan buku tebal 50+ halaman dahulu dengan Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Jalankan OCR di Dalam Pelayar",
+          "paragraphs": [
+            "Dapatkan semula teks boleh salin dan carian di PDF-Converter7:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka OCR PDF (atau Image to Text bagi foto JPG/PNG tunggal).",
+            "Langkah 2: Seret imbasan anda dan pilih bahasa asal dokumen dengan tepat.",
+            "Langkah 3: Mulakan OCR; pek bahasa ringan disimpan sekali dalam cache pelayar.",
+            "Langkah 4: Semak teks yang dikesan berserta skor keyakinan dan salin satu klik.",
+            "Langkah 5: Muat turun PDF boleh cari atau sambung ke AI PDF Summarizer, Chat With PDF atau PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Tip Ketepatan Lebih Tinggi untuk Imbasan Kurang Jelas",
+          "paragraphs": [
+            "Betulkan halaman senget atau terbalik dahulu dengan Rotate PDF dan potong bayangan tepi pengimbas melalui Crop PDF bagi mengurangkan ralat seperti '8' dan 'B'.",
+            "Akauntan serta penyelidik boleh mencari invois atau arkib lama lalu mengekstrak jadual menggunakan PDF to Excel atau Extract Tables From PDF.",
+            "Selepas selesai, uji PDF dengan carian Ctrl+F pada beberapa kata kunci bagi mengesahkan ketepatan lapisan teks hasil OCR sebelum menggunakannya.",
+            "Selepas proses OCR selesai, cuba cari tarikh atau nombor rujukan dalam fail PDF dan salin satu perenggan ke penyunting teks untuk memastikan lapisan aksara tepat sebelum dokumen diarkibkan."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mengapa imbasan saya gagal di PDF to Word sebelum ini?",
+          "answer": "Imbasan rata mengandungi imej tanpa fon terkod. Jalankan OCR PDF dahulu untuk menjana huruf boleh pilih."
+        },
+        {
+          "question": "Adakah imbasan cukai atau perubatan dimuat naik ke pelayan?",
+          "answer": "Tidak. Tesseract WebAssembly melakukan pengecaman sepenuhnya di dalam tab pelayar anda."
+        },
+        {
+          "question": "Bagaimana jika buku 80 halaman mengambil masa lama?",
+          "answer": "Asingkan hanya 5–10 halaman penting memakai Split PDF sebelum menjalankan OCR setempat."
+        }
+      ],
+      "conclusion": [
+        "Dokumen imbasan kertas tidak patut kekal terperangkap sebagai gambar bisu. Buka OCR PDF di PDF-Converter7 percuma sekarang."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "cs",
+      "slug": "ocr-pdf-online-prevest-sken-na-prohledavatelny-text",
+      "title": "OCR PDF online: udělejte z naskenovaných PDF prohledávatelný text",
+      "shortTitle": "Průvodce OCR PDF",
+      "category": "Průvodce AI a OCR",
+      "tags": [
+        "OCR PDF",
+        "Skenované PDF",
+        "Tesseract",
+        "Prohledávatelné PDF"
+      ],
+      "seoTitle": "OCR PDF zdarma: Prohledávatelné skeny lokálně",
+      "seoDescription": "Převeďte ploché skeny PDF a fotky dokumentů na prohledávatelné PDF, kopírovatelný text a upravitelný Word pomocí Tesseract WebAssembly OCR v prohlížeči.",
+      "keywords": [
+        "OCR PDF online zdarma",
+        "prohledávatelné skenované PDF",
+        "sken PDF na text",
+        "úprava skenovaného PDF"
+      ],
+      "featuredImageAlt": "Optické rozpoznávání znaků převádí naskenované stránky PDF na prohledávatelný text",
+      "visualGuideAlt": "Schéma OCR PDF před a po porovnávající plochý sken s neviditelnou vrstvou Tesseract WebAssembly",
+      "visualGuideCaption": "Tesseract WebAssembly přidá neviditelnou textovou vrstvu pro vyhledávání Ctrl+F a export do Wordu.",
+      "excerpt": "Nejde označit ani vyhledat slova ve skenovaném PDF? Lokální WebAssembly OCR obnoví text bez odesílání souborů.",
+      "readTime": "4 min",
+      "intro": [
+        "Snad každý narazil na PDF, které vypadá ostře jako tisk, ale myší nelze označit jediné slovo, Ctrl+F nenajde nic a PDF to Word ohlásí prázdný vstup.",
+        "Děje se to u skenů, kopií a fotek z telefonu uložených pouze jako pixely. Tesseract WebAssembly OCR vloží neviditelnou textovou vrstvu přímo v prohlížeči bez odesílání."
+      ],
+      "sections": [
+        {
+          "heading": "Jak OCR převádí ploché skeny do digitální podoby",
+          "paragraphs": [
+            "Každá stránka se vykreslí ve vysoké ostrosti (~144–200 DPI), aby diakritika i drobná čísla jasně vystoupila z bílého pozadí.",
+            "Poté Tesseract WebAssembly použije jazykové slovníky (čeština, angličtina, španělština, francouzština, němčina, arabština, urdština, hindština, čínština) a vytvoří prohledávatelné PDF, text i Word."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Bezplatné lokální OCR oproti placenému cloudu",
+              "paragraphs": [
+                "Mnoho webů zamyká OCR za měsíční tarif a ukládá skeny na cizí servery. Lokální běh obě rizika odstraňuje; dlouhé knihy nad 50 stran rozdělte předem pomocí Split PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: spuštění OCR v prohlížeči",
+          "paragraphs": [
+            "Získejte zpět kopírovatelný text a vyhledávání na PDF-Converter7:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete OCR PDF (nebo Image to Text pro jednotlivé fotky JPG/PNG).",
+            "Krok 2: Přetáhněte sken a přesně vyberte jazyk originálu pro správnou diakritiku.",
+            "Krok 3: Spusťte OCR; lehký jazykový balíček se uloží do mezipaměti prohlížeče.",
+            "Krok 4: Zkontrolujte rozpoznaný text spolu s mírou spolehlivosti a zkopírujte jedním klikem.",
+            "Krok 5: Stáhněte prohledávatelné PDF nebo pokračujte do AI PDF Summarizer, Chat With PDF či PDF to Word."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Tipy pro výrazně vyšší přesnost u horších skenů",
+          "paragraphs": [
+            "Otočené nebo převrácené listy nejdřív srovnejte přes Rotate PDF a tmavé okraje skeneru ořízněte v Crop PDF, aby ubylo záměn jako „8“ a „B“.",
+            "Účetní i badatelé díky tomu prohledají staré faktury a články a tabulky následně vyvedou v PDF to Excel nebo Extract Tables From PDF.",
+            "Po uložení vyzkoušejte vyhledávání Ctrl+F na několika klíčových slovech, abyste ověřili přesnost textové vrstvy. Pokud se vyskytnou drobné chyby, srovnejte stránky přes Rotate PDF nebo ořízněte tmavé okraje a spusťte OCR znovu.",
+            "Po dokončení OCR vyhledejte v souboru datum nebo číslo smlouvy a zkopírujte jeden odstavec do textového editoru, abyste ověřili správnost české diakritiky před archivací dokumentu."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Proč můj sken dříve nefungoval v PDF to Word?",
+          "answer": "Ploché skeny obsahují jen obrázky bez kódovaných písem. Nejprve spusťte OCR PDF."
+        },
+        {
+          "question": "Odesílají se daňové nebo lékařské skeny na server?",
+          "answer": "Ne. Tesseract WebAssembly provádí rozpoznání lokálně přímo v záložce prohlížeče."
+        },
+        {
+          "question": "Co dělat u rozsáhlé knihy o 80 stranách?",
+          "answer": "Oddělte si pomocí Split PDF jen potřebných 5–10 stran před spuštěním OCR."
+        }
+      ],
+      "conclusion": [
+        "Papírové skeny nemusí zůstat neprohledávatelnými obrázky. Otevřete OCR PDF na PDF-Converter7 zdarma a bezpečně."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-22",
+      "sourceSlug": "ocr-pdf-make-scanned-documents-searchable",
+      "locale": "ur",
+      "slug": "ocr-pdf-urdu-scan-documents-searchable-text",
+      "title": "OCR PDF آن لائن: اسکین PDF کو قابلِ تلاش متن میں بدلیں",
+      "shortTitle": "OCR PDF گائیڈ",
+      "category": "AI اور OCR گائیڈز",
+      "tags": [
+        "OCR PDF",
+        "اسکین PDF",
+        "Tesseract",
+        "قابلِ تلاش PDF"
+      ],
+      "seoTitle": "OCR PDF مفت: اسکین شدہ PDF کو لوکل قابلِ تلاش بنائیں",
+      "seoDescription": "اسکین PDF اور تصاویر کو سرور اپلوڈ کیے بغیر براؤزر میں Tesseract WebAssembly OCR کے ذریعے قابلِ تلاش PDF، کاپی متن اور Word میں تبدیل کریں۔",
+      "keywords": [
+        "OCR PDF kaise karen",
+        "scan PDF text nikalna",
+        "searchable PDF Urdu tarika",
+        "Tesseract OCR"
+      ],
+      "featuredImageAlt": "آپٹیکل کریکٹر ریکگنیشن سے اسکین PDF صفحات کو قابلِ تلاش متن میں بدلنا",
+      "visualGuideAlt": "سادہ اسکین اور Tesseract WebAssembly ٹیکسٹ لیئر کا موازنہ کرنے والا OCR PDF خاکہ",
+      "visualGuideCaption": "Tesseract WebAssembly پوشیدہ ٹیکسٹ لیئر شامل کر کے Ctrl+F سرچ اور Word ایکسپورٹ کو ممکن بناتی ہے۔",
+      "excerpt": "کیا اسکین PDF میں تحریر سلیکٹ یا سرچ نہیں ہوتی؟ بغیر اپلوڈ کیے لوکل WebAssembly OCR سے تحریر حاصل کریں۔",
+      "readTime": "4 منٹ",
+      "intro": [
+        "اکثر ایسی PDF ملتی ہے جس میں تحریر صاف نظر آتی ہے مگر ماؤس سے سلیکٹ نہیں ہوتی، Ctrl+F صفر دکھاتا hai اور PDF to Word خالی رہتا ہے۔",
+        "اسکین اور موبائل تصویر mein صرف پکسلز ہوتے ہیں۔ Tesseract WebAssembly OCR براؤزر کے اندر پوشیدہ ٹیکسٹ لیئر شامل کر کے یہ مسئلہ حل کر دیتا ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "OCR اسکین فائل کو ڈیجیٹل کیسے بناتا ہے",
+          "paragraphs": [
+            "ہر صفحہ صاف ریزولوشن (~144–200 DPI) پر رینڈر ہوتا ہے تاکہ حروف اور باریک اعداد سفید پس منظر سے نمایاں رہیں۔",
+            "پھر Tesseract WebAssembly اردو، عربی، ہندی، انگریزی یا چینی لغت استعمال کر کے قابلِ تلاش PDF، متن اور Word تیار کرتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "مفت لوکل OCR بمقابلہ پیڈ کلاؤڈ",
+              "paragraphs": [
+                "کئی ویب سائٹس OCR کو ماہانہ فیس کے پیچھے رکھتی ہیں، جبکہ لوکل ٹول مفت اور محفوظ ہے۔ بڑی کتاب کے لیے پہلے Split PDF استعمال karen۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار طریقہ: اسکین PDF پر OCR kaise karen",
+          "paragraphs": [
+            "PDF-Converter7 پر چند منٹوں میں متن نکالنے کا آسان tarika:"
+          ],
+          "bullets": [
+            "مرحلہ 1: OCR PDF کھولیں (صرف JPG/PNG تصویر کے لیے Image to Text)۔",
+            "مرحلہ 2: اسکین فائل ڈالیں اور درست اصل زبان منتخب کریں۔",
+            "مرحلہ 3: OCR شروع کریں؛ پہلی بار ہلکا لینگویج پیک کیشے ہو جاتا ہے۔",
+            "مرحلہ 4: حاصل شدہ متن اور درستگی فیصد دیکھ کر ایک کلک میں کاپی کریں۔",
+            "مرحلہ 5: قابلِ تلاش PDF ڈاؤن لوڈ کریں یا PDF to Word اور AI PDF Summarizer میں لے جائیں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "کمزور اسکین سے بہتر نتائج کی تجاویز",
+          "paragraphs": [
+            "ٹیڑھے صفحات کو پہلے Rotate PDF سے سیدھا کریں اور سیاہ حاشیے Crop PDF سے کاٹ دیں تاکہ حروف کی غلطی کم ہو۔",
+            "دفاتر اور طلبہ پرانے بل اور مضامین OCR کر کے PDF to Excel یا Extract Tables From PDF میں بھی استعمال کر سکتے ہیں۔",
+            "فائل محفوظ کرنے کے بعد Ctrl+F سے کچھ اہم الفاظ تلاش کر کے ضرور چیک کریں کہ متن کی شناخت درست ہو گئی ہے۔"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "پہلے میری اسکین PDF Word میں کیوں تبدیل نہ ہوئی؟",
+          "answer": "اسکین میں صرف تصویر ہوتی ہے فونٹ کوڈ نہیں۔ پہلے OCR PDF چلانے سے متن قابلِ انتخاب بن جاتا ہے۔"
+        },
+        {
+          "question": "کیا ٹیکس یا میڈیکل اسکین سرور پر اپلوڈ ہوتے ہیں؟",
+          "answer": "نہیں، Tesseract WebAssembly آپ کے براؤزر ٹیب کے اندر لوکل کام کرتا ہے۔"
+        },
+        {
+          "question": "اگر 80 صفحات کی کتاب سست چلے تو کیا کریں؟",
+          "answer": "پہلے Split PDF سے صرف ضروری 5 سے 10 صفحات الگ کر لیں۔"
+        }
+      ],
+      "conclusion": [
+        "کاغذی اسکین اب بے کار تصویر نہیں رہیں گے۔ آج ہی PDF-Converter7 پر OCR PDF مفت اور محفوظ طریقے سے آزمائیں۔"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2269 @@
+{
+  "sourceId": "art-21",
+  "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "es",
+      "slug": "convertir-heic-a-pdf-fotos-iphone-windows-portales",
+      "title": "HEIC a PDF: convierte fotos de iPhone para Windows y portales",
+      "shortTitle": "Guía HEIC a PDF",
+      "category": "Guías móviles e iOS",
+      "tags": [
+        "HEIC a PDF",
+        "Fotos iPhone",
+        "HEIF",
+        "Subida a portales"
+      ],
+      "seoTitle": "HEIC a PDF: Convierte fotos de iPhone gratis",
+      "seoDescription": "Convierte fotos Apple HEIC y HEIF de iPhone o iPad a archivos PDF A4 o Carta universales directamente en tu navegador sin subir imágenes al servidor.",
+      "keywords": [
+        "HEIC a PDF",
+        "convertir HEIC a PDF gratis",
+        "foto iPhone a PDF Windows",
+        "convertidor HEIF a PDF"
+      ],
+      "featuredImageAlt": "Conversión de imágenes HEIC y HEIF de iPhone directamente en páginas PDF en el navegador",
+      "visualGuideAlt": "Guía paso a paso HEIC a PDF para resolver rechazos de fotos iPhone en Windows y formularios",
+      "visualGuideCaption": "WebAssembly decodifica contenedores .heic y .heif dentro del navegador sin subir tu galería privada.",
+      "excerpt": "¿Windows o un portal rechazan tus fotos .heic de iPhone? Conviértelas a PDF A4 o Carta limpiamente dentro de la memoria del navegador.",
+      "readTime": "4 min",
+      "intro": [
+        "Desde iOS 11, los iPhone y iPad guardan fotos en formato .heic o .heif por defecto. Aunque ocupa poco espacio, el problema surge al pasarlas a PC Windows, portales de visado o formularios universitarios que solo aceptan PDF o JPG.",
+        "Cambiar la extensión a .jpg no sirve porque el códec interno es distinto. PDF-Converter7 decodifica HEIC mediante WebAssembly en tu propio navegador y genera un PDF limpio sin marcas de agua ni subidas."
+      ],
+      "sections": [
+        {
+          "heading": "Qué es HEIC y por qué los portales lo rechazan",
+          "paragraphs": [
+            "HEIC se basa en la compresión HEVC (H.265) y guarda más detalle en la mitad de peso que un JPEG clásico.",
+            "Sin embargo, muchos validadores web y equipos Windows antiguos carecen del códec HEIC y muestran errores de formato no compatible; convertir a PDF ISO 32000 garantiza lectura universal."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Poner dos fotos por página y cumplir límites KB",
+              "paragraphs": [
+                "Si necesitas frente y reverso de un documento en una hoja, usa Image to PDF en modo 2-Up Vertical; si el PDF pesa demasiado, ajústalo con Compress PDF y su límite de tamaño objetivo."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: convertir fotos HEIC de iPhone a PDF",
+          "paragraphs": [
+            "Funciona en Safari de iPhone, Chrome, Edge o Mac sin instalar apps:"
+          ],
+          "bullets": [
+            "Paso 1: Abre HEIC to PDF en PDF-Converter7 (o Image to PDF si mezclas capturas PNG).",
+            "Paso 2: Arrastra una o varias fotos .heic o .heif y ordénalas con los botones Subir y Bajar.",
+            "Paso 3: Elige tamaño A4, US Letter o Ajustar a imagen y márgenes pequeños o medianos.",
+            "Paso 4: Inicia la conversión local en la memoria del navegador sin colas en servidores.",
+            "Paso 5: Descarga tu PDF unido o pásalo por Rotate PDF si una foto salió girada por EXIF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidad local y consejo para la cámara del iPhone",
+          "paragraphs": [
+            "Las fotos del carrete suelen contener pasaportes, facturas médicas o documentos familiares. Al decodificar con WebAssembly y ensamblar con pdf-lib dentro de tu pestaña, ninguna imagen toca servidores externos.",
+            "Si sueles subir fotos directo desde el iPhone a portales antiguos, puedes activar Más compatible (JPEG) en Ajustes > Cámara > Formatos, aunque mantener Alta eficiencia y convertir bajo demanda ahorra mucho espacio."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Puedo convertir varias fotos HEIC en un solo PDF?",
+          "answer": "Sí, añade todas las fotos .heic o .heif, ajústalas con las flechas y exporta un único PDF multipágina."
+        },
+        {
+          "question": "¿Funciona en Windows 10 y Windows 11 sin códecs?",
+          "answer": "Sí, el navegador decodifica HEIC aunque Fotos de Windows pida la extensión HEVC."
+        },
+        {
+          "question": "¿Cómo reduzco un PDF de fotos HEIC para enviarlo por correo?",
+          "answer": "Ábrelo en Compress PDF y elige el tamaño objetivo (200 KB, 500 KB o 2 MB) para ajustarlo."
+        }
+      ],
+      "conclusion": [
+        "Convertir HEIC a PDF elimina rechazos en Windows y portales manteniendo tus fotos en privado. Abre HEIC to PDF en PDF-Converter7 gratis ahora."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "fr",
+      "slug": "convertir-heic-en-pdf-photos-iphone-windows",
+      "title": "HEIC en PDF : convertir vos photos iPhone pour Windows et portails",
+      "shortTitle": "Guide HEIC en PDF",
+      "category": "Guides mobiles et iOS",
+      "tags": [
+        "HEIC en PDF",
+        "Photos iPhone",
+        "HEIF",
+        "Dossiers web"
+      ],
+      "seoTitle": "HEIC en PDF : Convertir des photos iPhone gratuit",
+      "seoDescription": "Convertissez les photos Apple HEIC et HEIF d'iPhone ou iPad en PDF A4 ou Lettre universels directement dans le navigateur sans envoi serveur.",
+      "keywords": [
+        "HEIC en PDF",
+        "convertir HEIC en PDF gratuit",
+        "photo iPhone PDF Windows",
+        "convertisseur HEIF en PDF"
+      ],
+      "featuredImageAlt": "Conversion directe des photos HEIC et HEIF d'iPhone en pages PDF dans le navigateur",
+      "visualGuideAlt": "Guide HEIC en PDF résolvant le rejet des photos iPhone sur Windows et les formulaires web",
+      "visualGuideCaption": "WebAssembly décode les fichiers .heic et .heif dans le navigateur sans téléverser votre galerie privée.",
+      "excerpt": "Vos photos .heic d'iPhone sont refusées sur Windows ou un portail ? Convertissez-les en PDF A4 ou Lettre localement dans la RAM.",
+      "readTime": "4 min",
+      "intro": [
+        "Depuis iOS 11, l'iPhone et l'iPad enregistrent par défaut au format .heic ou .heif. Pratique pour l'espace disque, ce format coince vite sur PC Windows, formulaires de visa ou portails universitaires qui exigent PDF ou JPG.",
+        "Renommer simplement le fichier en .jpg échoue car le codec diffère. PDF-Converter7 décode HEIC en WebAssembly dans votre navigateur pour créer un PDF propre sans filigrane."
+      ],
+      "sections": [
+        {
+          "heading": "Qu'est-ce que le format HEIC et pourquoi est-il refusé ?",
+          "paragraphs": [
+            "HEIC repose sur la compression HEVC (H.265) et stocke plus de détails à poids divisé par deux face au JPEG classique.",
+            "Mais de nombreux portails web et PC Windows anciens ne possèdent pas le codec HEIC ; convertir vers un PDF ISO 32000 garantit une compatibilité universelle."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Deux photos par page et respect des limites Ko/Mo",
+              "paragraphs": [
+                "Pour réunir recto et verso d'une pièce d'identité sur une feuille, choisissez Image to PDF en mode 2-Up Vertical ; si le PDF est trop lourd, passez par Compress PDF avec taille cible."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étape par étape : convertir des photos HEIC en PDF",
+          "paragraphs": [
+            "Fonctionne sous Safari iOS, Chrome, Edge et Mac sans application tierce :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez HEIC to PDF sur PDF-Converter7 (ou Image to PDF pour mêler PNG et HEIC).",
+            "Étape 2 : Glissez plusieurs photos .heic ou .heif puis classez-les avec les boutons Haut et Bas.",
+            "Étape 3 : Choisissez A4, US Letter ou Ajusté ainsi que des marges petites ou moyennes.",
+            "Étape 4 : Lancez le décodage local en mémoire sans file d'attente serveur.",
+            "Étape 5 : Téléchargez votre PDF et utilisez Rotate PDF si une image pivote à cause des tags EXIF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Confidentialité locale et astuce réglage iPhone",
+          "paragraphs": [
+            "Vos photos contiennent souvent passeports, factures médicales ou reçus privés. Grâce à WebAssembly et pdf-lib dans votre onglet, aucun cliché ne quitte votre appareil.",
+            "Si vous envoyez souvent des photos vers d'anciens portails, le réglage Plus compatible (JPEG) existe dans Réglages > Appareil photo > Formats, mais garder Haute efficacité et convertir au besoin économise votre stockage."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puis-je regrouper plusieurs photos HEIC dans un seul PDF ?",
+          "answer": "Oui, importez toutes vos images .heic ou .heif, ordonnez-les puis exportez un PDF multipage."
+        },
+        {
+          "question": "Cela marche-t-il sur Windows 10 et 11 sans extension ?",
+          "answer": "Oui, le navigateur décode HEIC même lorsque Photos Windows réclame le codec HEVC."
+        },
+        {
+          "question": "Comment alléger un PDF issu de photos iPhone ?",
+          "answer": "Utilisez Compress PDF avec une taille cible (200 Ko, 500 Ko ou 2 Mo) pour rester sous la limite."
+        }
+      ],
+      "conclusion": [
+        "Convertir HEIC en PDF résout définitivement les incompatibilités Windows et portails en toute confidentialité. Essayez HEIC to PDF sur PDF-Converter7."
+      ]
+    },
+    "de": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "de",
+      "slug": "heic-in-pdf-umwandeln-iphone-fotos-windows-portale",
+      "title": "HEIC in PDF: iPhone-Fotos für Windows und Portale umwandeln",
+      "shortTitle": "HEIC-in-PDF-Guide",
+      "category": "Mobil- & iOS-Anleitungen",
+      "tags": [
+        "HEIC in PDF",
+        "iPhone-Fotos",
+        "HEIF",
+        "Portal-Upload"
+      ],
+      "seoTitle": "HEIC in PDF: iPhone-Fotos kostenlos umwandeln",
+      "seoDescription": "Wandle Apple HEIC- und HEIF-Fotos vom iPhone oder iPad privat direkt im Browser in universelle A4- oder Letter-PDF-Dateien ohne Server-Upload um.",
+      "keywords": [
+        "HEIC in PDF",
+        "HEIC in PDF kostenlos",
+        "iPhone Foto PDF Windows",
+        "HEIF zu PDF Konverter"
+      ],
+      "featuredImageAlt": "iPhone HEIC- und HEIF-Bilder direkt im Browser in PDF-Seiten umwandeln",
+      "visualGuideAlt": "HEIC-in-PDF-Anleitung gegen abgelehnte iPhone-Fotos unter Windows und in Online-Formularen",
+      "visualGuideCaption": "WebAssembly dekodiert .heic- und .heif-Dateien lokal im Browser, ohne private Aufnahmen hochzuladen.",
+      "excerpt": "Lehnen Windows oder Upload-Portale deine .heic-iPhone-Fotos ab? Wandle sie direkt im Browser-RAM sauber in A4- oder Letter-PDFs um.",
+      "readTime": "4 Min.",
+      "intro": [
+        "Seit iOS 11 speichern iPhone und iPad Bilder standardmäßig als .heic oder .heif. Das spart zwar Speicherplatz, sorgt jedoch unter Windows sowie bei Visa-, Bewerbungs- und Uni-Portalen oft für Ablehnungen, weil dort nur PDF oder JPG erlaubt ist.",
+        "Ein einfaches Umbenennen in .jpg funktioniert wegen des anderen Codecs nicht. PDF-Converter7 dekodiert HEIC per WebAssembly direkt im Browser und erstellt ein sauberes PDF ohne Wasserzeichen."
+      ],
+      "sections": [
+        {
+          "heading": "Was HEIC ist und warum Upload-Portale es ablehnen",
+          "paragraphs": [
+            "HEIC nutzt die HEVC-Komprimierung (H.265) und bewahrt mehr Bilddetails bei etwa halbierter Dateigröße im Vergleich zu klassischem JPEG.",
+            "Ältere Windows-Rechner und Webformulare bringen diesen Codec jedoch nicht mit und melden einen Dateifehler. Die Umwandlung in ISO-32000-PDF sichert weltweite Lesbarkeit auf jedem System."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Zwei Fotos auf eine Seite und KB-Limits einhalten",
+              "paragraphs": [
+                "Für Vorder- und Rückseite eines Ausweises auf einem Blatt wählst du in Image to PDF das Layout 2-Up Vertikal. Ist die Datei zu groß, hilft Compress PDF mit fester Zielgröße."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: iPhone-HEIC-Fotos in PDF verwandeln",
+          "paragraphs": [
+            "Klappt auf iPhone Safari, Chrome, Edge und Mac ohne Zusatz-App:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffne HEIC to PDF auf PDF-Converter7 (oder Image to PDF, wenn du PNG-Screenshots mischst).",
+            "Schritt 2: Ziehe mehrere .heic- oder .heif-Dateien hinein und sortiere sie mit den Pfeilen Nach oben/unten.",
+            "Schritt 3: Wähle A4, US Letter oder Bildgröße sowie kleine oder mittlere Seitenränder.",
+            "Schritt 4: Starte die lokale Konvertierung im Browser-Speicher ohne Server-Warteschlange.",
+            "Schritt 5: Speichere dein fertiges PDF und drehe seitwärts liegende Aufnahmen bei Bedarf mit Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokaler Datenschutz und praktischer iPhone-Kameratipp",
+          "paragraphs": [
+            "Aufnahmen aus der Fotomediathek enthalten oft Pässe, Arztrechnungen oder Verträge. Dank lokaler WebAssembly-Dekodierung und pdf-lib bleiben alle Bilder sicher auf deinem eigenen Gerät.",
+            "Wer häufig direkt vom iPhone hochlädt, kann unter Einstellungen > Kamera > Formate auf Maximale Kompatibilität (JPEG) umschalten. High Efficiency beizubehalten und bei Bedarf umzuwandeln spart jedoch dauerhaft Speicherplatz."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kann ich mehrere HEIC-Fotos zu einem PDF verbinden?",
+          "answer": "Ja, lege alle .heic- oder .heif-Dateien ab, passe die Reihenfolge an und erstelle ein mehrseitiges PDF."
+        },
+        {
+          "question": "Funktioniert HEIC in PDF unter Windows 10 und 11?",
+          "answer": "Ja, dein Browser dekodiert die Dateien selbst dann, wenn Windows-Fotos ein HEVC-Plugin vermisst."
+        },
+        {
+          "question": "Wie mache ich ein großes HEIC-PDF kleiner für E-Mails?",
+          "answer": "Lade es in Compress PDF und nutze die Zielgrößen-Vorgaben wie 200 KB, 500 KB oder 2 MB."
+        }
+      ],
+      "conclusion": [
+        "Mit HEIC in PDF umgehst du Kompatibilitätsprobleme unter Windows und in Online-Portalen völlig privat. Öffne HEIC to PDF auf PDF-Converter7 jetzt kostenlos."
+      ]
+    },
+    "it": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "it",
+      "slug": "convertire-heic-in-pdf-foto-iphone-windows-portali",
+      "title": "HEIC in PDF: converti foto iPhone per Windows e portali",
+      "shortTitle": "Guida HEIC in PDF",
+      "category": "Guide mobile e iOS",
+      "tags": [
+        "HEIC in PDF",
+        "Foto iPhone",
+        "HEIF",
+        "Upload portali"
+      ],
+      "seoTitle": "HEIC in PDF: Converti foto iPhone gratis",
+      "seoDescription": "Converti foto Apple HEIC e HEIF da iPhone o iPad in PDF A4 o Letter universali privatamente nel browser senza caricare file su server esterni.",
+      "keywords": [
+        "HEIC in PDF",
+        "convertire HEIC in PDF gratis",
+        "foto iPhone PDF Windows",
+        "convertitore HEIF in PDF"
+      ],
+      "featuredImageAlt": "Conversione diretta delle immagini HEIC e HEIF di iPhone in pagine PDF nel browser",
+      "visualGuideAlt": "Guida HEIC in PDF per evitare errori con foto iPhone su Windows e portali web",
+      "visualGuideCaption": "WebAssembly decodifica i file .heic e .heif nel browser senza inviare il rullino fotografico online.",
+      "excerpt": "Windows o un sito universitario rifiuta le tue foto .heic da iPhone? Convertile in PDF A4 o Letter direttamente nella memoria del browser.",
+      "readTime": "4 min",
+      "intro": [
+        "Da iOS 11 in poi, iPhone e iPad salvano le foto in formato .heic o .heif. Ottimo per risparmiare spazio, ma spesso rifiutato da PC Windows, siti di visti e portali universitari che accettano solo PDF o JPG.",
+        "Rinominare il file in .jpg non funziona perché il codec è diverso. PDF-Converter7 decodifica HEIC tramite WebAssembly nel browser creando PDF puliti senza filigrane."
+      ],
+      "sections": [
+        {
+          "heading": "Cos'è un file HEIC e perché i portali lo rifiutano",
+          "paragraphs": [
+            "HEIC sfrutta la compressione HEVC (H.265) e offre grande dettaglio nella metà dello spazio rispetto al classico JPEG.",
+            "Tuttavia molti moduli web e PC Windows datati non dispongono del codec HEIC e generano errori; convertire in PDF ISO 32000 garantisce compatibilità ovunque."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Due foto in un foglio e rispetto dei limiti KB",
+              "paragraphs": [
+                "Per affiancare fronte e retro di un documento su una pagina, usa Image to PDF con layout 2-Up Verticale; se il peso è eccessivo, riducilo con Compress PDF scegliendo la dimensione target."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo dopo passo: convertire foto HEIC di iPhone in PDF",
+          "paragraphs": [
+            "Funziona su Safari iOS, Chrome, Edge e Mac senza installare app:"
+          ],
+          "bullets": [
+            "Passo 1: Apri HEIC to PDF su PDF-Converter7 (o Image to PDF per mescolare screenshot PNG).",
+            "Passo 2: Carica una o più foto .heic o .heif e ordinale con i pulsanti Su e Giù.",
+            "Passo 3: Seleziona A4, US Letter o Adatta all'immagine con margini piccoli o medi.",
+            "Passo 4: Avvia la decodifica locale nella memoria del browser senza attese su server.",
+            "Passo 5: Scarica il PDF e correggi eventuali foto ruotate da EXIF con Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacy locale e consiglio per la fotocamera iPhone",
+          "paragraphs": [
+            "Il rullino contiene spesso passaporti, fatture mediche o ricevute personali. Decodificando con WebAssembly e assemblando con pdf-lib nella scheda del browser, nessuna foto esce dal dispositivo.",
+            "Se invii spesso foto da iPhone a vecchi portali, puoi scegliere Più compatibile (JPEG) in Impostazioni > Fotocamera > Formati, ma tenere Alta efficienza e convertire all'occorrenza preserva memoria."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso unire più foto HEIC in un unico PDF?",
+          "answer": "Sì, trascina tutte le foto .heic o .heif, ordinale con le frecce e genera un PDF multipagina."
+        },
+        {
+          "question": "Funziona su Windows 10 e Windows 11?",
+          "answer": "Sì, il browser decodifica HEIC anche quando Foto di Windows segnala l'assenza del codec HEVC."
+        },
+        {
+          "question": "Come riduco il peso di un PDF da foto HEIC?",
+          "answer": "Apri Compress PDF e imposta la dimensione obiettivo (200 KB, 500 KB o 2 MB)."
+        }
+      ],
+      "conclusion": [
+        "Convertire HEIC in PDF risolve subito i blocchi su Windows e portali proteggendo la tua privacy. Apri HEIC to PDF su PDF-Converter7 gratis."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "pt",
+      "slug": "converter-heic-para-pdf-fotos-iphone-windows-portais",
+      "title": "HEIC para PDF: converta fotos do iPhone para Windows e portais",
+      "shortTitle": "Guia HEIC para PDF",
+      "category": "Guias mobile e iOS",
+      "tags": [
+        "HEIC para PDF",
+        "Fotos iPhone",
+        "HEIF",
+        "Envio em portais"
+      ],
+      "seoTitle": "HEIC para PDF: Converta fotos do iPhone grátis",
+      "seoDescription": "Converta fotos Apple HEIC e HEIF do iPhone ou iPad em PDFs A4 ou Carta universais com privacidade direto no navegador sem upload em servidores.",
+      "keywords": [
+        "HEIC para PDF",
+        "converter HEIC para PDF grátis",
+        "foto iPhone PDF Windows",
+        "conversor HEIF para PDF"
+      ],
+      "featuredImageAlt": "Conversão direta de imagens HEIC e HEIF do iPhone em páginas PDF no navegador",
+      "visualGuideAlt": "Guia HEIC para PDF para resolver rejeição de fotos iPhone no Windows e em formulários",
+      "visualGuideCaption": "WebAssembly decodifica arquivos .heic e .heif no navegador sem enviar suas fotos privadas.",
+      "excerpt": "Suas fotos .heic do iPhone são recusadas no Windows ou em portais? Converta para PDF A4 ou Carta diretamente na memória do navegador.",
+      "readTime": "4 min",
+      "intro": [
+        "Desde o iOS 11, iPhone e iPad salvam fotos em .heic ou .heif por padrão. Isso economiza espaço, mas costuma falhar ao abrir no Windows ou enviar para vistos e faculdades que exigem PDF ou JPG.",
+        "Apenas renomear para .jpg não funciona porque o codec é diferente. O PDF-Converter7 decodifica HEIC via WebAssembly no navegador gerando um PDF limpo sem marca d'água."
+      ],
+      "sections": [
+        {
+          "heading": "O que é HEIC e por que portais recusam o arquivo",
+          "paragraphs": [
+            "HEIC usa compactação HEVC (H.265) e armazena muito detalhe na metade do tamanho do JPEG comum.",
+            "Porém, muitos formulários web e PCs Windows antigos não têm esse codec e mostram erro; converter para PDF ISO 32000 garante leitura em qualquer aparelho."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Duas fotos por página e ajuste de limite em KB",
+              "paragraphs": [
+                "Para juntar frente e verso de um documento na mesma folha, use Image to PDF em 2-Up Vertical; se o PDF ficar grande, passe no Compress PDF com tamanho alvo."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: converter fotos HEIC do iPhone para PDF",
+          "paragraphs": [
+            "Funciona no Safari do iPhone, Chrome, Edge e Mac sem instalar apps:"
+          ],
+          "bullets": [
+            "Passo 1: Abra HEIC to PDF no PDF-Converter7 (ou Image to PDF se misturar prints PNG).",
+            "Passo 2: Envie várias fotos .heic ou .heif e ordene usando os botões Subir e Descer.",
+            "Passo 3: Escolha A4, US Letter ou Ajustar à imagem com margens pequenas ou médias.",
+            "Passo 4: Inicie a decodificação local na memória do navegador sem filas em servidores.",
+            "Passo 5: Baixe o PDF e corrija rotações EXIF com Rotate PDF se necessário."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidade local e dica para a câmera do iPhone",
+          "paragraphs": [
+            "A galeria costuma guardar passaportes, receitas médicas e notas fiscais. Como WebAssembly e pdf-lib rodam direto na aba, nenhuma imagem sai do seu aparelho.",
+            "Se costuma subir fotos direto em portais antigos, há a opção Mais compatível (JPEG) em Ajustes > Câmera > Formatos, mas manter Alta eficiência e converter quando precisar economiza espaço."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso converter várias fotos HEIC em um único PDF?",
+          "answer": "Sim, adicione todas as imagens .heic ou .heif, ajuste a ordem e gere um único PDF multipágina."
+        },
+        {
+          "question": "Funciona no Windows 10 e Windows 11?",
+          "answer": "Sim, o navegador decodifica HEIC mesmo que o app Fotos do Windows peça extensão HEVC."
+        },
+        {
+          "question": "Como diminuir o tamanho de um PDF de fotos HEIC?",
+          "answer": "Abra o Compress PDF e escolha presets de tamanho alvo como 200 KB, 500 KB ou 2 MB."
+        }
+      ],
+      "conclusion": [
+        "Converter HEIC para PDF acaba com erros de compatibilidade no Windows e em portais com total privacidade. Abra HEIC to PDF no PDF-Converter7 agora."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "nl",
+      "slug": "heic-naar-pdf-omzetten-iphone-fotos-windows",
+      "title": "HEIC naar PDF: zet iPhone-foto's om voor Windows en portalen",
+      "shortTitle": "Gids HEIC naar PDF",
+      "category": "Mobiele & iOS-gidsen",
+      "tags": [
+        "HEIC naar PDF",
+        "iPhone-foto's",
+        "HEIF",
+        "Portaalupload"
+      ],
+      "seoTitle": "HEIC naar PDF: Zet iPhone-foto's gratis om",
+      "seoDescription": "Zet Apple HEIC- en HEIF-foto's van iPhone of iPad privé in je browser om naar universele A4- of Letter-PDF-bestanden zonder uploads naar servers.",
+      "keywords": [
+        "HEIC naar PDF",
+        "HEIC naar PDF gratis",
+        "iPhone foto PDF Windows",
+        "HEIF naar PDF converter"
+      ],
+      "featuredImageAlt": "iPhone HEIC- en HEIF-foto's rechtstreeks in de browser omzetten naar PDF-pagina's",
+      "visualGuideAlt": "HEIC naar PDF-gids tegen afgewezen iPhone-foto's op Windows en online formulieren",
+      "visualGuideCaption": "WebAssembly decodeert .heic- en .heif-bestanden lokaal zonder je privéfoto's te uploaden.",
+      "excerpt": "Weigeren Windows of formulieren je .heic-iPhone-foto's? Zet ze direct in het browsergeheugen om naar strakke A4- of Letter-PDF's.",
+      "readTime": "4 min",
+      "intro": [
+        "Sinds iOS 11 bewaren iPhone en iPad foto's standaard als .heic of .heif. Dat scheelt opslagruimte, maar zorgt voor problemen op Windows-pc's, visumportalen en universiteitsformulieren die alleen PDF of JPG accepteren.",
+        "De extensie hernoemen naar .jpg werkt niet doordat de interne codec verschilt. PDF-Converter7 decodeert HEIC met WebAssembly in je browser en maakt een schone PDF zonder watermerk."
+      ],
+      "sections": [
+        {
+          "heading": "Wat is HEIC en waarom weigeren portalen dit bestand?",
+          "paragraphs": [
+            "HEIC gebruikt HEVC-compressie (H.265) en bewaart veel detail in roughly de helft van de grootte van een klassieke JPEG.",
+            "Veel verouderde webformulieren en Windows-computers missen echter de juiste codec en geven een foutmelding; omzetten naar ISO-32000-PDF garandeert overal een goede weergave."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Twee foto's op één vel en KB-limieten halen",
+              "paragraphs": [
+                "Voor voor- en achterkant van een identiteitsbewijs op één pagina gebruik je Image to PDF met 2-Up Verticaal; bij te grote bestanden helpt Compress PDF met doelgrootte."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap: iPhone HEIC-foto's naar PDF omzetten",
+          "paragraphs": [
+            "Werkt in iPhone Safari, Chrome, Edge en Mac zonder extra apps:"
+          ],
+          "bullets": [
+            "Stap 1: Open HEIC to PDF op PDF-Converter7 (of Image to PDF als je PNG-screenshots toevoegt).",
+            "Stap 2: Sleep meerdere .heic- of .heif-foto's erin en orden ze met Omhoog en Omlaag.",
+            "Stap 3: Kies A4, US Letter of Aanpassen met kleine of middelgrote marges.",
+            "Stap 4: Start de lokale conversie in je browsergeheugen zonder serverwachtrij.",
+            "Stap 5: Download de PDF en draai eventueel zijwaartse opnames recht via Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokale privacy en camera-tip voor iPhone",
+          "paragraphs": [
+            "Cameralrollen bevatten vaak paspoorten, rekeningen of gezinsfoto's. Doordat WebAssembly en pdf-lib in je tabblad draaien, verlaten beelden nooit jouw apparaat.",
+            "Wie vaak direct vanaf iPhone uploadt kan onder Instellingen > Camera > Structuren kiezen voor Meest compatibel (JPEG), al bespaart Hoge efficiëntie met omzetten op aanvraag flink wat ruimte.",
+            "Controleer na het downloaden altijd even de leesrichting en paginavolgorde voordat je het PDF-bestand naar een portaal uploadt."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan ik meerdere HEIC-foto's in één PDF bundelen?",
+          "answer": "Ja, laad alle .heic- of .heif-foto's tegelijk, stel de volgorde in en maak één PDF."
+        },
+        {
+          "question": "Werkt dit op Windows 10 en Windows 11?",
+          "answer": "Ja, de browser decodeert HEIC ook als Windows Foto's klaagt over een ontbrekende HEVC-extensie."
+        },
+        {
+          "question": "Hoe verklein ik een grote HEIC-PDF voor e-mail?",
+          "answer": "Open Compress PDF en kies een vaste doelgrootte zoals 200 KB, 500 KB of 2 MB."
+        }
+      ],
+      "conclusion": [
+        "HEIC naar PDF lost weigeringen op Windows en in portalen veilig en privé op. Open HEIC to PDF op PDF-Converter7 gratis."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "ru",
+      "slug": "konvertirovat-heic-v-pdf-foto-iphone-windows",
+      "title": "HEIC в PDF: как перевести фото с iPhone для Windows и порталов",
+      "shortTitle": "Гид HEIC в PDF",
+      "category": "Мобильные руководства и iOS",
+      "tags": [
+        "HEIC в PDF",
+        "Фото iPhone",
+        "HEIF",
+        "Загрузка на порталы"
+      ],
+      "seoTitle": "HEIC в PDF: Конвертация фото iPhone бесплатно",
+      "seoDescription": "Переводите фотографии Apple HEIC и HEIF с iPhone или iPad в универсальные PDF формата A4 или Letter приватно прямо в браузере без загрузки на сервер.",
+      "keywords": [
+        "HEIC в PDF",
+        "конвертировать HEIC в PDF",
+        "фото iPhone в PDF Windows",
+        "конвертер HEIF в PDF"
+      ],
+      "featuredImageAlt": "Конвертация фотографий HEIC и HEIF с iPhone напрямую в страницы PDF в браузере",
+      "visualGuideAlt": "Пошаговая схема HEIC в PDF для решения проблем с фото iPhone в Windows и анкетах",
+      "visualGuideCaption": "WebAssembly декодирует файлы .heic и .heif локально в браузере без отправки личных снимков.",
+      "excerpt": "Windows или портал отвергает фото .heic с iPhone? Преобразуйте их в аккуратный PDF A4 или Letter прямо в памяти браузера.",
+      "readTime": "4 мин",
+      "intro": [
+        "Начиная с iOS 11, iPhone и iPad сохраняют снимки в формате .heic или .heif по умолчанию. Это заметно экономит место в телефоне, но вызывает ошибки на ПК с Windows, визовых сайтах и в анкетах вузов, принимающих только PDF или JPG.",
+        "Простое переименование файла в .jpg не помогает из-за иного кодека. PDF-Converter7 декодирует HEIC через WebAssembly локально в браузере и собирает чистый PDF без водяных знаков."
+      ],
+      "sections": [
+        {
+          "heading": "Что такое HEIC и почему сайты его отклоняют",
+          "paragraphs": [
+            "Формат HEIC построен на сжатии HEVC (H.265) и хранит вдвое больше деталей при том же весе файла, что и привычный JPEG.",
+            "Однако старые веб-формы и компьютеры с Windows часто не имеют встроенного кодека HEIC и выводят ошибку неподдерживаемого файла. Перевод в стандартный PDF ISO 32000 решает проблему совместимости навсегда."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Два фото на одном листе и лимиты в КБ",
+              "paragraphs": [
+                "Чтобы разместить лицевую и обратную стороны документа на одном листе, откройте Image to PDF в режиме 2-Up Vertical. Если файл превышает ограничение портала, сожмите его в Compress PDF по целевому размеру."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая инструкция: фото HEIC с iPhone в PDF",
+          "paragraphs": [
+            "Способ работает в iPhone Safari, Chrome, Edge и на Mac без сторонних приложений:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте HEIC to PDF на PDF-Converter7 (или Image to PDF, если смешиваете PNG-скриншоты).",
+            "Шаг 2: Перетащите одно или несколько фото .heic либо .heif и выстройте порядок стрелками Вверх и Вниз.",
+            "Шаг 3: Выберите формат листа A4, US Letter или по размеру изображения и небольшие либо средние поля.",
+            "Шаг 4: Запустите локальную конвертацию в оперативной памяти браузера без серверной очереди.",
+            "Шаг 5: Скачайте готовый PDF и при необходимости поверните боковые снимки через Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локальная приватность и совет по настройкам камеры",
+          "paragraphs": [
+            "В галерее телефона нередко лежат паспорта, медицинские чеки и семейные снимки. Поскольку WebAssembly и pdf-lib выполняются прямо во вкладке, ни одно изображение не покидает ваше устройство.",
+            "Если приходится часто загружать кадры со смартфона в старые формы, в Настройках > Камера > Форматы можно выбрать Наиболее совместимый (JPEG), но режим Высокая эффективность с конвертацией по запросу бережёт память."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Можно ли объединить несколько HEIC-фото в один PDF?",
+          "answer": "Да, загрузите все снимки .heic или .heif, задайте порядок стрелками и скачайте единый многостраничный PDF."
+        },
+        {
+          "question": "Работает ли инструмент на Windows 10 и Windows 11?",
+          "answer": "Да, браузер расшифровывает HEIC даже если приложение Фотографии Windows просит расширение HEVC."
+        },
+        {
+          "question": "Как уменьшить большой PDF из фотографий iPhone?",
+          "answer": "Запустите Compress PDF и выберите нужный целевой размер: 200 КБ, 500 КБ или 2 МБ."
+        }
+      ],
+      "conclusion": [
+        "Перевод HEIC в PDF быстро убирает проблемы совместимости на Windows и онлайн-порталах при полной приватности. Откройте HEIC to PDF на PDF-Converter7 бесплатно."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "ar",
+      "slug": "tahwil-heic-ila-pdf-suwar-iphone-windows",
+      "title": "تحويل HEIC إلى PDF: حوّل صور آيفون لويندوز والبوابات",
+      "shortTitle": "دليل HEIC إلى PDF",
+      "category": "أدلة الجوال وiOS",
+      "tags": [
+        "HEIC إلى PDF",
+        "صور آيفون",
+        "HEIF",
+        "رفع للبوابات"
+      ],
+      "seoTitle": "HEIC إلى PDF: تحويل صور آيفون مجاناً",
+      "seoDescription": "حوّل صور Apple HEIC وHEIF من آيفون أو آيباد إلى ملفات PDF بحجم A4 أو Letter عالمية بخصوصية تامة داخل المتصفح دون رفعها لأي خادم.",
+      "keywords": [
+        "HEIC إلى PDF",
+        "تحويل HEIC إلى PDF مجاناً",
+        "صور آيفون إلى PDF ويندوز",
+        "محول HEIF إلى PDF"
+      ],
+      "featuredImageAlt": "تحويل صور HEIC وHEIF من آيفون مباشرة إلى صفحات PDF داخل المتصفح",
+      "visualGuideAlt": "دليل HEIC إلى PDF لحل رفض صور آيفون على ويندوز ونماذج التقديم",
+      "visualGuideCaption": "تفك تقنية WebAssembly ملفات .heic و.heif محلياً داخل المتصفح دون رفع صورك الخاصة.",
+      "excerpt": "هل يرفض ويندوز أو موقع التقديم صور .heic من آيفون؟ حوّلها إلى PDF بحجم A4 أو Letter مباشرة في ذاكرة متصفحك.",
+      "readTime": "4 دقائق",
+      "intro": [
+        "منذ نظام iOS 11 يحفظ آيفون وآيباد الصور بصيغة .heic أو .heif افتراضياً. هذه الصيغة توفر المساحة لكنها تسبب مشاكل عند نقل الصور إلى ويندوز أو مواقع التأشيرات والجامعات التي تشترط PDF أو JPG فقط.",
+        "مجرد تغيير الامتداد إلى .jpg لا ينجح لاختلاف الترميز الداخلي. يفك PDF-Converter7 ملفات HEIC بتقنية WebAssembly داخل المتصفح وينشئ PDF نظيفاً دون علامات مائية."
+      ],
+      "sections": [
+        {
+          "heading": "ما هي صيغة HEIC ولماذا ترفضها البوابات؟",
+          "paragraphs": [
+            "تعتمد HEIC على ضغط HEVC (H.265) وتحتفظ بتفاصيل عالية بنصف حجم JPEG التقليدي تقريباً.",
+            "لكن كثيراً من النماذج القديمة وأجهزة ويندوز لا تحتوي على برنامج الترميز المناسب فتظهر رسالة خطأ؛ التحويل إلى PDF القياسي يضمن القراءة في كل مكان."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "صورتان في صفحة واحدة وحدود الكيلوبايت",
+              "paragraphs": [
+                "لوضع وجه وظهر بطاقة الهوية في ورقة واحدة استخدم Image to PDF بوضع 2-Up Vertical، وإذا كان الملف كبيراً فاضغطه عبر Compress PDF حسب الحجم المستهدف."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوة بخطوة: تحويل صور آيفون HEIC إلى PDF",
+          "paragraphs": [
+            "تعمل الأداة على سفاري آيفون وكروم وإيدج وماك دون تثبيت تطبيقات:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح HEIC to PDF في PDF-Converter7 (أو Image to PDF إذا خلطت صوراً مع PNG).",
+            "الخطوة 2: اسحب صوراً متعددة بصيغة .heic أو .heif ورتّبها بأزرار الأعلى والأسفل.",
+            "الخطوة 3: اختر A4 أو US Letter أو ملاءمة الصورة مع هوامش صغيرة أو متوسطة.",
+            "الخطوة 4: ابدأ التحويل المحلي داخل ذاكرة المتصفح بلا طوابير خوادم.",
+            "الخطوة 5: حمّل ملف PDF وصحّح أي صورة مائلة بسبب EXIF عبر Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "الخصوصية المحلية ونصيحة لكاميرا آيفون",
+          "paragraphs": [
+            "تضم معرض الصور غالباً جوازات سفر وفواتير طبية ومستندات عائلية. وبفضل عمل WebAssembly وpdf-lib في تبويبك وحده لا تغادر أي صورة جهازك.",
+            "إن كنت ترفع كثيراً لبوابات قديمة يمكنك اختيار الأكثر توافقاً (JPEG) من الإعدادات > الكاميرا > التنسيقات، مع بقاء التحويل عند الطلب أفضل لتوفير المساحة.",
+            "بعد تنزيل ملف PDF راجع ترتيب الصفحات ووضوح النصوص داخل الصور للتأكد من قبول الملف في بوابات التقديم الرسمية من أول محاولة.",
+            "قبل إرسال ملف PDF النهائي، افتحه على هاتفك وحاسوبك للتحقق من اتجاه الصور العمودي والأفقي ووضوح التفاصيل الصغيرة وجودة الهوامش المطبوعة بدقة عالية."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يمكن دمج عدة صور HEIC في ملف PDF واحد؟",
+          "answer": "نعم، أضف كل صور .heic أو .heif ورتبها بالأسهم ثم أنشئ ملف PDF متعدد الصفحات."
+        },
+        {
+          "question": "هل يعمل على ويندوز 10 و11؟",
+          "answer": "نعم، يفك المتصفح ترميز HEIC حتى لو طلب تطبيق الصور في ويندوز إضافة HEVC."
+        },
+        {
+          "question": "كيف أصغّر حجم PDF الناتج عن صور آيفون؟",
+          "answer": "افتح Compress PDF واختر الحجم المستهدف مثل 200 كيلوبايت أو 500 كيلوبايت أو 2 ميجابايت."
+        }
+      ],
+      "conclusion": [
+        "تحويل HEIC إلى PDF ينهي رفض الملفات على ويندوز والبوابات بخصوصية كاملة. افتح HEIC to PDF في PDF-Converter7 الآن مجاناً."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "zh",
+      "slug": "heic-zhuan-pdf-iphone-zhaopian-windows",
+      "title": "HEIC转PDF：将iPhone照片转为Windows与网站通用PDF",
+      "shortTitle": "HEIC转PDF指南",
+      "category": "移动与iOS指南",
+      "tags": [
+        "HEIC转PDF",
+        "iPhone照片",
+        "HEIF",
+        "门户上传"
+      ],
+      "seoTitle": "HEIC转PDF：免费转换iPhone照片且零上传",
+      "seoDescription": "直接在浏览器本地将iPhone或iPad拍摄的Apple HEIC和HEIF照片转为通用A4或信纸PDF，解决Windows无法打开和网站拒收问题，绝不上传。",
+      "keywords": [
+        "HEIC转PDF",
+        "免费HEIC转PDF",
+        "iPhone照片转PDF",
+        "HEIF转PDF"
+      ],
+      "featuredImageAlt": "在浏览器内存中直接将iPhone HEIC和HEIF图片转为PDF页面",
+      "visualGuideAlt": "HEIC转PDF分步指南：解决Windows及上传表单拒收iPhone照片问题",
+      "visualGuideCaption": "WebAssembly在本地浏览器解码.heic与.heif文件，无需上传私人相册。",
+      "excerpt": "Windows电脑或报名网站拒收iPhone的.heic照片？直接在浏览器内存里无损解码并合成通用A4或信纸PDF。",
+      "readTime": "4 分钟",
+      "intro": [
+        "从iOS 11起，iPhone和iPad默认保存.heic/.heif照片。它虽省空间，但在Windows电脑、签证和高校报名网站上常因只支持PDF/JPG而被拒收。",
+        "直接把后缀改成.jpg无效，因为编码完全不同。PDF-Converter7通过WebAssembly在浏览器本地解码HEIC并导出无水印PDF。"
+      ],
+      "sections": [
+        {
+          "heading": "什么是HEIC？为何上传网站会拒收",
+          "paragraphs": [
+            "HEIC基于HEVC（H.265）压缩，体积约为JPEG一半却保留更多细节。",
+            "但不少旧版网页校验器和Windows系统缺少HEIC解码器而报错；转为标准ISO 32000 PDF即可跨平台通用。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "双图拼页与文件KB限制处理",
+              "paragraphs": [
+                "需要将证件正反面放在同一页时，可使用Image to PDF的纵向2图模式；体积过大再用Compress PDF指定目标大小。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步教程：将iPhone HEIC照片转为PDF",
+          "paragraphs": [
+            "支持iPhone Safari、Chrome、Edge和Mac，免装额外应用："
+          ],
+          "bullets": [
+            "步骤1：打开PDF-Converter7的HEIC to PDF（混排PNG截图则选Image to PDF）。",
+            "步骤2：拖入多张.heic或.heif照片并用上移/下移按钮排列顺序。",
+            "步骤3：选择A4、US Letter或自适应尺寸及小/中页边距。",
+            "步骤4：在本地内存完成解码与合成，无需服务器排队。",
+            "步骤5：下载PDF，若有EXIF横置照片可用Rotate PDF修正。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "本地隐私保护与iPhone相机小技巧",
+          "paragraphs": [
+            "相册里常存护照、病历和账单。由于WebAssembly和pdf-lib全在标签页内运行，照片绝不上传至任何外部服务器。",
+            "如果常从手机直传老网站，也可在设置→相机→格式切至“兼容性最佳”（JPEG）；平时保持高效格式按需转换则最省空间。"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "能把多张HEIC照片合并成一个PDF吗？",
+          "answer": "可以，拖入全部.heic/.heif图片调整顺序即可生成多页PDF。"
+        },
+        {
+          "question": "Windows 10和11没有HEVC扩展也能用吗？",
+          "answer": "可以，浏览器会自行解码HEIC文件，不依赖Windows照片组件。"
+        },
+        {
+          "question": "生成的PDF太大怎么缩小发邮件？",
+          "answer": "用Compress PDF选择200 KB、500 KB或2 MB等目标大小预设即可。"
+        }
+      ],
+      "conclusion": [
+        "将HEIC转为PDF彻底告别Windows和网站不兼容，且守护私人照片安全。立即打开PDF-Converter7免费使用HEIC to PDF。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "ja",
+      "slug": "heic-pdf-henkan-iphone-shashin-windows",
+      "title": "HEICをPDFに変換：iPhone写真をWindowsや提出先対応へ",
+      "shortTitle": "HEIC→PDF変換ガイド",
+      "category": "モバイル・iOSガイド",
+      "tags": [
+        "HEIC PDF",
+        "iPhone写真",
+        "HEIF",
+        "提出書類"
+      ],
+      "seoTitle": "HEICをPDFに変換：iPhone写真を無料・ローカル変換",
+      "seoDescription": "iPhoneやiPadのApple HEIC・HEIF写真をサーバー送信なしでブラウザ内で直接A4やレターサイズの汎用PDFに変換しWindowsやWeb提出に対応させます。",
+      "keywords": [
+        "HEIC PDF 変換",
+        "HEIC PDF 無料",
+        "iPhone 写真 PDF Windows",
+        "HEIF PDF 変換"
+      ],
+      "featuredImageAlt": "iPhoneのHEIC・HEIF画像をブラウザメモリ内で直接PDFページへ変換",
+      "visualGuideAlt": "Windowsや提出フォームで弾かれるiPhone写真を解決するHEIC→PDF手順図",
+      "visualGuideCaption": "WebAssemblyが.heicや.heifをブラウザ内で復号するためプライベート写真を送信しません。",
+      "excerpt": "Windowsや提出サイトでiPhoneの.heic写真が弾かれて困っていませんか？ブラウザ内で安全にA4/レターPDFへ変換します。",
+      "readTime": "4分",
+      "intro": [
+        "iOS 11以降のiPhone・iPadは標準で.heic/.heif形式で保存します。容量は軽いもののWindows PCや申請サイトではPDFやJPGしか受け付けないことがよくあります。",
+        "拡張子を.jpgに書き換えても中身は別コーデックのため開けません。PDF-Converter7ならWebAssemblyでローカル復号し透かしなしPDFを作れます。"
+      ],
+      "sections": [
+        {
+          "heading": "HEICとは？提出サイトで拒否される理由",
+          "paragraphs": [
+            "HEICはHEVC（H.265）圧縮を使い、JPEGの約半分程度の容量で高い画質を保ちます。",
+            "しかし古いWebフォームやWindows環境ではコーデックがなくエラーになるため、ISO 32000準拠のPDF化が確実です。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "1枚に2枚配置やKB容量制限への対応",
+              "paragraphs": [
+                "身分証の裏表を1ページにまとめるならImage to PDFの縦2枚配置、容量オーバー時はCompress PDFの目標サイズ指定を使います。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "手順：iPhoneのHEIC写真をPDF化する流れ",
+          "paragraphs": [
+            "iPhone Safari・Chrome・Edge・Macでアプリ不要です。"
+          ],
+          "bullets": [
+            "手順1：HEIC to PDFを開きます（PNG混在時はImage to PDF）。",
+            "手順2：.heic/.heif画像を追加し上下ボタンで順番を整えます。",
+            "手順3：A4・US Letter・画像サイズと余白を選びます。",
+            "手順4：サーバー待機なしでブラウザメモリ内で変換します。",
+            "手順5：保存後、EXIFで横向きになったページはRotate PDFで整えます。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ローカルのプライバシー保護とiPhone設定のコツ",
+          "paragraphs": [
+            "写真フォルダにはパスポートや医療明細など機密情報が多く含まれます。WebAssemblyとpdf-libがタブ内で完結するため外部送信されません。",
+            "古い提出サイトへ頻繁に送る場合は「設定＞カメラ＞フォーマット」で互換性優先（JPEG）にもできますが、普段は高効率のまま必要時変換が省容量です。"
+          ],
+          "bullets": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "複数のHEIC写真を1つのPDFにまとめられますか？",
+          "answer": "はい。すべての.heic/.heif写真を追加し順番調整後に一括出力できます。"
+        },
+        {
+          "question": "Windows 10/11にHEVC拡張がなくても使えますか？",
+          "answer": "はい。Windowsフォト側で開けなくてもブラウザが直接復号します。"
+        },
+        {
+          "question": "変換後のPDFが大きすぎる場合は？",
+          "answer": "Compress PDFの目標サイズ（200 KB・500 KB・2 MB）で簡単に縮小できます。"
+        }
+      ],
+      "conclusion": [
+        "HEICをPDFへ変換すればWindowsや提出サイトのエラーを安全に解消できます。PDF-Converter7のHEIC to PDFを無料で試してください。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "ko",
+      "slug": "heic-pdf-byeonhwan-iphone-sajin-windows-poteol",
+      "title": "HEIC PDF 변환: 아이폰 사진을 Windows와 제출 포털용으로 바꾸기",
+      "shortTitle": "HEIC PDF 변환 가이드",
+      "category": "모바일 및 iOS 가이드",
+      "tags": [
+        "HEIC PDF",
+        "아이폰 사진",
+        "HEIF",
+        "포털 업로드"
+      ],
+      "seoTitle": "HEIC PDF 변환: 아이폰 사진 무료 로컬 변환",
+      "seoDescription": "아이폰·아이패드의 Apple HEIC와 HEIF 사진을 서버 업로드 없이 브라우저 안에서 직접 범용 A4 또는 레터 PDF 파일로 안전하게 변환하세요.",
+      "keywords": [
+        "HEIC PDF 변환",
+        "무료 HEIC PDF",
+        "아이폰 사진 PDF 윈도우",
+        "HEIF PDF 변환기"
+      ],
+      "featuredImageAlt": "아이폰 HEIC와 HEIF 이미지를 브라우저 메모리에서 직접 PDF 페이지로 변환",
+      "visualGuideAlt": "윈도우와 온라인 접수처의 아이폰 사진 거절 문제를 해결하는 HEIC PDF 가이드",
+      "visualGuideCaption": "WebAssembly가 브라우저 안에서 .heic 및 .heif 파일을 해독하므로 개인 사진이 밖으로 나가지 않습니다.",
+      "excerpt": "윈도우나 접수 사이트에서 아이폰 .heic 사진이 거절되나요? 브라우저 메모리에서 A4·레터 PDF로 깔끔하게 변환해 보세요.",
+      "readTime": "4분",
+      "intro": [
+        "iOS 11 이후 아이폰과 아이패드는 기본적으로 .heic 또는 .heif 형식으로 사진을 저장합니다. 저장 공간은 절약되지만 Windows PC나 비자·대학 접수 포털처럼 PDF나 JPG만 받는 곳에서는 곧바로 거부되기 일쑤입니다.",
+        "파일 확장자를 .jpg로 억지로 바꿔 봐도 내부 압축 코덱이 달라 열리지 않습니다. PDF-Converter7은 WebAssembly로 브라우저에서 직접 HEIC를 해독해 워터마크 없는 깨끗한 PDF를 생성합니다."
+      ],
+      "sections": [
+        {
+          "heading": "HEIC란 무엇이며 포털이 거절하는 이유",
+          "paragraphs": [
+            "HEIC는 HEVC(H.265) 압축을 기반으로 일반 JPEG보다 절반 가까운 용량에 더 선명한 화질을 담습니다.",
+            "그러나 구형 웹 폼과 Windows 환경에는 HEIC 코덱이 빠져 있어 형식 오류를 띄웁니다. 표준 ISO 32000 PDF로 감싸면 모든 기기에서 똑같이 읽힙니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "한 페이지 두 장 배치와 용량 제한 맞추기",
+              "paragraphs": [
+                "신분증 앞뒤를 한 장에 모아야 한다면 Image to PDF의 세로 2장 배치를, 용량이 2MB를 넘는다면 Compress PDF의 목표 크기 옵션을 활용하면 간편합니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 가이드: 아이폰 HEIC 사진을 PDF로 변환하기",
+          "paragraphs": [
+            "아이폰 Safari, Chrome, Edge, Mac에서 별도 앱 없이 바로 작동합니다."
+          ],
+          "bullets": [
+            "1단계: PDF-Converter7에서 HEIC to PDF를 엽니다(PNG와 섞을 때는 Image to PDF).",
+            "2단계: .heic 또는 .heif 사진 여러 장을 끌어다 놓고 위·아래 버튼으로 순서를 맞춥니다.",
+            "3단계: A4, US Letter 또는 이미지 맞춤 크기와 작음·보통 여백을 선택합니다.",
+            "4단계: 서버 대기 없이 브라우저 메모리 안에서 로컬 변환을 실행합니다.",
+            "5단계: PDF를 저장하고 EXIF 때문에 옆으로 돌아간 사진만 Rotate PDF로 바로잡습니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "로컬 개인정보 보호와 아이폰 카메라 설정 팁",
+          "paragraphs": [
+            "사진첩에는 여권, 병원 영수증, 가족 서류가 자주 들어 있습니다. WebAssembly와 pdf-lib가 현재 탭에서만 동작하므로 사진 파일은 외부 서버에 전혀 닿지 않습니다.",
+            "구형 사이트에 자주 올려야 한다면 설정 > 카메라 > 포맷에서 높은 호환성(JPEG)으로 바꿀 수도 있지만, 평소에는 고효율을 유지하고 필요할 때만 변환하는 편이 저장 공간에 훨씬 유리합니다.",
+            "변환된 PDF 파일을 내려받은 뒤에는 반드시 모든 페이지를 열어 사진 방향, 선명도, 페이지 순서가 정확한지 확인하세요. 포털 제출 전에 한 번 점검해 두면 거절 없이 깔끔하게 접수할 수 있으며 용량이 큰 경우 즉시 Compress PDF로 맞출 수 있습니다.",
+            "변환이 끝나면 저장된 PDF를 휴대폰과 컴퓨터에서 모두 열어 세로 사진이 회전되지 않았는지, 작은 글씨나 영수증 숫자가 선명하게 보이는지, 인쇄 여백이 자연스러운지 마지막으로 확인하면 실패를 확실히 예방할 수 있습니다."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "여러 장의 HEIC 사진을 하나의 PDF로 묶을 수 있나요?",
+          "answer": "네, 원하는 .heic·.heif 사진을 모두 올리고 화살표로 순서를 맞춘 뒤 다중 페이지 PDF로 저장하면 됩니다."
+        },
+        {
+          "question": "Windows 10·11에서 HEVC 확장이 없어도 되나요?",
+          "answer": "네, Windows 사진 앱이 열지 못해도 브라우저가 직접 HEIC 컨테이너를 해독해 줍니다."
+        },
+        {
+          "question": "이메일 제한보다 PDF 용량이 크면 어떻게 줄이나요?",
+          "answer": "Compress PDF에서 목표 파일 크기 프리셋(200 KB, 500 KB, 2 MB)을 고르면 깔끔하게 줄어듭니다."
+        }
+      ],
+      "conclusion": [
+        "HEIC를 PDF로 바꾸면 Windows와 각종 접수 사이트의 호환성 스트레스를 안전하게 해결할 수 있습니다. 지금 HEIC to PDF를 무료로 열어 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "hi",
+      "slug": "heic-to-pdf-iphone-photo-windows-portal-guide",
+      "title": "HEIC to PDF: iPhone फोटो को Windows और पोर्टल हेतु बदलें",
+      "shortTitle": "HEIC to PDF गाइड",
+      "category": "मोबाइल और iOS गाइड",
+      "tags": [
+        "HEIC to PDF",
+        "iPhone फोटो",
+        "HEIF",
+        "पोर्टल अपलोड"
+      ],
+      "seoTitle": "HEIC to PDF: iPhone फोटो मुफ्त PDF बनाएं",
+      "seoDescription": "iPhone या iPad की Apple HEIC और HEIF फोटो को बिना सर्वर अपलोड किए सीधे ब्राउज़र में सार्वभौमिक A4 या लेटर PDF में सुरक्षित रूप से बदलें।",
+      "keywords": [
+        "HEIC to PDF",
+        "मुफ्त HEIC to PDF",
+        "iPhone फोटो PDF Windows",
+        "HEIF to PDF कन्वर्टर"
+      ],
+      "featuredImageAlt": "ब्राउज़र मेमोरी में iPhone HEIC और HEIF इमेज को सीधे PDF पेजों में बदलना",
+      "visualGuideAlt": "Windows और अपलोड फॉर्म पर iPhone फोटो अस्वीकृति हल करने वाली HEIC to PDF गाइड",
+      "visualGuideCaption": "WebAssembly आपकी निजी गैलरी अपलोड किए बिना ब्राउज़र में ही .heic व .heif फाइलें डिकोड करता है।",
+      "excerpt": "क्या Windows या ऑनलाइन फॉर्म आपकी .heic iPhone फोटो स्वीकार नहीं कर रहे? सीधे ब्राउज़र मेमोरी में साफ A4 या लेटर PDF बनाएं।",
+      "readTime": "4 मिनट",
+      "intro": [
+        "iOS 11 से iPhone और iPad फोटो डिफ़ॉल्ट रूप से .heic या .heif में सेव करते हैं। यह जगह तो बचाता है, मगर Windows PC, वीज़ा और कॉलेज पोर्टल पर अक्सर केवल PDF या JPG ही मान्य होते हैं।",
+        "फाइल का नाम बदलकर .jpg करना काम नहीं करता क्योंकि अंदरूनी कोडेक अलग है। PDF-Converter7 ब्राउज़र के भीतर WebAssembly से HEIC डिकोड कर साफ PDF बनाता है।"
+      ],
+      "sections": [
+        {
+          "heading": "HEIC क्या है और पोर्टल इसे क्यों अस्वीकार करते हैं",
+          "paragraphs": [
+            "HEIC, HEVC (H.265) कम्प्रेशन पर आधारित है और JPEG से लगभग आधे आकार में ज्यादा विवरण सहेजता है।",
+            "लेकिन पुराने वेब फॉर्म और Windows सिस्टम में HEIC कोडेक न होने से त्रुटि आती है; ISO 32000 PDF में बदलने से यह हर डिवाइस पर खुलता है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "एक पेज पर दो फोटो और KB सीमा पूरी करना",
+              "paragraphs": [
+                "आईडी कार्ड का अगला-पिछला हिस्सा एक पन्ने पर रखने हेतु Image to PDF का 2-Up Vertical मोड चुनें, और फाइल बड़ी हो तो Compress PDF में लक्ष्य आकार लगाएं।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: iPhone HEIC फोटो को PDF बनाएं",
+          "paragraphs": [
+            "iPhone Safari, Chrome, Edge और Mac पर बिना ऐप इंस्टॉल किए उपयोग करें:"
+          ],
+          "bullets": [
+            "स्टेप 1: HEIC to PDF खोलें (PNG स्क्रीनशॉट मिलाने हों तो Image to PDF)।",
+            "स्टेप 2: एक या कई .heic/.heif फोटो जोड़कर ऊपर-नीचे बटन से क्रम तय करें।",
+            "स्टेप 3: A4, US Letter या Fit साइज और छोटा या मध्यम मार्जिन चुनें।",
+            "स्टेप 4: बिना सर्वर कतार के ब्राउज़र मेमोरी में लोकल कन्वर्ज़न चलाएं।",
+            "स्टेप 5: PDF डाउनलोड करें और कोई तिरछी फोटो हो तो Rotate PDF से सीधी करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "लोकल प्राइवेसी और iPhone कैमरा टिप",
+          "paragraphs": [
+            "गैलरी में अक्सर पासपोर्ट, मेडिकल बिल और निजी कागज़ रहते हैं। WebAssembly व pdf-lib टैब के अंदर ही चलते हैं इसलिए कोई फोटो बाहर नहीं जाती।",
+            "यदि आप पुराने पोर्टल पर बार-बार फोटो डालते हैं तो Settings > Camera > Formats में Most Compatible (JPEG) चुन सकते हैं, वरना High Efficiency रखकर ज़रूरत पर कन्वर्ट करें।"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या कई HEIC फोटो एक PDF में जोड़ी जा सकती हैं?",
+          "answer": "हाँ, सभी .heic/.heif फाइलें जोड़कर क्रम सजाएं और एक बहु-पृष्ठ PDF डाउनलोड करें।"
+        },
+        {
+          "question": "क्या यह Windows 10 और 11 पर चलता है?",
+          "answer": "हाँ, Windows Photos में HEVC एक्सटेंशन न होने पर भी आपका ब्राउज़र फाइल डिकोड कर देता है।"
+        },
+        {
+          "question": "बड़ी HEIC PDF को ईमेल के लायक छोटा कैसे करें?",
+          "answer": "Compress PDF खोलें और 200 KB, 500 KB या 2 MB लक्ष्य आकार चुनें।"
+        }
+      ],
+      "conclusion": [
+        "HEIC से PDF बदलना Windows और पोर्टल की दिक्कतें पूरी निजता के साथ हल करता है। अभी PDF-Converter7 पर HEIC to PDF मुफ्त खोलें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "tr",
+      "slug": "heic-pdf-donusturme-iphone-fotograflari-windows",
+      "title": "HEIC'den PDF'ye: iPhone Fotoğraflarını Windows ve Portallar İçin Dönüştürün",
+      "shortTitle": "HEIC'den PDF'ye Rehberi",
+      "category": "Mobil ve iOS Rehberleri",
+      "tags": [
+        "HEIC PDF",
+        "iPhone Fotoğrafları",
+        "HEIF",
+        "Portal Yükleme"
+      ],
+      "seoTitle": "HEIC PDF Dönüştürme: iPhone Fotoğraflarını Ücretsiz Çevir",
+      "seoDescription": "iPhone ve iPad'deki Apple HEIC ve HEIF fotoğraflarını sunucuya yüklemeden doğrudan tarayıcınızda evrensel A4 veya Letter PDF belgelerine dönüştürün.",
+      "keywords": [
+        "HEIC PDF",
+        "ücretsiz HEIC PDF dönüştürme",
+        "iPhone fotoğraf PDF Windows",
+        "HEIF PDF dönüştürücü"
+      ],
+      "featuredImageAlt": "iPhone HEIC ve HEIF görsellerini doğrudan tarayıcı belleğinde PDF sayfalarına çevirme",
+      "visualGuideAlt": "Windows ve başvuru formlarındaki iPhone fotoğraf reddini çözen HEIC PDF rehberi",
+      "visualGuideCaption": "WebAssembly özel galerinizi yüklemeden .heic ve .heif dosyalarını tarayıcınızda çözer.",
+      "excerpt": "Windows veya başvuru portalları .heic iPhone fotoğraflarınızı reddediyor mu? Tarayıcı belleğinde güvenle A4 veya Letter PDF'ye dönüştürün.",
+      "readTime": "4 dk",
+      "intro": [
+        "iOS 11'den beri iPhone ve iPad kameraları varsayılan olarak .heic veya .heif formatı kullanır. Depolama alanı kazandırsa da Windows bilgisayarlar, vize siteleri ve üniversite formları genelde yalnızca PDF veya JPG kabul eder.",
+        "Dosya uzantısını .jpg yapmak işe yaramaz çünkü sıkıştırma kodeği farklıdır. PDF-Converter7, WebAssembly ile HEIC dosyalarını tarayıcınızda çözer ve filigransız temiz bir PDF oluşturur."
+      ],
+      "sections": [
+        {
+          "heading": "HEIC Nedir ve Yükleme Portalları Neden Reddeder",
+          "paragraphs": [
+            "HEIC, HEVC (H.265) sıkıştırmasına dayanır ve klasik JPEG'e kıyasla yarı boyut civarında daha fazla ayrıntı saklar.",
+            "Ancak eski web formları ve Windows sistemleri HEIC kodeğine sahip olmadığından format hatası verir. Standart ISO 32000 PDF'ye dönüştürmek her cihazda evrensel açılış sağlar."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Tek Sayfada İki Fotoğraf ve KB Sınırını Tutma",
+              "paragraphs": [
+                "Kimliğin ön ve arka yüzünü tek sayfaya yerleştirmek için Image to PDF aracında 2-Up Dikey düzenini seçin; boyut sınırı varsa Compress PDF ile hedef boyut uygulayın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: iPhone HEIC Fotoğraflarını PDF Yapma",
+          "paragraphs": [
+            "iPhone Safari, Chrome, Edge ve Mac üzerinde ek uygulama olmadan çalışır:"
+          ],
+          "bullets": [
+            "Adım 1: HEIC to PDF aracını açın (PNG ekran görüntüleriyle karıştıracaksanız Image to PDF kullanın).",
+            "Adım 2: Birden fazla .heic veya .heif fotoğraf ekleyin ve Yukarı/Aşağı düğmeleriyle sıralayın.",
+            "Adım 3: A4, US Letter veya Sığdır boyutunu ve küçük ya da orta kenar boşluklarını seçin.",
+            "Adım 4: Sunucu kuyruğu olmadan tarayıcı belleğinde yerel dönüşümü başlatın.",
+            "Adım 5: PDF dosyasını indirin; EXIF yüzünden yan duran sayfaları Rotate PDF ile düzeltin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Yerel Gizlilik ve İsteğe Bağlı iPhone Kamera Ayarı",
+          "paragraphs": [
+            "Fotoğraf galerisinde sıkça pasaportlar, sağlık faturaları ve aile kayıtları bulunur. WebAssembly ve pdf-lib sekmenizde çalıştığı için hiçbir görsel cihazınızdan ayrılmaz.",
+            "Eski sitelere sık yükleme yapıyorsanız Ayarlar > Kamera > Biçimler kısmından En Uyumlu (JPEG) seçeneğine geçebilirsiniz; Yüksek Verimlilik'i koruyup gerektiğinde dönüştürmek ise depolama tasarrufunu sürdürür.",
+            "İndirilen PDF dosyasını portala yüklemeden önce tüm sayfaların dikey yönünü, netliğini ve doğru sırasını kısaca kontrol etmeniz olası redleri önler.",
+            "Dönüştürme tamamlandığında PDF dosyasını hem telefonda hem bilgisayarda açarak dikey ve yatay fotoğrafların doğru yönde durduğunu, makbuz yazılarının okunaklı olduğunu ve sayfa kenar boşluklarının düzgün hizalandığını kontrol edin."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Birden fazla HEIC fotoğrafı tek bir PDF yapabilir miyim?",
+          "answer": "Evet, tüm .heic ve .heif dosyalarını bırakın, oklarla sıralayın ve çok sayfalı tek PDF indirin."
+        },
+        {
+          "question": "Windows 10 ve Windows 11'de çalışır mı?",
+          "answer": "Evet, Windows Fotoğraflar HEVC eklentisi istese bile tarayıcınız HEIC dosyasını doğrudan çözer."
+        },
+        {
+          "question": "Büyük bir HEIC PDF'sini e-posta için nasıl küçültürüm?",
+          "answer": "Compress PDF aracında 200 KB, 500 KB veya 2 MB hedef boyut ayarlarını seçmeniz yeterlidir."
+        }
+      ],
+      "conclusion": [
+        "HEIC'den PDF'ye dönüşüm Windows ve portal uyumsuzluklarını tamamen gizli şekilde çözer. PDF-Converter7 üzerindeki HEIC to PDF aracını şimdi ücretsiz açın."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "pl",
+      "slug": "konwertuj-heic-do-pdf-zdjecia-iphone-windows",
+      "title": "HEIC do PDF: konwersja zdjęć z iPhone dla Windows i portali",
+      "shortTitle": "Poradnik HEIC do PDF",
+      "category": "Poradniki mobilne i iOS",
+      "tags": [
+        "HEIC do PDF",
+        "Zdjęcia iPhone",
+        "HEIF",
+        "Wysyłka na portale"
+      ],
+      "seoTitle": "HEIC do PDF: Konwertuj zdjęcia iPhone za darmo",
+      "seoDescription": "Przekonwertuj zdjęcia Apple HEIC i HEIF z iPhone'a lub iPada prywatnie w przeglądarce do uniwersalnych plików PDF A4 lub Letter bez wysyłania.",
+      "keywords": [
+        "HEIC do PDF",
+        "konwersja HEIC do PDF za darmo",
+        "zdjęcie iPhone PDF Windows",
+        "konwerter HEIF do PDF"
+      ],
+      "featuredImageAlt": "Konwersja zdjęć HEIC i HEIF z iPhone'a bezpośrednio na strony PDF w przeglądarce",
+      "visualGuideAlt": "Instrukcja HEIC do PDF rozwiązująca odrzucanie zdjęć z iPhone'a w Windows i formularzach",
+      "visualGuideCaption": "WebAssembly dekoduje pliki .heic i .heif lokalnie w przeglądarce bez wysyłania prywatnej galerii.",
+      "excerpt": "Windows albo formularz odrzuca Twoje zdjęcia .heic z iPhone'a? Przekonwertuj je w pamięci przeglądarki do czystego PDF A4 lub Letter.",
+      "readTime": "4 min",
+      "intro": [
+        "Od systemu iOS 11 telefony iPhone i iPad domyślnie zapisują zdjęcia jako .heic lub .heif. Oszczędza to miejsce w pamięci, ale na komputerach z Windows oraz w formularzach wizowych i uczelnianych pliki bywają odrzucane, gdy wymagany jest tylko PDF lub JPG.",
+        "Zmiana nazwy rozszerzenia na .jpg nie zadziała z powodu innego kodeka. PDF-Converter7 dekoduje HEIC przez WebAssembly lokalnie i tworzy czysty plik PDF bez znaku wodnego."
+      ],
+      "sections": [
+        {
+          "heading": "Czym jest HEIC i dlaczego portale go odrzucają",
+          "paragraphs": [
+            "Format HEIC wykorzystuje kompresję HEVC (H.265) i zachowuje więcej detali przy około połowie wagi klasycznego pliku JPEG.",
+            "Jednak starsze formularze internetowe i systemy Windows często nie mają tego kodeka i zgłaszają błąd formatu. Zapis jako PDF zgodny z ISO 32000 zapewnia pełną uniwersalność."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Dwa zdjęcia na jednej stronie i limity KB",
+              "paragraphs": [
+                "Aby umieścić przód i tył dokumentu na jednym arkuszu, otwórz Image to PDF w układzie 2-Up Pionowo. Jeśli plik jest za duży, dopasuj go przez Compress PDF z limitem rozmiaru."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: zdjęcia HEIC z iPhone'a do PDF",
+          "paragraphs": [
+            "Działa w Safari na iPhone, Chrome, Edge i na Macu bez dodatkowych aplikacji:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz HEIC to PDF (lub Image to PDF, gdy łączysz także zrzuty ekranu PNG).",
+            "Krok 2: Upuść jedno lub więcej zdjęć .heic albo .heif i ustaw kolejność strzałkami W górę / W dół.",
+            "Krok 3: Wybierz format A4, US Letter lub Dopasuj oraz małe albo średnie marginesy.",
+            "Krok 4: Uruchom lokalną konwersję w pamięci przeglądarki bez kolejek serwerowych.",
+            "Krok 5: Pobierz PDF i w razie potrzeby obróć boczne zdjęcia narzędziem Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokalna prywatność i wskazówka dla aparatu iPhone",
+          "paragraphs": [
+            "Galeria zdjęć często zawiera paszporty, rachunki medyczne i rodzinne dokumenty. Ponieważ WebAssembly oraz pdf-lib działają w karcie przeglądarki, żaden obraz nie trafia na serwer.",
+            "Jeśli często wysyłasz zdjęcia bezpośrednio do starych portali, w Ustawieniach > Aparat > Formaty możesz wybrać Najbardziej zgodny (JPEG), choć tryb Wysoka wydajność i konwersja na żądanie lepiej oszczędzają pamięć."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy mogę połączyć wiele zdjęć HEIC w jeden plik PDF?",
+          "answer": "Tak, wrzuć wszystkie pliki .heic lub .heif, ułóż kolejność i wygeneruj jeden wielostronicowy PDF."
+        },
+        {
+          "question": "Czy to działa w Windows 10 i Windows 11?",
+          "answer": "Tak, przeglądarka dekoduje HEIC nawet wtedy, gdy aplikacja Zdjęcia Windows wymaga kodeka HEVC."
+        },
+        {
+          "question": "Jak zmniejszyć duży PDF ze zdjęć HEIC?",
+          "answer": "Otwórz Compress PDF i wybierz docelowy rozmiar pliku: 200 KB, 500 KB lub 2 MB."
+        }
+      ],
+      "conclusion": [
+        "Konwersja HEIC do PDF eliminuje problemy na Windows i w portalach przy zachowaniu pełnej prywatności. Uruchom HEIC to PDF w PDF-Converter7 za darmo."
+      ]
+    },
+    "id": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "id",
+      "slug": "ubah-heic-ke-pdf-foto-iphone-windows-portal",
+      "title": "HEIC ke PDF: Ubah Foto iPhone agar Diterima Windows dan Portal",
+      "shortTitle": "Panduan HEIC ke PDF",
+      "category": "Panduan Seluler & iOS",
+      "tags": [
+        "HEIC ke PDF",
+        "Foto iPhone",
+        "HEIF",
+        "Unggah Portal"
+      ],
+      "seoTitle": "HEIC ke PDF: Konversi Foto iPhone Gratis Lokal",
+      "seoDescription": "Ubah foto Apple HEIC dan HEIF dari iPhone atau iPad menjadi PDF A4 atau Letter universal secara pribadi langsung di browser tanpa unggahan ke server.",
+      "keywords": [
+        "HEIC ke PDF",
+        "konversi HEIC ke PDF gratis",
+        "foto iPhone ke PDF Windows",
+        "HEIF ke PDF"
+      ],
+      "featuredImageAlt": "Konversi langsung gambar HEIC dan HEIF iPhone menjadi halaman PDF di browser",
+      "visualGuideAlt": "Panduan HEIC ke PDF untuk mengatasi penolakan foto iPhone di Windows dan formulir web",
+      "visualGuideCaption": "WebAssembly mendekode file .heic dan .heif langsung di browser tanpa mengunggah galeri pribadi Anda.",
+      "excerpt": "Foto .heic dari iPhone ditolak Windows atau situs pendaftaran? Ubah ke PDF A4 atau Letter secara bersih langsung di memori browser.",
+      "readTime": "4 mnt",
+      "intro": [
+        "Sejak iOS 11, iPhone dan iPad menyimpan foto dalam format .heic atau .heif secara bawaan. Format ini hemat ruang, tetapi sering ditolak oleh komputer Windows, portal visa, dan formulir kampus yang hanya menerima PDF atau JPG.",
+        "Mengganti nama ekstensi menjadi .jpg tidak berhasil karena codec di dalamnya berbeda. PDF-Converter7 mendekode HEIC lewat WebAssembly di browser untuk menghasilkan PDF bersih tanpa watermark."
+      ],
+      "sections": [
+        {
+          "heading": "Apa Itu HEIC dan Mengapa Portal Menolaknya",
+          "paragraphs": [
+            "HEIC memakai kompresi HEVC (H.265) sehingga mampu menyimpan detail tajam dengan ukuran sekitar setengah dari JPEG biasa.",
+            "Namun banyak formulir web lama dan PC Windows tidak memiliki codec tersebut sehingga memunculkan pesan galat; mengonversinya menjadi PDF ISO 32000 memastikan file terbaca di mana saja."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Dua Foto per Halaman dan Batas Ukuran KB",
+              "paragraphs": [
+                "Untuk menata foto depan dan belakang KTP di satu halaman, pakai Image to PDF mode 2-Up Vertikal; jika ukuran file terlalu besar, kecilkan di Compress PDF dengan target ukuran."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Ubah Foto HEIC iPhone ke PDF",
+          "paragraphs": [
+            "Berjalan mulus di Safari iPhone, Chrome, Edge, dan Mac tanpa aplikasi tambahan:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka HEIC to PDF di PDF-Converter7 (atau Image to PDF bila mencampur tangkapan layar PNG).",
+            "Langkah 2: Seret beberapa foto .heic atau .heif lalu atur urutannya dengan tombol Atas dan Bawah.",
+            "Langkah 3: Pilih A4, US Letter, atau Sesuaikan beserta margin kecil atau sedang.",
+            "Langkah 4: Mulai konversi lokal di memori browser tanpa antrean server.",
+            "Langkah 5: Unduh PDF Anda dan perbaiki orientasi EXIF miring memakai Rotate PDF bila perlu."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Lokal dan Tips Pengaturan Kamera iPhone",
+          "paragraphs": [
+            "Galeri ponsel sering memuat paspor, kwitansi medis, dan foto keluarga. Karena WebAssembly dan pdf-lib bekerja sepenuhnya di tab Anda, tak satu pun foto keluar dari perangkat.",
+            "Bila Anda sering mengunggah ke portal lama, opsi Paling Kompatibel (JPEG) tersedia di Pengaturan > Kamera > Format, namun tetap memakai Efisiensi Tinggi dan mengonversi saat perlu jauh lebih hemat ruang."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bisakah saya menggabung banyak foto HEIC ke satu PDF?",
+          "answer": "Ya, unggah semua foto .heic atau .heif, atur urutan dengan panah, lalu ekspor satu PDF banyak halaman."
+        },
+        {
+          "question": "Apakah berfungsi di Windows 10 dan Windows 11?",
+          "answer": "Ya, browser langsung mendekode HEIC meski aplikasi Foto Windows meminta ekstensi HEVC."
+        },
+        {
+          "question": "Bagaimana cara mengecilkan PDF foto HEIC untuk email?",
+          "answer": "Buka Compress PDF lalu pilih preset ukuran target seperti 200 KB, 500 KB, atau 2 MB."
+        }
+      ],
+      "conclusion": [
+        "Mengubah HEIC ke PDF menghilangkan kendala kompatibilitas di Windows dan portal secara aman dan pribadi. Buka HEIC to PDF di PDF-Converter7 gratis sekarang."
+      ]
+    },
+    "th": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "th",
+      "slug": "plaeng-heic-pen-pdf-rup-iphone-windows",
+      "title": "HEIC เป็น PDF: แปลงรูป iPhone ใช้กับ Windows และเว็บยื่นเอกสาร",
+      "shortTitle": "คู่มือ HEIC เป็น PDF",
+      "category": "คู่มือมือถือและ iOS",
+      "tags": [
+        "HEIC เป็น PDF",
+        "รูป iPhone",
+        "HEIF",
+        "อัปโหลดเอกสาร"
+      ],
+      "seoTitle": "HEIC เป็น PDF: แปลงรูป iPhone ฟรีในเบราว์เซอร์",
+      "seoDescription": "แปลงภาพถ่าย Apple HEIC และ HEIF จาก iPhone หรือ iPad เป็นไฟล์ PDF ขนาด A4 หรือ Letter ได้ในเบราว์เซอร์โดยไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "keywords": [
+        "HEIC เป็น PDF",
+        "แปลง HEIC เป็น PDF ฟรี",
+        "รูป iPhone เป็น PDF",
+        "HEIF เป็น PDF"
+      ],
+      "featuredImageAlt": "การแปลงรูปภาพ HEIC และ HEIF จาก iPhone เป็นหน้า PDF ในเบราว์เซอร์",
+      "visualGuideAlt": "คู่มือ HEIC เป็น PDF แก้ปัญหารูป iPhone ใช้ไม่ได้บน Windows และแบบฟอร์ม",
+      "visualGuideCaption": "WebAssembly ถอดรหัสไฟล์ .heic และ .heif ในเครื่องโดยไม่อัปโหลดรูปส่วนตัว",
+      "excerpt": "รูป .heic จาก iPhone ถูกปฏิเสธบน Windows หรือเว็บสมัครงานใช่ไหม? แปลงเป็น PDF ขนาด A4 หรือ Letter ในเครื่องได้ทันที",
+      "readTime": "4 นาที",
+      "intro": [
+        "ตั้งแต่ iOS 11 iPhone และ iPad บันทึกภาพเป็น .heic หรือ .heif เป็นค่าเริ่มต้น แม้ประหยัดพื้นที่แต่มักถูกปฏิเสธบน Windows และเว็บยื่นวีซ่าที่รับเฉพาะ PDF หรือ JPG",
+        "การเปลี่ยนนามสกุลเป็น .jpg ใช้งานไม่ได้เพราะตัวเข้ารหัสต่างกัน PDF-Converter7 ใช้ WebAssembly ถอดรหัสในเบราว์เซอร์ได้สะอาดไร้ลายน้ำ"
+      ],
+      "sections": [
+        {
+          "heading": "HEIC คืออะไรและเหตุใดเว็บไซต์จึงไม่รับ",
+          "paragraphs": [
+            "HEIC ใช้การบีบอัด HEVC (H.265) ให้ความคมชัดสูงในขนาดเพียงครึ่งหนึ่งของ JPEG",
+            "แต่ระบบเก่าและ Windows บางเครื่องไม่มีตัวถอดรหัส จึงควรแปลงเป็น PDF มาตรฐาน ISO 32000 เพื่อเปิดได้ทุกที่"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "วาง 2 รูปต่อหน้าและคุมขนาด KB",
+              "paragraphs": [
+                "รวมหน้าหลังบัตรประชาชนในหน้าเดียวด้วย Image to PDF โหมด 2-Up และลดขนาดไฟล์ใหญ่ด้วย Compress PDF"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนแปลงรูป HEIC จาก iPhone เป็น PDF",
+          "paragraphs": [
+            "ใช้ได้ทั้ง Safari บน iPhone, Chrome, Edge และ Mac ไม่ต้องลงแอปเพิ่ม:"
+          ],
+          "bullets": [
+            "ขั้นที่ 1: เปิด HEIC to PDF (หรือ Image to PDF หากผสมภาพ PNG)",
+            "ขั้นที่ 2: วางรูป .heic หรือ .heif แล้วจัดลำดับด้วยปุ่มขึ้นลง",
+            "ขั้นที่ 3: เลือกขนาด A4, US Letter หรือพอดีภาพ พร้อมระยะขอบ",
+            "ขั้นที่ 4: แปลงในหน่วยความจำเครื่องโดยไม่ต้องรอคิวเซิร์ฟเวอร์",
+            "ขั้นที่ 5: ดาวน์โหลดและหมุนภาพเอียงจาก EXIF ด้วย Rotate PDF"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ความเป็นส่วนตัวและเคล็ดลับกล้อง iPhone",
+          "paragraphs": [
+            "รูปถ่ายส่วนตัวเช่นพาสปอร์ตและใบเสร็จจะไม่ออกจากอุปกรณ์ เพราะ WebAssembly และ pdf-lib ทำงานภายในแท็บทั้งหมด",
+            "หากต้องส่งไฟล์ให้เว็บเก่าบ่อยสามารถเปลี่ยนเป็น JPEG ได้ที่ การตั้งค่า > กล้อง > รูปแบบ แต่คงแบบประสิทธิภาพสูงไว้จะประหยัดพื้นที่กว่า"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "รวมรูป HEIC หลายใบเป็น PDF เดียวได้ไหม?",
+          "answer": "ได้ ใส่ไฟล์ทั้งหมดแล้วเรียงลำดับก่อนดาวน์โหลดเป็น PDF หลายหน้า"
+        },
+        {
+          "question": "ใช้บน Windows 10 และ 11 ได้หรือไม่?",
+          "answer": "ได้ เบราว์เซอร์ถอดรหัส HEIC ได้แม้โปรแกรม Photos ไม่มีส่วนเสริม HEVC"
+        },
+        {
+          "question": "ลดขนาด PDF จากรูป HEIC ได้อย่างไร?",
+          "answer": "ใช้ Compress PDF เลือกเป้าหมาย 200 KB, 500 KB หรือ 2 MB"
+        }
+      ],
+      "conclusion": [
+        "การแปลง HEIC เป็น PDF แก้ปัญหาความเข้ากันได้บน Windows และเว็บยื่นเอกสารได้อย่างปลอดภัย ลองใช้ฟรีบน PDF-Converter7"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "vi",
+      "slug": "chuyen-heic-sang-pdf-anh-iphone-windows",
+      "title": "HEIC sang PDF: đổi ảnh iPhone để dùng trên Windows và cổng nộp",
+      "shortTitle": "Hướng dẫn HEIC sang PDF",
+      "category": "Hướng dẫn di động & iOS",
+      "tags": [
+        "HEIC sang PDF",
+        "Ảnh iPhone",
+        "HEIF",
+        "Nộp hồ sơ"
+      ],
+      "seoTitle": "HEIC sang PDF: Chuyển ảnh iPhone miễn phí cục bộ",
+      "seoDescription": "Chuyển đổi ảnh Apple HEIC và HEIF từ iPhone hoặc iPad sang PDF A4 hoặc Letter chuẩn quốc tế riêng tư ngay trong trình duyệt không tải lên máy chủ.",
+      "keywords": [
+        "HEIC sang PDF",
+        "chuyển HEIC sang PDF miễn phí",
+        "ảnh iPhone PDF Windows",
+        "HEIF sang PDF"
+      ],
+      "featuredImageAlt": "Chuyển đổi trực tiếp ảnh HEIC và HEIF iPhone thành trang PDF trong trình duyệt",
+      "visualGuideAlt": "Hướng dẫn HEIC sang PDF giải quyết lỗi từ chối ảnh iPhone trên Windows và biểu mẫu",
+      "visualGuideCaption": "WebAssembly giải mã tệp .heic và .heif cục bộ trong trình duyệt mà không tải ảnh riêng tư lên mạng.",
+      "excerpt": "Windows hoặc cổng hồ sơ từ chối ảnh .heic từ iPhone? Chuyển sạch sang PDF A4 hoặc Letter ngay trong bộ nhớ trình duyệt.",
+      "readTime": "4 phút",
+      "intro": [
+        "Từ iOS 11, iPhone và iPad mặc định lưu ảnh .heic/.heif. Định dạng này tiết kiệm dung lượng nhưng hay bị Windows và cổng visa, đại học từ chối vì chỉ nhận PDF hoặc JPG.",
+        "Đổi đuôi sang .jpg không hoạt động do khác codec. PDF-Converter7 giải mã HEIC bằng WebAssembly cục bộ để tạo PDF sạch không đóng dấu."
+      ],
+      "sections": [
+        {
+          "heading": "HEIC là gì và vì sao cổng nộp từ chối",
+          "paragraphs": [
+            "HEIC dùng nén HEVC (H.265) nên giữ chi tiết cao với dung lượng chỉ khoảng nửa JPEG.",
+            "Tuy nhiên nhiều biểu mẫu cũ và PC Windows thiếu codec này nên báo lỗi; xuất ra PDF ISO 32000 bảo đảm mở được mọi nơi."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Ghép hai ảnh một trang và giảm dung lượng KB",
+              "paragraphs": [
+                "Muốn đặt hai mặt giấy tờ trên cùng một tờ hãy chọn Image to PDF chế độ 2-Up dọc, còn file nặng thì nén bằng Compress PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Từng bước: chuyển ảnh HEIC iPhone sang PDF",
+          "paragraphs": [
+            "Hoạt động trên Safari iPhone, Chrome, Edge và Mac không cần cài app:"
+          ],
+          "bullets": [
+            "Bước 1: Mở HEIC to PDF (hoặc Image to PDF nếu trộn ảnh chụp PNG).",
+            "Bước 2: Thả nhiều ảnh .heic/.heif và xếp thứ tự bằng nút Lên/Xuống.",
+            "Bước 3: Chọn khổ A4, US Letter hoặc Vừa khít ảnh cùng lề giấy.",
+            "Bước 4: Chuyển đổi cục bộ trong RAM trình duyệt không chờ máy chủ.",
+            "Bước 5: Tải PDF về và xoay ảnh ngang do EXIF bằng Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Bảo mật cục bộ và mẹo cài đặt camera iPhone",
+          "paragraphs": [
+            "Thư viện ảnh thường chứa hộ chiếu, hóa đơn y tế và giấy tờ riêng tư. Nhờ WebAssembly và pdf-lib chạy ngay trên tab, không có ảnh nào rời thiết bị.",
+            "Nếu thường gửi cho cổng cũ bạn có thể chọn Tương thích nhất (JPEG) trong Cài đặt > Camera > Định dạng, nhưng giữ Hiệu suất cao và đổi khi cần sẽ tiết kiệm bộ nhớ."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có thể ghép nhiều ảnh HEIC vào một file PDF không?",
+          "answer": "Có, tải toàn bộ file .heic/.heif rồi sắp xếp để xuất một PDF nhiều trang."
+        },
+        {
+          "question": "Có dùng được trên Windows 10 và 11 không?",
+          "answer": "Có, trình duyệt tự giải mã HEIC dù ứng dụng Ảnh của Windows thiếu gói HEVC."
+        },
+        {
+          "question": "Làm sao thu nhỏ PDF ảnh HEIC để gửi email?",
+          "answer": "Dùng Compress PDF với mức mục tiêu 200 KB, 500 KB hoặc 2 MB."
+        }
+      ],
+      "conclusion": [
+        "Đổi HEIC sang PDF giải quyết nhanh lỗi tương thích trên Windows và cổng nộp một cách riêng tư. Mở HEIC to PDF trên PDF-Converter7 miễn phí ngay."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "sv",
+      "slug": "konvertera-heic-till-pdf-iphone-foton-windows",
+      "title": "HEIC till PDF: konvertera iPhone-foton för Windows och portaler",
+      "shortTitle": "Guide HEIC till PDF",
+      "category": "Mobil- & iOS-guider",
+      "tags": [
+        "HEIC till PDF",
+        "iPhone-foton",
+        "HEIF",
+        "Portaluppladdning"
+      ],
+      "seoTitle": "HEIC till PDF: Konvertera iPhone-foton gratis",
+      "seoDescription": "Konvertera Apple HEIC- och HEIF-foton från iPhone eller iPad privat direkt i webbläsaren till universella A4- eller Letter-PDF-filer utan uppladdning.",
+      "keywords": [
+        "HEIC till PDF",
+        "konvertera HEIC till PDF gratis",
+        "iPhone foto PDF Windows",
+        "HEIF till PDF"
+      ],
+      "featuredImageAlt": "Konvertera HEIC- och HEIF-bilder från iPhone direkt till PDF-sidor i webbläsaren",
+      "visualGuideAlt": "Steg-för-steg-guide HEIC till PDF mot nekade iPhone-foton på Windows och formulär",
+      "visualGuideCaption": "WebAssembly avkodar .heic- och .heif-filer lokalt i webbläsaren utan att ladda upp dina privata bilder.",
+      "excerpt": "Nekar Windows eller webbportaler dina .heic-foton från iPhone? Omvandla dem privat i webbläsarens minne till A4- eller Letter-PDF.",
+      "readTime": "4 min",
+      "intro": [
+        "Sedan iOS 11 sparar iPhone och iPad bilder i .heic eller .heif som standard. Det sparar lagring men leder ofta till avvisning på Windows-datorer, visumportaler och universitetsformulär som kräver PDF eller JPG.",
+        "Att bara döpa om filen till .jpg fungerar inte eftersom kodeken skiljer sig åt. PDF-Converter7 avkodar HEIC med WebAssembly lokalt och bygger en ren PDF utan vattenstämpel."
+      ],
+      "sections": [
+        {
+          "heading": "Vad är HEIC och varför nekar uppladdningsportaler formatet?",
+          "paragraphs": [
+            "HEIC bygger på HEVC-komprimering (H.265) och bevarar hög detaljrikedom till ungefär halva storleken jämfört med JPEG.",
+            "Äldre webbformulär och Windows-datorer saknar dock kodeken och visar felmeddelande; att konvertera till ISO 32000 PDF ger universell läsbarhet överallt."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Två foton på en sida och KB-gränser",
+              "paragraphs": [
+                "För fram- och baksida av ett ID-kort på samma blad väljer du 2-Up Vertikalt i Image to PDF. Blir filen för stor anpassar du den med målstorlek i Compress PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: konvertera HEIC-foton från iPhone till PDF",
+          "paragraphs": [
+            "Fungerar i iPhone Safari, Chrome, Edge och Mac utan appar:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna HEIC to PDF på PDF-Converter7 (eller Image to PDF när du blandar med PNG).",
+            "Steg 2: Dra in en eller flera .heic- eller .heif-bilder och ordna med knapparna Upp och Ner.",
+            "Steg 3: Välj A4, US Letter eller Anpassa samt små eller mellanstora marginaler.",
+            "Steg 4: Kör lokal konvertering i webbläsarens minne utan serverkö.",
+            "Steg 5: Ladda ner PDF-filen och vänd sidställda EXIF-bilder rätt med Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokal integritet och kameratips för iPhone",
+          "paragraphs": [
+            "Kamerarullen rymmer ofta pass, kvitton och medicinska handlingar. Eftersom WebAssembly och pdf-lib körs inne i fliken lämnar inga foton din enhet.",
+            "Om du ofta laddar upp direkt till äldre portaler kan du välja Mest kompatibel (JPEG) under Inställningar > Kamera > Format, men Högeffektivt läge med konvertering vid behov sparar mest lagring.",
+            "Öppna alltid den nedladdade PDF-filen snabbt före uppladdning för att bekräfta att alla bilder ligger rättvända, skarpa och i önskad ordning."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan jag kombinera flera HEIC-foton till en enda PDF?",
+          "answer": "Ja, släpp in alla .heic- eller .heif-foton, ordna med pilarna och exportera en flersidig PDF."
+        },
+        {
+          "question": "Fungerar det på Windows 10 och Windows 11?",
+          "answer": "Ja, webbläsaren avkodar HEIC även om Windows Foton saknar HEVC-tillägget."
+        },
+        {
+          "question": "Hur krymper jag en stor HEIC-PDF för mejl?",
+          "answer": "Öppna Compress PDF och välj målstorlek som 200 KB, 500 KB eller 2 MB."
+        }
+      ],
+      "conclusion": [
+        "HEIC till PDF tar bort kompatibilitetsproblem på Windows och i portaler helt privat. Öppna HEIC to PDF på PDF-Converter7 gratis nu."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "ca",
+      "slug": "convertir-heic-a-pdf-fotos-iphone-windows",
+      "title": "HEIC a PDF: converteix fotos d'iPhone per a Windows i portals",
+      "shortTitle": "Guia HEIC a PDF",
+      "category": "Guies mòbils i iOS",
+      "tags": [
+        "HEIC a PDF",
+        "Fotos iPhone",
+        "HEIF",
+        "Portals web"
+      ],
+      "seoTitle": "HEIC a PDF: Converteix fotos d'iPhone gratis",
+      "seoDescription": "Converteix fotos Apple HEIC i HEIF d'iPhone o iPad en PDF A4 o Carta universals directament al navegador amb privadesa i sense pujar fitxers.",
+      "keywords": [
+        "HEIC a PDF",
+        "convertir HEIC a PDF gratis",
+        "foto iPhone PDF Windows",
+        "convertidor HEIF a PDF"
+      ],
+      "featuredImageAlt": "Conversió directa de fotos HEIC i HEIF d'iPhone en pàgines PDF dins el navegador",
+      "visualGuideAlt": "Guia HEIC a PDF per resoldre el rebuig de fotos d'iPhone a Windows i formularis web",
+      "visualGuideCaption": "WebAssembly descodifica fitxers .heic i .heif localment sense pujar la galeria privada.",
+      "excerpt": "Windows o un portal web rebutgen les fotos .heic d'iPhone? Converteix-les en PDF A4 o Carta directament a la memòria del navegador.",
+      "readTime": "4 min",
+      "intro": [
+        "Des d'iOS 11, l'iPhone i l'iPad desen les fotos en format .heic o .heif per defecte. Estalvia espai, però sovint xoca amb PC Windows, visats i formularis universitaris que només admeten PDF o JPG.",
+        "Canviar l'extensió a .jpg no funciona perquè el còdec és diferent. PDF-Converter7 descodifica HEIC amb WebAssembly dins el navegador i genera un PDF net sense marques d'aigua."
+      ],
+      "sections": [
+        {
+          "heading": "Què és HEIC i per què els portals el rebutgen",
+          "paragraphs": [
+            "HEIC es basa en compressió HEVC (H.265) i conserva molt detall en aproximadament la meitat de pes que un JPEG.",
+            "Tot i això, molts formularis web i equips Windows antics no tenen aquest còdec i mostren un error; passar-ho a PDF ISO 32000 garanteix lectura universal."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Dues fotos en una pàgina i límits en KB",
+              "paragraphs": [
+                "Per posar anvers i revers d'un carnet en un sol full, usa Image to PDF amb 2-Up Vertical; si el PDF pesa massa, redueix-lo amb Compress PDF i mida objectiu."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: convertir fotos HEIC d'iPhone a PDF",
+          "paragraphs": [
+            "Funciona a Safari iOS, Chrome, Edge i Mac sense instal·lar aplicacions:"
+          ],
+          "bullets": [
+            "Pas 1: Obre HEIC to PDF a PDF-Converter7 (o Image to PDF per barrejar captures PNG).",
+            "Pas 2: Arrossega diverses fotos .heic o .heif i ordena-les amb Amunt i Avall.",
+            "Pas 3: Tria A4, US Letter o Ajustar amb marges petits o mitjans.",
+            "Pas 4: Executa la descodificació local en memòria sense cues de servidor.",
+            "Pas 5: Descarrega el PDF i gira fotos lateralitzades per EXIF amb Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privadesa local i consell per a la càmera d'iPhone",
+          "paragraphs": [
+            "El carret fotogràfic sol incloure passaports, factures mèdiques i documents familiars. Com que WebAssembly i pdf-lib corren a la pestanya, cap imatge surt del dispositiu.",
+            "Si puges fotos sovint a portals antics, pots triar Més compatible (JPEG) a Configuració > Càmera > Formats, però mantenir Alta eficiència i convertir sota demanda estalvia espai."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puc agrupar diverses fotos HEIC en un sol PDF?",
+          "answer": "Sí, puja totes les imatges .heic o .heif, ordena-les i exporta un PDF multipàgina."
+        },
+        {
+          "question": "Funciona a Windows 10 i Windows 11?",
+          "answer": "Sí, el navegador descodifica HEIC encara que Fotos de Windows demani el còdec HEVC."
+        },
+        {
+          "question": "Com reduir el pes d'un PDF de fotos HEIC?",
+          "answer": "Obre Compress PDF i selecciona la mida objectiu com 200 KB, 500 KB o 2 MB."
+        }
+      ],
+      "conclusion": [
+        "Convertir HEIC a PDF elimina problemes a Windows i portals mantenint total privadesa. Obre HEIC to PDF a PDF-Converter7 gratis ara."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "bg",
+      "slug": "konvertirane-heic-v-pdf-snimki-iphone-windows",
+      "title": "HEIC в PDF: преобразуване на снимки от iPhone за Windows",
+      "shortTitle": "Ръководство HEIC в PDF",
+      "category": "Мобилни и iOS ръководства",
+      "tags": [
+        "HEIC в PDF",
+        "Снимки iPhone",
+        "HEIF",
+        "Качване в портали"
+      ],
+      "seoTitle": "HEIC в PDF: Преобразувайте снимки от iPhone безплатно",
+      "seoDescription": "Превръщайте снимки Apple HEIC и HEIF от iPhone или iPad в универсални A4 или Letter PDF файлове поверително в браузъра без качване на сървър.",
+      "keywords": [
+        "HEIC в PDF",
+        "безплатно HEIC в PDF",
+        "снимки iPhone PDF Windows",
+        "конвертор HEIF в PDF"
+      ],
+      "featuredImageAlt": "Преобразуване на iPhone HEIC и HEIF изображения директно в PDF страници в браузъра",
+      "visualGuideAlt": "Ръководство HEIC в PDF за отхвърлени снимки от iPhone под Windows и формуляри",
+      "visualGuideCaption": "WebAssembly декодира .heic и .heif локално в браузъра без изпращане на личната галерия.",
+      "excerpt": "Windows или онлайн портал отхвърлят снимките .heic от вашия iPhone? Преобразувайте ги чисто в PDF директно в паметта на браузъра.",
+      "readTime": "4 мин",
+      "intro": [
+        "От iOS 11 насам iPhone и iPad запазват снимки във формат .heic или .heif по подразбиране. Това пести място, но често води до грешки под Windows и в сайтове за визи и университети, които изискват само PDF или JPG.",
+        "Преименуването на разширението в .jpg не работи, тъй като кодекът е различен. PDF-Converter7 декодира HEIC чрез WebAssembly в браузъра и създава чист PDF без водни знаци."
+      ],
+      "sections": [
+        {
+          "heading": "Какво е HEIC и защо порталите го отхвърлят",
+          "paragraphs": [
+            "HEIC използва компресия HEVC (H.265) и пази високи детайли при около половината размер на стандартен JPEG.",
+            "Старите уеб формуляри и компютрите с Windows обаче често нямат кодека и показват грешка; превръщането в ISO 32000 PDF гарантира универсално отваряне навсякъде."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Две снимки на страница и лимит в KB",
+              "paragraphs": [
+                "За лице и гръб на документ върху един лист изберете 2-Up Vertical в Image to PDF. Ако файлът е твърде голям, намалете го с целеви размер в Compress PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: снимки HEIC от iPhone в PDF",
+          "paragraphs": [
+            "Работи в iPhone Safari, Chrome, Edge и Mac без допълнителни приложения:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете HEIC to PDF (или Image to PDF, ако смесвате PNG снимки).",
+            "Стъпка 2: Пуснете една или повече .heic / .heif снимки и подредете със стрелките Нагоре и Надолу.",
+            "Стъпка 3: Изберете A4, US Letter или По изображението и малки или средни полета.",
+            "Стъпка 4: Стартирайте локалната конверсия в паметта без опашки на сървър.",
+            "Стъпка 5: Изтеглете PDF файла и завъртете странични EXIF снимки чрез Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локална поверителност и съвет за камерата на iPhone",
+          "paragraphs": [
+            "Галерията често пази паспорти, медицински документи и семейни бележки. Тъй като WebAssembly и pdf-lib работят в раздела, нито една снимка не напуска устройството.",
+            "Ако качвате често в стари портали, можете да изберете Най-съвместим (JPEG) в Настройки > Камера > Формати, но режимът Висока ефективност пести повече памет.",
+            "Преди качване в портал прегледайте готовия PDF за правилна ориентация и ред на снимките."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Мога ли да обединя няколко HEIC снимки в един PDF?",
+          "answer": "Да, добавете всички .heic или .heif файлове, подредете ги и експортирайте един многостраничен PDF."
+        },
+        {
+          "question": "Работи ли под Windows 10 и Windows 11?",
+          "answer": "Да, браузърът декодира HEIC дори когато Windows Photos иска HEVC разширение."
+        },
+        {
+          "question": "Как да намаля голям PDF от HEIC снимки?",
+          "answer": "Отворете Compress PDF и изберете целеви размер като 200 KB, 500 KB или 2 MB."
+        }
+      ],
+      "conclusion": [
+        "Конвертирането на HEIC в PDF решава проблемите под Windows и в порталите напълно поверително. Отворете HEIC to PDF в PDF-Converter7 безплатно."
+      ]
+    },
+    "el": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "el",
+      "slug": "metatropi-heic-se-pdf-fotografies-iphone-windows",
+      "title": "HEIC σε PDF: μετατρέψτε φωτογραφίες iPhone για Windows και πύλες",
+      "shortTitle": "Οδηγός HEIC σε PDF",
+      "category": "Οδηγοί κινητών και iOS",
+      "tags": [
+        "HEIC σε PDF",
+        "Φωτογραφίες iPhone",
+        "HEIF",
+        "Υποβολή σε πύλες"
+      ],
+      "seoTitle": "HEIC σε PDF: Μετατροπή φωτογραφιών iPhone δωρεάν",
+      "seoDescription": "Μετατρέψτε φωτογραφίες Apple HEIC και HEIF από iPhone ή iPad σε καθολικά PDF A4 ή Letter ιδιωτικά στον browser χωρίς αποστολή σε διακομιστές.",
+      "keywords": [
+        "HEIC σε PDF",
+        "μετατροπή HEIC σε PDF δωρεάν",
+        "φωτογραφία iPhone PDF Windows",
+        "HEIF σε PDF"
+      ],
+      "featuredImageAlt": "Άμεση μετατροπή φωτογραφιών HEIC και HEIF από iPhone σε σελίδες PDF στον περιηγητή",
+      "visualGuideAlt": "Οδηγός HEIC σε PDF που λύνει την απόρριψη φωτογραφιών iPhone σε Windows και φόρμες",
+      "visualGuideCaption": "Το WebAssembly αποκωδικοποιεί .heic και .heif τοπικά στον browser χωρίς ανέβασμα της γκαλερί σας.",
+      "excerpt": "Απορρίπτουν τα Windows ή οι πύλες υποβολής τις φωτογραφίες .heic του iPhone σας; Μετατρέψτε τις καθαρά σε PDF στη μνήμη του περιηγητή.",
+      "readTime": "4 λεπτά",
+      "intro": [
+        "Από το iOS 11, το iPhone και το iPad αποθηκεύουν τις φωτογραφίες ως .heic ή .heif από προεπιλογή. Αυτό εξοικονομεί χώρο αλλά προκαλεί συχνά σφάλματα σε Windows PC, πύλες βίζας και πανεπιστημιακές φόρμες που δέχονται μόνο PDF ή JPG.",
+        "Η απλή μετονομασία σε .jpg δεν λειτουργεί επειδή διαφέρει ο κωδικοποιητής. Το PDF-Converter7 αποκωδικοποιεί HEIC με WebAssembly τοπικά και παράγει καθαρό PDF χωρίς υδατογράφημα."
+      ],
+      "sections": [
+        {
+          "heading": "Τι είναι το HEIC και γιατί το απορρίπτουν οι πύλες",
+          "paragraphs": [
+            "Το HEIC βασίζεται στη συμπίεση HEVC (H.265) και κρατά μεγάλη λεπτομέρεια στο μισό περίπου μέγεθος από ένα JPEG.",
+            "Ωστόσο πολλές παλιές φόρμες και υπολογιστές Windows δεν διαθέτουν αυτόν τον κωδικοποιητή· η μετατροπή σε PDF ISO 32000 εξασφαλίζει καθολική ανάγνωση παντού."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Δύο φωτογραφίες σε μία σελίδα και όρια KB",
+              "paragraphs": [
+                "Για μπροστινή και πίσω όψη ταυτότητας στο ίδιο φύλλο επιλέξτε 2-Up Κατακόρυφα στο Image to PDF. Αν το αρχείο είναι μεγάλο, προσαρμόστε το με στόχο μεγέθους στο Compress PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: φωτογραφίες HEIC iPhone σε PDF",
+          "paragraphs": [
+            "Λειτουργεί σε iPhone Safari, Chrome, Edge και Mac χωρίς εφαρμογές:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το HEIC to PDF (ή το Image to PDF αν αναμειγνύετε PNG).",
+            "Βήμα 2: Σύρετε πολλές φωτογραφίες .heic ή .heif και ταξινομήστε με Πάνω και Κάτω.",
+            "Βήμα 3: Διαλέξτε A4, US Letter ή Προσαρμογή με μικρά ή μεσαία περιθώρια.",
+            "Βήμα 4: Εκτελέστε τοπική μετατροπή στη μνήμη χωρίς ουρές διακομιστή.",
+            "Βήμα 5: Κατεβάστε το PDF και ισιώστε πλαγιασμένες λήψεις EXIF με το Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Τοπικό απόρρητο και συμβουλή κάμερας iPhone",
+          "paragraphs": [
+            "Το άλμπουμ συχνά περιέχει διαβατήρια, ιατρικές αποδείξεις και οικογενειακά έγγραφα. Επειδή το WebAssembly και το pdf-lib τρέχουν στην καρτέλα σας, καμία εικόνα δεν φεύγει από τη συσκευή.",
+            "Αν ανεβάζετε συχνά σε παλιές πύλες, υπάρχει η επιλογή Πιο συμβατή (JPEG) στις Ρυθμίσεις > Κάμερα > Μορφές, αλλά η Υψηλή απόδοση με μετατροπή κατά περίπτωση εξοικονομεί χώρο.",
+            "Ελέγξτε το αρχείο πριν την υποβολή ώστε να είναι σωστά ευθυγραμμισμένες όλες οι φωτογραφίες."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Μπορώ να ενώσω πολλές φωτογραφίες HEIC σε ένα PDF;",
+          "answer": "Ναι, ρίξτε όλα τα .heic ή .heif αρχεία, ορίστε σειρά και εξαγάγετε ένα πολυσέλιδο PDF."
+        },
+        {
+          "question": "Λειτουργεί σε Windows 10 και Windows 11;",
+          "answer": "Ναι, ο περιηγητής αποκωδικοποιεί HEIC ακόμη κι αν οι Φωτογραφίες των Windows ζητούν επέκταση HEVC."
+        },
+        {
+          "question": "Πώς μικραίνω ένα μεγάλο PDF από φωτογραφίες HEIC;",
+          "answer": "Ανοίξτε το Compress PDF και διαλέξτε στόχο μεγέθους όπως 200 KB, 500 KB ή 2 MB."
+        }
+      ],
+      "conclusion": [
+        "Η μετατροπή HEIC σε PDF καταργεί προβλήματα συμβατότητας σε Windows και πύλες με πλήρες απόρρητο. Ανοίξτε το HEIC to PDF στο PDF-Converter7 δωρεάν."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "uk",
+      "slug": "konvertuvaty-heic-u-pdf-foto-iphone-windows",
+      "title": "HEIC у PDF: перетворення фото з iPhone для Windows і порталів",
+      "shortTitle": "Посібник HEIC у PDF",
+      "category": "Мобільні та iOS посібники",
+      "tags": [
+        "HEIC у PDF",
+        "Фото iPhone",
+        "HEIF",
+        "Подання на портали"
+      ],
+      "seoTitle": "HEIC у PDF: Конвертація фото iPhone безплатно",
+      "seoDescription": "Перетворюйте фотографії Apple HEIC і HEIF з iPhone чи iPad в універсальні PDF формату A4 або Letter приватно у браузері без завантаження на сервер.",
+      "keywords": [
+        "HEIC у PDF",
+        "конвертувати HEIC у PDF",
+        "фото iPhone PDF Windows",
+        "конвертер HEIF у PDF"
+      ],
+      "featuredImageAlt": "Конвертація зображень HEIC і HEIF з iPhone безпосередньо у сторінки PDF у браузері",
+      "visualGuideAlt": "Посібник HEIC у PDF для вирішення відхилення фото iPhone у Windows і формах",
+      "visualGuideCaption": "WebAssembly декодує файли .heic та .heif локально у браузері без надсилання приватної галереї.",
+      "excerpt": "Windows чи онлайн-портал відхиляє фото .heic з iPhone? Перетворіть їх на чистий PDF A4 або Letter просто в пам'яті браузера.",
+      "readTime": "4 хв",
+      "intro": [
+        "Починаючи з iOS 11, iPhone та iPad зберігають фото у форматі .heic або .heif за замовчуванням. Це добре економить пам'ять, але спричиняє збої на ПК із Windows, візових сайтах і в університетських формах, які приймають лише PDF чи JPG.",
+        "Просте перейменування у .jpg не допомагає через інший кодек. PDF-Converter7 декодує HEIC за допомогою WebAssembly у браузері й формує чистий PDF без водяних знаків."
+      ],
+      "sections": [
+        {
+          "heading": "Що таке HEIC і чому портали його відхиляють",
+          "paragraphs": [
+            "Формат HEIC спирається на стиснення HEVC (H.265) і зберігає більше деталей приблизно в половині ваги звичайного JPEG.",
+            "Проте старі вебформи й комп'ютери Windows часто не мають потрібного кодека та видають помилку; перетворення у стандартний ISO 32000 PDF гарантує читабельність усюди."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Два фото на одній сторінці та ліміти в КБ",
+              "paragraphs": [
+                "Для лицьової й зворотної сторін документа на одному аркуші виберіть 2-Up Vertical в Image to PDF. Завеликий файл зручно підігнати за розміром у Compress PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокова інструкція: фото HEIC з iPhone у PDF",
+          "paragraphs": [
+            "Працює в iPhone Safari, Chrome, Edge і на Mac без додаткових програм:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте HEIC to PDF (або Image to PDF, якщо поєднуєте PNG-скріншоти).",
+            "Крок 2: Додайте кілька фото .heic чи .heif і впорядкуйте кнопками Вгору та Вниз.",
+            "Крок 3: Оберіть A4, US Letter або За розміром та малі або середні поля.",
+            "Крок 4: Запустіть локальну конвертацію в оперативній пам'яті без черг на сервері.",
+            "Крок 5: Завантажте PDF і за потреби вирівняйте повернуті EXIF-знімки в Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локальна приватність і порада для камери iPhone",
+          "paragraphs": [
+            "У галереї часто зберігаються паспорти, медичні рахунки й сімейні документи. Оскільки WebAssembly і pdf-lib працюють у вкладці, жодне фото не виходить із пристрою.",
+            "Якщо часто завантажуєте прямо у старі портали, можна увімкнути Найсумісніший (JPEG) у Параметри > Камера > Формати, але Висока ефективність із конвертацією за потреби береже місце.",
+            "Перед поданням у портал швидко відкрийте створений PDF, щоб переконатися у правильному порядку, чіткості та вертикальній орієнтації кожної фотографії."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи можна об'єднати кілька HEIC-фото в один PDF?",
+          "answer": "Так, додайте всі файли .heic або .heif, задайте порядок стрілками й завантажте один багатосторінковий PDF."
+        },
+        {
+          "question": "Чи працює інструмент у Windows 10 і Windows 11?",
+          "answer": "Так, браузер декодує HEIC навіть тоді, коли Фотографії Windows вимагають розширення HEVC."
+        },
+        {
+          "question": "Як зменшити великий PDF зі знімків HEIC?",
+          "answer": "Відкрийте Compress PDF і виберіть цільовий розмір: 200 КБ, 500 КБ або 2 МБ."
+        }
+      ],
+      "conclusion": [
+        "Перетворення HEIC у PDF позбавляє проблем сумісності у Windows і порталах із повною приватністю. Відкрийте HEIC to PDF на PDF-Converter7 безплатно."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "ms",
+      "slug": "tukar-heic-ke-pdf-foto-iphone-windows-portal",
+      "title": "HEIC ke PDF: Tukar Foto iPhone Untuk Windows dan Portal",
+      "shortTitle": "Panduan HEIC ke PDF",
+      "category": "Panduan Mudah Alih & iOS",
+      "tags": [
+        "HEIC ke PDF",
+        "Foto iPhone",
+        "HEIF",
+        "Muat Naik Portal"
+      ],
+      "seoTitle": "HEIC ke PDF: Tukar Foto iPhone Percuma Setempat",
+      "seoDescription": "Tukar foto Apple HEIC dan HEIF daripada iPhone atau iPad menjadi PDF A4 atau Letter universal secara peribadi terus di pelayar tanpa muat naik pelayan.",
+      "keywords": [
+        "HEIC ke PDF",
+        "tukar HEIC ke PDF percuma",
+        "foto iPhone PDF Windows",
+        "HEIF ke PDF"
+      ],
+      "featuredImageAlt": "Penukaran terus imej HEIC dan HEIF iPhone menjadi halaman PDF di dalam pelayar",
+      "visualGuideAlt": "Panduan HEIC ke PDF menyelesaikan penolakan foto iPhone pada Windows dan borang web",
+      "visualGuideCaption": "WebAssembly menyahkod fail .heic dan .heif setempat tanpa memuat naik galeri peribadi anda.",
+      "excerpt": "Foto .heic dari iPhone ditolak oleh Windows atau portal rasmi? Tukar kepada PDF A4 atau Letter kemas terus di memori pelayar.",
+      "readTime": "4 min",
+      "intro": [
+        "Sejak iOS 11, iPhone dan iPad menyimpan foto dalam format .heic atau .heif secara lalai. Ia menjimatkan ruang storan, namun sering ditolak oleh PC Windows, laman visa dan borang universiti yang hanya menerima PDF atau JPG.",
+        "Menukar sambungan fail kepada .jpg tidak berkesan kerana kodek dalaman berbeza. PDF-Converter7 menyahkod HEIC melalui WebAssembly di pelayar untuk menghasilkan PDF bersih tanpa tera air."
+      ],
+      "sections": [
+        {
+          "heading": "Apakah HEIC dan Mengapa Portal Menolaknya",
+          "paragraphs": [
+            "HEIC menggunakan pemampatan HEVC (H.265) dan mengekalkan perincian tinggi pada kira-kira separuh saiz fail JPEG biasa.",
+            "Namun banyak borang web lama dan PC Windows tidak mempunyai kodek itu lalu memaparkan ralat; menukarnya kepada PDF ISO 32000 memastikan keserasian di semua peranti."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Dua Foto pada Satu Halaman & Had Saiz KB",
+              "paragraphs": [
+                "Untuk meletakkan bahagian depan dan belakang kad pengenalan pada satu helaian, pilih mod 2-Up Menegak dalam Image to PDF; kecilkan fail besar melalui Compress PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah: Tukar Foto HEIC iPhone ke PDF",
+          "paragraphs": [
+            "Berfungsi pada Safari iPhone, Chrome, Edge dan Mac tanpa memasang aplikasi:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka HEIC to PDF (atau Image to PDF jika bercampur tangkapan skrin PNG).",
+            "Langkah 2: Seret beberapa foto .heic atau .heif lalu susun menggunakan butang Atas dan Bawah.",
+            "Langkah 3: Pilih A4, US Letter atau Ikut Saiz beserta jidar kecil atau sederhana.",
+            "Langkah 4: Mulakan penukaran setempat dalam memori pelayar tanpa giliran pelayan.",
+            "Langkah 5: Muat turun PDF dan betulkan foto senget akibat EXIF menggunakan Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Setempat dan Tip Kamera iPhone",
+          "paragraphs": [
+            "Galeri telefon lazimnya menyimpan pasport, resit perubatan dan gambar keluarga. Oleh sebab WebAssembly dan pdf-lib beroperasi di dalam tab anda, tiada foto dihantar keluar.",
+            "Jika anda kerap memuat naik ke portal lama, tetapan Paling Serasi (JPEG) tersedia di Tetapan > Kamera > Format, namun kekal pada Kecekapan Tinggi dan tukar apabila perlu lebih menjimatkan storan.",
+            "Semak fail PDF selepas muat turun bagi memastikan susunan dan arah gambar tepat sebelum menghantarnya ke portal."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bolehkah saya menggabung beberapa foto HEIC ke satu PDF?",
+          "answer": "Ya, muat naik semua gambar .heic atau .heif, susun mengikut urutan dan jana satu PDF berbilang halaman."
+        },
+        {
+          "question": "Adakah ia berfungsi pada Windows 10 dan Windows 11?",
+          "answer": "Ya, pelayar menyahkod HEIC walaupun aplikasi Foto Windows meminta sambungan HEVC."
+        },
+        {
+          "question": "Bagaimanakah cara mengecilkan PDF foto HEIC untuk e-mel?",
+          "answer": "Buka Compress PDF dan pilih praset saiz sasaran seperti 200 KB, 500 KB atau 2 MB."
+        }
+      ],
+      "conclusion": [
+        "Penukaran HEIC ke PDF menamatkan masalah keserasian di Windows dan portal secara peribadi. Buka HEIC to PDF di PDF-Converter7 percuma sekarang."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "cs",
+      "slug": "prevest-heic-do-pdf-fotky-iphone-windows",
+      "title": "HEIC do PDF: převod fotek z iPhonu pro Windows a portály",
+      "shortTitle": "Průvodce HEIC do PDF",
+      "category": "Mobilní a iOS průvodce",
+      "tags": [
+        "HEIC do PDF",
+        "Fotky iPhone",
+        "HEIF",
+        "Nahrání na portály"
+      ],
+      "seoTitle": "HEIC do PDF: Převeďte fotky z iPhonu zdarma",
+      "seoDescription": "Převeďte fotky Apple HEIC a HEIF z iPhonu nebo iPadu soukromě přímo v prohlížeči do univerzálních PDF formátu A4 nebo Letter bez nahrávání na server.",
+      "keywords": [
+        "HEIC do PDF",
+        "převod HEIC do PDF zdarma",
+        "fotka iPhone PDF Windows",
+        "konvertor HEIF do PDF"
+      ],
+      "featuredImageAlt": "Převod fotek HEIC a HEIF z iPhonu přímo na stránky PDF v prohlížeči",
+      "visualGuideAlt": "Návod HEIC do PDF řešící odmítání fotek z iPhonu ve Windows a online formulářích",
+      "visualGuideCaption": "WebAssembly dekóduje soubory .heic a .heif lokálně v prohlížeči bez odesílání soukromé galerie.",
+      "excerpt": "Odmítají Windows nebo formuláře vaše fotky .heic z iPhonu? Převeďte je čistě do PDF A4 nebo Letter přímo v paměti prohlížeče.",
+      "readTime": "4 min",
+      "intro": [
+        "Od iOS 11 ukládají iPhone a iPad snímky ve formátu .heic nebo .heif. Šetří to úložiště, ale ve Windows, na vízových webech i univerzitních portálech bývají soubory odmítány, pokud formulář chce jen PDF či JPG.",
+        "Přejmenovat příponu na .jpg nefunguje, protože kodek uvnitř je jiný. PDF-Converter7 dekóduje HEIC přes WebAssembly lokálně a vytvoří čisté PDF bez vodoznaku."
+      ],
+      "sections": [
+        {
+          "heading": "Co je HEIC a proč jej portály odmítají",
+          "paragraphs": [
+            "HEIC stojí na kompresi HEVC (H.265) a uchová vysoké detaily zhruba v polovině velikosti běžného JPEG.",
+            "Starší webové formuláře i počítače Windows však kodek nemívají a hlásí chybu; převod do standardního PDF ISO 32000 zajistí bezproblémové zobrazení všude."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Dvě fotky na jednu stránku a limity KB",
+              "paragraphs": [
+                "Pro přední i zadní stranu průkazu na jednom listu vyberte 2-Up Svisle v Image to PDF. Příliš velký soubor zmenšíte na cílovou velikost v Compress PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: fotky HEIC z iPhonu do PDF",
+          "paragraphs": [
+            "Funguje v Safari na iPhonu, Chrome, Edge i na Macu bez aplikací:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete HEIC to PDF (nebo Image to PDF při kombinování PNG snímků).",
+            "Krok 2: Přetáhněte jednu či více fotek .heic nebo .heif a srovnejte je šipkami Nahoru a Dolů.",
+            "Krok 3: Zvolte A4, US Letter nebo Přizpůsobit a malé či střední okraje.",
+            "Krok 4: Spusťte lokální převod v paměti prohlížeče bez front na serveru.",
+            "Krok 5: Stáhněte PDF a případné bokem otočené EXIF snímky opravte v Rotate PDF."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokální soukromí a tip pro fotoaparát iPhonu",
+          "paragraphs": [
+            "Galerie často obsahuje pasy, lékařské účty a rodinné dokumenty. Jelikož WebAssembly a pdf-lib běží v záložce prohlížeče, žádná fotka neopouští vaše zařízení.",
+            "Pokud nahráváte často do starších portálů, v Nastavení > Fotoaparát > Formáty lze přepnout na Nejkompatibilnější (JPEG), ale Vysoká efektivita s převodem podle potřeby šetří místo.",
+            "Před nahráním do portálu vždy stažené PDF rychle zkontrolujte, aby měly všechny snímky správné pořadí, dobrou ostrost a rovnou orientaci.",
+            "Po převedení otevřete výsledné PDF na telefonu i počítači a zkontrolujte správné otočení fotografií, čitelnost drobných údajů na účtenkách a vyvážené okraje pro případný tisk."
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mohu spojit více HEIC fotek do jednoho PDF?",
+          "answer": "Ano, vložte všechny soubory .heic nebo .heif, seřaďte je a stáhněte jedno vícestránkové PDF."
+        },
+        {
+          "question": "Funguje to ve Windows 10 a Windows 11?",
+          "answer": "Ano, prohlížeč dekóduje HEIC i když Fotky Windows hlásí chybějící rozšíření HEVC."
+        },
+        {
+          "question": "Jak zmenšit velké PDF z HEIC fotografií?",
+          "answer": "Otevřete Compress PDF a vyberte cílovou velikost 200 KB, 500 KB nebo 2 MB."
+        }
+      ],
+      "conclusion": [
+        "Převod HEIC do PDF odstraní problémy ve Windows i na portálech zcela soukromě. Otevřete HEIC to PDF na PDF-Converter7 zdarma."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-21",
+      "sourceSlug": "heic-to-pdf-convert-iphone-photos-guide",
+      "locale": "ur",
+      "slug": "heic-se-pdf-iphone-tasaveer-windows-portals",
+      "title": "HEIC سے PDF: آئی فون کی تصاویر ونڈوز اور پورٹلز کے لیے بدلیں",
+      "shortTitle": "HEIC سے PDF گائیڈ",
+      "category": "موبائل اور iOS گائیڈز",
+      "tags": [
+        "HEIC سے PDF",
+        "آئی فون فوٹو",
+        "HEIF",
+        "پورٹل اپلوڈ"
+      ],
+      "seoTitle": "HEIC سے PDF: آئی فون تصاویر مفت لوکل کنورٹ کریں",
+      "seoDescription": "آئی فون یا آئی پیڈ کی Apple HEIC اور HEIF تصاویر کو سرور اپلوڈ کیے بغیر براؤزر کے اندر ہی صاف A4 یا Letter PDF فائلوں میں تبدیل کریں۔",
+      "keywords": [
+        "HEIC to PDF kaise karen",
+        "iPhone photo PDF Urdu",
+        "HEIC convert tarika",
+        "HEIF to PDF"
+      ],
+      "featuredImageAlt": "آئی فون کی HEIC اور HEIF تصاویر براہ راست براؤزر میں PDF صفحات میں بدلنا",
+      "visualGuideAlt": "ونڈوز اور آن لائن فارمز پر آئی فون تصویر مسترد ہونے کا حل دکھاتی HEIC سے PDF گائیڈ",
+      "visualGuideCaption": "WebAssembly آپ کی نجی تصاویر اپلوڈ کیے بغیر براؤزر میں ہی .heic اور .heif فائلیں ڈیکوڈ کرتی ہے۔",
+      "excerpt": "کیا ونڈوز یا یونیورسٹی پورٹل آپ کی آئی فون .heic تصویر قبول نہیں کرتا؟ براؤزر میموری میں صاف A4 یا Letter PDF بنائیں۔",
+      "readTime": "4 منٹ",
+      "intro": [
+        "iOS 11 کے بعد آئی فون اور آئی پیڈ تصاویر .heic یا .heif میں محفوظ karte ہیں، مگر ونڈوز اور ویزا یا HEC جیسے پورٹلز اکثر صرف PDF یا JPG مانگتے ہیں۔",
+        "فائل کا نام .jpg کر دینا کام نہیں کرتا کیونکہ کوڈیک مختلف ہے۔ PDF-Converter7 براؤزر میں WebAssembly سے HEIC ڈیکوڈ کر کے صاف PDF banayen بغیر واٹر مارک کے۔"
+      ],
+      "sections": [
+        {
+          "heading": "HEIC کیا ہے اور پورٹلز اسے کیوں مسترد کرتے ہیں",
+          "paragraphs": [
+            "HEIC دراصل HEVC (H.265) کمپریشن استعمال کرتا ہے جو JPEG سے آدھے سائز میں زیادہ تفصیل رکھتا ہے۔",
+            "تاہم پرانے فارمز اور ونڈوز کمپیوٹرز mein کوڈیک نہ ہونے سے ایرر آتا ہے؛ معیاری PDF ہر جگہ آسانی سے کھلتی ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ایک صفحے پر دو تصاویر اور KB سائز حد",
+              "paragraphs": [
+                "شناختی کارڈ کی دونوں سائیڈ ایک صفحے پر لگانے کے لیے Image to PDF کا 2-Up Vertical موڈ چنیں اور فائل بڑی ہو تو Compress PDF استعمال karen۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار طریقہ: HEIC کو PDF kaise banayen",
+          "paragraphs": [
+            "آئی فون سفاری، کروم، ایج اور میک پر بغیر کسی ایپ کے آسان tarika:"
+          ],
+          "bullets": [
+            "مرحلہ 1: HEIC to PDF کھولیں (PNG کے ساتھ ملانا ہو تو Image to PDF)۔",
+            "مرحلہ 2: اپنی .heic/.heif تصاویر ڈالیں اور اوپر نیچے بٹن سے ترتیب دیں۔",
+            "مرحلہ 3: A4، US Letter یا Fit سائز اور چھوٹے حاشیے منتخب کریں۔",
+            "مرحلہ 4: سرور کے بغیر لوکل براؤزر میں کنورژن چلائیں۔",
+            "مرحلہ 5: PDF محفوظ کریں اور ٹیڑھی تصویر Rotate PDF سے سیدھی کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "لوکل پرائیویسی اور آئی فون کیمرہ مشورہ",
+          "paragraphs": [
+            "گیلری میں پاسپورٹ، رسیدیں اور ذاتی دستاویزات ہوتی ہیں۔ WebAssembly اور pdf-lib ٹیب میں ہی چلتے ہیں تاکہ کوئی تصویر باہر نہ جائے۔",
+            "اگر اکثر پرانے پورٹل پر اپلوڈ کرنا ہو تو Settings > Camera > Formats میں Most Compatible (JPEG) چن سکتے ہیں، ورنہ High Efficiency بہتر جگہ بچاتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": []
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا کئی HEIC تصاویر ایک PDF میں جمع ہو سکتی ہیں؟",
+          "answer": "جی ہاں، تمام .heic/.heif تصاویر شامل کر کے ترتیب دیں اور ایک PDF ڈاؤن لوڈ کریں۔"
+        },
+        {
+          "question": "کیا یہ ونڈوز 10 اور 11 پر کام کرتا ہے؟",
+          "answer": "جی ہاں، ونڈوز فوٹو ایپ میں کوڈیک نہ ہونے پر بھی براؤزر خود HEIC ڈیکوڈ کر دیتا ہے۔"
+        },
+        {
+          "question": "بڑی PDF کو ای میل یا پورٹل کے لیے کیسے چھوٹا کریں؟",
+          "answer": "Compress PDF کھولیں اور 200 KB، 500 KB یا 2 MB کا ہدف منتخب کریں۔"
+        }
+      ],
+      "conclusion": [
+        "HEIC کو PDF میں بدلنے سے ونڈوز اور پورٹلز کے مسائل محفوظ طریقے سے حل ہو جاتے ہیں۔ ابھی PDF-Converter7 پر مفت آزمائیں۔"
+      ]
+    }
+  }
+}

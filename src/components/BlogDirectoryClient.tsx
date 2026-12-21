@@ -1,8 +1,10 @@
 "use client";
 
 import React, { useMemo, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Bookmark, ChevronLeft, ChevronRight, Clock, Search, X } from "lucide-react";
+import { getBlogUiLabels, type BlogUiLabels } from "@/lib/blog-ui-labels";
 import type { BlogPost } from "@/lib/blog-types";
 
 const POSTS_PER_PAGE = 9;
@@ -19,6 +21,8 @@ interface BlogPostCardData {
   excerpt: string;
   relatedToolSlug: string;
   relatedToolName: string;
+  featuredImage?: string;
+  featuredImageAlt?: string;
   wordCount: number;
   isCoreSeoArticle?: boolean;
 }
@@ -31,6 +35,7 @@ export function BlogDirectoryClient({
   searchPlaceholder = "Search PDF tutorials & guides...",
   readLabel = "Read",
   wordsUnit = "w",
+  uiLabels,
 }: {
   posts: BlogPostCardData[];
   initialCategory?: string;
@@ -39,7 +44,9 @@ export function BlogDirectoryClient({
   searchPlaceholder?: string;
   readLabel?: string;
   wordsUnit?: string;
+  uiLabels?: BlogUiLabels;
 }) {
+  const labels = uiLabels ?? getBlogUiLabels("en");
   const [query, setQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState(initialCategory);
   const [selectedTag, setSelectedTag] = useState(initialTag);
@@ -112,10 +119,10 @@ export function BlogDirectoryClient({
               className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white flex items-center gap-2"
             >
               <Bookmark className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-              Featured Essential Guides
+              {labels.featuredHeading}
             </h2>
             <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-              Most-read workflows
+              {labels.featuredSubtitle}
             </span>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
@@ -125,9 +132,22 @@ export function BlogDirectoryClient({
                 className="flex flex-col justify-between rounded-3xl border border-blue-200 dark:border-blue-900/60 bg-white dark:bg-slate-900 p-6 shadow-xs hover:border-blue-400 hover:shadow-lg transition-all"
               >
                 <div>
+                  {post.featuredImage && (
+                    <Link href={`${baseBlogPath}/${post.slug}`} className="block mb-4 overflow-hidden rounded-2xl border border-slate-100 dark:border-slate-800">
+                      <Image
+                        src={post.featuredImage}
+                        alt={post.featuredImageAlt || post.title}
+                        width={1200}
+                        height={630}
+                        loading="lazy"
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                        className="w-full h-auto aspect-[1200/630] object-cover"
+                      />
+                    </Link>
+                  )}
                   <div className="flex items-center justify-between gap-2 text-xs mb-3">
                     <span className="rounded-full bg-blue-50 dark:bg-blue-950/60 px-2.5 py-0.5 font-bold text-blue-700 dark:text-blue-300">
-                      Featured · {post.category}
+                      {labels.featuredBadge} · {post.category}
                     </span>
                     <span className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400">
                       <Clock className="w-3.5 h-3.5" />
@@ -192,7 +212,7 @@ export function BlogDirectoryClient({
                     : "border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
                 }`}
               >
-                {cat} ({count})
+                {cat === "All" ? labels.allCategory : cat} ({count})
               </button>
             );
           })}
@@ -212,7 +232,7 @@ export function BlogDirectoryClient({
         </div>
 
         <div className="relative w-full lg:w-80">
-          <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+          <Search className="w-4 h-4 text-slate-400 absolute start-3.5 top-1/2 -translate-y-1/2" />
           <input
             type="search"
             value={query}
@@ -221,8 +241,8 @@ export function BlogDirectoryClient({
               setCurrentPage(1);
             }}
             placeholder={searchPlaceholder}
-            aria-label="Search blog guides"
-            className="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 pl-10 pr-8 py-2.5 text-sm text-slate-900 dark:text-white"
+            aria-label={searchPlaceholder}
+            className="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 ps-10 pe-8 py-2.5 text-sm text-slate-900 dark:text-white"
           />
           {query && (
             <button
@@ -232,7 +252,7 @@ export function BlogDirectoryClient({
                 setCurrentPage(1);
               }}
               aria-label="Clear search"
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 cursor-pointer"
+              className="absolute end-3 top-1/2 -translate-y-1/2 text-slate-400 cursor-pointer"
             >
               <X className="w-4 h-4" />
             </button>
@@ -244,12 +264,12 @@ export function BlogDirectoryClient({
       {filtered.length > 0 && (
         <div className="mb-5 flex flex-wrap items-center justify-between gap-2 text-xs font-medium text-slate-500 dark:text-slate-400">
           <span>
-            Showing {startIndex + 1}–{Math.min(startIndex + POSTS_PER_PAGE, filtered.length)} of{" "}
+            {labels.showingLabel} {startIndex + 1}–{Math.min(startIndex + POSTS_PER_PAGE, filtered.length)} /{" "}
             {filtered.length}
           </span>
           {totalPages > 1 && (
             <span>
-              Page {safePage} / {totalPages}
+              {labels.pageLabel} {safePage} / {totalPages}
             </span>
           )}
         </div>
@@ -259,7 +279,7 @@ export function BlogDirectoryClient({
       {filtered.length === 0 ? (
         <div className="rounded-3xl border border-dashed border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 p-10 text-center">
           <p className="text-base font-bold text-slate-800 dark:text-slate-200">
-            No matching articles found.
+            {labels.noMatchingPosts}
           </p>
           <button
             type="button"
@@ -271,7 +291,7 @@ export function BlogDirectoryClient({
             }}
             className="mt-3 rounded-full bg-blue-600 px-5 py-2 text-xs font-bold text-white cursor-pointer"
           >
-            Show All Articles
+            {labels.showAllPosts}
           </button>
         </div>
       ) : (
@@ -283,6 +303,19 @@ export function BlogDirectoryClient({
                 className="flex flex-col justify-between rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs hover:border-blue-400 hover:shadow-lg transition-all"
               >
                 <div>
+                  {post.featuredImage && (
+                    <Link href={`${baseBlogPath}/${post.slug}`} className="block mb-4 overflow-hidden rounded-2xl border border-slate-100 dark:border-slate-800">
+                      <Image
+                        src={post.featuredImage}
+                        alt={post.featuredImageAlt || post.title}
+                        width={1200}
+                        height={630}
+                        loading="lazy"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                        className="w-full h-auto aspect-[1200/630] object-cover"
+                      />
+                    </Link>
+                  )}
                   <div className="flex items-center justify-between gap-2 text-xs mb-3">
                     <span className="rounded-full bg-blue-50 dark:bg-blue-950/60 px-2.5 py-0.5 font-bold text-blue-700 dark:text-blue-300">
                       {post.category}
@@ -338,7 +371,7 @@ export function BlogDirectoryClient({
                 className="inline-flex items-center gap-1 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2 text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
               >
                 <ChevronLeft className="w-4 h-4" />
-                Previous
+                {labels.prevPage}
               </button>
 
               {Array.from({ length: totalPages }, (_, idx) => idx + 1).map((pageNum) => (
@@ -346,7 +379,7 @@ export function BlogDirectoryClient({
                   key={pageNum}
                   type="button"
                   aria-current={pageNum === safePage ? "page" : undefined}
-                  aria-label={`Page ${pageNum}`}
+                  aria-label={`${labels.pageLabel} ${pageNum}`}
                   onClick={() => goToPage(pageNum)}
                   className={`h-9 min-w-9 rounded-full px-3 text-xs font-bold transition-colors cursor-pointer ${
                     pageNum === safePage
@@ -364,7 +397,7 @@ export function BlogDirectoryClient({
                 disabled={safePage >= totalPages}
                 className="inline-flex items-center gap-1 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2 text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
               >
-                Next
+                {labels.nextPage}
                 <ChevronRight className="w-4 h-4" />
               </button>
             </nav>
@@ -373,7 +406,7 @@ export function BlogDirectoryClient({
           {filtered.length > POSTS_PER_PAGE && (
             <details className="mt-8 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-5 py-3.5 text-xs">
               <summary className="cursor-pointer font-bold text-slate-700 dark:text-slate-300 select-none">
-                Complete Guide Index ({filtered.length} articles)
+                {labels.completeIndexLabel} ({filtered.length})
               </summary>
               <ul className="mt-3 grid grid-cols-1 gap-1.5 sm:grid-cols-2 lg:grid-cols-3 border-t border-slate-100 dark:border-slate-800 pt-3">
                 {filtered.map((p) => (

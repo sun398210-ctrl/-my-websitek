@@ -1,0 +1,2666 @@
+{
+  "sourceId": "art-15",
+  "sourceSlug": "pdf-to-text-extract-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "es",
+      "slug": "pdf-a-texto-extraer-txt-limpio",
+      "title": "PDF a texto: extraer texto limpio de documentos PDF",
+      "shortTitle": "Guía PDF a texto limpio",
+      "category": "Guías de conversión",
+      "tags": [
+        "PDF a texto",
+        "Extraer texto",
+        "TXT",
+        "Texto plano"
+      ],
+      "seoTitle": "PDF a texto: Extrae texto limpio UTF-8 gratis",
+      "seoDescription": "Extrae texto plano ordenado (.txt UTF-8) de cualquier PDF sin saltos de línea rotos ni columnas mezcladas. Copia al portapapeles o descarga local.",
+      "keywords": [
+        "PDF a texto",
+        "extraer texto de PDF",
+        "convertir PDF a TXT",
+        "copiar texto limpio de PDF"
+      ],
+      "featuredImageAlt": "Extracción de texto plano ordenado desde archivos PDF",
+      "visualGuideAlt": "Flujo de extracción por orden de lectura PDF a Texto generando UTF-8 limpio",
+      "visualGuideCaption": "El ordenamiento por coordenadas elimina saltos cortados y columnas mezcladas al extraer texto UTF-8.",
+      "excerpt": "Olvida los saltos de línea rotos al copiar de un PDF. Aprende a extraer texto plano UTF-8 ordenado para notas, código y resúmenes.",
+      "readTime": "3 min",
+      "intro": [
+        "A veces no necesitas el formato de Word, sino texto plano limpio para pegarlo en un correo, nota Markdown, base de datos o prompt sin etiquetas ocultas.",
+        "Pero copiar directamente desde un lector PDF suele cortar frases a mitad de línea y mezclar columnas. Esta guía explica cómo extraer texto ordenado en PDF-Converter7 sin subir tus documentos."
+      ],
+      "sections": [
+        {
+          "heading": "Por qué copiar y pegar desde un PDF suele fallar",
+          "paragraphs": [
+            "Los archivos PDF guardan fragmentos sueltos de texto en el orden en que se dibujaron, no en orden semántico de lectura. Por eso Ctrl+C suele insertar saltos duros al final de cada renglón.",
+            "La extracción consciente de coordenadas lee la posición X e Y de cada fragmento, los ordena de arriba abajo y de izquierda a derecha, calcula espacios y une líneas consecutivas en párrafos continuos."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Combinar extracción con análisis del documento",
+              "paragraphs": [
+                "Si además buscas fuentes incrustadas, dimensiones, conteo de palabras o palabras clave, abre PDF Document Analysis; para preguntar con citas usa Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso: extraer texto limpio en PDF-Converter7",
+          "paragraphs": [
+            "Obtén texto UTF-8 listo para reutilizar en segundos:"
+          ],
+          "bullets": [
+            "Paso 1: Abre PDF to Text en PDF-Converter7 y carga tu archivo .pdf.",
+            "Paso 2: Elige si incluir separadores de página para citar fuentes después.",
+            "Paso 3: Pulsa extraer; tu navegador procesa líneas, palabras y caracteres localmente.",
+            "Paso 4: Copia con un clic o descarga el archivo UTF-8 .txt limpio."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ejemplos útiles y solución para PDFs escaneados",
+          "paragraphs": [
+            "Investigadores extraen párrafos de artículos para alimentarlos en AI PDF Summarizer, PDF to Notes o PDF Translator. Desarrolladores pasan políticas y especificaciones a Markdown o scripts.",
+            "Si no aparece texto seleccionable, el documento probablemente sea una imagen escaneada: ejecútalo primero en OCR PDF con Tesseract WebAssembly."
+          ],
+          "bullets": [
+            "Revisa siempre ligaduras antiguas como fi o fl en la vista previa antes de citar textualmente."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidad local frente a otras herramientas",
+          "paragraphs": [
+            "Manuscritos inéditos, informes legales y entrevistas permanecen íntegramente en la memoria RAM del navegador sin enviarse a servidores externos. Usa PDF to Text para texto plano, PDF to Word para conservar títulos y estilos, y OCR PDF para papel escaneado."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "De texto plano de vuelta a PDF",
+              "paragraphs": [
+                "Cuando necesites convertir un .txt en páginas A4 ordenadas, súbelo a nuestra herramienta Word to PDF."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Puedo copiar el texto sin descargar el archivo .txt?",
+          "answer": "Sí. Aparece una vista previa desplazable junto con el botón Copiar texto en un solo clic."
+        },
+        {
+          "question": "¿Por qué a veces no se detecta texto en un PDF escaneado?",
+          "answer": "Los escaneos almacenan píxeles en lugar de caracteres; usa OCR PDF para reconocer el texto."
+        },
+        {
+          "question": "¿Mantiene el orden natural de lectura?",
+          "answer": "Sí. Los fragmentos se ordenan vertical y horizontalmente según sus coordenadas de página."
+        }
+      ],
+      "conclusion": [
+        "Extrae texto UTF-8 fluido y listo para notas o IA en segundos. Abre [PDF a texto](/pdf-to-text) gratis y en privado en tu navegador."
+      ]
+    },
+    "fr": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "fr",
+      "slug": "pdf-vers-texte-extraire-txt-propre",
+      "title": "PDF vers texte : extraire du texte propre depuis un PDF",
+      "shortTitle": "Guide PDF vers texte",
+      "category": "Guides de conversion",
+      "tags": [
+        "PDF vers texte",
+        "Extraire texte",
+        "TXT",
+        "Texte brut"
+      ],
+      "seoTitle": "PDF vers texte : Extrayez un texte UTF-8 propre",
+      "seoDescription": "Extrayez du texte brut ordonné (.txt UTF-8) depuis tout PDF sans retours ligne cassés ni colonnes mélangées, localement dans votre navigateur.",
+      "keywords": [
+        "PDF vers texte",
+        "extraire texte d'un PDF",
+        "convertir PDF en TXT",
+        "copier texte propre PDF"
+      ],
+      "featuredImageAlt": "Extraction de texte brut ordonné depuis des fichiers PDF",
+      "visualGuideAlt": "Pipeline PDF vers Texte selon l'ordre de lecture produisant de l'UTF-8 propre",
+      "visualGuideCaption": "Le tri par coordonnées supprime les retours à la ligne brisés et les colonnes mélangées.",
+      "excerpt": "Fini les sauts de ligne cassés au copier-coller. Découvrez comment extraire un texte UTF-8 fluide pour vos notes, scripts et résumés.",
+      "readTime": "3 min",
+      "intro": [
+        "Parfois, le format Word est superflu : vous voulez juste du texte brut pour un e-mail, une note Markdown, un script ou une requête IA sans balises cachées.",
+        "Or copier depuis un lecteur PDF coupe les phrases au milieu et mélange les colonnes. Ce guide explique l'extraction ordonnée sur PDF-Converter7 en local."
+      ],
+      "sections": [
+        {
+          "heading": "Pourquoi le copier-coller direct depuis un PDF échoue",
+          "paragraphs": [
+            "Un PDF stocke des fragments visuels selon l'ordre de dessin et non le sens de lecture, d'où les sauts de ligne rigides ajoutés par Ctrl+C.",
+            "L'extraction par coordonnées lit les positions X et Y, trie de haut en bas et de gauche à droite, déduit les espaces et recolle les paragraphes proprement."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Aller plus loin avec l'analyse documentaire",
+              "paragraphs": [
+                "Pour inspecter polices, dimensions, temps de lecture et mots-clés ouvrez PDF Document Analysis, ou posez des questions avec citations via Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour extraire un texte propre sur PDF-Converter7",
+          "paragraphs": [
+            "Récupérez un fichier UTF-8 prêt à l'emploi en quelques secondes :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez PDF to Text sur PDF-Converter7 et déposez votre .pdf.",
+            "Étape 2 : Choisissez d'inclure ou non les séparateurs de page pour vos citations.",
+            "Étape 3 : Lancez l'extraction ; lignes, mots et caractères sont comptés en local.",
+            "Étape 4 : Copiez en un clic ou téléchargez le fichier UTF-8 .txt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pratiques et cas des PDF scannés",
+          "paragraphs": [
+            "Les chercheurs envoient des articles vers AI PDF Summarizer, PDF to Notes ou PDF Translator. Les développeurs convertissent spécifications et politiques en Markdown.",
+            "Si aucun texte n'est détecté, il s'agit probablement d'un scan image : passez d'abord par OCR PDF avec Tesseract WebAssembly."
+          ],
+          "bullets": [
+            "Contrôlez les ligatures anciennes comme fi ou fl dans l'aperçu avant de citer mot pour mot."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Confidentialité locale et choix de l'outil",
+          "paragraphs": [
+            "Manuscrits, entretiens et dossiers juridiques restent entièrement dans la mémoire RAM du navigateur. Choisissez PDF to Text pour du texte brut, PDF to Word pour la mise en page, et OCR PDF pour les scans."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Reconvertir un texte en PDF",
+              "paragraphs": [
+                "Importez n'importe quel .txt dans Word to PDF pour obtenir des pages A4 propres."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puis-je copier le texte sans télécharger de .txt ?",
+          "answer": "Oui. Un aperçu défilant et un bouton Copier le texte apparaissent immédiatement après l'extraction."
+        },
+        {
+          "question": "Pourquoi un PDF scanné renvoie-t-il un texte vide ?",
+          "answer": "Un scan contient des pixels et non des caractères ; utilisez OCR PDF pour extraire son texte."
+        },
+        {
+          "question": "L'ordre de lecture est-il respecté ?",
+          "answer": "Oui. Les fragments sont triés verticalement et horizontalement selon leurs coordonnées de page."
+        }
+      ],
+      "conclusion": [
+        "Extrayez un texte UTF-8 fluide pour vos notes et IA en local. Ouvrez [PDF vers texte](/pdf-to-text) gratuitement sur PDF-Converter7."
+      ]
+    },
+    "de": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "de",
+      "slug": "pdf-in-text-saubere-txt-extrahieren",
+      "title": "PDF in Text: Sauberen Text aus PDF-Dokumenten extrahieren",
+      "shortTitle": "PDF-in-Text-Leitfaden",
+      "category": "Konvertierungsleitfäden",
+      "tags": [
+        "PDF in Text",
+        "Text extrahieren",
+        "TXT",
+        "Klartext"
+      ],
+      "seoTitle": "PDF in Text: Sauberen UTF-8-Text kostenlos auslesen",
+      "seoDescription": "Extrahieren Sie geordneten Klartext (.txt UTF-8) aus jedem PDF ohne zerstörte Zeilenumbrüche oder Spaltensalat – direkt lokal im Browser.",
+      "keywords": [
+        "PDF in Text",
+        "Text aus PDF extrahieren",
+        "PDF zu TXT Konverter",
+        "sauberen Text aus PDF kopieren"
+      ],
+      "featuredImageAlt": "Extraktion von sauberem Klartext in Lesereihenfolge aus PDF-Dateien",
+      "visualGuideAlt": "PDF-in-Text-Pipeline nach Lesereihenfolge für sauberes UTF-8",
+      "visualGuideCaption": "Koordinatensortierte Zeilenrekonstruktion beseitigt harte Umbrüche und vertauschte Spalten.",
+      "excerpt": "Schluss mit zerstörten Zeilenumbrüchen beim Kopieren. Extrahieren Sie sauberen UTF-8-Klartext für Notizen, Code und KI-Prompts.",
+      "readTime": "3 min",
+      "intro": [
+        "Manchmal brauchen Sie keine Word-Formatierung, sondern schlicht sauberen Klartext für E-Mails, Markdown-Notizen, Datenbanken oder KI-Eingaben ohne versteckte Formattags.",
+        "Das direkte Kopieren aus PDF-Readern trennt Sätze oft mitten im Absatz und mischt Spalten durcheinander. Dieser Leitfaden zeigt die saubere Extraktion auf PDF-Converter7 komplett lokal im Browser."
+      ],
+      "sections": [
+        {
+          "heading": "Warum direktes Markieren und Kopieren in PDFs scheitert",
+          "paragraphs": [
+            "PDF-Dateien speichern einzelne Textfragmente oft in Zeichenreihenfolge statt in semantischer Lesefolge. Darum fügt Strg+C an jedem Rand harte Zeilenumbrüche ein.",
+            "Koordinatenbasierte Extraktion liest die X- und Y-Positionen aller Stücke, sortiert von oben nach unten sowie links nach rechts, berechnet Leerzeichen und fügt Absätze sauber zusammen."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kombination mit Dokumentanalyse und Chat",
+              "paragraphs": [
+                "Für eingebettete Schriften, Seitenzahlen, Maße und Keywords öffnen Sie PDF Document Analysis. Für Fragen mit Seitenbeleg nutzen Sie Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: Sauberen Text in PDF-Converter7 auslesen",
+          "paragraphs": [
+            "Gewinnen Sie wiederverwendbaren UTF-8-Text in wenigen Sekunden ohne Server-Upload:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffnen Sie PDF to Text auf PDF-Converter7 und laden Sie Ihre .pdf-Datei.",
+            "Schritt 2: Entscheiden Sie, ob Seitentrennzeichen für spätere Zitate erscheinen sollen.",
+            "Schritt 3: Starten Sie die Extraktion; Wörter und Zeichen werden lokal gezählt.",
+            "Schritt 4: Kopieren Sie per Klick oder laden Sie die UTF-8-.txt-Datei herunter."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praxisbeispiele und Tipps für gescannte PDFs",
+          "paragraphs": [
+            "Studierende und Forschende ziehen Zitate aus Fachartikeln für AI PDF Summarizer, PDF to Notes oder PDF Translator. Entwickler überführen Richtlinien und Spezifikationen direkt in Markdown oder Skripte.",
+            "Liefert die Datei keinen auswählbaren Text, handelt es sich meist um einen Bildscan: lassen Sie zuvor OCR PDF mit Tesseract WebAssembly laufen."
+          ],
+          "bullets": [
+            "Prüfen Sie vor wörtlichen Zitaten ältere Ligaturen wie fi oder fl in der Vorschau."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokaler Datenschutz und passendes Format wählen",
+          "paragraphs": [
+            "Unveröffentlichte Manuskripte, Rechtsgutachten und Interviews bleiben vollständig im lokalen Arbeitsspeicher Ihres Browsers ohne Cloud-Transfer. Nutzen Sie PDF to Text für reinen Text, PDF to Word für Formatierung und OCR PDF für Scans."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Klartext zurück in ein PDF verwandeln",
+              "paragraphs": [
+                "Laden Sie eine .txt-Datei jederzeit in Word to PDF hoch, um saubere A4-Seiten zu erzeugen. Das funktioniert direkt in Chrome, Edge, Safari und Firefox ohne Anmeldung."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kann ich Text kopieren, ohne eine .txt-Datei zu laden?",
+          "answer": "Ja. Nach dem Durchlauf stehen eine scrollbare Vorschau sowie eine Ein-Klick-Kopiertaste bereit."
+        },
+        {
+          "question": "Warum erkennt PDF to Text auf Scans keinen Text?",
+          "answer": "Gescannte Dokumente enthalten Bildpixel statt Zeichencode. Nutzen Sie unser OCR PDF für die Texterkennung."
+        },
+        {
+          "question": "Bleibt die natürliche Lesereihenfolge erhalten?",
+          "answer": "Ja. Alle Textblöcke werden anhand ihrer Seitenkoordinaten vertikal und horizontal sortiert."
+        }
+      ],
+      "conclusion": [
+        "Extrahieren Sie flüssigen UTF-8-Text für Notizen, Code und KI in Sekunden. Öffnen Sie [PDF in Text](/pdf-to-text) kostenlos und privat im Browser."
+      ]
+    },
+    "it": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "it",
+      "slug": "pdf-in-testo-estrarre-txt-pulito",
+      "title": "PDF in testo: estrarre testo pulito da documenti PDF",
+      "shortTitle": "Guida PDF in testo pulito",
+      "category": "Guide alla conversione",
+      "tags": [
+        "PDF in testo",
+        "Estrarre testo",
+        "TXT",
+        "Testo semplice"
+      ],
+      "seoTitle": "PDF in testo: Estrai testo UTF-8 pulito gratis",
+      "seoDescription": "Estrai testo semplice ordinato (.txt UTF-8) da qualsiasi PDF senza righe spezzate o colonne mescolate. Copia o scarica localmente nel browser.",
+      "keywords": [
+        "PDF in testo",
+        "estrarre testo da PDF",
+        "convertire PDF in TXT",
+        "copiare testo pulito PDF"
+      ],
+      "featuredImageAlt": "Estrazione di testo semplice ordinato da file PDF",
+      "visualGuideAlt": "Pipeline PDF in Testo basata sull'ordine di lettura con output UTF-8 pulito",
+      "visualGuideCaption": "L'ordinamento per coordinate elimina a capo spezzati e colonne mescolate estraendo UTF-8 pulito.",
+      "excerpt": "Dimentica i salti di riga spezzati quando copi da un PDF. Estrai testo UTF-8 pulito per note, codice e prompt IA.",
+      "readTime": "3 min",
+      "intro": [
+        "A volte la formattazione Word non serve: vuoi solo testo pulito da incollare in email, note Markdown, script o prompt IA senza tag nascosti.",
+        "Tuttavia copiare dal lettore PDF spezza spesso le frasi a metà riga e mescola le colonne. Questa guida illustra l'estrazione ordinata in locale su PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Perché il copia-incolla diretto da PDF fallisce",
+          "paragraphs": [
+            "I file PDF salvano frammenti visivi secondo l'ordine di disegno e non di lettura, causando interruzioni forzate con Ctrl+C.",
+            "L'estrazione per coordinate legge X e Y, ordina dall'alto al basso e da sinistra a destra, calcola gli spazi e riunisce righe vicine in paragrafi fluidi."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Abbinare estrazione e analisi del documento",
+              "paragraphs": [
+                "Per font incorporati, dimensioni e parole chiave apri PDF Document Analysis; per domande con citazioni prova Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo passo: estrarre testo pulito su PDF-Converter7",
+          "paragraphs": [
+            "Ottieni testo UTF-8 pronto all'uso in pochi secondi:"
+          ],
+          "bullets": [
+            "Passo 1: Apri PDF to Text su PDF-Converter7 e carica il tuo .pdf.",
+            "Passo 2: Scegli se includere i separatori di pagina per le citazioni.",
+            "Passo 3: Avvia; righe, parole e caratteri vengono elaborati localmente.",
+            "Passo 4: Copia con un clic o scarica il file UTF-8 .txt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Esempi pratici e PDF scansionati",
+          "paragraphs": [
+            "Ricercatori e studenti estraggono testo per AI PDF Summarizer, PDF to Notes o PDF Translator. Gli sviluppatori portano specifiche e policy direttamente in Markdown.",
+            "Se non risulta testo selezionabile, il PDF è probabilmente una scansione: passalo prima in OCR PDF con Tesseract WebAssembly."
+          ],
+          "bullets": [
+            "Controlla eventuali legature datate come fi o fl nell'anteprima prima di citare testualmente."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacy locale e scelta dello strumento giusto",
+          "paragraphs": [
+            "Manoscritti, interviste e atti legali restano esclusivamente nella RAM del browser senza caricamenti su server. Usa PDF to Text per testo semplice, PDF to Word per gli stili e OCR PDF per i fogli scansionati."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Riportare il testo semplice in PDF",
+              "paragraphs": [
+                "Carica qualsiasi file .txt in Word to PDF per impaginare subito pagine A4 pulite."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso copiare il testo senza scaricare il .txt?",
+          "answer": "Sì. Al termine trovi un'anteprima scorrevole e il pulsante Copia testo con un solo clic."
+        },
+        {
+          "question": "Perché un PDF scansionato non restituisce testo?",
+          "answer": "Le scansioni salvano pixel e non caratteri; usa OCR PDF per riconoscere il testo."
+        },
+        {
+          "question": "Mantiene l'ordine di lettura corretto?",
+          "answer": "Sì. Tutti i frammenti vengono ordinati verticalmente e orizzontalmente per coordinate di pagina."
+        }
+      ],
+      "conclusion": [
+        "Estrai testo UTF-8 scorrevole per note e IA in pochi secondi. Apri [PDF in testo](/pdf-to-text) gratis e in locale."
+      ]
+    },
+    "pt": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "pt",
+      "slug": "pdf-para-texto-extrair-txt-limpo",
+      "title": "PDF para texto: extrair texto limpo de documentos PDF",
+      "shortTitle": "Guia PDF para texto limpo",
+      "category": "Guias de conversão",
+      "tags": [
+        "PDF para texto",
+        "Extrair texto",
+        "TXT",
+        "Texto simples"
+      ],
+      "seoTitle": "PDF para texto: Extraia texto UTF-8 limpo grátis",
+      "seoDescription": "Extraia texto simples ordenado (.txt UTF-8) de qualquer PDF sem quebras de linha ruins ou colunas misturadas. Copie ou baixe no navegador.",
+      "keywords": [
+        "PDF para texto",
+        "extrair texto de PDF",
+        "converter PDF em TXT",
+        "copiar texto limpo PDF"
+      ],
+      "featuredImageAlt": "Extração de texto simples ordenado de arquivos PDF",
+      "visualGuideAlt": "Fluxo PDF para Texto por ordem de leitura gerando UTF-8 limpo",
+      "visualGuideCaption": "A ordenação por coordenadas elimina quebras ruins e colunas misturadas ao extrair UTF-8.",
+      "excerpt": "Esqueça quebras de linha quebradas ao copiar do PDF. Veja como extrair texto UTF-8 fluido para notas, código e IA.",
+      "readTime": "3 min",
+      "intro": [
+        "Às vezes você não precisa de formatação Word, apenas texto simples para colar em e-mails, notas Markdown, bancos de dados ou prompts de IA sem tags ocultas.",
+        "Mas copiar direto do leitor PDF costuma cortar frases no meio e embaralhar colunas. Este guia mostra a extração ordenada local no PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Por que copiar e colar direto do PDF falha",
+          "paragraphs": [
+            "Os PDFs armazenam fragmentos visuais na ordem de desenho e não de leitura, inserindo quebras rígidas ao apertar Ctrl+C.",
+            "A extração por coordenadas lê posições X e Y, ordena de cima para baixo e da esquerda para direita, calcula espaços e junta linhas em parágrafos contínuos."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Combinar extração com análise documental",
+              "paragraphs": [
+                "Para listar fontes, dimensões e palavras-chave abra PDF Document Analysis; para perguntas com citações use Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo: extrair texto limpo no PDF-Converter7",
+          "paragraphs": [
+            "Obtenha texto UTF-8 pronto para reuso em segundos:"
+          ],
+          "bullets": [
+            "Passo 1: Abra PDF to Text no PDF-Converter7 e envie seu .pdf.",
+            "Passo 2: Escolha incluir separadores de página para citar depois.",
+            "Passo 3: Extraia; linhas, palavras e caracteres rodam localmente.",
+            "Passo 4: Copie em um clique ou baixe o arquivo UTF-8 .txt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemplos práticos e PDFs escaneados",
+          "paragraphs": [
+            "Pesquisadores e alunos enviam trechos para AI PDF Summarizer, PDF to Notes ou PDF Translator. Desenvolvedores passam especificações e políticas para Markdown.",
+            "Se não houver texto selecionável, o arquivo provavelmente é uma imagem escaneada: rode antes no OCR PDF com Tesseract WebAssembly.",
+            "Após baixar o arquivo .txt em UTF-8, abra-o rapidamente no editor ou bloco de notas para conferir acentos, quebras de parágrafo e cabeçalhos antes de colar em relatórios, scripts de busca ou prompts de resumo."
+          ],
+          "bullets": [
+            "Confira ligaduras antigas como fi ou fl na prévia antes de citar literalmente."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privacidade local e ferramenta ideal",
+          "paragraphs": [
+            "Manuscritos, entrevistas e peças jurídicas ficam exclusivamente na RAM do navegador sem uploads. Use PDF to Text para texto puro, PDF to Word para estilos e OCR PDF para papel digitalizado."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Transformar texto simples de volta em PDF",
+              "paragraphs": [
+                "Envie qualquer arquivo .txt no Word to PDF para gerar páginas A4 organizadas."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso copiar o texto sem baixar o .txt?",
+          "answer": "Sim. Uma prévia rolável e o botão Copiar texto ficam prontos em um clique."
+        },
+        {
+          "question": "Por que um PDF escaneado vem sem texto?",
+          "answer": "Digitalizações guardam pixels em vez de caracteres; use OCR PDF para reconhecer o texto."
+        },
+        {
+          "question": "A ordem de leitura é preservada?",
+          "answer": "Sim. Os fragmentos são ordenados vertical e horizontalmente pelas coordenadas da página."
+        }
+      ],
+      "conclusion": [
+        "Extraia texto UTF-8 fluido para notas e IA em segundos. Abra [PDF para texto](/pdf-to-text) grátis e em privado."
+      ]
+    },
+    "nl": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "nl",
+      "slug": "pdf-naar-tekst-schone-txt-extraheren",
+      "title": "PDF naar tekst: schone tekst uit PDF-documenten halen",
+      "shortTitle": "Gids PDF naar tekst",
+      "category": "Conversiegidsen",
+      "tags": [
+        "PDF naar tekst",
+        "Tekst extraheren",
+        "TXT",
+        "Platte tekst"
+      ],
+      "seoTitle": "PDF naar tekst: Haal schone UTF-8-tekst gratis op",
+      "seoDescription": "Extraheer geordende platte tekst (.txt UTF-8) uit elke PDF zonder gebroken regelafbrekingen of gehusselde kolommen – lokaal in je browser.",
+      "keywords": [
+        "PDF naar tekst",
+        "tekst uit PDF halen",
+        "PDF naar TXT converter",
+        "schone tekst uit PDF kopiëren"
+      ],
+      "featuredImageAlt": "Extractie van schone platte tekst in leesvolgorde uit PDF-bestanden",
+      "visualGuideAlt": "PDF-naar-tekst-pipeline volgens leesvolgorde voor schone UTF-8-uitvoer",
+      "visualGuideCaption": "Coördinaatsortering voorkomt gebroken regels en gehusselde kolommen bij UTF-8-extractie.",
+      "excerpt": "Geen gebroken regeleinden meer bij het kopiëren. Haal schone UTF-8-tekst op voor notities, code en AI-prompts.",
+      "readTime": "3 min",
+      "intro": [
+        "Soms heb je geen Word-opmaak nodig maar gewoon platte tekst voor e-mail, Markdown-notities, scripts of AI-prompts zonder verborgen opmaakcodes.",
+        "Rechtstreeks kopiëren uit een PDF-lezer knipt zinnen echter vaak middenin af en husselt kolommen. Deze gids legt geordende lokale extractie uit op PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Waarom direct selecteren en kopiëren uit PDF faalt",
+          "paragraphs": [
+            "PDF-bestanden bewaren tekstfragmenten in tekenvolgorde in plaats van logische leesvolgorde, waardoor Ctrl+C harde regeleinden aan elke marge toevoegt.",
+            "Coördinaatbewuste extractie leest elke X- en Y-positie, sorteert van boven naar beneden en links naar rechts, berekent spaties en plakt regels weer samen tot vloeiende alinea's."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Combineer met documentanalyse en chat",
+              "paragraphs": [
+                "Voor lettertypes, paginaformaten, leestijd en trefwoorden open je PDF Document Analysis. Voor gerichte vragen met bronverwijzing gebruik je Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap: schone tekst uit een PDF halen",
+          "paragraphs": [
+            "Verkrijg herbruikbare UTF-8-tekst binnen seconden zonder upload:"
+          ],
+          "bullets": [
+            "Stap 1: Open PDF to Text op PDF-Converter7 en upload je .pdf-bestand.",
+            "Stap 2: Kies of je paginascheiders wilt toevoegen voor latere citaten.",
+            "Stap 3: Start de extractie; woorden en tekens worden lokaal geteld.",
+            "Stap 4: Kopieer met één klik of download het schone UTF-8-.txt-bestand."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktijkvoorbeelden en gescande PDF's",
+          "paragraphs": [
+            "Onderzoekers en studenten zetten artikelen door naar AI PDF Summarizer, PDF to Notes of PDF Translator. Ontwikkelaars halen specificaties en beleid rechtstreeks om naar Markdown.",
+            "Geeft het bestand geen selecteerbare tekst terug, dan gaat het meestal om een scan: verwerk het eerst met OCR PDF via Tesseract WebAssembly."
+          ],
+          "bullets": [
+            "Controleer oude ligaturen zoals fi of fl in het voorbeeld voordat je letterlijk citeert."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokale privacy en de juiste tool kiezen",
+          "paragraphs": [
+            "Ongepubliceerde manuscripten, interviews en juridische stukken blijven volledig in het RAM-geheugen van je browser zonder serveropslag. Gebruik PDF to Text voor platte tekst, PDF to Word voor opmaak en OCR PDF voor papieren scans."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Platte tekst terug naar PDF",
+              "paragraphs": [
+                "Upload elk .txt-bestand naar Word to PDF voor nette A4-pagina's. Dit werkt direct in Chrome, Edge, Safari en Firefox zonder registratie."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan ik de tekst kopiëren zonder een .txt-bestand te downloaden?",
+          "answer": "Ja. Zodra de extractie klaar is zie je een voorbeeldweergave en een knop om alles met één klik te kopiëren."
+        },
+        {
+          "question": "Waarom verschijnt er soms geen tekst bij gescande PDF's?",
+          "answer": "Scans bevatten beeldpixels in plaats van tekencodes; gebruik OCR PDF voor tekstherkenning."
+        },
+        {
+          "question": "Blijft de natuurlijke leesvolgorde behouden?",
+          "answer": "Ja. Tekstblokken worden verticaal en horizontaal gesorteerd op basis van paginacoördinaten."
+        }
+      ],
+      "conclusion": [
+        "Haal vloeiende UTF-8-tekst op voor notities, code en AI in enkele seconden. Open [PDF naar tekst](/pdf-to-text) gratis en privé."
+      ]
+    },
+    "ru": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "ru",
+      "slug": "pdf-v-tekst-izvlech-chistyj-txt",
+      "title": "PDF в текст: извлечение чистого текста из PDF-документов",
+      "shortTitle": "Гид PDF в текст",
+      "category": "Руководства по конвертации",
+      "tags": [
+        "PDF в текст",
+        "Извлечение текста",
+        "TXT",
+        "Простой текст"
+      ],
+      "seoTitle": "PDF в текст: Извлечь чистый UTF-8 текст бесплатно",
+      "seoDescription": "Извлекайте упорядоченный текст (.txt UTF-8) из любого PDF без разорванных строк и перемешанных столбцов локально прямо в браузере.",
+      "keywords": [
+        "PDF в текст",
+        "извлечь текст из PDF",
+        "конвертер PDF в TXT",
+        "скопировать чистый текст PDF"
+      ],
+      "featuredImageAlt": "Извлечение чистого текста в порядке чтения из файлов PDF",
+      "visualGuideAlt": "Конвейер PDF в текст с правильным порядком чтения и выводом UTF-8",
+      "visualGuideCaption": "Сортировка по координатам устраняет разрывы строк и перепутанные колонки при извлечении UTF-8.",
+      "excerpt": "Забудьте о разорванных строках при копировании. Извлекайте ровный текст UTF-8 для заметок, кода и запросов к ИИ.",
+      "readTime": "3 мин",
+      "intro": [
+        "Иногда оформление Word лишнее: нужен просто чистый текст без скрытых тегов для письма, заметок Markdown, баз данных или запросов к ИИ.",
+        "Но обычное копирование из просмотрщика PDF обрывает фразы посреди строки и смешивает столбцы. В этом руководстве показано точное локальное извлечение на PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Почему прямое копирование из PDF даёт сбой",
+          "paragraphs": [
+            "Файлы PDF хранят фрагменты текста в порядке отрисовки, а не логического чтения, из-за чего Ctrl+C вставляет жёсткие переносы строк у каждого поля.",
+            "Извлечение с учётом координат читает позиции X и Y каждого элемента, сортирует сверху вниз и слева направо, вычисляет пробелы и сшивает соседние строки в ровные абзацы."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Сочетание с анализом документа и чатом",
+              "paragraphs": [
+                "Чтобы увидеть встроенные шрифты, размеры страниц и ключевые слова, откройте PDF Document Analysis. Для вопросов со ссылками на страницы подойдёт Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошагово: извлечение чистого текста в PDF-Converter7",
+          "paragraphs": [
+            "Получите готовый UTF-8 текст за секунды без загрузки на сервер:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте PDF to Text на PDF-Converter7 и добавьте свой .pdf файл.",
+            "Шаг 2: Выберите, нужно ли вставлять разделители страниц для удобного цитирования.",
+            "Шаг 3: Запустите обработку; слова и символы подсчитываются прямо локально.",
+            "Шаг 4: Нажмите копировать или скачайте чистый файл UTF-8 .txt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Примеры применения и работа со сканами",
+          "paragraphs": [
+            "Исследователи и студенты отправляют извлечённые статьи в AI PDF Summarizer, PDF to Notes или PDF Translator. Разработчики быстро переносят спецификации и политики в Markdown.",
+            "Если текст не находится, вероятно это отсканированное изображение: сначала обработайте документ через OCR PDF на базе Tesseract WebAssembly.",
+            "После сохранения файла .txt в кодировке UTF-8 откройте его в любом текстовом редакторе, чтобы проверить корректность кириллицы, абзацев и номеров страниц перед вставкой в заметки, таблицы или рабочие запросы к ИИ."
+          ],
+          "bullets": [
+            "Перед дословным цитированием проверьте в превью старые лигатуры вроде fi и fl."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локальная приватность и выбор инструмента",
+          "paragraphs": [
+            "Неопубликованные рукописи, интервью и юридические отчёты остаются строго в памяти RAM вашего браузера без передачи в облако. Берите PDF to Text для простого текста, PDF to Word для оформления и OCR PDF для сканов."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Обратно из простого текста в PDF",
+              "paragraphs": [
+                "Загрузите любой .txt файл в Word to PDF, чтобы оформить аккуратные страницы A4. Это работает прямо в Chrome, Edge, Safari и Firefox без регистрации."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Можно ли скопировать текст без скачивания .txt?",
+          "answer": "Да. Сразу после обработки появляется прокручиваемое окно просмотра и кнопка копирования в один клик."
+        },
+        {
+          "question": "Почему отсканированный PDF не выдаёт текст?",
+          "answer": "Сканы хранят пиксели вместо символов; используйте OCR PDF для распознавания текста."
+        },
+        {
+          "question": "Сохраняется ли правильный порядок чтения?",
+          "answer": "Да. Все фрагменты сортируются по вертикальным и горизонтальным координатам страницы."
+        }
+      ],
+      "conclusion": [
+        "Извлекайте чистый UTF-8 текст для заметок и ИИ за секунды. Откройте [PDF в текст](/pdf-to-text) бесплатно и приватно."
+      ]
+    },
+    "ar": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "ar",
+      "slug": "tahwil-pdf-ila-nas-istikhraj-txt",
+      "title": "تحويل PDF إلى نص: استخراج نص نظيف من مستندات PDF",
+      "shortTitle": "دليل PDF إلى نص نظيف",
+      "category": "أدلة التحويل",
+      "tags": [
+        "PDF إلى نص",
+        "استخراج نص",
+        "TXT",
+        "نص عادي"
+      ],
+      "seoTitle": "تحويل PDF إلى نص: استخرج نص UTF-8 نظيف مجاناً",
+      "seoDescription": "استخرج نصاً عادياً مرتباً (.txt UTF-8) من أي ملف PDF بدون فواصل أسطر مكسورة أو أعمدة متداخلة، محلياً في متصفحك مع نسخ سريع.",
+      "keywords": [
+        "تحويل PDF إلى نص",
+        "استخراج النص من PDF",
+        "تحويل PDF إلى TXT",
+        "نسخ نص نظيف من PDF"
+      ],
+      "featuredImageAlt": "استخراج نص عادي مرتب القراءة من ملفات PDF",
+      "visualGuideAlt": "مسار تحويل PDF إلى نص بترتيب القراءة الصحيح مع مخرج UTF-8 نظيف",
+      "visualGuideCaption": "الترتيب حسب الإحداثيات يزيل الفواصل المكسورة والأعمدة المتداخلة عند استخراج نص UTF-8.",
+      "excerpt": "تخلص من الأسطر المقطوعة عند النسخ من PDF. استخرج نص UTF-8 متسقاً للملاحظات والبرمجة وأدوات الذكاء الاصطناعي.",
+      "readTime": "3 دقائق",
+      "intro": [
+        "أحياناً لا تحتاج تنسيق Word، بل تريد نصاً صافياً تلصقه في بريد أو ملاحظة Markdown أو قاعدة بيانات أو أمر ذكاء اصطناعي بدون وسوم مخفية.",
+        "لكن النسخ المباشر من عارض PDF يقطع الجمل في منتصف السطر ويخلط الأعمدة. يشرح هذا الدليل الاستخراج المنظم محلياً في PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "لماذا يفشل النسخ واللصق المباشر من ملفات PDF",
+          "paragraphs": [
+            "تحفظ ملفات PDF أجزاء النص حسب ترتيب الرسم لا ترتيب القراءة، لذلك يدرج الاختصار Ctrl+C فواصل أسطر قاسية عند كل هامش.",
+            "أما الاستخراج المعتمد على الإحداثيات فيقرأ مواضع X وY ويرتّبها من الأعلى للأسفل ومن اليسار لليمين ويحسب المسافات ويعيد وصل الأسطر في فقرات متناسقة."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "الدمج مع تحليل المستند والدردشة",
+              "paragraphs": [
+                "لعرض الخطوط المدمجة والمقاسات والكلمات المفتاحية افتح PDF Document Analysis، ولطرح أسئلة موثّقة بأرقام الصفحات استخدم Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات استخراج نص نظيف في PDF-Converter7",
+          "paragraphs": [
+            "احصل على نص UTF-8 جاهز للاستخدام في ثوانٍ بدون رفع ملفك:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح PDF to Text على PDF-Converter7 وأضف ملف .pdf.",
+            "الخطوة 2: اختر إظهار فواصل الصفحات إذا أردت الاستشهاد لاحقاً.",
+            "الخطوة 3: اضغط استخراج ليحسب المتصفح الكلمات والأحرف محلياً.",
+            "الخطوة 4: انسخ بنقرة واحدة أو حمّل ملف UTF-8 .txt النظيف."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "أمثلة عملية وحل ملفات PDF الممسوحة ضوئياً",
+          "paragraphs": [
+            "يستخرج الباحثون والطلاب فقرات الأبحاث لإدخالها في AI PDF Summarizer وPDF to Notes وPDF Translator، بينما ينقل المطورون السياسات والمواصفات إلى Markdown.",
+            "إذا لم يظهر نص قابل للتحديد فالملف غالباً صورة ممسوحة: شغّله أولاً في OCR PDF عبر Tesseract WebAssembly.",
+            "بعد تنزيل ملف النص بصيغة UTF-8، افتحه سريعاً في محرر النصوص للتحقق من سلامة الحروف العربية وتماسك الفقرات وترتيب الصفحات قبل لصق المحتوى في الملاحظات أو رسائل البريد الإلكتروني أو أدوات التلخيص والبحث الذكي."
+          ],
+          "bullets": [
+            "راجع الحروف المركبة القديمة مثل fi وfl في المعاينة قبل الاقتباس الحرفي."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "خصوصية محلية واختيار الأداة الأنسب",
+          "paragraphs": [
+            "تبقى المخطوطات والمقابلات والملفات القانونية داخل ذاكرة RAM للمتصفح دون إرسال لأي خادم. استخدم PDF to Text للنص البسيط، وPDF to Word للتنسيق، وOCR PDF للمسح الضوئي."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "إعادة النص العادي إلى PDF",
+              "paragraphs": [
+                "ارفع أي ملف .txt إلى Word to PDF لتنسيق صفحات A4 مرتبة فوراً عبر Chrome وEdge وSafari وFirefox دون تسجيل."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يمكنني نسخ النص دون تنزيل ملف .txt؟",
+          "answer": "نعم، تظهر معاينة قابلة للتمرير وزر نسخ النص بنقرة واحدة فور الانتهاء."
+        },
+        {
+          "question": "لماذا لا يظهر نص في ملفات PDF الممسوحة ضوئياً؟",
+          "answer": "المسح الضوئي يخزّن صوراً لا أحرفاً؛ استخدم أداة OCR PDF للتعرف الضوئي على النص."
+        },
+        {
+          "question": "هل يحافظ الاستخراج على ترتيب القراءة الصحيح؟",
+          "answer": "نعم، تُرتّب أجزاء النص عمودياً وأفقياً وفق إحداثيات كل صفحة."
+        }
+      ],
+      "conclusion": [
+        "استخرج نص UTF-8 سلساً لملاحظاتك وأدوات الذكاء الاصطناعي في ثوانٍ. افتح [PDF إلى نص](/pdf-to-text) مجاناً وبخصوصية."
+      ]
+    },
+    "zh": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "zh",
+      "slug": "pdf-zhuan-wenben-tiqu-chunjing-txt",
+      "title": "PDF 转文本：从 PDF 文档提取纯净 UTF-8 文本",
+      "shortTitle": "PDF 转文本提取指南",
+      "category": "格式转换指南",
+      "tags": [
+        "PDF转文本",
+        "提取文字",
+        "TXT",
+        "纯文本"
+      ],
+      "seoTitle": "PDF 转文本：免费提取整齐的 UTF-8 纯文本",
+      "seoDescription": "直接在浏览器本地从任何 PDF 提取阅读顺序正确的纯文本（.txt UTF-8），彻底消除断行错乱与双栏串行，支持一键复制、下载和全流程隐私保护。",
+      "keywords": [
+        "PDF 转文本",
+        "提取 PDF 文字",
+        "PDF 转 TXT",
+        "复制纯净 PDF 文本"
+      ],
+      "featuredImageAlt": "按正确阅读顺序从 PDF 文件提取纯文本",
+      "visualGuideAlt": "PDF 转文本阅读顺序坐标提取流程并生成纯净 UTF-8",
+      "visualGuideCaption": "按坐标排序自动重建行与段落，告别断行错乱和分栏混乱。",
+      "excerpt": "告别复制 PDF 时的断行和串栏，轻松提取可用于笔记、脚本和 AI 提示词的纯净 UTF-8 纯文本。",
+      "readTime": "3 分钟",
+      "intro": [
+        "有时你不需要复杂的 Word 排版，只要干净的纯文本就能粘贴进邮件、Markdown 笔记、数据库或 AI 提示词。",
+        "但直接从 PDF 阅读器复制常会出现句中断行、页眉插入和双栏串行。本文介绍在 PDF-Converter7 本地提取整齐文本的方法。"
+      ],
+      "sections": [
+        {
+          "heading": "为何直接从 PDF 复制粘贴容易错乱",
+          "paragraphs": [
+            "PDF 按绘图命令顺序保存碎片文字而非阅读逻辑，因此 Ctrl+C 会在每行末尾塞入硬回车。",
+            "坐标感知提取会读取每段文字的 X、Y 位置，按从上到下、从左到右重新排序，并自动拼接相邻行。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "结合文档分析与问答",
+              "paragraphs": [
+                "如需字体、尺寸与词频指标可打开 PDF Document Analysis；如需带页码引用的问答可用 Chat With PDF。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "分步在浏览器提取纯净文本",
+          "paragraphs": [
+            "几秒钟即可获得 UTF-8 纯文本："
+          ],
+          "bullets": [
+            "第一步：打开 PDF to Text 并上传 .pdf 文件。",
+            "第二步：选择是否保留页码分隔线便于引用。",
+            "第三步：点击提取，浏览器本地统计字数与字符。",
+            "第四步：一键复制或下载 UTF-8 .txt 文件。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "实用示例与扫描件解决",
+          "paragraphs": [
+            "学生和研究人员可将论文文本导入 AI PDF Summarizer、PDF to Notes 或 PDF Translator；开发者也能把规范迅速转为 Markdown。",
+            "若输出为空，通常是图片扫描件：先运行基于 Tesseract WebAssembly 的 OCR PDF 即可识别文字。"
+          ],
+          "bullets": [
+            "直接引用前请留意预览中是否出现 fi、fl 等旧式连字。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "本地隐私与工具搭配",
+          "paragraphs": [
+            "未公开手稿、法律意见和访谈记录全程留在本地浏览器内存中，不上传服务器。纯文本选 PDF to Text，保留排版选 PDF to Word，扫描件选 OCR PDF。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "将纯文本转回 PDF",
+              "paragraphs": [
+                "任何 .txt 文件都可以上传至 Word to PDF 自动排成整齐的 A4 PDF 页面。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "能不下载 .txt 直接复制吗？",
+          "answer": "可以，提取完成后会显示可滚动预览及一键复制按钮。"
+        },
+        {
+          "question": "为何扫描版 PDF 提不出文字？",
+          "answer": "扫描件保存的是像素图像而非字符编码，请先使用 OCR PDF 识别。"
+        },
+        {
+          "question": "能保持正常阅读顺序吗？",
+          "answer": "可以，工具会按页面坐标垂直与水平排序重组段落。"
+        }
+      ],
+      "conclusion": [
+        "立即打开 [PDF 转文本](/pdf-to-text)，免费在浏览器中安全提取整齐的 UTF-8 纯文本。"
+      ]
+    },
+    "ja": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "ja",
+      "slug": "pdf-text-chushutsu-kirei-txt",
+      "title": "PDF をテキストに変換：きれいな UTF-8 抽出ガイド",
+      "shortTitle": "PDF テキスト抽出ガイド",
+      "category": "変換ガイド",
+      "tags": [
+        "PDFテキスト化",
+        "文字抽出",
+        "TXT",
+        "プレーンテキスト"
+      ],
+      "seoTitle": "PDF をテキストに変換：UTF-8 文字を無料で抽出",
+      "seoDescription": "改行崩れや段組みの乱れを防ぎながら PDF から読み順の正しいプレーンテキスト (.txt UTF-8) をブラウザ内ローカルで安全に抽出します。",
+      "keywords": [
+        "PDF テキスト 変換",
+        "PDF 文字 抽出",
+        "PDF TXT 変換",
+        "PDF コピー 改行崩れ"
+      ],
+      "featuredImageAlt": "PDF ファイルから読み順の整ったプレーンテキストを抽出",
+      "visualGuideAlt": "PDF から UTF-8 テキストを読み順通りに抽出する座標解析フロー",
+      "visualGuideCaption": "座標ソートによって不自然な改行と段組みの混在を解消し、きれいな UTF-8 を出力します。",
+      "excerpt": "PDF コピペでの改行崩れを解消。メモ・コード・AI プロンプト向けのきれいな UTF-8 テキストを抽出します。",
+      "readTime": "3 分",
+      "intro": [
+        "Word の書式までは不要で、メールや Markdown メモ、AI プロンプトへ貼れる純粋なテキストだけ欲しい場面はよくあります。",
+        "しかし通常の PDF 閲覧ソフトからのコピーは文中で改行が入り段組みも乱れがちです。この記事では PDF-Converter7 のローカル抽出手順を紹介します。"
+      ],
+      "sections": [
+        {
+          "heading": "PDF からの直接コピーが崩れる理由",
+          "paragraphs": [
+            "PDF は意味的な読み順ではなく描画命令の順番で文字断片を保存するため、Ctrl+C で行末に強制改行が入ります。",
+            "座標解析による抽出では X・Y 位置を読んで上から下・左から右へ並べ替え、自然なスペースと段落を復元します。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "文書分析やチャットとの連携",
+              "paragraphs": [
+                "フォント一覧やサイズ、頻出語を知りたい時は PDF Document Analysis、ページ引用付きの質問には Chat With PDF が便利です。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "手順：きれいなテキストをローカル抽出する",
+          "paragraphs": [
+            "数秒で再利用可能な UTF-8 テキストを取得できます："
+          ],
+          "bullets": [
+            "手順1：PDF to Text を開き .pdf を追加。",
+            "手順2：引用用にページ区切り線を入れるか選択。",
+            "手順3：ローカルで抽出を実行し文字数も確認。",
+            "手順4：ワンクリックでコピーまたは .txt 保存。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "実用例とスキャン PDF 対策",
+          "paragraphs": [
+            "研究や学習では論文テキストを AI PDF Summarizer・PDF to Notes・PDF Translator へ渡し、開発では仕様書を Markdown 化できます。",
+            "文字が出ない場合は画像スキャンなので、先に Tesseract WebAssembly の OCR PDF を実行してください。"
+          ],
+          "bullets": [
+            "そのまま引用する前に fi・fl などの合字をプレビューで確認しましょう。"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ローカル安全性とツールの使い分け",
+          "paragraphs": [
+            "未公開の原稿や法務資料はブラウザ内メモリだけに留まり外部へ送られません。純粋テキストは PDF to Text、書式付きは PDF to Word、スキャンは OCR PDF を選びます。"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "テキストを PDF に戻す",
+              "paragraphs": [
+                ".txt ファイルは Word to PDF に上げればきれいな A4 PDF へ再整形できます。"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": ".txt を落とさずコピーだけできますか？",
+          "answer": "はい。抽出後にスクロール可能なプレビューとワンクリックコピーが表示されます。"
+        },
+        {
+          "question": "スキャン PDF が空になるのはなぜですか？",
+          "answer": "文字データでなく画像だからです。OCR PDF で文字認識を行ってください。"
+        },
+        {
+          "question": "読み順は正しく保たれますか？",
+          "answer": "はい。ページ座標に基づき縦横へ並べ替えて段落を復元します。"
+        }
+      ],
+      "conclusion": [
+        "今すぐ [PDF をテキストに変換](/pdf-to-text) を開き、安全なローカル抽出をお試しください。"
+      ]
+    },
+    "ko": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "ko",
+      "slug": "pdf-text-chuchul-kkalkkeumhan-txt",
+      "title": "PDF 텍스트 변환: PDF 문서에서 깔끔한 텍스트 추출하기",
+      "shortTitle": "PDF 텍스트 추출 가이드",
+      "category": "변환 가이드",
+      "tags": [
+        "PDF 텍스트 변환",
+        "텍스트 추출",
+        "TXT",
+        "일반 텍스트"
+      ],
+      "seoTitle": "PDF 텍스트 변환: 깔끔한 UTF-8 텍스트 무료 추출",
+      "seoDescription": "줄바꿈 깨짐이나 다단 섞임 없이 모든 PDF에서 읽기 순서가 정확한 일반 텍스트(.txt UTF-8)를 브라우저 로컬에서 추출하고 복사하세요.",
+      "keywords": [
+        "PDF 텍스트 변환",
+        "PDF 텍스트 추출",
+        "PDF TXT 변환기",
+        "PDF 깔끔하게 복사"
+      ],
+      "featuredImageAlt": "PDF 파일에서 읽기 순서대로 정리된 일반 텍스트 추출",
+      "visualGuideAlt": "깔끔한 UTF-8을 생성하는 읽기 순서 기반 PDF 텍스트 추출 흐름",
+      "visualGuideCaption": "좌표 정렬로 끊어진 줄바꿈과 섞인 열을 정리해 깨끗한 UTF-8 텍스트를 추출합니다.",
+      "excerpt": "복사할 때마다 줄이 끊기는 불편을 끝내세요. 노트, 코드, AI 프롬프트용 UTF-8 텍스트를 로컬에서 바로 추출합니다.",
+      "readTime": "3분",
+      "intro": [
+        "Word 서식까지는 필요 없고 이메일, Markdown 노트, 연구 데이터베이스, AI 프롬프트에 바로 붙여 넣을 깔끔한 일반 텍스트만 원할 때가 많습니다.",
+        "하지만 일반 PDF 뷰어에서 복사하면 문장 중간에서 줄이 끊기거나 좌우 단이 뒤섞이기 쉽습니다. 이 가이드는 PDF-Converter7에서 로컬로 정확하게 추출하는 방법을 안내합니다."
+      ],
+      "sections": [
+        {
+          "heading": "PDF에서 직접 선택해 복사할 때 자주 깨지는 이유",
+          "paragraphs": [
+            "PDF는 의미 있는 읽기 순서가 아니라 그리기 명령이 나온 순서대로 단어 조각을 저장합니다. 그래서 Ctrl+C를 누르면 줄 끝마다 강제 줄바꿈이 끼어듭니다.",
+            "좌표 기반 추출은 모든 조각의 X, Y 위치를 읽어 위에서 아래, 왼쪽에서 오른쪽으로 정렬하고 가로 간격으로 띄어쓰기를 추론해 자연스러운 문단으로 다시 이어 붙입니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "문서 분석 및 채팅 도구와 함께 쓰기",
+              "paragraphs": [
+                "내장 글꼴, 페이지 크기, 읽기 시간, 빈출 키워드까지 보려면 PDF Document Analysis를 열고, 페이지 인용과 함께 질문하려면 Chat With PDF를 활용하세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 안내: PDF-Converter7에서 깔끔한 텍스트 추출",
+          "paragraphs": [
+            "서버 업로드 없이 몇 초 만에 재사용 가능한 UTF-8 텍스트를 얻으세요:"
+          ],
+          "bullets": [
+            "1단계: PDF-Converter7에서 PDF to Text를 열고 .pdf 파일을 올립니다.",
+            "2단계: 나중에 출처 페이지를 인용할지 정해 페이지 구분선을 선택합니다.",
+            "3단계: 추출을 누르면 브라우저가 줄·단어·글자 수를 로컬에서 계산합니다.",
+            "4단계: 한 번의 클릭으로 복사하거나 깔끔한 UTF-8 .txt 파일을 내려받습니다."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "실전 활용 사례와 스캔 PDF 문제 해결",
+          "paragraphs": [
+            "연구자와 학생은 논문 문단을 AI PDF Summarizer, PDF to Notes, PDF Translator로 바로 넘길 수 있고, 개발자는 정책과 기술 명세를 Markdown이나 스크립트로 손쉽게 정리할 수 있습니다.",
+            "선택 가능한 텍스트가 전혀 없다면 종이 스캔 이미지일 가능성이 높습니다. 먼저 Tesseract WebAssembly 기반의 OCR PDF를 실행하세요.",
+            "UTF-8 .txt 파일을 내려받은 뒤에는 메모장이나 코드 편집기에서 잠깐 열어 한글 깨짐 여부, 문단 간격, 페이지 구분선과 인용 위치가 정확한지 확인하세요. 그런 다음 마크다운 노트, 데이터베이스 적재 또는 AI 요약 프롬프트에 바로 붙여 넣어 깔끔하게 활용할 수 있습니다."
+          ],
+          "bullets": [
+            "인용문을 그대로 쓰기 전에는 fi나 fl 같은 합자 문자가 올바른지 미리보기에서 확인하세요."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "로컬 개인정보 보호와 용도별 도구 선택",
+          "paragraphs": [
+            "미공개 원고, 법률 의견서, 인터뷰 녹취록은 외부 서버로 나가지 않고 브라우저 메모리 안에만 머뭅니다. 일반 텍스트는 PDF to Text, 제목·표 서식 유지는 PDF to Word, 스캔 문서는 OCR PDF가 알맞습니다."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "추출한 텍스트를 다시 PDF로 만들기",
+              "paragraphs": [
+                "어떤 .txt 파일이든 Word to PDF에 올리면 깔끔한 A4 PDF 페이지로 다시 배치할 수 있습니다. 별도 설치 없이 Chrome, Edge, Safari, Firefox에서 바로 작동합니다."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": ".txt 파일을 받지 않고 바로 복사할 수 있나요?",
+          "answer": "네. 추출이 끝나면 스크롤 가능한 미리보기와 원클릭 텍스트 복사 버튼이 즉시 나타납니다."
+        },
+        {
+          "question": "스캔한 PDF에서 텍스트가 안 나오는 이유는?",
+          "answer": "스캔본은 문자 코드 대신 이미지 픽셀만 담고 있습니다. OCR PDF로 문자를 인식하세요."
+        },
+        {
+          "question": "자연스러운 읽기 순서가 유지되나요?",
+          "answer": "네. 페이지 좌표를 기준으로 세로·가로 정렬해 깔끔한 줄과 문단을 복원합니다."
+        }
+      ],
+      "conclusion": [
+        "메모와 AI 워크플로에 바로 쓸 UTF-8 텍스트를 몇 초 만에 추출하세요. 지금 [PDF 텍스트 변환](/pdf-to-text)을 무료로 열어 보세요."
+      ]
+    },
+    "hi": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "hi",
+      "slug": "pdf-se-text-nikalen-clean-txt",
+      "title": "PDF से टेक्स्ट: PDF दस्तावेज़ से साफ़ टेक्स्ट कैसे निकालें",
+      "shortTitle": "PDF से टेक्स्ट गाइड",
+      "category": "कन्वर्ज़न गाइड",
+      "tags": [
+        "PDF से टेक्स्ट",
+        "टेक्स्ट निकालें",
+        "TXT",
+        "प्लेन टेक्स्ट"
+      ],
+      "seoTitle": "PDF से टेक्स्ट: साफ़ UTF-8 टेक्स्ट मुफ़्त निकालें",
+      "seoDescription": "बिना टूटी लाइन ब्रेक या उलझे कॉलम के किसी भी PDF से व्यवस्थित प्लेन टेक्स्ट (.txt UTF-8) सीधे ब्राउज़र में निकालें और कॉपी करें।",
+      "keywords": [
+        "PDF से टेक्स्ट",
+        "PDF से टेक्स्ट निकालें",
+        "PDF से TXT कन्वर्टर",
+        "PDF से साफ़ टेक्स्ट कॉपी"
+      ],
+      "featuredImageAlt": "PDF फ़ाइलों से पढ़ने के सही क्रम में साफ़ प्लेन टेक्स्ट निकालना",
+      "visualGuideAlt": "साफ़ UTF-8 बनाने वाला रीडिंग-ऑर्डर PDF से टेक्स्ट पाइपलाइन",
+      "visualGuideCaption": "कोऑर्डिनेट सॉर्टिंग टूटी लाइन ब्रेक और उलझे कॉलम हटाकर साफ़ UTF-8 टेक्स्ट तैयार करती है।",
+      "excerpt": "PDF से कॉपी करते समय टूटी लाइनों से परेशान हैं? नोट्स, कोड व AI प्रॉम्प्ट के लिए साफ़ UTF-8 टेक्स्ट लोकली निकालना सीखें।",
+      "readTime": "3 मिनट",
+      "intro": [
+        "कई बार Word फ़ॉर्मेटिंग की ज़रूरत नहीं होती—आप सिर्फ़ ईमेल, Markdown नोट्स, डेटाबेस या AI प्रॉम्प्ट के लिए बिना छुपी टैग वाला साफ़ टेक्स्ट चाहते हैं।",
+        "लेकिन साधारण PDF व्यूअर से कॉपी करने पर वाक्य बीच में टूट जाते हैं और कॉलम मिल जाते हैं। यह गाइड PDF-Converter7 पर लोकली सही टेक्स्ट निकालना सिखाती है।"
+      ],
+      "sections": [
+        {
+          "heading": "PDF से सीधे कॉपी-पेस्ट करने पर टेक्स्ट क्यों बिगड़ता है",
+          "paragraphs": [
+            "PDF फ़ाइलें पढ़ने के क्रम के बजाय ड्राइंग कमांड के क्रम में टेक्स्ट टुकड़े रखती हैं, इसलिए Ctrl+C हर किनारे पर हार्ड लाइन ब्रेक डाल देता है।",
+            "कोऑर्डिनेट-आधारित एक्सट्रैक्शन हर हिस्से की X व Y स्थिति पढ़कर ऊपर से नीचे और बाएँ से दाएँ सजाता है तथा लगातार लाइनों को पैराग्राफ़ में जोड़ता है।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "डॉक्यूमेंट एनालिसिस और चैट से जोड़ें",
+              "paragraphs": [
+                "फ़ॉन्ट सूची, आकार, शब्द संख्या व मुख्य शब्दों हेतु PDF Document Analysis खोलें; पेज संदर्भ सहित सवाल पूछने हेतु Chat With PDF उपयोग करें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "स्टेप-बाय-स्टेप: PDF-Converter7 से साफ़ टेक्स्ट निकालें",
+          "paragraphs": [
+            "बिना सर्वर अपलोड कुछ सेकंड में UTF-8 टेक्स्ट पाएँ:"
+          ],
+          "bullets": [
+            "चरण 1: PDF to Text खोलें और अपनी .pdf फ़ाइल ड्रॉप करें।",
+            "चरण 2: संदर्भ के लिए पेज सेपरेटर हेडर रखना है या नहीं चुनें।",
+            "चरण 3: एक्सट्रैक्ट दबाएँ; शब्द और अक्षर संख्या लोकली दिखती है।",
+            "चरण 4: एक क्लिक में कॉपी करें या साफ़ UTF-8 .txt डाउनलोड करें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "उपयोगी उदाहरण और स्कैन PDF का हल",
+          "paragraphs": [
+            "छात्र व शोधकर्ता निकला हुआ टेक्स्ट AI PDF Summarizer, PDF to Notes या PDF Translator में उपयोग करते हैं। डेवलपर तकनीकी दस्तावेज़ तुरंत Markdown में बदल लेते हैं।",
+            "यदि कोई टेक्स्ट न दिखे तो फ़ाइल स्कैन इमेज है: पहले Tesseract WebAssembly आधारित OCR PDF चलाएँ।"
+          ],
+          "bullets": [
+            "हूबहू उद्धरण से पहले प्रीव्यू में fi या fl जैसे पुराने लिगेचर ज़रूर जाँच लें।"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "लोकल प्राइवेसी और सही टूल का चुनाव",
+          "paragraphs": [
+            "अप्रकाशित लेख, कानूनी दस्तावेज़ और इंटरव्यू पूरी तरह ब्राउज़र RAM में रहते हैं। साफ़ टेक्स्ट के लिए PDF to Text, स्टाइल के लिए PDF to Word और स्कैन के लिए OCR PDF चुनें।"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "प्लेन टेक्स्ट से वापस PDF बनाएँ",
+              "paragraphs": [
+                "किसी भी .txt फ़ाइल को Word to PDF में डालकर व्यवस्थित A4 PDF पेज तैयार किए जा सकते हैं।"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या .txt डाउनलोड किए बिना टेक्स्ट कॉपी हो सकता है?",
+          "answer": "हाँ। एक्सट्रैक्शन पूरा होते ही स्क्रॉल करने लायक प्रीव्यू और एक-क्लिक कॉपी बटन आ जाता है।"
+        },
+        {
+          "question": "स्कैन PDF पर टेक्स्ट खाली क्यों दिखता है?",
+          "answer": "स्कैन फ़ाइल में अक्षरों के बजाय पिक्सेल होते हैं; OCR PDF से टेक्स्ट पहचानें।"
+        },
+        {
+          "question": "क्या पढ़ने का क्रम सही रहता है?",
+          "answer": "हाँ। टेक्स्ट टुकड़ों को पेज कोऑर्डिनेट से ऊपर-नीचे व बाएँ-दाएँ सजाकर पैराग्राफ़ जोड़े जाते हैं।"
+        }
+      ],
+      "conclusion": [
+        "नोट्स और AI के लिए सेकंडों में साफ़ UTF-8 टेक्स्ट निकालें। अभी [PDF से टेक्स्ट](/pdf-to-text) खोलें।"
+      ]
+    },
+    "tr": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "tr",
+      "slug": "pdf-metin-cikarma-temiz-txt",
+      "title": "PDF'den Metne: PDF Belgelerinden Temiz Metin Çıkarma",
+      "shortTitle": "PDF Metin Çıkarma Rehberi",
+      "category": "Dönüştürme Rehberleri",
+      "tags": [
+        "PDF'den metne",
+        "Metin çıkarma",
+        "TXT",
+        "Düz metin"
+      ],
+      "seoTitle": "PDF'den Metne: Temiz UTF-8 Metin Çıkarın",
+      "seoDescription": "Kırık satır sonları veya karışık sütunlar olmadan herhangi bir PDF'den düzenli düz metin (.txt UTF-8) çıkarın; tarayıcıda yerel kopyalayın.",
+      "keywords": [
+        "PDF'den metne",
+        "PDF metin çıkarma",
+        "PDF TXT dönüştürücü",
+        "PDF'den temiz metin kopyala"
+      ],
+      "featuredImageAlt": "PDF dosyalarından okuma sırasına uygun temiz düz metin çıkarma",
+      "visualGuideAlt": "Temiz UTF-8 üreten okuma sırası odaklı PDF'den Metne hattı",
+      "visualGuideCaption": "Koordinat sıralaması, UTF-8 metin çıkarırken bozuk satır sonlarını ve karışık sütunları ortadan kaldırır.",
+      "excerpt": "PDF kopyalarken bozulan satır sonlarına son verin. Notlar, kod ve yapay zekâ istemleri için temiz UTF-8 metin çıkarın.",
+      "readTime": "3 dk",
+      "intro": [
+        "Bazen Word biçimlendirmesi gereksizdir; yalnızca bir e-postaya, Markdown notuna, veritabanına veya yapay zekâ istemine yapıştırabileceğiniz tertemiz düz metin istersiniz.",
+        "Ancak standart PDF görüntüleyiciden kopyalamak cümleleri satır ortasında böler ve sütunları birbirine karıştırır. Bu rehber PDF-Converter7'de yerel ve düzenli metin çıkarmayı anlatır."
+      ],
+      "sections": [
+        {
+          "heading": "PDF İçinden Doğrudan Kopyala-Yapıştır Neden Bozulur?",
+          "paragraphs": [
+            "PDF dosyaları metin parçalarını mantıklı okuma sırasına göre değil, çizim komutlarının çıktığı sıraya göre saklar; bu yüzden Ctrl+C her kenarda sert satır sonu ekler.",
+            "Koordinat duyarlı çıkarma her parçanın X ve Y konumunu okur, yukarıdan aşağıya ve soldan sağa sıralar, boşlukları hesaplar ve ardışık satırları düzgün paragraflarda birleştirir."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Belge Analizi ve Sohbet ile Birleştirin",
+              "paragraphs": [
+                "Gömülü yazı tipleri, sayfa ölçüleri, okuma süresi ve anahtar kelimeler için PDF Document Analysis açın; sayfa kaynaklı sorular için Chat With PDF kullanın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım Adım: PDF-Converter7 ile Temiz Metin Çıkarma",
+          "paragraphs": [
+            "Sunucuya yüklemeden saniyeler içinde kullanılabilir UTF-8 metin alın:"
+          ],
+          "bullets": [
+            "Adım 1: PDF-Converter7 üzerinde PDF to Text aracını açın ve .pdf dosyanızı ekleyin.",
+            "Adım 2: İsterseniz alıntı kolaylığı için sayfa ayırıcı başlıklarını seçin.",
+            "Adım 3: Çıkarmayı başlatın; kelime ve karakter sayısı yerelde hesaplanır.",
+            "Adım 4: Tek tıkla kopyalayın veya temiz UTF-8 .txt dosyasını indirin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Pratik Örnekler ve Taranmış PDF Çözümü",
+          "paragraphs": [
+            "Araştırmacılar ve öğrenciler makale metinlerini AI PDF Summarizer, PDF to Notes veya PDF Translator araçlarına aktarır. Geliştiriciler şartname ve politikaları hızla Markdown'a taşır.",
+            "Hiç seçilebilir metin görünmüyorsa belge büyük olasılıkla taranmış bir görüntüdür: önce Tesseract WebAssembly tabanlı OCR PDF çalıştırın.",
+            "UTF-8 kodlamalı .txt dosyasını indirdikten sonra metin düzenleyicide kısaca açarak Türkçe karakterlerin, paragraf boşluklarının ve sayfa ayırıcıların düzgün göründüğünü doğrulayın. Ardından içeriği not uygulamalarına veya özetleme araçlarına güvenle aktarabilirsiniz."
+          ],
+          "bullets": [
+            "Birebir alıntı yapmadan önce önizlemede fi veya fl gibi eski bitişik harfleri kontrol edin."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Yerel Gizlilik ve Doğru Araç Seçimi",
+          "paragraphs": [
+            "Yayınlanmamış taslaklar, hukuki raporlar ve röportaj kayıtları tamamen tarayıcı RAM belleğinizde kalır. Düz metin için PDF to Text, biçim korumak için PDF to Word, taramalar için OCR PDF kullanın."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Düz Metni Yeniden PDF Yapmak",
+              "paragraphs": [
+                "Herhangi bir .txt dosyasını Word to PDF aracına yükleyerek düzenli A4 PDF sayfalarına çevirebilirsiniz. Kayıt gerekmeden Chrome, Edge, Safari ve Firefox üzerinde çalışır."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": ".txt indirmeden metni kopyalayabilir miyim?",
+          "answer": "Evet. Çıkarma biter bitmez kaydırılabilir önizleme ve tek tıkla Metni Kopyala düğmesi belirir."
+        },
+        {
+          "question": "Taranmış PDF neden bazen boş çıkar?",
+          "answer": "Tarama dosyaları karakter değil görüntü pikseli içerir; metni tanımak için OCR PDF aracını kullanın."
+        },
+        {
+          "question": "Okuma sırası doğru korunuyor mu?",
+          "answer": "Evet. Metin parçaları sayfa koordinatlarına göre dikey ve yatay sıralanarak paragraflar birleştirilir."
+        }
+      ],
+      "conclusion": [
+        "Notlar ve yapay zekâ için saniyeler içinde akıcı UTF-8 metin çıkarın. Şimdi [PDF'den Metne](/pdf-to-text) aracını ücretsiz açın."
+      ]
+    },
+    "pl": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "pl",
+      "slug": "pdf-na-tekst-wyodrebnij-czysty-txt",
+      "title": "PDF na tekst: wyodrębnianie czystego tekstu z dokumentów PDF",
+      "shortTitle": "Poradnik PDF na tekst",
+      "category": "Poradniki konwersji",
+      "tags": [
+        "PDF na tekst",
+        "Wyodrębnij tekst",
+        "TXT",
+        "Zwykły tekst"
+      ],
+      "seoTitle": "PDF na tekst: Wyodrębnij czysty tekst UTF-8",
+      "seoDescription": "Wyciągaj uporządkowany tekst (.txt UTF-8) z dowolnego PDF bez zerwanych wierszy i pomieszanych kolumn — lokalnie z szybkim kopiowaniem.",
+      "keywords": [
+        "PDF na tekst",
+        "wyodrębnij tekst z PDF",
+        "konwerter PDF na TXT",
+        "czysty tekst z PDF"
+      ],
+      "featuredImageAlt": "Wyodrębnianie czystego tekstu w kolejności czytania z plików PDF",
+      "visualGuideAlt": "Proces PDF na tekst według kolejności czytania generujący czysty UTF-8",
+      "visualGuideCaption": "Sortowanie według współrzędnych usuwa połamane wiersze i pomieszane kolumny przy eksporcie UTF-8.",
+      "excerpt": "Koniec z połamanymi wierszami podczas kopiowania. Wyodrębnij płynny tekst UTF-8 do notatek, kodu i promptów AI.",
+      "readTime": "3 min",
+      "intro": [
+        "Czasem formatowanie Worda jest zbędne — potrzebujesz po prostu czystego tekstu do e-maila, notatki Markdown, bazy danych lub zapytania AI bez ukrytych znaczników.",
+        "Jednak kopiowanie prosto z czytnika PDF często przerywa zdania w połowie i miesza kolumny. Ten poradnik pokazuje uporządkowaną lokalną ekstrakcję w PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Dlaczego zwykłe kopiowanie z PDF zawodzi",
+          "paragraphs": [
+            "Pliki PDF przechowują fragmenty tekstu w kolejności rysowania zamiast logicznego czytania, dlatego Ctrl+C wstawia twarde podziały wierszy na każdym marginesie.",
+            "Ekstrakcja współrzędnych odczytuje pozycje X i Y każdego fragmentu, sortuje z góry na dół oraz od lewej do prawej, wylicza odstępy i łączy wiersze w płynne akapity."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Połączenie z analizą dokumentu i czatem",
+              "paragraphs": [
+                "Aby sprawdzić czcionki, wymiary stron, czas czytania i słowa kluczowe, otwórz PDF Document Analysis. Do pytań z cytatami stron wybierz Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: czysty tekst w PDF-Converter7",
+          "paragraphs": [
+            "Uzyskaj gotowy tekst UTF-8 w kilka sekund bez wysyłania pliku:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz PDF to Text w PDF-Converter7 i wgraj swój plik .pdf.",
+            "Krok 2: Zdecyduj, czy dodać separatory stron do późniejszych cytatów.",
+            "Krok 3: Uruchom; liczba słów i znaków oblicza się lokalnie.",
+            "Krok 4: Skopiuj jednym kliknięciem lub pobierz plik UTF-8 .txt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Przykłady użycia i skanowane PDF-y",
+          "paragraphs": [
+            "Badacze i studenci przekazują tekst artykułów do AI PDF Summarizer, PDF to Notes lub PDF Translator. Programiści przenoszą specyfikacje i polityki bezpośrednio do Markdown.",
+            "Jeśli brak wykrytego tekstu, plik prawdopodobnie jest skanem: najpierw uruchom OCR PDF z Tesseract WebAssembly.",
+            "Po pobraniu pliku .txt w kodowaniu UTF-8 otwórz go na chwilę w edytorze tekstu, aby sprawdzić polskie znaki diakrytyczne, podział akapitów oraz nagłówki przed wklejeniem treści do notatek lub narzędzi podsumowujących."
+          ],
+          "bullets": [
+            "Przed dosłownym cytowaniem sprawdź w podglądzie starsze ligatury takie jak fi lub fl."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Prywatność lokalna i dobór odpowiedniego narzędzia",
+          "paragraphs": [
+            "Niepublikowane rękopisy, pisma prawne i transkrypcje wywiadów zostają w pamięci RAM przeglądarki bez kontaktu z serwerem. Do czystego tekstu użyj PDF to Text, dla stylów PDF to Word, a dla skanów OCR PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Zamiana czystego tekstu z powrotem na PDF",
+              "paragraphs": [
+                "Dowolny plik .txt możesz wgrać do Word to PDF, aby ułożyć równe strony A4. Wszystko działa w Chrome, Edge, Safari i Firefox bez rejestracji."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy skopiuję tekst bez pobierania pliku .txt?",
+          "answer": "Tak. Po zakończeniu pojawia się podgląd z przewijaniem oraz przycisk Kopiuj tekst jednym kliknięciem."
+        },
+        {
+          "question": "Dlaczego skanowany PDF nie zwraca żadnego tekstu?",
+          "answer": "Skany przechowują piksele zamiast znaków; użyj OCR PDF, aby rozpoznać treść."
+        },
+        {
+          "question": "Czy zachowana jest właściwa kolejność czytania?",
+          "answer": "Tak. Fragmenty sortowane są pionowo i poziomo według współrzędnych na stronie."
+        }
+      ],
+      "conclusion": [
+        "Wyodrębniaj płynny tekst UTF-8 do notatek i AI w kilka sekund. Otwórz [PDF na tekst](/pdf-to-text) bezpłatnie i prywatnie."
+      ]
+    },
+    "id": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "id",
+      "slug": "pdf-ke-teks-ekstrak-txt-bersih",
+      "title": "PDF ke Teks: Cara Ekstrak Teks Bersih dari Dokumen PDF",
+      "shortTitle": "Panduan PDF ke Teks",
+      "category": "Panduan Konversi",
+      "tags": [
+        "PDF ke teks",
+        "Ekstrak teks",
+        "TXT",
+        "Teks polos"
+      ],
+      "seoTitle": "PDF ke Teks: Ekstrak Teks UTF-8 Bersih Gratis",
+      "seoDescription": "Ekstrak teks polos rapi (.txt UTF-8) dari PDF mana pun tanpa jeda baris putus atau kolom tercampur—lokal di peramban dengan salin cepat.",
+      "keywords": [
+        "PDF ke teks",
+        "ekstrak teks dari PDF",
+        "konverter PDF ke TXT",
+        "salin teks bersih PDF"
+      ],
+      "featuredImageAlt": "Ekstraksi teks polos sesuai urutan baca dari file PDF",
+      "visualGuideAlt": "Alur ekstraksi PDF ke Teks berdasarkan urutan baca menghasilkan UTF-8 bersih",
+      "visualGuideCaption": "Pengurutan koordinat menghilangkan baris patah dan kolom acak saat mengekstrak UTF-8.",
+      "excerpt": "Hilangkan baris patah saat menyalin dari PDF. Ekstrak teks UTF-8 rapi untuk catatan, skrip, dan prompt AI.",
+      "readTime": "3 menit",
+      "intro": [
+        "Terkadang format Word tidak diperlukan—Anda hanya butuh teks polos rapi untuk email, catatan Markdown, basis data, atau prompt AI tanpa tag tersembunyi.",
+        "Namun menyalin langsung dari penampil PDF sering memotong kalimat di tengah baris dan mencampur kolom. Panduan ini menjelaskan ekstraksi rapi lokal di PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Salin-Tempel Langsung dari PDF Sering Berantakan",
+          "paragraphs": [
+            "File PDF menyimpan potongan teks sesuai urutan gambar bukan urutan baca logis, sehingga Ctrl+C menyisipkan enter keras di tiap ujung margin.",
+            "Ekstraksi berbasis koordinat membaca posisi X dan Y tiap potongan, mengurutkannya dari atas ke bawah serta kiri ke kanan, lalu menggabungkan baris berurutan menjadi paragraf utuh."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Gabungkan dengan Analisis Dokumen dan Chat",
+              "paragraphs": [
+                "Untuk memeriksa daftar font, dimensi halaman, estimasi baca, dan kata kunci buka PDF Document Analysis. Untuk tanya jawab dengan kutipan halaman gunakan Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Ekstrak Teks Bersih di PDF-Converter7",
+          "paragraphs": [
+            "Dapatkan teks UTF-8 siap pakai dalam hitungan detik tanpa unggah:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka PDF to Text di PDF-Converter7 lalu masukkan file .pdf Anda.",
+            "Langkah 2: Pilih apakah pemisah halaman perlu ditampilkan untuk referensi.",
+            "Langkah 3: Jalankan ekstraksi; jumlah kata dan karakter dihitung secara lokal.",
+            "Langkah 4: Salin sekali klik atau unduh file UTF-8 .txt bersih."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktis dan Solusi PDF Hasil Pindai",
+          "paragraphs": [
+            "Peneliti dan pelajar dapat meneruskan teks artikel ke AI PDF Summarizer, PDF to Notes, atau PDF Translator. Pengembang juga cepat mengubah spesifikasi menjadi Markdown.",
+            "Jika tidak ada teks yang terbaca, file biasanya berupa hasil pindai gambar: jalankan dulu OCR PDF berbasis Tesseract WebAssembly."
+          ],
+          "bullets": [
+            "Periksa ligatur lama seperti fi atau fl pada pratinjau sebelum mengutip secara persis."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Lokal dan Pilihan Alat Terbaik",
+          "paragraphs": [
+            "Naskah rahasia, dokumen hukum, dan transkrip wawancara tetap berada di RAM peramban tanpa menyentuh server luar. Pilih PDF to Text untuk teks polos, PDF to Word untuk gaya dokumen, dan OCR PDF untuk pindaian."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kembalikan Teks Polos Menjadi PDF",
+              "paragraphs": [
+                "Unggah file .txt mana pun ke Word to PDF untuk merapikannya kembali ke halaman A4. Semuanya bekerja di Chrome, Edge, Safari, dan Firefox tanpa daftar."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bisakah menyalin teks tanpa mengunduh file .txt?",
+          "answer": "Ya. Pratinjau gulir dan tombol Salin Teks satu klik langsung tersedia setelah selesai."
+        },
+        {
+          "question": "Mengapa PDF hasil pindai tampak kosong?",
+          "answer": "Hasil pindai memuat piksel gambar bukan karakter; gunakan OCR PDF untuk mengenalinya."
+        },
+        {
+          "question": "Apakah urutan baca tetap terjaga?",
+          "answer": "Ya. Potongan teks diurutkan vertikal dan horizontal berdasarkan koordinat halaman."
+        }
+      ],
+      "conclusion": [
+        "Ekstrak teks UTF-8 mengalir untuk catatan dan AI dalam hitungan detik. Buka [PDF ke Teks](/pdf-to-text) gratis dan privat sekarang."
+      ]
+    },
+    "th": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "th",
+      "slug": "pdf-pen-khokhwam-dueng-txt-saat",
+      "title": "PDF เป็นข้อความ: ดึงข้อความสะอาดจากไฟล์ PDF",
+      "shortTitle": "คู่มือดึงข้อความ PDF",
+      "category": "คู่มือการแปลงไฟล์",
+      "tags": [
+        "PDF เป็นข้อความ",
+        "ดึงข้อความ",
+        "TXT",
+        "ข้อความล้วน"
+      ],
+      "seoTitle": "PDF เป็นข้อความ: ดึงไฟล์ UTF-8 สะอาดฟรี",
+      "seoDescription": "ดึงข้อความล้วนเรียงลำดับถูกต้อง (.txt UTF-8) จาก PDF โดยไม่ขึ้นบรรทัดใหม่มั่วหรือคอลัมน์ปนกัน ทำงานในเบราว์เซอร์พร้อมปุ่มคัดลอกทันที",
+      "keywords": [
+        "PDF เป็นข้อความ",
+        "ดึงข้อความจาก PDF",
+        "แปลง PDF เป็น TXT",
+        "คัดลอกข้อความ PDF"
+      ],
+      "featuredImageAlt": "การดึงข้อความล้วนตามลำดับการอ่านจากไฟล์ PDF",
+      "visualGuideAlt": "ขั้นตอนดึงข้อความ PDF ตามลำดับการอ่านเป็นไฟล์ UTF-8 สะอาด",
+      "visualGuideCaption": "การจัดเรียงพิกัดช่วยตัดปัญหาขึ้นบรรทัดขาดและคอลัมน์สลับเมื่อส่งออก UTF-8",
+      "excerpt": "เลิกปวดหัวกับบรรทัดขาดตอนก๊อปปี้จาก PDF ดึงข้อความ UTF-8 สะอาดไว้ใช้กับโน้ต โค้ด และ AI ได้ทันที",
+      "readTime": "3 นาที",
+      "intro": [
+        "บางครั้งคุณไม่ต้องการรูปแบบ Word แค่อยากได้ข้อความล้วนเพื่อวางในอีเมล โน้ต Markdown หรือ AI",
+        "แต่การก๊อปปี้จากโปรแกรมอ่าน PDF มักตัดบรรทัดกลางประโยค คู่มือนี้สอนดึงข้อความอย่างเป็นระเบียบในเครื่องบน PDF-Converter7"
+      ],
+      "sections": [
+        {
+          "heading": "ทำไมการคัดลอกตรงจาก PDF มักพัง",
+          "paragraphs": [
+            "PDF เก็บเศษข้อความตามลำดับการวาดไม่ใช่ลำดับการอ่าน Ctrl+C จึงแทรกการขึ้นบรรทัดใหม่ทุกขอบหน้า",
+            "ระบบอ่านพิกัด X และ Y จะจัดเรียงจากบนลงล่างและซ้ายไปขวา พร้อมเชื่อมบรรทัดให้เป็นย่อหน้าที่ต่อเนื่อง"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "ใช้ร่วมกับเครื่องมือวิเคราะห์เอกสาร",
+              "paragraphs": [
+                "ดูฟอนต์ ขนาด และคำสำคัญด้วย PDF Document Analysis หรือถามตอบพร้อมอ้างอิงหน้าด้วย Chat With PDF"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "ขั้นตอนดึงข้อความสะอาดใน PDF-Converter7",
+          "paragraphs": [
+            "ได้ข้อความ UTF-8 พร้อมใช้งานในไม่กี่วินาที:"
+          ],
+          "bullets": [
+            "ขั้น 1: เปิด PDF to Text และวางไฟล์ .pdf",
+            "ขั้น 2: เลือกว่าจะใส่ตัวคั่นหน้าเพื่อใช้อ้างอิงหรือไม่",
+            "ขั้น 3: กดดึงข้อความ ระบบนับคำและอักขระในเครื่อง",
+            "ขั้น 4: คัดลอกคลิกเดียวหรือโหลดไฟล์ .txt UTF-8"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ตัวอย่างใช้งานและเอกสารสแกน",
+          "paragraphs": [
+            "นักวิจัยส่งบทความต่อไปยัง AI PDF Summarizer หรือ PDF Translator ได้ทันที หากไม่มีข้อความให้ใช้ OCR PDF ก่อน",
+            "หลังจากดาวน์โหลดไฟล์ข้อความ .txt แบบ UTF-8 แล้ว แนะนำให้เปิดตรวจในโปรแกรมแก้ไขข้อความสักครู่เพื่อเช็กสระ วรรณยุกต์ภาษาไทย การเว้นย่อหน้า และตัวคั่นหน้าก่อนนำไปวางในโน้ต รายงาน หรือใช้ร่วมกับเครื่องมือสรุปด้วย AI อย่างแม่นยำ"
+          ],
+          "bullets": [
+            "ตรวจสอบอักษรเชื่อมอย่าง fi หรือ fl ในตัวอย่างก่อนอ้างอิง"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "ความเป็นส่วนตัวและตัวเลือกที่เหมาะสม",
+          "paragraphs": [
+            "เอกสารสำคัญอยู่ใน RAM เบราว์เซอร์ทั้งหมด ใช้ PDF to Text สำหรับข้อความล้วน PDF to Word เพื่อจัดรูปแบบ และ OCR PDF สำหรับงานสแกน"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "แปลงข้อความกลับเป็น PDF",
+              "paragraphs": [
+                "อัปโหลดไฟล์ .txt เข้า Word to PDF เพื่อจัดหน้า A4 สะอาดตา"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "คัดลอกโดยไม่โหลดไฟล์ .txt ได้ไหม",
+          "answer": "ได้ มีหน้าต่างตัวอย่างและปุ่มคัดลอกทันทีหลังดึงเสร็จ"
+        },
+        {
+          "question": "ทำไมไฟล์สแกนถึงไม่มีข้อความ",
+          "answer": "ไฟล์สแกนเป็นพิกเซลภาพไม่ใช่ตัวอักษร ต้องใช้ OCR PDF ก่อน"
+        },
+        {
+          "question": "ลำดับการอ่านถูกต้องไหม",
+          "answer": "ถูกต้อง ระบบเรียงตามพิกัดแนวตั้งและแนวนอนของหน้า"
+        }
+      ],
+      "conclusion": [
+        "ดึงข้อความ UTF-8 ลื่นไหลได้ในไม่กี่วินาที เปิด [PDF เป็นข้อความ](/pdf-to-text) ฟรีและปลอดภัยทันที"
+      ]
+    },
+    "vi": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "vi",
+      "slug": "pdf-sang-van-ban-trich-xuat-txt-sach",
+      "title": "PDF sang văn bản: Trích xuất chữ sạch từ PDF",
+      "shortTitle": "Hướng dẫn PDF sang văn bản",
+      "category": "Hướng dẫn chuyển đổi",
+      "tags": [
+        "PDF sang văn bản",
+        "Trích xuất chữ",
+        "TXT",
+        "Văn bản thuần"
+      ],
+      "seoTitle": "PDF sang văn bản: Trích xuất UTF-8 sạch miễn phí",
+      "seoDescription": "Trích xuất văn bản thuần đúng thứ tự (.txt UTF-8) từ PDF không còn gãy dòng hay trộn cột ngay trên trình duyệt kèm nút sao chép nhanh.",
+      "keywords": [
+        "PDF sang văn bản",
+        "trích xuất chữ từ PDF",
+        "chuyển PDF sang TXT",
+        "sao chép văn bản PDF sạch"
+      ],
+      "featuredImageAlt": "Trích xuất văn bản thuần đúng thứ tự đọc từ tệp PDF",
+      "visualGuideAlt": "Quy trình PDF sang Văn bản theo thứ tự đọc xuất UTF-8 sạch",
+      "visualGuideCaption": "Sắp xếp tọa độ loại bỏ ngắt dòng gãy và trộn cột khi xuất UTF-8.",
+      "excerpt": "Bỏ ngay lỗi xuống dòng gãy khi sao chép PDF. Trích xuất UTF-8 mượt mà cho ghi chú, mã lệnh và AI.",
+      "readTime": "3 phút",
+      "intro": [
+        "Đôi khi bạn không cần định dạng Word, chỉ cần chữ thuần dán vào email, ghi chú Markdown hay AI.",
+        "Nhưng sao chép trực tiếp hay cắt ngang câu và trộn cột. Bài này chỉ cách trích xuất đúng thứ tự cục bộ trên PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Vì sao sao chép thẳng từ PDF thường bị lỗi",
+          "paragraphs": [
+            "PDF lưu mảnh chữ theo thứ tự vẽ chứ không theo mạch đọc, khiến Ctrl+C chèn ngắt dòng cứng cuối mỗi lề.",
+            "Trích xuất tọa độ đọc vị trí X và Y, sắp từ trên xuống dưới, trái sang phải và nối lại thành đoạn mạch lạc."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kết hợp phân tích tài liệu và trò chuyện",
+              "paragraphs": [
+                "Xem phông, kích thước và từ khóa qua PDF Document Analysis, hoặc hỏi đáp kèm trích dẫn trang bằng Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước trích xuất văn bản trên PDF-Converter7",
+          "paragraphs": [
+            "Nhận văn bản UTF-8 trong vài giây không cần tải lên:"
+          ],
+          "bullets": [
+            "Bước 1: Mở PDF to Text và thả tệp .pdf.",
+            "Bước 2: Chọn có thêm dấu phân trang để trích dẫn hay không.",
+            "Bước 3: Chạy để đếm từ và ký tự cục bộ.",
+            "Bước 4: Sao chép một chạm hoặc tải .txt UTF-8."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Ví dụ thực tế và xử lý PDF scan",
+          "paragraphs": [
+            "Nhà nghiên cứu đưa bài báo sang AI PDF Summarizer hoặc PDF Translator. Nếu tệp không có chữ thì hãy chạy OCR PDF trước."
+          ],
+          "bullets": [
+            "Kiểm tra các ký tự ghép cũ như fi, fl trong khung xem trước khi trích dẫn."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Bảo mật cục bộ và chọn công cụ phù hợp",
+          "paragraphs": [
+            "Bản thảo và hồ sơ mật luôn nằm trong RAM trình duyệt. Chọn PDF to Text cho chữ thuần, PDF to Word giữ bố cục và OCR PDF cho bản scan."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Đưa chữ thuần trở lại PDF",
+              "paragraphs": [
+                "Tải tệp .txt vào Word to PDF để xuất lại các trang A4 gọn đẹp."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có sao chép được mà không tải .txt không?",
+          "answer": "Có. Khung xem trước và nút sao chép nhanh xuất hiện ngay khi hoàn tất."
+        },
+        {
+          "question": "Vì sao PDF scan không hiện chữ?",
+          "answer": "Bản scan lưu ảnh chứ không lưu ký tự; hãy dùng OCR PDF để nhận dạng."
+        },
+        {
+          "question": "Thứ tự đọc có chuẩn xác không?",
+          "answer": "Có. Các đoạn được xếp dọc ngang đúng theo tọa độ từng trang."
+        }
+      ],
+      "conclusion": [
+        "Trích xuất văn bản UTF-8 sạch cho ghi chú và AI chỉ mất vài giây. Mở [PDF sang văn bản](/pdf-to-text) miễn phí ngay."
+      ]
+    },
+    "sv": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "sv",
+      "slug": "pdf-till-text-extrahera-ren-txt",
+      "title": "PDF till text: extrahera ren text ur PDF-dokument",
+      "shortTitle": "Guide PDF till text",
+      "category": "Konverteringsguider",
+      "tags": [
+        "PDF till text",
+        "Extrahera text",
+        "TXT",
+        "Ren text"
+      ],
+      "seoTitle": "PDF till text: Extrahera ren UTF-8-text gratis",
+      "seoDescription": "Hämta ordnad ren text (.txt UTF-8) från valfri PDF utan brutna radbyten eller blandade spalter lokalt i webbläsaren med snabbkopiering.",
+      "keywords": [
+        "PDF till text",
+        "extrahera text från PDF",
+        "PDF till TXT konverterare",
+        "kopiera ren text PDF"
+      ],
+      "featuredImageAlt": "Extraktion av ren oformaterad text i läsordning från PDF-filer",
+      "visualGuideAlt": "PDF-till-text-flöde i läsordning som ger ren UTF-8",
+      "visualGuideCaption": "Koordinatsortering tar bort trasiga radbrytningar och blandade kolumner vid UTF-8-export.",
+      "excerpt": "Slipp trasiga radbyten när du kopierar från PDF. Extrahera ren UTF-8-text för anteckningar, kod och AI-prompter.",
+      "readTime": "3 min",
+      "intro": [
+        "Ibland behövs ingen Word-formatering alls — bara ren text som kan klistras in i e-post, Markdown-anteckningar, databaser eller AI-prompter utan dolda taggar.",
+        "Men att kopiera direkt ur en PDF-läsare kapar ofta meningar mitt i och blandar spalter. Den här guiden visar ordnad lokal extraktion i PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Varför direkt kopiering från PDF ofta misslyckas",
+          "paragraphs": [
+            "PDF-filer sparar textfragment i ritordning snarare än logisk läsordning, vilket får Ctrl+C att lägga in hårda radbrytningar vid varje marginal.",
+            "Koordinatmedveten extraktion läser X- och Y-lägen, sorterar uppifrån och ned samt vänster till höger, räknar ut mellanslag och syr ihop rader till hela stycken."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Kombinera med dokumentanalys och chatt",
+              "paragraphs": [
+                "Vill du se typsnitt, sidmått, lästid och nyckelord öppnar du PDF Document Analysis. För frågor med sidhänvisning använder du Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: hämta ren text i PDF-Converter7",
+          "paragraphs": [
+            "Få återanvändbar UTF-8-text på sekunder utan uppladdning:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna PDF to Text på PDF-Converter7 och ladda upp din .pdf.",
+            "Steg 2: Välj om sidavgränsare ska ingå för enklare citat.",
+            "Steg 3: Starta; ord och tecken räknas helt lokalt i webbläsaren.",
+            "Steg 4: Kopiera med ett klick eller ladda ned filen UTF-8 .txt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktiska exempel och skannade PDF-filer",
+          "paragraphs": [
+            "Forskare och studenter skickar artikeltext vidare till AI PDF Summarizer, PDF to Notes eller PDF Translator. Utvecklare flyttar riktlinjer och specifikationer direkt till Markdown.",
+            "Saknas markerbar text är PDF:en troligen en bildskanning: kör den först genom OCR PDF med Tesseract WebAssembly.",
+            "Efter att du laddat ner .txt-filen i UTF-8 bör du snabbt öppna den i en textredigerare för att kontrollera å, ä, ö, styckebrytningar och sidavgränsare innan du klistrar in innehållet i anteckningar, databaser eller sammanfattningsverktyg."
+          ],
+          "bullets": [
+            "Kontrollera äldre ligaturer som fi eller fl i förhandsvisningen före ordagranna citat."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Lokal integritet och rätt verktyg för jobbet",
+          "paragraphs": [
+            "Opublicerade manus, intervjuer och juridiska handlingar stannar strikt i webbläsarens RAM-minne. Välj PDF to Text för ren text, PDF to Word för layout och OCR PDF för pappersskanningar."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Tillbaka från ren text till PDF",
+              "paragraphs": [
+                "Ladda upp valfri .txt-fil i Word to PDF för snygga A4-sidor. Det fungerar i Chrome, Edge, Safari och Firefox utan konto."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan jag kopiera texten utan att ladda ned .txt?",
+          "answer": "Ja. En rullningsbar förhandsvisning och knapp för snabbkopiering visas direkt när allt är klart."
+        },
+        {
+          "question": "Varför saknas text ibland i skannade PDF-filer?",
+          "answer": "Skanningar lagrar bildpixlar i stället för teckenkod; använd OCR PDF för textigenkänning."
+        },
+        {
+          "question": "Bevaras naturlig läsordning?",
+          "answer": "Ja. Fragmenten sorteras lodrätt och vågrätt efter sidornas koordinater."
+        }
+      ],
+      "conclusion": [
+        "Hämta flytande UTF-8-text för anteckningar och AI på sekunder. Öppna [PDF till text](/pdf-to-text) gratis och privat."
+      ]
+    },
+    "ca": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "ca",
+      "slug": "pdf-a-text-extreure-txt-net",
+      "title": "PDF a text: extreure text net de documents PDF",
+      "shortTitle": "Guia PDF a text net",
+      "category": "Guies de conversió",
+      "tags": [
+        "PDF a text",
+        "Extreure text",
+        "TXT",
+        "Text pla"
+      ],
+      "seoTitle": "PDF a text: Extreu text UTF-8 net gratis",
+      "seoDescription": "Extreu text pla ordenat (.txt UTF-8) de qualsevol PDF sense salts de línia trencats ni columnes barrejades localment al navegador.",
+      "keywords": [
+        "PDF a text",
+        "extreure text de PDF",
+        "convertir PDF a TXT",
+        "copiar text net PDF"
+      ],
+      "featuredImageAlt": "Extracció de text pla ordenat des de fitxers PDF",
+      "visualGuideAlt": "Flux PDF a Text per ordre de lectura generant UTF-8 net",
+      "visualGuideCaption": "L'ordenació per coordenades elimina salts trencats i columnes barrejades en extreure UTF-8.",
+      "excerpt": "Oblida els salts trencats en copiar d'un PDF. Extreu text UTF-8 net per a notes, codi i prompts d'IA.",
+      "readTime": "3 min",
+      "intro": [
+        "De vegades no necessites format Word, sinó text pla net per enganxar en correus, notes Markdown, scripts o prompts d'IA sense etiquetes ocultes.",
+        "Però copiar des del visor PDF sovint talla frases a mitja línia i barreja columnes. Aquesta guia mostra l'extracció ordenada local a PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Per què copiar i enganxar directament des d'un PDF falla",
+          "paragraphs": [
+            "Els fitxers PDF guarden fragments de text en ordre de dibuix i no de lectura, per això Ctrl+C afegeix salts rígids a cada marge.",
+            "L'extracció per coordenades llegeix posicions X i Y, ordena de dalt a baix i d'esquerra a dreta, calcula espais i uneix línies en paràgrafs continus."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Combinar amb anàlisi documental i xat",
+              "paragraphs": [
+                "Per consultar fonts, mides i paraules clau obre PDF Document Analysis; per preguntar amb cites de pàgina utilitza Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas: extreure text net a PDF-Converter7",
+          "paragraphs": [
+            "Aconsegueix text UTF-8 llest per reaprofitar en segons sense pujar res:"
+          ],
+          "bullets": [
+            "Pas 1: Obre PDF to Text a PDF-Converter7 i puja el teu .pdf.",
+            "Pas 2: Tria si vols separadors de pàgina per citar fonts.",
+            "Pas 3: Extreu; paraules i caràcters es calculen en local.",
+            "Pas 4: Copia en un clic o descarrega l'arxiu UTF-8 .txt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Exemples pràctics i PDF escanejats",
+          "paragraphs": [
+            "Investigadors i estudiants passen textos cap a AI PDF Summarizer, PDF to Notes o PDF Translator. Desenvolupadors mouen especificacions a Markdown.",
+            "Si no hi ha text seleccionable, el fitxer sol ser un escaneig: executa primer OCR PDF amb Tesseract WebAssembly."
+          ],
+          "bullets": [
+            "Revisa lligadures antigues com fi o fl a la vista prèvia abans de citar literalment."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privadesa local i tria de l'eina adequada",
+          "paragraphs": [
+            "Manuscrits, entrevistes i informes legals resten a la memòria RAM del navegador sense sortir del dispositiu. Usa PDF to Text per a text pur, PDF to Word per a estils i OCR PDF per a escanejos."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Tornar text pla cap a PDF",
+              "paragraphs": [
+                "Puja qualsevol .txt a Word to PDF per generar pàgines A4 netes. Funciona a Chrome, Edge, Safari i Firefox sense compte."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puc copiar el text sense descarregar el .txt?",
+          "answer": "Sí. Apareix una vista prèvia desplaçable i el botó Copiar text en un sol clic."
+        },
+        {
+          "question": "Per què un PDF escanejat surt buit?",
+          "answer": "Els escanejos guarden píxels en comptes de caràcters; usa OCR PDF per reconèixer-los."
+        },
+        {
+          "question": "Manté l'ordre natural de lectura?",
+          "answer": "Sí. Els fragments s'ordenen verticalment i horitzontalment segons les coordenades de pàgina."
+        }
+      ],
+      "conclusion": [
+        "Extreu text UTF-8 fluid per a notes i IA en segons. Obre [PDF a text](/pdf-to-text) gratis i en privat."
+      ]
+    },
+    "bg": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "bg",
+      "slug": "pdf-v-tekst-izvlichane-chist-txt",
+      "title": "PDF в текст: извличане на чист текст от PDF документи",
+      "shortTitle": "Ръководство PDF в текст",
+      "category": "Ръководства за конвертиране",
+      "tags": [
+        "PDF в текст",
+        "Извличане на текст",
+        "TXT",
+        "Чист текст"
+      ],
+      "seoTitle": "PDF в текст: Извлечете чист UTF-8 текст безплатно",
+      "seoDescription": "Извличайте подреден чист текст (.txt UTF-8) от всеки PDF без счупени редове и смесени колони локално в браузъра с бързо копиране.",
+      "keywords": [
+        "PDF в текст",
+        "извличане текст от PDF",
+        "PDF в TXT конвертор",
+        "копиране чист текст PDF"
+      ],
+      "featuredImageAlt": "Извличане на чист текст в ред на четене от PDF файлове",
+      "visualGuideAlt": "Процес PDF в текст по ред на четене с чист изход UTF-8",
+      "visualGuideCaption": "Сортирането по координати премахва прекъснатите редове и смесените колони при експорт в UTF-8.",
+      "excerpt": "Спрете счупените нови редове при копиране. Извличайте гладък UTF-8 текст за бележки, код и AI заявки.",
+      "readTime": "3 мин",
+      "intro": [
+        "Понякога форматирането в Word е излишно — нужен ви е чист текст за имейл, Markdown бележки, база данни или AI заявка без скрити тагове.",
+        "Но директното копиране от PDF четец често реже изреченията и смесва колоните. Това ръководство показва локалното извличане в PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Защо директното копиране от PDF се проваля",
+          "paragraphs": [
+            "PDF файловете пазят фрагменти текст в реда на рисуване, а не на четене, поради което Ctrl+C добавя твърди нови редове при всяко поле.",
+            "Извличането по координати чете позициите X и Y, сортира отгоре надолу и отляво надясно, изчислява интервалите и свързва редовете в плавни абзаци."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Комбиниране с анализ на документа и чат",
+              "paragraphs": [
+                "За вградени шрифтове, размери и ключови думи отворете PDF Document Analysis. За въпроси с цитирани страници използвайте Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: чист текст в PDF-Converter7",
+          "paragraphs": [
+            "Получете готов UTF-8 текст за секунди без качване:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете PDF to Text в PDF-Converter7 и добавете .pdf файла.",
+            "Стъпка 2: Изберете дали да включите разделители на страниците за цитати.",
+            "Стъпка 3: Стартирайте; думите и знаците се броят локално.",
+            "Стъпка 4: Копирайте с един клик или изтеглете чистия UTF-8 .txt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практически примери и сканирани PDF",
+          "paragraphs": [
+            "Изследователи и студенти подават статии към AI PDF Summarizer, PDF to Notes или PDF Translator. Програмистите прехвърлят спецификации и политики директно в Markdown.",
+            "Ако няма открит текст, документът вероятно е сканиран образ: първо пуснете OCR PDF с Tesseract WebAssembly.",
+            "След изтеглянето на файла .txt в UTF-8 го отворете за кратко в текстов редактор, за да проверите кирилицата, абзаците и разделителите между страниците, преди да поставите съдържанието в бележки, отчети или инструменти за обобщаване."
+          ],
+          "bullets": [
+            "Преди точно цитиране проверете в прегледа стари лигатури като fi и fl."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локална поверителност и избор на инструмент",
+          "paragraphs": [
+            "Непубликувани ръкописи, правни документи и интервюта остават в RAM паметта на браузъра без сървърен запис. Използвайте PDF to Text за чист текст, PDF to Word за стилове и OCR PDF за сканове."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "От чист текст обратно в PDF",
+              "paragraphs": [
+                "Качете всеки .txt файл в Word to PDF, за да получите подредени A4 страници. Работи в Chrome, Edge, Safari и Firefox без регистрация."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Мога ли да копирам текста без да свалям .txt?",
+          "answer": "Да. Появява се превъртаем преглед и бутон за копиране с един клик веднага след края."
+        },
+        {
+          "question": "Защо сканиран PDF не дава текст?",
+          "answer": "Скановете пазят пиксели вместо знаци; използвайте OCR PDF за разпознаване."
+        },
+        {
+          "question": "Запазва ли се редът на четене?",
+          "answer": "Да. Фрагментите се сортират вертикално и хоризонтално по координатите на страницата."
+        }
+      ],
+      "conclusion": [
+        "Извличайте гладък UTF-8 текст за бележки и AI за секунди. Отворете [PDF в текст](/pdf-to-text) безплатно и поверително."
+      ]
+    },
+    "el": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "el",
+      "slug": "pdf-se-keimeno-exagogi-katharou-txt",
+      "title": "PDF σε κείμενο: εξαγωγή καθαρού κειμένου από PDF",
+      "shortTitle": "Οδηγός PDF σε κείμενο",
+      "category": "Οδηγοί μετατροπής",
+      "tags": [
+        "PDF σε κείμενο",
+        "Εξαγωγή κειμένου",
+        "TXT",
+        "Απλό κείμενο"
+      ],
+      "seoTitle": "PDF σε κείμενο: Εξαγωγή καθαρού UTF-8 δωρεάν",
+      "seoDescription": "Εξάγετε τακτοποιημένο απλό κείμενο (.txt UTF-8) από κάθε PDF χωρίς σπασμένες γραμμές ή μπερδεμένες στήλες τοπικά στον browser σας.",
+      "keywords": [
+        "PDF σε κείμενο",
+        "εξαγωγή κειμένου από PDF",
+        "μετατροπή PDF σε TXT",
+        "αντιγραφή καθαρού κειμένου PDF"
+      ],
+      "featuredImageAlt": "Εξαγωγή καθαρού κειμένου με σωστή σειρά ανάγνωσης από PDF",
+      "visualGuideAlt": "Διαδικασία PDF σε κείμενο βάσει σειράς ανάγνωσης με καθαρό UTF-8",
+      "visualGuideCaption": "Η ταξινόμηση συντεταγμένων εξαφανίζει σπασμένες γραμμές και ανακατεμένες στήλες στην εξαγωγή UTF-8.",
+      "excerpt": "Ξεχάστε τις σπασμένες αλλαγές γραμμής στην αντιγραφή. Εξάγετε καθαρό κείμενο UTF-8 για σημειώσεις, κώδικα και AI.",
+      "readTime": "3 λεπτά",
+      "intro": [
+        "Μερικές φορές δεν χρειάζεστε μορφοποίηση Word, μόνο καθαρό κείμενο για email, σημειώσεις Markdown, βάσεις δεδομένων ή εντολές AI χωρίς κρυφές ετικέτες.",
+        "Όμως η αντιγραφή από έναν αναγνώστη PDF κόβει συχνά τις προτάσεις και μπλέκει στήλες. Ο οδηγός εξηγεί την τοπική εξαγωγή στο PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Γιατί η άμεση αντιγραφή από PDF αποτυγχάνει",
+          "paragraphs": [
+            "Τα PDF αποθηκεύουν τμήματα κειμένου με σειρά σχεδίασης και όχι ανάγνωσης, γι’ αυτό το Ctrl+C εισάγει σκληρές αλλαγές γραμμής σε κάθε περιθώριο.",
+            "Η εξαγωγή βάσει συντεταγμένων διαβάζει θέσεις X και Y, ταξινομεί από πάνω προς τα κάτω και αριστερά προς τα δεξιά, υπολογίζει κενά και ενώνει γραμμές σε ομαλές παραγράφους."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Συνδυασμός με ανάλυση εγγράφου και συνομιλία",
+              "paragraphs": [
+                "Για γραμματοσειρές, διαστάσεις και λέξεις-κλειδιά ανοίξτε PDF Document Analysis· για ερωτήσεις με αναφορές σελίδας χρησιμοποιήστε Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα: καθαρό κείμενο στο PDF-Converter7",
+          "paragraphs": [
+            "Πάρτε έτοιμο κείμενο UTF-8 σε δευτερόλεπτα χωρίς ανέβασμα:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το PDF to Text στο PDF-Converter7 και ανεβάστε το .pdf.",
+            "Βήμα 2: Επιλέξτε αν θέλετε διαχωριστές σελίδων για παραπομπές.",
+            "Βήμα 3: Εκτελέστε· λέξεις και χαρακτήρες μετρώνται τοπικά.",
+            "Βήμα 4: Αντιγράψτε με ένα κλικ ή κατεβάστε το αρχείο UTF-8 .txt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Πρακτικά παραδείγματα και σαρωμένα PDF",
+          "paragraphs": [
+            "Ερευνητές και φοιτητές στέλνουν άρθρα στα AI PDF Summarizer, PDF to Notes ή PDF Translator. Προγραμματιστές μεταφέρουν προδιαγραφές και πολιτικές σε Markdown.",
+            "Αν δεν εντοπιστεί κείμενο, το αρχείο είναι μάλλον σάρωση εικόνας: εκτελέστε πρώτα OCR PDF με Tesseract WebAssembly.",
+            "Αφού κατεβάσετε το αρχείο .txt σε κωδικοποίηση UTF-8, ανοίξτε το σύντομα σε έναν επεξεργαστή κειμένου για να ελέγξετε τους ελληνικούς τόνους, τη ροή των παραγράφων και τα διαχωριστικά σελίδων προτού το επικολλήσετε σε σημειώσεις ή εργαλεία AI."
+          ],
+          "bullets": [
+            "Ελέγχετε παλιές συνδέσεις χαρακτήρων όπως fi και fl πριν από κατά λέξη παραπομπές."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Τοπικό απόρρητο και σωστό εργαλείο",
+          "paragraphs": [
+            "Αδημοσίευτα κείμενα, νομικές εκθέσεις και συνεντεύξεις μένουν αποκλειστικά στη RAM του browser χωρίς αποστολή σε διακομιστή. Διαλέξτε PDF to Text για απλό κείμενο, PDF to Word για μορφοποίηση και OCR PDF για σαρώσεις."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Επιστροφή από απλό κείμενο σε PDF",
+              "paragraphs": [
+                "Ανεβάστε οποιοδήποτε .txt στο Word to PDF για καθαρές σελίδες A4. Λειτουργεί σε Chrome, Edge, Safari και Firefox χωρίς λογαριασμό."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Μπορώ να αντιγράψω το κείμενο χωρίς λήψη .txt;",
+          "answer": "Ναι. Εμφανίζεται κυλιόμενη προεπισκόπηση και κουμπί αντιγραφής με ένα κλικ αμέσως μετά."
+        },
+        {
+          "question": "Γιατί ένα σαρωμένο PDF βγαίνει κενό;",
+          "answer": "Οι σαρώσεις περιέχουν πίξελ εικόνας αντί για χαρακτήρες· χρησιμοποιήστε OCR PDF για αναγνώριση."
+        },
+        {
+          "question": "Διατηρείται η φυσική σειρά ανάγνωσης;",
+          "answer": "Ναι. Τα τμήματα ταξινομούνται κάθετα και οριζόντια βάσει συντεταγμένων σελίδας."
+        }
+      ],
+      "conclusion": [
+        "Εξάγετε ομαλό κείμενο UTF-8 για σημειώσεις και AI σε δευτερόλεπτα. Ανοίξτε το [PDF σε κείμενο](/pdf-to-text) δωρεάν και τοπικά."
+      ]
+    },
+    "uk": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "uk",
+      "slug": "pdf-u-tekst-vytiahnuty-chystyj-txt",
+      "title": "PDF у текст: вилучення чистого тексту з документів PDF",
+      "shortTitle": "Посібник PDF у текст",
+      "category": "Посібники з конвертації",
+      "tags": [
+        "PDF у текст",
+        "Вилучення тексту",
+        "TXT",
+        "Простий текст"
+      ],
+      "seoTitle": "PDF у текст: Витягти чистий UTF-8 текст безкоштовно",
+      "seoDescription": "Витягайте впорядкований простий текст (.txt UTF-8) із будь-якого PDF без розірваних рядків чи змішаних колонок локально прямо у браузері.",
+      "keywords": [
+        "PDF у текст",
+        "витягти текст із PDF",
+        "конвертер PDF у TXT",
+        "скопіювати чистий текст PDF"
+      ],
+      "featuredImageAlt": "Вилучення чистого тексту у правильному порядку читання з PDF",
+      "visualGuideAlt": "Конвеєр PDF у текст за порядком читання із чистим результатом UTF-8",
+      "visualGuideCaption": "Сортування за координатами прибирає розриви рядків і переплутані колонки під час експорту UTF-8.",
+      "excerpt": "Забудьте про розірвані рядки при копіюванні. Витягайте рівний текст UTF-8 для нотаток, коду та запитів до ШІ.",
+      "readTime": "3 хв",
+      "intro": [
+        "Інколи форматування Word зайве: потрібен просто чистий текст без прихованих тегів для листа, нотаток Markdown, бази даних чи запиту до ШІ.",
+        "Однак звичайне копіювання з переглядача PDF обриває речення посеред рядка й змішує колонки. Цей посібник показує впорядковане локальне вилучення у PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Чому пряме копіювання з PDF ламає текст",
+          "paragraphs": [
+            "Файли PDF зберігають фрагменти тексту в порядку малювання, а не читання, через що Ctrl+C вставляє жорсткі переноси біля кожного краю.",
+            "Вилучення з урахуванням координат читає позиції X та Y, сортує зверху вниз і зліва направо, обчислює пробіли та зшиває рядки в рівні абзаци."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Поєднання з аналізом документа й чатом",
+              "paragraphs": [
+                "Щоб побачити вбудовані шрифти, розміри сторінок і ключові слова, відкрийте PDF Document Analysis. Для запитань із цитатами сторінок оберіть Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Крок за кроком: чистий текст у PDF-Converter7",
+          "paragraphs": [
+            "Отримуйте готовий текст UTF-8 за секунди без завантаження:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте PDF to Text на PDF-Converter7 і додайте свій .pdf.",
+            "Крок 2: Оберіть, чи показувати роздільники сторінок для цитування.",
+            "Крок 3: Запустіть; слова й символи рахуються локально.",
+            "Крок 4: Скопіюйте одним кліком або завантажте файл UTF-8 .txt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Практичні приклади та скановані PDF",
+          "paragraphs": [
+            "Дослідники та студенти передають статті у AI PDF Summarizer, PDF to Notes або PDF Translator. Розробники швидко переносять специфікації та політики у Markdown.",
+            "Якщо текст не знаходиться, це зазвичай скан: спершу запустіть OCR PDF на базі Tesseract WebAssembly.",
+            "Після збереження файлу .txt у кодуванні UTF-8 швидко відкрийте його у текстовому редакторі, щоб перевірити правильність українських літер, перенесення абзаців і розділювачі сторінок перед копіюванням у нотатки, бази знань або запити для аналізу та перекладу."
+          ],
+          "bullets": [
+            "Перед точним цитуванням перевірте у перегляді старі лігатури на кшталт fi та fl."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Локальна приватність і вибір інструмента",
+          "paragraphs": [
+            "Неопубліковані рукописи, юридичні документи й інтерв’ю лишаються в пам’яті RAM браузера без передавання на сервер. Для чистого тексту беріть PDF to Text, для стилів PDF to Word, а для сканів OCR PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "З простого тексту назад у PDF",
+              "paragraphs": [
+                "Завантажте будь-який .txt файл у Word to PDF, щоб оформити охайні сторінки A4. Усе працює в Chrome, Edge, Safari та Firefox без реєстрації."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи можна скопіювати текст без завантаження .txt?",
+          "answer": "Так. Одразу після обробки з’являється прокручуваний перегляд і кнопка копіювання в один клік."
+        },
+        {
+          "question": "Чому сканований PDF не дає тексту?",
+          "answer": "Скани містять пікселі замість символів; використайте OCR PDF для розпізнавання тексту."
+        },
+        {
+          "question": "Чи зберігається правильний порядок читання?",
+          "answer": "Так. Усі фрагменти сортуються вертикально й горизонтально за координатами сторінки."
+        }
+      ],
+      "conclusion": [
+        "Витягайте рівний текст UTF-8 для нотаток і ШІ за секунди. Відкрийте [PDF у текст](/pdf-to-text) безкоштовно і приватно."
+      ]
+    },
+    "ms": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "ms",
+      "slug": "pdf-ke-teks-ekstrak-txt-bersih",
+      "title": "PDF ke Teks: Cara Ekstrak Teks Bersih daripada PDF",
+      "shortTitle": "Panduan PDF ke Teks",
+      "category": "Panduan Penukaran",
+      "tags": [
+        "PDF ke teks",
+        "Ekstrak teks",
+        "TXT",
+        "Teks biasa"
+      ],
+      "seoTitle": "PDF ke Teks: Ekstrak Teks UTF-8 Bersih Percuma",
+      "seoDescription": "Ekstrak teks biasa teratur (.txt UTF-8) daripada sebarang PDF tanpa baris patah atau lajur bercampur secara tempatan dengan salin pantas.",
+      "keywords": [
+        "PDF ke teks",
+        "ekstrak teks daripada PDF",
+        "penukar PDF ke TXT",
+        "salin teks bersih PDF"
+      ],
+      "featuredImageAlt": "Pengekstrakan teks biasa ikut turutan bacaan daripada fail PDF",
+      "visualGuideAlt": "Aliran PDF ke Teks ikut urutan bacaan menghasilkan UTF-8 bersih",
+      "visualGuideCaption": "Isihan koordinat menghapuskan baris terputus dan lajur bercampur semasa eksport UTF-8.",
+      "excerpt": "Elakkan baris terputus ketika menyalin dari PDF. Ekstrak teks UTF-8 kemas untuk nota, kod dan prom AI.",
+      "readTime": "3 min",
+      "intro": [
+        "Kadangkala pemformatan Word tidak diperlukan—anda cuma mahu teks biasa bersih untuk e-mel, nota Markdown, pangkalan data atau prom AI tanpa tag tersembunyi.",
+        "Namun menyalin terus dari pembaca PDF sering memotong ayat di tengah baris dan mencampur lajur. Panduan ini menerangkan pengekstrakan teratur tempatan di PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa Salin-Tampal Terus daripada PDF Sering Gagal",
+          "paragraphs": [
+            "Fail PDF menyimpan cebisan teks ikut susunan lukisan bukan susunan bacaan, sebab itulah Ctrl+C memasukkan pemisah baris keras di setiap tepi.",
+            "Pengekstrakan koordinat membaca kedudukan X dan Y, menyusun dari atas ke bawah serta kiri ke kanan, mengira ruang dan menyambung baris menjadi perenggan lancar."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Gabung dengan Analisis Dokumen dan Sembang",
+              "paragraphs": [
+                "Untuk menyemak fon, saiz halaman, tempoh baca dan kata kunci buka PDF Document Analysis. Untuk soalan bersertakan petikan halaman gunakan Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Ekstrak Teks Bersih di PDF-Converter7",
+          "paragraphs": [
+            "Dapatkan teks UTF-8 sedia guna dalam beberapa saat tanpa muat naik:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka PDF to Text di PDF-Converter7 dan muat naik fail .pdf.",
+            "Langkah 2: Pilih sama ada memasukkan pemisah halaman untuk rujukan.",
+            "Langkah 3: Jalankan; bilangan perkataan dan aksara dikira secara tempatan.",
+            "Langkah 4: Salin sekali klik atau muat turun fail UTF-8 .txt bersih."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Contoh Praktikal dan Solusi PDF Imbasan",
+          "paragraphs": [
+            "Penyelidik dan pelajar boleh membawa teks artikel ke AI PDF Summarizer, PDF to Notes atau PDF Translator. Pembangun menukar spesifikasi dan dasar ke Markdown dengan cepat.",
+            "Jika tiada teks ditemui, dokumen biasanya imbasan imej: jalankan OCR PDF berasaskan Tesseract WebAssembly terlebih dahulu."
+          ],
+          "bullets": [
+            "Semak ligatur lama seperti fi atau fl dalam pratonton sebelum memetik secara tepat."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Privasi Tempatan dan Pilihan Alat Terbaik",
+          "paragraphs": [
+            "Manuskrip rahsia, dokumen guaman dan transkrip temu bual kekal di dalam RAM pelayar tanpa menyentuh pelayan luar. Pilih PDF to Text untuk teks biasa, PDF to Word untuk gaya dan OCR PDF untuk imbasan."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Tukar Teks Biasa Kembali ke PDF",
+              "paragraphs": [
+                "Muat naik sebarang fail .txt ke Word to PDF bagi menyusun halaman A4 kemas. Ia berfungsi di Chrome, Edge, Safari dan Firefox tanpa daftar."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bolehkah menyalin teks tanpa memuat turun .txt?",
+          "answer": "Ya. Pratonton tatal dan butang Salin Teks sekali klik tersedia sebaik sahaja selesai."
+        },
+        {
+          "question": "Mengapa PDF imbasan kadangkala kosong?",
+          "answer": "Fail imbasan mengandungi piksel imej bukan aksara; gunakan OCR PDF untuk pengecaman teks."
+        },
+        {
+          "question": "Adakah susunan bacaan asal dikekalkan?",
+          "answer": "Ya. Cebisan teks diisih menegak dan mendatar berdasarkan koordinat halaman."
+        }
+      ],
+      "conclusion": [
+        "Ekstrak teks UTF-8 lancar untuk nota dan AI dalam beberapa saat. Buka [PDF ke Teks](/pdf-to-text) percuma dan peribadi."
+      ]
+    },
+    "cs": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "cs",
+      "slug": "pdf-do-textu-extrakce-cisteho-txt",
+      "title": "PDF do textu: extrakce čistého textu z dokumentů PDF",
+      "shortTitle": "Průvodce PDF do textu",
+      "category": "Průvodce převodem",
+      "tags": [
+        "PDF do textu",
+        "Extrakce textu",
+        "TXT",
+        "Prostý text"
+      ],
+      "seoTitle": "PDF do textu: Extrahujte čistý UTF-8 text zdarma",
+      "seoDescription": "Vytáhněte uspořádaný prostý text (.txt UTF-8) z jakéhokoli PDF bez rozbitých řádků a pomíchaných sloupců lokálně přímo v prohlížeči.",
+      "keywords": [
+        "PDF do textu",
+        "extrahovat text z PDF",
+        "převodník PDF do TXT",
+        "kopírovat čistý text PDF"
+      ],
+      "featuredImageAlt": "Extrakce čistého textu ve správném pořadí čtení z PDF",
+      "visualGuideAlt": "Postup PDF do textu podle pořadí čtení generující čistý UTF-8",
+      "visualGuideCaption": "Řazení podle souřadnic odstraní přerušené řádky a pomíchané sloupce při exportu UTF-8.",
+      "excerpt": "Zapomeňte na rozbité konce řádků při kopírování. Extrahujte čistý text UTF-8 pro poznámky, kód a AI prompty.",
+      "readTime": "3 min",
+      "intro": [
+        "Někdy formátování Wordu nepotřebujete — chcete jen čistý text pro e-mail, poznámky Markdown, databázi nebo zadání AI bez skrytých značek.",
+        "Jenže přímé kopírování ze čtečky PDF často přetrhne věty uprostřed řádku a smíchá sloupce. Tento návod ukáže uspořádanou lokální extrakci v PDF-Converter7."
+      ],
+      "sections": [
+        {
+          "heading": "Proč přímé kopírování z PDF selhává",
+          "paragraphs": [
+            "Soubory PDF ukládají útržky textu v pořadí vykreslení místo logického čtení, proto Ctrl+C přidává tvrdé konce řádků u každého okraje.",
+            "Extrakce podle souřadnic čte pozice X a Y, řadí shora dolů a zleva doprava, odhaduje mezery a spojuje řádky zpět do plynulých odstavců."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Spojení s analýzou dokumentu a chatem",
+              "paragraphs": [
+                "Pro seznam písem, rozměry stránek, dobu čtení a klíčová slova otevřete PDF Document Analysis. Pro dotazy s citacemi stránek použijte Chat With PDF."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: čistý text v PDF-Converter7",
+          "paragraphs": [
+            "Získejte použitelný text UTF-8 během sekund bez nahrávání:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete PDF to Text v PDF-Converter7 a vložte svůj .pdf soubor.",
+            "Krok 2: Zvolte, zda přidat oddělovače stránek pro pozdější citace.",
+            "Krok 3: Spusťte; počet slov i znaků se spočítá lokálně.",
+            "Krok 4: Zkopírujte jedním klikem nebo stáhněte čistý UTF-8 .txt."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Praktické příklady a naskenovaná PDF",
+          "paragraphs": [
+            "Výzkumníci a studenti posílají články do AI PDF Summarizer, PDF to Notes nebo PDF Translator. Vývojáři převádějí specifikace a zásady přímo do Markdownu.",
+            "Pokud se neobjeví žádný text, jde pravděpodobně o sken obrázku: spusťte nejdříve OCR PDF s Tesseract WebAssembly.",
+            "Po stažení souboru .txt v kódování UTF-8 jej krátce otevřete v textovém editoru a zkontrolujte českou diakritiku, dělení odstavců i oddělovače stránek dříve, než obsah vložíte do poznámek Markdown, databáze nebo podkladů pro shrnutí pomocí AI."
+          ],
+          "bullets": [
+            "Před doslovnou citací zkontrolujte v náhledu starší ligatury jako fi nebo fl."
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "Místní soukromí a správný výběr nástroje",
+          "paragraphs": [
+            "Nepublikované rukopisy, právní zprávy i přepisy rozhovorů zůstávají v RAM prohlížeče bez odesílání na server. Na prostý text zvolte PDF to Text, na styly PDF to Word a na skeny OCR PDF."
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "Z čistého textu zpět do PDF",
+              "paragraphs": [
+                "Libovolný .txt soubor můžete nahrát do Word to PDF pro vytvoření čistých stránek A4. Funguje v Chrome, Edge, Safari i Firefoxu bez registrace."
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mohu text zkopírovat bez stažení souboru .txt?",
+          "answer": "Ano. Hned po dokončení se zobrazí posuvný náhled i tlačítko Kopírovat text jedním kliknutím."
+        },
+        {
+          "question": "Proč skenované PDF někdy nevrací text?",
+          "answer": "Skeny obsahují pixely obrázku místo znaků; pro rozpoznání použijte OCR PDF."
+        },
+        {
+          "question": "Zachová se přirozené pořadí čtení?",
+          "answer": "Ano. Útržky textu se řadí svisle i vodorovně podle souřadnic stránky."
+        }
+      ],
+      "conclusion": [
+        "Extrahujte plynulý text UTF-8 pro poznámky i AI během sekund. Otevřete [PDF do textu](/pdf-to-text) zdarma a soukromě."
+      ]
+    },
+    "ur": {
+      "sourceId": "art-15",
+      "sourceSlug": "pdf-to-text-extract-guide",
+      "locale": "ur",
+      "slug": "pdf-se-text-kaise-nikalen-clean-txt",
+      "title": "PDF سے ٹیکسٹ: PDF دستاویزات سے صاف ٹیکسٹ نکالیں",
+      "shortTitle": "PDF سے ٹیکسٹ گائیڈ",
+      "category": "کنورژن گائیڈز",
+      "tags": [
+        "PDF سے ٹیکسٹ",
+        "ٹیکسٹ نکالیں",
+        "TXT",
+        "سادہ متن"
+      ],
+      "seoTitle": "PDF سے ٹیکسٹ: صاف UTF-8 ٹیکسٹ مفت نکالیں",
+      "seoDescription": "ٹوٹے ہوئے لائن بریکس یا الجھے کالمز کے بغیر کسی بھی PDF سے درست ترتیب والا سادہ ٹیکسٹ (.txt UTF-8) براؤزر میں لوکل نکالیں اور کاپی کریں۔",
+      "keywords": [
+        "PDF se text kaise nikalen",
+        "PDF to TXT Urdu free",
+        "copy clean text from PDF",
+        "PDF text extract tarika"
+      ],
+      "featuredImageAlt": "PDF فائلوں سے پڑھنے کی درست ترتیب میں صاف ٹیکسٹ نکالنا",
+      "visualGuideAlt": "صاف UTF-8 تیار کرنے والا PDF سے ٹیکسٹ ریڈنگ آرڈر فلو",
+      "visualGuideCaption": "کوآرڈینیٹ ترتيب ٹوٹے ہوئے لائن بریکس اور ملے ہوئے کالموں کو صاف UTF-8 ایکسپورٹ mein درست کرتی ہے۔",
+      "excerpt": "PDF کاپی کرتے وقت ٹوٹنے والی سطروں سے نجات پائیں۔ نوٹس، کوڈ اور AI پرامپٹس کے لیے صاف UTF-8 ٹیکسٹ نکالنے کا آسان tarika سیکھیں۔",
+      "readTime": "3 منٹ",
+      "intro": [
+        "کبھی کبھار Word فارمیٹنگ ضروری نہیں ہوتی، آپ صرف ای میل، Markdown نوٹس یا AI کے لیے صاف سادہ ٹیکسٹ چاہتے ہیں۔",
+        "مگر عام PDF ویور سے کاپی کرنے پر جملے بیچ میں ٹوٹ جاتے ہیں اور کالم مل جاتے ہیں۔ یہ گائیڈ PDF-Converter7 پر لوکل اور درست ترتیب کے ساتھ ٹیکسٹ نکالنا سکھاتی ہے۔"
+      ],
+      "sections": [
+        {
+          "heading": "PDF سے براہِ راست کاپی پیسٹ کیوں خراب ہوتا ہے",
+          "paragraphs": [
+            "PDF فائلیں پڑھنے کی ترتیب کے بجائے ڈرائنگ کے مطابق الفاظ رکھتی ہیں، اسی لیے Ctrl+C ہر کنارے پر سخت لائن بریک لگا دیتا ہے۔",
+            "کوآرڈینیٹ پر مبنی ٹول ہر حصے کا X اور Y مقام پڑھ کر اوپر سے نیچے اور بائیں سے دائیں درست پیراگراف جوڑتا ہے۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "دستاویز تجزیہ اور چیٹ کے ساتھ استعمال",
+              "paragraphs": [
+                "فونٹس، سائز اور اہم الفاظ دیکھنے کے لیے PDF Document Analysis کھولیں اور حوالہ جاتی سوالات کے لیے Chat With PDF استعمال karen۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "مرحلہ وار: PDF-Converter7 سے صاف ٹیکسٹ نکالیں",
+          "paragraphs": [
+            "بغیر اپ لوڈ سیکنڈوں میں UTF-8 ٹیکسٹ حاصل کریں:"
+          ],
+          "bullets": [
+            "مرحلہ 1: PDF to Text کھولیں اور اپنی .pdf فائل ڈراپ کریں۔",
+            "مرحلہ 2: حوالہ دینے کے لیے صفحہ سیپریٹر کا انتخاب کریں۔",
+            "مرحلہ 3: ایکسٹریکٹ دبائیں؛ الفاظ اور حروف لوکل گنے جاتے ہیں۔",
+            "مرحلہ 4: ایک کلک سے کاپی کریں یا UTF-8 .txt ڈاؤن لوڈ کریں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "عملی مثالیں اور اسکین شدہ PDF کا حل",
+          "paragraphs": [
+            "طلبہ اور محققین مقالات کو AI PDF Summarizer، PDF to Notes یا PDF Translator میں استعمال کرتے ہیں اور ڈیولپر دستاویزات کو Markdown میں بدلتے ہیں۔",
+            "اگر ٹیکسٹ نہ نکلے تو فائل اسکین شدہ تصویر ہے: پہلے Tesseract WebAssembly پر مبنی OCR PDF چلائیں۔"
+          ],
+          "bullets": [
+            "حوالے کے طور پر استعمال سے پہلے پریویو میں fi یا fl جیسے پرانے حروف چیک کر لیں۔"
+          ],
+          "subsections": []
+        },
+        {
+          "heading": "لوکل رازداری اور صحیح ٹول کا انتخاب",
+          "paragraphs": [
+            "غیر مطبوعہ مضامین، قانونی فائلیں اور انٹرویو ریکارڈز براؤزر RAM میں ہی رہتے ہیں۔ سادہ ٹیکسٹ کے لیے PDF to Text، اسٹائل کے لیے PDF to Word اور اسکین کے لیے OCR PDF چنیں۔"
+          ],
+          "bullets": [],
+          "subsections": [
+            {
+              "heading": "سادہ ٹیکسٹ سے واپس PDF بنائیں",
+              "paragraphs": [
+                "کسی بھی .txt فائل کو Word to PDF میں ڈال کر صاف A4 صفحات تیار کیے جا سکتے ہیں۔"
+              ]
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا .txt ڈاؤن لوڈ کیے بغیر کاپی کیا جا سکتا ہے؟",
+          "answer": "جی ہاں۔ کام مکمل ہوتے ہی پریویو اور ایک کلک کاپی بٹن فوری ظاہر ہو جاتا ہے۔"
+        },
+        {
+          "question": "اسکین PDF سے ٹیکسٹ خالی کیوں آتا ہے؟",
+          "answer": "اسکین میں حروف کے بجائے تصویری پکسلز ہوتے ہیں؛ OCR PDF استعمال کریں۔"
+        },
+        {
+          "question": "کیا پڑھنے کی ترتیب درست رہتی ہے؟",
+          "answer": "جی ہاں۔ صفحے کے کوآرڈینیٹس سے سطریں عمودی اور افقی ترتیب میں درست جوڑی جاتی ہیں۔"
+        }
+      ],
+      "conclusion": [
+        "نوٹس اور AI کے لیے سیکنڈوں میں صاف UTF-8 ٹیکسٹ نکالیں۔ ابھی [PDF سے ٹیکسٹ](/pdf-to-text) کھولیں۔"
+      ]
+    }
+  }
+}
