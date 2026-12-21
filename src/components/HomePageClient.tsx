@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -144,6 +145,17 @@ export function HomePageClient({
             <p className="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto leading-relaxed">
               {tHome("heroSubtitle")}
             </p>
+          </div>
+
+          <div className="mt-2 flex justify-center">
+            <Image
+              src="/images/hero-pdf-converter.webp"
+              alt="Free Online PDF Converter"
+              width={1200}
+              height={528}
+              priority
+              className="h-[58px] sm:h-[76px] lg:h-[74px] w-auto max-w-full rounded-xl object-contain mix-blend-multiply dark:mix-blend-normal"
+            />
           </div>
 
           <div className="mt-9">
