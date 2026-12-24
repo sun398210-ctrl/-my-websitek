@@ -49,6 +49,13 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
           "Zero watermarks, zero mandatory signup, and mobile-ready controls.",
         ],
       },
+      {
+        heading: "Best Practices for Clean Word Editing After Conversion",
+        paragraphs: [
+          "Text-based PDFs exported directly from Microsoft Word, Google Docs, or publishing software convert far more accurately than photographed paper sheets or heavily stylized brochures. Before starting, verify that you can highlight sentences with your cursor; if not, run the file through OCR PDF first so recognizable text streams exist.",
+          "After downloading the .docx file, check page margins, narrow multi-column newsletter wraps, and embedded company logos inside Word or LibreOffice. Because PDF-Converter7 separates paragraphs naturally rather than locking every line inside rigid floating text boxes, revising headings, updating contract dates, and reformatting bullet lists remains smooth and predictable.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -422,6 +429,12 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
           "Toggle per-page markers to cross-reference exact page citations during literature reviews or contract audits.",
         ],
       },
+      {
+        heading: "Common Plain-Text Extraction Use Cases",
+        paragraphs: [
+          "Researchers copy lengthy policy appendices into citation managers, developers pull API specifications or release notes into Markdown repositories, and translators feed clean paragraphs into CAT tools without manual whitespace cleanup. Optional page dividers preserve exact provenance so every quoted sentence stays traceable to its source page.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -637,6 +650,12 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
           "Outputs flat read-only sheets that shield hidden cell formulas from unintended recipient edits.",
         ],
       },
+      {
+        heading: "Preparing Excel Workbooks for Clean PDF Pagination",
+        paragraphs: [
+          "Before exporting large financial statements or inventory catalogs, remove blank trailing columns, shorten overly wide header labels, and keep consistent numeric formatting across summary columns. Landscape orientation gives multi-month budgets and KPI scorecards generous horizontal breathing room so totals stay legible on both phone screens and printed A4 sheets.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -706,6 +725,12 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
         bullets: [
           "Reduces risk of leaking unedited presenter draft speaker comments during external prospect distribution.",
           "Pairs easily with Compress PDF afterward if slide decks contain high-resolution photography.",
+        ],
+      },
+      {
+        heading: "Tips for Sharing Presentation Handouts Reliably",
+        paragraphs: [
+          "Static PDF slide decks remove font substitution surprises during university lectures, sales pitches, and webinar downloads. Use standard system fonts inside your original .pptx deck whenever exact line breaks matter, flatten overly busy overlapping shapes before export, and combine slide handouts with Add Page Numbers or Watermarks when circulating pre-release decks.",
         ],
       },
     ],
@@ -780,6 +805,12 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
           "Keeps original photographic color profile and EXIF rotation upright directly in browser RAM.",
         ],
       },
+      {
+        heading: "Best Settings for Email, Print, and Portal Submissions",
+        paragraphs: [
+          "Government visa portals and university upload forms often reject multi-photo packets above 2 MB or 500 KB. Assemble your JPG images here using A4 or Letter margins for tidy printing, then inspect the resulting file size; if camera resolution pushed the PDF too high, finish with Compress PDF to reach the exact upload cap cleanly.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -844,11 +875,17 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
         heading: "Ideal for UI Screens, Payment Receipts, and High-Contrast Diagrams",
         paragraphs: [
           "Design reviews, bug reproduction reports, digital wire transfer receipts, and terminal logs rely on razor-sharp single-pixel lines and tiny monospace fonts. Running sharp PNG screen grabs through generic print drivers frequently converts them to murky lossy JPEGs covered in mosquito-noise halos.",
-          "Embedding raw PNG flate streams directly preserves pixel accuracy inside Fit-to-Image, A4, or US Letter layouts—letting engineering teams and finance auditors inspect crisp crisp numbers on any zoom level locally in-browser.",
+          "Embedding raw PNG flate streams directly preserves pixel accuracy inside Fit-to-Image, A4, or US Letter layouts—letting engineering teams and finance auditors inspect crisp numbers on any zoom level locally in-browser.",
         ],
         bullets: [
           "Preserves transparent alpha channels over clean document pages without grey matte borders.",
           "Bundle sequential app screens, invoices, and Figma mockups into one scrollable review deck.",
+        ],
+      },
+      {
+        heading: "When to Choose PNG to PDF Over JPG to PDF",
+        paragraphs: [
+          "Use PNG to PDF whenever images contain sharp UI typography, software error screenshots, charts, QR codes, or transparent logos where JPEG compression creates fuzzy artifacts around letters. Reserve JPG to PDF for DSLR or smartphone photographs of physical scenes where lossy compression produces much smaller PDFs without visible softness.",
         ],
       },
     ],

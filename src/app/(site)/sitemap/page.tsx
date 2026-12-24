@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BookOpen, ChevronRight, FileText, Globe, Home } from "lucide-react";
+import { getLocaleInfo } from "@/i18n/locales";
 import { readStore } from "@/lib/db/store";
+import { getActiveLocalizedLocales } from "@/lib/localized-blog";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 import { getToolsByCategory, TOOL_CATEGORIES, TOOLS } from "@/lib/tools";
 
@@ -29,12 +31,13 @@ export default async function HtmlSitemapPage() {
     { name: "HTML Sitemap", path: "/sitemap" },
   ]);
 
+  const activeLocales = getActiveLocalizedLocales();
+
   const corePages = [
     { href: "/", label: "Home — PDF-Converter7 Workspace" },
     { href: "/tools", label: `All ${TOOLS.length} PDF Tools Directory` },
     { href: "/blog", label: `Educational Blog (${visiblePosts.length} Articles)` },
     { href: "/pricing", label: "Plans & Pricing" },
-    { href: "/account", label: "User Account Dashboard" },
     { href: "/about", label: "About Us" },
     { href: "/contact", label: "Contact Support" },
     { href: "/faq", label: "Frequently Asked Questions" },
@@ -183,6 +186,36 @@ export default async function HtmlSitemapPage() {
             ))}
           </div>
         </section>
+
+        {/* Multilingual Blog Hubs */}
+        {activeLocales.length > 0 && (
+          <section className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xs">
+            <div className="flex items-center gap-2.5 mb-5">
+              <Globe className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                Multilingual Blog Directories ({activeLocales.length} Languages)
+              </h2>
+            </div>
+            <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-5">
+              {activeLocales.map((loc) => {
+                const info = getLocaleInfo(loc);
+                return (
+                  <Link
+                    key={loc}
+                    href={`/${loc}/blog`}
+                    hrefLang={loc}
+                    className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 px-3.5 py-2.5 text-xs font-semibold text-slate-800 dark:text-slate-200 hover:border-blue-400 hover:text-blue-600 transition-colors"
+                  >
+                    <span className="uppercase text-[10px] text-slate-500 dark:text-slate-400 mr-1.5">
+                      {loc}
+                    </span>
+                    {info.nativeName}
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        )}
       </div>
     </div>
   );

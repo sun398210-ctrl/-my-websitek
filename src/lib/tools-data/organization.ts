@@ -203,6 +203,12 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Protect confidential multi-page source packets inside local browser memory with zero remote cloud storage.",
         ],
       },
+      {
+        heading: "Selecting Exact Page Ranges Cleanly for Approvals",
+        paragraphs: [
+          "Comma-separated ranges like 1, 4-6, 12 let legal assistants and project managers pull executive summaries, itemized fee schedules, and executed signature sheets in one pass. Previewing each page thumbnail beforehand prevents accidentally omitting an attachment page or exporting a blank scanner back sheet to external clients.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -343,6 +349,12 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Ideal for sorting scholarship portfolios, scanned multi-page leases, and architectural handout sets.",
           "Updates live sequence numbering cards so you verify final reading progression prior to export.",
           "Preserves vector sharpness, embedded hyperlinks, and existing AcroForm layout geometry losslessly.",
+        ],
+      },
+      {
+        heading: "Practical Checklist Before Exporting Reordered PDFs",
+        paragraphs: [
+          "Verify whether the document contains printed page numbers in corners before moving chapters around so readers are not confused by mismatched footers. For scanned handouts lacking printed numbers, pair Reorder PDF Pages with Add Page Numbers afterward to stamp fresh sequential numbering across cover pages, worksheets, and appendices.",
         ],
       },
     ],
@@ -558,6 +570,12 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
           "Clone selected pages inline immediately next to the original or repeat template forms cleanly.",
           "Eliminates slow workarounds like copying files on your desktop and merging redundant uploads.",
           "Combine with Edit PDF afterward if you wish to stamp unique booth numbers or attendee headers onto cloned copies.",
+        ],
+      },
+      {
+        heading: "Common Office & Classroom Cloning Scenarios",
+        paragraphs: [
+          "Event organizers frequently clone single sign-in roster templates to build five-day binders, teachers add duplicate rubric grids after each student assignment cover, and accounting offices repeat expense voucher sheets inside printable packets. Cloned pages match exact dimensions, orientation, and vector clarity of the original sheet.",
         ],
       },
     ],

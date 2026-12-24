@@ -345,6 +345,12 @@ export const AI_TOOLS: ToolDefinition[] = [
           "Keeps UTF-8 currency symbols and international decimal punctuation intact across exports.",
         ],
       },
+      {
+        heading: "Checking Extracted Numbers Before Downstream Analysis",
+        paragraphs: [
+          "Always verify column counts, negative figures displayed in parentheses, and bottom summary rows directly in the preview table before loading exported CSV or XLSX files into spreadsheets or BI dashboards. Keeping the original PDF archived beside the extracted dataset makes financial auditing straightforward and repeatable.",
+        ],
+      },
     ],
     faqs: [
       {

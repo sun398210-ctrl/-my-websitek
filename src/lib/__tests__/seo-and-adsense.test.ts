@@ -182,15 +182,17 @@ describe("Duplicate Route Cleanup & Clean XML Sitemap", () => {
     }
   });
 
-  it("emits strictly unique canonical URLs without legacy redirects or localized archive indexes", async () => {
+  it("emits strictly unique canonical URLs including localized blog hubs and zero legacy redirects", async () => {
     const entries = await sitemap();
     const urls = entries.map((e) => e.url);
     const uniqueUrls = new Set(urls);
 
     expect(uniqueUrls.size).toBe(urls.length);
-    expect(urls).toHaveLength(1255);
+    expect(urls).toHaveLength(1280);
     expect(urls.some((u) => /\/(privacy|terms|en\/blog)$/.test(u))).toBe(false);
-    expect(urls.some((u) => /\/[a-z]{2}\/blog$/.test(u))).toBe(false);
+    expect(urls.some((u) => u.endsWith("/ar/blog"))).toBe(true);
+    expect(urls.some((u) => u.endsWith("/ur/blog"))).toBe(true);
+    expect(urls.filter((u) => /\/[a-z]{2}\/blog$/.test(u))).toHaveLength(25);
   });
 
   it("enforces exact 46 tool count across English messages, default store quota (50), and FAQ-only FAQPage schema", () => {

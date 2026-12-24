@@ -244,21 +244,41 @@ export function ToolsCatalogSection({
             selectedCategory === "all" &&
             !query.trim() &&
             filteredTools.length > maxInitialAll && (
-              <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-                <button
-                  type="button"
-                  onClick={() => setExpandedAll(true)}
-                  className="inline-flex items-center gap-2 rounded-full bg-slate-900 dark:bg-blue-600 px-6 py-3 text-sm font-bold text-white shadow-sm hover:opacity-90 transition-opacity cursor-pointer"
-                >
-                  Show All {filteredTools.length} PDF Tools
-                  <ArrowRight className="w-4 h-4" />
-                </button>
-                <Link
-                  href="/tools"
-                  className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-400"
-                >
-                  Open Full Tools Directory
-                </Link>
+              <div className="mt-8 space-y-5">
+                <div className="flex flex-wrap items-center justify-center gap-3">
+                  <button
+                    type="button"
+                    onClick={() => setExpandedAll(true)}
+                    className="inline-flex items-center gap-2 rounded-full bg-slate-900 dark:bg-blue-600 px-6 py-3 text-sm font-bold text-white shadow-sm hover:opacity-90 transition-opacity cursor-pointer"
+                  >
+                    Show All {filteredTools.length} PDF Tools
+                    <ArrowRight className="w-4 h-4" />
+                  </button>
+                  <Link
+                    href="/tools"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-400"
+                  >
+                    Open Full Tools Directory
+                  </Link>
+                </div>
+
+                <details className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-5 py-3.5 text-xs">
+                  <summary className="cursor-pointer font-bold text-slate-700 dark:text-slate-300 select-none">
+                    Complete PDF Tools Index ({TOOLS.length})
+                  </summary>
+                  <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 sm:grid-cols-3 lg:grid-cols-4 border-t border-slate-100 dark:border-slate-800 pt-3">
+                    {TOOLS.map((tool) => (
+                      <li key={`home-idx-${tool.slug}`}>
+                        <Link
+                          href={`/${tool.slug}`}
+                          className="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hover:underline"
+                        >
+                          {tool.name}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
               </div>
             )}
         </>

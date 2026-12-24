@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
 import { readStore } from "@/lib/db/store";
-import { getAllLocalizedBlogEntries } from "@/lib/localized-blog";
+import {
+  getActiveLocalizedLocales,
+  getAllLocalizedBlogEntries,
+} from "@/lib/localized-blog";
 import { SITE_URL } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools";
 
@@ -47,6 +50,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: post.isCoreSeoArticle ? 0.82 : 0.72,
   }));
 
+  const localizedBlogIndexes: MetadataRoute.Sitemap =
+    getActiveLocalizedLocales().map((loc) => ({
+      url: `${SITE_URL}/${loc}/blog`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.75,
+    }));
+
   const localizedBlogEntries: MetadataRoute.Sitemap =
     getAllLocalizedBlogEntries().map((entry) => ({
       url: `${SITE_URL}/${entry.locale}/blog/${entry.slug}`,
@@ -64,6 +75,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
     ...toolEntries,
     ...blogEntries,
+    ...localizedBlogIndexes,
     ...localizedBlogEntries,
   ];
 }

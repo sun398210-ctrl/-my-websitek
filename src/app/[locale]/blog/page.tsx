@@ -50,7 +50,6 @@ export async function generateMetadata({
     path: `/${rawLocale}/blog`,
     locale: rawLocale,
     languageAlternates: alternates,
-    noIndex: true,
   });
 }
 

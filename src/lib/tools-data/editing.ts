@@ -344,6 +344,12 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Apply standard labels like DRAFT, INTERNAL ONLY, SAMPLE, or client-specific recipient tracking names locally.",
         ],
       },
+      {
+        heading: "Watermark Sizing, Contrast, and Readability Tips",
+        paragraphs: [
+          "Overly dark opaque watermarks frustrate reviewers trying to read fine print or barcode digits, while ultra-faint marks disappear completely on low-toner office laser printers. Preview one dense text page and one sparse cover page after stamping to confirm balanced legibility across both digital monitors and hard-copy printouts.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -413,6 +419,12 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Color-code contractor feedback (red pen for urgent fixes, amber sticky callouts for clarification queries).",
           "Inspect multi-page architectural plans, essays, and vendor SOWs smoothly across desktop or tablet.",
           "Undo accidental strokes effortlessly per element prior to writing the final output PDF.",
+        ],
+      },
+      {
+        heading: "Best Practices for Clear Multi-Page Review Feedback",
+        paragraphs: [
+          "Keep sticky comment notes brief and actionable—citing the exact replacement wording rather than vague remarks like fix this. Combine translucent highlights for affected terms with thin directional arrows pointing toward margin notes so clients, editors, and teammates resolve every revision request on the very first review cycle.",
         ],
       },
     ],
@@ -486,6 +498,12 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Export directly for storage in local folders, LMS portals, or paired conversion to PDF to Notes.",
         ],
       },
+      {
+        heading: "Avoiding Over-Highlighting During Exam & Legal Prep",
+        paragraphs: [
+          "Marking entire paragraphs removes visual contrast and slows down later skimming. Aim to highlight only key phrases, numbers, statutory exceptions, and definitions—using one consistent color key throughout the whole document so you can locate critical evidence effortlessly days or weeks after your first reading pass.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -555,6 +573,12 @@ export const EDITING_TOOLS: ToolDefinition[] = [
           "Choose fine pen widths (1–2 px) for math formulas or bold ink strokes for circling map zones and receipts.",
           "Ideal for circling totals on expense PDFs, initialing checkboxes, and grading digital homework packets.",
           "Runs strictly in browser memory with zero remote document retention.",
+        ],
+      },
+      {
+        heading: "Tips for Neat Freehand Markup on Desktop and Mobile",
+        paragraphs: [
+          "Use zoom controls before sketching tiny annotations, technical symbols, or margin initials on dense forms so hand-drawn strokes stay crisp and proportional. On tablets or phones, resting your screen horizontally in landscape mode widens the drawing canvas and makes circling figures or signing quick review callouts noticeably steadier.",
         ],
       },
     ],
