@@ -1,12 +1,12 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
   ChevronDown,
   Crown,
-  FileText,
   LayoutDashboard,
   LogOut,
   Menu,
@@ -150,9 +150,14 @@ export function Navbar() {
           onClick={closeMenus}
           className="flex items-center gap-1.5 sm:gap-2.5 group min-w-0 shrink"
         >
-          <span className="flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white shadow-sm group-hover:scale-105 transition-transform">
-            <FileText className="w-4 h-4 sm:w-5 sm:h-5" />
-          </span>
+          <Image
+            src="/brand-icon.png"
+            alt="PDF-Converter7"
+            width={36}
+            height={36}
+            priority
+            className="h-8 w-8 sm:h-9 sm:w-9 shrink-0 rounded-xl shadow-sm group-hover:scale-105 transition-transform"
+          />
           <span className="text-base sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white truncate">
             PDF-<span className="text-blue-600 dark:text-blue-400">Converter7</span>
           </span>

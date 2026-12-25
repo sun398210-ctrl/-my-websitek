@@ -1,8 +1,9 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
-import { FileText, Lock, ShieldCheck } from "lucide-react";
+import { Lock, ShieldCheck } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useApp } from "@/contexts/AppContext";
 import { useTranslatedToolLabel } from "@/i18n/useToolTranslation";
@@ -45,9 +46,13 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-2 space-y-4">
             <Link href="/" className="inline-flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white shadow-sm">
-                <FileText className="w-5 h-5" />
-              </span>
+              <Image
+                src="/brand-icon.png"
+                alt="PDF-Converter7"
+                width={36}
+                height={36}
+                className="h-9 w-9 shrink-0 rounded-xl shadow-sm"
+              />
               <span className="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white">
                 PDF-<span className="text-blue-600 dark:text-blue-400">Converter7</span>
               </span>

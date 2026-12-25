@@ -144,7 +144,7 @@ export function buildOrganizationSchema() {
     "@type": "Organization",
     name: SITE_NAME,
     url: SITE_URL,
-    logo: `${SITE_URL}${OG_IMAGE_PATH}`,
+    logo: `${SITE_URL}/icon-512.png`,
     email: SUPPORT_EMAIL,
     contactPoint: {
       "@type": "ContactPoint",

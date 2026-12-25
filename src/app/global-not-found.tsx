@@ -1,5 +1,6 @@
 import "./globals.css";
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -12,6 +13,13 @@ export default function GlobalNotFound() {
   return (
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col items-center justify-center bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100 px-4 py-16 text-center">
+        <Image
+          src="/brand-icon.png"
+          alt="PDF-Converter7"
+          width={56}
+          height={56}
+          className="mb-4 h-14 w-14 rounded-2xl shadow-sm"
+        />
         <span className="rounded-full bg-blue-50 border border-blue-200 px-3 py-1 text-xs font-bold text-blue-700">
           404 · Page Not Found
         </span>
