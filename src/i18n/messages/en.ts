@@ -86,7 +86,7 @@ export const enMessages = {
     categoriesTitle: "Tool Categories",
     allToolsLink: "All {count} PDF Tools",
     guidesTitle: "Educational Guides",
-    blogHubLink: "Blog Hub (26 Guides)",
+    blogHubLink: "Blog Hub (46 Guides)",
     companyTitle: "Company & Legal",
     copyright: "All rights reserved. Built with privacy-first document engineering.",
   },
@@ -106,8 +106,8 @@ export const enMessages = {
   },
   home: {
     heroPill: "46 Working PDF Tools · Privacy-First Browser Execution · Zero Watermarks",
-    heroTitleLead: "Every PDF Tool You Need—",
-    heroTitleHighlight: "Fast, Free & Private",
+    heroTitleLead: "Free Online PDF Converter —",
+    heroTitleHighlight: "Fast & Private",
     heroSubtitle:
       "Convert PDF to Word, Excel, PowerPoint, JPG, or PNG; merge, split, compress, edit, sign, redact, protect, and run OCR locally right inside your browser tab.",
     trust1Label: "46 Tools",
@@ -270,7 +270,7 @@ export const enMessages = {
   toolPage: {
     home: "Home",
     allTools: "All PDF Tools",
-    howItWorks: "How {name} Online Works",
+    howItWorks: "How {name} Works",
     privacyHeading: "Privacy & Security Architecture",
     reviewOur: "Review our",
     privacyPolicy: "Privacy Policy",

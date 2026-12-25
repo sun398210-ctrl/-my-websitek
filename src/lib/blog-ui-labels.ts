@@ -127,9 +127,9 @@ const LABELS_BY_LOCALE: Partial<Record<AppLocale, BlogUiLabels>> = {
     showAllLanguages: "تمام 26 زبانیں",
     hideLanguages: "زبانیں چھپائیں",
     directoryBadge: "اردو اور رومن اردو پی ڈی ایف گائیڈز",
-    directoryHeading: "پی ڈی ایف ٹیوٹوریلز اور گائیڈز (Urdu & Roman Urdu)",
+    directoryHeading: "آن لائن پی ڈی ایف کنورٹر ٹیوٹوریلز اور گائیڈز",
     directorySubheading:
-      "PDF merge karne، compress karne اور Word mein convert karne کے آسان اور محفوظ طریقے۔",
+      "جانیں کہ پی ڈی ایف کنورٹ کیسے کریں، Word، Excel اور JPG کو بدلیں، سائز کم کریں اور محفوظ طریقے سے فائلیں جوڑیں۔",
     searchPlaceholder: "اردو یا رومن اردو میں گائیڈ تلاش کریں...",
     allCategory: "تمام",
     readAction: "پڑھیں",

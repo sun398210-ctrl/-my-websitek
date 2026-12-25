@@ -646,6 +646,7 @@ export async function translatePdfTool(
   // 1. Try Chrome built-in on-device Translator API when available
   const globalAny = globalThis as unknown as {
     Translator?: {
+      availability?: (opts: { sourceLanguage: string; targetLanguage: string }) => Promise<string>;
       create: (opts: { sourceLanguage: string; targetLanguage: string }) => Promise<{
         translate: (input: string) => Promise<string>;
         destroy?: () => void;
@@ -653,13 +654,33 @@ export async function translatePdfTool(
     };
   };
 
+  let onDeviceFailureReason = "";
   if (typeof globalAny.Translator?.create === "function") {
+    let timeoutId: ReturnType<typeof setTimeout> | undefined;
     try {
-      onProgress?.(72, `Translating on-device to ${targetName}...`);
-      const translator = await globalAny.Translator.create({
-        sourceLanguage: sourceCode,
-        targetLanguage: targetCode,
+      const pair = { sourceLanguage: sourceCode, targetLanguage: targetCode };
+      if (typeof globalAny.Translator.availability === "function") {
+        const avail = await globalAny.Translator.availability(pair);
+        if (avail === "unavailable") {
+          throw new Error(`On-device ${targetName} language pack is unavailable in this browser.`);
+        }
+      }
+      onProgress?.(72, `Loading on-device ${targetName} translator...`);
+      const createPromise = globalAny.Translator.create(pair);
+      const timeoutPromise = new Promise<never>((_, reject) => {
+        timeoutId = setTimeout(
+          () =>
+            reject(
+              new Error(
+                `On-device ${targetName} translation pack took too long to load (timed out after 15s).`
+              )
+            ),
+          15000
+        );
       });
+      const translator = await Promise.race([createPromise, timeoutPromise]);
+      clearTimeout(timeoutId);
+      onProgress?.(76, `Translating on-device to ${targetName}...`);
       for (const page of extracted.pages) {
         throwIfAborted(signal);
         if (!page.plainText) {
@@ -681,7 +702,9 @@ export async function translatePdfTool(
       }
       translator.destroy?.();
       methodUsed = "On-Device Browser Translator";
-    } catch {
+    } catch (err) {
+      if (timeoutId) clearTimeout(timeoutId);
+      onDeviceFailureReason = err instanceof Error ? err.message : "";
       translatedPages.length = 0;
       failedPages.length = 0;
     }
@@ -690,8 +713,9 @@ export async function translatePdfTool(
   // 2. Otherwise batch pages through secure AI translation endpoint
   if (translatedPages.length === 0) {
     if (options.cloudConsent === false) {
+      const prefix = onDeviceFailureReason ? `${onDeviceFailureReason} ` : "";
       throw new Error(
-        "Cloud AI translation requires explicit consent before transmitting extracted text over HTTPS."
+        `${prefix}Cloud AI translation requires explicit consent before transmitting extracted text over HTTPS.`
       );
     }
 
