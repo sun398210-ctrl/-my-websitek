@@ -21,12 +21,23 @@ import { useTranslations } from "next-intl";
 import { useApp } from "@/contexts/AppContext";
 import { CORE_SEO_ARTICLES } from "@/lib/blog";
 import {
+  getToolBySlug,
   getToolsByCategory,
   TOOL_CATEGORIES,
   TOOLS,
   type ToolCategoryId,
   type ToolDefinition,
+  type ToolSlug,
 } from "@/lib/tools";
+
+const MOBILE_POPULAR_SLUGS: ToolSlug[] = [
+  "pdf-to-word",
+  "merge-pdf",
+  "compress-pdf",
+  "split-pdf",
+  "edit-pdf",
+  "jpg-to-pdf",
+];
 import { useTranslatedToolLabel } from "@/i18n/useToolTranslation";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { ToolIcon } from "./ToolIcon";
@@ -178,7 +189,19 @@ export function Navbar() {
             </button>
 
             {openMenu === "tools" && (
-              <div className="absolute left-0 mt-2 w-[680px] rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-2xl">
+              <div className="absolute left-0 mt-2 w-[700px] rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-2xl">
+                <div className="mb-3 flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2.5">
+                  <span className="text-xs font-bold text-slate-900 dark:text-white">
+                    {TOOLS.length} Browser PDF Tools — Choose a Category
+                  </span>
+                  <Link
+                    href="/tools"
+                    onClick={closeMenus}
+                    className="inline-flex items-center gap-1 rounded-full bg-blue-600 px-3 py-1 text-[11px] font-bold text-white hover:bg-blue-700 transition-colors"
+                  >
+                    {tNav("browseAllTools", { count: TOOLS.length })} →
+                  </Link>
+                </div>
                 <div className="grid grid-cols-12 gap-4">
                   {/* Category Sidebar */}
                   <div className="col-span-4 border-r border-slate-100 dark:border-slate-800 pr-3 space-y-1">
@@ -400,6 +423,14 @@ export function Navbar() {
 
         {/* Right Actions */}
         <div className="hidden lg:flex items-center gap-2 shrink-0">
+          <Link
+            href="/tools"
+            aria-label={tNav("browseAllTools", { count: TOOLS.length })}
+            title={tNav("browseAllTools", { count: TOOLS.length })}
+            className="inline-flex xl:hidden rounded-full border border-slate-200 dark:border-slate-700 p-2 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+          >
+            <Search className="w-4 h-4" />
+          </Link>
           <LanguageSwitcher variant="desktop" />
 
           <button
@@ -523,7 +554,35 @@ export function Navbar() {
             />
           </form>
 
-          <div className="grid grid-cols-2 gap-2">
+          <div>
+            <div className="mb-2 flex items-center justify-between">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                Most Popular Tools
+              </span>
+              <Link
+                href="/tools"
+                onClick={closeMenus}
+                className="text-[11px] font-bold text-blue-600 dark:text-blue-400 hover:underline"
+              >
+                All {TOOLS.length} →
+              </Link>
+            </div>
+            <div className="grid grid-cols-2 gap-1.5">
+              {MOBILE_POPULAR_SLUGS.map((slug) => {
+                const popTool = getToolBySlug(slug);
+                if (!popTool) return null;
+                return (
+                  <NavMegaToolLink
+                    key={popTool.slug}
+                    tool={popTool}
+                    onClick={closeMenus}
+                  />
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 gap-2 border-t border-slate-100 dark:border-slate-800 pt-3">
             {TOOL_CATEGORIES.map((cat) => (
               <Link
                 key={cat.id}

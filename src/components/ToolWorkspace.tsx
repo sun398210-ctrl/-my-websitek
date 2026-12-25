@@ -3,15 +3,19 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
   AlertCircle,
   ArrowDown,
+  ArrowRight,
   ArrowUp,
   Check,
   CheckCircle2,
   Copy,
   Crown,
   Download,
+  Eye,
+  EyeOff,
   File as FileIcon,
   GripVertical,
   Loader2,
@@ -19,6 +23,7 @@ import {
   Plus,
   RotateCcw,
   ShieldCheck,
+  SlidersHorizontal,
   Sparkles,
   Trash2,
   UploadCloud,
@@ -40,7 +45,7 @@ import {
 import { runToolConversion, triggerBlobDownload } from "@/lib/pdf-engine/run-tool";
 import { fetchSampleAsFile, SAMPLE_FILES } from "@/lib/sample-files";
 import { inspectMagicBytes } from "@/lib/security/validation";
-import type { ToolDefinition } from "@/lib/tools";
+import { getToolBySlug, type ToolDefinition, type ToolSlug } from "@/lib/tools";
 import { ToolIcon } from "./ToolIcon";
 
 const WorkspaceLoaderFallback = () => (
@@ -108,6 +113,35 @@ function fileMatchesTool(file: File, tool: ToolDefinition): boolean {
   return lower.endsWith(".pdf");
 }
 
+function detectSuggestedToolForFile(file: File, currentSlug: ToolSlug): ToolDefinition | null {
+  const lower = file.name.toLowerCase();
+  let candidateSlug: ToolSlug | null = null;
+  if (/\.(docx|txt)$/.test(lower)) candidateSlug = "word-to-pdf";
+  else if (/\.(xlsx|csv)$/.test(lower)) candidateSlug = "excel-to-pdf";
+  else if (/\.pptx$/.test(lower)) candidateSlug = "powerpoint-to-pdf";
+  else if (/\.png$/.test(lower)) candidateSlug = "png-to-pdf";
+  else if (/\.(jpe?g)$/.test(lower)) candidateSlug = "jpg-to-pdf";
+  else if (/\.(heic|heif)$/.test(lower)) candidateSlug = "heic-to-pdf";
+  else if (/\.(webp|gif|bmp|svg)$/.test(lower)) candidateSlug = "image-to-pdf";
+  else if (/\.pdf$/.test(lower)) candidateSlug = "pdf-to-word";
+  if (!candidateSlug || candidateSlug === currentSlug) return null;
+  return getToolBySlug(candidateSlug) ?? null;
+}
+
+function getPasswordStrength(pw: string): { label: string; pct: number; color: string } {
+  if (!pw) return { label: "", pct: 0, color: "bg-slate-200" };
+  let score = 0;
+  if (pw.length >= 6) score += 1;
+  if (pw.length >= 10) score += 1;
+  if (/[A-Z]/.test(pw) && /[a-z]/.test(pw)) score += 1;
+  if (/\d/.test(pw)) score += 1;
+  if (/[^A-Za-z0-9]/.test(pw)) score += 1;
+  if (score <= 1) return { label: "Weak", pct: 25, color: "bg-red-500" };
+  if (score === 2) return { label: "Fair", pct: 50, color: "bg-amber-500" };
+  if (score === 3) return { label: "Good", pct: 75, color: "bg-blue-500" };
+  return { label: "Strong", pct: 100, color: "bg-emerald-500" };
+}
+
 const OCR_LANGUAGES = [
   { code: "eng", label: "English" },
   { code: "spa", label: "Spanish" },
@@ -139,11 +173,15 @@ const TRANSLATE_LANGUAGES = [
 const RTL_SCRIPT_REGEX = /[\u0590-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
 
 export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
+  const router = useRouter();
   const tWork = useTranslations("workspace");
   const translatedTool = useTranslatedTool(tool);
   const inputRef = useRef<HTMLInputElement>(null);
+  const progressRef = useRef<HTMLDivElement>(null);
+  const resultRef = useRef<HTMLDivElement>(null);
   const {
     stagedFiles,
+    stageFilesForTool,
     clearStagedFiles,
     canConvert,
     recordConversion,
@@ -158,15 +196,29 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
 
   const [queue, setQueue] = useState<QueuedFileItem[]>([]);
   const queuedFiles = useMemo(() => queue.map((q) => q.file), [queue]);
+  const totalQueueBytes = useMemo(
+    () => queue.reduce((sum, item) => sum + item.file.size, 0),
+    [queue]
+  );
+  const totalQueuePages = useMemo(() => {
+    const known = queue.filter((item) => typeof item.pageCount === "number");
+    if (known.length !== queue.length || queue.length === 0) return null;
+    return known.reduce((sum, item) => sum + (item.pageCount ?? 0), 0);
+  }, [queue]);
   const [dragging, setDragging] = useState(false);
   const [dragFileIdx, setDragFileIdx] = useState<number | null>(null);
   const [converting, setConverting] = useState(false);
   const [progress, setProgress] = useState(0);
   const [statusText, setStatusText] = useState("");
   const [error, setError] = useState("");
+  const [suggestedTool, setSuggestedTool] = useState<ToolDefinition | null>(null);
+  const [lastRejectedFiles, setLastRejectedFiles] = useState<File[]>([]);
   const [result, setResult] = useState<ConversionResult | null>(null);
   const [copiedText, setCopiedText] = useState(false);
   const [loadingSample, setLoadingSample] = useState(false);
+  const [showProtectUserPw, setShowProtectUserPw] = useState(false);
+  const [showProtectOwnerPw, setShowProtectOwnerPw] = useState(false);
+  const [showUnlockPw, setShowUnlockPw] = useState(false);
   const abortControllerRef = useRef<AbortController | null>(null);
 
   // Image / PDF conversion options
@@ -291,11 +343,20 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
     async (incoming: File[], append = false) => {
       const valid = incoming.filter((f) => fileMatchesTool(f, tool));
       if (valid.length === 0) {
-        setError(`Please select a valid file for ${tool.name} (${tool.acceptLabel}).`);
+        const match = incoming[0]
+          ? detectSuggestedToolForFile(incoming[0], tool.slug)
+          : null;
+        setSuggestedTool(match);
+        setLastRejectedFiles(match ? incoming : []);
+        setError(
+          `Please select a valid file for ${tool.name} (${tool.acceptLabel}).`
+        );
         return;
       }
 
       setError("");
+      setSuggestedTool(null);
+      setLastRejectedFiles([]);
       setResult(null);
       setProgress(0);
       setStatusText("");
@@ -416,6 +477,18 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
         if (item.previewUrl) URL.revokeObjectURL(item.previewUrl);
       });
     };
+  }, [result]);
+
+  useEffect(() => {
+    if (converting) {
+      progressRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+  }, [converting]);
+
+  useEffect(() => {
+    if (result) {
+      resultRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
   }, [result]);
 
   const handleLoadSample = async () => {
@@ -744,12 +817,30 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
     setProgress(0);
     setStatusText("");
     setError("");
+    setSuggestedTool(null);
+    setLastRejectedFiles([]);
     setSplitThumbnails([]);
     setSplitTotalPages(0);
     setCropPreviewThumb("");
     setWatermarkLogoDataUrl("");
     setAnnotations([]);
     if (inputRef.current) inputRef.current.value = "";
+  };
+
+  const handleRerunWithSettings = () => {
+    setResult(null);
+    setError("");
+    setProgress(0);
+    setStatusText("");
+  };
+
+  const handleWorkflowHandoff = (targetSlug: ToolSlug) => {
+    if (!result) return;
+    const handoffFile = new File([result.primaryBlob], result.primaryFilename, {
+      type: result.primaryBlob.type || "application/pdf",
+    });
+    stageFilesForTool([handoffFile], targetSlug);
+    router.push(`/${targetSlug}`);
   };
 
   const hasSample = tool.sampleIds.length > 0;
@@ -837,6 +928,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             if (e.target.files) {
               void enqueueFiles(Array.from(e.target.files), queue.length > 0 && tool.multiple);
             }
+            e.target.value = "";
           }}
           className="hidden"
           aria-label={translatedTool.name}
@@ -905,9 +997,25 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             </div>
 
             {error && (
-              <p className="mt-4 text-xs font-medium text-red-600 dark:text-red-400">
-                {error}
-              </p>
+              <div className="mt-5 mx-auto max-w-lg rounded-2xl border border-red-200 dark:border-red-900 bg-red-50/90 dark:bg-red-950/40 px-4 py-3 text-xs font-medium text-red-700 dark:text-red-300 space-y-2.5 text-left">
+                <div className="flex items-start gap-2">
+                  <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
+                  <span>{error}</span>
+                </div>
+                {suggestedTool && lastRejectedFiles.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      stageFilesForTool(lastRejectedFiles, suggestedTool.slug);
+                      router.push(`/${suggestedTool.slug}`);
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-full bg-blue-600 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-blue-700 transition-colors cursor-pointer"
+                  >
+                    Open {suggestedTool.name} with this file
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </button>
+                )}
+              </div>
             )}
           </div>
         ) : (
@@ -915,12 +1023,20 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
             {/* Queued Files List */}
             <div>
               <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                <h2 className="text-sm font-bold text-slate-900 dark:text-white">
-                  {queue.length === 1
-                    ? tWork("selectedFileHeading")
-                    : tWork("selectedFilesHeading")}{" "}
-                  ({queue.length})
-                </h2>
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                  <h2 className="text-sm font-bold text-slate-900 dark:text-white">
+                    {queue.length === 1
+                      ? tWork("selectedFileHeading")
+                      : tWork("selectedFilesHeading")}{" "}
+                    ({queue.length})
+                  </h2>
+                  <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                    {totalQueuePages !== null
+                      ? `· ${totalQueuePages} page${totalQueuePages === 1 ? "" : "s"} `
+                      : ""}
+                    · {formatBytes(totalQueueBytes)}
+                  </span>
+                </div>
                 <div className="flex items-center gap-3">
                   {tool.multiple && (
                     <button
@@ -942,7 +1058,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                 </div>
               </div>
 
-              <div className="space-y-2.5 max-h-60 overflow-y-auto pr-1">
+              <div className="space-y-2.5 max-h-72 sm:max-h-64 overflow-y-auto pr-1">
                 {queue.map((item, idx) => (
                   <div
                     key={item.id}
@@ -1431,8 +1547,15 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                               : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
                           }`}
                         >
-                          <div className="text-sm font-semibold text-slate-900 dark:text-white">
-                            {lvl.title}
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="text-sm font-semibold text-slate-900 dark:text-white">
+                              {lvl.title}
+                            </span>
+                            {lvl.id === "recommended" && (
+                              <span className="rounded-full bg-blue-100 dark:bg-blue-900/70 px-2 py-0.5 text-[10px] font-bold text-blue-700 dark:text-blue-300 shrink-0">
+                                Best Balance
+                              </span>
+                            )}
                           </div>
                           <div className="text-xs text-slate-500 dark:text-slate-400">{lvl.desc}</div>
                         </button>
@@ -1511,6 +1634,9 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                             className="w-28 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-xs"
                           />
                         </div>
+                        <p className="text-[11px] text-slate-600 dark:text-slate-400">
+                          Note: Image-heavy scans compress dramatically. Pure digital vector PDFs are often already near their minimum size.
+                        </p>
                       </div>
                     )}
 
@@ -2055,32 +2181,73 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                   </div>
                 )}
 
-                {tool.slug === "protect-pdf" && (
+                {tool.slug === "protect-pdf" && (() => {
+                  const pwStrength = getPasswordStrength(protectUserPw);
+                  return (
                   <div className="space-y-3 text-xs">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <div>
                         <label className="block font-bold text-slate-700 dark:text-slate-200 mb-1">
                           Open Password (Required)
                         </label>
-                        <input
-                          type="password"
-                          value={protectUserPw}
-                          onChange={(e) => setProtectUserPw(e.target.value)}
-                          placeholder="Enter strong password"
-                          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-900 dark:text-white"
-                        />
+                        <div className="relative">
+                          <input
+                            type={showProtectUserPw ? "text" : "password"}
+                            value={protectUserPw}
+                            onChange={(e) => setProtectUserPw(e.target.value)}
+                            placeholder="Enter strong password"
+                            className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 pl-3 pr-10 py-2 text-sm text-slate-900 dark:text-white"
+                          />
+                          <button
+                            type="button"
+                            onClick={() => setShowProtectUserPw((v) => !v)}
+                            aria-label={showProtectUserPw ? "Hide password" : "Show password"}
+                            className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 cursor-pointer"
+                          >
+                            {showProtectUserPw ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                          </button>
+                        </div>
+                        {protectUserPw && (
+                          <div className="mt-1.5 flex items-center gap-2">
+                            <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700">
+                              <div
+                                className={`h-full rounded-full transition-all ${pwStrength.color}`}
+                                style={{ width: `${pwStrength.pct}%` }}
+                              />
+                            </div>
+                            <span className="text-[11px] font-bold text-slate-600 dark:text-slate-300">
+                              {pwStrength.label}
+                            </span>
+                          </div>
+                        )}
+                        <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
+                          Asked before anyone can open or view this PDF.
+                        </p>
                       </div>
                       <div>
                         <label className="block font-bold text-slate-700 dark:text-slate-200 mb-1">
                           Owner Permissions Password (Optional)
                         </label>
-                        <input
-                          type="password"
-                          value={protectOwnerPw}
-                          onChange={(e) => setProtectOwnerPw(e.target.value)}
-                          placeholder="Leave blank to derive automatically"
-                          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-900 dark:text-white"
-                        />
+                        <div className="relative">
+                          <input
+                            type={showProtectOwnerPw ? "text" : "password"}
+                            value={protectOwnerPw}
+                            onChange={(e) => setProtectOwnerPw(e.target.value)}
+                            placeholder="Leave blank to derive automatically"
+                            className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 pl-3 pr-10 py-2 text-sm text-slate-900 dark:text-white"
+                          />
+                          <button
+                            type="button"
+                            onClick={() => setShowProtectOwnerPw((v) => !v)}
+                            aria-label={showProtectOwnerPw ? "Hide owner password" : "Show owner password"}
+                            className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 cursor-pointer"
+                          >
+                            {showProtectOwnerPw ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                          </button>
+                        </div>
+                        <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
+                          Locks changing print, copy, or edit permissions below.
+                        </p>
                       </div>
                     </div>
                     <div className="flex flex-wrap gap-4 pt-1">
@@ -2121,7 +2288,8 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                       Encrypted locally using QPDF WASM AES-256 (with automatic RC4 128-bit fallback if WebAssembly is restricted).
                     </p>
                   </div>
-                )}
+                  );
+                })()}
 
                 {tool.slug === "unlock-pdf" && (
                   <div className="space-y-3 text-xs">
@@ -2129,13 +2297,23 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                       <label className="block font-bold text-slate-700 dark:text-slate-200 mb-1">
                         Document Password
                       </label>
-                      <input
-                        type="password"
-                        value={unlockPw}
-                        onChange={(e) => setUnlockPw(e.target.value)}
-                        placeholder="Enter valid PDF password"
-                        className="w-full sm:w-80 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-900 dark:text-white"
-                      />
+                      <div className="relative w-full sm:w-80">
+                        <input
+                          type={showUnlockPw ? "text" : "password"}
+                          value={unlockPw}
+                          onChange={(e) => setUnlockPw(e.target.value)}
+                          placeholder="Enter valid PDF password"
+                          className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 pl-3 pr-10 py-2 text-sm text-slate-900 dark:text-white"
+                        />
+                        <button
+                          type="button"
+                          onClick={() => setShowUnlockPw((v) => !v)}
+                          aria-label={showUnlockPw ? "Hide password" : "Show password"}
+                          className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 cursor-pointer"
+                        >
+                          {showUnlockPw ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                        </button>
+                      </div>
                     </div>
                     <label className="flex items-start gap-2.5 rounded-xl border border-amber-200 dark:border-amber-800 bg-amber-50/80 dark:bg-amber-950/30 p-3 text-amber-900 dark:text-amber-200 cursor-pointer">
                       <input
@@ -2347,7 +2525,10 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
 
             {/* Progress Bar */}
             {converting && (
-              <div className="rounded-2xl border border-blue-200 dark:border-blue-800 bg-blue-50/70 dark:bg-blue-950/40 p-4 sm:p-5 space-y-2.5">
+              <div
+                ref={progressRef}
+                className="rounded-2xl border border-blue-200 dark:border-blue-800 bg-blue-50/70 dark:bg-blue-950/40 p-4 sm:p-5 space-y-2.5 scroll-mt-24"
+              >
                 <div className="flex items-center justify-between gap-2 text-xs sm:text-sm font-semibold text-blue-900 dark:text-blue-200">
                   <span className="inline-flex items-center gap-2 min-w-0">
                     <Loader2 className="w-4 h-4 animate-spin text-blue-600 shrink-0" />
@@ -2410,7 +2591,10 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
 
             {/* Result Card */}
             {result ? (
-              <div className="rounded-2xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/50 dark:bg-emerald-950/30 p-5 sm:p-6 space-y-5">
+              <div
+                ref={resultRef}
+                className="rounded-2xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/50 dark:bg-emerald-950/30 p-5 sm:p-6 space-y-5 scroll-mt-24"
+              >
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-6 h-6 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
@@ -2422,6 +2606,28 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                     </p>
                   </div>
                 </div>
+
+                {(tool.slug === "compress-pdf" || tool.slug === "batch-compress-pdf") &&
+                  totalQueueBytes > 0 &&
+                  result.primaryBlob.size >= totalQueueBytes * 0.95 && (
+                    <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-200 dark:border-amber-800 bg-amber-50/90 dark:bg-amber-950/40 px-4 py-2.5 text-xs text-amber-900 dark:text-amber-200">
+                      <span>
+                        <strong>Tip:</strong> This PDF is already very compact (mostly vector text/fonts). For larger savings on scanned PDFs, try <strong>Extreme</strong> or <strong>Target File Size</strong>.
+                      </span>
+                      {compressLevel !== "extreme" && (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setCompressLevel("extreme");
+                            handleRerunWithSettings();
+                          }}
+                          className="rounded-full bg-amber-600 px-3 py-1 font-bold text-white hover:bg-amber-700 cursor-pointer shrink-0"
+                        >
+                          Try Extreme Mode
+                        </button>
+                      )}
+                    </div>
+                  )}
 
                 <div
                   className={`grid grid-cols-1 gap-3 ${
@@ -2475,6 +2681,15 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
 
                   <button
                     type="button"
+                    onClick={handleRerunWithSettings}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-blue-300 dark:border-blue-800 bg-white dark:bg-slate-900 px-5 py-3 text-sm font-semibold text-blue-700 dark:text-blue-300 hover:bg-blue-50 dark:hover:bg-blue-950/50 cursor-pointer"
+                  >
+                    <SlidersHorizontal className="w-4 h-4" />
+                    Change Settings &amp; Re-run
+                  </button>
+
+                  <button
+                    type="button"
                     onClick={handleReset}
                     className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 cursor-pointer"
                   >
@@ -2483,23 +2698,46 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                   </button>
                 </div>
 
-                {/* Next Logical Workflow Suggestions */}
+                {/* Next Logical Workflow Suggestions (1-click file handoff when compatible) */}
                 <div className="pt-3 border-t border-emerald-200/70 dark:border-emerald-900 flex flex-wrap items-center gap-2 text-xs">
                   <span className="font-bold text-slate-700 dark:text-slate-200">
                     Next workflow:
                   </span>
-                  {tool.relatedSlugs.slice(0, 4).map((relSlug) => (
-                    <Link
-                      key={relSlug}
-                      href={`/${relSlug}`}
-                      className="rounded-full border border-emerald-200 dark:border-emerald-800 bg-white dark:bg-slate-900 px-3 py-1 font-semibold text-emerald-700 dark:text-emerald-300 hover:border-blue-400 hover:text-blue-600 transition-colors"
-                    >
-                      {relSlug
+                  {tool.relatedSlugs.slice(0, 4).map((relSlug) => {
+                    const relTool = getToolBySlug(relSlug);
+                    const label =
+                      relTool?.shortName ??
+                      relSlug
                         .split("-")
                         .map((w) => (w === "pdf" || w === "jpg" || w === "png" || w === "heic" || w === "ocr" ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1)))
-                        .join(" ")}
-                    </Link>
-                  ))}
+                        .join(" ");
+                    const dummyFile = new File([], result.primaryFilename, {
+                      type: result.primaryBlob.type || "application/pdf",
+                    });
+                    const canHandoff = Boolean(relTool && fileMatchesTool(dummyFile, relTool));
+                    if (canHandoff) {
+                      return (
+                        <button
+                          key={relSlug}
+                          type="button"
+                          onClick={() => handleWorkflowHandoff(relSlug)}
+                          title={`Continue with ${result.primaryFilename} in ${label}`}
+                          className="inline-flex items-center gap-1 rounded-full border border-emerald-300 dark:border-emerald-700 bg-white dark:bg-slate-900 px-3 py-1 font-semibold text-emerald-700 dark:text-emerald-300 hover:border-blue-500 hover:text-blue-600 transition-colors cursor-pointer"
+                        >
+                          Continue → {label}
+                        </button>
+                      );
+                    }
+                    return (
+                      <Link
+                        key={relSlug}
+                        href={`/${relSlug}`}
+                        className="rounded-full border border-emerald-200 dark:border-emerald-800 bg-white dark:bg-slate-900 px-3 py-1 font-semibold text-emerald-700 dark:text-emerald-300 hover:border-blue-400 hover:text-blue-600 transition-colors"
+                      >
+                        {label}
+                      </Link>
+                    );
+                  })}
                 </div>
 
                 {result.items && result.items.length >= 1 && (
@@ -2602,12 +2840,12 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
               </div>
             ) : (
               tool.slug !== "chat-with-pdf" && (
-                <div className="flex justify-end pt-1">
+                <div className="sticky bottom-3 z-20 sm:static flex justify-end pt-1">
                   <button
                     type="button"
                     disabled={converting || queue.length < tool.minFiles}
                     onClick={handleConvert}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-8 py-3.5 text-base font-semibold text-white shadow-md shadow-blue-600/20 hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed transition-all cursor-pointer"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-8 py-3.5 text-base font-semibold text-white shadow-lg shadow-blue-600/30 hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed transition-all cursor-pointer"
                   >
                     {converting ? (
                       <Loader2 className="w-5 h-5 animate-spin" />

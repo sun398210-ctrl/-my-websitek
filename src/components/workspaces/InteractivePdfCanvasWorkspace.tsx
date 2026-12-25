@@ -173,6 +173,57 @@ export function InteractivePdfCanvasWorkspace({
     onAnnotationsChange(annotations);
   }, [annotations, onAnnotationsChange]);
 
+  // Keyboard shortcuts: Ctrl/Cmd+Z undo, Ctrl/Cmd+Y or Shift+Ctrl+Z redo, Delete/Backspace removes selected item
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      const tag = target?.tagName?.toLowerCase();
+      if (tag === "input" || tag === "textarea" || tag === "select" || target?.isContentEditable) {
+        return;
+      }
+
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") {
+        e.preventDefault();
+        if (e.shiftKey) {
+          setRedoStack((r) => {
+            if (r.length === 0) return r;
+            const [restored, ...rest] = r;
+            setAnnotations(restored);
+            return rest;
+          });
+        } else {
+          setAnnotations((prev) => {
+            if (prev.length === 0) return prev;
+            setRedoStack((r) => [prev, ...r]);
+            return prev.slice(0, -1);
+          });
+          setSelectedId(null);
+        }
+        return;
+      }
+
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") {
+        e.preventDefault();
+        setRedoStack((r) => {
+          if (r.length === 0) return r;
+          const [restored, ...rest] = r;
+          setAnnotations(restored);
+          return rest;
+        });
+        return;
+      }
+
+      if ((e.key === "Delete" || e.key === "Backspace") && selectedId) {
+        e.preventDefault();
+        commitAnnotations((prev) => prev.filter((a) => a.id !== selectedId));
+        setSelectedId(null);
+      }
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [selectedId, commitAnnotations]);
+
   // Load PDF document once per file change
   useEffect(() => {
     let cancelled = false;
@@ -767,7 +818,10 @@ export function InteractivePdfCanvasWorkspace({
         ref={imgInputRef}
         type="file"
         accept=".png,.jpg,.jpeg,image/png,image/jpeg"
-        onChange={(e) => handleImageFileSelected(e.target.files?.[0])}
+        onChange={(e) => {
+          handleImageFileSelected(e.target.files?.[0]);
+          e.target.value = "";
+        }}
         className="hidden"
       />
 
@@ -833,6 +887,7 @@ export function InteractivePdfCanvasWorkspace({
             type="button"
             disabled={annotations.length === 0}
             onClick={handleUndo}
+            title="Undo (Ctrl+Z)"
             className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-40 cursor-pointer"
           >
             <Undo2 className="w-3.5 h-3.5" />
@@ -842,6 +897,7 @@ export function InteractivePdfCanvasWorkspace({
             type="button"
             disabled={redoStack.length === 0}
             onClick={handleRedo}
+            title="Redo (Ctrl+Y)"
             className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-40 cursor-pointer"
           >
             <Redo2 className="w-3.5 h-3.5" />
@@ -850,6 +906,7 @@ export function InteractivePdfCanvasWorkspace({
           {selectedId && (
             <button
               type="button"
+              title="Delete selected item (Delete)"
               onClick={() => {
                 commitAnnotations((prev) => prev.filter((a) => a.id !== selectedId));
                 setSelectedId(null);
@@ -1126,6 +1183,7 @@ export function InteractivePdfCanvasWorkspace({
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-slate-600 dark:text-slate-300">
         <span>
           Page {pageNumber} of {totalPages} · {annotations.length} total edit(s) queued
+          <span className="hidden sm:inline font-normal text-slate-400"> · Shortcuts: Ctrl+Z / Ctrl+Y / Del</span>
         </span>
         <div className="flex flex-wrap items-center gap-2">
           <div className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-1.5 py-0.5">

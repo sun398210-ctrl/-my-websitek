@@ -225,6 +225,64 @@ export function ToolsCatalogSection({
             {tHome("resetFilters")}
           </button>
         </div>
+      ) : !maxInitialAll && selectedCategory === "all" && !query.trim() ? (
+        <div className="space-y-10">
+          <div className="flex flex-wrap gap-2 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-3">
+            <span className="self-center px-2 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+              Jump to:
+            </span>
+            {TOOL_CATEGORIES.map((cat) => {
+              const count = filteredTools.filter((t) => t.category === cat.id).length;
+              return (
+                <a
+                  key={`jump-${cat.id}`}
+                  href={`#cat-${cat.id}`}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                >
+                  <span>{tCat(cat.id)}</span>
+                  <span className="rounded-full bg-white dark:bg-slate-900 px-1.5 py-0.5 text-[10px] font-bold text-slate-500 dark:text-slate-400">
+                    {count}
+                  </span>
+                </a>
+              );
+            })}
+          </div>
+
+          {TOOL_CATEGORIES.map((cat) => {
+            const catTools = filteredTools.filter((t) => t.category === cat.id);
+            if (catTools.length === 0) return null;
+            return (
+              <div
+                key={cat.id}
+                id={`cat-${cat.id}`}
+                className="scroll-mt-24 space-y-4"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-2.5">
+                  <div className="flex items-center gap-2.5">
+                    <h3 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
+                      {tCat(cat.id)}
+                    </h3>
+                    <span className="rounded-full bg-blue-100 dark:bg-blue-950/70 px-2.5 py-0.5 text-xs font-bold text-blue-700 dark:text-blue-300">
+                      {catTools.length}
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setSelectedCategory(cat.id)}
+                    className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
+                  >
+                    Filter category →
+                  </button>
+                </div>
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                  {catTools.map((tool) => (
+                    <CatalogToolCard key={tool.slug} tool={tool} />
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </div>
       ) : (
         <>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -245,6 +303,26 @@ export function ToolsCatalogSection({
             !query.trim() &&
             filteredTools.length > maxInitialAll && (
               <div className="mt-8 space-y-5">
+                <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
+                  {TOOL_CATEGORIES.map((cat) => {
+                    const count = TOOLS.filter((t) => t.category === cat.id).length;
+                    return (
+                      <Link
+                        key={`home-cat-${cat.id}`}
+                        href={`/tools?category=${cat.id}`}
+                        className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-2.5 text-center hover:border-blue-400 hover:bg-blue-50/40 dark:hover:bg-blue-950/30 transition-colors"
+                      >
+                        <div className="text-xs font-bold text-slate-900 dark:text-white truncate">
+                          {tCat(cat.id)}
+                        </div>
+                        <div className="text-[11px] font-medium text-blue-600 dark:text-blue-400 mt-0.5">
+                          {count} tools →
+                        </div>
+                      </Link>
+                    );
+                  })}
+                </div>
+
                 <div className="flex flex-wrap items-center justify-center gap-3">
                   <button
                     type="button"
