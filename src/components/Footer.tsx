@@ -153,7 +153,7 @@ export function Footer() {
                   hrefLang="ur"
                   className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
                 >
-                  اردو PDF گائیڈز (UR)
+                  Urdu PDF Guides
                 </Link>
               </li>
               <li>
@@ -162,7 +162,7 @@ export function Footer() {
                   hrefLang="ar"
                   className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
                 >
-                  أدلة PDF العربية (AR)
+                  Arabic PDF Guides
                 </Link>
               </li>
               {topGuides.map((post) => (
