@@ -100,9 +100,13 @@ export function PrivacyPolicyContent() {
           PDF-Converter7 records aggregate tool event metrics (such as tool page visits,
           conversion success/failure counts, and article read engagement) without storing
           user document contents or uploaded filenames inside analytics logs. We also run
-          Vercel Analytics and Google AdSense (publisher ID{" "}
-          <code>ca-pub-5592778246694287</code>). Where configured, optional Google Analytics
-          4 telemetry respects standard browser consent and ad settings.
+          Vercel Analytics, Google AdSense (publisher ID{" "}
+          <code>ca-pub-5592778246694287</code>), and an in-page Adsterra native banner ad
+          unit on public routes (auth, account, and admin pages stay ad-free). Pop-up
+          social-bar overlays and adult ad categories are not enabled. Third-party ad
+          networks may read standard browser signals or set cookies according to their own
+          privacy policies; where configured, optional Google Analytics 4 telemetry
+          respects standard browser consent and ad settings.
         </p>
       </section>
 

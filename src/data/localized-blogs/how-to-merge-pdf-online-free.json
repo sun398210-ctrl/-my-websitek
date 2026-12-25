@@ -90,7 +90,9 @@
       ],
       "conclusion": [
         "رتّب مرفقاتك في مستند احترافي واحد يسهل قراءته وإرساله. انتقل الآن إلى أداة /merge-pdf المجانية في PDF-Converter7 واجمع ملفاتك بثوانٍ."
-      ]
+      ],
+      "visualGuideAlt": "دليل خطوة بخطوة لأداة دمج PDF يوضح تجميع عدة ملفات دون فقدان الجودة في ملف واحد من 5 صفحات",
+      "visualGuideCaption": "كيف تقوم أداة Merge PDF بضم الملفات بالترتيب الذي تختاره مع الحفاظ على النصوص المتجهة والخطوط الأصلية."
     },
     "hi": {
       "sourceId": "art-03",
@@ -180,7 +182,9 @@
       ],
       "conclusion": [
         "अलग-अलग फाइलें भेजने के झंझट से बचें और साफ़ व्यवस्थित PDF दस्तावेज़ बनाएं। अभी /merge-pdf पर जाएं और मुफ्त में अपनी फाइलें जोड़ें।"
-      ]
+      ],
+      "visualGuideAlt": "Merge PDF चरण-दर-चरण ट्यूटोरियल जिसमें कई फ़ाइलें बिना गुणवत्ता खोए 5-पृष्ठ PDF में जुड़ती हैं",
+      "visualGuideCaption": "Merge PDF चुने हुए क्रम में दस्तावेज़ों को जोड़ते समय वेक्टर टेक्स्ट, फ़ॉन्ट और मूल स्पष्टता कैसे बनाए रखता है।"
     },
     "id": {
       "sourceId": "art-03",
@@ -276,7 +280,9 @@
       ],
       "conclusion": [
         "Satukan seluruh lampiran Anda agar terlihat profesional dan mudah dibaca penerima. Kunjungi /merge-pdf sekarang dan gabungkan PDF secara gratis di PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Tutorial langkah demi langkah Merge PDF yang menggabungkan beberapa file tanpa penurunan kualitas menjadi 5 halaman",
+      "visualGuideCaption": "Cara Merge PDF menyatukan banyak dokumen sesuai urutan pilihan sambil menjaga teks vektor dan font asli."
     },
     "ms": {
       "sourceId": "art-03",
@@ -372,7 +378,9 @@
       ],
       "conclusion": [
         "Permudahkan urusan penghantaran dokumen tanpa berpuluh lampiran berasingan. Lawati /merge-pdf sekarang dan gabungkan fail PDF anda secara percuma di PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Tutorial langkah demi langkah Merge PDF yang menggabungkan fail tanpa susut kualiti menjadi 5 halaman",
+      "visualGuideCaption": "Cara Merge PDF menyatukan dokumen mengikut susunan pilihan sambil mengekalkan teks vektor dan fon asal."
     },
     "tr": {
       "sourceId": "art-03",
@@ -468,7 +476,9 @@
       ],
       "conclusion": [
         "Dağınık ekler göndermek yerine profesyonel ve tek parça belgeler hazırlayın. Hemen /merge-pdf aracını açın ve PDF-Converter7 ile ücretsiz birleştirme yapın."
-      ]
+      ],
+      "visualGuideAlt": "Birden fazla PDF dosyasını kayıpsız olarak 5 sayfalık tek PDF'de birleştiren Merge PDF rehber görseli",
+      "visualGuideCaption": "Merge PDF'in vektör metinleri, yazı tiplerini ve orijinal kaliteyi koruyarak dosyaları istediğiniz sırada birleştirme yöntemi."
     },
     "ru": {
       "sourceId": "art-03",
@@ -564,7 +574,9 @@
       ],
       "conclusion": [
         "Забудьте о десятке отдельных писем с разрозненными вложениями. Откройте /merge-pdf прямо сейчас и соберите цельный PDF-документ бесплатно в PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Пошаговое руководство Merge PDF с объединением нескольких файлов без потерь в один PDF на 5 страниц",
+      "visualGuideCaption": "Как Merge PDF соединяет документы в нужном порядке, сохраняя векторный текст, шрифты и исходное качество страниц."
     },
     "es": {
       "sourceId": "art-03",
@@ -654,7 +666,9 @@
       ],
       "conclusion": [
         "Simplifica tus envíos entregando un solo documento profesional y bien estructurado. Accede ahora a /merge-pdf y combina archivos PDF gratis con PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Tutorial paso a paso de Merge PDF que muestra archivos combinados sin pérdidas en un solo PDF de 5 páginas",
+      "visualGuideCaption": "Cómo Merge PDF une múltiples archivos en el orden elegido preservando el texto vectorial, las fuentes y la calidad original."
     },
     "fr": {
       "sourceId": "art-03",
@@ -744,7 +758,9 @@
       ],
       "conclusion": [
         "Présentez des dossiers complets et faciles à lire en évitant les envois morcelés. Essayez dès maintenant /merge-pdf sur PDF-Converter7 gratuitement."
-      ]
+      ],
+      "visualGuideAlt": "Tutoriel étape par étape Merge PDF montrant des fichiers combinés sans perte en un PDF de 5 pages",
+      "visualGuideCaption": "Comment Merge PDF assemble plusieurs documents dans l'ordre choisi tout en conservant le texte vectoriel et les polices d'origine."
     },
     "de": {
       "sourceId": "art-03",
@@ -834,7 +850,9 @@
       ],
       "conclusion": [
         "Verzichten Sie auf unübersichtliche E-Mail-Anhänge mit vielen Einzeldateien und erstellen Sie professionelle Sammeldokumente. Öffnen Sie jetzt /merge-pdf und nutzen Sie PDF-Converter7 kostenlos."
-      ]
+      ],
+      "visualGuideAlt": "Schritt-für-Schritt-Anleitung für Merge PDF mit verlustfrei kombinierten PDF-Dateien zu 5 Seiten",
+      "visualGuideCaption": "So führt Merge PDF mehrere Dokumente in der gewünschten Reihenfolge ohne Qualitätsverlust von Vektortext und Schriften zusammen."
     },
     "it": {
       "sourceId": "art-03",
@@ -924,7 +942,9 @@
       ],
       "conclusion": [
         "Trasforma decine di allegati sparsi in un fascicolo pulito e professionale. Apri subito /merge-pdf e combina i tuoi PDF gratuitamente con PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Tutorial passo passo Merge PDF con più file combinati senza perdite in un unico PDF di 5 pagine",
+      "visualGuideCaption": "Come Merge PDF unisce più documenti nell'ordine scelto mantenendo testo vettoriale, caratteri e nitidezza originali."
     },
     "pt": {
       "sourceId": "art-03",
@@ -1014,7 +1034,9 @@
       ],
       "conclusion": [
         "Elimine envios fragmentados e entregue documentos bem apresentados em um clique. Abra agora /merge-pdf e junte seus PDFs gratuitamente no PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Tutorial passo a passo do Merge PDF combinando arquivos sem perdas em um único PDF de 5 páginas",
+      "visualGuideCaption": "Como o Merge PDF une vários arquivos na ordem desejada preservando texto vetorial, fontes e resolução originais."
     },
     "pl": {
       "sourceId": "art-03",
@@ -1104,7 +1126,9 @@
       ],
       "conclusion": [
         "Wysyłaj przejrzyste, kompletne dokumenty zamiast dziesięciu pojedynczych załączników. Wypróbuj teraz bezpłatne narzędzie /merge-pdf na PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Samouczek Merge PDF krok po kroku pokazujący bezstratne łączenie plików w jeden 5-stronicowy dokument",
+      "visualGuideCaption": "Jak Merge PDF łączy dokumenty w wybranej kolejności z zachowaniem tekstu wektorowego i oryginalnej jakości."
     },
     "ja": {
       "sourceId": "art-03",
@@ -1193,7 +1217,9 @@
       ],
       "conclusion": [
         "バラバラなファイルを 1 つに整理して見やすい資料を作りましょう。今すぐ /merge-pdf で無料の結合機能をお試しください。"
-      ]
+      ],
+      "visualGuideAlt": "複数 PDF を劣化なしで 5 ページの 1 ファイルに結合する Merge PDF ステップ図解",
+      "visualGuideCaption": "Merge PDF が指定した順序のままベクターテキストやフォントを保って複数の PDF を結合する流れです。"
     },
     "th": {
       "sourceId": "art-03",
@@ -1282,7 +1308,9 @@
       ],
       "conclusion": [
         "จัดระเบียบเอกสารทุกฉบับไว้ในไฟล์เดียวอย่างมืออาชีพ เข้าใช้งาน /merge-pdf ฟรีที่ PDF-Converter7 ได้เลยตอนนี้"
-      ]
+      ],
+      "visualGuideAlt": "คู่มือ Merge PDF ทีละขั้นตอน แสดงการรวมหลายไฟล์แบบไม่เสียคุณภาพเป็นเอกสาร 5 หน้า",
+      "visualGuideCaption": "วิธีที่ Merge PDF รวมไฟล์ตามลำดับที่คุณจัดไว้โดยยังคงข้อความเวกเตอร์ ฟอนต์ และความคมชัดต้นฉบับ"
     },
     "vi": {
       "sourceId": "art-03",
@@ -1372,7 +1400,9 @@
       ],
       "conclusion": [
         "Thay vì gửi hàng loạt tệp rời rạc, hãy tạo bộ hồ sơ chuyên nghiệp chỉ với một cú nhấp chuột tại /merge-pdf trên PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Hướng dẫn Merge PDF từng bước ghép nhiều tệp không giảm chất lượng thành một PDF 5 trang",
+      "visualGuideCaption": "Cách Merge PDF nối nhiều tài liệu theo thứ tự bạn chọn và giữ nguyên văn bản vector cùng phông chữ gốc."
     },
     "sv": {
       "sourceId": "art-03",
@@ -1462,7 +1492,9 @@
       ],
       "conclusion": [
         "Skicka en komplett och genomtänkt handling i stället för mängder av lösa bilagor. Testa gratisverktyget /merge-pdf på PDF-Converter7 direkt i webbläsaren."
-      ]
+      ],
+      "visualGuideAlt": "Steg-för-steg-guide för Merge PDF som kombinerar filer utan kvalitetsförlust till en 5-sidig PDF",
+      "visualGuideCaption": "Hur Merge PDF sammanfogar dokument i vald ordning och bevarar vektortext, typsnitt och originalskärpa."
     },
     "ca": {
       "sourceId": "art-03",
@@ -1552,7 +1584,9 @@
       ],
       "conclusion": [
         "Simplifica els teus enviaments presentant un sol fitxer ordenat en lloc d'adjunts dispersos. Accedeix ara a /merge-pdf i uneix PDFs gratis amb PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Tutorial pas a pas de Merge PDF combinant fitxers sense pèrdues en un únic PDF de 5 pàgines",
+      "visualGuideCaption": "Com Merge PDF uneix diversos documents en l'ordre triat conservant el text vectorial i les fonts originals."
     },
     "bg": {
       "sourceId": "art-03",
@@ -1642,7 +1676,9 @@
       ],
       "conclusion": [
         "Заменете разпръснатите прикачени файлове с един спретнат, цялостен документ. Посетете /merge-pdf сега и обединявайте PDF безплатно в PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Ръководство стъпка по стъпка за Merge PDF с беззагубно обединяване в един PDF от 5 страници",
+      "visualGuideCaption": "Как Merge PDF комбинира документи в избрания ред, запазвайки векторния текст, шрифтовете и оригиналното качество."
     },
     "ur": {
       "sourceId": "art-03",
@@ -1731,7 +1767,9 @@
       ],
       "conclusion": [
         "ابھی /merge-pdf کھولیں اور بغیر واٹر مارک مفت PDF مرجنگ کا تجربہ کریں۔"
-      ]
+      ],
+      "visualGuideAlt": "Merge PDF مرحلہ وار خاکہ جس میں متعدد فائلیں بغیر کوالٹی کمی کے 5 صفحات کی ایک PDF میں ضم ہوتی ہیں",
+      "visualGuideCaption": "Merge PDF منتخب ترتیب میں دستاویزات کو جوڑتے ہوئے ویکٹر متن، فونٹس اور اصل معیار کیسے برقرار رکھتا ہے۔"
     },
     "uk": {
       "sourceId": "art-03",
@@ -1827,7 +1865,9 @@
       ],
       "conclusion": [
         "Подавайте документи охайно в одному файлі замість десятків розкиданих додатків. Відкривайте /merge-pdf та об'єднуйте PDF безкоштовно на PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Покроковий посібник Merge PDF із об’єднанням кількох файлів без втрат у єдиний PDF на 5 сторінок",
+      "visualGuideCaption": "Як Merge PDF поєднує документи у вибраному порядку зі збереженням векторного тексту, шрифтів та оригінальної якості."
     },
     "nl": {
       "sourceId": "art-03",
@@ -1917,7 +1957,9 @@
       ],
       "conclusion": [
         "Lever complete dossiers overzichtelijk aan in plaats van losse e-mailbijlagen. Open nu /merge-pdf en voeg gratis uw PDF-bestanden samen op PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Stapsgewijze Merge PDF-handleiding die bestanden zonder kwaliteitsverlies samenvoegt tot één PDF van 5 pagina's",
+      "visualGuideCaption": "Hoe Merge PDF meerdere PDF's in de gekozen volgorde bundelt met behoud van vectortekst en originele opmaak."
     },
     "zh": {
       "sourceId": "art-03",
@@ -2006,7 +2048,9 @@
       ],
       "conclusion": [
         "告别零散附件，马上打开 /merge-pdf，用 PDF-Converter7 免费快速地把多份资料合并成专业完整的 PDF 文档吧。"
-      ]
+      ],
+      "visualGuideAlt": "PDF-Converter7 合并 PDF 分步图示：将多个文件无损合并为 5 页文档",
+      "visualGuideCaption": "展示 Merge PDF 如何按自定义顺序合并多个文档，同时完整保留矢量文字、字体和原始清晰度。"
     },
     "cs": {
       "sourceId": "art-03",
@@ -2096,7 +2140,9 @@
       ],
       "conclusion": [
         "Místo desítky rozdrobených příloh posílejte ucelený a reprezentativní dokument. Otevřete hned teď /merge-pdf a spojte PDF soubory zdarma s PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Podrobný návod Merge PDF ukazující bezztrátové spojení souborů do jednoho 5stránkového PDF",
+      "visualGuideCaption": "Jak Merge PDF spojuje dokumenty ve zvoleném pořadí se zachováním vektorového textu, písem i původní kvality."
     },
     "el": {
       "sourceId": "art-03",
@@ -2186,7 +2232,9 @@
       ],
       "conclusion": [
         "Στείλτε συγκροτημένα και επαγγελματικά έγγραφα αντί για σκόρπια συνημμένα. Δοκιμάστε τώρα δωρεάν το /merge-pdf στο PDF-Converter7."
-      ]
+      ],
+      "visualGuideAlt": "Οδηγός Merge PDF βήμα προς βήμα που ενώνει αρχεία χωρίς απώλειες σε ένα PDF 5 σελίδων",
+      "visualGuideCaption": "Πώς το Merge PDF συνδυάζει έγγραφα στη σειρά που επιλέγετε διατηρώντας διανυσματικό κείμενο και αρχικές γραμματοσειρές."
     },
     "ko": {
       "sourceId": "art-03",
@@ -2276,7 +2324,9 @@
       ],
       "conclusion": [
         "여러 첨부 파일을 따로 보내는 번거로움을 줄이고 완성도 높은 통합 문서를 만들어 보세요. 지금 /merge-pdf 에서 무료 PDF 합치기를 시작해 보세요."
-      ]
+      ],
+      "visualGuideAlt": "여러 PDF를 손실 없이 5페이지 문서 하나로 합치는 Merge PDF 단계별 가이드",
+      "visualGuideCaption": "Merge PDF가 지정한 순서대로 벡터 텍스트와 글꼴, 원본 화질을 유지하며 파일을 병합하는 과정을 보여줍니다."
     }
   }
 }

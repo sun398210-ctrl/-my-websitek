@@ -618,7 +618,7 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
     searchAliases: ["xlsx to pdf", "csv to pdf", "spreadsheet to pdf"],
     seoTitle: "Excel to PDF Converter Free Online — XLSX & CSV to PDF",
     seoDescription:
-      "Convert Excel (.xlsx) workbooks and CSV spreadsheets to clean, paginated PDF tables online free inside your browser.",
+      "Convert multi-sheet Excel (.xlsx) workbooks and CSV files into clean, paginated landscape or portrait PDF tables locally in your browser—no watermarks.",
     keywords: ["Excel to PDF", "XLSX to PDF", "CSV to PDF", "convert spreadsheet to PDF"],
     sampleIds: [],
     relatedSlugs: ["pdf-to-excel", "extract-tables-from-pdf", "merge-pdf", "compress-pdf"],

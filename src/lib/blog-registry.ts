@@ -21,7 +21,7 @@ export interface BlogRegistryEntry {
 }
 
 /**
- * Central blog asset, keyword, and internal-linking registry covering all 26 English articles.
+ * Central blog asset, keyword, and internal-linking registry covering all 46 English articles.
  * Each visual guide points to a unique, descriptive 1200x675 WebP file built from authentic
  * PDF-Converter7 workspace screenshots paired with original workflow/comparison diagrams.
  */

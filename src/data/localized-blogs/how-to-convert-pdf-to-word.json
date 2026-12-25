@@ -102,7 +102,9 @@
       ],
       "title": "PDF ko Word Mein Kaise Convert Karen: مکمل اور آسان گائیڈ",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "PDF-Converter7 میں PDF کو Word DOCX میں تبدیل کرنے کا 4 مرحلہ جاتی بصری خاکہ",
+      "visualGuideCaption": "Mozilla PDF.js براؤزر میموری کے اندر ہی PDF کوآرڈینیٹس پڑھ کر قابلِ ترمیم OpenXML .docx پیراگراف اور جدول کیسے تیار کرتا ہے۔"
     },
     "ar": {
       "category": "أدلة التحويل",
@@ -215,7 +217,9 @@
       ],
       "title": "تحويل PDF إلى Word مجاناً: دليل تحرير المستندات أونلاين",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "مخطط عملي من 4 خطوات لتحويل PDF إلى Word مع معاينة فعلية لملف DOCX في PDF-Converter7",
+      "visualGuideCaption": "كيف يقرأ Mozilla PDF.js إحداثيات ملف PDF ويعيد بناء فقرات وجداول OpenXML .docx القابلة للتحرير محليًا داخل ذاكرة المتصفح."
     },
     "es": {
       "category": "Guías PDF",
@@ -318,7 +322,9 @@
       ],
       "title": "Cómo convertir PDF a Word gratis y conservar el formato",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Flujo visual de 4 pasos para convertir PDF a Word con vista previa real de DOCX en PDF-Converter7",
+      "visualGuideCaption": "Cómo Mozilla PDF.js lee coordenadas fijas del PDF y reconstruye párrafos y tablas editables en OpenXML .docx localmente en la memoria del navegador."
     },
     "fr": {
       "category": "Guides PDF",
@@ -428,7 +434,9 @@
       ],
       "title": "Convertir un PDF en Word gratuit en ligne : guide",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Schéma en 4 étapes pour convertir un PDF en Word avec aperçu réel DOCX dans PDF-Converter7",
+      "visualGuideCaption": "Comment Mozilla PDF.js lit les coordonnées fixes du PDF pour reconstruire des paragraphes et tableaux modifiables en .docx directement dans le navigateur."
     },
     "de": {
       "category": "Anleitungen",
@@ -529,7 +537,9 @@
       ],
       "title": "PDF in Word umwandeln: Bearbeitbare Dokumente einfach erstellen",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "4-Schritte-Workflow zum Umwandeln von PDF in Word mit echter DOCX-Vorschau in PDF-Converter7",
+      "visualGuideCaption": "So liest Mozilla PDF.js feste PDF-Koordinaten und erstellt bearbeitbare OpenXML-.docx-Absätze und Tabellen lokal im Browser."
     },
     "it": {
       "category": "Guide PDF",
@@ -625,7 +635,9 @@
       ],
       "title": "Convertire PDF in Word gratis online: guida completa e veloce",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Flusso visivo in 4 passaggi per convertire PDF in Word con anteprima DOCX reale in PDF-Converter7",
+      "visualGuideCaption": "Come Mozilla PDF.js legge le coordinate fisse del PDF e ricostruisce paragrafi e tabelle modificabili in .docx localmente nel browser."
     },
     "pt": {
       "category": "Guias de Conversão",
@@ -726,7 +738,9 @@
       ],
       "title": "Converter PDF em Word Grátis: Guia Completo para Documentos Editáveis",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Fluxo visual em 4 etapas para converter PDF em Word com prévia real de DOCX no PDF-Converter7",
+      "visualGuideCaption": "Como o Mozilla PDF.js lê coordenadas fixas do PDF e reconstrói parágrafos e tabelas editáveis em .docx localmente no navegador."
     },
     "nl": {
       "category": "Handleidingen",
@@ -822,7 +836,9 @@
       ],
       "title": "PDF naar Word omzetten: complete gids voor bewerkbare documenten",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Visueel 4-stappenoverzicht om PDF naar Word om te zetten met echte DOCX-voorvertoning in PDF-Converter7",
+      "visualGuideCaption": "Hoe Mozilla PDF.js vaste PDF-coördinaten leest en bewerkbare OpenXML .docx-alinea's en tabellen lokaal in uw browser opbouwt."
     },
     "ru": {
       "category": "Руководства",
@@ -932,7 +948,9 @@
       ],
       "title": "Как конвертировать PDF в Word онлайн с сохранением форматирования",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Пошаговая схема из 4 этапов конвертации PDF в Word с реальным превью DOCX в PDF-Converter7",
+      "visualGuideCaption": "Как Mozilla PDF.js считывает координаты PDF и воссоздаёт редактируемые абзацы и таблицы OpenXML .docx локально в браузере."
     },
     "zh": {
       "category": "教程指南",
@@ -1035,7 +1053,9 @@
       ],
       "title": "免费在线PDF转Word完全指南：精准保留格式与排版",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "PDF-Converter7 将 PDF 转换为可编辑 Word DOCX 的四步可视化流程图",
+      "visualGuideCaption": "展示 Mozilla PDF.js 如何在浏览器本地读取固定 PDF 坐标，并重构为可编辑的 OpenXML .docx 段落与表格。"
     },
     "ja": {
       "category": "PDF変換ガイド",
@@ -1142,7 +1162,9 @@
       ],
       "title": "PDFをWordに無料変換する方法と編集のコツ",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "PDF-Converter7 で PDF を編集可能な Word DOCX に変換する 4 ステップ図解",
+      "visualGuideCaption": "Mozilla PDF.js が固定 PDF 座標を読み取り、ブラウザ内で直接 .docx の段落や表を再構成する仕組みを示します。"
     },
     "ko": {
       "category": "PDF 변환 가이드",
@@ -1254,7 +1276,9 @@
       ],
       "title": "PDF 워드 변환 무료 방법: 편집 가능한 DOCX 문서로 바꾸기",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "PDF-Converter7에서 PDF를 편집 가능한 Word DOCX로 변환하는 4단계 시각 가이드",
+      "visualGuideCaption": "Mozilla PDF.js가 고정 PDF 좌표를 읽어 브라우저 메모리에서 OpenXML .docx 문단과 표를 재구성하는 과정을 보여줍니다."
     },
     "hi": {
       "category": "PDF गाइड",
@@ -1358,7 +1382,9 @@
       ],
       "title": "PDF को Word में कैसे बदलें: आसान और सुरक्षित गाइड",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "PDF-Converter7 में PDF को Word DOCX में बदलने का 4-चरणीय विज़ुअल वर्कफ़्लो",
+      "visualGuideCaption": "Mozilla PDF.js ब्राउज़र के भीतर ही PDF निर्देशांक पढ़कर संपादन योग्य OpenXML .docx पैराग्राफ़ और तालिकाएँ कैसे बनाता है।"
     },
     "tr": {
       "category": "PDF Rehberleri",
@@ -1469,7 +1495,9 @@
       ],
       "title": "PDF Word Çevirme: Düzenlenebilir Belgelere Hızlı ve Ücretsiz Geçiş",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "PDF-Converter7'de PDF'yi düzenlenebilir Word DOCX'e dönüştürmenin 4 adımlı görsel akışı",
+      "visualGuideCaption": "Mozilla PDF.js'in sabit PDF koordinatlarını okuyarak tarayıcı belleğinde yerel olarak düzenlenebilir .docx paragrafları ve tablolar oluşturma süreci."
     },
     "pl": {
       "category": "Poradniki PDF",
@@ -1579,7 +1607,9 @@
       ],
       "title": "Jak przekonwertować PDF na Word za darmo i zachować układ?",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "4-etapowy schemat konwersji PDF na Word z podglądem rzeczywistego pliku DOCX w PDF-Converter7",
+      "visualGuideCaption": "Jak Mozilla PDF.js odczytuje współrzędne PDF i lokalnie w przeglądarce odtwarza edytowalne akapity oraz tabele OpenXML .docx."
     },
     "id": {
       "category": "Panduan PDF",
@@ -1682,7 +1712,9 @@
       ],
       "title": "Cara Mengubah PDF ke Word Gratis dan Rapi Online",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Alur visual 4 langkah mengubah PDF ke Word dengan pratinjau DOCX asli di PDF-Converter7",
+      "visualGuideCaption": "Cara Mozilla PDF.js membaca koordinat PDF dan membangun ulang paragraf serta tabel OpenXML .docx yang dapat diedit secara lokal di browser."
     },
     "th": {
       "category": "แปลงไฟล์ PDF",
@@ -1783,7 +1815,9 @@
       ],
       "title": "วิธีแปลงไฟล์ PDF เป็น Word ฟรี แก้ไขเอกสารออนไลน์ได้ไม่เพี้ยน",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "แผนภาพ 4 ขั้นตอนในการแปลง PDF เป็น Word พร้อมตัวอย่าง DOCX จริงใน PDF-Converter7",
+      "visualGuideCaption": "อธิบายวิธีที่ Mozilla PDF.js อ่านพิกัด PDF และสร้างย่อหน้ากับตาราง .docx ที่แก้ไขได้ภายในหน่วยความจำเบราว์เซอร์"
     },
     "vi": {
       "category": "Hướng dẫn PDF",
@@ -1880,7 +1914,9 @@
       ],
       "title": "Cách chuyển PDF sang Word miễn phí giữ nguyên định dạng",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Sơ đồ trực quan 4 bước chuyển PDF sang Word kèm bản xem trước DOCX thực tế trên PDF-Converter7",
+      "visualGuideCaption": "Cách Mozilla PDF.js đọc tọa độ PDF cố định và tái tạo đoạn văn, bảng biểu OpenXML .docx chỉnh sửa được ngay trong trình duyệt."
     },
     "sv": {
       "category": "PDF-guider",
@@ -1988,7 +2024,9 @@
       ],
       "title": "Konvertera PDF till Word gratis: komplett guide för redigerbara dokument",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Visuellt 4-stegsflöde för att konvertera PDF till Word med DOCX-förhandsvisning i PDF-Converter7",
+      "visualGuideCaption": "Hur Mozilla PDF.js läser PDF-koordinater och återskapar redigerbara OpenXML .docx-stycken och tabeller lokalt i webbläsaren."
     },
     "ca": {
       "category": "Guies de productivitat",
@@ -2095,7 +2133,9 @@
       ],
       "title": "Com convertir PDF a Word editable en línia sense perdre el format",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Diagrama visual de 4 passos per convertir PDF a Word amb previsualització real DOCX a PDF-Converter7",
+      "visualGuideCaption": "Com Mozilla PDF.js llegeix les coordenades del PDF i reconstrueix paràgrafs i taules editables .docx localment al navegador."
     },
     "bg": {
       "category": "Ръководства",
@@ -2212,7 +2252,9 @@
       ],
       "title": "Конвертиране на PDF в Word: Пълно ръководство за редактируеми документи",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Визуална схема в 4 стъпки за конвертиране на PDF в Word с реален преглед на DOCX в PDF-Converter7",
+      "visualGuideCaption": "Как Mozilla PDF.js чете координатите на PDF и възстановява редактируеми абзаци и таблици в .docx локално в браузъра."
     },
     "el": {
       "category": "Οδηγοί PDF",
@@ -2313,7 +2355,9 @@
       ],
       "title": "Μετατροπή PDF σε Word: Πλήρης Οδηγός για Επεξεργάσιμα Έγγραφα",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Οπτικό διάγραμμα 4 βημάτων μετατροπής PDF σε Word με προεπισκόπηση DOCX στο PDF-Converter7",
+      "visualGuideCaption": "Πώς το Mozilla PDF.js διαβάζει τις συντεταγμένες PDF και ανασυνθέτει επεξεργάσιμες παραγράφους και πίνακες .docx τοπικά στον browser."
     },
     "uk": {
       "category": "Інструкції",
@@ -2422,7 +2466,9 @@
       ],
       "title": "Як конвертувати PDF у Word онлайн безкоштовно та без втрати форматування",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Візуальна схема з 4 кроків конвертації PDF у Word із реальним прев’ю DOCX у PDF-Converter7",
+      "visualGuideCaption": "Як Mozilla PDF.js зчитує координати PDF та локально в браузері відтворює редаговані абзаци й таблиці OpenXML .docx."
     },
     "ms": {
       "category": "Panduan PDF",
@@ -2536,7 +2582,9 @@
       ],
       "title": "Cara Tukar PDF ke Word Percuma dengan Susunan Kemas",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Aliran visual 4 langkah menukar PDF ke Word dengan pratonton DOCX sebenar di PDF-Converter7",
+      "visualGuideCaption": "Cara Mozilla PDF.js membaca koordinat PDF dan membina semula perenggan serta jadual .docx yang boleh disunting secara setempat dalam pelayar."
     },
     "cs": {
       "category": "Návody a tipy",
@@ -2640,7 +2688,9 @@
       ],
       "title": "Převod PDF do Wordu zdarma a bez ztráty formátování",
       "sourceId": "art-01",
-      "sourceSlug": "how-to-convert-pdf-to-word"
+      "sourceSlug": "how-to-convert-pdf-to-word",
+      "visualGuideAlt": "Vizuální 4krokový postup převodu PDF do Wordu s ukázkou skutečného DOCX v PDF-Converter7",
+      "visualGuideCaption": "Jak Mozilla PDF.js čte souřadnice PDF a lokálně v prohlížeči sestavuje upravitelné odstavce a tabulky OpenXML .docx."
     }
   }
 }

@@ -6,7 +6,7 @@ import { buildBreadcrumbSchema, buildPageMetadata, SUPPORT_EMAIL } from "@/lib/s
 export const metadata = buildPageMetadata({
   title: "Cookie Policy",
   description:
-    "How PDF-Converter7 uses essential authentication cookies, localStorage theme/quota preferences, Vercel Analytics, and Google AdSense.",
+    "How PDF-Converter7 uses essential authentication cookies, localStorage theme/quota preferences, Vercel Analytics, Google AdSense, and Adsterra native banners.",
   path: "/cookie-policy",
 });
 
@@ -89,7 +89,12 @@ export default function CookiePolicyPage() {
           <p>
             Google AdSense (<code>ca-pub-5592778246694287</code>) may place cookies or
             read browser signals to serve and measure ads in compliance with Google&apos;s
-            Advertising Policies. You can adjust personalized advertising preferences via{" "}
+            Advertising Policies. Public pages also display a single in-page Adsterra
+            native banner unit (served via <code>bauval.org</code>), which may use
+            standard third-party delivery signals or cookies to prevent duplicate
+            impressions. Pop-up social-bar overlays and adult ad categories are kept off,
+            and login, account, and admin pages stay ad-free. You can adjust personalized
+            advertising preferences via{" "}
             <a
               href="https://adssettings.google.com/"
               target="_blank"
