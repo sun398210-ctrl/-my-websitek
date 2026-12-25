@@ -6,8 +6,9 @@ import Script from "next/script";
 const EXCLUDED_PREFIXES = ["/login", "/account", "/admin"];
 
 /**
- * Renders the Adsterra Native Banner container and both Adsterra ad unit scripts
+ * Renders only the in-page Adsterra Native Banner container and script
  * on public routes while keeping auth/account/admin pages ad-free.
+ * (The intrusive social-bar popup/floating overlay unit was removed.)
  */
 export function AdsterraAds() {
   const pathname = usePathname() || "/";
@@ -37,12 +38,6 @@ export function AdsterraAds() {
         async
         data-cfasync="false"
         src="https://bauval.org/21/ad886174e9fb61dca9743a7a4211cb68"
-      />
-      <Script
-        id="adsterra-social-bar"
-        strategy="afterInteractive"
-        data-cfasync="false"
-        src="https://bauval.org/14/6a9f7701e92b52dd6230118af76ab5dc"
       />
     </>
   );

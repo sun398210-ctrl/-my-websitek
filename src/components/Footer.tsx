@@ -147,6 +147,24 @@ export function Footer() {
                   {tFooter("blogHubLink")}
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/ur/blog"
+                  hrefLang="ur"
+                  className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                >
+                  اردو PDF گائیڈز (UR)
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/ar/blog"
+                  hrefLang="ar"
+                  className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                >
+                  أدلة PDF العربية (AR)
+                </Link>
+              </li>
               {topGuides.map((post) => (
                 <li key={post.slug}>
                   <Link
