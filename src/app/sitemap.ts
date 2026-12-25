@@ -7,12 +7,15 @@ import {
 import { SITE_URL } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools";
 
-export const revalidate = 60;
+export const revalidate = 3600;
+
+// Honest last-modified timestamp for static pages, tool pages, and localized blog hubs
+// (avoids changing <lastmod> on every regeneration when content has not changed).
+const SITE_CONTENT_LAST_MODIFIED = new Date("2026-12-25T00:00:00.000Z");
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const now = new Date();
   const store = await readStore();
-  const nowIso = now.toISOString().slice(0, 10);
+  const nowIso = new Date().toISOString().slice(0, 10);
 
   const staticRoutes: { path: string; freq: "daily" | "weekly" | "monthly"; priority: number }[] = [
     { path: "", freq: "daily", priority: 1.0 },
@@ -32,7 +35,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const toolEntries: MetadataRoute.Sitemap = TOOLS.map((tool) => ({
     url: `${SITE_URL}/${tool.slug}`,
-    lastModified: now,
+    lastModified: SITE_CONTENT_LAST_MODIFIED,
     changeFrequency: "weekly",
     priority: tool.popular ? 0.92 : 0.85,
   }));
@@ -53,7 +56,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const localizedBlogIndexes: MetadataRoute.Sitemap =
     getActiveLocalizedLocales().map((loc) => ({
       url: `${SITE_URL}/${loc}/blog`,
-      lastModified: now,
+      lastModified: SITE_CONTENT_LAST_MODIFIED,
       changeFrequency: "weekly",
       priority: 0.75,
     }));
@@ -69,7 +72,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     ...staticRoutes.map((r) => ({
       url: `${SITE_URL}${r.path}`,
-      lastModified: now,
+      lastModified: SITE_CONTENT_LAST_MODIFIED,
       changeFrequency: r.freq,
       priority: r.priority,
     })),
