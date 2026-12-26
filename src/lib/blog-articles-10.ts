@@ -557,7 +557,7 @@ export const EXPANSION_ARTICLES_44_TO_48: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-12-26",
     updatedAt: "2026-12-26",
-    seoTitle: "Add Page Numbers to PDF Free — Skip Cover & X of Y",
+    seoTitle: "How to Number PDF Pages (Skip Cover & X of Y) Guide",
     seoDescription:
       "Stamp vector page numbers onto PDF headers or footers free. Choose 6 positions, '1 / N' or 'Page 1 of N' formats, custom start numbers, and skip cover page.",
     keywords: [

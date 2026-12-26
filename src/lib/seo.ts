@@ -57,7 +57,7 @@ export function formatSeoTitle(rawTitle: string, absoluteTitle = false): {
 } {
   const clean = rawTitle.trim();
   const suffix = ` | ${SITE_NAME}`;
-  if (absoluteTitle) {
+  if (absoluteTitle || /pdf-converter7/i.test(clean)) {
     const finalTitle = clean.length <= 60 ? clean : `${clean.slice(0, 57).trimEnd()}...`;
     return { titleField: { absolute: finalTitle }, renderedTitle: finalTitle };
   }

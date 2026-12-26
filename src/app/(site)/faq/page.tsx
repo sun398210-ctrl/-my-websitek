@@ -8,7 +8,7 @@ import { POPULAR_TOOL_SLUGS, TOOLS } from "@/lib/tools";
 export const metadata: Metadata = buildPageMetadata({
   title: "FAQ & Help Center — Questions About PDF-Converter7",
   description:
-    "Searchable Help Center covering browser PDF privacy, file size limits, PDF to Word formatting, Excel extraction, OCR, QPDF decryption, redaction, and troubleshooting.",
+    "Help Center covering browser PDF privacy, file size limits, PDF to Word formatting, Excel extraction, OCR, QPDF decryption, redaction, and troubleshooting.",
   path: "/faq",
   keywords: [
     "PDF-Converter7 FAQ",
