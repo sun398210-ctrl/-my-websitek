@@ -312,7 +312,7 @@ export const EXPANSION_ARTICLES_29_TO_33: BlogPost[] = [
     updatedAt: "2026-12-20",
     seoTitle: "Batch Compress PDF Free — Optimize Multiple PDFs in ZIP",
     seoDescription:
-      "Queue multiple PDFs together, apply Lossless, Recommended, or Maximum compression across every file, inspect per-file savings, and download one clean ZIP locally.",
+      "Queue multiple PDFs together, apply Lossless, Recommended, or Maximum compression, check per-file savings, and download one clean ZIP locally.",
     keywords: [
       "batch compress PDF online",
       "bulk PDF compression free",

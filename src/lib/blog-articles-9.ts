@@ -302,7 +302,7 @@ export const EXPANSION_ARTICLES_39_TO_43: BlogPost[] = [
     updatedAt: "2026-12-20",
     seoTitle: "Extract Tables From PDF Free — XLSX, CSV, JSON & MD",
     seoDescription:
-      "Automatically detect columnar PDF tables, preview every extracted row visually inside your browser, and export clean Excel (.xlsx), CSV, JSON, or Markdown files.",
+      "Detect columnar PDF tables automatically, preview extracted rows inside your browser, and export clean Excel (.xlsx), CSV, JSON, or Markdown files.",
     keywords: [
       "extract tables from PDF free",
       "PDF table extractor online",

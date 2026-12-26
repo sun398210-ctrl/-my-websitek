@@ -1,0 +1,2426 @@
+{
+  "sourceId": "art-44",
+  "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "es",
+      "slug": "eliminar-paginas-pdf-quitar-hojas-blancas",
+      "title": "Cómo eliminar páginas en blanco o no deseadas de un PDF gratis",
+      "shortTitle": "Eliminar páginas PDF",
+      "category": "Guías de organización",
+      "tags": [
+        "Eliminar páginas PDF",
+        "Quitar hojas en blanco",
+        "Recortar PDF",
+        "PDF privado"
+      ],
+      "seoTitle": "Eliminar páginas PDF gratis — Quita hojas en blanco",
+      "seoDescription": "Elimina páginas en blanco o sobrantes de cualquier PDF gratis en el navegador con miniaturas, rangos y salida sin pérdida ni marcas de agua.",
+      "keywords": [
+        "eliminar paginas pdf gratis",
+        "quitar hojas en blanco pdf",
+        "borrar una pagina de un pdf",
+        "recortar paginas pdf online"
+      ],
+      "featuredImageAlt": "Eliminación de una página intermedia en blanco de un PDF multipágina dentro de la memoria local del navegador",
+      "visualGuideAlt": "Flujo de tres pasos para eliminar páginas PDF con miniaturas, bloqueo de cero páginas y salida sin pérdida",
+      "visualGuideCaption": "Marca páginas en blanco o sobrantes desde miniaturas en memoria local y descarga un PDF limpio sin volver a imprimir.",
+      "excerpt": "Los escáneres dúplex suelen añadir reversos en blanco y portadas viejas. Elimina páginas sobrantes en segundos sin Acrobat ni subidas.",
+      "intro": [
+        "Al escanear documentos a doble cara o exportar informes desde Word, suelen colarse hojas en blanco, portadas internas o recibos repetidos que entorpecen cualquier entrega.",
+        "Con [Eliminar páginas PDF](/delete-pdf-pages) revisas miniaturas clicables en el navegador, marcas las hojas sobrantes o usas rangos como 2, 4-5 y descargas un PDF reconstruido sin pérdida con pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Por qué borrar páginas supera a Imprimir como PDF",
+          "paragraphs": [
+            "Volver a imprimir el archivo suele rasterizar fuentes, inflar megabytes y dañar marcadores. La eliminación estructural suprime referencias del árbol de páginas manteniendo texto seleccionable, enlaces y nitidez."
+          ],
+          "bullets": [
+            "Quita reversos en blanco de escáneres automáticos.",
+            "Elimina anexos obsoletos o portadas internas antes de enviar.",
+            "Conserva texto Unicode buscable mediante Ctrl+F.",
+            "Deja intacto tu archivo original en disco."
+          ],
+          "subsections": [
+            {
+              "heading": "Prepara archivos ligeros antes de comprimir",
+              "paragraphs": [
+                "Quitar tres escaneos vacíos reduce el peso de inmediato antes de pasar por [Comprimir PDF](/compress-pdf) para cumplir límites de 100 KB o 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso para borrar páginas no deseadas",
+          "paragraphs": [
+            "Funciona en ordenador, Chromebook o móvil en menos de medio minuto:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Eliminar páginas PDF](/delete-pdf-pages) y carga tu archivo (hasta 25 MB gratis).",
+            "Paso 2: Identifica hojas en blanco o duplicadas en la cuadrícula de miniaturas.",
+            "Paso 3: Haz clic en las tarjetas a borrar o escribe rangos como 2, 4-5.",
+            "Paso 4: Verifica el resumen (el control impide exportar 0 páginas) y descarga el PDF limpio."
+          ]
+        },
+        {
+          "heading": "Atajos útiles, errores frecuentes y privacidad",
+          "paragraphs": [
+            "Todo ocurre localmente en RAM sin subir pasaportes ni extractos. Si prefieres conservar solo 2 páginas de 80 usa [Extraer páginas PDF](/extract-pdf-pages); si también necesitas girar y ordenar usa [Organizar PDF](/organize-pdf); si el archivo está cifrado pásalo antes por [Desbloquear PDF](/unlock-pdf). Para secretos dentro de una hoja que sí conservas usa [Censurar PDF](/redact-pdf), y corrige pies desfasados con [Añadir números de página](/add-page-numbers)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Cómo elimino una página en blanco de un PDF gratis?",
+          "answer": "Sube tu PDF a Eliminar páginas PDF, marca la miniatura vacía o escribe su número y descarga el archivo reconstruido sin marcas de agua."
+        },
+        {
+          "question": "¿Se pierde calidad o búsqueda Ctrl+F al borrar páginas?",
+          "answer": "No. pdf-lib copia los objetos vectoriales sin pérdida, conservando tipografía, enlaces y nitidez."
+        },
+        {
+          "question": "¿Qué pasa si marco todas las páginas por error?",
+          "answer": "La validación integrada bloquea exportaciones de cero páginas para que siempre conserves al menos una."
+        }
+      ],
+      "conclusion": [
+        "Limpia reversos en blanco y anexos sobrantes al instante con [Eliminar páginas PDF](/delete-pdf-pages) y remata tu paquete en local."
+      ],
+      "readTime": "4 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "fr",
+      "slug": "supprimer-pages-pdf-blanches-inutiles",
+      "title": "Comment supprimer les pages blanches ou inutiles d’un PDF gratuitement",
+      "shortTitle": "Supprimer pages PDF",
+      "category": "Guides d’organisation",
+      "tags": [
+        "Supprimer pages PDF",
+        "Pages blanches",
+        "Alléger PDF",
+        "Local"
+      ],
+      "seoTitle": "Supprimer des pages PDF gratuit — Retirer pages blanches",
+      "seoDescription": "Retirez les pages blanches ou inutiles d’un PDF gratuitement dans le navigateur grâce aux miniatures, plages et export sans perte ni filigrane.",
+      "keywords": [
+        "supprimer pages pdf gratuit",
+        "enlever page blanche pdf",
+        "retirer une page dun pdf",
+        "effacer pages pdf en ligne"
+      ],
+      "featuredImageAlt": "Suppression d’une page blanche intermédiaire dans un document PDF multipage en mémoire locale",
+      "visualGuideAlt": "Processus en trois étapes pour supprimer des pages PDF avec miniatures, sécurité anti-PDF vide et export sans perte",
+      "visualGuideCaption": "Sélectionnez les pages inutiles sur miniatures locales puis téléchargez un PDF épuré sans réimpression.",
+      "excerpt": "Les scanners recto-verso glissent souvent des versos blancs dans vos PDF. Retirez les pages superflues en quelques secondes sans Acrobat.",
+      "intro": [
+        "Un scan recto-verso, une page de garde obsolète ou un export Word laisse souvent des pages vides qui alourdissent vos dossiers et nuisent à la présentation.",
+        "Avec [Supprimer des pages PDF](/delete-pdf-pages), vous inspectez des miniatures dans le navigateur, cochez les pages à retirer (ou tapez 2, 4-5) et obtenez un PDF propre via pdf-lib sans perte."
+      ],
+      "sections": [
+        {
+          "heading": "Pourquoi la suppression native vaut mieux qu’Imprimer en PDF",
+          "paragraphs": [
+            "Réimprimer en PDF dégrade souvent les signets, alourdit le fichier et pixellise les polices. La suppression native retire uniquement les nœuds ciblés de l’arbre PDF tout en conservant le texte vectoriel."
+          ],
+          "bullets": [
+            "Efface les versos blancs générés par les chargeurs automatiques.",
+            "Retire les annexes périmées avant l’envoi client.",
+            "Conserve la recherche Ctrl+F et les liens cliquables.",
+            "Ne modifie jamais votre fichier d’origine sur disque."
+          ],
+          "subsections": [
+            {
+              "heading": "Alléger le document avant la compression",
+              "paragraphs": [
+                "Retirer quelques scans vierges baisse déjà le poids avant d’utiliser [Compresser PDF](/compress-pdf) pour tenir sous 100 Ko ou 200 Ko."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour supprimer des pages PDF en ligne",
+          "paragraphs": [
+            "Accessible sur ordinateur, Chromebook ou mobile en moins de trente secondes :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Supprimer des pages PDF](/delete-pdf-pages) et importez votre fichier (jusqu’à 25 Mo gratuit).",
+            "Étape 2 : Repérez les pages vides ou en double grâce aux miniatures.",
+            "Étape 3 : Cliquez sur les cartes à exclure ou saisissez 2, 4-5.",
+            "Étape 4 : Contrôlez le décompte (export à 0 page bloqué) et téléchargez le PDF final."
+          ]
+        },
+        {
+          "heading": "Outils complémentaires et confidentialité locale",
+          "paragraphs": [
+            "Tout s’exécute dans la RAM du navigateur sans envoi serveur. Pour garder 2 pages sur 80 préférez [Extraire des pages PDF](/extract-pdf-pages) ; pour pivoter et trier en même temps ouvrez [Organiser PDF](/organize-pdf) ; débloquez un fichier protégé via [Déverrouiller PDF](/unlock-pdf). Pour masquer des secrets sur une page conservée choisissez [Censurer PDF](/redact-pdf) et renumérotez via [Ajouter des numéros de page](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Exemples concrets sur mobile et vérification finale",
+          "paragraphs": [
+            "Sur Android Chrome ou iOS Safari, vous pouvez toucher une miniature pour exclure un verso vide sans installer d’application remplie de publicités ni de filigranes. Avant d’envoyer un dossier administratif ou un CV, ouvrez toujours le fichier téléchargé afin de vérifier le nombre exact de pages et les éventuels numéros imprimés en pied de page."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Comment effacer une page blanche d’un PDF gratuitement ?",
+          "answer": "Déposez le PDF, cliquez sur la miniature vide ou saisissez son numéro, puis téléchargez le fichier sans filigrane."
+        },
+        {
+          "question": "La suppression réduit-elle la netteté ou le Ctrl+F ?",
+          "answer": "Non. pdf-lib transfère les objets vectoriels sans perte ni pixellisation."
+        },
+        {
+          "question": "Et si je coche toutes les pages par erreur ?",
+          "answer": "Une sécurité empêche d’exporter un PDF vide et exige de garder au moins une page."
+        }
+      ],
+      "conclusion": [
+        "Retirez instantanément pages vierges et annexes obsolètes grâce à [Supprimer des pages PDF](/delete-pdf-pages), 100 % en local."
+      ],
+      "readTime": "4 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "de",
+      "slug": "pdf-seiten-loeschen-leerseiten-entfernen",
+      "title": "Leere oder unerwünschte PDF-Seiten kostenlos löschen",
+      "shortTitle": "PDF-Seiten löschen",
+      "category": "Organisationsratgeber",
+      "tags": [
+        "PDF-Seiten löschen",
+        "Leerseiten entfernen",
+        "PDF kürzen",
+        "Datenschutz"
+      ],
+      "seoTitle": "PDF-Seiten kostenlos löschen — Leerseiten entfernen",
+      "seoDescription": "Entfernen Sie leere Duplex-Scans oder überflüssige Seiten kostenlos im Browser per Vorschau oder Bereichsangabe — verlustfrei und ohne Wasserzeichen.",
+      "keywords": [
+        "pdf seiten löschen kostenlos",
+        "leere seite aus pdf entfernen",
+        "einzelne seite pdf löschen",
+        "pdf seiten entfernen ohne acrobat"
+      ],
+      "featuredImageAlt": "Entfernen einer leeren mittleren Seite aus einem mehrseitigen PDF lokal im Browser",
+      "visualGuideAlt": "Drei-Schritt-Workflow zum Löschen von PDF-Seiten mit Miniaturauswahl, Leerseiten-Schutz und verlustfreiem Export",
+      "visualGuideCaption": "Ungewünschte Karten im Arbeitsspeicher markieren und ein sauberes PDF ohne Neudruck speichern.",
+      "excerpt": "Duplex-Scanner fügen oft leere Rückseiten ein. Löschen Sie überflüssige PDF-Seiten in Sekunden lokal ohne Acrobat oder Upload.",
+      "intro": [
+        "Automatische Einzugsscanner und Word-Exporte hinterlassen häufig leere Rückseiten, veraltete Deckblätter oder doppelte Belege, die Bewerbungen und Verträge aufblähen.",
+        "Mit [PDF-Seiten löschen](/delete-pdf-pages) prüfen Sie klickbare Miniaturen im Browser, markieren Seiten oder geben Bereiche wie 2, 4-5 an und speichern verlustfrei via pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Warum direktes Löschen besser ist als Als PDF drucken",
+          "paragraphs": [
+            "Ein Neudruck über den Druckdialog rastert oft Schriften, löscht Lesezeichen und vergrößert Dateien. Echte strukturelle Entfernung bereinigt den Seitenbaum verlustfrei."
+          ],
+          "bullets": [
+            "Entfernt leere Rückseiten aus Duplex-Scans sauber.",
+            "Streicht interne Deckblätter vor dem Versand.",
+            "Behält durchsuchbaren Unicode-Text (Strg+F).",
+            "Originaldatei bleibt unangetastet auf der Festplatte."
+          ],
+          "subsections": [
+            {
+              "heading": "Dateigröße vor dem Komprimieren senken",
+              "paragraphs": [
+                "Schon wenige entfernte Farb-Leerseiten sparen Megabytes vor dem Schritt in [PDF komprimieren](/compress-pdf) für 100 KB oder 200 KB Portale."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt-Anleitung",
+          "paragraphs": [
+            "Funktioniert auf Desktop, Chromebook und Smartphone in unter 30 Sekunden:"
+          ],
+          "bullets": [
+            "Schritt 1: [PDF-Seiten löschen](/delete-pdf-pages) öffnen und Datei wählen (bis 25 MB gratis).",
+            "Schritt 2: Leere oder falsche Seiten in der Vorschau erkennen.",
+            "Schritt 3: Seiten anklicken oder Bereich wie 2, 4-5 eingeben.",
+            "Schritt 4: Auswahl prüfen (0-Seiten-Export wird blockiert) und PDF laden."
+          ]
+        },
+        {
+          "heading": "Praxistipps, Fehlerhilfe und lokaler Datenschutz",
+          "paragraphs": [
+            "Ausweise und Kontoauszüge verlassen niemals Ihr Gerät. Wollen Sie nur 2 von 80 Seiten behalten, nutzen Sie [PDF-Seiten extrahieren](/extract-pdf-pages); zum gleichzeitigen Drehen und Sortieren [PDF organisieren](/organize-pdf). Geschützte Dateien erst über [PDF entsperren](/unlock-pdf) öffnen, geheime Textstellen mit [PDF schwärzen](/redact-pdf) löschen und Fußzeilen mit [Seitenzahlen hinzufügen](/add-page-numbers) anpassen."
+          ]
+        },
+        {
+          "heading": "Praxisbeispiele für Büro, Studium und Smartphone",
+          "paragraphs": [
+            "Wer zehn einseitige Rechnungen durch einen Duplex-Einzugsscanner zieht, erhält oft eine zwanzigseitige Datei voller weißer Rückseiten. Mit dem Bereich 2, 4, 6, 8, 10, 12 entfernen Sie sämtliche Leerseiten in einem einzigen Durchgang ohne Qualitätsverlust.",
+            "Auch auf Android Chrome oder iOS Safari genügt ein Fingertipp auf die jeweilige Miniaturkarte, ohne werbelastige Scanner-Apps zu installieren. Prüfen Sie nach dem Download kurz die Gesamtseitenzahl sowie gedruckte Fußzeilen: Wenn nach dem Löschen von Seite 3 ein Sprung entsteht, setzen Sie mit [Seitenzahlen hinzufügen](/add-page-numbers) direkt eine saubere neue Reihenfolge.",
+            "Bei vertraulichen Kontoauszügen, Arbeitsverträgen oder medizinischen Unterlagen ist die lokale Verarbeitung im Browser-RAM besonders wertvoll: Weder gelöschte noch behaltene Seiten gelangen auf fremde Server, und beim Schließen des Tabs verschwinden alle temporären Kopien automatisch."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Wie lösche ich eine leere Seite kostenlos ohne Acrobat?",
+          "answer": "PDF hochladen, leere Miniatur anklicken oder Nummer eingeben und die bereinigte Datei ohne Wasserzeichen laden."
+        },
+        {
+          "question": "Leiden Textschärfe oder Strg+F-Suche?",
+          "answer": "Nein. pdf-lib überträgt Vektorinhalte, Links und Schriften komplett verlustfrei."
+        },
+        {
+          "question": "Was passiert, wenn ich versehentlich alle Seiten markiere?",
+          "answer": "Die Schutzprüfung blockiert leere 0-Seiten-Dateien und verlangt mindestens eine verbleibende Seite."
+        }
+      ],
+      "conclusion": [
+        "Entfernen Sie Leerseiten und überholte Anhänge sofort DSGVO-freundlich lokal mit [PDF-Seiten löschen](/delete-pdf-pages)."
+      ],
+      "readTime": "4 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "it",
+      "slug": "eliminare-pagine-pdf-vuote-indesiderate",
+      "title": "Come eliminare pagine vuote o indesiderate da un PDF gratis",
+      "shortTitle": "Elimina pagine PDF",
+      "category": "Guide organizzazione",
+      "tags": [
+        "Elimina pagine PDF",
+        "Rimuovi pagine vuote",
+        "Riduci PDF",
+        "Privacy locale"
+      ],
+      "seoTitle": "Elimina pagine PDF gratis — Rimuovi fogli vuoti",
+      "seoDescription": "Rimuovi pagine vuote o superflue da qualsiasi PDF gratis nel browser tramite miniature, intervalli e salvataggio senza perdita né filigrana.",
+      "keywords": [
+        "eliminare pagine pdf gratis",
+        "rimuovere pagina bianca pdf",
+        "cancellare pagine pdf online",
+        "togliere pagine pdf senza acrobat"
+      ],
+      "featuredImageAlt": "Rimozione di una pagina vuota centrale da un PDF multipagina nella memoria locale del browser",
+      "visualGuideAlt": "Procedura in tre fasi per eliminare pagine PDF con miniature, blocco zero pagine ed esportazione senza perdita",
+      "visualGuideCaption": "Seleziona i fogli inutili dalle miniature locali e scarica un PDF pulito senza ristampare.",
+      "excerpt": "Gli scanner fronte-retro inseriscono spesso retro bianchi e copertine vecchie. Elimina pagine extra in secondi senza Acrobat né upload.",
+      "intro": [
+        "Scansioni fronte-retro o esportazioni Word generano spesso pagine vuote, copertine interne o allegati doppi che appesantiscono ogni invio.",
+        "Con [Elimina pagine PDF](/delete-pdf-pages) controlli miniature cliccabili nel browser, selezioni i fogli o usi intervalli come 2, 4-5 e scarichi un PDF pulito tramite pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Perché eliminare direttamente batte Stampa come PDF",
+          "paragraphs": [
+            "Ristampare in PDF spesso appiattisce i font, gonfia il peso e rompe i segnalibri. L’eliminazione strutturale rimuove solo i riferimenti nell’albero pagine mantenendo nitidezza vettoriale."
+          ],
+          "bullets": [
+            "Rimuove retro vuoti da scanner automatici.",
+            "Elimina allegati superati prima della consegna.",
+            "Preserva testo selezionabile e ricerca Ctrl+F.",
+            "Lascia intatto il file originale sul dispositivo."
+          ],
+          "subsections": [
+            {
+              "heading": "Riduci il peso prima di comprimere",
+              "paragraphs": [
+                "Togliere tre scansioni bianche abbassa subito i byte prima di usare [Comprimi PDF](/compress-pdf) per limiti da 100 KB o 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Procedura passo dopo passo",
+          "paragraphs": [
+            "Funziona su desktop, Chromebook e smartphone in meno di trenta secondi:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Elimina pagine PDF](/delete-pdf-pages) e carica il file (fino a 25 MB gratis).",
+            "Passo 2: Individua fogli bianchi o doppi nelle miniature.",
+            "Passo 3: Clicca le pagine da escludere o inserisci 2, 4-5.",
+            "Passo 4: Verifica il riepilogo (blocco export 0 pagine) e scarica."
+          ]
+        },
+        {
+          "heading": "Alternative utili e privacy locale",
+          "paragraphs": [
+            "I documenti restano in RAM senza caricamenti cloud. Per tenere solo 2 pagine su 80 usa [Estrai pagine PDF](/extract-pdf-pages); per ruotare e riordinare insieme scegli [Organizza PDF](/organize-pdf); sblocca prima i file cifrati con [Sblocca PDF](/unlock-pdf). Per segreti su fogli mantenuti usa [Oscura PDF](/redact-pdf) e aggiorna la numerazione con [Aggiungi numeri di pagina](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Esempi pratici in ufficio, università e su smartphone",
+          "paragraphs": [
+            "Scansionando dieci fatture solo fronte con un alimentatore fronte-retro si ottiene spesso un PDF da venti pagine pieno di fogli bianchi. Inserendo l’intervallo 2, 4, 6, 8, 10, 12 rimuovi ogni retro vuoto in un solo passaggio senza perdita di nitidezza.",
+            "Anche da smartphone Android o iPhone basta toccare la miniatura da escludere nel browser senza installare app piene di pubblicità o abbonamenti. Prima di caricare un bando, un contratto o una tesi, apri sempre il PDF scaricato per controllare che il totale delle pagine corrisponda e che non sia stato rimosso alcun foglio firmato.",
+            "Poiché tutto si svolge nella RAM locale, passaporti, buste paga e referti medici non vengono mai inviati al cloud."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Come tolgo una pagina bianca gratis senza Acrobat?",
+          "answer": "Carica il PDF, seleziona la miniatura vuota o scrivi il numero e scarica senza filigrana."
+        },
+        {
+          "question": "Si riduce la nitidezza o la ricerca Ctrl+F?",
+          "answer": "No. pdf-lib copia gli oggetti vettoriali senza perdita né sfocature."
+        },
+        {
+          "question": "Se seleziono tutte le pagine per errore?",
+          "answer": "Il controllo blocca esportazioni vuote imponendo almeno una pagina."
+        }
+      ],
+      "conclusion": [
+        "Pulisci retro bianchi e allegati datati in pochi clic con [Elimina pagine PDF](/delete-pdf-pages), tutto in locale."
+      ],
+      "readTime": "4 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "pt",
+      "slug": "excluir-paginas-pdf-remover-folhas-branco",
+      "title": "Como excluir páginas em branco ou indesejadas de um PDF grátis",
+      "shortTitle": "Excluir páginas PDF",
+      "category": "Guias de organização",
+      "tags": [
+        "Excluir páginas PDF",
+        "Remover página em branco",
+        "Enxugar PDF",
+        "Privacidade"
+      ],
+      "seoTitle": "Excluir páginas PDF grátis — Remova folhas em branco",
+      "seoDescription": "Remova páginas em branco ou sobrando de qualquer PDF grátis no navegador com miniaturas, intervalos e saída sem perda nem marca d’água.",
+      "keywords": [
+        "excluir paginas pdf gratis",
+        "remover pagina em branco pdf",
+        "apagar pagina de pdf online",
+        "cortar paginas pdf sem acrobat"
+      ],
+      "featuredImageAlt": "Remoção de uma página em branco no meio de um PDF multipáginas na memória local do navegador",
+      "visualGuideAlt": "Fluxo em três etapas para excluir páginas PDF com miniaturas, proteção contra zero páginas e exportação sem perda",
+      "visualGuideCaption": "Marque páginas indesejadas nas miniaturas locais e baixe o PDF limpo sem reimprimir.",
+      "excerpt": "Scanners frente e verso deixam versos brancos e capas antigas no PDF. Exclua páginas extras em segundos sem Acrobat nem upload.",
+      "intro": [
+        "Digitalizações frente e verso e exportações do Word costumam gerar folhas em branco, capas antigas ou recibos duplicados que atrapalham qualquer envio.",
+        "Com [Excluir páginas PDF](/delete-pdf-pages) você confere miniaturas no navegador, marca folhas ou digita intervalos como 2, 4-5 e baixa um PDF limpo sem perda via pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Por que excluir direto é melhor que Imprimir em PDF",
+          "paragraphs": [
+            "Reimprimir arquivos costuma rasterizar fontes, aumentar o tamanho e quebrar marcadores. A exclusão estrutural remove apenas os nós do arquivo mantendo vetores e links intactos."
+          ],
+          "bullets": [
+            "Apaga versos em branco de scanners automáticos.",
+            "Retira anexos desatualizados antes de enviar.",
+            "Preserva texto selecionável e busca Ctrl+F.",
+            "Mantém o arquivo original intacto no dispositivo."
+          ],
+          "subsections": [
+            {
+              "heading": "Reduza o peso antes da compressão",
+              "paragraphs": [
+                "Excluir algumas folhas em branco já reduz megabytes antes de usar [Comprimir PDF](/compress-pdf) para limites de 100 KB ou 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para remover páginas",
+          "paragraphs": [
+            "Funciona no computador, Chromebook ou celular em menos de 30 segundos:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Excluir páginas PDF](/delete-pdf-pages) e carregue o PDF (até 25 MB grátis).",
+            "Passo 2: Localize páginas vazias ou repetidas nas miniaturas.",
+            "Passo 3: Clique nos cartões ou digite intervalos como 2, 4-5.",
+            "Passo 4: Confira o resumo (bloqueio contra 0 páginas) e baixe."
+          ]
+        },
+        {
+          "heading": "Atalhos práticos e privacidade local",
+          "paragraphs": [
+            "Tudo roda na memória RAM sem enviar documentos pessoais à nuvem. Para manter só 2 de 80 páginas use [Extrair páginas PDF](/extract-pdf-pages); para girar e ordenar junto abra [Organizar PDF](/organize-pdf); arquivos com senha exigem [Desbloquear PDF](/unlock-pdf) antes. Para dados sigilosos em páginas mantidas use [Ocultar PDF](/redact-pdf) e renumere com [Adicionar números de página](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Exemplos práticos no escritório, estudos e celular",
+          "paragraphs": [
+            "Ao digitalizar dez faturas de face única em scanner frente e verso, o resultado costuma vir com o dobro de páginas cheias de versos brancos. Digitando o intervalo 2, 4, 6, 8, 10, 12 você apaga todas de uma vez sem perder nitidez.",
+            "No Chrome do Android ou Safari do iPhone basta tocar na miniatura dentro do navegador, sem baixar aplicativos cheios de anúncios ou marcas d’água. Antes de enviar currículo, matrícula ou contrato, abra o PDF pronto para conferir o total de páginas e os números do rodapé."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Como remover uma página em branco grátis sem Acrobat?",
+          "answer": "Carregue o PDF, clique na miniatura vazia ou digite o número e baixe sem marca d’água."
+        },
+        {
+          "question": "A qualidade ou busca Ctrl+F piora?",
+          "answer": "Não. pdf-lib copia objetos vetoriais sem perda nem borrão."
+        },
+        {
+          "question": "E se eu marcar todas as páginas sem querer?",
+          "answer": "A validação impede exportar PDF vazio e exige manter ao menos uma página."
+        }
+      ],
+      "conclusion": [
+        "Remova folhas em branco e anexos antigos rapidamente com [Excluir páginas PDF](/delete-pdf-pages), 100% no navegador."
+      ],
+      "readTime": "4 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "nl",
+      "slug": "pdf-paginas-verwijderen-lege-bladen",
+      "title": "Lege of ongewenste PDF-pagina’s gratis verwijderen",
+      "shortTitle": "PDF-pagina’s verwijderen",
+      "category": "Organisatiegidsen",
+      "tags": [
+        "PDF-pagina’s verwijderen",
+        "Lege pagina weg",
+        "PDF opschonen",
+        "Lokaal"
+      ],
+      "seoTitle": "PDF-pagina’s gratis verwijderen — Lege bladen weg",
+      "seoDescription": "Verwijder lege scans of overbodige PDF-pagina’s gratis in je browser met miniaturen, paginabereiken en verliesvrije export zonder watermerk.",
+      "keywords": [
+        "pdf paginas verwijderen gratis",
+        "lege pagina pdf verwijderen",
+        "pagina uit pdf halen",
+        "pdf bewerken zonder acrobat"
+      ],
+      "featuredImageAlt": "Verwijderen van een lege middelste pagina uit een PDF met meerdere pagina’s in lokaal browsergeheugen",
+      "visualGuideAlt": "Drie stappen om PDF-pagina’s te verwijderen met miniaturen, nul-pagina beveiliging en verliesvrije export",
+      "visualGuideCaption": "Vink ongewenste miniaturen lokaal aan en download een schone PDF zonder opnieuw te printen.",
+      "excerpt": "Dubbelzijdige scanners voegen vaak lege achterkanten toe. Verwijder extra PDF-pagina’s in seconden zonder Acrobat of upload.",
+      "intro": [
+        "Automatische scanners en Word-exports laten vaak lege pagina’s, oude voorbladen of dubbele bonnen achter die documenten rommelig en zwaar maken.",
+        "Met [PDF-pagina’s verwijderen](/delete-pdf-pages) bekijk je miniaturen in je browser, kies je pagina’s of bereiken zoals 2, 4-5 en download je verliesvrij via pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Waarom direct verwijderen beter is dan Afdrukken als PDF",
+          "paragraphs": [
+            "Opnieuw printen maakt bestanden vaak groter en beschadigt bladwijzers of lettertypes. Structureel verwijderen haalt alleen de juiste verwijzingen weg met scherpe vectoren."
+          ],
+          "bullets": [
+            "Verwijdert lege duplex-achterkanten netjes.",
+            "Haalt interne voorbladen weg vóór verzending.",
+            "Behoudt doorzoekbare tekst met Ctrl+F.",
+            "Laat het originele bestand onaangetast."
+          ],
+          "subsections": [
+            {
+              "heading": "Bespaar ruimte vóór het comprimeren",
+              "paragraphs": [
+                "Al een paar verwijderde lege scans schelen megabytes voordat je [PDF comprimeren](/compress-pdf) opent voor limieten van 100 KB of 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan voor het verwijderen",
+          "paragraphs": [
+            "Werkt op desktop, Chromebook en mobiel in minder dan dertig seconden:"
+          ],
+          "bullets": [
+            "Stap 1: Open [PDF-pagina’s verwijderen](/delete-pdf-pages) en kies je bestand (tot 25 MB gratis).",
+            "Stap 2: Zoek lege of dubbele pagina’s in de miniaturen.",
+            "Stap 3: Klik de kaarten aan of typ bereiken zoals 2, 4-5.",
+            "Stap 4: Controleer het overzicht (0 pagina’s wordt geblokkeerd) en download."
+          ]
+        },
+        {
+          "heading": "Handige vervolgtools en lokale privacy",
+          "paragraphs": [
+            "Paspoorten en bankafschriften blijven in lokaal RAM-geheugen. Wil je alleen 2 van 80 pagina’s bewaren? Kies [PDF-pagina’s extraheren](/extract-pdf-pages). Tegelijk draaien en sorteren doe je met [PDF organiseren](/organize-pdf). Vergrendelde PDF’s open je eerst via [PDF ontgrendelen](/unlock-pdf), gevoelige tekst verberg je met [PDF zwartmaken](/redact-pdf) en paginanummers herstel je met [Paginanummers toevoegen](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Praktijkvoorbeelden voor kantoor, studie en mobiel",
+          "paragraphs": [
+            "Wie tien enkelzijdige facturen door een dubbelzijdige scanner haalt, krijgt vaak twintig pagina’s vol lege achterkanten. Met het bereik 2, 4, 6, 8, 10, 12 verwijder je alle lege bladen in één keer zonder kwaliteitsverlies.",
+            "Ook op Android Chrome of iOS Safari tik je simpelweg de miniatuur aan zonder dure scanner-apps met reclame of watermerken te installeren. Controleer na het downloaden altijd even het uiteindelijke paginatotaal en de voetteksten, zodat geen handtekeningblad ontbreekt.",
+            "Voor paspoorten, loonstroken en bankafschriften biedt lokale verwerking in het browsergeheugen extra zekerheid: zodra je het tabblad sluit verdwijnen tijdelijke kopieën automatisch."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Hoe verwijder ik gratis een lege PDF-pagina?",
+          "answer": "Upload de PDF, klik op de lege miniatuur of typ het nummer en download zonder watermerk."
+        },
+        {
+          "question": "Gaat de kwaliteit of Ctrl+F verloren?",
+          "answer": "Nee. pdf-lib kopieert alle vectoren en links volledig verliesvrij."
+        },
+        {
+          "question": "Wat als ik per ongeluk alle pagina’s kies?",
+          "answer": "De beveiliging voorkomt een lege PDF en vereist minstens één behouden pagina."
+        }
+      ],
+      "conclusion": [
+        "Verwijder lege scans en oude bijlagen direct lokaal met [PDF-pagina’s verwijderen](/delete-pdf-pages)."
+      ],
+      "readTime": "4 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "ru",
+      "slug": "udalit-stranicy-pdf-pustye-listy",
+      "title": "Как бесплатно удалить пустые или лишние страницы из PDF",
+      "shortTitle": "Удалить страницы PDF",
+      "category": "Организация PDF",
+      "tags": [
+        "Удалить страницы PDF",
+        "Пустые страницы",
+        "Очистка PDF",
+        "Локально"
+      ],
+      "seoTitle": "Удалить страницы PDF бесплатно — Убрать пустые листы",
+      "seoDescription": "Убирайте пустые сканы и лишние страницы из PDF бесплатно в браузере через миниатюры и диапазоны без потери качества и водяных знаков.",
+      "keywords": [
+        "удалить страницы из pdf бесплатно",
+        "убрать пустую страницу pdf",
+        "вырезать лист из pdf онлайн",
+        "удалить страницу без acrobat"
+      ],
+      "featuredImageAlt": "Удаление пустой промежуточной страницы из многостраничного PDF локально в памяти браузера",
+      "visualGuideAlt": "Схема из трех шагов для удаления страниц PDF с миниатюрами, защитой от пустого файла и экспортом без потерь",
+      "visualGuideCaption": "Отмечайте ненужные листы на миниатюрах в браузере и скачивайте чистый PDF без перепечатки.",
+      "excerpt": "Двусторонние сканеры добавляют пустые обороты и лишние обложки. Удалите их за секунды без Acrobat и загрузки на сервер.",
+      "intro": [
+        "При двустороннем сканировании или экспорте из Word в PDF часто попадают пустые страницы, старые обложки или дубли чеков, которые портят итоговый пакет.",
+        "Инструмент [Удалить страницы PDF](/delete-pdf-pages) показывает миниатюры в браузере, позволяет отметить листы или ввести 2, 4-5 и собрать чистый PDF без потерь через pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Почему прямое удаление лучше печати в PDF",
+          "paragraphs": [
+            "Повторная печать часто превращает шрифты в картинки, раздувает вес и ломает закладки. Структурное удаление меняет только дерево страниц, сохраняя векторный текст."
+          ],
+          "bullets": [
+            "Убирает пустые обороты после офисных сканеров.",
+            "Удаляет внутренние служебные обложки перед отправкой.",
+            "Сохраняет поиск Ctrl+F и кликабельные ссылки.",
+            "Оставляет исходный файл на диске без изменений."
+          ],
+          "subsections": [
+            {
+              "heading": "Сначала удалите лишнее, потом сжимайте",
+              "paragraphs": [
+                "Убрав пару пустых сканов, вы сразу снижаете размер до запуска [Сжать PDF](/compress-pdf) под лимит 100 КБ или 200 КБ."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговое удаление страниц",
+          "paragraphs": [
+            "Работает на ПК, Chromebook и смартфоне за полминуты:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Удалить страницы PDF](/delete-pdf-pages) и загрузите файл (до 25 МБ бесплатно).",
+            "Шаг 2: Найдите пустые или повторные листы на миниатюрах.",
+            "Шаг 3: Щелкните по карточкам или укажите диапазон 2, 4-5.",
+            "Шаг 4: Проверьте итог (защита блокирует 0 страниц) и скачайте."
+          ]
+        },
+        {
+          "heading": "Полезные инструменты и приватность",
+          "paragraphs": [
+            "Документы остаются в локальной RAM. Если нужно оставить 2 листа из 80, лучше [Извлечь страницы PDF](/extract-pdf-pages); для поворота и сортировки откройте [Организовать PDF](/organize-pdf); запароленные файлы сперва снимите в [Разблокировать PDF](/unlock-pdf). Секреты на нужных листах скрывайте в [Редактировать с удалением](/redact-pdf), а нумерацию обновляйте через [Добавить номера страниц](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Практические примеры для офиса, учебы и смартфона",
+          "paragraphs": [
+            "При сканировании десяти односторонних счетов на двустороннем сканере часто выходит файл на двадцать листов, где половина — пустые обороты. Диапазон 2, 4, 6, 8, 10, 12 удаляет все белые страницы за один проход без потери четкости.",
+            "На Android и iPhone достаточно коснуться нужной миниатюры прямо в браузере, не устанавливая приложения с рекламой и водяными знаками. Перед отправкой резюме, договора или заявления откройте готовый файл, чтобы проверить итоговое число страниц и нумерацию в колонтитулах.",
+            "Паспорта, справки и банковские выписки обрабатываются только в памяти браузера — после закрытия вкладки временные копии полностью очищаются."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Как убрать пустую страницу из PDF бесплатно?",
+          "answer": "Загрузите PDF, кликните по пустой миниатюре или введите ее номер и скачайте файл без водяных знаков."
+        },
+        {
+          "question": "Пострадает ли четкость или поиск Ctrl+F?",
+          "answer": "Нет. pdf-lib переносит векторные объекты и ссылки полностью без потерь."
+        },
+        {
+          "question": "Что если отметить все страницы случайно?",
+          "answer": "Проверка блокирует пустой экспорт и требует оставить хотя бы одну страницу."
+        }
+      ],
+      "conclusion": [
+        "Очищайте сканы от пустых оборотов локально и бесплатно с [Удалить страницы PDF](/delete-pdf-pages)."
+      ],
+      "readTime": "4 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "ar",
+      "slug": "hadhf-safahat-pdf-al-farigha",
+      "title": "كيفية حذف الصفحات الفارغة أو غير المرغوب فيها من PDF مجاناً",
+      "shortTitle": "حذف صفحات PDF",
+      "category": "أدلة التنظيم",
+      "tags": [
+        "حذف صفحات PDF",
+        "إزالة الصفحات الفارغة",
+        "تنظيم PDF",
+        "خصوصية محلية"
+      ],
+      "seoTitle": "حذف صفحات PDF مجاناً — إزالة الصفحات الفارغة بسهولة",
+      "seoDescription": "احذف الصفحات الفارغة أو الزائدة من أي ملف PDF مجاناً داخل المتصفح عبر المصغرات والنطاقات دون فقدان الجودة أو علامات مائية.",
+      "keywords": [
+        "حذف صفحات pdf مجانا",
+        "ازالة صفحة فارغة من pdf",
+        "مسح صفحات pdf اونلاين",
+        "حذف صفحه بدون اكروبات"
+      ],
+      "featuredImageAlt": "حذف صفحة فارغة وسط ملف PDF متعدد الصفحات داخل ذاكرة المتصفح المحلية",
+      "visualGuideAlt": "دليل من ثلاث خطوات لحذف صفحات PDF بالمصغرات مع حماية منع الملف الفارغ وتصدير بلا فقدان",
+      "visualGuideCaption": "حدد الصفحات غير المطلوبة عبر المصغرات محلياً وحمّل ملف PDF نظيفاً دون إعادة الطباعة.",
+      "excerpt": "الماسحات الضوئية المزدوجة تضيف أحياناً صفحات بيضاء زائدة. احذفها في ثوانٍ داخل المتصفح دون Acrobat أو رفع ملفات.",
+      "intro": [
+        "عند المسح الضوئي على الوجهين أو التصدير من Word تتسلل صفحات فارغة أو أغلفة قديمة أو إيصالات مكررة تضعف شكل المستند وتزيد حجمه.",
+        "مع أداة [حذف صفحات PDF](/delete-pdf-pages) تفحص المصغرات داخل المتصفح وتحدد الصفحات أو النطاق مثل 2, 4-5 ثم تنزّل ملفاً نظيفاً بلا فقدان عبر pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "لماذا يتفوق الحذف المباشر على الطباعة كـ PDF",
+          "paragraphs": [
+            "إعادة الطباعة كـ PDF قد تحول الخطوط إلى صور وتفقد الإشارات المرجعية وتضخم الحجم. الحذف الهيكلي يزيل المراجع غير المطلوبة فقط ويحفظ جودة النصوص والروابط."
+          ],
+          "bullets": [
+            "يزيل الصفحات الخلفية البيضاء الناتجة عن المسح التلقائي.",
+            "يحذف الملاحق القديمة قبل إرسال الملف للعملاء.",
+            "يبقي النص قابلاً للبحث عبر Ctrl+F.",
+            "يترك ملفك الأصلي سليماً دون تعديل."
+          ],
+          "subsections": [
+            {
+              "heading": "تقليص الحجم قبل الضغط",
+              "paragraphs": [
+                "حذف بضع صفحات بيضاء ممسوحة يخفض الحجم فوراً قبل تشغيل [ضغط PDF](/compress-pdf) لتحقيق حدود 100 أو 200 كيلوبايت."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات حذف الصفحات غير المطلوبة",
+          "paragraphs": [
+            "يعمل على الحاسوب والجوال في أقل من ثلاثين ثانية:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [حذف صفحات PDF](/delete-pdf-pages) وارفع ملفك (حتى 25 ميجابايت مجاناً).",
+            "الخطوة 2: افحص المصغرات لرصد الصفحات الفارغة أو المكررة.",
+            "الخطوة 3: انقر البطاقات المراد حذفها أو اكتب نطاقاً مثل 2, 4-5.",
+            "الخطوة 4: راجع الملخص (يمنع النظام تصدير 0 صفحة) ثم حمّل الملف."
+          ]
+        },
+        {
+          "heading": "أدوات مساعدة وخصوصية محلية كاملة",
+          "paragraphs": [
+            "تبقى مستنداتك داخل ذاكرة المتصفح دون خوادم خارجية. للاحتفاظ بصفحتين فقط من أصل 80 استخدم [استخراج صفحات PDF](/extract-pdf-pages)، وللتدوير والترتيب معاً جرب [تنظيم PDF](/organize-pdf)، وللملفات المحمية افتحها أولاً عبر [إلغاء قفل PDF](/unlock-pdf). لحجب البيانات السرية استخدم [تنقيح PDF](/redact-pdf) ولضبط الترقيم افتح [إضافة أرقام الصفحات](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "أمثلة عملية للمكتب والدراسة والجوال",
+          "paragraphs": [
+            "عند مسح عشر فواتير من وجه واحد بجهاز مزدوج الوجهين، ينتج غالباً ملف من عشرين صفحة نصفها فارغ. بكتابة النطاق 2, 4, 6, 8, 10, 12 تحذف كل الصفحات البيضاء دفعة واحدة دون التأثير على وضوح النصوص.",
+            "على هواتف أندرويد وآيفون يكفي النقر على المصغرة المطلوبة داخل المتصفح دون تنزيل تطبيقات مليئة بالإعلانات أو العلامات المائية. قبل تسليم طلب وظيفي أو عقد أو بحث جامعي، افتح الملف الناتج لتتأكد من العدد النهائي للصفحات ومن سلامة الترقيم السفلي.",
+            "تبقى جوازات السفر والكشوف البنكية داخل ذاكرة المتصفح وتُمسح تلقائياً بمجرد إغلاق علامة التبويب."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "كيف أحذف صفحة فارغة من PDF مجاناً؟",
+          "answer": "حمّل الملف في حذف صفحات PDF، انقر المصغرة الفارغة أو اكتب رقمها، ثم نزّل النسخة النظيفة دون علامة مائية."
+        },
+        {
+          "question": "هل تتأثر جودة النص أو البحث؟",
+          "answer": "لا. تنسخ pdf-lib العناصر المتجهة والروابط دون أي ضغط أو تشويش."
+        },
+        {
+          "question": "ماذا لو حددت جميع الصفحات بالخطأ؟",
+          "answer": "يمنع التحقق التلقائي تصدير ملف فارغ ويشترط إبقاء صفحة واحدة على الأقل."
+        }
+      ],
+      "conclusion": [
+        "تخلص من الصفحات الفارغة والملاحق القديمة بأمان تام مع [حذف صفحات PDF](/delete-pdf-pages) داخل متصفحك."
+      ],
+      "readTime": "4 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "zh",
+      "slug": "shanchu-pdf-yemian-kongbaiye-zhinan",
+      "title": "如何免费删除PDF中的空白页或多余页面",
+      "shortTitle": "删除PDF页面",
+      "category": "页面整理指南",
+      "tags": [
+        "删除PDF页面",
+        "去除空白页",
+        "精简PDF",
+        "本地隐私"
+      ],
+      "seoTitle": "免费删除PDF页面 — 轻松去除空白页与多余页",
+      "seoDescription": "在浏览器本地免费删除PDF中的空白扫描页或多余页面，支持缩略图点选与页码范围 2, 4-5，无损保留文字清晰度与可点击链接，无需注册且无水印。",
+      "keywords": [
+        "删除pdf页面免费",
+        "去除pdf空白页",
+        "如何删掉pdf里的一页",
+        "无水印裁剪pdf页数"
+      ],
+      "featuredImageAlt": "在浏览器本地内存中删除多页PDF中间空白页面的操作示意图",
+      "visualGuideAlt": "三步删除PDF页面流程，含缩略图标记、防空页保护与无损导出",
+      "visualGuideCaption": "在本地缩略图中标记多余页面，无需重新打印即可导出干净PDF。",
+      "excerpt": "双面扫描常混入空白背面或旧封面，无需Acrobat或上传云端即可秒删多余页面。",
+      "intro": [
+        "自动双面扫描仪或Word导出经常留下空白页、内部封面或重复收据，让申请材料显得凌乱。",
+        "使用 [删除PDF页面](/delete-pdf-pages)，在浏览器中查看缩略图、点选或输入 2, 4-5，通过 pdf-lib 无损导出干净文件。"
+      ],
+      "sections": [
+        {
+          "heading": "为什么直接删除优于打印为PDF",
+          "paragraphs": [
+            "重新打印可能栅格化字体并增大体积；原生页面树删除只移除目标页，保留矢量文字与链接。"
+          ],
+          "bullets": [
+            "清理双面扫描产生的空白背面。",
+            "发给客户前去掉过期附录与封面。",
+            "保留 Ctrl+F 搜索与清晰排版。",
+            "原文件在硬盘上保持不变。"
+          ],
+          "subsections": [
+            {
+              "heading": "压缩前先删页",
+              "paragraphs": [
+                "先去掉多余空白扫描页，再用 [压缩PDF](/compress-pdf) 更容易达标 100KB 或 200KB。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "四步快速删除",
+          "paragraphs": [
+            "电脑和手机三十秒完成："
+          ],
+          "bullets": [
+            "1. 打开 [删除PDF页面](/delete-pdf-pages) 并选择文件（免费25MB内）。",
+            "2. 在缩略图中找出空白或重复页。",
+            "3. 点击卡片或输入范围 2, 4-5。",
+            "4. 确认保留页数后导出（防0页保护）。"
+          ]
+        },
+        {
+          "heading": "搭配工具与隐私安全",
+          "paragraphs": [
+            "证件和账单不离开本地内存。只需留2页可用 [提取PDF页面](/extract-pdf-pages)；同时旋转排序用 [整理PDF](/organize-pdf)；加密先去 [解锁PDF](/unlock-pdf)；隐秘信息用 [PDF密文涂黑](/redact-pdf)，页码用 [添加页码](/add-page-numbers)。"
+          ]
+        },
+        {
+          "heading": "办公、学习与手机端实用场景及检查建议",
+          "paragraphs": [
+            "当你用双面自动进纸器扫描十张单面发票时，常常会得到包含一半空白背面的二十页文件。直接输入 2, 4, 6, 8, 10, 12 即可一次清除所有空白页，文字和二维码依然保持锐利。",
+            "在安卓 Chrome 或 iPhone Safari 手机浏览器中，同样只需轻点缩略图即可标记删除，无需安装充满广告或强制付费水印的扫描软件。发送简历、合同或签证材料前，建议再次打开成品核对总页数和页脚编号，避免误删签字页。",
+            "所有护照、银行账单和病历文件均只在浏览器本地内存中处理，关闭标签页后临时副本即刻释放。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "怎样免费去掉PDF空白页？",
+          "answer": "导入后点击空白缩略图或输入页码，无水印下载即可。"
+        },
+        {
+          "question": "会降低文字清晰度吗？",
+          "answer": "不会。pdf-lib 无损复制保留矢量与链接。"
+        },
+        {
+          "question": "误选全部页面会怎样？",
+          "answer": "系统会拦截0页导出，至少需保留一页。"
+        }
+      ],
+      "conclusion": [
+        "立即用 [删除PDF页面](/delete-pdf-pages) 在本地轻松清理多余空白页。"
+      ],
+      "readTime": "4 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "ja",
+      "slug": "pdf-page-sakujo-kuhaku-guide",
+      "title": "PDFの空白ページや不要なページを無料で削除する方法",
+      "shortTitle": "PDFページ削除",
+      "category": "整理ガイド",
+      "tags": [
+        "PDFページ削除",
+        "空白ページ削除",
+        "PDF軽量化",
+        "ローカル処理"
+      ],
+      "seoTitle": "PDFページ削除 無料 — 空白や不要ページを簡単除去",
+      "seoDescription": "ブラウザ上でPDFの空白スキャンや不要ページを無料削除。サムネイルや範囲指定に対応し、画質劣化や透かし、サーバー送信なしで安全に保存できます。",
+      "keywords": [
+        "PDF ページ削除 無料",
+        "PDF 空白ページ 削除",
+        "PDF 一部ページ 消す",
+        "PDF 不要ページ 除去"
+      ],
+      "featuredImageAlt": "ブラウザメモリ内でPDFの中間空白ページを削除するイメージ図",
+      "visualGuideAlt": "サムネイル選択・空ファイル防止・無劣化出力の3ステップ削除手順図",
+      "visualGuideCaption": "ローカルで不要ページを選び、再印刷せず綺麗なPDFを出力できます。",
+      "excerpt": "両面スキャンで混ざる白紙や古い表紙を、Acrobat不要で素早くローカル削除。",
+      "intro": [
+        "両面スキャンやWord出力では空白の裏面や不要な表紙が入りやすく、提出資料が重くなりがちです。",
+        "[PDFページ削除](/delete-pdf-pages) ならブラウザのサムネイルで選び、2, 4-5 の範囲指定で pdf-lib 無劣化出力できます。"
+      ],
+      "sections": [
+        {
+          "heading": "PDF印刷より直接削除が良い理由",
+          "paragraphs": [
+            "再印刷はフォントが画像化しサイズが増えやすいですが、構造削除なら文字とリンクを鮮明に保てます。"
+          ],
+          "bullets": [
+            "自動両面スキャンの白紙裏を除去。",
+            "提出前に古い別紙や表紙を削除。",
+            "Ctrl+F検索とベクター文字を維持。",
+            "元ファイルは端末上にそのまま残る。"
+          ],
+          "subsections": [
+            {
+              "heading": "圧縮前の整理が効果的",
+              "paragraphs": [
+                "白紙スキャンを先に消してから [PDF圧縮](/compress-pdf) にかけると容量上限に収めやすくなります。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "削除の4ステップ",
+          "paragraphs": [
+            "PCでもスマホでも30秒で完了："
+          ],
+          "bullets": [
+            "1. [PDFページ削除](/delete-pdf-pages) でPDFを選択（無料25MBまで）。",
+            "2. サムネイルから白紙や重複頁を確認。",
+            "3. カードをクリック、または 2, 4-5 を入力。",
+            "4. 0ページ防止チェック後に保存。"
+          ]
+        },
+        {
+          "heading": "関連ツールとローカル安全性",
+          "paragraphs": [
+            "機密書類は外部送信なし。数頁だけ残すなら [PDFページ抽出](/extract-pdf-pages)、回転と並替は [PDF整理](/organize-pdf)、ロック解除は [PDFロック解除](/unlock-pdf)、機密隠蔽は [PDF墨消し](/redact-pdf)、番号修正は [ページ番号追加](/add-page-numbers) をどうぞ。"
+          ]
+        },
+        {
+          "heading": "オフィス・学習・スマホでの活用例と最終確認",
+          "paragraphs": [
+            "片面の請求書10枚を両面スキャナーで読み取ると、半分が白紙の20ページPDFになりがちです。範囲欄に 2, 4, 6, 8, 10, 12 と入力すれば、一度の操作で白紙の裏面だけを綺麗に除去できます。",
+            "AndroidのChromeやiPhoneのSafariでもサムネイルをタップするだけで選択でき、広告や透かしの多いスキャンアプリを入れる必要はありません。履歴書や契約書を提出する前に、保存したPDFを一度開いて総ページ数とフッター番号、署名ページの有無を確かめると安心です。",
+            "本人確認書類や明細は端末のメモリ内だけで処理され、タブを閉じると一時データも消去されます。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "白紙ページを無料で消せますか？",
+          "answer": "はい。サムネイルを選ぶか番号を入力し透かしなしで保存できます。"
+        },
+        {
+          "question": "画質や検索性は落ちますか？",
+          "answer": "いいえ。pdf-libが無劣化でベクターとリンクを維持します。"
+        },
+        {
+          "question": "全ページを選ぶとどうなりますか？",
+          "answer": "0ページ出力を防ぎ、最低1ページ残すよう案内されます。"
+        }
+      ],
+      "conclusion": [
+        "[PDFページ削除](/delete-pdf-pages) で不要ページを安全かつ手軽に整えましょう。"
+      ],
+      "readTime": "4分で読める"
+    },
+    "ko": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "ko",
+      "slug": "pdf-peiji-sakje-bin-peiji-jegeo",
+      "title": "PDF 빈 페이지나 불필요한 페이지를 무료로 삭제하는 방법",
+      "shortTitle": "PDF 페이지 삭제",
+      "category": "정리 가이드",
+      "tags": [
+        "PDF 페이지 삭제",
+        "빈 페이지 제거",
+        "PDF 정리",
+        "로컬 처리"
+      ],
+      "seoTitle": "PDF 페이지 무료 삭제 — 빈 페이지 및 불필요한 장 제거",
+      "seoDescription": "브라우저에서 썸네일 클릭과 범위 지정으로 PDF의 빈 스캔 페이지나 불필요한 장을 무료 삭제하세요. 화질 저하와 워터마크 없이 저장합니다.",
+      "keywords": [
+        "pdf 페이지 삭제 무료",
+        "pdf 빈 페이지 제거",
+        "pdf 한 장 삭제 온라인",
+        "애크로뱃 없이 pdf 삭제"
+      ],
+      "featuredImageAlt": "브라우저 로컬 메모리에서 여러 페이지 PDF의 가운데 빈 페이지를 삭제하는 화면",
+      "visualGuideAlt": "썸네일 선택, 빈 파일 방지 및 무손실 저장의 3단계 PDF 페이지 삭제 흐름",
+      "visualGuideCaption": "로컬 썸네일에서 불필요한 페이지를 표시하고 재인쇄 없이 깔끔한 PDF로 저장합니다.",
+      "excerpt": "양면 스캔 중 끼어든 빈 뒷면이나 옛 표지를 Acrobat과 업로드 없이 몇 초 만에 지우세요.",
+      "intro": [
+        "양면 스캔이나 Word 내보내기 후 빈 페이지, 내부 표지, 중복 영수증이 섞여 제출 파일이 지저분해지는 경우가 많습니다.",
+        "[PDF 페이지 삭제](/delete-pdf-pages)는 브라우저 썸네일이나 2, 4-5 범위 입력으로 pdf-lib 무손실 PDF를 즉시 다시 만듭니다."
+      ],
+      "sections": [
+        {
+          "heading": "PDF로 인쇄보다 직접 삭제가 나은 이유",
+          "paragraphs": [
+            "재인쇄는 글꼴이 깨지거나 파일이 커지고 북마크가 사라지기 쉽습니다. 구조적 삭제는 페이지 트리 참조만 빼서 벡터 선명도와 링크를 그대로 유지합니다."
+          ],
+          "bullets": [
+            "양면 스캔의 빈 뒷면을 깔끔히 제거합니다.",
+            "고객 전달 전 오래된 부록이나 표지를 지웁니다.",
+            "Ctrl+F 텍스트 검색과 링크를 보존합니다.",
+            "디스크의 원본 파일은 그대로 안전하게 남습니다."
+          ],
+          "subsections": [
+            {
+              "heading": "압축 전 용량 줄이기",
+              "paragraphs": [
+                "빈 스캔 몇 장만 먼저 빼도 [PDF 압축](/compress-pdf)으로 100KB나 200KB 제한에 맞추기 훨씬 쉬워집니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 페이지 삭제 방법",
+          "paragraphs": [
+            "PC, 크롬북, 모바일에서 30초 안에 끝납니다:"
+          ],
+          "bullets": [
+            "1단계: [PDF 페이지 삭제](/delete-pdf-pages)를 열고 PDF를 올립니다(무료 25MB).",
+            "2단계: 썸네일 격자에서 빈 페이지나 중복 장을 찾습니다.",
+            "3단계: 카드를 클릭하거나 2, 4-5처럼 범위를 입력합니다.",
+            "4단계: 요약을 확인하고(0페이지 방지 적용) 깔끔한 PDF를 내려받습니다."
+          ]
+        },
+        {
+          "heading": "함께 쓰면 좋은 도구와 개인정보 보호",
+          "paragraphs": [
+            "모든 작업은 브라우저 메모리에서만 실행되어 신분증과 명세서가 외부로 전송되지 않습니다. 80장 중 2장만 남길 때는 [PDF 페이지 추출](/extract-pdf-pages), 회전·정렬은 [PDF 정리](/organize-pdf), 암호 파일은 [PDF 잠금 해제](/unlock-pdf)를 먼저 쓰세요. 본문 기밀은 [PDF 영구 가리기](/redact-pdf), 번호 수정은 [페이지 번호 추가](/add-page-numbers)로 해결할 수 있습니다."
+          ]
+        },
+        {
+          "heading": "사무·학습·모바일 실전 활용과 최종 확인 체크리스트",
+          "paragraphs": [
+            "단면 영수증이나 청구서 열 장을 양면 스캐너에 넣으면 절반이 빈 뒷면인 스무 페이지 파일이 생성되기 쉽습니다. 범위 입력란에 2, 4, 6, 8, 10, 12를 적으면 한 번의 실행으로 모든 빈 페이지를 손실 없이 깔끔하게 지울 수 있습니다.",
+            "안드로이드 Chrome이나 아이폰 Safari에서도 썸네일 카드를 터치해 제외할 수 있어 광고가 가득하거나 유료 워터마크를 붙이는 앱을 따로 설치할 필요가 없습니다. 입사 지원서, 계약서, 과제 또는 비자 서류를 제출하기 전에 내려받은 PDF를 다시 열어 총 페이지 수와 하단 번호, 서명 페이지가 정확히 남았는지 확인하세요.",
+            "신분증 사본과 급여·금융 명세서는 기기 내부 브라우저 메모리에서만 재조립되며 탭을 닫는 즉시 임시 데이터가 사라집니다. 삭제 때문에 페이지 번호가 건너뛰었다면 페이지 번호 추가 도구로 깔끔하게 다시 매기면 완성도가 훨씬 높아집니다. 원본 파일은 디스크에 그대로 남아 있으므로 언제든 안심하고 다시 작업할 수 있습니다.",
+            "불필요한 페이지를 지운 뒤에는 파일 이름을 명확하게 바꾸어 제출용 폴더에 저장하면 혼동을 막을 수 있으며, 모든 텍스트 검색과 링크가 원본 그대로 유지되어 안심하고 공유할 수 있습니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Acrobat 없이 빈 페이지를 무료로 지우려면?",
+          "answer": "PDF를 올리고 빈 썸네일을 클릭하거나 번호를 입력해 워터마크 없이 저장하면 됩니다."
+        },
+        {
+          "question": "화질이나 Ctrl+F 검색이 망가지나요?",
+          "answer": "아니요. pdf-lib가 벡터와 링크를 무손실로 복사해 원본 선명도를 유지합니다."
+        },
+        {
+          "question": "실수로 모든 페이지를 선택하면 어떻게 되나요?",
+          "answer": "안전 검증이 0페이지 내보내기를 막고 최소 1장을 유지하도록 안내합니다."
+        }
+      ],
+      "conclusion": [
+        "[PDF 페이지 삭제](/delete-pdf-pages)로 빈 스캔과 낡은 부록을 브라우저에서 안전하게 정리하세요."
+      ],
+      "readTime": "4분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "hi",
+      "slug": "pdf-se-blank-page-kaise-hataye",
+      "title": "PDF से खाली या अनावश्यक पेज ऑनलाइन मुफ्त कैसे हटाएं",
+      "shortTitle": "PDF पेज हटाएं",
+      "category": "संगठन गाइड",
+      "tags": [
+        "PDF पेज हटाएं",
+        "खाली पेज डिलीट",
+        "PDF साफ करें",
+        "लोकल प्राइवेसी"
+      ],
+      "seoTitle": "PDF से खाली या अतिरिक्त पेज मुफ्त हटाएं — आसान तरीका",
+      "seoDescription": "थंबनेल या पेज रेंज की मदद से ब्राउज़र में किसी भी PDF से खाली स्कैन या अनचाहे पेज मुफ्त हटाएं — बिना वॉटरमार्क और बिना अपलोड।",
+      "keywords": [
+        "pdf se page kaise hataye",
+        "pdf blank page delete free",
+        "PDF से खाली पेज हटाना",
+        "online delete pdf pages"
+      ],
+      "featuredImageAlt": "ब्राउज़र की लोकल मेमोरी में मल्टी-पेज PDF के बीच का खाली पेज हटाने का दृश्य",
+      "visualGuideAlt": "थंबनेल चयन, जीरो-पेज सुरक्षा और लॉसलेस एक्सपोर्ट के तीन चरणों वाला गाइड",
+      "visualGuideCaption": "लोकल थंबनेल में अतिरिक्त पेज चुनें और बिना दोबारा प्रिंट किए साफ PDF डाउनलोड करें।",
+      "excerpt": "डुप्लेक्स स्कैनर अक्सर खाली पीछे के पेज जोड़ देते हैं। बिना Acrobat या क्लाउड अपलोड के सेकंडों में पेज हटाएं।",
+      "intro": [
+        "दोनों तरफ स्कैन करते समय या Word एक्सपोर्ट में अक्सर खाली पेज, पुराने कवर या दोहरे बिल आ जाते हैं।",
+        "[PDF पेज हटाएं](/delete-pdf-pages) से ब्राउज़र में थंबनेल देखकर या 2, 4-5 रेंज लिखकर pdf-lib द्वारा साफ लॉसलेस PDF पाएं।"
+      ],
+      "sections": [
+        {
+          "heading": "Print to PDF से बेहतर क्यों है सीधा डिलीट?",
+          "paragraphs": [
+            "दोबारा प्रिंट करने से फ़ॉन्ट धुंधले और फाइल भारी हो सकती है, जबकि सीधा डिलीट वेक्टर और लिंक सुरक्षित रखता है।"
+          ],
+          "bullets": [
+            "ऑटो स्कैनर के खाली पिछले पेज हटाएं।",
+            "भेजने से पहले पुराने अनुलग्नक निकालें।",
+            "Ctrl+F सर्च और साफ टेक्स्ट बनाए रखें।",
+            "मूल फाइल डिवाइस पर सुरक्षित रहती है।"
+          ],
+          "subsections": [
+            {
+              "heading": "कंप्रेस करने से पहले सफाई",
+              "paragraphs": [
+                "खाली स्कैन हटाने से [PDF कंप्रेस करें](/compress-pdf) में 100 KB या 200 KB सीमा पाना आसान होता है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "अनचाहे पेज हटाने के 4 कदम",
+          "paragraphs": [
+            "डेस्कटॉप और मोबाइल पर तीस सेकंड में पूरा:"
+          ],
+          "bullets": [
+            "1. [PDF पेज हटाएं](/delete-pdf-pages) में PDF लोड करें (25 MB तक मुफ्त)।",
+            "2. थंबनेल में खाली या दोहरे पेज पहचानें।",
+            "3. पेज क्लिक करें या 2, 4-5 रेंज डालें।",
+            "4. सारांश देखकर (0-पेज लॉक सुरक्षित) डाउनलोड करें।"
+          ]
+        },
+        {
+          "heading": "सहायक टूल्स और लोकल प्राइवेसी",
+          "paragraphs": [
+            "डेटा ब्राउज़र RAM से बाहर नहीं जाता। 80 में से 2 पेज रखने हों तो [PDF पेज निकालें](/extract-pdf-pages), घुमाने और क्रम के लिए [PDF व्यवस्थित करें](/organize-pdf), पासवर्ड वाली फाइल के लिए [PDF अनलॉक करें](/unlock-pdf), गोपनीय डेटा के लिए [PDF रिडैक्ट करें](/redact-pdf) और नंबर ठीक करने हेतु [पेज नंबर जोड़ें](/add-page-numbers) उपयोग करें।"
+          ]
+        },
+        {
+          "heading": "ऑफिस, पढ़ाई और मोबाइल के व्यावहारिक उदाहरण",
+          "paragraphs": [
+            "जब आप ऑटो डुप्लेक्स स्कैनर से दस एक-तरफा बिल स्कैन करते हैं तो अक्सर बीस पेज की फाइल बन जाती है जिसमें आधे पीछे के सफेद पेज होते हैं। रेंज बॉक्स में 2, 4, 6, 8, 10, 12 लिखते ही सभी खाली पन्ने एक साथ हट जाते हैं।",
+            "एंड्रॉइड क्रोम या आईफोन सफारी पर भी थंबनेल छूकर पेज चुनना आसान है, बिना विज्ञापन वाले भारी ऐप इंस्टॉल किए। नौकरी का फॉर्म, किरायानामा या छात्रवृत्ति फाइल भेजने से पहले डाउनलोड किया गया PDF खोलकर कुल पेज और नीचे के नंबर जांच लें ताकि कोई हस्ताक्षर पेज न छूटे।",
+            "पासपोर्ट, बैंक स्टेटमेंट और मेडिकल रिकॉर्ड पूरी तरह ब्राउज़र की लोकल मेमोरी में प्रोसेस होते हैं और टैब बंद करते ही अस्थायी कॉपी साफ हो जाती है।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "बिना Acrobat खाली PDF पेज मुफ्त कैसे हटाएं?",
+          "answer": "PDF लोड करें, खाली थंबनेल चुनें या नंबर डालें और बिना वॉटरमार्क डाउनलोड करें।"
+        },
+        {
+          "question": "क्या क्वालिटी या Ctrl+F सर्च घटता है?",
+          "answer": "नहीं। pdf-lib सभी वेक्टर और लिंक लॉसलेस रखता है।"
+        },
+        {
+          "question": "गलती से सभी पेज चुन लें तो?",
+          "answer": "सुरक्षा जांच 0-पेज एक्सपोर्ट रोकती है ताकि कम से कम एक पेज बचा रहे।"
+        }
+      ],
+      "conclusion": [
+        "[PDF पेज हटाएं](/delete-pdf-pages) खोलकर लोकल तरीके से साफ और हल्का PDF बनाएं।"
+      ],
+      "readTime": "4 मिनट पठन"
+    },
+    "tr": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "tr",
+      "slug": "pdf-sayfa-silme-bos-sayfalari-kaldir",
+      "title": "PDF’ten boş veya istenmeyen sayfaları ücretsiz silme rehberi",
+      "shortTitle": "PDF Sayfa Silme",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF sayfa silme",
+        "Boş sayfa kaldırma",
+        "PDF kırpma",
+        "Gizlilik"
+      ],
+      "seoTitle": "PDF sayfa silme ücretsiz — Boş sayfaları kolayca kaldır",
+      "seoDescription": "Tarayıcıda küçük resimler ve sayfa aralıklarıyla PDF’ten boş veya gereksiz sayfaları ücretsiz silin. Kayıpsız çıktı ve filigransız indirme.",
+      "keywords": [
+        "pdf sayfa silme ucretsiz",
+        "pdf bos sayfa silme",
+        "pdf icinden sayfa cikarma",
+        "acrobatsiz pdf sayfa sil"
+      ],
+      "featuredImageAlt": "Çok sayfalı PDF içindeki boş orta sayfanın tarayıcı belleğinde silinmesini gösteren görsel",
+      "visualGuideAlt": "Küçük resim seçimi, sıfır sayfa koruması ve kayıpsız indirmeyi anlatan üç adımlı rehber",
+      "visualGuideCaption": "İstenmeyen sayfaları yerel bellekte işaretleyin ve yeniden yazdırmadan temiz PDF indirin.",
+      "excerpt": "Çift taraflı tarayıcılar araya boş sayfalar ekler. Acrobat ve yükleme olmadan saniyeler içinde temizleyin.",
+      "intro": [
+        "Çift taraflı taramalar veya Word aktarımları belgeye boş arka sayfalar, eski kapaklar ya da çift fişler ekleyerek sunumu bozabilir.",
+        "[PDF Sayfa Sil](/delete-pdf-pages) ile tarayıcıda önizlemeleri inceleyin, sayfaları veya 2, 4-5 aralığını seçin ve pdf-lib ile kayıpsız PDF alın."
+      ],
+      "sections": [
+        {
+          "heading": "Doğrudan silmek neden PDF Olarak Yazdır’dan iyidir?",
+          "paragraphs": [
+            "Yeniden yazdırmak yazı tiplerini bozabilir ve dosyayı büyütebilir. Yapısal silme yalnızca sayfa ağacındaki referansları kaldırır ve vektör kalitesini korur."
+          ],
+          "bullets": [
+            "Otomatik tarayıcıların boş arka yüzlerini temizler.",
+            "Gönderim öncesi eski ekleri ve kapakları kaldırır.",
+            "Ctrl+F aramasını ve bağlantıları korur.",
+            "Diskteki orijinal dosyanız değişmez."
+          ],
+          "subsections": [
+            {
+              "heading": "Sıkıştırmadan önce temizlik",
+              "paragraphs": [
+                "Birkaç boş taramayı silmek, 100 KB veya 200 KB sınırı için [PDF Sıkıştır](/compress-pdf) öncesinde ciddi yer kazandırır."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım adım sayfa silme",
+          "paragraphs": [
+            "Bilgisayarda ve telefonda 30 saniyenin altında sürer:"
+          ],
+          "bullets": [
+            "Adım 1: [PDF Sayfa Sil](/delete-pdf-pages) aracına dosyanızı yükleyin (25 MB ücretsiz).",
+            "Adım 2: Küçük resimlerde boş veya yinelenen sayfaları bulun.",
+            "Adım 3: Kartlara tıklayın ya da 2, 4-5 aralığı girin.",
+            "Adım 4: Özeti kontrol edip (0 sayfa korumalı) indirin."
+          ]
+        },
+        {
+          "heading": "İlgili araçlar ve yerel gizlilik",
+          "paragraphs": [
+            "Kimlik ve ekstreler cihazınızdan çıkmaz. 80 sayfadan yalnız 2’sini almak için [PDF Sayfa Çıkar](/extract-pdf-pages), döndürme ve sıralama için [PDF Düzenle](/organize-pdf), kilitli dosya için önce [PDF Kilidini Aç](/unlock-pdf), gizli veri için [PDF Sansürle](/redact-pdf) ve numara güncellemek için [Sayfa Numarası Ekle](/add-page-numbers) kullanabilirsiniz."
+          ]
+        },
+        {
+          "heading": "Ofis, öğrenci ve mobil kullanım örnekleri ile son kontrol",
+          "paragraphs": [
+            "Tek yüzlü on faturayı çift taraflı tarayıcıdan geçirdiğinizde yarısı boş yirmi sayfalık dosya oluşabilir. Aralık kutusuna 2, 4, 6, 8, 10, 12 yazarak tüm boş arka yüzleri tek seferde ve görüntü bozulmadan silebilirsiniz.",
+            "Android Chrome veya iPhone Safari tarayıcısında da küçük resimlere dokunarak seçim yapmak çok kolaydır; reklamlı ya da filigranlı ek uygulama indirmeniz gerekmez. İş başvurusu, kira sözleşmesi veya resmi evrak göndermeden önce indirilen dosyayı açıp toplam sayfa sayısını, imza sayfasının yerinde durduğunu ve altbilgi numaralarını mutlaka kontrol edin.",
+            "Kimlik, bordro ve banka dökümleri yalnızca tarayıcı belleğinde işlenir ve sekme kapatıldığında geçici kopyalar otomatik olarak silinir. Diskteki orijinal dosya hiçbir zaman değiştirilmediği için gerektiğinde güvenle yeniden düzenleme yapabilirsiniz.",
+            "Gereksiz sayfaları sildikten sonra temiz kopyayı anlaşılır bir adla kaydetmek, eski dosya sürümüyle karışmasını önler. Böylece sınav, iş başvurusu veya müşteri teslimi öncesinde her zaman doğru belgeyi hızlıca paylaşırsınız."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Acrobat olmadan boş sayfa nasıl silinir?",
+          "answer": "Dosyayı yükleyin, boş küçük resme tıklayın veya numarasını girin ve filigransız indirin."
+        },
+        {
+          "question": "Kalite veya Ctrl+F araması bozulur mu?",
+          "answer": "Hayır. pdf-lib tüm vektörleri ve bağlantıları kayıpsız aktarır."
+        },
+        {
+          "question": "Yanlışlıkla tüm sayfaları seçersem ne olur?",
+          "answer": "Güvenlik denetimi sıfır sayfalık çıktıyı engeller ve en az bir sayfa bırakılmasını ister."
+        }
+      ],
+      "conclusion": [
+        "[PDF Sayfa Sil](/delete-pdf-pages) ile boş ve eski sayfaları güvenle yerel olarak temizleyin."
+      ],
+      "readTime": "4 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "pl",
+      "slug": "usuwanie-stron-pdf-puste-arkusze",
+      "title": "Jak za darmo usunąć puste lub niechciane strony z PDF",
+      "shortTitle": "Usuń strony PDF",
+      "category": "Poradniki organizacji",
+      "tags": [
+        "Usuń strony PDF",
+        "Puste strony",
+        "Porządkowanie PDF",
+        "Prywatność"
+      ],
+      "seoTitle": "Usuwanie stron PDF za darmo — Kasuj puste kartki",
+      "seoDescription": "Usuwaj puste skany i zbędne strony z PDF za darmo w przeglądarce przez miniatury i zakresy. Bez utraty jakości i bez znaków wodnych.",
+      "keywords": [
+        "usun strony z pdf za darmo",
+        "jak usunac pusta strone pdf",
+        "kasowanie stron pdf online",
+        "usunac strone bez acrobat"
+      ],
+      "featuredImageAlt": "Usuwanie pustej środkowej strony z wielostronicowego PDF lokalnie w pamięci przeglądarki",
+      "visualGuideAlt": "Trzy kroki usuwania stron PDF: miniatury, ochrona przed pustym plikiem i bezstratny zapis",
+      "visualGuideCaption": "Zaznacz zbędne karty na lokalnych miniaturach i pobierz czysty PDF bez ponownego drukowania.",
+      "excerpt": "Skanery dwustronne często zostawiają puste odwroty i stare okładki. Usuń je w sekundy bez Acrobat i bez wysyłania.",
+      "intro": [
+        "Automatyczne skanery dwustronne oraz eksport z Worda często wtrącają puste kartki, zbędne okładki lub podwójne rachunki, które psują cały plik.",
+        "W [Usuń strony PDF](/delete-pdf-pages) widzisz miniatury w przeglądarce, zaznaczasz karty lub wpisujesz 2, 4-5 i pobierasz czysty bezstratny PDF dzięki pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Dlaczego bezpośrednie usuwanie bije Drukuj do PDF",
+          "paragraphs": [
+            "Ponowny druk często rozmywa czcionki, powiększa plik i psuje zakładki. Usunięcie w drzewie PDF wyrzuca tylko niechciane odwołania bez utraty wektorów."
+          ],
+          "bullets": [
+            "Likwiduje puste odwroty ze skanerów biurowych.",
+            "Usuwa nieaktualne załączniki przed wysyłką.",
+            "Zachowuje wyszukiwanie Ctrl+F i aktywne linki.",
+            "Oryginalny plik na dysku pozostaje nienaruszony."
+          ],
+          "subsections": [
+            {
+              "heading": "Najpierw usuń, potem kompresuj",
+              "paragraphs": [
+                "Skasowanie kilku pustych skanów natychmiast obniża wagę przed użyciem [Kompresuj PDF](/compress-pdf) dla limitów 100 KB lub 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Usuwanie krok po kroku",
+          "paragraphs": [
+            "Działa na komputerze, Chromebooku i telefonie w pół minuty:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Usuń strony PDF](/delete-pdf-pages) i wgraj plik (do 25 MB za darmo).",
+            "Krok 2: Wypatrz puste lub zdublowane strony na miniaturach.",
+            "Krok 3: Kliknij karty albo wpisz zakres np. 2, 4-5.",
+            "Krok 4: Sprawdź podsumowanie (blokada 0 stron) i pobierz."
+          ]
+        },
+        {
+          "heading": "Powiązane narzędzia i prywatność lokalna",
+          "paragraphs": [
+            "Dokumenty nie opuszczają RAM przeglądarki. Gdy chcesz zachować tylko 2 z 80 stron użyj [Wyodrębnij strony PDF](/extract-pdf-pages), do obracania i sortowania naraz wybierz [Organizuj PDF](/organize-pdf), zaszyfrowany plik otwórz w [Odblokuj PDF](/unlock-pdf), tajne dane ukryj przez [Zamaż PDF](/redact-pdf), a numerację popraw w [Dodaj numery stron](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Przykłady z biura, uczelni i telefonu oraz kontrola końcowa",
+          "paragraphs": [
+            "Zeskanowanie dziesięciu jednostronnych faktur w skanerze dwustronnym daje często dwadzieścia stron, z których połowa to puste odwroty. Wpisanie zakresu 2, 4, 6, 8, 10, 12 pozwala usunąć wszystkie białe arkusze jednym kliknięciem bez pogorszenia ostrości.",
+            "Na Androidzie i iPhonie wystarczy stuknąć miniaturę w przeglądarce — bez reklamowych aplikacji ze znakami wodnymi. Przed wysłaniem CV, umowy czy wniosku otwórz pobrany plik i sprawdź liczbę stron, numery w stopkach oraz obecność strony z podpisem.",
+            "Dowody, wyciągi bankowe i dokumenty medyczne są przetwarzane wyłącznie w lokalnej pamięci RAM przeglądarki. Po zamknięciu karty tymczasowe kopie znikają automatycznie, a oryginalny plik na dysku pozostaje bezpiecznie nienaruszony.",
+            "Po usunięciu zbędnych stron zapisz plik pod jasną nazwą, aby nie pomylić go ze starszą wersją podczas wysyłki mailowej."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jak usunąć pustą stronę PDF bez Acrobat?",
+          "answer": "Wgraj plik, kliknij pustą miniaturę lub podaj numer i pobierz bez znaku wodnego."
+        },
+        {
+          "question": "Czy ucierpi ostrość lub Ctrl+F?",
+          "answer": "Nie. pdf-lib kopiuje wektory i odnośniki całkowicie bezstratnie."
+        },
+        {
+          "question": "Co jeśli zaznaczę wszystkie strony?",
+          "answer": "Walidacja blokuje eksport 0 stron i wymaga zachowania co najmniej jednej."
+        }
+      ],
+      "conclusion": [
+        "Pozbądź się pustych skanów i zbędnych załączników lokalnie w [Usuń strony PDF](/delete-pdf-pages)."
+      ],
+      "readTime": "4 min czytania"
+    },
+    "id": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "id",
+      "slug": "hapus-halaman-pdf-kosong-tidak-perlu",
+      "title": "Cara Menghapus Halaman Kosong atau Tidak Perlu di PDF Gratis",
+      "shortTitle": "Hapus Halaman PDF",
+      "category": "Panduan Organisasi",
+      "tags": [
+        "Hapus Halaman PDF",
+        "Hapus Halaman Kosong",
+        "Rapikan PDF",
+        "Lokal"
+      ],
+      "seoTitle": "Hapus Halaman PDF Gratis — Buang Lembar Kosong Cepat",
+      "seoDescription": "Hapus halaman kosong hasil pindai atau lembar berlebih dari PDF gratis di browser lewat pratinjau dan rentang tanpa watermark atau unggahan.",
+      "keywords": [
+        "hapus halaman pdf gratis",
+        "buang halaman kosong pdf",
+        "cara hapus 1 halaman pdf",
+        "hapus halaman tanpa acrobat"
+      ],
+      "featuredImageAlt": "Menghapus halaman kosong di tengah berkas PDF banyak halaman langsung di memori lokal browser",
+      "visualGuideAlt": "Tiga langkah menghapus halaman PDF memakai pratinjau thumbnail, pengaman nol halaman, dan simpan tanpa rusak",
+      "visualGuideCaption": "Tandai lembar tak perlu dari pratinjau lokal lalu unduh PDF bersih tanpa cetak ulang.",
+      "excerpt": "Pemindai bolak-balik sering menyelipkan halaman belakang kosong. Hapus lembar berlebih dalam hitungan detik tanpa Acrobat.",
+      "intro": [
+        "Hasil pindai dua sisi atau ekspor Word kerap meninggalkan halaman kosong, sampul lama, atau struk ganda yang membuat berkas tampak berantakan.",
+        "Dengan [Hapus Halaman PDF](/delete-pdf-pages), Anda memeriksa pratinjau di browser, menandai kartu atau mengetik rentang 2, 4-5, lalu mengunduh PDF bersih lewat pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa hapus langsung lebih baik daripada Cetak ke PDF",
+          "paragraphs": [
+            "Cetak ulang ke PDF sering membuat font pecah, ukuran membesar, dan bookmark hilang. Penghapusan struktural membuang simpul halaman saja sehingga vektor tetap tajam."
+          ],
+          "bullets": [
+            "Menghilangkan lembar belakang kosong hasil scan otomatis.",
+            "Membuang lampiran lama sebelum dikirim ke klien.",
+            "Menjaga teks bisa dicari lewat Ctrl+F.",
+            "Berkas asli tetap aman di perangkat."
+          ],
+          "subsections": [
+            {
+              "heading": "Pangkas dulu sebelum dikompres",
+              "paragraphs": [
+                "Menghapus beberapa halaman pindai kosong langsung meringankan file sebelum masuk ke [Kompres PDF](/compress-pdf) untuk batas 100 KB atau 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah menghapus halaman PDF",
+          "paragraphs": [
+            "Bisa dipakai di laptop, Chromebook, dan ponsel kurang dari 30 detik:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Hapus Halaman PDF](/delete-pdf-pages) dan pilih PDF (hingga 25 MB gratis).",
+            "Langkah 2: Temukan halaman kosong atau ganda di pratinjau.",
+            "Langkah 3: Klik kartu atau ketik rentang seperti 2, 4-5.",
+            "Langkah 4: Cek ringkasan (mencegah ekspor 0 halaman) lalu unduh."
+          ]
+        },
+        {
+          "heading": "Alat pendukung dan privasi lokal",
+          "paragraphs": [
+            "Dokumen KTP atau rekening tidak pernah meninggalkan RAM browser. Untuk menyisakan 2 dari 80 halaman pakai [Ekstrak Halaman PDF](/extract-pdf-pages); putar & urutkan lewat [Atur PDF](/organize-pdf); file terkunci buka dulu dengan [Buka Kunci PDF](/unlock-pdf). Untuk menyensor rahasia pakai [Sensor PDF](/redact-pdf) dan rapikan nomor lewat [Tambah Nomor Halaman](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Contoh Praktis di Kantor, Kampus, dan Ponsel",
+          "paragraphs": [
+            "Memindai sepuluh nota satu sisi memakai pemindai bolak-balik sering menghasilkan dua puluh halaman yang separuhnya kosong. Mengetik rentang 2, 4, 6, 8, 10, 12 menghapus semua halaman belakang putih sekaligus tanpa menurunkan ketajaman huruf maupun kode batang.",
+            "Di Chrome Android maupun Safari iPhone, Anda cukup mengetuk thumbnail langsung di browser tanpa memasang aplikasi penuh iklan atau watermark berbayar. Sebelum mengirim lamaran kerja, kontrak, atau berkas kuliah, buka kembali file hasil unduhan guna memastikan jumlah halaman dan halaman tanda tangan tetap lengkap.",
+            "Semua dokumen KTP, rekening koran, dan berkas medis tetap aman dalam memori RAM lokal dan otomatis terhapus ketika tab ditutup."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bagaimana menghapus halaman kosong PDF gratis?",
+          "answer": "Unggah PDF, klik pratinjau kosong atau ketik nomornya, lalu unduh tanpa watermark."
+        },
+        {
+          "question": "Apakah ketajaman atau Ctrl+F berkurang?",
+          "answer": "Tidak. pdf-lib menyalin objek vektor dan tautan tanpa penurunan kualitas."
+        },
+        {
+          "question": "Bagaimana jika semua halaman tak sengaja terpilih?",
+          "answer": "Validasi memblokir ekspor nol halaman dan meminta minimal satu halaman tersisa."
+        }
+      ],
+      "conclusion": [
+        "Bersihkan halaman kosong dan lampiran usang secara lokal dengan [Hapus Halaman PDF](/delete-pdf-pages)."
+      ],
+      "readTime": "4 menit baca"
+    },
+    "th": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "th",
+      "slug": "lop-na-pdf-na-wang-fri",
+      "title": "วิธีลบหน้าว่างหรือหน้าที่ไม่ต้องการออกจาก PDF ฟรี",
+      "shortTitle": "ลบหน้า PDF",
+      "category": "คู่มือจัดระเบียบ",
+      "tags": [
+        "ลบหน้า PDF",
+        "ลบหน้าว่าง",
+        "จัดหน้า PDF",
+        "ในเครื่อง"
+      ],
+      "seoTitle": "ลบหน้า PDF ฟรี — เอาหน้าว่างและหน้าเกินออกง่าย",
+      "seoDescription": "ลบหน้าว่างจากการสแกนหรือหน้าเกินออกจาก PDF ฟรีบนเบราว์เซอร์ผ่านภาพตัวอย่างและช่วงหน้า ไม่เสียความคมชัด ไม่มีลายน้ำ ไม่อัปโหลด",
+      "keywords": [
+        "ลบหน้า pdf ฟรี",
+        "เอาหน้าว่างออกจาก pdf",
+        "ลบหน้าที่ไม่ต้องการ pdf",
+        "ตัดหน้า pdf ออนไลน์"
+      ],
+      "featuredImageAlt": "การลบหน้าว่างตรงกลางจากไฟล์ PDF หลายหน้าภายในหน่วยความจำเบราว์เซอร์",
+      "visualGuideAlt": "สามขั้นตอนลบหน้า PDF ด้วยภาพย่อ ระบบป้องกันไฟล์ว่าง และการส่งออกคมชัด",
+      "visualGuideCaption": "เลือกหน้าที่ไม่ต้องการจากภาพย่อในเครื่องแล้วดาวน์โหลด PDF สะอาดโดยไม่ต้องพิมพ์ใหม่",
+      "excerpt": "เครื่องสแกนสองหน้ามักแทรกหน้าขาวเกินมา ลบออกในไม่กี่วินาทีโดยไม่ต้องใช้ Acrobat หรืออัปโหลด",
+      "intro": [
+        "การสแกนสองหน้าหรือส่งออกจาก Word มักมีหน้าขาว ปกเก่า หรือใบเสร็จซ้ำปะปนทำให้เอกสารดูไม่เรียบร้อย",
+        "ด้วย [ลบหน้า PDF](/delete-pdf-pages) คุณดูภาพย่อในเบราว์เซอร์ เลือกหน้าหรือพิมพ์ 2, 4-5 แล้วรับ PDF ที่คมชัดด้วย pdf-lib"
+      ],
+      "sections": [
+        {
+          "heading": "ทำไมลบตรงดีกว่าสั่งพิมพ์เป็น PDF",
+          "paragraphs": [
+            "การพิมพ์ใหม่อาจทำให้ฟอนต์เบลอ ไฟล์ใหญ่ และลิงก์หาย การลบจากโครงสร้างไฟล์จะเอาเฉพาะหน้าที่ไม่เอาออกเท่านั้น"
+          ],
+          "bullets": [
+            "เอาหน้าหลังสีขาวจากเครื่องสแกนออกได้ง่าย",
+            "ตัดภาคผนวกเก่าก่อนส่งงานลูกค้า",
+            "คงตัวอักษรเวกเตอร์และการค้นหา Ctrl+F",
+            "ไฟล์ต้นฉบับในเครื่องไม่ถูกแก้ไข"
+          ],
+          "subsections": [
+            {
+              "heading": "ลดขนาดก่อนบีบอัด",
+              "paragraphs": [
+                "ลบหน้าสแกนเปล่าออกก่อน แล้วใช้ [บีบอัด PDF](/compress-pdf) จะทำให้เข้าเกณฑ์ 100KB หรือ 200KB ง่ายขึ้น"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "4 ขั้นตอนลบหน้า PDF",
+          "paragraphs": [
+            "ใช้ได้ทั้งคอมและมือถือไม่ถึงครึ่งนาที:"
+          ],
+          "bullets": [
+            "1. เปิด [ลบหน้า PDF](/delete-pdf-pages) แล้วเลือกไฟล์ (ฟรี 25MB)",
+            "2. หาหน้าว่างหรือหน้าซ้ำจากภาพย่อ",
+            "3. คลิกเลือกหรือพิมพ์ช่วง 2, 4-5",
+            "4. ตรวจสอบจำนวน (กันไฟล์ 0 หน้า) แล้วดาวน์โหลด"
+          ]
+        },
+        {
+          "heading": "เครื่องมือเสริมและความปลอดภัย",
+          "paragraphs": [
+            "เอกสารอยู่ใน RAM ไม่ส่งออกภายนอก หากเก็บแค่ 2 จาก 80 หน้าให้ใช้ [แยกหน้า PDF](/extract-pdf-pages) หมุนและเรียงพร้อมกันใช้ [จัดระเบียบ PDF](/organize-pdf) ไฟล์ล็อกใช้ [ปลดล็อก PDF](/unlock-pdf) ข้อมูลลับใช้ [ปกปิดข้อมูล PDF](/redact-pdf) และใส่เลขใหม่ที่ [เพิ่มเลขหน้า](/add-page-numbers)"
+          ]
+        },
+        {
+          "heading": "ตัวอย่างการใช้งานจริงและเช็กลิสต์ก่อนส่งไฟล์",
+          "paragraphs": [
+            "เมื่อสแกนใบแจ้งหนี้หน้าเดียวสิบใบด้วยเครื่องสแกนสองหน้า มักได้ไฟล์ยี่สิบหน้าที่ครึ่งหนึ่งเป็นกระดาษเปล่า เพียงพิมพ์ช่วง 2, 4, 6, 8, 10, 12 ก็ลบหน้าว่างทั้งหมดได้ในครั้งเดียวโดยความคมชัดไม่ลดลง",
+            "บนมือถือ Android และ iPhone สามารถแตะภาพย่อเพื่อเลือกหน้าได้ทันทีโดยไม่ต้องลงแอปที่มีโฆษณาหรือติดลายน้ำ ก่อนส่งเรซูเม่ สัญญา หรือเอกสารสมัครงาน ควรเปิดไฟล์ที่ดาวน์โหลดอีกครั้งเพื่อตรวจจำนวนหน้าและหน้าลงนามให้ครบถ้วน",
+            "เอกสารสำคัญทั้งหมดประมวลผลภายในหน่วยความจำของเบราว์เซอร์เท่านั้น และจะหายไปอัตโนมัติเมื่อปิดแท็บ"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ลบหน้าว่าง PDF ฟรีอย่างไร?",
+          "answer": "เปิดไฟล์ คลิกภาพย่อหน้าว่างหรือพิมพ์เลขหน้า แล้วดาวน์โหลดไร้ลายน้ำ"
+        },
+        {
+          "question": "ความคมชัดหรือ Ctrl+F เสียไหม?",
+          "answer": "ไม่เสีย pdf-lib คงเวกเตอร์และลิงก์ทั้งหมดไว้ครบ"
+        },
+        {
+          "question": "ถ้าเผลอเลือกทุกหน้าล่ะ?",
+          "answer": "ระบบจะกันการสร้างไฟล์ 0 หน้าและให้เหลือไว้อย่างน้อย 1 หน้า"
+        }
+      ],
+      "conclusion": [
+        "จัดการหน้าว่างและเอกสารเกินอย่างปลอดภัยในเครื่องด้วย [ลบหน้า PDF](/delete-pdf-pages)"
+      ],
+      "readTime": "4 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "vi",
+      "slug": "xoa-trang-pdf-trang-trang-mien-phi",
+      "title": "Cách xóa trang trắng hoặc trang thừa khỏi PDF miễn phí",
+      "shortTitle": "Xóa trang PDF",
+      "category": "Hướng dẫn sắp xếp",
+      "tags": [
+        "Xóa trang PDF",
+        "Bỏ trang trắng",
+        "Gọn PDF",
+        "Bảo mật cục bộ"
+      ],
+      "seoTitle": "Xóa trang PDF miễn phí — Bỏ nhanh trang trắng thừa",
+      "seoDescription": "Xóa trang trắng do scan hoặc trang không cần thiết khỏi PDF miễn phí trên trình duyệt qua ảnh thu nhỏ và khoảng trang, không watermark.",
+      "keywords": [
+        "xoa trang pdf mien phi",
+        "xoa trang trang trong pdf",
+        "cat bo 1 trang pdf online",
+        "xoa trang pdf khong acrobat"
+      ],
+      "featuredImageAlt": "Xóa một trang trắng ở giữa tệp PDF nhiều trang ngay trong bộ nhớ cục bộ của trình duyệt",
+      "visualGuideAlt": "Ba bước xóa trang PDF gồm chọn ảnh thu nhỏ, chặn tệp rỗng và xuất giữ nguyên chất lượng",
+      "visualGuideCaption": "Đánh dấu trang thừa ngay trên trình duyệt và tải tệp PDF sạch không cần in lại.",
+      "excerpt": "Máy scan hai mặt hay để lọt trang trắng và bìa cũ. Xóa gọn trong vài giây không cần Acrobat hay tải lên máy chủ.",
+      "intro": [
+        "Tài liệu scan hai mặt hoặc xuất từ Word thường dính trang trắng, bìa cũ hay hóa đơn trùng khiến hồ sơ thiếu chuyên nghiệp.",
+        "Với [Xóa trang PDF](/delete-pdf-pages), bạn xem ảnh thu nhỏ, chọn trang hoặc nhập 2, 4-5 rồi xuất PDF không giảm chất lượng nhờ pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Vì sao xóa trực tiếp tốt hơn In sang PDF",
+          "paragraphs": [
+            "In lại dễ làm mờ chữ, phình dung lượng và mất dấu trang. Xóa cấu trúc chỉ loại bỏ nút trang thừa mà giữ nguyên vector sắc nét."
+          ],
+          "bullets": [
+            "Loại sạch mặt sau trắng từ máy scan tự động.",
+            "Bỏ phụ lục cũ trước khi gửi khách hàng.",
+            "Giữ tìm kiếm Ctrl+F và liên kết bấm được.",
+            "Tệp gốc trên máy hoàn toàn không bị thay đổi."
+          ],
+          "subsections": [
+            {
+              "heading": "Giảm dung lượng trước khi nén",
+              "paragraphs": [
+                "Xóa vài trang scan trắng giúp [Nén PDF](/compress-pdf) dễ đạt mức 100 KB hoặc 200 KB hơn hẳn."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước xóa trang PDF",
+          "paragraphs": [
+            "Dùng nhanh trên máy tính và điện thoại chưa đầy 30 giây:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Xóa trang PDF](/delete-pdf-pages) và nạp tệp (25 MB miễn phí).",
+            "Bước 2: Tìm trang trắng hoặc trang trùng trên ảnh thu nhỏ.",
+            "Bước 3: Nhấp chọn thẻ hoặc nhập khoảng 2, 4-5.",
+            "Bước 4: Kiểm tra tóm tắt (khóa chặn 0 trang) rồi tải về."
+          ]
+        },
+        {
+          "heading": "Công cụ bổ trợ và quyền riêng tư",
+          "paragraphs": [
+            "Giấy tờ cá nhân luôn ở trong RAM. Nếu chỉ giữ 2/80 trang hãy dùng [Trích xuất trang PDF](/extract-pdf-pages); vừa xoay vừa xếp chọn [Sắp xếp PDF](/organize-pdf); tệp khóa mở bằng [Mở khóa PDF](/unlock-pdf), che bí mật bằng [Che mật PDF](/redact-pdf) và đánh số lại với [Thêm số trang](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Ví dụ thực tế trên văn phòng, học tập và điện thoại",
+          "paragraphs": [
+            "Khi quét mười hóa đơn một mặt bằng máy scan hai mặt, bạn dễ nhận tệp hai mươi trang với một nửa là mặt sau trống. Chỉ cần nhập 2, 4, 6, 8, 10, 12 để xóa sạch toàn bộ trang trắng trong một lượt mà chữ vẫn sắc nét.",
+            "Trên Chrome Android hay Safari iPhone, bạn chạm trực tiếp vào ảnh thu nhỏ trên trình duyệt mà không cần cài ứng dụng chứa quảng cáo hoặc đóng dấu mờ. Trước khi gửi hồ sơ, hợp đồng hay bài nộp, hãy mở lại tệp để kiểm tra tổng số trang và trang chữ ký."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Làm sao bỏ trang trắng PDF miễn phí?",
+          "answer": "Tải PDF lên, nhấp ảnh thu nhỏ trống hoặc nhập số trang rồi tải tệp sạch không watermark."
+        },
+        {
+          "question": "Có giảm nét hay mất Ctrl+F không?",
+          "answer": "Không. pdf-lib sao chép nguyên vẹn đối tượng vector và liên kết."
+        },
+        {
+          "question": "Lỡ chọn hết tất cả trang thì sao?",
+          "answer": "Bộ kiểm tra chặn xuất 0 trang và giữ lại tối thiểu một trang hợp lệ."
+        }
+      ],
+      "conclusion": [
+        "Dọn sạch trang trắng và phụ lục cũ ngay trên máy với [Xóa trang PDF](/delete-pdf-pages)."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "sv",
+      "slug": "ta-bort-pdf-sidor-tomma-ark",
+      "title": "Så tar du bort tomma eller oönskade PDF-sidor gratis",
+      "shortTitle": "Ta bort PDF-sidor",
+      "category": "Organisationsguider",
+      "tags": [
+        "Ta bort PDF-sidor",
+        "Tomma sidor",
+        "Rensa PDF",
+        "Lokalt"
+      ],
+      "seoTitle": "Ta bort PDF-sidor gratis — Radera tomma ark enkelt",
+      "seoDescription": "Ta bort tomma skanningar eller överflödiga PDF-sidor gratis i webbläsaren med miniatyrer, intervall och förlustfri export utan vattenstämpel.",
+      "keywords": [
+        "ta bort pdf sidor gratis",
+        "radera tom sida i pdf",
+        "tabort sida pdf online",
+        "ta bort sidor utan acrobat"
+      ],
+      "featuredImageAlt": "Borttagning av en tom mellansida ur en flersidig PDF lokalt i webbläsarens minne",
+      "visualGuideAlt": "Tre steg för att ta bort PDF-sidor med miniatyrval, noll-sideskydd och förlustfri export",
+      "visualGuideCaption": "Markera oönskade miniatyrer lokalt och spara en ren PDF utan att skriva ut igen.",
+      "excerpt": "Dubbelsidiga skannrar lämnar ofta tomma baksidor och gamla försättsblad. Rensa bort dem lokalt på sekunder utan Acrobat.",
+      "intro": [
+        "Automatiska skannrar och Word-exporter råkar ofta lägga in tomma sidor, interna omslag eller dubbletter som försämrar dokumentet.",
+        "Med [Ta bort PDF-sidor](/delete-pdf-pages) granskar du miniatyrer i webbläsaren, anger intervall som 2, 4-5 och exporterar förlustfritt via pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Därför slår direkt borttagning Skriv ut som PDF",
+          "paragraphs": [
+            "Omtryckning riskerar att rastra teckensnitt, förstöra bokmärken och göra filen större. Strukturell borttagning plockar bara bort sidreferenserna med skarp vektorutskrift."
+          ],
+          "bullets": [
+            "Tar bort tomma baksidor från duplexskanning.",
+            "Rensar utgångna bilagor före utskick.",
+            "Behåller sökbar Ctrl+F-text och länkar.",
+            "Originalfilen på disken förblir orörd."
+          ],
+          "subsections": [
+            {
+              "heading": "Rensa före komprimering",
+              "paragraphs": [
+                "Att kasta några tomma skanningsark sparar utrymme redan innan du öppnar [Komprimera PDF](/compress-pdf) för 100 KB eller 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg-för-steg-guide",
+          "paragraphs": [
+            "Fungerar på dator, Chromebook och mobil på under 30 sekunder:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Ta bort PDF-sidor](/delete-pdf-pages) och ladda upp filen (25 MB gratis).",
+            "Steg 2: Hitta tomma eller dubbla ark i miniatyrerna.",
+            "Steg 3: Klicka korten eller ange 2, 4-5.",
+            "Steg 4: Kontrollera sammanfattningen (blockerar 0 sidor) och ladda ner."
+          ]
+        },
+        {
+          "heading": "Smart kombination och lokal integritet",
+          "paragraphs": [
+            "Känsliga handlingar stannar i webbläsarens RAM. Vill du behålla 2 av 80 sidor använd [Extrahera PDF-sidor](/extract-pdf-pages); rotera och sortera med [Organisera PDF](/organize-pdf); låsta PDF:er kräver [Lås upp PDF](/unlock-pdf). Sekretess på bevarade sidor löser du med [Maskera PDF](/redact-pdf) och sidnummer med [Lägg till sidnummer](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Praktiska exempel för kontor, studier och mobil",
+          "paragraphs": [
+            "Den som skannar tio ensidiga fakturor i en duplexskanner får ofta tjugo sidor där hälften är tomma baksidor. Genom att skriva intervallet 2, 4, 6, 8, 10, 12 tar du bort samtliga blanka ark i ett enda svep utan försämrad skärpa eller förstörda länkar.",
+            "Även i Android Chrome och iOS Safari räcker det att trycka på miniatyrkortet direkt i webbläsaren, helt utan annonsfyllda appar eller vattenstämplar. Öppna alltid den nedladdade filen före inskickning av CV, avtal eller myndighetsblankett för att kontrollera sidantal, sidfotens numrering och att signatursidan finns kvar.",
+            "Pass, lönespecifikationer och bankutdrag hanteras bara lokalt i RAM-minnet och försvinner automatiskt när du stänger fliken, medan din originalfil ligger orörd kvar på disken."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Hur tar jag bort en tom PDF-sida gratis?",
+          "answer": "Ladda upp filen, klicka på den tomma miniatyren eller ange numret och ladda ner utan vattenstämpel."
+        },
+        {
+          "question": "Försämras skärpa eller Ctrl+F?",
+          "answer": "Nej. pdf-lib kopierar vektorobjekt och länkar helt förlustfritt."
+        },
+        {
+          "question": "Vad händer om jag råkar välja alla sidor?",
+          "answer": "Säkerhetskontrollen stoppar tom export och kräver minst en kvarvarande sida."
+        }
+      ],
+      "conclusion": [
+        "Rensa bort tomma ark och gamla bilagor direkt lokalt med [Ta bort PDF-sidor](/delete-pdf-pages)."
+      ],
+      "readTime": "4 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "ca",
+      "slug": "eliminar-pagines-pdf-fulls-en-blanc",
+      "title": "Com eliminar pàgines en blanc o no desitjades d’un PDF gratis",
+      "shortTitle": "Eliminar pàgines PDF",
+      "category": "Guies d’organització",
+      "tags": [
+        "Eliminar pàgines PDF",
+        "Treure fulls blancs",
+        "Retallar PDF",
+        "Local"
+      ],
+      "seoTitle": "Eliminar pàgines PDF gratis — Treu fulls en blanc",
+      "seoDescription": "Elimina pàgines en blanc o sobrants de qualsevol PDF gratis al navegador amb miniatures, intervals i sortida sense pèrdua ni marques d’aigua.",
+      "keywords": [
+        "eliminar pagines pdf gratis",
+        "treure pagina en blanc pdf",
+        "esborrar pagina pdf en linia",
+        "retallar pdf sense acrobat"
+      ],
+      "featuredImageAlt": "Eliminació d’una pàgina intermèdia en blanc d’un PDF multipàgina a la memòria local del navegador",
+      "visualGuideAlt": "Procés de tres passos per eliminar pàgines PDF amb miniatures, bloqueig zero pàgines i exportació sense pèrdua",
+      "visualGuideCaption": "Marca les pàgines sobrants a les miniatures locals i baixa un PDF net sense reimprimir.",
+      "excerpt": "Els escàners a doble cara afegeixen reversos en blanc i portades velles. Suprimeix pàgines extra en segons sense Acrobat.",
+      "intro": [
+        "Escàners automàtics i exportacions de Word solen deixar fulls en blanc, portades internes o rebuts duplicats que embruten l’entrega.",
+        "Amb [Eliminar pàgines PDF](/delete-pdf-pages) revises miniatures al navegador, marques fulls o escrius 2, 4-5 i baixes un PDF net via pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Per què suprimir supera Imprimir com a PDF",
+          "paragraphs": [
+            "Reimprimir pot rasteritzar fonts, inflar megabytes i trencar marcadors. L’eliminació estructural només retira referències mantenint vectors i enllaços nítids."
+          ],
+          "bullets": [
+            "Neteja reversos blancs d’escàners dúplex.",
+            "Treu annexos caducats abans d’enviar.",
+            "Conserva cerca Ctrl+F i text seleccionable.",
+            "Deixa intacte el fitxer original al disc."
+          ],
+          "subsections": [
+            {
+              "heading": "Alleugera abans de comprimir",
+              "paragraphs": [
+                "Suprimir uns quants escàners buits redueix pes abans de fer servir [Comprimir PDF](/compress-pdf) per a 100 KB o 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas per eliminar pàgines",
+          "paragraphs": [
+            "Funciona en ordinador, Chromebook o mòbil en menys de trenta segons:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Eliminar pàgines PDF](/delete-pdf-pages) i puja el fitxer (fins a 25 MB gratis).",
+            "Pas 2: Detecta fulls blancs o duplicats a les miniatures.",
+            "Pas 3: Clica les targetes o indica intervals com 2, 4-5.",
+            "Pas 4: Revisa el resum (bloqueig de 0 pàgines) i baixa’l."
+          ]
+        },
+        {
+          "heading": "Eines complementàries i privadesa",
+          "paragraphs": [
+            "Tot roman en RAM local sense pujades al núvol. Per conservar només 2 de 80 pàgines usa [Extreure pàgines PDF](/extract-pdf-pages); per girar i ordenar alhora usa [Organitzar PDF](/organize-pdf); desbloqueja abans amb [Desbloquejar PDF](/unlock-pdf), tapa secrets amb [Censurar PDF](/redact-pdf) i renumera amb [Afegir números de pàgina](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Exemples pràctics a l’oficina, estudis i mòbil",
+          "paragraphs": [
+            "Escanejar deu factures d’una cara en un escàner dúplex sol generar vint pàgines plenes de reversos blancs. Escrivint 2, 4, 6, 8, 10, 12 elimines tots els fulls buits en una sola passada sense perdre nitidesa.",
+            "A Android Chrome o iOS Safari només cal tocar la miniatura dins el navegador, sense instal·lar aplicacions amb anuncis ni marques d’aigua. Abans d’enviar un currículum, contracte o tràmit oficial, obre sempre el PDF descarregat per comprovar el recompte de pàgines, els peus numerats i la pàgina signada.",
+            "Les dades personals, nòmines i extractes bancaris resten únicament a la memòria RAM local i desapareixen en tancar la pestanya."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Com trec un full blanc d’un PDF gratis?",
+          "answer": "Puja el PDF, clica la miniatura buida o posa el número i baixa sense marques d’aigua."
+        },
+        {
+          "question": "Es perd qualitat o cerca Ctrl+F?",
+          "answer": "No. pdf-lib copia els objectes vectorials i enllaços sense pèrdua."
+        },
+        {
+          "question": "I si marco totes les pàgines per error?",
+          "answer": "La validació bloqueja exportacions buides i demana conservar-ne almenys una."
+        }
+      ],
+      "conclusion": [
+        "Neteja fulls en blanc i annexos antics ràpidament en local amb [Eliminar pàgines PDF](/delete-pdf-pages)."
+      ],
+      "readTime": "4 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "bg",
+      "slug": "iztrivane-stranici-pdf-prazni-listove",
+      "title": "Как да изтриете празни или ненужни страници от PDF безплатно",
+      "shortTitle": "Изтриване на страници PDF",
+      "category": "Организация на PDF",
+      "tags": [
+        "Изтриване PDF страници",
+        "Празни страници",
+        "Преглед",
+        "Локално"
+      ],
+      "seoTitle": "Изтриване на страници PDF безплатно — Махни празни",
+      "seoDescription": "Премахвайте празни сканирания и излишни страници от PDF безплатно в браузъра с миниатюри и диапазони без загуба и водни знаци.",
+      "keywords": [
+        "iztrivane na stranici ot pdf bezplatno",
+        "premahvane prazna stranica pdf",
+        "изтриване на страница в pdf",
+        "безплатно изтриване pdf"
+      ],
+      "featuredImageAlt": "Изтриване на празна междинна страница от многостраничен PDF локално в браузъра",
+      "visualGuideAlt": "Три стъпки за изтриване на PDF страници с миниатюри, защита от празен файл и беззагубен запис",
+      "visualGuideCaption": "Маркирайте излишните миниатюри локално и свалете чист PDF без повторно принтиране.",
+      "excerpt": "Двустранните скенери добавят празни гърбове и стари корици. Махнете ги за секунди без Acrobat.",
+      "intro": [
+        "При двустранно сканиране или експорт от Word често остават празни листове, служебни корици или двойни бележки.",
+        "С [Изтриване на страници PDF](/delete-pdf-pages) избирате от миниатюри или въвеждате 2, 4-5 и сваляте чист PDF без загуби чрез pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Защо директното триене е по-добро от Печат в PDF",
+          "paragraphs": [
+            "Повторният печат разваля отметки, уголемява размера и растеризира шрифтове. Структурното премахване маха само връзките към излишните страници."
+          ],
+          "bullets": [
+            "Премахва празни гърбове от автоматични скенери.",
+            "Изчиства стари приложения преди изпращане.",
+            "Запазва търсенето Ctrl+F и линковете.",
+            "Оригиналният файл остава недокоснат."
+          ],
+          "subsections": [
+            {
+              "heading": "Намалете обема преди компресия",
+              "paragraphs": [
+                "Изтриването на няколко празни скана сваля размера още преди [Компресиране на PDF](/compress-pdf) за лимити 100 KB или 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Изтриване стъпка по стъпка",
+          "paragraphs": [
+            "Работи на компютър и телефон за под половин минута:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Изтриване на страници PDF](/delete-pdf-pages) и качете файла (25 MB безплатно).",
+            "Стъпка 2: Открийте празните или двойни листове.",
+            "Стъпка 3: Кликнете миниатюрите или въведете 2, 4-5.",
+            "Стъпка 4: Проверете обобщението (защита от 0 страници) и свалете."
+          ]
+        },
+        {
+          "heading": "Свързани инструменти и поверителност",
+          "paragraphs": [
+            "Файловете остават в локалната RAM. За само 2 от 80 страници ползвайте [Извличане на страници](/extract-pdf-pages), за завъртане и подредба — [Организиране на PDF](/organize-pdf), за пароли — [Отключване на PDF](/unlock-pdf), за секрети — [Цензуриране на PDF](/redact-pdf), а за номера — [Добавяне на номера](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Практически примери за офис, обучение и телефон",
+          "paragraphs": [
+            "Когато сканирате десет едностранни фактури на двустранен скенер, често получавате двадесет страници, половината от които са празни гърбове. С диапазона 2, 4, 6, 8, 10, 12 премахвате всички бели листове наведнъж без загуба на острота и без повредени връзки.",
+            "На Android Chrome и iPhone Safari просто докосвате миниатюрата директно в браузъра, без да инсталирате приложения с реклами и водни знаци. Преди да изпратите автобиография, договор или официално заявление, отворете готовия файл и проверете броя страници, номерацията и подписания лист.",
+            "Личните карти и банковите извлечения остават единствено в локалната памет и се изчистват автоматично след затваряне на раздела, а оригиналът на диска остава непроменен.",
+            "След премахване на излишните страници запазете файла под ясно име, за да не го объркате със старата версия при изпращане. Така винаги разпращате подреден, лек и готов за печат документ без излишни бели листове."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Как да махна празна страница от PDF безплатно?",
+          "answer": "Заредете файла, маркирайте празната миниатюра или въведете номера и свалете без воден знак."
+        },
+        {
+          "question": "Намалява ли се качеството или Ctrl+F?",
+          "answer": "Не. pdf-lib копира векторните обекти и връзки напълно без загуби."
+        },
+        {
+          "question": "Ами ако избера всички страници по грешка?",
+          "answer": "Проверката блокира празен експорт и изисква поне една останала страница."
+        }
+      ],
+      "conclusion": [
+        "Изчистете празни сканове и стари приложения бързо и локално с [Изтриване на страници PDF](/delete-pdf-pages)."
+      ],
+      "readTime": "4 мин четене"
+    },
+    "el": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "el",
+      "slug": "diagrafi-selidon-pdf-kena-fylla",
+      "title": "Πώς να διαγράψετε κενές ή ανεπιθύμητες σελίδες PDF δωρεάν",
+      "shortTitle": "Διαγραφή σελίδων PDF",
+      "category": "Οδηγοί οργάνωσης",
+      "tags": [
+        "Διαγραφή σελίδων PDF",
+        "Κενές σελίδες",
+        "Καθαρισμός PDF",
+        "Τοπικά"
+      ],
+      "seoTitle": "Διαγραφή σελίδων PDF δωρεάν — Αφαίρεση κενών φύλλων",
+      "seoDescription": "Αφαιρέστε κενές σαρώσεις ή περιττές σελίδες από κάθε PDF δωρεάν στον browser με μικρογραφίες και εύρη, χωρίς απώλεια ή υδατογράφημα.",
+      "keywords": [
+        "diagrafi selidon pdf dorean",
+        "afairesi kenis selidas pdf",
+        "διαγραφή σελίδας από pdf",
+        "σβήσιμο σελίδων pdf online"
+      ],
+      "featuredImageAlt": "Διαγραφή κενής μεσαίας σελίδας από πολυσέλιδο PDF τοπικά στη μνήμη του browser",
+      "visualGuideAlt": "Διαδικασία τριών βημάτων διαγραφής σελίδων PDF με μικρογραφίες, προστασία μηδενικών σελίδων και εξαγωγή χωρίς απώλειες",
+      "visualGuideCaption": "Επιλέξτε περιττές μικρογραφίες τοπικά και κατεβάστε καθαρό PDF χωρίς επανεκτύπωση.",
+      "excerpt": "Οι σαρωτές διπλής όψης αφήνουν συχνά κενές σελίδες και παλιά εξώφυλλα. Διαγράψτε τα σε δευτερόλεπτα χωρίς Acrobat.",
+      "intro": [
+        "Σαρώσεις διπλής όψης ή εξαγωγές Word συχνά προσθέτουν λευκές σελίδες, παλιά εξώφυλλα ή διπλές αποδείξεις που βαραίνουν το αρχείο.",
+        "Με το [Διαγραφή σελίδων PDF](/delete-pdf-pages) βλέπετε μικρογραφίες, επιλέγετε σελίδες ή 2, 4-5 και κατεβάζετε καθαρό PDF μέσω pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Γιατί η άμεση διαγραφή υπερέχει της Εκτύπωσης σε PDF",
+          "paragraphs": [
+            "Η εκ νέου εκτύπωση συχνά θολώνει γραμματοσειρές και χάνει σελιδοδείκτες. Η δομική διαγραφή αφαιρεί μόνο τους δείκτες σελίδων διατηρώντας διανύσματα."
+          ],
+          "bullets": [
+            "Καθαρίζει λευκές πίσω όψεις αυτόματων σαρωτών.",
+            "Αφαιρεί παλιά παραρτήματα πριν την αποστολή.",
+            "Διατηρεί αναζήτηση Ctrl+F και συνδέσμους.",
+            "Αφήνει το πρωτότυπο αρχείο ανέπαφο."
+          ],
+          "subsections": [
+            {
+              "heading": "Καθαρίστε πριν τη συμπίεση",
+              "paragraphs": [
+                "Η αφαίρεση λίγων κενών σαρώσεων μειώνει τον όγκο πριν από το [Συμπίεση PDF](/compress-pdf) για όρια 100 KB ή 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα-βήμα διαγραφή",
+          "paragraphs": [
+            "Λειτουργεί σε υπολογιστή και κινητό σε λιγότερο από 30 δευτερόλεπτα:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε το [Διαγραφή σελίδων PDF](/delete-pdf-pages) και φορτώστε (25 MB δωρεάν).",
+            "Βήμα 2: Βρείτε κενές ή διπλές σελίδες.",
+            "Βήμα 3: Κάντε κλικ ή γράψτε 2, 4-5.",
+            "Βήμα 4: Ελέγξτε την περίληψη (μπλοκάρισμα 0 σελίδων) και κατεβάστε."
+          ]
+        },
+        {
+          "heading": "Χρήσιμα εργαλεία και απόρρητο",
+          "paragraphs": [
+            "Τα έγγραφα μένουν στη RAM σας. Για μόνο 2 από 80 σελίδες χρησιμοποιήστε [Εξαγωγή σελίδων PDF](/extract-pdf-pages), για περιστροφή και ταξινόμηση [Οργάνωση PDF](/organize-pdf), για κλειδωμένα αρχεία [Ξεκλείδωμα PDF](/unlock-pdf), για μυστικά στοιχεία [Απόκρυψη PDF](/redact-pdf) και για αρίθμηση [Προσθήκη αριθμών σελίδας](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Πρακτικά παραδείγματα για γραφείο, σπουδές και κινητό",
+          "paragraphs": [
+            "Όταν σαρώνετε δέκα μονόπλευρα τιμολόγια σε σαρωτή διπλής όψης, συχνά προκύπτουν είκοσι σελίδες με τις μισές κενές. Γράφοντας το εύρος 2, 4, 6, 8, 10, 12 αφαιρείτε όλες τις λευκές όψεις με μία κίνηση χωρίς απώλεια ευκρίνειας ή χαμένους συνδέσμους.",
+            "Σε Android Chrome ή iPhone Safari απλώς αγγίζετε τη μικρογραφία μέσα στον browser, χωρίς εφαρμογές γεμάτες διαφημίσεις ή υδατογραφήματα. Πριν στείλετε βιογραφικό, σύμβαση ή επίσημη αίτηση, ανοίξτε το τελικό PDF για να επιβεβαιώσετε τον συνολικό αριθμό σελίδων, την αρίθμηση υποσέλιδου και τη σελίδα υπογραφής.",
+            "Ταυτότητες και τραπεζικά έγγραφα παραμένουν μόνο στη RAM της συσκευής και καθαρίζονται μόλις κλείσετε την καρτέλα, ενώ το αρχικό αρχείο μένει άθικτο.",
+            "Αφού αφαιρέσετε τις περιττές σελίδες, αποθηκεύστε το νέο PDF με καθαρό όνομα ώστε να μην μπερδευτεί με το παλιό αρχείο κατά την αποστολή. Έτσι παραδίδετε πάντα ένα τακτοποιημένο, ελαφρύ και ευανάγνωστο έγγραφο χωρίς κενά φύλλα."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Πώς σβήνω κενή σελίδα PDF δωρεάν;",
+          "answer": "Φορτώστε το PDF, πατήστε την κενή μικρογραφία ή γράψτε τον αριθμό και κατεβάστε χωρίς υδατογράφημα."
+        },
+        {
+          "question": "Χάνεται ποιότητα ή Ctrl+F;",
+          "answer": "Όχι. Η pdf-lib αντιγράφει διανύσματα και συνδέσμους χωρίς απώλεια."
+        },
+        {
+          "question": "Αν επιλέξω όλες τις σελίδες κατά λάθος;",
+          "answer": "Ο έλεγχος εμποδίζει κενή εξαγωγή και απαιτεί τουλάχιστον μία σελίδα."
+        }
+      ],
+      "conclusion": [
+        "Αφαιρέστε κενές σαρώσεις και παλιά παραρτήματα τοπικά με το [Διαγραφή σελίδων PDF](/delete-pdf-pages)."
+      ],
+      "readTime": "4 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "uk",
+      "slug": "vydalyty-storinky-pdf-porozhni-arkushi",
+      "title": "Як безкоштовно видалити порожні або зайві сторінки з PDF",
+      "shortTitle": "Видалити сторінки PDF",
+      "category": "Організація PDF",
+      "tags": [
+        "Видалити сторінки PDF",
+        "Порожні аркуші",
+        "Очистка PDF",
+        "Локально"
+      ],
+      "seoTitle": "Видалити сторінки PDF безкоштовно — Прибрати порожні",
+      "seoDescription": "Прибирайте порожні скани та зайві сторінки з PDF безкоштовно в браузері через мініатюри й діапазони без втрати якості та водяних знаків.",
+      "keywords": [
+        "vydalyty storinky pdf bezkoshtovno",
+        "prubraty porozhnyu storinku pdf",
+        "видалити сторінки з pdf",
+        "видалити лист pdf без acrobat"
+      ],
+      "featuredImageAlt": "Видалення порожньої середньої сторінки з багатосторінкового PDF локально в пам’яті браузера",
+      "visualGuideAlt": "Три кроки видалення сторінок PDF: мініатюри, захист від порожнього файлу і збереження без втрат",
+      "visualGuideCaption": "Позначайте зайві картки локально і завантажуйте чистий PDF без повторного друку.",
+      "excerpt": "Двосторонні сканери залишають порожні звороти та старі обкладинки. Приберіть їх за секунди без Acrobat.",
+      "intro": [
+        "Двостороннє сканування чи експорт з Word часто додають порожні аркуші, зайві обкладинки або дублікати чеків.",
+        "З [Видалити сторінки PDF](/delete-pdf-pages) переглядаєте мініатюри в браузері, вказуєте 2, 4-5 і отримуєте чистий PDF без втрат через pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Чому пряме видалення краще за Друк у PDF",
+          "paragraphs": [
+            "Повторний друк часто псує шрифти, збільшує вагу та ламає закладки. Структурне видалення вилучає лише посилання зі збереженням векторів."
+          ],
+          "bullets": [
+            "Прибирає порожні звороти після автоматичних сканерів.",
+            "Видаляє застарілі додатки перед відправленням.",
+            "Зберігає пошук Ctrl+F та клікабельні посилання.",
+            "Оригінальний файл на диску лишається незмінним."
+          ],
+          "subsections": [
+            {
+              "heading": "Спершу приберіть зайве, потім стискайте",
+              "paragraphs": [
+                "Кілька прибраних порожніх сканів помітно зменшать розмір перед [Стиснути PDF](/compress-pdf) для ліміту 100 чи 200 КБ."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокове видалення",
+          "paragraphs": [
+            "Працює на ПК і смартфоні менше ніж за 30 секунд:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Видалити сторінки PDF](/delete-pdf-pages) і завантажте файл (25 МБ безкоштовно).",
+            "Крок 2: Знайдіть порожні або дубльовані аркуші.",
+            "Крок 3: Натисніть картки або введіть 2, 4-5.",
+            "Крок 4: Перевірте підсумок (захист 0 сторінок) і завантажте."
+          ]
+        },
+        {
+          "heading": "Корисні інструменти та приватність",
+          "paragraphs": [
+            "Файли лишаються в локальній RAM. Щоб залишити 2 з 80 сторінок оберіть [Витягти сторінки PDF](/extract-pdf-pages); обертання й сортування разом — [Організувати PDF](/organize-pdf); паролі зніміть у [Розблокувати PDF](/unlock-pdf), секрети приховайте через [Редагування/Цензура PDF](/redact-pdf), а номери оновіть у [Додати номери сторінок](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Практичні приклади для офісу, навчання і смартфона",
+          "paragraphs": [
+            "Під час сканування десяти односторонніх рахунків на двосторонньому сканері часто виходить файл на двадцять сторінок, де половина — порожні звороти. Введіть діапазон 2, 4, 6, 8, 10, 12, щоб прибрати всі білі аркуші за один прохід без втрати якості та активних посилань.",
+            "На Android Chrome або iPhone Safari достатньо торкнутися потрібної мініатюри просто в браузері — без сторонніх застосунків із рекламою та водяними знаками. Перед надсиланням резюме, договору чи заяви відкрийте готовий PDF, щоб перевірити кількість сторінок, нижню нумерацію та наявність аркуша з підписом.",
+            "Паспорти, довідки й банківські виписки обробляються лише в локальній пам’яті RAM і зникають одразу після закриття вкладки, а вихідний файл на диску лишається недоторканим.",
+            "Після видалення зайвих сторінок збережіть файл під зрозумілою назвою, щоб випадково не надіслати стару версію під час подачі документів чи пересилання клієнту. Усі потрібні графіки, підписи, таблиці та клікабельні посилання залишаються повністю чіткими й готовими до друку."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Як прибрати порожню сторінку PDF безкоштовно?",
+          "answer": "Завантажте файл, клацніть порожню мініатюру або введіть номер і збережіть без водяних знаків."
+        },
+        {
+          "question": "Чи погіршиться якість або Ctrl+F?",
+          "answer": "Ні. pdf-lib переносить векторні об’єкти та посилання без втрат."
+        },
+        {
+          "question": "Якщо випадково вибрати всі сторінки?",
+          "answer": "Перевірка блокує порожній експорт і вимагає лишити хоча б одну сторінку."
+        }
+      ],
+      "conclusion": [
+        "Прибирайте порожні скани й старі додатки безпечно в локальному браузері з [Видалити сторінки PDF](/delete-pdf-pages)."
+      ],
+      "readTime": "4 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "ms",
+      "slug": "padam-halaman-pdf-muka-kosong",
+      "title": "Cara Padam Halaman Kosong atau Tidak Diperlukan dalam PDF Percuma",
+      "shortTitle": "Padam Halaman PDF",
+      "category": "Panduan Organisasi",
+      "tags": [
+        "Padam Halaman PDF",
+        "Muka Kosong",
+        "Kemas PDF",
+        "Lokal"
+      ],
+      "seoTitle": "Padam Halaman PDF Percuma — Buang Muka Kosong Mudah",
+      "seoDescription": "Padam imbasan kosong atau halaman lebihan dalam PDF percuma di pelayar melalui pratonton dan julat tanpa tera air atau muat naik.",
+      "keywords": [
+        "padam halaman pdf percuma",
+        "buang muka kosong pdf",
+        "cara buang 1 page pdf",
+        "padam pdf tanpa acrobat"
+      ],
+      "featuredImageAlt": "Memadam halaman kosong di tengah fail PDF berbilang muka dalam memori lokal pelayar",
+      "visualGuideAlt": "Tiga langkah memadam halaman PDF dengan lakaran kecil, pengawal sifar halaman dan eksport tanpa susut kualiti",
+      "visualGuideCaption": "Tandakan muka tidak perlu pada pratonton lokal dan muat turun PDF bersih tanpa cetak semula.",
+      "excerpt": "Pengimbas dua belah sering menambah muka belakang kosong. Padam halaman lebihan dalam beberapa saat tanpa Acrobat.",
+      "intro": [
+        "Imbasan dwimuka atau eksport Word sering meninggalkan muka kosong, kulit lama atau resit berganda yang mencacatkan dokumen.",
+        "Dengan [Padam Halaman PDF](/delete-pdf-pages), anda menyemak pratonton di pelayar, menanda atau menaip 2, 4-5, lalu memuat turun PDF bersih melalui pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Mengapa padam terus lebih baik daripada Cetak ke PDF",
+          "paragraphs": [
+            "Cetak semula mudah mengaburkan fon, membesarkan fail dan menghilangkan penanda buku. Pemadaman struktur hanya membuang rujukan halaman sambil mengekalkan vektor."
+          ],
+          "bullets": [
+            "Membuang muka belakang kosong imbasan automatik.",
+            "Menanggalkan lampiran lama sebelum dihantar.",
+            "Mengekalkan carian Ctrl+F dan pautan aktif.",
+            "Fail asal kekal selamat pada peranti."
+          ],
+          "subsections": [
+            {
+              "heading": "Ringankan sebelum mampatan",
+              "paragraphs": [
+                "Memadam beberapa imbasan kosong mengurangkan saiz sebelum membuka [Mampatkan PDF](/compress-pdf) untuk had 100 KB atau 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah memadam halaman PDF",
+          "paragraphs": [
+            "Sesuai di komputer dan telefon pintar bawah 30 saat:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Padam Halaman PDF](/delete-pdf-pages) dan muat naik (25 MB percuma).",
+            "Langkah 2: Kesan muka kosong atau berganda pada lakaran kecil.",
+            "Langkah 3: Klik kad atau taip julat seperti 2, 4-5.",
+            "Langkah 4: Semak ringkasan (menghalang 0 halaman) dan muat turun."
+          ]
+        },
+        {
+          "heading": "Alatan sokongan dan privasi tempatan",
+          "paragraphs": [
+            "Fail kekal dalam RAM tanpa server luar. Untuk menyimpan 2 daripada 80 muka guna [Ekstrak Halaman PDF](/extract-pdf-pages); putar & susun serentak melalui [Susun PDF](/organize-pdf); buka fail berkunci dengan [Buka Kunci PDF](/unlock-pdf). Rahsia penting guna [Padam Kekal PDF](/redact-pdf) dan nombor baharu di [Tambah Nombor Halaman](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Contoh Praktikal untuk Pejabat, Pengajian dan Telefon",
+          "paragraphs": [
+            "Mengimbas sepuluh invois satu muka melalui pengimbas dwimuka sering menghasilkan dua puluh halaman dengan separuh daripadanya kosong. Taip julat 2, 4, 6, 8, 10, 12 untuk membuang semua muka belakang putih serentak tanpa menjejaskan ketajaman teks atau pautan.",
+            "Pada Chrome Android atau Safari iPhone, anda hanya perlu menyentuh lakaran kecil terus dalam pelayar tanpa memasang aplikasi penuh iklan atau tera air. Sebelum menghantar resume, kontrak atau borang rasmi, buka semula fail yang dimuat turun untuk menyemak jumlah muka surat, nombor kaki halaman serta helaian tandatangan.",
+            "Kad pengenalan dan penyata bank diproses sepenuhnya dalam RAM tempatan dan hilang secara automatik apabila tab ditutup, manakala fail asal pada peranti kekal utuh."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bagaimana membuang muka kosong PDF percuma?",
+          "answer": "Muat naik fail, klik pratonton kosong atau taip nombornya lalu muat turun tanpa tera air."
+        },
+        {
+          "question": "Adakah kualiti atau Ctrl+F terjejas?",
+          "answer": "Tidak. pdf-lib menyalin objek vektor dan pautan tanpa kehilangan kualiti."
+        },
+        {
+          "question": "Bagaimana jika semua muka terpilih?",
+          "answer": "Semakan keselamatan menghalang eksport kosong dan mengekalkan sekurang-kurangnya satu muka."
+        }
+      ],
+      "conclusion": [
+        "Bersihkan muka kosong dan lampiran lama secara lokal dengan [Padam Halaman PDF](/delete-pdf-pages)."
+      ],
+      "readTime": "4 minit bacaan"
+    },
+    "cs": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "cs",
+      "slug": "smazat-stranky-pdf-prazdne-listy",
+      "title": "Jak zdarma smazat prázdné nebo nechtěné stránky z PDF",
+      "shortTitle": "Smazat stránky PDF",
+      "category": "Organizace PDF",
+      "tags": [
+        "Smazat stránky PDF",
+        "Prázdné listy",
+        "Úklid PDF",
+        "Lokálně"
+      ],
+      "seoTitle": "Smazat stránky PDF zdarma — Odstraňte prázdné listy",
+      "seoDescription": "Odstraňte prázdné skeny a přebytečné stránky z PDF zdarma v prohlížeči pomocí náhledů a rozsahů bez ztráty kvality a vodoznaku.",
+      "keywords": [
+        "smazat stranky z pdf zdarma",
+        "odstranit prazdnou stranku pdf",
+        "smazat stranku online bez acrobat",
+        "vyhodit listy z pdf"
+      ],
+      "featuredImageAlt": "Odstranění prázdné prostřední stránky z vícestránkového PDF lokálně v paměti prohlížeče",
+      "visualGuideAlt": "Tři kroky mazání stránek PDF: náhledy, ochrana prázdného souboru a bezztrátový export",
+      "visualGuideCaption": "Označte zbytečné náhledy lokálně a uložte čisté PDF bez nového tisku.",
+      "excerpt": "Oboustranné skenery přidávají prázdná záda a staré obálky. Smažte je za pár sekund bez Acrobatu.",
+      "intro": [
+        "Oboustranné skenování nebo export z Wordu často nechá v dokumentu prázdné listy, interní obálky či duplicitní účtenky.",
+        "S [Smazat stránky PDF](/delete-pdf-pages) projdete náhledy v prohlížeči, zadáte třeba 2, 4-5 a získáte čisté bezztrátové PDF díky pdf-lib."
+      ],
+      "sections": [
+        {
+          "heading": "Proč je přímé mazání lepší než Tisk do PDF",
+          "paragraphs": [
+            "Opětovný tisk může rastrovat písma, zvětšit soubor a rozbít záložky. Strukturální smazání vyřadí jen odkazy na nepotřebné listy."
+          ],
+          "bullets": [
+            "Maže prázdné zadní strany z duplexních skenů.",
+            "Odstraní staré přílohy před odesláním.",
+            "Zachovává vyhledávání Ctrl+F i odkazy.",
+            "Původní soubor zůstane na disku netknutý."
+          ],
+          "subsections": [
+            {
+              "heading": "Nejprve promažte, pak komprimujte",
+              "paragraphs": [
+                "Smazání pár prázdných skenů ušetří místo ještě před nástrojem [Komprimovat PDF](/compress-pdf) pro limity 100 KB či 200 KB."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Postup krok za krokem",
+          "paragraphs": [
+            "Zvládnete na počítači i mobilu za necelých 30 sekund:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Smazat stránky PDF](/delete-pdf-pages) a nahrajte soubor (25 MB zdarma).",
+            "Krok 2: Najděte prázdné nebo duplicitní listy.",
+            "Krok 3: Klikněte na náhledy nebo napište 2, 4-5.",
+            "Krok 4: Zkontrolujte souhrn (ochrana proti 0 listům) a stáhněte."
+          ]
+        },
+        {
+          "heading": "Doplňkové nástroje a soukromí",
+          "paragraphs": [
+            "Dokumenty zůstávají v lokální RAM. Pro zachování 2 z 80 stran zvolte [Extrahovat stránky PDF](/extract-pdf-pages), pro otočení i řazení [Uspořádat PDF](/organize-pdf), zamčené odemkněte přes [Odemknout PDF](/unlock-pdf), citlivá data zakryjte v [Redigovat PDF](/redact-pdf) a číslování opravte s [Přidat čísla stránek](/add-page-numbers)."
+          ]
+        },
+        {
+          "heading": "Praktické příklady pro kancelář, školu a mobil",
+          "paragraphs": [
+            "Při skenování deseti jednostranných faktur oboustranným skenerem často vznikne dvacetistránkový soubor plný prázdných zadních stran. Zadáním rozsahu 2, 4, 6, 8, 10, 12 odstraníte všechny bílé listy najednou bez ztráty ostrosti i odkazů.",
+            "V prohlížeči Android Chrome nebo iPhone Safari stačí klepnout na náhledovou kartu bez instalace reklamních aplikací či vodoznaků. Před odesláním životopisu, smlouvy nebo žádosti stažené PDF vždy otevřete a ověřte celkový počet stran, číslování v patičce a přítomnost podpisové stránky.",
+            "Občanské průkazy i bankovní výpisy zůstávají pouze v lokální paměti RAM a po zavření karty dočasné kopie zmizí, zatímco původní soubor na disku zůstává nedotčený.",
+            "Po smazání přebytečných stran uložte nové PDF pod srozumitelným názvem, aby se při odesílání nespletlo se starší verzí. Váš výsledný dokument tak zůstane přehledný, lehký, bez prázdných zadních listů a připravený k okamžitému tisku či nahrání do portálu."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jak zdarma odstranit prázdnou stránku z PDF?",
+          "answer": "Nahrajte PDF, klikněte na prázdný náhled nebo napište číslo a stáhněte bez vodoznaku."
+        },
+        {
+          "question": "Zhorší se kvalita nebo Ctrl+F?",
+          "answer": "Ne. pdf-lib přenáší vektorové objekty a odkazy zcela bezztrátově."
+        },
+        {
+          "question": "Co když omylem vyberu všechny stránky?",
+          "answer": "Kontrola zablokuje prázdný export a nechá minimálně jednu stránku."
+        }
+      ],
+      "conclusion": [
+        "Zbavte se prázdných skenů a starých příloh lokálně pomocí [Smazat stránky PDF](/delete-pdf-pages)."
+      ],
+      "readTime": "4 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-44",
+      "sourceSlug": "delete-pdf-pages-remove-unwanted-guide",
+      "locale": "ur",
+      "slug": "pdf-se-blank-page-delete-karna-guide",
+      "title": "PDF سے خالی یا غیر ضروری صفحات مفت حذف کرنے کا طریقہ",
+      "shortTitle": "PDF صفحات حذف کریں",
+      "category": "تنظیم گائیڈز",
+      "tags": [
+        "PDF صفحات حذف کریں",
+        "خالی صفحہ ہٹائیں",
+        "PDF صاف کریں",
+        "مقامی رازداری"
+      ],
+      "seoTitle": "PDF سے خالی صفحات مفت حذف کریں — آسان طریقہ",
+      "seoDescription": "براؤزر میں تھمب نیلز اور پیج رینج کی مدد سے کسی بھی PDF سے خالی یا اضافی صفحات مفت ہٹائیں، بغیر واٹر مارک اور بغیر اپ لوڈ۔",
+      "keywords": [
+        "pdf se blank page kaise delete karen",
+        "pdf page hatane ka tarika",
+        "PDF صفحات کیسے حذف کریں",
+        "مفت PDF صفحہ ہٹائیں"
+      ],
+      "featuredImageAlt": "براؤزر میموری میں متعدد صفحات والی PDF کا درمیانی خالی صفحہ حذف کرنے کا منظر",
+      "visualGuideAlt": "تھمب نیلز، صفر صفحہ حفاظت اور بغیر نقصان ایکسپورٹ کے تین مراحل پر مبنی گائیڈ",
+      "visualGuideCaption": "اضافی صفحات کو مقامی تھمب نیلز پر منتخب کریں اور دوبارہ پرنٹ کیے بغیر صاف PDF ڈاؤن لوڈ کریں۔",
+      "excerpt": "ڈوپلیکس اسکینر اکثر خالی پشت اور پرانے کور شامل کر دیتے ہیں۔ Acrobat یا اپ لوڈ کے بغیر سیکنڈوں میں ہٹائیں۔",
+      "intro": [
+        "دو طرفہ اسکیننگ یا Word ایکسپورٹ کے دوران اکثر خالی صفحات، پرانے کور یا دوہری رسیدیں آ جاتی ہیں۔",
+        "[PDF صفحات حذف کریں](/delete-pdf-pages) سے براؤزر میں تھمب نیلز دیکھیں، 2, 4-5 رینج لکھیں اور pdf-lib کے ذریعے صاف فائل حاصل کریں۔"
+      ],
+      "sections": [
+        {
+          "heading": "پرنٹ ٹو PDF کے مقابلے میں براہِ راست حذف کیوں بہتر ہے؟",
+          "paragraphs": [
+            "دوبارہ پرنٹ کرنے سے فونٹس دھندلے اور فائل بھاری ہو جاتی ہے۔ براہِ راست حذف صرف غیر ضروری صفحات نکالتا ہے۔"
+          ],
+          "bullets": [
+            "آٹو اسکینر کی خالی پشت صاف کریں۔",
+            "بھیجنے سے پہلے پرانے ضمیمے ہٹائیں۔",
+            "Ctrl+F سرچ اور واضح ٹیکسٹ برقرار رکھیں۔",
+            "اصل فائل ڈیوائس پر محفوظ رہتی ہے۔"
+          ],
+          "subsections": [
+            {
+              "heading": "کمپریس کرنے سے پہلے صفائی",
+              "paragraphs": [
+                "خالی اسکین ہٹانے کے بعد [PDF کمپریس کریں](/compress-pdf) میں 100 KB یا 200 KB کی حد پانا آسان ہو جاتا ہے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "چار آسان مراحل",
+          "paragraphs": [
+            "کمپیوٹر اور موبائل پر آدھے منٹ میں مکمل:"
+          ],
+          "bullets": [
+            "1. [PDF صفحات حذف کریں](/delete-pdf-pages) میں PDF لوڈ کریں (25 MB مفت)۔",
+            "2. تھمب نیلز میں خالی یا دوہرے صفحات پہچانیں۔",
+            "3. کارڈ پر کلک کریں یا 2, 4-5 درج کریں۔",
+            "4. خلاصہ دیکھ کر (0 صفحہ تحفظ) ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "متعلقہ ٹولز اور مقامی رازداری",
+          "paragraphs": [
+            "شناختی کارڈ اور بینک اسٹیٹمنٹ RAM میں رہتے ہیں۔ 80 میں سے صرف 2 صفحات رکھنے ہوں تو [PDF صفحات نکالیں](/extract-pdf-pages)، ترتیب و گھماؤ کے لیے [PDF منظم کریں](/organize-pdf)، پاس ورڈ کے لیے [PDF ان لاک کریں](/unlock-pdf)، خفیہ ڈیٹا کے لیے [PDF ریڈیکٹ کریں](/redact-pdf) اور نمبر ٹھیک کرنے کے لیے [صفحہ نمبر شامل کریں](/add-page-numbers) استعمال کریں۔"
+          ]
+        },
+        {
+          "heading": "دفتر، پڑھائی اور موبائل کے عملی استعمال اور آخری چیک لسٹ",
+          "paragraphs": [
+            "جب آپ دس ایک طرفہ بل یا رسیدیں ڈوپلیکس اسکینر سے گزارتے ہیں تو اکثر بیس صفحات کی فائل بنتی ہے جس میں آدھے سفید خالی ہوتے ہیں۔ رینج باکس میں 2, 4, 6, 8, 10, 12 لکھ کر آپ سارے خالی صفحات ایک ہی بار میں بغیر کوالٹی نقصان ہٹا سکتے ہیں۔",
+            "اینڈرائیڈ کروم یا آئی فون سفاری پر بھی صرف تھمب نیل کو چھو کر صفحہ منتخب کیا جا سکتا ہے، اشتہارات والی ایپس کی ضرورت نہیں۔ نوکری کی درخواست، معاہدہ یا امتحانی فارم بھیجنے سے پہلے ڈاؤن لوڈ فائل کھول کر کل صفحات اور دستخط والا صفحہ ضرور چیک کریں۔",
+            "شناختی کارڈ اور بینک اسٹیٹمنٹ مقامی براؤزر RAM میں ہی رہتے ہیں اور ٹیب بند ہوتے ہی صاف ہو جاتے ہیں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "بغیر Acrobat خالی صفحہ مفت کیسے حذف کریں؟",
+          "answer": "فائل لوڈ کریں، خالی تھمب نیل چنیں یا نمبر لکھ کر واٹر مارک کے بغیر ڈاؤن لوڈ کریں۔"
+        },
+        {
+          "question": "کیا کوالٹی یا Ctrl+F سرچ کم ہوتا ہے؟",
+          "answer": "نہیں۔ pdf-lib تمام ویکٹرز اور لنکس کو بغیر نقصان محفوظ رکھتا ہے۔"
+        },
+        {
+          "question": "غلطی سے تمام صفحات منتخب ہو جائیں تو؟",
+          "answer": "حفاظتی جانچ 0 صفحہ ایکسپورٹ روکتی ہے تاکہ کم از کم ایک صفحہ باقی رہے۔"
+        }
+      ],
+      "conclusion": [
+        "[PDF صفحات حذف کریں](/delete-pdf-pages) سے خالی اسکین اور اضافی صفحات مقامی طور پر محفوظ طریقے سے ہٹائیں۔"
+      ],
+      "readTime": "4 منٹ مطالعہ"
+    }
+  }
+}

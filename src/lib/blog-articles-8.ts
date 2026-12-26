@@ -16,7 +16,7 @@ export const EXPANSION_ARTICLES_34_TO_38: BlogPost[] = [
     updatedAt: "2026-12-20",
     seoTitle: "Highlight PDF Online Free — Fast Study & Review Markup",
     seoDescription:
-      "Drag smooth translucent yellow, green, pink, or blue highlights over key PDF sentences right in your browser and save clean highlighted copies with no watermarks.",
+      "Drag translucent yellow, green, pink, or blue highlights over key PDF passages in your browser and save clean highlighted copies with no watermarks.",
     keywords: [
       "highlight PDF online free",
       "PDF highlighter tool",
@@ -308,7 +308,7 @@ export const EXPANSION_ARTICLES_34_TO_38: BlogPost[] = [
     updatedAt: "2026-12-20",
     seoTitle: "Fill PDF Forms Online Free — AcroForm & Flat Forms",
     seoDescription:
-      "Automatically detect fillable PDF text fields, checkboxes, radio groups, and dropdowns—plus click-to-type mode for flat forms and optional flattening in browser.",
+      "Detect fillable PDF text fields, checkboxes, radio groups, and dropdowns—plus click-to-type flat form editing and optional flattening in your browser.",
     keywords: [
       "fill PDF forms online free",
       "fillable PDF form editor",
@@ -445,7 +445,7 @@ export const EXPANSION_ARTICLES_34_TO_38: BlogPost[] = [
     updatedAt: "2026-12-20",
     seoTitle: "Redact PDF Permanently Free — True Blackout Burn-In",
     seoDescription:
-      "Permanently black out SSNs, bank numbers, addresses, and confidential text. Redacted pages are flattened so masked data cannot be copied, searched, or recovered.",
+      "Permanently black out SSNs, bank numbers, and confidential text. Redacted pages burn to flat images so masked data cannot be copied, searched, or recovered.",
     keywords: [
       "redact PDF online free",
       "permanently black out text in PDF",

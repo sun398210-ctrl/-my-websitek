@@ -1,0 +1,2374 @@
+{
+  "sourceId": "art-46",
+  "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "es",
+      "slug": "escribir-en-pdf-agregar-texto-formularios",
+      "title": "Cómo escribir en un PDF gratis online (incluso formularios no editables)",
+      "shortTitle": "Agregar texto a PDF",
+      "category": "Guías de edición",
+      "tags": [
+        "Agregar texto a PDF",
+        "Escribir en PDF",
+        "Formularios planos",
+        "Texto vectorial"
+      ],
+      "seoTitle": "Escribir en un PDF gratis — Formularios no editables",
+      "seoDescription": "Haz clic en cualquier línea para escribir texto vectorial nítido en formularios PDF planos gratis en el navegador, ajustando tamaño y color sin marcas de agua.",
+      "keywords": [
+        "escribir en pdf gratis",
+        "agregar texto a pdf online",
+        "rellenar pdf no editable gratis",
+        "insertar cuadro de texto en pdf"
+      ],
+      "featuredImageAlt": "Escritura de texto vectorial alineado directamente sobre las líneas punteadas de un formulario PDF no editable",
+      "visualGuideAlt": "Guía paso a paso para colocar texto vectorial sobre formularios PDF planos ajustando tamaño, color y línea base",
+      "visualGuideCaption": "Haz clic en cualquier línea en blanco, escribe texto vectorial nítido, alinea la línea base y descarga el PDF sin marcas de agua.",
+      "excerpt": "¿Tienes una autorización escolar, ficha médica o solicitud PDF plana donde no puedes escribir? Coloca texto vectorial nítido en cualquier línea gratis y sin marcas.",
+      "intro": [
+        "Abrir un formulario PDF urgente y ver que no responde al hacer clic ocurre cuando el archivo es plano y sin campos activos. Así parece que solo queda imprimir y escribir a mano.",
+        "Con [Agregar texto a PDF](/add-text-to-pdf) escribes directo en el navegador con texto vectorial nítido y descargas el archivo local sin marcas de agua."
+      ],
+      "sections": [
+        {
+          "heading": "Cuándo usar Agregar texto, Rellenar formularios o Editar PDF",
+          "paragraphs": [
+            "Elegir la herramienta correcta evita pasos innecesarios según el tipo de archivo que recibiste:"
+          ],
+          "bullets": [
+            "[Agregar texto a PDF](/add-text-to-pdf): líneas punteadas, recibos y formularios planos.",
+            "[Rellenar formularios PDF](/fill-pdf-forms): casillas AcroForm interactivas y menús.",
+            "[Editar PDF online](/edit-pdf): texto con corrector blanco, trazos o formas.",
+            "Flota sobre el diseño; para editar párrafos usa [PDF a Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Consejos de alineación y tamaño para un acabado profesional",
+              "paragraphs": [
+                "Usa 9–11 pt en celdas estrechas y 14–18 pt en títulos. Elige negro oficial o azul para notas y firma en [Firmar PDF online](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso para escribir sobre un formulario PDF no editable",
+          "paragraphs": [
+            "Completar un documento plano en ordenador, Chromebook o móvil lleva menos de dos minutos:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Agregar texto a PDF](/add-text-to-pdf) y carga tu formulario PDF.",
+            "Paso 2: Ve a la página deseada y haz clic justo sobre la línea o casilla.",
+            "Paso 3: Escribe tus datos, selecciona tamaño (10–12 pt para líneas estándar) y color de tinta.",
+            "Paso 4: Arrastra el cuadro hasta alinear la base de las letras sin tapar bordes y descarga el PDF unificado."
+          ]
+        },
+        {
+          "heading": "Solución de problemas, límites de fuente y privacidad local",
+          "paragraphs": [
+            "Al procesar archivos con pdf-lib dentro de la memoria del navegador, tus datos fiscales, médicos o personales nunca se suben a servidores externos. Revisa el resultado al 200 % antes de enviarlo y elimina hojas sobrantes con [Eliminar páginas PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "¿Bloqueado? Abre copias autorizadas en [Desbloquear PDF](/unlock-pdf).",
+            "¿Largo? Divide en dos bloques o baja 1–2 pt.",
+            "¿Errata? Usa blanco en [Editar PDF online](/edit-pdf), o [Censurar PDF](/redact-pdf) para secretos.",
+            "Helvetica cubre latín; revisa alfabetos no latinos antes de enviar."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Cómo escribir en un PDF plano sin campos interactivos?",
+          "answer": "Sube el archivo a Agregar texto a PDF, haz clic sobre cualquier espacio en blanco, escribe, ajusta tamaño y color, y descárgalo sin marcas de agua."
+        },
+        {
+          "question": "¿El texto añadido se ve nítido y se puede buscar?",
+          "answer": "Sí. Se incrusta como texto vectorial Helvetica con pdf-lib, por lo que mantiene nitidez al imprimir y permite buscar con Ctrl+F."
+        },
+        {
+          "question": "¿Puedo añadir texto en varias páginas sin borrar las líneas?",
+          "answer": "Sí. Cambia de página antes de descargar un único PDF; el texto flota encima sin borrar líneas ni bordes originales."
+        }
+      ],
+      "conclusion": [
+        "Los formularios no editables ya no requieren impresora ni escáner. Abre [Agregar texto a PDF](/add-text-to-pdf), alinea texto vectorial en local y finaliza con [Firmar PDF online](/sign-pdf)."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "fr",
+      "slug": "ecrire-sur-pdf-ajouter-texte-formulaires",
+      "title": "Comment écrire sur un PDF gratuit en ligne (formulaires non modifiables)",
+      "shortTitle": "Ajouter du texte PDF",
+      "category": "Guides d'édition",
+      "tags": [
+        "Ajouter texte PDF",
+        "Écrire sur PDF",
+        "Formulaire non interactif",
+        "Texte vectoriel"
+      ],
+      "seoTitle": "Écrire sur un PDF gratuit — Formulaires non éditables",
+      "seoDescription": "Cliquez n'importe où pour saisir du texte vectoriel net sur un formulaire PDF plat gratuitement dans le navigateur, sans filigrane et en toute confidentialité.",
+      "keywords": [
+        "ajouter texte pdf gratuit",
+        "écrire sur un pdf en ligne",
+        "remplir pdf non modifiable",
+        "insérer zone de texte pdf"
+      ],
+      "featuredImageAlt": "Saisie de texte vectoriel aligné directement sur les pointillés d'un formulaire PDF plat non modifiable",
+      "visualGuideAlt": "Guide visuel pour ajouter du texte vectoriel sur un PDF plat avec réglage de taille, couleur et alignement",
+      "visualGuideCaption": "Cliquez sur chaque ligne vide, saisissez votre texte vectoriel net, ajustez la base et exportez le PDF sans filigrane.",
+      "excerpt": "Bloqué face à une fiche scolaire, médicale ou un bail PDF impossible à cliquer ? Ajoutez du texte vectoriel net partout en ligne, sans filigrane ni inscription.",
+      "intro": [
+        "Ouvrir un formulaire PDF urgent et voir qu'aucun curseur n'apparaît signifie qu'il est plat et sans champs actifs, forçant souvent impression et scan.",
+        "Avec [Ajouter du texte au PDF](/add-text-to-pdf), vous tapez dans le navigateur en texte vectoriel net et exportez en local sans filigrane."
+      ],
+      "sections": [
+        {
+          "heading": "Ajouter du texte, Remplir un formulaire ou Modifier un PDF ?",
+          "paragraphs": [
+            "Choisir l'outil adapté dès le départ évite toute manipulation superflue selon la structure de votre fichier :"
+          ],
+          "bullets": [
+            "[Ajouter du texte au PDF](/add-text-to-pdf) : pointillés, reçus et formulaires plats.",
+            "[Remplir des formulaires PDF](/fill-pdf-forms) : champs AcroForm cliquables et cases.",
+            "[Modifier un PDF en ligne](/edit-pdf) : texte avec correcteur, traits ou formes.",
+            "Superposé au fond ; pour réécrire utilisez [PDF en Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Alignement et taille de police pour un rendu professionnel",
+              "paragraphs": [
+                "Réglez 9–11 pt en case étroite et 14–18 pt en titre. Choisissez noir officiel ou bleu pour notes, puis [Signer un PDF en ligne](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour écrire sur un formulaire PDF non modifiable",
+          "paragraphs": [
+            "Remplir un formulaire plat sur ordinateur, Chromebook ou mobile prend moins de deux minutes :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Ajouter du texte au PDF](/add-text-to-pdf) et chargez votre PDF.",
+            "Étape 2 : Allez sur la page cible et cliquez à l'endroit exact de la réponse.",
+            "Étape 3 : Saisissez le texte, réglez la taille (10–12 pt en général) et la couleur.",
+            "Étape 4 : Glissez le bloc pour poser la base des lettres juste au-dessus du trait et exportez le PDF unique."
+          ]
+        },
+        {
+          "heading": "Dépannage, polices latines et confidentialité locale",
+          "paragraphs": [
+            "Comme pdf-lib traite vos données localement dans le navigateur, aucune information fiscale, médicale ou personnelle ne quitte votre appareil. Vérifiez le rendu à 200 % avant envoi et retirez les pages inutiles via [Supprimer des pages PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Verrouillé ? Ouvrez vos fichiers autorisés via [Déverrouiller un PDF](/unlock-pdf).",
+            "Trop long ? Scindez ou réduisez de 1–2 pt.",
+            "Faute ? Masque blanc dans [Modifier un PDF](/edit-pdf), ou [Censurer un PDF](/redact-pdf) pour secrets.",
+            "Helvetica gère l'alphabet latin ; vérifiez les écritures non latines."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Comment écrire sur un PDF plat sans champs cliquables ?",
+          "answer": "Importez le document dans Ajouter du texte au PDF, cliquez sur une ligne vide, tapez votre texte, ajustez taille et couleur, puis téléchargez sans filigrane."
+        },
+        {
+          "question": "Le texte ajouté reste-t-il net et sélectionnable ?",
+          "answer": "Oui. Il est intégré en police vectorielle Helvetica via pdf-lib, garantissant une impression nette et la recherche Ctrl+F."
+        },
+        {
+          "question": "Puis-je annoter plusieurs pages sans effacer les pointillés ?",
+          "answer": "Oui. Changez de page avant l'export unique ; le texte se place proprement au-dessus sans effacer les lignes d'origine."
+        }
+      ],
+      "conclusion": [
+        "Fini l'imprimante pour un simple formulaire plat. Ouvrez [Ajouter du texte au PDF](/add-text-to-pdf) pour taper et aligner en local, puis signez avec [Signer un PDF en ligne](/sign-pdf)."
+      ],
+      "readTime": "5 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "de",
+      "slug": "text-in-pdf-einfuegen-formulare-ausfuellen",
+      "title": "Text in PDF einfügen kostenlos — Auch bei nicht ausfüllbaren Formularen",
+      "shortTitle": "Text in PDF einfügen",
+      "category": "Bearbeitungsleitfäden",
+      "tags": [
+        "Text in PDF einfügen",
+        "PDF beschriften",
+        "Flache Formulare",
+        "Vektortext"
+      ],
+      "seoTitle": "Text in PDF einfügen gratis — Nicht ausfüllbare Formulare",
+      "seoDescription": "Klicken Sie überall hin, um gestochen scharfen Vektortext kostenlos auf flache PDF-Formulare zu tippen. Größe, Farbe und Position lokal ohne Wasserzeichen ändern.",
+      "keywords": [
+        "text in pdf einfügen kostenlos",
+        "pdf beschriften online gratis",
+        "nicht ausfüllbares pdf ausfüllen",
+        "textfeld in pdf einfügen"
+      ],
+      "featuredImageAlt": "Eingabe von Vektortext direkt auf den gepunkteten Linien eines nicht ausfüllbaren PDF-Formulars",
+      "visualGuideAlt": "Anleitung zum präzisen Platzieren von Vektortext auf flachen PDF-Formularen mit Schriftgröße und Grundlinie",
+      "visualGuideCaption": "Klicken Sie auf jede freie Zeile, tippen Sie scharfen Vektortext ein, richten Sie die Grundlinie aus und speichern Sie ohne Wasserzeichen.",
+      "excerpt": "Ein Schulformular, Mietantrag oder Arztbogen lässt sich nicht anklicken? Platzieren Sie gestochen scharfen Vektortext kostenlos überall im Browser — ohne Wasserzeichen.",
+      "intro": [
+        "Wenn in einem PDF-Formular beim Klicken nichts passiert, ist die Datei flach und ohne Felder. Oft scheint dann nur Ausdrucken zu bleiben.",
+        "Mit [Text zu PDF hinzufügen](/add-text-to-pdf) tippen Sie scharfe Vektorschrift lokal im Browser ohne Wasserzeichen."
+      ],
+      "sections": [
+        {
+          "heading": "Text hinzufügen, Formular ausfüllen oder PDF bearbeiten?",
+          "paragraphs": [
+            "Mit dem passenden Werkzeug sparen Sie sofort Arbeitsschritte je nach Aufbau der Datei:"
+          ],
+          "bullets": [
+            "[Text zu PDF hinzufügen](/add-text-to-pdf): gepunktete Linien, Quittungen, flache Anträge.",
+            "[PDF-Formulare ausfüllen](/fill-pdf-forms): klickbare AcroForm-Felder und Dropdowns.",
+            "[PDF online bearbeiten](/edit-pdf): Text plus Weißabdeckung, Linien und Formen.",
+            "Schwebt über dem Blatt; für Fließtext [PDF in Word](/pdf-to-word) nutzen."
+          ],
+          "subsections": [
+            {
+              "heading": "Grundlinie und Schriftgröße sauber ausrichten",
+              "paragraphs": [
+                "Wählen Sie 9–11 pt für enge Felder, 14–18 pt für Titel. Danach über [PDF online unterschreiben](/sign-pdf) signieren."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: Flache PDF-Formulare online beschriften",
+          "paragraphs": [
+            "Das Ausfüllen gelingt auf Desktop, Chromebook oder Smartphone in unter zwei Minuten:"
+          ],
+          "bullets": [
+            "Schritt 1: Öffnen Sie [Text zu PDF hinzufügen](/add-text-to-pdf) und laden Sie das PDF-Formular hoch.",
+            "Schritt 2: Wählen Sie die Zielseite und klicken Sie direkt an die gewünschte Stelle.",
+            "Schritt 3: Tippen Sie Ihren Text ein und stellen Sie Größe (meist 10–12 pt) sowie Tintenfarbe ein.",
+            "Schritt 4: Ziehen Sie den Text exakt über die Grundlinie ohne Rahmenberührung und laden Sie das fertige PDF herunter."
+          ]
+        },
+        {
+          "heading": "Fehlerbehebung, Schriftgrenzen und lokaler Datenschutz",
+          "paragraphs": [
+            "Da pdf-lib den Vektortext vollständig lokal im Browser-Speicher erzeugt, verlassen weder Steuerdaten noch medizinische Angaben Ihr Gerät. Prüfen Sie die Datei bei 200 % Zoom vor dem Versand und entfernen Sie überflüssige Leerseiten mit [PDF-Seiten löschen](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Gesperrtes PDF? Entsperren Sie berechtigte Dokumente zuerst über [PDF entsperren](/unlock-pdf).",
+            "Zu lange Zeile? Teilen Sie den Satz in zwei Textblöcke oder verkleinern Sie die Schrift um 1–2 pt.",
+            "Tippfehler überdecken? Ein weißes Rechteck in [PDF online bearbeiten](/edit-pdf) eignet sich nicht für Geheimdaten — nutzen Sie dafür [PDF schwärzen](/redact-pdf).",
+            "Schriftabdeckung: Standard-Helvetica stellt lateinische Zeichen zuverlässig dar; prüfen Sie nicht-lateinische Schriften vor offiziellen Abgaben genau."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Wie schreibe ich in ein flaches PDF ohne klickbare Felder?",
+          "answer": "Laden Sie die Datei in Text zu PDF hinzufügen, klicken Sie auf eine leere Zeile, tippen Sie den Text ein, passen Größe sowie Farbe an und laden Sie ohne Wasserzeichen herunter."
+        },
+        {
+          "question": "Bleibt der eingefügte Text scharf und durchsuchbar?",
+          "answer": "Ja. Der Text wird über pdf-lib als echter Vektortext in Helvetica eingebettet und bleibt beim Drucken scharf sowie per Strg+F durchsuchbar."
+        },
+        {
+          "question": "Kann ich mehrere Seiten beschriften, ohne Linien zu löschen?",
+          "answer": "Ja. Wechseln Sie im Vorschaufenster zwischen den Seiten und exportieren Sie einmal; Original-Linien bleiben sichtbar darunter erhalten."
+        }
+      ],
+      "conclusion": [
+        "Nicht ausfüllbare PDFs zwingen Sie nicht mehr zum Drucker. Öffnen Sie [Text zu PDF hinzufügen](/add-text-to-pdf), richten Sie Vektortext lokal aus und unterschreiben Sie direkt mit [PDF online unterschreiben](/sign-pdf)."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "it",
+      "slug": "scrivere-su-pdf-aggiungere-testo-moduli",
+      "title": "Come scrivere su un PDF gratis online (anche moduli non compilabili)",
+      "shortTitle": "Aggiungi testo al PDF",
+      "category": "Guide di modifica",
+      "tags": [
+        "Aggiungi testo PDF",
+        "Scrivere su PDF",
+        "Moduli non compilabili",
+        "Testo vettoriale"
+      ],
+      "seoTitle": "Scrivere su PDF gratis — Moduli non compilabili online",
+      "seoDescription": "Fai clic ovunque per inserire testo vettoriale nitido su moduli PDF piatti gratis nel browser. Personalizza dimensione e colore senza filigrana né caricamenti.",
+      "keywords": [
+        "scrivere su pdf gratis",
+        "aggiungere testo a pdf online",
+        "compilare pdf non modificabile",
+        "inserire casella di testo pdf"
+      ],
+      "featuredImageAlt": "Inserimento di testo vettoriale allineato direttamente sulle righe tratteggiate di un modulo PDF piatto non compilabile",
+      "visualGuideAlt": "Guida visiva per aggiungere testo vettoriale su moduli PDF piatti regolando dimensione, colore e linea di base",
+      "visualGuideCaption": "Fai clic su ogni riga vuota, digita testo vettoriale nitido, allinea la base e scarica il PDF senza filigrana.",
+      "excerpt": "Devi compilare una liberatoria scolastica, un modulo sanitario o una domanda PDF piatta non cliccabile? Aggiungi testo vettoriale nitido gratis e senza filigrana.",
+      "intro": [
+        "Aprire un modulo PDF e scoprire che il clic non risponde indica un file piatto privo di campi attivi, spingendo spesso a stampare.",
+        "Con [Aggiungi testo al PDF](/add-text-to-pdf) scrivi testo vettoriale nitido nel browser e salvi in locale senza filigrana."
+      ],
+      "sections": [
+        {
+          "heading": "Aggiungi testo, Compila moduli o Modifica PDF online?",
+          "paragraphs": [
+            "Scegliere lo strumento giusto fin da subito fa risparmiare tempo in base alla struttura del documento:"
+          ],
+          "bullets": [
+            "[Aggiungi testo al PDF](/add-text-to-pdf): righe tratteggiate, ricevute e moduli piatti.",
+            "[Compila moduli PDF](/fill-pdf-forms): campi AcroForm, spunte e menu.",
+            "[Modifica PDF online](/edit-pdf): testo con correttore, tratti o forme.",
+            "Resta sopra lo sfondo; per testi lunghi usa [PDF in Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Allineamento e dimensione del carattere per un risultato pulito",
+              "paragraphs": [
+                "Usa 9–11 pt per celle strette e 14–18 pt per titoli. Poi firma con [Firma PDF online](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Procedura passo dopo passo per scrivere su un PDF piatto",
+          "paragraphs": [
+            "Compilare un modulo da computer, Chromebook o smartphone richiede meno di due minuti:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Aggiungi testo al PDF](/add-text-to-pdf) e carica il modulo PDF.",
+            "Passo 2: Vai alla pagina desiderata e fai clic nel punto esatto della risposta.",
+            "Passo 3: Digita il testo, imposta dimensione (10–12 pt di solito) e colore dell'inchiostro.",
+            "Passo 4: Trascina il testo per appoggiarne la base sopra la riga senza toccare i bordi e scarica il PDF completo."
+          ]
+        },
+        {
+          "heading": "Risoluzione problemi, limiti dei font e privacy locale",
+          "paragraphs": [
+            "Grazie all'elaborazione locale con pdf-lib nel browser, dati fiscali, sanitari o personali non vengono mai caricati su server esterni. Controlla l'anteprima al 200 % prima dell'invio e rimuovi pagine vuote extra con [Elimina pagine PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "PDF protetto? Sblocca prima i file autorizzati con [Sblocca PDF](/unlock-pdf).",
+            "Frase troppo lunga? Dividila in due clic o riduci la dimensione di 1–2 pt.",
+            "Errore da coprire? Usa il correttore bianco in [Modifica PDF online](/edit-pdf), ma mai per dati segreti: usa [Oscura PDF](/redact-pdf).",
+            "Copertura caratteri: Helvetica standard gestisce in modo affidabile l'alfabeto latino; controlla attentamente eventuali scritture non latine."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Come posso scrivere su un PDF piatto senza campi compilabili?",
+          "answer": "Carica il file in Aggiungi testo al PDF, clicca su qualsiasi riga vuota, digita, regola dimensione e colore e scarica il risultato senza filigrana."
+        },
+        {
+          "question": "Il testo aggiunto resta nitido e ricercabile?",
+          "answer": "Sì. Viene incorporato come testo vettoriale Helvetica tramite pdf-lib, quindi resta nitido in stampa e ricercabile con Ctrl+F."
+        },
+        {
+          "question": "Posso compilare più pagine senza cancellare le righe originali?",
+          "answer": "Sì. Passa tra le pagine prima di esportare un unico file; il testo resta sopra le righe lasciandole visibili."
+        }
+      ],
+      "conclusion": [
+        "I moduli non compilabili non obbligano più a stampare e riscansionare. Apri [Aggiungi testo al PDF](/add-text-to-pdf), allinea il testo in locale e firma poi con [Firma PDF online](/sign-pdf)."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "pt",
+      "slug": "escrever-em-pdf-adicionar-texto-formularios",
+      "title": "Como escrever em PDF grátis online (até formulários não editáveis)",
+      "shortTitle": "Adicionar texto a PDF",
+      "category": "Guias de edição",
+      "tags": [
+        "Adicionar texto PDF",
+        "Escrever em PDF",
+        "Formulários planos",
+        "Texto vetorial"
+      ],
+      "seoTitle": "Escrever em PDF grátis — Formulários não editáveis",
+      "seoDescription": "Clique em qualquer linha para digitar texto vetorial nítido em formulários PDF planos grátis no navegador. Ajuste tamanho e cor sem marca d'água nem upload.",
+      "keywords": [
+        "escrever em pdf grátis",
+        "adicionar texto em pdf online",
+        "preencher pdf não editável",
+        "inserir caixa de texto no pdf"
+      ],
+      "featuredImageAlt": "Digitação de texto vetorial alinhado diretamente nas linhas pontilhadas de um formulário PDF plano não editável",
+      "visualGuideAlt": "Guia visual para inserir texto vetorial em formulários PDF planos ajustando tamanho, cor e linha de base",
+      "visualGuideCaption": "Clique em qualquer linha em branco, digite texto vetorial nítido, alinhe a base e baixe o PDF sem marca d'água.",
+      "excerpt": "Recebeu uma autorização escolar, ficha médica ou contrato PDF plano que não aceita clique? Adicione texto vetorial nítido em qualquer linha grátis e sem marca d'água.",
+      "intro": [
+        "Abrir um formulário PDF urgente e não conseguir clicar indica um arquivo plano sem campos ativos, o que leva à impressão.",
+        "Com [Adicionar texto ao PDF](/add-text-to-pdf), você digita texto vetorial nítido no navegador e baixa localmente sem marca d'água."
+      ],
+      "sections": [
+        {
+          "heading": "Adicionar texto, Preencher formulários ou Editar PDF online?",
+          "paragraphs": [
+            "Escolher a ferramenta certa logo de início economiza tempo conforme o tipo de arquivo:"
+          ],
+          "bullets": [
+            "[Adicionar texto ao PDF](/add-text-to-pdf): linhas pontilhadas, recibos e formulários planos.",
+            "[Preencher formulários PDF](/fill-pdf-forms): campos AcroForm clicáveis e menus.",
+            "[Editar PDF online](/edit-pdf): texto com corretivo, marca-texto ou formas.",
+            "Flutua no topo; para textos longos use [PDF para Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Alinhamento e tamanho de fonte com aparência profissional",
+              "paragraphs": [
+                "Use 9–11 pt em campos estreitos e 14–18 pt em títulos. Finalize em [Assinar PDF online](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para escrever em um PDF não editável",
+          "paragraphs": [
+            "Preencher um formulário no computador, Chromebook ou celular leva menos de dois minutos:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Adicionar texto ao PDF](/add-text-to-pdf) e carregue seu formulário PDF.",
+            "Passo 2: Vá até a página desejada e clique exatamente onde a resposta deve ficar.",
+            "Passo 3: Digite o texto, escolha o tamanho (10–12 pt na maioria dos campos) e a cor da tinta.",
+            "Passo 4: Arraste o texto para alinhar a base acima da linha sem encostar nas bordas e baixe o PDF pronto."
+          ]
+        },
+        {
+          "heading": "Solução de problemas, limite de fontes e privacidade local",
+          "paragraphs": [
+            "Como a biblioteca pdf-lib processa tudo localmente no navegador, seus dados fiscais, médicos ou pessoais nunca saem do aparelho. Confira o PDF a 200% antes de enviar e remova folhas extras com [Excluir páginas PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Arquivo bloqueado? Desbloqueie documentos autorizados antes em [Desbloquear PDF](/unlock-pdf).",
+            "Frase longa demais? Divida em dois blocos ou diminua a fonte em 1–2 pt.",
+            "Precisa cobrir erro? Use o corretivo branco em [Editar PDF online](/edit-pdf), mas nunca para dados sigilosos: use [Ocultar PDF](/redact-pdf).",
+            "Cobertura de fontes: a Helvetica padrão exibe caracteres latinos com precisão; teste sempre prévias em escritas não latinas antes do envio."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Como digitar em um PDF plano sem campos clicáveis?",
+          "answer": "Envie o arquivo para Adicionar texto ao PDF, clique em qualquer linha em branco, digite, ajuste tamanho e cor e baixe sem marca d'água."
+        },
+        {
+          "question": "O texto adicionado fica nítido e pesquisável?",
+          "answer": "Sim. Ele é incorporado como fonte vetorial Helvetica via pdf-lib, mantendo nitidez na impressão e busca com Ctrl+F."
+        },
+        {
+          "question": "Posso editar várias páginas sem apagar as linhas de fundo?",
+          "answer": "Sim. Navegue entre páginas antes de baixar um único PDF; o texto fica acima das linhas sem escondê-las."
+        }
+      ],
+      "conclusion": [
+        "Formulários não editáveis não exigem mais impressora. Abra [Adicionar texto ao PDF](/add-text-to-pdf), alinhe texto vetorial no navegador e finalize em [Assinar PDF online](/sign-pdf)."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "nl",
+      "slug": "tekst-toevoegen-aan-pdf-typen-op-formulieren",
+      "title": "Gratis tekst toevoegen aan een PDF (ook niet-invulbare formulieren)",
+      "shortTitle": "Tekst toevoegen PDF",
+      "category": "Bewerkingsgidsen",
+      "tags": [
+        "Tekst toevoegen PDF",
+        "Typen in PDF",
+        "Niet-invulbaar formulier",
+        "Vectortekst"
+      ],
+      "seoTitle": "Gratis typen in een PDF — Niet-invulbare formulieren",
+      "seoDescription": "Klik overal om scherpe vectortekst op platte of niet-invulbare PDF-formulieren te typen in je browser. Pas grootte en kleur lokaal aan zonder watermerk.",
+      "keywords": [
+        "tekst toevoegen aan pdf gratis",
+        "typen in pdf online",
+        "niet invulbare pdf invullen",
+        "tekstvak toevoegen in pdf"
+      ],
+      "featuredImageAlt": "Typen van scherpe vectortekst rechtstreeks op de stippellijnen van een niet-invulbaar PDF-formulier",
+      "visualGuideAlt": "Visuele handleiding voor het plaatsen van vectortekst op platte PDF-formulieren met grootte, kleur en basislijn",
+      "visualGuideCaption": "Klik op een lege regel, typ scherpe vectortekst, lijn de basislijn uit en download zonder watermerk.",
+      "excerpt": "Zit je vast met een plat schoolformulier, huurcontract of medisch PDF-blad waar je niet kunt klikken? Typ overal scherpe vectortekst zonder watermerk.",
+      "intro": [
+        "Weinig taken zijn zo frustrerend als een dringend PDF-formulier openen, op de naamregel klikken en merken dat er niets gebeurt omdat het bestand plat en niet-invulbaar is. Zonder invulvelden lijkt printen en met pen schrijven de enige optie.",
+        "Met [Tekst toevoegen aan PDF](/add-text-to-pdf) typ je direct in de browser met scherpe vectortypografie, kies je grootte en kleur, en download je lokaal zonder watermerk of account."
+      ],
+      "sections": [
+        {
+          "heading": "Tekst toevoegen, Formulieren invullen of PDF bewerken?",
+          "paragraphs": [
+            "De juiste keuze hangt af van hoe jouw PDF-bestand is opgebouwd:"
+          ],
+          "bullets": [
+            "Gebruik [Tekst toevoegen aan PDF](/add-text-to-pdf) voor losse tekst op stippellijnen, bonnen of platte aanvraagformulieren.",
+            "Gebruik [PDF-formulieren invullen](/fill-pdf-forms) zodra er al klikbare AcroForm-velden, vinkvakjes of keuzelijsten aanwezig zijn.",
+            "Gebruik [PDF online bewerken](/edit-pdf) als je tekst wilt combineren met witte afdekvlakken, markeringen, lijnen of vormen.",
+            "Geplaatste tekst zweeft boven de bestaande laag en laat alinea's niet doorlopen zoals Word. Voor lange tekstwijzigingen gebruik je [PDF naar Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Tips voor basislijn en lettergrootte",
+              "paragraphs": [
+                "Houd smalle adresvakjes en cellen op 9–11 pt en koppen op 14–18 pt. Splits datums (DD / MM / JJJJ) in losse kliks, kies zwart of donkergrijs (#111827) voor officiële dossiers en blauw (#1D4ED8) voor notities. Zet daarna je handtekening via [PDF online ondertekenen](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stap voor stap typen op een niet-invulbare PDF",
+          "paragraphs": [
+            "Een formulier netjes invullen op desktop, Chromebook of telefoon duurt minder dan twee minuten:"
+          ],
+          "bullets": [
+            "Stap 1: Open [Tekst toevoegen aan PDF](/add-text-to-pdf) en laad je PDF-formulier.",
+            "Stap 2: Ga naar de juiste pagina en klik precies waar het antwoord moet komen.",
+            "Stap 3: Typ de tekst, kies lettergrootte (meestal 10–12 pt) en inktkleur.",
+            "Stap 4: Sleep de tekst zodat de onderkant net boven de lijn zweeft zonder randen te raken en download het bestand."
+          ]
+        },
+        {
+          "heading": "Problemen oplossen, lettertypegrenzen en lokale privacy",
+          "paragraphs": [
+            "Omdat pdf-lib alles lokaal in het browsergeheugen verwerkt, verlaten gevoelige belasting-, zorg- of persoonsgegevens nooit je apparaat. Controleer het resultaat op 200% zoom en verwijder lege extra bladen via [PDF-pagina's verwijderen](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Beveiligde PDF? Ontgrendel toegestane bestanden eerst met [PDF ontgrendelen](/unlock-pdf).",
+            "Te lange zin? Splits deze in twee kliks of verlaag de lettergrootte met 1–2 pt.",
+            "Typfout afdekken? Gebruik een wit vlak in [PDF online bewerken](/edit-pdf), nooit voor geheimen: gebruik dan [PDF redigeren](/redact-pdf).",
+            "Tekenondersteuning: standaard Helvetica ondersteunt Latijnse tekens betrouwbaar; controleer voorvertoningen van niet-Latijnse schriften zorgvuldig."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Hoe kan ik typen op een platte PDF zonder klikbare velden?",
+          "answer": "Laad het bestand in Tekst toevoegen aan PDF, klik op een lege lijn, typ je gegevens, stel grootte en kleur in en download zonder watermerk."
+        },
+        {
+          "question": "Blijft de toegevoegde tekst scherp en doorzoekbaar?",
+          "answer": "Ja. De tekst wordt als vectortekst in Helvetica ingesloten via pdf-lib, waardoor afdrukken scherp blijven en Ctrl+F werkt."
+        },
+        {
+          "question": "Kan ik meerdere pagina's invullen zonder lijnen te wissen?",
+          "answer": "Ja. Wissel tussen pagina's voordat je één PDF exporteert; de oorspronkelijke lijnen en kaders blijven zichtbaar."
+        }
+      ],
+      "conclusion": [
+        "Platte PDF's hoeven niet meer langs de printer. Open [Tekst toevoegen aan PDF](/add-text-to-pdf), plaats vectortekst lokaal en rond af met [PDF online ondertekenen](/sign-pdf)."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "ru",
+      "slug": "dobavit-tekst-v-pdf-zapolnit-formu",
+      "title": "Как добавить текст в PDF бесплатно — Даже на нередактируемую форму",
+      "shortTitle": "Добавить текст в PDF",
+      "category": "Руководства по правке",
+      "tags": [
+        "Добавить текст PDF",
+        "Печать поверх PDF",
+        "Нередактируемая форма",
+        "Векторный текст"
+      ],
+      "seoTitle": "Добавить текст в PDF бесплатно — Заполнение форм онлайн",
+      "seoDescription": "Щелкните в любом месте, чтобы ввести четкий векторный текст поверх плоской PDF-формы бесплатно в браузере. Размер, цвет и позиция локально без водяных знаков.",
+      "keywords": [
+        "добавить текст в pdf бесплатно",
+        "написать текст поверх pdf онлайн",
+        "заполнить нередактируемый pdf",
+        "вставить текстовое поле в pdf"
+      ],
+      "featuredImageAlt": "Ввод четкого векторного текста прямо на пунктирные линии плоской нередактируемой PDF-формы",
+      "visualGuideAlt": "Пошаговая инструкция по добавлению векторного текста в плоские PDF-формы с выравниванием по базовой линии",
+      "visualGuideCaption": "Кликните по любой пустой строке, введите четкий векторный текст, выровняйте его и скачайте PDF без водяных знаков.",
+      "excerpt": "Нужно заполнить плоское школьное разрешение, медбланк или договор PDF без активных полей? Размещайте четкий векторный текст прямо в браузере без водяных знаков.",
+      "intro": [
+        "Открыть срочную заявку или анкету в PDF, нажать на строку «ФИО» и увидеть, что ничего не происходит — знакомая проблема плоских документов без интерактивных полей. В итоге люди тратят время на печать, ручку и повторное сканирование.",
+        "Инструмент [Добавить текст в PDF](/add-text-to-pdf) позволяет печатать прямо поверх любой страницы четким векторным шрифтом, менять размер и цвет, а затем сохранять файл из памяти браузера без водяных знаков и регистрации."
+      ],
+      "sections": [
+        {
+          "heading": "Добавить текст, Заполнить форму или Редактировать PDF?",
+          "paragraphs": [
+            "Правильный выбор инструмента сразу экономит время в зависимости от типа вашего PDF-файла:"
+          ],
+          "bullets": [
+            "Выберите [Добавить текст в PDF](/add-text-to-pdf) для подписей над пунктирными линиями, квитанций и плоских бланков без полей.",
+            "Выберите [Заполнить формы PDF](/fill-pdf-forms), если в файле уже есть интерактивные поля AcroForm, галочки или выпадающие списки.",
+            "Выберите [Редактировать PDF онлайн](/edit-pdf), если нужно сочетать текст с белыми заплатками, выделением, рисунком или фигурами.",
+            "Наложенный текст располагается поверх фона и не сдвигает абзацы как Word. Для переработки длинного текста сначала используйте [PDF в Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Выравнивание и размер шрифта для аккуратного вида",
+              "paragraphs": [
+                "Для узких граф берите 9–11 pt, для заголовков 14–18 pt. Подпишите через [Подписать PDF онлайн](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошагово: как напечатать текст в плоском PDF",
+          "paragraphs": [
+            "Заполнение анкеты на компьютере, Chromebook или смартфоне занимает меньше двух минут:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Добавить текст в PDF](/add-text-to-pdf) и загрузите файл PDF.",
+            "Шаг 2: Перейдите на нужную страницу и нажмите точно над пустой строкой или ячейкой.",
+            "Шаг 3: Введите текст, выберите размер (обычно 10–12 pt) и цвет чернил.",
+            "Шаг 4: Перетащите надпись так, чтобы нижний край букв ровно шел над линией без пересечения рамок, и скачайте единый PDF."
+          ]
+        },
+        {
+          "heading": "Частые проблемы, шрифты и локальная конфиденциальность",
+          "paragraphs": [
+            "Поскольку библиотека pdf-lib собирает векторные слои локально в памяти браузера, налоговые, медицинские и личные данные не покидают ваше устройство. Проверьте готовый файл при масштабе 200 % и удалите лишние пустые листы в [Удалить страницы PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Файл защищен паролем? Сначала снимите защиту с разрешенного документа через [Разблокировать PDF](/unlock-pdf).",
+            "Слишком длинная строка? Разбейте ее на два клика или уменьшите шрифт на 1–2 pt.",
+            "Нужно закрыть опечатку? Белая заплатка в [Редактировать PDF онлайн](/edit-pdf) не подходит для секретов — используйте [Редактировать с удалением (Redact PDF)](/redact-pdf).",
+            "Ограничение шрифта: стандартный Helvetica надежно поддерживает латиницу; тщательно проверяйте кириллицу и другие нелатинские шрифты перед отправкой."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Как ввести текст в плоский PDF без кликабельных полей?",
+          "answer": "Загрузите файл в инструмент Добавить текст в PDF, кликните по пустой строке, введите данные, задайте размер и цвет и скачайте PDF без водяных знаков."
+        },
+        {
+          "question": "Останется ли добавленный текст четким и доступным для поиска?",
+          "answer": "Да. Текст встраивается через pdf-lib как векторный шрифт Helvetica, поэтому он четко печатается и ищется через Ctrl+F."
+        },
+        {
+          "question": "Можно ли заполнить несколько страниц, не стирая линии?",
+          "answer": "Да. Переключайтесь между страницами до общего скачивания; текст ложится поверх линий и оставляет разметку бланка видимой."
+        }
+      ],
+      "conclusion": [
+        "Плоские бланки больше не требуют принтера и сканера. Откройте [Добавить текст в PDF](/add-text-to-pdf), аккуратно выровняйте текст локально и поставьте подпись в [Подписать PDF онлайн](/sign-pdf)."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "ar",
+      "slug": "idafat-nass-ila-pdf-alkitaba-ala-alnamadhij",
+      "title": "كيفية إضافة نص إلى PDF مجانًا أونلاين (حتى النماذج غير القابلة للتحرير)",
+      "shortTitle": "إضافة نص إلى PDF",
+      "category": "أدلة التعديل",
+      "tags": [
+        "إضافة نص إلى PDF",
+        "الكتابة على PDF",
+        "نماذج غير تفاعلية",
+        "نص متجهي"
+      ],
+      "seoTitle": "الكتابة على PDF مجانًا — إضافة نص للنماذج غير التفاعلية",
+      "seoDescription": "انقر في أي مكان لكتابة نص متجهي واضح على نماذج PDF المسطحة مجانًا داخل المتصفح. عدّل الحجم واللون والموضع محليًا بدون علامات مائية أو رفع ملفات.",
+      "keywords": [
+        "إضافة نص إلى PDF مجانًا",
+        "الكتابة على ملف pdf اون لاين",
+        "تعبئة نموذج pdf غير قابل للتحرير",
+        "إدراج مربع نص في pdf"
+      ],
+      "featuredImageAlt": "كتابة نص متجهي واضح ومحاذاة الأسطر مباشرة فوق الخطوط المنقطة لنموذج PDF مسطح غير قابل للتعديل",
+      "visualGuideAlt": "دليل بصري لوضع نص متجهي فوق نماذج PDF المسطحة مع ضبط الحجم واللون والمحاذاة بدقة",
+      "visualGuideCaption": "انقر على أي سطر فارغ، اكتب نصًا متجهيًا واضحًا، اضبط المحاذاة، ثم نزّل الملف محليًا بدون علامات مائية.",
+      "excerpt": "هل لديك نموذج مدرسي أو طبي أو عقد PDF مسطح لا يقبل الكتابة عند النقر؟ أضف نصًا متجهيًا واضحًا في أي مكان مجانًا وبدون علامات مائية.",
+      "intro": [
+        "من أكثر المهام اليومية إزعاجًا فتح طلب رسمي أو استمارة بصيغة PDF والنقر على خانة الاسم دون أي استجابة لأن الملف مسطح وغير تفاعلي. عندها يبدو أن الحل الوحيد هو الطباعة والكتابة بالقلم ثم إعادة المسح الضوئي.",
+        "مع أداة [إضافة نص إلى PDF](/add-text-to-pdf) يمكنك الكتابة مباشرة داخل المتصفح بخط متجهي واضح وتعديل الحجم واللون وتنزيل النسخة النظيفة من الذاكرة المحلية بدون علامات مائية أو تسجيل حساب."
+      ],
+      "sections": [
+        {
+          "heading": "متى تستخدم إضافة نص أو تعبئة النماذج أو تعديل PDF؟",
+          "paragraphs": [
+            "اختيار الأداة المناسبة من البداية يوفر الوقت حسب بنية ملف PDF لديك:"
+          ],
+          "bullets": [
+            "استخدم [إضافة نص إلى PDF](/add-text-to-pdf) للكتابة فوق الخطوط المنقطة والإيصالات والنماذج المسطحة.",
+            "استخدم [تعبئة نماذج PDF](/fill-pdf-forms) عندما يحتوي الملف أصلًا على حقول AcroForm تفاعلية أو مربعات اختيار أو قوائم.",
+            "استخدم [تعديل PDF أونلاين](/edit-pdf) لدمج النصوص مع أغطية بيضاء أو تمييز أو خطوط حرة أو أشكال.",
+            "النص المضاف يطفو فوق الصفحة ولا يعيد توزيع الفقرات الأصلية مثل Word. لتعديل فقرات طويلة حوّل الملف أولًا عبر [PDF إلى Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "نصائح المحاذاة وحجم الخط لمظهر احترافي",
+              "paragraphs": [
+                "استخدم 9–11 نقطة لحقول العناوين الضيقة والجداول و14–18 نقطة للعناوين البارزة. قسّم التواريخ إلى نقرات منفصلة، واختر الأسود أو الرمادي الداكن (#111827) للأوراق الرسمية والأزرق (#1D4ED8) للملاحظات، ثم وقّع الوثيقة عبر [توقيع PDF أونلاين](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات الكتابة على نموذج PDF غير قابل للتحرير",
+          "paragraphs": [
+            "إنجاز الاستمارة على الكمبيوتر أو Chromebook أو الهاتف يستغرق أقل من دقيقتين:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [إضافة نص إلى PDF](/add-text-to-pdf) وارفع ملف PDF المسطح.",
+            "الخطوة 2: انتقل إلى الصفحة المطلوبة وانقر مباشرة في موضع الإجابة.",
+            "الخطوة 3: اكتب النص واختر الحجم المناسب (غالبًا 10–12 نقطة) ولون الحبر.",
+            "الخطوة 4: اسحب النص لتستقر قاعدته فوق السطر دون ملامسة الحدود، ثم نزّل الملف النهائي الموحد."
+          ]
+        },
+        {
+          "heading": "حل المشكلات الشائعة وحدود الخط والخصوصية المحلية",
+          "paragraphs": [
+            "لأن مكتبة pdf-lib تبني النصوص محليًا داخل ذاكرة المتصفح، لا تغادر بياناتك الضريبية أو الطبية أو الشخصية جهازك مطلقًا. افحص الملف عند تكبير 200% قبل الإرسال وأزل الصفحات الفارغة الزائدة عبر [حذف صفحات PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "الملف مقفل بكلمة مرور؟ افتح النسخة المصرح لك بها أولًا عبر [فك قفل PDF](/unlock-pdf).",
+            "النص طويل جدًا؟ قسّمه إلى مربعين منفصلين أو صغّر الخط بمقدار 1–2 نقطة.",
+            "لتغطية خطأ مطبعي استخدم اللون الأبيض في [تعديل PDF أونلاين](/edit-pdf)، لكن لا تستخدمه للأسرار بل اختر [طمس PDF](/redact-pdf).",
+            "ملاحظة مهمة للخطوط: خط Helvetica القياسي يدعم الأحرف اللاتينية بدقة؛ لذا اختبر معاينة النصوص العربية أو غير اللاتينية جيدًا قبل التسليم الرسمي."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "كيف أكتب على ملف PDF مسطح لا يحتوي على حقول تفاعلية؟",
+          "answer": "ارفع الملف إلى أداة إضافة نص إلى PDF، انقر على أي سطر فارغ، اكتب البيانات، عدّل الحجم واللون، ثم نزّل الملف بدون علامة مائية."
+        },
+        {
+          "question": "هل يبقى النص المضاف واضحًا وقابلًا للبحث عند الطباعة؟",
+          "answer": "نعم. يُدمج النص كخط متجهي قياسي عبر pdf-lib فيبقى واضحًا عند أي تكبير وقابلًا للبحث عبر Ctrl+F."
+        },
+        {
+          "question": "هل يمكن إضافة نص لعدة صفحات دون مسح الخطوط الأصلية؟",
+          "answer": "نعم. بدّل بين الصفحات قبل تنزيل ملف PDF واحد؛ يظهر النص فوق الخطوط والحدود مع بقائها واضحة."
+        }
+      ],
+      "conclusion": [
+        "لم تعد النماذج المسطحة تجبرك على الطباعة وإعادة المسح الضوئي. افتح [إضافة نص إلى PDF](/add-text-to-pdf) للكتابة والمحاذاة محليًا ثم أكمل التوقيع في [توقيع PDF أونلاين](/sign-pdf)."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "zh",
+      "slug": "pdf-tianjia-wenzi-biaodan-shuru-zhinan",
+      "title": "如何免费在PDF上打字添加文字（支持不可填写的平面表单）",
+      "shortTitle": "PDF添加文字指南",
+      "category": "编辑指南",
+      "tags": [
+        "PDF添加文字",
+        "PDF打字",
+        "不可编辑表单",
+        "矢量文字"
+      ],
+      "seoTitle": "免费在PDF上打字添加文字 — 平面表单在线填写指南",
+      "seoDescription": "点击任意空白处即可在不可填写的平面PDF表单上免费添加清晰矢量文字。在浏览器本地调整字号、颜色与对齐位置，无水印、不上传文件，并支持多页连续输入导出。",
+      "keywords": [
+        "pdf添加文字免费",
+        "如何在pdf上打字",
+        "不可填写pdf表单输入",
+        "在线pdf插入文本框"
+      ],
+      "featuredImageAlt": "在不可填写的平面PDF表单虚线上直接输入对齐的矢量文字界面",
+      "visualGuideAlt": "在平面PDF表单上添加矢量文字并调整字号、颜色及基线对齐的步骤示意图",
+      "visualGuideCaption": "点击空白横线即可输入清晰矢量文字，微调基线对齐后在本地导出无水印PDF。",
+      "excerpt": "遇到无法点击输入的学校回执、医疗登记表或租赁PDF？直接在浏览器任意位置添加清晰矢量文字，免费且无水印。",
+      "intro": [
+        "打开一份急需填写的学校回执、医疗登记表或租赁PDF，点击姓名栏却毫无反应，是因为它属于没有交互字段的平面PDF。传统办法往往只能打印、手写，再重新扫描上传。",
+        "借助 [在PDF中添加文字](/add-text-to-pdf)，你可以直接在浏览器内输入清晰的矢量文字，自由调整字号、颜色和位置，并在本地内存中导出无水印文件，无需注册账号。"
+      ],
+      "sections": [
+        {
+          "heading": "应该选择添加文字、填写表单还是编辑PDF？",
+          "paragraphs": [
+            "根据手头文件的结构选对工具可以省下很多时间："
+          ],
+          "bullets": [
+            "[在PDF中添加文字](/add-text-to-pdf)：平面表、虚线栏与收据。",
+            "[填写PDF表单](/fill-pdf-forms)：可点击AcroForm字段。",
+            "[在线编辑PDF](/edit-pdf)：白框、高亮与图形。"
+          ],
+          "subsections": [
+            {
+              "heading": "让表单看起来更工整的字号与基线技巧",
+              "paragraphs": [
+                "窄栏用9–11pt，标题用14–18pt，完后可用 [在线签署PDF](/sign-pdf)。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "在不可填写平面PDF上打字的四步操作",
+          "paragraphs": [
+            "电脑、Chromebook或手机浏览器都能在两分钟内完成："
+          ],
+          "bullets": [
+            "步骤 1：打开 [在PDF中添加文字](/add-text-to-pdf) 并导入目标PDF表单。",
+            "步骤 2：切换到对应页面，直接点击需要填写的空白横线或文本框。",
+            "步骤 3：输入文字，挑选常规 10–12 pt 字号以及合适的墨水颜色。",
+            "步骤 4：微调拖动让文字底端贴合基线且不压边框，确认无误后一次导出完整无水印PDF。"
+          ]
+        },
+        {
+          "heading": "隐私安全、字体限制与常见问题排查",
+          "paragraphs": [
+            "pdf-lib 在本地运行，文件不上传。多余空白页可用 [删除PDF页面](/delete-pdf-pages) 清理。"
+          ],
+          "bullets": [
+            "加密文件先用 [解锁PDF](/unlock-pdf)。",
+            "机密内容请用 [PDF密文涂黑](/redact-pdf)。",
+            "Helvetica 稳支持拉丁文，中文请核对预览。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "没有可点击字段的平面PDF怎么打字填写？",
+          "answer": "将文件导入在PDF中添加文字工具，直接点击空白横线输入内容，调整字号与颜色后即可导出无水印PDF。"
+        },
+        {
+          "question": "添加的文字打印清晰且支持搜索吗？",
+          "answer": "嵌入标准 Helvetica 矢量，拉丁文清晰且支持 Ctrl+F 搜索。"
+        },
+        {
+          "question": "可以多页填写并保留原有下划线吗？",
+          "answer": "不会。多页可一次导出，文字在横线上方。"
+        }
+      ],
+      "conclusion": [
+        "打开 [在PDF中添加文字](/add-text-to-pdf) 本地填表，需要签名可去 [在线签署PDF](/sign-pdf)。"
+      ],
+      "readTime": "5 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "ja",
+      "slug": "pdf-text-tsuika-form-nyuryoku-guide",
+      "title": "PDFに無料で文字を入力・追加する方法（入力不可フォームにも対応）",
+      "shortTitle": "PDF文字追加ガイド",
+      "category": "編集ガイド",
+      "tags": [
+        "PDFテキスト追加",
+        "PDF文字入力",
+        "入力不可フォーム",
+        "ベクター文字"
+      ],
+      "seoTitle": "PDFに無料で文字入力 — 入力不可フォームへのテキスト追加",
+      "seoDescription": "入力欄のないフラットなPDFフォームの好きな場所をクリックして、ブラウザ上で無料ベクター文字を追加。サイズや色、位置を調整でき、透かしもアップロードも不要です。",
+      "keywords": [
+        "PDF テキスト 追加 無料",
+        "PDF 文字入力 オンライン",
+        "入力できない PDF 書き込む",
+        "PDF テキストボックス 挿入"
+      ],
+      "featuredImageAlt": "入力欄のないフラットなPDFフォームの点線上に整列したベクター文字を入力する画面",
+      "visualGuideAlt": "フラットなPDFフォームにベクター文字を追加し、フォントサイズや色、ベースラインを合わせる手順図",
+      "visualGuideCaption": "空欄をクリックして鮮やかなベクター文字を入力し、ベースラインを微調整して透かしなしで保存できます。",
+      "excerpt": "クリックしても入力できない学校提出書や医療問診票、賃貸PDFフォームにお困りですか？透かし無料で好きな場所に文字を配置できます。",
+      "intro": [
+        "急ぎの申請書や許可証のPDFを開き、名前欄をクリックしても反応しないのは、入力欄のないフラットPDFだからです。以前は印刷して手書きしスキャンし直すのが一般的でした。",
+        "[PDFにテキストを追加](/add-text-to-pdf) ならブラウザ上で鮮やかなベクター文字を置き、サイズや色を調整してローカル保存でき、透かしやアカウント登録も不要です。"
+      ],
+      "sections": [
+        {
+          "heading": "テキスト追加・フォーム入力・PDF編集の使い分け",
+          "paragraphs": [
+            "ファイルの作りに合わせてツールを選ぶと効率的です："
+          ],
+          "bullets": [
+            "[PDFにテキストを追加](/add-text-to-pdf)：点線や空欄のフラット表。",
+            "[PDFフォーム入力](/fill-pdf-forms)：AcroForm欄。",
+            "[オンラインPDF編集](/edit-pdf)：白塗りや図形併用。"
+          ],
+          "subsections": [
+            {
+              "heading": "見栄え良く配置するためのサイズと位置調整",
+              "paragraphs": [
+                "狭い欄は9–11pt、見出しは14–18pt。署名は [オンラインPDF署名](/sign-pdf)。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "手順：入力できないフラットPDFに文字を追加する",
+          "paragraphs": [
+            "パソコンやスマホのブラウザで2分以内に完了します："
+          ],
+          "bullets": [
+            "手順 1：[PDFにテキストを追加](/add-text-to-pdf) を開き、対象のPDFフォームを読み込みます。",
+            "手順 2：目的のページへ移動し、入力したい空欄を直接クリックします。",
+            "手順 3：文字を入力し、標準の 10–12 pt 前後のサイズと色を選びます。",
+            "手順 4：文字の下端をベースラインに揃え、確認後に透かしなしで出力します。"
+          ]
+        },
+        {
+          "heading": "トラブル対処・フォント制限・ローカル安全性",
+          "paragraphs": [
+            "pdf-libがローカル処理するため送信なし。余分な頁は [PDFページ削除](/delete-pdf-pages)。",
+            "送信前に別のPDFビューアーで拡大表示し、氏名や日付の配置に誤りがないか確認すると安心です。"
+          ],
+          "bullets": [
+            "ロックは [PDFロック解除](/unlock-pdf)。",
+            "機密消去は [PDF墨消し](/redact-pdf)。",
+            "欧文Helvetica対応。日本語表示は確認。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "入力欄がないフラットPDFにも文字を入れられますか？",
+          "answer": "はい。空欄をクリックして文字を入力し、サイズと色を調整するだけで透かしなし保存できます。"
+        },
+        {
+          "question": "追加した文字は印刷で綺麗かつ検索できますか？",
+          "answer": "Helveticaベクターで欧文は鮮明、Ctrl+F対応です。"
+        },
+        {
+          "question": "複数ページに書いても元の点線は残りますか？",
+          "answer": "いいえ、上に重なり下線は消えません。"
+        }
+      ],
+      "conclusion": [
+        "[PDFにテキストを追加](/add-text-to-pdf) で記入し [オンラインPDF署名](/sign-pdf) で完了。"
+      ],
+      "readTime": "5分で読める"
+    },
+    "ko": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "ko",
+      "slug": "pdf-tekst-chuga-yangsik-ipryeok-gaideu",
+      "title": "PDF에 무료로 텍스트 입력하는 방법 (편집 불가 양식도 가능)",
+      "shortTitle": "PDF 텍스트 추가 가이드",
+      "category": "편집 가이드",
+      "tags": [
+        "PDF 텍스트 추가",
+        "PDF 글자 입력",
+        "편집 불가 양식",
+        "벡터 텍스트"
+      ],
+      "seoTitle": "PDF에 무료로 텍스트 입력 — 편집 불가 양식 글자 쓰기",
+      "seoDescription": "입력 칸이 없는 평면 PDF 양식 어디든 클릭해 선명한 벡터 텍스트를 브라우저에서 무료로 추가하세요. 워터마크와 서버 업로드 없이 크기·색상·위치를 조절합니다.",
+      "keywords": [
+        "pdf 텍스트 추가 무료",
+        "pdf 글자 입력 온라인",
+        "편집 안되는 pdf 작성",
+        "pdf 텍스트 상자 넣기"
+      ],
+      "featuredImageAlt": "편집 불가능한 평면 PDF 양식의 점선 위에 정렬된 벡터 텍스트를 입력하는 화면",
+      "visualGuideAlt": "평면 PDF 양식에 벡터 텍스트를 배치하고 크기·색상·기준선을 조정하는 단계별 안내",
+      "visualGuideCaption": "빈 줄을 클릭해 선명한 벡터 텍스트를 입력하고 기준선을 맞춘 뒤 워터마크 없이 로컬에서 저장하세요.",
+      "excerpt": "클릭해도 글자가 쳐지지 않는 학교 가정통신문, 병원 문진표, 계약서 PDF 때문에 막막하셨나요? 워터마크 없이 무료로 텍스트를 추가하세요.",
+      "intro": [
+        "급히 제출할 신청서나 계약서 PDF를 열고 이름 칸을 클릭했는데 아무 반응이 없는 경우가 많습니다. 대화형 입력 필드가 없는 평면 PDF라면 인쇄해 손으로 쓴 뒤 다시 스캔해야 할 것만 같습니다.",
+        "[PDF에 텍스트 추가](/add-text-to-pdf) 도구를 사용하면 브라우저 어디서나 선명한 벡터 텍스트를 입력하고 크기와 색상을 맞춘 뒤 워터마크나 회원가입 없이 로컬 메모리에서 바로 저장할 수 있습니다."
+      ],
+      "sections": [
+        {
+          "heading": "텍스트 추가, 양식 채우기, PDF 편집 중 무엇을 쓸까요?",
+          "paragraphs": [
+            "문서 구조에 맞는 도구를 고르면 작업 시간이 크게 줄어듭니다:"
+          ],
+          "bullets": [
+            "점선이나 빈칸이 있는 평면 신청서와 영수증에는 [PDF에 텍스트 추가](/add-text-to-pdf)가 가장 빠릅니다.",
+            "이미 클릭 가능한 AcroForm 칸, 체크박스, 드롭다운이 있다면 [PDF 양식 채우기](/fill-pdf-forms)를 사용하세요.",
+            "텍스트와 함께 화이트아웃, 형광펜, 자유 선, 도형을 넣으려면 [온라인 PDF 편집](/edit-pdf)이 적합합니다.",
+            "덧씌운 텍스트는 원본 위에 놓이므로 워드처럼 기존 문단을 밀어내지 않습니다. 긴 본문 수정은 먼저 [PDF를 Word로 변환](/pdf-to-word)하세요."
+          ],
+          "subsections": [
+            {
+              "heading": "깔끔한 문서를 만드는 크기 및 기준선 정렬 팁",
+              "paragraphs": [
+                "좁은 주소 칸과 표 셀은 9–11 pt, 제목은 14–18 pt가 적당합니다. 날짜 칸은 나눠 클릭하면 각 칸 중앙에 놓입니다. 공식 문서는 검정·진회색(#111827), 메모는 파랑(#1D4ED8)을 권장하며 서명은 [온라인 PDF 서명](/sign-pdf)에서 마무리하세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 안내: 편집 불가 평면 PDF에 글자 쓰기",
+          "paragraphs": [
+            "데스크톱, 크롬북, 모바일 브라우저에서 2분 안에 끝낼 수 있습니다:"
+          ],
+          "bullets": [
+            "1단계: [PDF에 텍스트 추가](/add-text-to-pdf)를 열고 PDF 양식을 불러옵니다.",
+            "2단계: 해당 페이지로 이동해 입력할 빈칸을 정확히 클릭합니다.",
+            "3단계: 내용을 적고 글자 크기(보통 10–12 pt)와 잉크 색상을 선택합니다.",
+            "4단계: 테두리에 닿지 않게 기준선 위로 드래그해 맞춘 뒤 하나의 PDF로 내려받습니다."
+          ]
+        },
+        {
+          "heading": "문제 해결, 폰트 제한 및 로컬 개인정보 보호",
+          "paragraphs": [
+            "pdf-lib가 브라우저 메모리 안에서만 처리하므로 세무·의료·개인 정보가 외부 서버로 전송되지 않습니다. 제출 전 200%로 확대해 오타와 위치를 확인하고, 불필요한 빈 페이지는 [PDF 페이지 삭제](/delete-pdf-pages)로 정리하세요."
+          ],
+          "bullets": [
+            "잠긴 파일인가요? 권한 있는 문서는 먼저 [PDF 잠금 해제](/unlock-pdf)로 풀어 주세요.",
+            "문장이 칸을 넘나요? 두 개의 블록으로 나누거나 글자 크기를 1–2 pt 줄입니다.",
+            "오타를 가려야 하나요? [온라인 PDF 편집](/edit-pdf)의 화이트아웃을 쓸 수 있지만 기밀 정보 삭제는 반드시 [PDF 가리기](/redact-pdf)를 사용하세요.",
+            "폰트 안내: 기본 Helvetica는 라틴 문자를 안정적으로 표시합니다. 한글·아랍어·힌디어 등 비라틴 문자는 제출 전 미리보기를 꼼꼼히 확인하세요."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "클릭 필드가 없는 평면 PDF에도 타이핑할 수 있나요?",
+          "answer": "네. PDF에 텍스트 추가에 파일을 올린 뒤 빈 줄을 클릭해 입력하고 크기·색상을 맞추면 워터마크 없이 다운로드됩니다."
+        },
+        {
+          "question": "추가한 텍스트는 인쇄 시 선명하고 검색되나요?",
+          "answer": "네. pdf-lib를 통해 표준 Helvetica 벡터 텍스트로 삽입되므로 라틴 문자는 확대·인쇄 시 선명하며 Ctrl+F 검색이 가능합니다."
+        },
+        {
+          "question": "여러 페이지에 입력해도 원래 밑줄이 유지되나요?",
+          "answer": "네. 페이지를 오가며 작업한 뒤 한 번에 저장하면 되며, 원본 선과 테두리는 그대로 보입니다."
+        }
+      ],
+      "conclusion": [
+        "편집 안 되는 PDF 때문에 프린터를 찾을 필요는 없습니다. [PDF에 텍스트 추가](/add-text-to-pdf)로 로컬에서 깔끔히 작성하고, 서명이 필요하면 [온라인 PDF 서명](/sign-pdf)으로 이어가세요."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "hi",
+      "slug": "pdf-mein-text-jodein-form-likhna-guide",
+      "title": "PDF पर ऑनलाइन मुफ्त में टेक्स्ट कैसे लिखें (नॉन-फिलेबल फॉर्म भी)",
+      "shortTitle": "PDF में टेक्स्ट जोड़ें",
+      "category": "संपादन गाइड",
+      "tags": [
+        "PDF में टेक्स्ट जोड़ें",
+        "PDF पर लिखें",
+        "नॉन-फिलेबल फॉर्म",
+        "वेक्टर टेक्स्ट"
+      ],
+      "seoTitle": "PDF पर मुफ्त टेक्स्ट लिखें — नॉन-फिलेबल फॉर्म भरना",
+      "seoDescription": "फ्लैट या नॉन-फिलेबल PDF फॉर्म पर कहीं भी क्लिक करके स्पष्ट वेक्टर टेक्स्ट मुफ्त जोड़ें। ब्राउज़र में आकार, रंग व स्थान बदलें — बिना वॉटरमार्क और बिना अपलोड।",
+      "keywords": [
+        "pdf में टेक्स्ट कैसे जोड़ें",
+        "pdf par text kaise likhe free",
+        "नॉन फिलेबल pdf फॉर्म भरना",
+        "online pdf text box add"
+      ],
+      "featuredImageAlt": "नॉन-फिलेबल फ्लैट PDF फॉर्म की डॉटेड लाइन पर वेक्टर टेक्स्ट टाइप और अलाइन करने का दृश्य",
+      "visualGuideAlt": "फ्लैट PDF फॉर्म पर वेक्टर टेक्स्ट रखने, साइज और रंग चुनने तथा बेसलाइन मिलाने की गाइड",
+      "visualGuideCaption": "किसी भी खाली लाइन पर क्लिक करें, वेक्टर टेक्स्ट लिखें, बेसलाइन मिलाएं और बिना वॉटरमार्क डाउनलोड करें।",
+      "excerpt": "क्या कोई स्कूल स्लिप, मेडिकल फॉर्म या किराया PDF फ्लैट है जिसमें क्लिक कर टाइप नहीं होता? बिना वॉटरमार्क मुफ्त वेक्टर टेक्स्ट जोड़ें।",
+      "intro": [
+        "अक्सर ज़रूरी आवेदन या अनुमति PDF खोलकर नाम वाली लाइन पर क्लिक करने पर कुछ नहीं होता, क्योंकि वह एक फ्लैट नॉन-फिलेबल फाइल होती है। तब प्रिंट निकालकर पेन से लिखना ही एकमात्र रास्ता लगता है।",
+        "[PDF में टेक्स्ट जोड़ें](/add-text-to-pdf) से आप ब्राउज़र में साफ वेक्टर टेक्स्ट लिख सकते हैं, साइज और रंग बदलकर बिना वॉटरमार्क लोकल सेव कर सकते हैं।"
+      ],
+      "sections": [
+        {
+          "heading": "टेक्स्ट जोड़ें, फॉर्म भरें या PDF एडिट करें — क्या चुनें?",
+          "paragraphs": [
+            "सही टूल चुनने से काम जल्दी और साफ होता है:"
+          ],
+          "bullets": [
+            "[PDF में टेक्स्ट जोड़ें](/add-text-to-pdf): डॉटेड लाइन, रसीद और फ्लैट आवेदन फॉर्म के लिए सबसे सरल विकल्प।",
+            "[PDF फॉर्म भरें](/fill-pdf-forms): जब PDF में क्लिकेबल AcroForm बॉक्स, चेकबॉक्स या ड्रॉपडाउन पहले से मौजूद हों।",
+            "[ऑनलाइन PDF एडिट करें](/edit-pdf): जब टेक्स्ट के साथ व्हाइटआउट, हाइलाइट, लाइन और आकार भी लगाने हों।",
+            "ओवरले टेक्स्ट ऊपर रहता है और पुराने पैराग्राफ नहीं खिसकाता। लंबे बदलाव के लिए पहले [PDF से Word](/pdf-to-word) उपयोग करें।"
+          ],
+          "subsections": [
+            {
+              "heading": "साफ अलाइनमेंट और फ़ॉन्ट साइज टिप्स",
+              "paragraphs": [
+                "छोटे बॉक्स में 9–11 pt और हेडिंग में 14–18 pt रखें। फिर [ऑनलाइन PDF साइन करें](/sign-pdf) से साइन करें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "फ्लैट नॉन-फिलेबल PDF पर टाइप करने के 4 चरण",
+          "paragraphs": [
+            "डेस्कटॉप, क्रोमबुक या मोबाइल ब्राउज़र पर दो मिनट में पूरा करें:"
+          ],
+          "bullets": [
+            "चरण 1: [PDF में टेक्स्ट जोड़ें](/add-text-to-pdf) खोलें और अपना PDF फॉर्म चुनें।",
+            "चरण 2: सही पेज पर जाकर ठीक उस खाली लाइन पर क्लिक करें जहां उत्तर लिखना है।",
+            "चरण 3: टेक्स्ट टाइप करें, सामान्य 10–12 pt साइज और स्याही का रंग चुनें।",
+            "चरण 4: अक्षरों को लाइन के ठीक ऊपर ड्रैग करें ताकि बॉर्डर न कटे, फिर साफ PDF डाउनलोड करें।"
+          ]
+        },
+        {
+          "heading": "समस्या समाधान, फ़ॉन्ट सीमा और लोकल प्राइवेसी",
+          "paragraphs": [
+            "क्योंकि pdf-lib सारा प्रोसेस आपके ब्राउज़र की लोकल मेमोरी में करता है, टैक्स, मेडिकल और निजी विवरण किसी सर्वर पर अपलोड नहीं होते। भेजने से पहले 200% ज़ूम पर स्पेलिंग जांचें और अतिरिक्त खाली पेज [PDF पेज हटाएं](/delete-pdf-pages) से निकालें।"
+          ],
+          "bullets": [
+            "लॉक फाइल पहले [PDF अनलॉक करें](/unlock-pdf) से अधिकृत पासवर्ड डालकर खोलें।",
+            "गोपनीय जानकारी छिपाने के लिए व्हाइटआउट नहीं, हमेशा [PDF रिडैक्ट करें](/redact-pdf) चुनें।",
+            "स्टैंडर्ड Helvetica लैटिन अक्षरों के लिए सबसे सटीक है; हिंदी, उर्दू या अरबी टेक्स्ट भेजने से पहले प्रीव्यू ज़रूर जांचें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "बिना क्लिकेबल फील्ड वाली फ्लैट PDF पर कैसे टाइप करें?",
+          "answer": "PDF में टेक्स्ट जोड़ें में फाइल खोलें, खाली लाइन पर क्लिक कर लिखें, साइज और रंग बदलकर बिना वॉटरमार्क डाउनलोड करें।"
+        },
+        {
+          "question": "क्या जोड़ा गया टेक्स्ट प्रिंट में साफ और खोजने योग्य होता है?",
+          "answer": "हाँ। यह pdf-lib से असली वेक्टर Helvetica फ़ॉन्ट में जुड़ता है, इसलिए लैटिन टेक्स्ट प्रिंट में साफ और Ctrl+F योग्य रहता है।"
+        },
+        {
+          "question": "क्या कई पेजों पर लिखने से नीचे की लाइनें मिटती हैं?",
+          "answer": "नहीं। आप अलग-अलग पेज पर लिखकर एक ही PDF डाउनलोड कर सकते हैं; मूल लाइनें साफ दिखती हैं।"
+        }
+      ],
+      "conclusion": [
+        "[PDF में टेक्स्ट जोड़ें](/add-text-to-pdf) खोलकर फॉर्म भरें और [ऑनलाइन PDF साइन करें](/sign-pdf) से हस्ताक्षर करें।"
+      ],
+      "readTime": "5 मिनट पठन"
+    },
+    "tr": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "tr",
+      "slug": "pdf-metin-ekleme-form-uzerine-yazma",
+      "title": "PDF üzerine ücretsiz yazı yazma (doldurulamayan formlar dahil)",
+      "shortTitle": "PDF metin ekleme",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF metin ekleme",
+        "PDF üzerine yazma",
+        "Düz PDF form",
+        "Vektör metin"
+      ],
+      "seoTitle": "PDF üzerine ücretsiz yazı yazma — Düz formlara metin ekleme",
+      "seoDescription": "Doldurulamayan düz PDF formlarının istediğiniz yerine tıklayıp net vektör metin ekleyin. Boyut, renk ve hizalamayı filigran ve yükleme olmadan tarayıcıda ayarlayın.",
+      "keywords": [
+        "pdf metin ekleme ücretsiz",
+        "pdf üzerine yazı yazma online",
+        "doldurulamayan pdf form doldurma",
+        "pdf metin kutusu ekleme"
+      ],
+      "featuredImageAlt": "Doldurulamayan düz bir PDF formunun noktalı satırları üzerine hizalanmış vektör metin yazma görünümü",
+      "visualGuideAlt": "Düz PDF formlarına vektör metin yerleştirme, boyut ve renk ayarlama ile taban çizgisi hizalama kılavuzu",
+      "visualGuideCaption": "Boş satıra tıklayın, net vektör metin yazın, taban çizgisini hizalayın ve filigransız PDF indirin.",
+      "excerpt": "Tıklanamayan bir okul izin formu, sağlık belgesi veya kira PDF'i ile mi karşılaştınız? Filigransız ve ücretsiz net vektör metin ekleyin.",
+      "intro": [
+        "Acil bir PDF formunu açıp Ad Soyad satırına tıkladığınızda hiçbir şey olmaması oldukça sinir bozucudur. Etkileşimli alan içermeyen düz dosyalarda tek çare çıktı alıp kalemle yazmak ve yeniden taramak gibi görünür.",
+        "[PDF'e Metin Ekle](/add-text-to-pdf) aracıyla tarayıcınızda istediğiniz yere net vektör yazı yazabilir, boyut ve rengi düzenleyip filigransız ve üyeliksiz şekilde yerel bellekten indirebilirsiniz."
+      ],
+      "sections": [
+        {
+          "heading": "Metin Ekle, Form Doldur veya PDF Düzenle: Hangisi uygun?",
+          "paragraphs": [
+            "Dosya yapısına göre doğru aracı seçmek size hemen zaman kazandırır:"
+          ],
+          "bullets": [
+            "Noktalı satırlar, makbuzlar ve etkileşimsiz düz formlar için [PDF'e Metin Ekle](/add-text-to-pdf) kullanın.",
+            "Dosyada tıklanabilir AcroForm kutuları, onay işaretleri veya açılır menüler varsa [PDF Form Doldur](/fill-pdf-forms) aracına geçin.",
+            "Metinle birlikte beyaz kapatıcı, vurgu, serbest çizim veya şekil eklemek için [Online PDF Düzenle](/edit-pdf) seçin.",
+            "Eklenen metin sayfanın üstünde yüzer; Word gibi mevcut paragrafları kaydırmaz. Uzun metin düzenlemeleri için önce [PDF'den Word'e](/pdf-to-word) dönüştürün."
+          ],
+          "subsections": [
+            {
+              "heading": "Profesyonel görünüm için hizalama ve punto önerileri",
+              "paragraphs": [
+                "Dar adres kutularında 9–11 pt, başlıklarda 14–18 pt kullanın. GG / AA / YYYY tarihlerini ayrı tıklamalarla bölerek kutucuklara oturtun. Resmi belgelerde siyah veya koyu gri (#111827), notlarda mavi (#1D4ED8) tercih edin; imza için [Online PDF İmzala](/sign-pdf) kullanın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım adım düz PDF formuna yazı yazma",
+          "paragraphs": [
+            "Masaüstü, Chromebook veya telefon tarayıcısında iki dakikadan kısa sürer:"
+          ],
+          "bullets": [
+            "Adım 1: [PDF'e Metin Ekle](/add-text-to-pdf) aracını açın ve PDF formunuzu yükleyin.",
+            "Adım 2: İlgili sayfaya gidip yanıtın duracağı boş satıra tıklayın.",
+            "Adım 3: Metninizi yazın, uygun boyutu (genelde 10–12 pt) ve mürekkep rengini seçin.",
+            "Adım 4: Harflerin alt tabanını çizginin hemen üstüne hizalayın, kenarlara taşırmadan tek PDF olarak indirin."
+          ]
+        },
+        {
+          "heading": "Sorun giderme, yazı tipi sınırları ve yerel gizlilik",
+          "paragraphs": [
+            "pdf-lib tüm işlemi tarayıcı belleğinde yerel yürüttüğü için vergi, sağlık veya kimlik bilgileriniz sunuculara gitmez. Göndermeden önce %200 yakınlaştırmayla kontrol edin ve fazlalık boş sayfaları [PDF Sayfa Sil](/delete-pdf-pages) ile kaldırın."
+          ],
+          "bullets": [
+            "Dosya kilitli mi? Yetkiniz olan PDF'leri önce [PDF Kilidini Aç](/unlock-pdf) ile açın.",
+            "Uzun cümle taştı mı? Metni iki bloğa bölün veya boyutu 1–2 pt küçültün.",
+            "Yazım hatası mı var? [Online PDF Düzenle](/edit-pdf) beyaz kapatıcısını gizli bilgiler için kullanmayın; kalıcı silmede [PDF Sansürle](/redact-pdf) tercih edin.",
+            "Yazı tipi notu: Standart Helvetica Latin karakterleri güvenilir biçimde destekler; Latin dışı alfabeler veya Türkçe özel karakter önizlemelerini göndermeden önce kontrol edin."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Tıklanabilir alanı olmayan düz PDF'e nasıl yazı yazılır?",
+          "answer": "PDF'e Metin Ekle aracına dosyayı bırakın, boş satıra tıklayıp yazın, boyut ve rengi ayarlayarak filigransız indirin."
+        },
+        {
+          "question": "Eklenen metin baskıda net ve aranabilir mi?",
+          "answer": "Evet. pdf-lib ile vektör Helvetica olarak gömüldüğü için Latin karakterler her yakınlaştırmada net kalır ve Ctrl+F ile aranabilir."
+        },
+        {
+          "question": "Birden çok sayfaya yazı eklerken çizgiler silinir mi?",
+          "answer": "Hayır. Sayfalar arasında geçip tek PDF indirebilirsiniz; metin üstte durduğu için altındaki çizgiler görünür kalır."
+        }
+      ],
+      "conclusion": [
+        "Doldurulamayan PDF formları artık yazıcı gerektirmez. [PDF'e Metin Ekle](/add-text-to-pdf) ile yerel olarak net metin yerleştirin ve imza için [Online PDF İmzala](/sign-pdf) kullanın."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "pl",
+      "slug": "dodaj-tekst-do-pdf-pisanie-na-formularzach",
+      "title": "Jak pisać po PDF za darmo online (również nieedytowalne formularze)",
+      "shortTitle": "Dodaj tekst do PDF",
+      "category": "Poradniki edycji",
+      "tags": [
+        "Dodaj tekst PDF",
+        "Pisanie po PDF",
+        "Nieedytowalny formularz",
+        "Tekst wektorowy"
+      ],
+      "seoTitle": "Pisanie po PDF za darmo — Formularze nieedytowalne online",
+      "seoDescription": "Kliknij w dowolnym miejscu, aby wpisać ostry tekst wektorowy na płaskich formularzach PDF za darmo w przeglądarce. Rozmiar i kolor lokalnie bez znaku wodnego.",
+      "keywords": [
+        "dodaj tekst do pdf za darmo",
+        "pisanie po pdf online",
+        "wypełnij nieedytowalny pdf",
+        "wstaw pole tekstowe w pdf"
+      ],
+      "featuredImageAlt": "Wpisywanie ostrego tekstu wektorowego bezpośrednio na wykropkowanych liniach nieedytowalnego formularza PDF",
+      "visualGuideAlt": "Instrukcja dodawania tekstu wektorowego na płaskim formularzu PDF z dopasowaniem rozmiaru, koloru i linii bazowej",
+      "visualGuideCaption": "Kliknij pustą linię, wpisz tekst wektorowy, wyrównaj linię bazową i pobierz PDF bez znaku wodnego.",
+      "excerpt": "Masz płaski formularz szkolny, kartę medyczną albo umowę PDF bez pól do kliknięcia? Dodaj ostry tekst wektorowy za darmo i bez znaku wodnego.",
+      "intro": [
+        "Trudno o bardziej irytującą sytuację niż otwarcie pilnego wniosku PDF, kliknięcie pola Imię i brak reakcji, bo plik jest płaski i nieedytowalny. Wtedy wydaje się, że pozostaje tylko wydruk, długopis i ponowne skanowanie.",
+        "Dzięki [Dodaj tekst do PDF](/add-text-to-pdf) wpisujesz odpowiedzi prosto w przeglądarce ostrą czcionką wektorową, dobierasz rozmiar oraz kolor i pobierasz gotowy plik z lokalnej pamięci bez znaku wodnego czy logowania."
+      ],
+      "sections": [
+        {
+          "heading": "Dodaj tekst, Wypełnij formularz czy Edytuj PDF online?",
+          "paragraphs": [
+            "Wybór odpowiedniego narzędzia oszczędza czas w zależności od budowy dokumentu:"
+          ],
+          "bullets": [
+            "Użyj [Dodaj tekst do PDF](/add-text-to-pdf), gdy chcesz wpisać dane nad wykropkowanymi liniami lub na płaskich formularzach.",
+            "Użyj [Wypełnij formularze PDF](/fill-pdf-forms), jeśli plik zawiera już aktywne pola AcroForm, pola wyboru lub listy.",
+            "Użyj [Edytuj PDF online](/edit-pdf), aby łączyć tekst z białym korektorem, zakreślaczem, rysunkiem lub kształtami.",
+            "Tekst nakładany unosi się nad tłem i nie przesuwa akapitów jak Word. Do przebudowy długich tekstów najpierw wybierz [PDF na Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Wyrównanie linii bazowej i rozmiar czcionki",
+              "paragraphs": [
+                "W wąskich rubrykach adresowych stosuj 9–11 pt, a w nagłówkach 14–18 pt. Daty DD / MM / RRRR rozdziel na osobne kliknięcia. W pismach oficjalnych używaj czerni lub grafitu (#111827), a w notatkach błękitu (#1D4ED8). Podpis dodasz w [Podpisz PDF online](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok po kroku: pisanie na płaskim formularzu PDF",
+          "paragraphs": [
+            "Uzupełnienie wniosku na komputerze, Chromebooku lub telefonie zajmuje poniżej dwóch minut:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Dodaj tekst do PDF](/add-text-to-pdf) i wczytaj plik PDF.",
+            "Krok 2: Przejdź do wybranej strony i kliknij dokładnie tam, gdzie ma znaleźć się odpowiedź.",
+            "Krok 3: Wpisz treść, dobierz rozmiar (najczęściej 10–12 pt) i kolor.",
+            "Krok 4: Przeciągnij napis, aby jego dół równo leżał nad linią bez dotykania ramek, i pobierz jeden gotowy PDF."
+          ]
+        },
+        {
+          "heading": "Rozwiązywanie problemów, czcionki i lokalna prywatność",
+          "paragraphs": [
+            "Biblioteka pdf-lib składa plik lokalnie w pamięci przeglądarki, więc dane podatkowe, medyczne i osobowe nie trafiają na serwery. Sprawdź wynik w powiększeniu 200%, a zbędne puste kartki usuń przez [Usuń strony PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Zablokowany plik? Najpierw odblokuj uprawniony dokument w [Odblokuj PDF](/unlock-pdf).",
+            "Za długie zdanie? Rozbij je na dwa kliknięcia lub zmniejsz czcionkę o 1–2 pt.",
+            "Błąd do zakrycia? Biały korektor w [Edytuj PDF online](/edit-pdf) nie chroni tajnych danych — użyj [Zamazywanie PDF](/redact-pdf).",
+            "Uwaga o czcionkach: standardowa Helvetica pewnie obsługuje znaki łacińskie; przed wysyłką oficjalną dokładnie sprawdź podgląd znaków spoza podstawowej łaciny."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jak pisać na płaskim PDF bez pól formularza?",
+          "answer": "Wgraj plik do Dodaj tekst do PDF, kliknij pustą linię, wpisz treść, dopasuj rozmiar i kolor oraz pobierz plik bez znaku wodnego."
+        },
+        {
+          "question": "Czy dodany tekst jest ostry w druku i wyszukiwalny?",
+          "answer": "Tak. Jest osadzany przez pdf-lib jako wektorowa czcionka Helvetica, dlatego zachowuje ostrość i działa z wyszukiwaniem Ctrl+F."
+        },
+        {
+          "question": "Czy mogę wypełnić wiele stron bez usuwania linii?",
+          "answer": "Tak. Przełączaj strony przed jednym eksportem; tekst leży nad oryginalnymi liniami i ramkami, nie zakrywając ich."
+        }
+      ],
+      "conclusion": [
+        "Płaskie formularze PDF nie wymagają już drukarki. Otwórz [Dodaj tekst do PDF](/add-text-to-pdf), wyrównaj tekst lokalnie i złóż podpis przez [Podpisz PDF online](/sign-pdf)."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "id",
+      "slug": "tambah-teks-ke-pdf-mengetik-formulir",
+      "title": "Cara Menulis di PDF Gratis Online (Termasuk Formulir Non-Interaktif)",
+      "shortTitle": "Tambah Teks ke PDF",
+      "category": "Panduan Pengeditan",
+      "tags": [
+        "Tambah Teks PDF",
+        "Menulis di PDF",
+        "Formulir Datar",
+        "Teks Vektor"
+      ],
+      "seoTitle": "Menulis di PDF Gratis — Tambah Teks ke Formulir Datar",
+      "seoDescription": "Klik untuk mengetik teks vektor tajam pada formulir PDF datar gratis di browser. Atur ukuran & warna secara lokal tanpa watermark atau unggahan.",
+      "keywords": [
+        "tambah teks ke pdf gratis",
+        "menulis di pdf online",
+        "isi formulir pdf tidak bisa diedit",
+        "sisipkan kotak teks pdf"
+      ],
+      "featuredImageAlt": "Mengetik teks vektor tajam tepat di atas garis titik-titik pada formulir PDF datar yang tidak dapat diisi",
+      "visualGuideAlt": "Panduan langkah menambahkan teks vektor di formulir PDF datar dengan pengaturan ukuran, warna, dan garis dasar",
+      "visualGuideCaption": "Klik garis kosong mana saja, ketik teks vektor tajam, sejajarkan garis dasar, lalu unduh tanpa watermark.",
+      "excerpt": "Menemukan izin sekolah, formulir medis, atau kontrak PDF datar yang tidak bisa diklik? Tambahkan teks vektor tajam secara gratis tanpa watermark.",
+      "intro": [
+        "Formulir PDF datar tanpa kolom klik sering memaksa pengguna mencetak, menulis tangan, lalu memindai ulang.",
+        "Lewat [Tambah Teks ke PDF](/add-text-to-pdf), ketik teks vektor tajam di browser dan unduh lokal tanpa watermark."
+      ],
+      "sections": [
+        {
+          "heading": "Pilih Tambah Teks, Isi Formulir, atau Edit PDF Online?",
+          "paragraphs": [
+            "Memilih alat yang sesuai sejak awal akan menghemat banyak langkah:"
+          ],
+          "bullets": [
+            "Gunakan [Tambah Teks ke PDF](/add-text-to-pdf) untuk mengetik di garis titik-titik, kuitansi, atau formulir datar tanpa kolom.",
+            "Gunakan [Isi Formulir PDF](/fill-pdf-forms) bila dokumen sudah berisi kotak AcroForm, kotak centang, atau menu dropdown interaktif.",
+            "Gunakan [Edit PDF Online](/edit-pdf) jika ingin memadukan teks dengan korektor putih, stabilo, coretan, atau bentuk.",
+            "Teks overlay melayang di atas latar dan tidak menggeser paragraf asli seperti Word. Untuk mengubah paragraf panjang, gunakan [PDF ke Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Tips Ukuran Font dan Perataan agar Terlihat Profesional",
+              "paragraphs": [
+                "Gunakan 9–11 pt pada kotak alamat sempit atau tabel, serta 14–18 pt pada judul. Pecah tanggal (HH / BB / TTTT) menjadi beberapa klik terpisah. Pakai hitam atau abu tua (#111827) untuk berkas resmi dan biru (#1D4ED8) untuk catatan, lalu tandatangani di [Tanda Tangani PDF Online](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Mengetik pada PDF Datar",
+          "paragraphs": [
+            "Mengisi formulir di komputer, Chromebook, atau ponsel selesai dalam kurang dari dua menit:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Tambah Teks ke PDF](/add-text-to-pdf) dan masukkan berkas PDF Anda.",
+            "Langkah 2: Buka halaman tujuan lalu klik tepat pada ruang atau garis jawaban.",
+            "Langkah 3: Ketik isi, pilih ukuran (umumnya 10–12 pt) serta warna tinta.",
+            "Langkah 4: Geser teks agar bagian bawah huruf duduk rapi di atas garis tanpa menyentuh tepi, lalu unduh satu PDF utuh."
+          ]
+        },
+        {
+          "heading": "Mengatasi Kendala, Batas Font, dan Privasi Lokal",
+          "paragraphs": [
+            "Karena pdf-lib menyusun teks vektor sepenuhnya di memori browser, data pajak, medis, dan pribadi tidak pernah diunggah ke server mana pun. Periksa hasil pada zoom 200% sebelum mengirim, dan hapus lembar kosong tambahan lewat [Hapus Halaman PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Dokumen terkunci? Buka dulu PDF resmi yang Anda miliki izinnya di [Buka Kunci PDF](/unlock-pdf).",
+            "Kalimat melewati kotak? Bagi menjadi dua klik terpisah atau turunkan ukuran 1–2 pt.",
+            "Menutup salah ketik? Korektor putih di [Edit PDF Online](/edit-pdf) bukan untuk rahasia — selalu pakai [Sensor PDF](/redact-pdf).",
+            "Catatan font: Helvetica standar mendukung karakter Latin secara andal; selalu periksa pratinjau aksara non-Latin seperti Arab atau Hindi sebelum pengiriman resmi."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bagaimana cara mengetik di PDF datar tanpa kolom klik?",
+          "answer": "Unggah berkas ke Tambah Teks ke PDF, klik garis kosong, ketik jawaban, atur ukuran dan warna, lalu unduh tanpa watermark."
+        },
+        {
+          "question": "Apakah teks yang ditambahkan tajam dan bisa dicari?",
+          "answer": "Ya. Teks tertanam sebagai vektor Helvetica melalui pdf-lib sehingga tetap tajam saat dicetak dan dapat dicari dengan Ctrl+F."
+        },
+        {
+          "question": "Bisakah mengisi banyak halaman tanpa menghapus garis asli?",
+          "answer": "Bisa. Pindah antarhalaman sebelum mengunduh satu PDF gabungan; teks berada di atas garis sehingga bingkai asli tetap tampak."
+        }
+      ],
+      "conclusion": [
+        "Formulir PDF datar kini tidak lagi membutuhkan printer atau pemindai. Buka [Tambah Teks ke PDF](/add-text-to-pdf) untuk mengetik rapi secara lokal, lalu akhiri dengan [Tanda Tangani PDF Online](/sign-pdf)."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "th",
+      "slug": "phim-khokhwam-bon-pdf-baepfom-guide",
+      "title": "วิธีพิมพ์ข้อความบน PDF ฟรีออนไลน์ (รองรับแบบฟอร์มที่พิมพ์ไม่ได้)",
+      "shortTitle": "เพิ่มข้อความลง PDF",
+      "category": "คู่มือการแก้ไข",
+      "tags": [
+        "เพิ่มข้อความ PDF",
+        "พิมพ์บน PDF",
+        "แบบฟอร์มแก้ไขไม่ได้",
+        "ข้อความเวกเตอร์"
+      ],
+      "seoTitle": "พิมพ์ข้อความบน PDF ฟรี — กรอกแบบฟอร์มที่คลิกไม่ได้",
+      "seoDescription": "คลิกตรงไหนก็ได้เพื่อพิมพ์ข้อความเวกเตอร์คมชัดลงแบบฟอร์ม PDF แบบเรียบฟรีในเบราว์เซอร์ ปรับขนาด สี และตำแหน่งได้ในเครื่อง ไร้ลายน้ำและไม่อัปโหลดไฟล์",
+      "keywords": [
+        "เพิ่มข้อความใน pdf ฟรี",
+        "พิมพ์บน pdf ออนไลน์",
+        "กรอกแบบฟอร์ม pdf ที่พิมพ์ไม่ได้",
+        "ใส่กล่องข้อความ pdf ฟรี"
+      ],
+      "featuredImageAlt": "การพิมพ์ข้อความเวกเตอร์ที่จัดแนวอย่างเรียบร้อยบนเส้นประของแบบฟอร์ม PDF แบบเรียบที่ไม่สามารถคลิกกรอกได้",
+      "visualGuideAlt": "คู่มือภาพแสดงวิธีเพิ่มข้อความเวกเตอร์บนแบบฟอร์ม PDF พร้อมการปรับขนาด สี และแนวเส้นบรรทัด",
+      "visualGuideCaption": "คลิกบนเส้นว่าง พิมพ์ข้อความเวกเตอร์คมชัด จัดแนวเส้นบรรทัด แล้วดาวน์โหลด PDF แบบไม่มีลายน้ำได้ทันที",
+      "excerpt": "ติดปัญหากับใบขออนุญาตโรงเรียน แบบฟอร์มการแพทย์ หรือสัญญา PDF แบบเรียบที่คลิกกรอกไม่ได้ใช่ไหม? วางข้อความเวกเตอร์คมชัดได้ฟรีแบบไม่มีลายน้ำ",
+      "intro": [
+        "แบบฟอร์ม PDF แบบเรียบที่คลิกกรอกไม่ได้มักทำให้หลายคนต้องพิมพ์ออกมาเขียนปากกาแล้วสแกนกลับเข้าไปใหม่",
+        "ด้วย [เพิ่มข้อความลง PDF](/add-text-to-pdf) คุณพิมพ์ตัวอักษรเวกเตอร์คมชัดในเบราว์เซอร์ ปรับขนาดและสี แล้วดาวน์โหลดจากเครื่องได้ฟรีไร้ลายน้ำ"
+      ],
+      "sections": [
+        {
+          "heading": "เลือกใช้เพิ่มข้อความ กรอกฟอร์ม หรือแก้ไข PDF?",
+          "paragraphs": [
+            "เลือกให้ตรงกับโครงสร้างไฟล์เพื่อประหยัดเวลา:"
+          ],
+          "bullets": [
+            "[เพิ่มข้อความลง PDF](/add-text-to-pdf): สำหรับเส้นประ ใบเสร็จ และแบบฟอร์มแบบเรียบที่ไม่มีช่องกรอก",
+            "[กรอกแบบฟอร์ม PDF](/fill-pdf-forms): สำหรับไฟล์ที่มีช่อง AcroForm เช็กบ็อกซ์ หรือเมนูดรอปดาวน์",
+            "[แก้ไข PDF ออนไลน์](/edit-pdf): เมื่อต้องใช้แถบขาว ไฮไลต์ เส้นวาด และรูปทรงร่วมด้วย",
+            "ข้อความจะลอยทับด้านบนไม่ขยับย่อหน้าเดิม หากแก้ข้อความยาวให้แปลงด้วย [PDF เป็น Word](/pdf-to-word) ก่อน"
+          ],
+          "subsections": [
+            {
+              "heading": "เคล็ดลับขนาดฟอนต์และการจัดแนว",
+              "paragraphs": [
+                "ช่องที่อยู่แคบใช้ 9–11 pt ส่วนหัวข้อใช้ 14–18 pt แยกกรอกวันที่ทีละช่องเพื่อความสวยงาม ใช้สีดำสำหรับเอกสารทางการ และเซ็นชื่อต่อที่ [เซ็น PDF ออนไลน์](/sign-pdf)"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "วิธีพิมพ์ลงแบบฟอร์ม PDF แบบเรียบใน 4 ขั้นตอน",
+          "paragraphs": [
+            "ทำได้ทั้งคอมพิวเตอร์และมือถือในไม่ถึงสองนาที:"
+          ],
+          "bullets": [
+            "ขั้นตอน 1: เปิด [เพิ่มข้อความลง PDF](/add-text-to-pdf) แล้วเลือกไฟล์ PDF",
+            "ขั้นตอน 2: ไปหน้าที่ต้องการแล้วคลิกตรงเส้นว่าง",
+            "ขั้นตอน 3: พิมพ์ข้อความ เลือกขนาด (ทั่วไป 10–12 pt) และสีหมึก",
+            "ขั้นตอน 4: ลากจัดแนวให้พอดีเหนือเส้นบรรทัดแล้วดาวน์โหลดเป็นไฟล์เดียว"
+          ]
+        },
+        {
+          "heading": "ความเป็นส่วนตัว ข้อจำกัดฟอนต์ และการแก้ปัญหา",
+          "paragraphs": [
+            "pdf-lib ประมวลผลในหน่วยความจำเบราว์เซอร์โดยตรง ข้อมูลภาษีและข้อมูลส่วนตัวไม่ถูกส่งออก ก่อนส่งควรตรวจที่ซูม 200% และลบหน้าว่างเกินด้วย [ลบหน้า PDF](/delete-pdf-pages)"
+          ],
+          "bullets": [
+            "ไฟล์ล็อกใช้ [ปลดล็อก PDF](/unlock-pdf) ก่อนด้วยรหัสที่คุณมีสิทธิ์",
+            "ข้อมูลลับต้องใช้ [ปกปิดข้อมูล PDF](/redact-pdf) ไม่ใช่แถบขาว",
+            "Helvetica มาตรฐานเหมาะกับอักษรละติน ควรตรวจตัวอย่างภาษาไทยก่อนยื่นเอกสารจริง"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "จะพิมพ์ลง PDF แบบเรียบที่คลิกไม่ได้อย่างไร?",
+          "answer": "เปิดไฟล์ในเพิ่มข้อความลง PDF คลิกเส้นว่าง พิมพ์ ปรับขนาดสี แล้วดาวน์โหลดได้โดยไม่มีลายน้ำ"
+        },
+        {
+          "question": "ข้อความที่เพิ่มคมชัดและค้นหาได้ไหม?",
+          "answer": "อักษรละตินฝังแบบเวกเตอร์ Helvetica จึงคมชัดเมื่อพิมพ์และค้นหาด้วย Ctrl+F ได้"
+        },
+        {
+          "question": "พิมพ์หลายหน้าแล้วเส้นเดิมจะหายไหม?",
+          "answer": "ไม่หาย ข้อความวางทับด้านบนและรวมดาวน์โหลดได้ในไฟล์เดียว"
+        }
+      ],
+      "conclusion": [
+        "เปิด [เพิ่มข้อความลง PDF](/add-text-to-pdf) เพื่อกรอกแบบฟอร์มในเครื่องอย่างสะอาดตา และเซ็นชื่อต่อได้ที่ [เซ็น PDF ออนไลน์](/sign-pdf)"
+      ],
+      "readTime": "5 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "vi",
+      "slug": "them-van-ban-vao-pdf-go-tren-bieu-mau",
+      "title": "Cách gõ chữ lên PDF miễn phí (kể cả biểu mẫu không thể chỉnh sửa)",
+      "shortTitle": "Thêm văn bản vào PDF",
+      "category": "Hướng dẫn chỉnh sửa",
+      "tags": [
+        "Thêm văn bản PDF",
+        "Gõ chữ trên PDF",
+        "Biểu mẫu phẳng",
+        "Chữ vector"
+      ],
+      "seoTitle": "Gõ chữ lên PDF miễn phí — Thêm văn bản vào biểu mẫu",
+      "seoDescription": "Nhấp bất kỳ đâu để gõ chữ vector sắc nét lên biểu mẫu PDF phẳng miễn phí ngay trên trình duyệt. Tùy chỉnh cỡ chữ, màu sắc cục bộ không watermark.",
+      "keywords": [
+        "thêm văn bản vào pdf miễn phí",
+        "gõ chữ trên pdf online",
+        "điền biểu mẫu pdf không chỉnh sửa được",
+        "chèn hộp văn bản vào pdf"
+      ],
+      "featuredImageAlt": "Gõ văn bản vector sắc nét căn chỉnh ngay trên các dòng kẻ chấm của biểu mẫu PDF phẳng không thể chỉnh sửa",
+      "visualGuideAlt": "Hướng dẫn thêm văn bản vector vào biểu mẫu PDF phẳng cùng cách chỉnh cỡ chữ, màu và đường cơ sở",
+      "visualGuideCaption": "Nhấp dòng trống, gõ chữ vector rõ nét, căn sát đường kẻ rồi tải tệp PDF không dính hình mờ.",
+      "excerpt": "Bạn gặp phiếu học sinh, tờ khai y tế hay hợp đồng PDF phẳng không thể nhấp để gõ? Thêm chữ vector rõ nét miễn phí, không watermark.",
+      "intro": [
+        "Mở biểu mẫu PDF phẳng mà không nhấp gõ được khiến nhiều người phải in giấy viết tay.",
+        "Với [Thêm văn bản vào PDF](/add-text-to-pdf), gõ chữ vector rõ nét cục bộ ngay trên trình duyệt, không watermark."
+      ],
+      "sections": [
+        {
+          "heading": "Khi nào dùng Thêm văn bản, Điền biểu mẫu hay Sửa PDF?",
+          "paragraphs": [
+            "Chọn đúng công cụ giúp bạn xử lý nhanh hơn theo cấu trúc tệp:"
+          ],
+          "bullets": [
+            "[Thêm văn bản vào PDF](/add-text-to-pdf): dòng kẻ chấm, tờ khai phẳng.",
+            "[Điền biểu mẫu PDF](/fill-pdf-forms): ô AcroForm và danh sách chọn.",
+            "[Chỉnh sửa PDF online](/edit-pdf): kết hợp che trắng, tô sáng, hình.",
+            "Sửa đoạn dài dùng [PDF sang Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Mẹo căn chỉnh và cỡ chữ gọn đẹp",
+              "paragraphs": [
+                "Dùng 9–11 pt cho ô nhỏ, 14–18 pt cho tiêu đề, rồi ký ở [Ký PDF online](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước gõ chữ lên biểu mẫu PDF phẳng",
+          "paragraphs": [
+            "Thao tác trên máy tính, Chromebook hay điện thoại chưa đầy hai phút:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Thêm văn bản vào PDF](/add-text-to-pdf) và tải tệp PDF lên.",
+            "Bước 2: Chọn trang cần điền rồi nhấp đúng vị trí dòng trống.",
+            "Bước 3: Gõ nội dung, chọn cỡ chữ (thường 10–12 pt) và màu mực.",
+            "Bước 4: Kéo chữ nằm gọn trên dòng kẻ không đè khung, sau đó tải tệp PDF hoàn chỉnh."
+          ]
+        },
+        {
+          "heading": "Khắc phục lỗi, giới hạn phông và bảo mật cục bộ",
+          "paragraphs": [
+            "Do pdf-lib xử lý trực tiếp trong bộ nhớ trình duyệt, dữ liệu thuế, y tế và cá nhân không rời khỏi thiết bị. Kiểm tra lại ở mức 200% trước khi gửi và xóa trang trắng thừa bằng [Xóa trang PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Tệp khóa: mở trước tại [Mở khóa PDF](/unlock-pdf).",
+            "Dữ liệu mật: dùng [Che mật PDF](/redact-pdf).",
+            "Helvetica chuẩn cho Latin; kiểm tra dấu tiếng Việt trước khi gửi."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Làm sao gõ lên PDF phẳng không có ô nhập?",
+          "answer": "Tải tệp vào Thêm văn bản vào PDF, nhấp dòng trống, gõ, chỉnh cỡ màu rồi tải xuống không watermark."
+        },
+        {
+          "question": "Chữ thêm vào có sắc nét và tìm kiếm được không?",
+          "answer": "Có. Chữ nhúng dạng vector Helvetica qua pdf-lib nên sắc nét khi in và tìm được bằng Ctrl+F."
+        },
+        {
+          "question": "Có thể điền nhiều trang mà không mất dòng kẻ gốc?",
+          "answer": "Có. Chuyển trang trước khi xuất một tệp duy nhất; chữ nằm bên trên nên dòng kẻ cũ vẫn rõ ràng."
+        }
+      ],
+      "conclusion": [
+        "Biểu mẫu không chỉnh sửa được không còn bắt bạn phải in giấy. Mở [Thêm văn bản vào PDF](/add-text-to-pdf) để thao tác cục bộ rồi ký bằng [Ký PDF online](/sign-pdf)."
+      ],
+      "readTime": "5 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "sv",
+      "slug": "lagg-till-text-i-pdf-skriva-pa-blanketter",
+      "title": "Hur man skriver i en PDF gratis online (även icke-ifyllbara blanketter)",
+      "shortTitle": "Lägg till text i PDF",
+      "category": "Redigeringsguider",
+      "tags": [
+        "Lägg till text PDF",
+        "Skriva i PDF",
+        "Icke-ifyllbar blankett",
+        "Vektortext"
+      ],
+      "seoTitle": "Skriva i en PDF gratis — Icke-ifyllbara blanketter online",
+      "seoDescription": "Klicka var som helst för att skriva skarp vektortext på platta PDF-blanketter gratis i webbläsaren. Ändra storlek och färg lokalt utan vattenstämpel.",
+      "keywords": [
+        "lägga till text i pdf gratis",
+        "skriva i pdf online",
+        "fylla i icke ifyllbar pdf",
+        "infoga textruta i pdf"
+      ],
+      "featuredImageAlt": "Inmatning av skarp vektortext direkt på de prickade raderna i en platt PDF-blankett",
+      "visualGuideAlt": "Stegvis guide för att placera vektortext på platta PDF-blanketter med storlek, färg och baslinje",
+      "visualGuideCaption": "Klicka på en tom rad, skriv skarp vektortext, linjera baslinjen och ladda ner utan vattenstämpel.",
+      "excerpt": "Fastnat med en skolblankett, hälsodeklaration eller ett hyresavtal i PDF utan klickbara fält? Lägg till skarp vektortext gratis utan vattenstämpel.",
+      "intro": [
+        "Få saker irriterar lika mycket som att öppna en viktig PDF-blankett, klicka på namnfältet och upptäcka att inget händer eftersom filen är platt. Utan interaktiva fält känns skrivare och penna som enda utvägen.",
+        "Med [Lägg till text i PDF](/add-text-to-pdf) skriver du direkt i webbläsaren med skarp vektortypografi, väljer storlek och färg och laddar ner lokalt utan vattenstämpel eller konto."
+      ],
+      "sections": [
+        {
+          "heading": "Lägg till text, Fyll i formulär eller Redigera PDF?",
+          "paragraphs": [
+            "Rätt verktyg från början sparar tid beroende på hur din PDF är uppbyggd:"
+          ],
+          "bullets": [
+            "Använd [Lägg till text i PDF](/add-text-to-pdf) för prickade linjer, kvitton och platta blanketter utan fält.",
+            "Använd [Fyll i PDF-formulär](/fill-pdf-forms) om det redan finns klickbara AcroForm-fält, kryssrutor eller rullgardinsmenyer.",
+            "Använd [Redigera PDF online](/edit-pdf) när du vill kombinera text med vit täckning, överstrykning, frihand eller former.",
+            "Överlagrad text ligger ovanpå sidan och flödar inte om stycken som Word. För längre textändringar använder du [PDF till Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Tips för baslinje och teckenstorlek",
+              "paragraphs": [
+                "Håll trånga adressrutor och tabellceller på 9–11 pt och rubriker på 14–18 pt. Dela upp datum (DD / MM / ÅÅÅÅ) i separata klick. Välj svart eller mörkgrått (#111827) i officiella dokument och blått (#1D4ED8) för anteckningar, och signera sedan i [Signera PDF online](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg för steg: skriva på en platt PDF-blankett",
+          "paragraphs": [
+            "Att fylla i på dator, Chromebook eller mobil tar under två minuter:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Lägg till text i PDF](/add-text-to-pdf) och ladda in din PDF-fil.",
+            "Steg 2: Gå till rätt sida och klicka exakt där svaret ska placeras.",
+            "Steg 3: Skriv texten, välj storlek (ofta 10–12 pt) och bläckfärg.",
+            "Steg 4: Dra blocket så bokstävernas underkant vilar strax ovanför linjen utan att krocka med ramar och spara filen."
+          ]
+        },
+        {
+          "heading": "Felsökning, teckensnitt och lokal integritet",
+          "paragraphs": [
+            "Eftersom pdf-lib bygger allt lokalt i webbläsarens minne lämnar skatte-, sjukvårds- eller personuppgifter aldrig din enhet. Granska filen i 200 % zoom före utskick och ta bort tomma extrablad via [Ta bort PDF-sidor](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Låst fil? Lås upp behöriga dokument först med [Lås upp PDF](/unlock-pdf).",
+            "För lång mening? Dela upp den i två klick eller minska storleken med 1–2 pt.",
+            "Täcka stavfel? Vitt fält i [Redigera PDF online](/edit-pdf) skyddar inte hemligheter — använd [Maskera PDF](/redact-pdf).",
+            "Teckensnittsgräns: standard Helvetica hanterar latinska tecken säkert; kontrollera förhandsvisningen noga för icke-latinska skriftspråk."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Hur skriver jag i en platt PDF utan klickbara fält?",
+          "answer": "Ladda upp filen i Lägg till text i PDF, klicka på en tom rad, skriv, anpassa storlek och färg och ladda ner utan vattenstämpel."
+        },
+        {
+          "question": "Blir den tillagda texten skarp och sökbar?",
+          "answer": "Ja. Den bäddas in som vektorbaserad Helvetica via pdf-lib så att utskrifter förblir skarpa och Ctrl+F fungerar."
+        },
+        {
+          "question": "Kan jag fylla i flera sidor utan att radera linjerna?",
+          "answer": "Ja. Byt sida innan du laddar ner en samlad PDF; originallinjer och ramar förblir synliga under texten."
+        }
+      ],
+      "conclusion": [
+        "Icke-ifyllbara blanketter behöver inte längre skrivas ut. Öppna [Lägg till text i PDF](/add-text-to-pdf), placera vektortext lokalt och avsluta med [Signera PDF online](/sign-pdf)."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "ca",
+      "slug": "escriure-en-pdf-afegir-text-formularis",
+      "title": "Com escriure en un PDF gratis en línia (formularis no editables)",
+      "shortTitle": "Afegir text a PDF",
+      "category": "Guies d'edició",
+      "tags": [
+        "Afegir text PDF",
+        "Escriure en PDF",
+        "Formularis plans",
+        "Text vectorial"
+      ],
+      "seoTitle": "Escriure en un PDF gratis — Formularis no editables",
+      "seoDescription": "Fes clic a qualsevol línia per escriure text vectorial nítid en formularis PDF plans gratis al navegador. Ajusta mida i color en local sense marques d'aigua.",
+      "keywords": [
+        "escriure en pdf gratis",
+        "afegir text a pdf en línia",
+        "omplir pdf no editable",
+        "inserir quadre de text pdf"
+      ],
+      "featuredImageAlt": "Escriptura de text vectorial alineat directament sobre les línies punteades d'un formulari PDF pla no editable",
+      "visualGuideAlt": "Guia visual per posar text vectorial en formularis PDF plans ajustant mida, color i línia base",
+      "visualGuideCaption": "Fes clic en una línia buida, escriu text vectorial nítid, alinea la base i descarrega sense marques d'aigua.",
+      "excerpt": "Tens una autorització escolar, fitxa mèdica o sol·licitud PDF plana on no pots escriure? Afegeix text vectorial nítid a qualsevol línia gratis i sense marques.",
+      "intro": [
+        "Quan un formulari PDF no respon en clicar significa que és pla i sense camps actius, obligant sovint a imprimir.",
+        "Amb [Afegir text a PDF](/add-text-to-pdf) escrius text vectorial nítid en local sense marques d'aigua."
+      ],
+      "sections": [
+        {
+          "heading": "Quan usar Afegir text, Omplir formularis o Editar PDF?",
+          "paragraphs": [
+            "Triar l'eina correcta estalvia passos segons l'estructura del fitxer:"
+          ],
+          "bullets": [
+            "[Afegir text a PDF](/add-text-to-pdf): línies punteades i formularis plans.",
+            "[Omplir formularis PDF](/fill-pdf-forms): camps AcroForm interactius.",
+            "[Editar PDF en línia](/edit-pdf): text amb corrector blanc i formes.",
+            "Per reescriure paràgrafs usa [PDF a Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Consells d'alineació i mida per a un acabat professional",
+              "paragraphs": [
+                "Usa 9–11 pt en cel·les estretes i 14–18 pt en títols. Signa a [Signar PDF en línia](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas per escriure en un PDF no editable",
+          "paragraphs": [
+            "Omplir un formulari pla en ordinador, Chromebook o mòbil triga menys de dos minuts:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Afegir text a PDF](/add-text-to-pdf) i carrega el formulari PDF.",
+            "Pas 2: Ves a la pàgina desitjada i fes clic exactament sobre la línia o casella.",
+            "Pas 3: Escriu les dades, tria mida (10–12 pt habitualment) i color de tinta.",
+            "Pas 4: Arrossega el quadre per alinear la base de les lletres sense tocar vores i descarrega el PDF unificat."
+          ]
+        },
+        {
+          "heading": "Solució de problemes, límits de font i privadesa local",
+          "paragraphs": [
+            "Com que pdf-lib processa el document dins la memòria del navegador, les dades fiscals, mèdiques o personals no s'envien a cap servidor. Revisa el fitxer al 200 % abans d'enviar-lo i treu fulls sobrants amb [Eliminar pàgines PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "PDF bloquejat? Desbloqueja còpies autoritzades abans amb [Desbloquejar PDF](/unlock-pdf).",
+            "Text massa llarg? Divideix-lo en dos blocs o redueix la mida 1–2 pt.",
+            "Cal cobrir una errada? Usa el blanc a [Editar PDF en línia](/edit-pdf), però mai per a secrets: usa [Censurar PDF](/redact-pdf).",
+            "Cobertura de fonts: Helvetica estàndard cobreix caràcters llatins amb fiabilitat; comprova les previsualitzacions d'escriptures no llatines abans d'enviar."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Com escriure en un PDF pla sense camps interactius?",
+          "answer": "Puja el fitxer a Afegir text a PDF, clica qualsevol espai buit, escriu, ajusta mida i color i descarrega sense marques d'aigua."
+        },
+        {
+          "question": "El text afegit es veu nítid i es pot cercar?",
+          "answer": "Sí. S'incrusta com a text vectorial Helvetica amb pdf-lib, mantenint nitidesa en imprimir i cerca amb Ctrl+F."
+        },
+        {
+          "question": "Puc escriure en diverses pàgines sense esborrar les línies?",
+          "answer": "Sí. Canvia de pàgina abans de descarregar un únic PDF; el text queda damunt sense tapar les línies originals."
+        }
+      ],
+      "conclusion": [
+        "Els formularis no editables ja no requereixen impressora. Obre [Afegir text a PDF](/add-text-to-pdf), alinea text vectorial en local i signa amb [Signar PDF en línia](/sign-pdf)."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "bg",
+      "slug": "dobavyane-na-tekst-v-pdf-formulyari",
+      "title": "Как да пишете в PDF безплатно онлайн (и върху нередактируеми форми)",
+      "shortTitle": "Добави текст в PDF",
+      "category": "Ръководства за редакция",
+      "tags": [
+        "Добави текст PDF",
+        "Писане в PDF",
+        "Плоски формуляри",
+        "Векторен текст"
+      ],
+      "seoTitle": "Писане в PDF безплатно — Нередактируеми формуляри онлайн",
+      "seoDescription": "Щракнете навсякъде, за да въведете ясен векторен текст върху плоски PDF формуляри безплатно в браузъра. Размер и цвят локално без водни знаци.",
+      "keywords": [
+        "добавяне на текст в pdf безплатно",
+        "писане върху pdf онлайн",
+        "попълване на нередактируем pdf",
+        "вмъкване на текстово поле pdf"
+      ],
+      "featuredImageAlt": "Въвеждане на векторен текст директно върху пунктираните линии на плосък нередактируем PDF формуляр",
+      "visualGuideAlt": "Стъпка по стъпка ръководство за поставяне на векторен текст върху плоски PDF формуляри",
+      "visualGuideCaption": "Кликнете върху празен ред, напишете ясен векторен текст, подравнете основата и изтеглете без воден знак.",
+      "excerpt": "Имате училищна декларация, медицинска бланка или договор в PDF без активни полета? Добавете ясен векторен текст безплатно и без водни знаци.",
+      "intro": [
+        "Отварянето на спешен PDF формуляр, кликването върху реда за Име и липсата на реакция са познато неудобство при плоските документи без полета. Тогава сякаш остават само принтерът, химикалката и скенерът.",
+        "С [Добавяне на текст в PDF](/add-text-to-pdf) пишете директно в браузъра с ясен векторен шрифт, задавате размер и цвят и изтегляте файла от локалната памет без водни знаци и регистрация."
+      ],
+      "sections": [
+        {
+          "heading": "Добавяне на текст, Попълване на форми или Редактиране на PDF?",
+          "paragraphs": [
+            "Правилният избор на инструмент спестява време според структурата на файла:"
+          ],
+          "bullets": [
+            "Използвайте [Добавяне на текст в PDF](/add-text-to-pdf) за пунктирани редове, разписки и плоски бланки.",
+            "Използвайте [Попълване на PDF формуляри](/fill-pdf-forms), когато вече има интерактивни AcroForm полета, отметки или менюта.",
+            "Използвайте [Редактиране на PDF онлайн](/edit-pdf) за съчетаване на текст с бял коректор, маркер, чертане или форми.",
+            "Наложеният текст стои над фона и не пренарежда абзаците като Word. За дълги текстове първо конвертирайте с [PDF към Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Съвети за подравняване и размер на шрифта",
+              "paragraphs": [
+                "За тесни адресни полета ползвайте 9–11 pt, а за заглавия — 14–18 pt. Разделете датите ДД / ММ / ГГГГ на отделни кликове. В официални документи избирайте черно или тъмносиво (#111827), а за бележки — синьо (#1D4ED8). После подпишете чрез [Подписване на PDF онлайн](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Стъпка по стъпка: писане върху плосък PDF формуляр",
+          "paragraphs": [
+            "Попълването на компютър, Chromebook или телефон отнема под две минути:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Добавяне на текст в PDF](/add-text-to-pdf) и качете PDF документа.",
+            "Стъпка 2: Отидете на нужната страница и щракнете точно върху празната линия.",
+            "Стъпка 3: Въведете текста, изберете размер (обикновено 10–12 pt) и цвят.",
+            "Стъпка 4: Плъзнете надписа така, че долният край да лежи над линията без да докосва рамките, и изтеглете един PDF."
+          ]
+        },
+        {
+          "heading": "Чести проблеми, шрифтове и локална поверителност",
+          "paragraphs": [
+            "Тъй като pdf-lib обработва всичко локално в браузъра, данъчните, здравните и личните данни не напускат устройството ви. Проверете при 200% увеличение преди изпращане и изтрийте празните страници с [Изтриване на PDF страници](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Заключен файл? Отключете разрешените копия първо през [Отключване на PDF](/unlock-pdf).",
+            "Твърде дълъг ред? Разделете го на два блока или намалете шрифта с 1–2 pt.",
+            "Скриване на грешка? Белият коректор в [Редактиране на PDF онлайн](/edit-pdf) не е за тайни данни — ползвайте [Редактиране с изтриване (Redact PDF)](/redact-pdf).",
+            "Шрифтове: стандартният Helvetica поддържа латиница надеждно; проверявайте кирилицата и други нелатински шрифтове в прегледа преди официално подаване."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Как да пиша в плосък PDF без активни полета?",
+          "answer": "Качете файла в Добавяне на текст в PDF, кликнете върху празен ред, напишете текста, настройте размер и цвят и изтеглете без воден знак."
+        },
+        {
+          "question": "Остава ли добавеният текст ясен и търсим?",
+          "answer": "Да. Вгражда се чрез pdf-lib като векторен Helvetica, така че при печат е ясен и се търси с Ctrl+F."
+        },
+        {
+          "question": "Мога ли да попълня няколко страници без да изтривам линиите?",
+          "answer": "Да. Превключвайте страниците преди еднократното изтегляне; линиите отдолу остават видими."
+        }
+      ],
+      "conclusion": [
+        "Нередактируемите PDF форми вече не изискват принтер. Отворете [Добавяне на текст в PDF](/add-text-to-pdf), подравнете локално и подпишете с [Подписване на PDF онлайн](/sign-pdf)."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "el",
+      "slug": "prosthesi-keimenou-se-pdf-formes",
+      "title": "Πώς να γράψετε σε PDF δωρεάν (ακόμη και σε μη επεξεργάσιμες φόρμες)",
+      "shortTitle": "Προσθήκη κειμένου PDF",
+      "category": "Οδηγοί επεξεργασίας",
+      "tags": [
+        "Προσθήκη κειμένου PDF",
+        "Γραφή σε PDF",
+        "Επίπεδες φόρμες",
+        "Διανυσματικό κείμενο"
+      ],
+      "seoTitle": "Γράψτε σε PDF δωρεάν — Μη επεξεργάσιμες φόρμες online",
+      "seoDescription": "Κάντε κλικ οπουδήποτε για να γράψετε καθαρό διανυσματικό κείμενο σε επίπεδες φόρμες PDF δωρεάν στον browser. Μέγεθος και χρώμα τοπικά χωρίς υδατογραφήματα.",
+      "keywords": [
+        "προσθήκη κειμένου σε pdf δωρεάν",
+        "πώς να γράψω σε pdf online",
+        "συμπλήρωση μη επεξεργάσιμης φόρμας pdf",
+        "εισαγωγή πλαισίου κειμένου pdf"
+      ],
+      "featuredImageAlt": "Πληκτρολόγηση καθαρού διανυσματικού κειμένου πάνω στις διακεκομμένες γραμμές επίπεδης φόρμας PDF",
+      "visualGuideAlt": "Οδηγός τοποθέτησης διανυσματικού κειμένου σε επίπεδες φόρμες PDF με ρύθμιση μεγέθους, χρώματος και βάσης",
+      "visualGuideCaption": "Κάντε κλικ σε κενή γραμμή, γράψτε καθαρό κείμενο, ευθυγραμμίστε τη βάση και κατεβάστε χωρίς υδατογράφημα.",
+      "excerpt": "Έχετε μια σχολική δήλωση, ιατρικό δελτίο ή μισθωτήριο PDF χωρίς πεδία κλικ; Προσθέστε διανυσματικό κείμενο δωρεάν χωρίς υδατογράφημα.",
+      "intro": [
+        "Λίγες εργασίες εκνευρίζουν περισσότερο από το να ανοίγετε μια επείγουσα φόρμα PDF, να κάνετε κλικ στο Όνομα και να μη συμβαίνει τίποτα επειδή το αρχείο είναι επίπεδο. Χωρίς διαδραστικά πεδία, μοιάζει να χρειάζεται εκτύπωση και σκανάρισμα.",
+        "Με την [Προσθήκη κειμένου σε PDF](/add-text-to-pdf) γράφετε απευθείας στον browser με καθαρή διανυσματική γραμματοσειρά, ρυθμίζετε μέγεθος και χρώμα και κατεβάζετε τοπικά χωρίς υδατογραφήματα ή εγγραφή."
+      ],
+      "sections": [
+        {
+          "heading": "Προσθήκη κειμένου, Συμπλήρωση φορμών ή Επεξεργασία PDF;",
+          "paragraphs": [
+            "Η σωστή επιλογή εργαλείου εξοικονομεί βήματα ανάλογα με το αρχείο:"
+          ],
+          "bullets": [
+            "Χρησιμοποιήστε [Προσθήκη κειμένου σε PDF](/add-text-to-pdf) για διακεκομμένες γραμμές, αποδείξεις και επίπεδες φόρμες.",
+            "Χρησιμοποιήστε [Συμπλήρωση φορμών PDF](/fill-pdf-forms) όταν υπάρχουν ήδη διαδραστικά πεδία AcroForm, πλαίσια ελέγχου ή λίστες.",
+            "Χρησιμοποιήστε [Επεξεργασία PDF online](/edit-pdf) για συνδυασμό κειμένου με λευκή κάλυψη, επισήμανση, σχέδιο ή σχήματα.",
+            "Το υπέρθετο κείμενο αιωρείται πάνω από τη σελίδα και δεν αναδιατάσσει παραγράφους όπως το Word. Για εκτενείς αλλαγές δοκιμάστε [PDF σε Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Συμβουλές ευθυγράμμισης και μεγέθους γραμματοσειράς",
+              "paragraphs": [
+                "Χρησιμοποιήστε 9–11 pt σε στενά πλαίσια διεύθυνσης και 14–18 pt σε τίτλους. Χωρίστε τις ημερομηνίες ΗΗ / ΜΜ / ΕΕΕΕ σε ξεχωριστά κλικ. Επιλέξτε μαύρο ή σκούρο γκρι (#111827) για επίσημα έγγραφα και μπλε (#1D4ED8) για σημειώσεις, και υπογράψτε με [Υπογραφή PDF online](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα προς βήμα γραφή σε επίπεδη φόρμα PDF",
+          "paragraphs": [
+            "Η συμπλήρωση σε υπολογιστή, Chromebook ή κινητό διαρκεί κάτω από δύο λεπτά:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε την [Προσθήκη κειμένου σε PDF](/add-text-to-pdf) και ανεβάστε τη φόρμα.",
+            "Βήμα 2: Πηγαίνετε στη σελίδα που θέλετε και κάντε κλικ ακριβώς στη γραμμή.",
+            "Βήμα 3: Γράψτε τα στοιχεία, επιλέξτε μέγεθος (συνήθως 10–12 pt) και χρώμα.",
+            "Βήμα 4: Σύρετε το κείμενο ώστε η βάση του να στέκεται πάνω από τη γραμμή χωρίς να αγγίζει τα όρια και κατεβάστε ένα ενιαίο PDF."
+          ]
+        },
+        {
+          "heading": "Αντιμετώπιση προβλημάτων, γραμματοσειρές και ιδιωτικότητα",
+          "paragraphs": [
+            "Επειδή η βιβλιοθήκη pdf-lib επεξεργάζεται το αρχείο τοπικά στη μνήμη του browser, φορολογικά, ιατρικά και προσωπικά δεδομένα δεν φεύγουν από τη συσκευή σας. Ελέγξτε στο 200% ζουμ πριν την αποστολή και αφαιρέστε κενές σελίδες με [Διαγραφή σελίδων PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Κλειδωμένο αρχείο; Ξεκλειδώστε εξουσιοδοτημένα αντίγραφα πρώτα με [Ξεκλείδωμα PDF](/unlock-pdf).",
+            "Πολύ μεγάλη πρόταση; Χωρίστε την σε δύο κλικ ή μειώστε το μέγεθος κατά 1–2 pt.",
+            "Κάλυψη τυπογραφικού λάθους; Το λευκό κάλυμμα στο [Επεξεργασία PDF online](/edit-pdf) δεν προστατεύει μυστικά — χρησιμοποιήστε [Απόκρυψη PDF](/redact-pdf).",
+            "Όριο γραμματοσειράς: η τυπική Helvetica καλύπτει αξιόπιστα λατινικούς χαρακτήρες· ελέγχετε πάντα την προεπισκόπηση για ελληνικά ή άλλα αλφάβητα."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Πώς γράφω σε επίπεδο PDF χωρίς διαδραστικά πεδία;",
+          "answer": "Ανεβάστε το αρχείο στην Προσθήκη κειμένου σε PDF, κάντε κλικ σε κενή γραμμή, πληκτρολογήστε, ρυθμίστε μέγεθος και χρώμα και κατεβάστε χωρίς υδατογράφημα."
+        },
+        {
+          "question": "Παραμένει το κείμενο καθαρό στην εκτύπωση και αναζητήσιμο;",
+          "answer": "Ναι. Ενσωματώνεται ως διανυσματική Helvetica μέσω pdf-lib, μένοντας καθαρό σε μεγέθυνση και αναζητήσιμο με Ctrl+F."
+        },
+        {
+          "question": "Μπορώ να γράψω σε πολλές σελίδες χωρίς να σβήσω τις γραμμές;",
+          "answer": "Ναι. Αλλάξτε σελίδες πριν από τη μία εξαγωγή· οι αρχικές γραμμές παραμένουν ορατές από κάτω."
+        }
+      ],
+      "conclusion": [
+        "Οι μη επεξεργάσιμες φόρμες δεν απαιτούν πια εκτυπωτή. Ανοίξτε την [Προσθήκη κειμένου σε PDF](/add-text-to-pdf), ευθυγραμμίστε τοπικά και υπογράψτε με [Υπογραφή PDF online](/sign-pdf)."
+      ],
+      "readTime": "5 λεπτά ανάγνωση"
+    },
+    "uk": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "uk",
+      "slug": "dodaty-tekst-u-pdf-zapovnyty-formu",
+      "title": "Як додати текст у PDF безкоштовно — Навіть на нередаговану форму",
+      "shortTitle": "Додати текст у PDF",
+      "category": "Посібники з правки",
+      "tags": [
+        "Додати текст PDF",
+        "Написати в PDF",
+        "Нередагована форма",
+        "Векторний текст"
+      ],
+      "seoTitle": "Додати текст у PDF безкоштовно — Заповнення форм онлайн",
+      "seoDescription": "Натисніть у будь-якому місці, щоб ввести чіткий векторний текст поверх пласкої PDF-форми безкоштовно в браузері. Розмір і колір локально без водяних знаків.",
+      "keywords": [
+        "додати текст у pdf безкоштовно",
+        "написати поверх pdf онлайн",
+        "заповнити нередагований pdf",
+        "вставити текстове поле pdf"
+      ],
+      "featuredImageAlt": "Введення чіткого векторного тексту безпосередньо на пунктирних лініях пласкої нередагованої PDF-форми",
+      "visualGuideAlt": "Покрокова інструкція додавання векторного тексту у пласкі PDF-форми з вирівнюванням базової лінії",
+      "visualGuideCaption": "Клікніть по порожньому рядку, введіть векторний текст, вирівняйте основу та завантажте без водяних знаків.",
+      "excerpt": "Маєте шкільну заяву, медбланк чи договір у PDF без активних полів? Додавайте чіткий векторний текст у браузері без водяних знаків.",
+      "intro": [
+        "Відкрити термінову анкету PDF, натиснути на рядок Ім'я й побачити, що нічого не відбувається — знайома проблема пласких файлів без полів. Тоді здається, що лишається лише друк, ручка й повторне сканування.",
+        "Інструмент [Додати текст у PDF](/add-text-to-pdf) дає змогу друкувати поверх будь-якої сторінки чітким векторним шрифтом, налаштовувати розмір і колір та зберігати файл із пам'яті браузера без водяних знаків і реєстрації."
+      ],
+      "sections": [
+        {
+          "heading": "Додати текст, Заповнити форму чи Редагувати PDF?",
+          "paragraphs": [
+            "Правильний вибір інструмента відразу економить час залежно від типу файлу:"
+          ],
+          "bullets": [
+            "Виберіть [Додати текст у PDF](/add-text-to-pdf) для пунктирних рядків, квитанцій і пласких бланків.",
+            "Виберіть [Заповнити форми PDF](/fill-pdf-forms), коли документ уже має інтерактивні поля AcroForm, прапорці або списки.",
+            "Виберіть [Редагувати PDF онлайн](/edit-pdf), щоб поєднати текст із білим коректором, маркером, малюванням або фігурами.",
+            "Накладений текст лежить поверх фону й не зсуває абзаци як Word. Для переписування довгих текстів спершу використайте [PDF у Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Вирівнювання та розмір шрифту для охайного вигляду",
+              "paragraphs": [
+                "Для вузьких адресних граф беріть 9–11 pt, а для заголовків — 14–18 pt. Дати ДД / ММ / РРРР вводьте окремими кліками. Для офіційних паперів пасує чорний або темно-сірий (#111827), а для нотаток — синій (#1D4ED8). Потім підпишіть через [Підписати PDF онлайн](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покроково: як написати текст у пласкому PDF",
+          "paragraphs": [
+            "Заповнення бланка на комп'ютері, Chromebook чи телефоні займає менше двох хвилин:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Додати текст у PDF](/add-text-to-pdf) і завантажте PDF-файл.",
+            "Крок 2: Перейдіть на потрібну сторінку й натисніть над порожнім рядком.",
+            "Крок 3: Введіть текст, оберіть розмір (зазвичай 10–12 pt) і колір чорнила.",
+            "Крок 4: Перетягніть напис так, щоб основа літер ішла рівно над лінією без перетину рамок, і завантажте єдиний PDF."
+          ]
+        },
+        {
+          "heading": "Часті питання, шрифти та локальна приватність",
+          "paragraphs": [
+            "Оскільки pdf-lib обробляє файл локально в браузері, податкові, медичні та особисті дані не залишають пристрій. Перевірте результат у масштабі 200 % і приберіть зайві порожні аркуші через [Видалити сторінки PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Захищений файл? Спершу розблокуйте дозволену копію через [Розблокувати PDF](/unlock-pdf).",
+            "Надто довгий рядок? Поділіть на два кліки або зменште шрифт на 1–2 pt.",
+            "Закрити одрук? Білий коректор у [Редагувати PDF онлайн](/edit-pdf) не для секретів — скористайтеся [Редагуванням із видаленням (Redact PDF)](/redact-pdf).",
+            "Шрифтове обмеження: стандартний Helvetica надійно підтримує латиницю; ретельно перевіряйте кирилицю та інші нелатинські шрифти перед поданням."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Як ввести текст у плаский PDF без клікабельних полів?",
+          "answer": "Завантажте файл у Додати текст у PDF, натисніть на порожній рядок, введіть дані, задайте розмір і колір та скачайте без водяних знаків."
+        },
+        {
+          "question": "Чи буде доданий текст чітким і придатним для пошуку?",
+          "answer": "Так. Текст вбудовується через pdf-lib як векторний Helvetica, тому чіткий при друці й шукається через Ctrl+F."
+        },
+        {
+          "question": "Чи можна заповнити кілька сторінок, не стираючи лінії?",
+          "answer": "Так. Перемикайте сторінки перед спільним завантаженням; лінії та рамки знизу лишаються видимими."
+        }
+      ],
+      "conclusion": [
+        "Пласкі бланки більше не вимагають принтера. Відкрийте [Додати текст у PDF](/add-text-to-pdf), вирівняйте текст локально й поставте підпис у [Підписати PDF онлайн](/sign-pdf)."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "ms",
+      "slug": "tambah-teks-ke-pdf-menaip-borang",
+      "title": "Cara Menaip pada PDF Percuma Dalam Talian (Borang Tak Boleh Edit)",
+      "shortTitle": "Tambah Teks ke PDF",
+      "category": "Panduan Suntingan",
+      "tags": [
+        "Tambah Teks PDF",
+        "Menaip pada PDF",
+        "Borang Rata",
+        "Teks Vektor"
+      ],
+      "seoTitle": "Menaip pada PDF Percuma — Borang Tak Boleh Edit Online",
+      "seoDescription": "Klik di mana sahaja untuk menaip teks vektor tajam pada borang PDF rata secara percuma dalam pelayar. Laras saiz dan warna secara tempatan tanpa tera air.",
+      "keywords": [
+        "tambah teks ke pdf percuma",
+        "menaip pada pdf online",
+        "isi borang pdf tidak boleh edit",
+        "masukkan kotak teks pdf"
+      ],
+      "featuredImageAlt": "Menaip teks vektor tajam terus pada garisan bertitik borang PDF rata yang tidak boleh diisi",
+      "visualGuideAlt": "Panduan visual menambah teks vektor pada borang PDF rata dengan pelarasan saiz, warna dan garis dasar",
+      "visualGuideCaption": "Klik garisan kosong, taip teks vektor tajam, selaraskan garis dasar dan muat turun tanpa tera air.",
+      "excerpt": "Terperangkap dengan slip sekolah, borang perubatan atau kontrak PDF rata yang tidak boleh diklik? Tambah teks vektor tajam percuma tanpa tera air.",
+      "intro": [
+        "Tidak sedikit tugasan harian yang mengecewakan seperti membuka borang PDF penting, mengklik ruangan Nama lalu mendapati tiada kursor kerana fail itu rata tanpa medan interaktif. Jalan lama sering memaksa anda mencetak dan mengimbas semula.",
+        "Dengan [Tambah Teks ke PDF](/add-text-to-pdf), anda menaip terus dalam pelayar dengan tipografi vektor tajam, melaras saiz dan warna serta memuat turun dari memori tempatan tanpa tera air atau akaun."
+      ],
+      "sections": [
+        {
+          "heading": "Tambah Teks, Isi Borang atau Sunting PDF Dalam Talian?",
+          "paragraphs": [
+            "Memilih alat yang tepat menjimatkan masa mengikut struktur dokumen anda:"
+          ],
+          "bullets": [
+            "Gunakan [Tambah Teks ke PDF](/add-text-to-pdf) untuk menaip atas garisan bertitik, resit atau borang rata.",
+            "Gunakan [Isi Borang PDF](/fill-pdf-forms) jika PDF sudah ada kotak AcroForm, kotak semak atau menu dropdown interaktif.",
+            "Gunakan [Sunting PDF Online](/edit-pdf) untuk menggabungkan teks dengan pemadam putih, penyerlah, lakaran atau bentuk.",
+            "Teks tindihan terapung di atas latar dan tidak menyusun semula perenggan seperti Word. Untuk suntingan panjang, tukar melalui [PDF ke Word](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Petua Garis Dasar dan Saiz Fon yang Kemas",
+              "paragraphs": [
+                "Gunakan 9–11 pt pada kotak alamat sempit atau jadual, dan 14–18 pt untuk tajuk. Pecahkan tarikh (HH / BB / TTTT) kepada klik berasingan. Pilih hitam atau kelabu gelap (#111827) bagi dokumen rasmi dan biru (#1D4ED8) bagi nota, lalu tandatangan di [Tandatangan PDF Online](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah demi Langkah Menaip pada PDF Rata",
+          "paragraphs": [
+            "Melengkapkan borang di komputer, Chromebook atau telefon mengambil masa kurang dua minit:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Tambah Teks ke PDF](/add-text-to-pdf) dan muat masuk fail PDF anda.",
+            "Langkah 2: Pilih halaman sasaran dan klik tepat pada ruang jawapan.",
+            "Langkah 3: Taip teks, pilih saiz (lazimnya 10–12 pt) dan warna dakwat.",
+            "Langkah 4: Seret teks supaya bahagian bawah huruf selari di atas garisan tanpa menyentuh bingkai, kemudian muat turun satu PDF."
+          ]
+        },
+        {
+          "heading": "Penyelesaian Masalah, Had Fon dan Privasi Tempatan",
+          "paragraphs": [
+            "Oleh sebab pdf-lib memproses semuanya secara tempatan dalam memori pelayar, data cukai, perubatan dan peribadi tidak pernah meninggalkan peranti anda. Semak fail pada zum 200% dan buang halaman kosong tambahan dengan [Padam Halaman PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Fail dikunci? Buka dahulu PDF sah yang dibenarkan melalui [Nyahkunci PDF](/unlock-pdf).",
+            "Ayat melepasi kotak? Bahagikan kepada dua blok atau kecilkan saiz 1–2 pt.",
+            "Tutup kesilapan taip? Pemadam putih di [Sunting PDF Online](/edit-pdf) bukan untuk rahsia — gunakan [Sembunyi Data PDF](/redact-pdf).",
+            "Nota fon: Helvetica standard menyokong aksara Latin dengan tepat; semak pratonton aksara bukan Latin seperti Arab atau Hindi sebelum penghantaran rasmi."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bagaimanakah menaip pada PDF rata tanpa medan klik?",
+          "answer": "Muat naik fail ke Tambah Teks ke PDF, klik garisan kosong, taip, laras saiz dan warna lalu muat turun tanpa tera air."
+        },
+        {
+          "question": "Adakah teks tambahan kekal tajam dan boleh dicari?",
+          "answer": "Ya. Ia dibenamkan sebagai vektor Helvetica melalui pdf-lib supaya kekal tajam dicetak dan boleh dicari dengan Ctrl+F."
+        },
+        {
+          "question": "Bolehkah saya mengisi banyak halaman tanpa memadam garisan?",
+          "answer": "Boleh. Tukar halaman sebelum memuat turun satu fail gabungan; garisan asal kekal jelas di bawah teks."
+        }
+      ],
+      "conclusion": [
+        "Borang PDF rata tidak lagi memerlukan pencetak atau pengimbas. Buka [Tambah Teks ke PDF](/add-text-to-pdf) untuk menaip kemas secara tempatan, kemudian akhiri di [Tandatangan PDF Online](/sign-pdf)."
+      ],
+      "readTime": "5 min bacaan"
+    },
+    "cs": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "cs",
+      "slug": "pridat-text-do-pdf-psani-do-formularu",
+      "title": "Jak psát do PDF zdarma online (i needitovatelné formuláře)",
+      "shortTitle": "Přidat text do PDF",
+      "category": "Návody k úpravám",
+      "tags": [
+        "Přidat text PDF",
+        "Psaní do PDF",
+        "Needitovatelný formulář",
+        "Vektorový text"
+      ],
+      "seoTitle": "Psaní do PDF zdarma — Needitovatelné formuláře online",
+      "seoDescription": "Klikněte kamkoli a napište ostrý vektorový text na ploché PDF formuláře zdarma v prohlížeči. Velikost a barvu nastavíte lokálně bez vodoznaků.",
+      "keywords": [
+        "přidat text do pdf zdarma",
+        "psaní do pdf online",
+        "vyplnit needitovatelné pdf",
+        "vložit textové pole do pdf"
+      ],
+      "featuredImageAlt": "Psaní ostrého vektorového textu přímo na tečkované linky needitovatelného plochého PDF formuláře",
+      "visualGuideAlt": "Návod pro vkládání vektorového textu na ploché PDF formuláře s nastavením velikosti, barvy a účaří",
+      "visualGuideCaption": "Klikněte na prázdný řádek, napište vektorový text, srovnejte účaří a stáhněte PDF bez vodoznaku.",
+      "excerpt": "Máte školní potvrzení, lékařský formulář nebo smlouvu v PDF bez klikacích polí? Přidejte ostrý vektorový text zdarma a bez vodoznaků.",
+      "intro": [
+        "Máloco zdrží víc než otevření nutného formuláře PDF, kliknutí na řádek Jméno a zjištění, že se nic neděje, protože soubor je plochý. Pak to vypadá, že zbývá jen tiskárna, propiska a skener.",
+        "S nástrojem [Přidat text do PDF](/add-text-to-pdf) píšete přímo v prohlížeči ostrým vektorovým písmem, upravíte velikost a barvu a soubor stáhnete lokálně bez vodoznaků či registrace."
+      ],
+      "sections": [
+        {
+          "heading": "Přidat text, Vyplnit formulář nebo Upravit PDF online?",
+          "paragraphs": [
+            "Správná volba nástroje ušetří čas podle toho, jak je soubor vytvořen:"
+          ],
+          "bullets": [
+            "Zvolte [Přidat text do PDF](/add-text-to-pdf) pro tečkované řádky, účtenky a ploché tiskopisy.",
+            "Zvolte [Vyplnit PDF formuláře](/fill-pdf-forms), pokud soubor už obsahuje klikací pole AcroForm, zaškrtávátka nebo seznamy.",
+            "Zvolte [Upravit PDF online](/edit-pdf) pro spojení textu s bílým překrytím, zvýrazněním, kresbou nebo tvary.",
+            "Přidaný text leží nad podkladem a nezalamuje odstavce jako Word. Pro delší úpravy použijte nejprve [PDF do Wordu](/pdf-to-word)."
+          ],
+          "subsections": [
+            {
+              "heading": "Tipy pro účaří a velikost písma",
+              "paragraphs": [
+                "Do úzkých kolonek adresy volte 9–11 pt a do nadpisů 14–18 pt. Data DD / MM / RRRR rozdělte do samostatných kliknutí. V úředních dokumentech používejte černou či tmavě šedou (#111827), v poznámkách modrou (#1D4ED8), a poté podepište v [Podepsat PDF online](/sign-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Krok za krokem: psaní na plochý formulář PDF",
+          "paragraphs": [
+            "Vyplnění na počítači, Chromebooku nebo mobilu zvládnete do dvou minut:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Přidat text do PDF](/add-text-to-pdf) a nahrajte PDF soubor.",
+            "Krok 2: Přejděte na cílovou stranu a klikněte přesně nad volný řádek.",
+            "Krok 3: Napište údaje, vyberte velikost (většinou 10–12 pt) a barvu.",
+            "Krok 4: Přetáhněte text tak, aby spodní hrana seděla nad linkou bez dotyku rámečků, a stáhněte výsledné PDF."
+          ]
+        },
+        {
+          "heading": "Řešení potíží, limity písem a lokální soukromí",
+          "paragraphs": [
+            "Protože pdf-lib pracuje lokálně v paměti prohlížeče, daňová, zdravotní ani osobní data neopouštějí vaše zařízení. Zkontrolujte výsledek při 200% zvětšení a prázdné listy navíc odstraňte přes [Smazat stránky PDF](/delete-pdf-pages)."
+          ],
+          "bullets": [
+            "Zamčený soubor? Oprávněné kopie nejdříve odemkněte přes [Odemknout PDF](/unlock-pdf).",
+            "Příliš dlouhá věta? Rozdělte ji do dvou bloků nebo zmenšete písmo o 1–2 pt.",
+            "Zakrytí překlepu? Bílý obdélník v [Upravit PDF online](/edit-pdf) není pro tajná data — použijte [Redigovat PDF](/redact-pdf).",
+            "Písmo: standardní Helvetica spolehlivě podporuje latinku; před oficiálním odesláním si ověřte zobrazení háčků, čárek i nelatinských písem."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Jak psát do plochého PDF bez klikacích polí?",
+          "answer": "Nahrajte soubor do Přidat text do PDF, klikněte na prázdný řádek, napište údaj, nastavte velikost i barvu a stáhněte bez vodoznaku."
+        },
+        {
+          "question": "Zůstane přidaný text ostrý a prohledávatelný?",
+          "answer": "Ano. Vkládá se jako vektorové písmo Helvetica přes pdf-lib, takže je ostrý při tisku i vyhledatelný přes Ctrl+F."
+        },
+        {
+          "question": "Mohu vyplnit více stránek bez smazání linek?",
+          "answer": "Ano. Přepínejte stránky před jedním stažením; původní linky a rámečky zůstanou viditelné."
+        }
+      ],
+      "conclusion": [
+        "Needitovatelné PDF formuláře už nepotřebují tiskárnu. Otevřete [Přidat text do PDF](/add-text-to-pdf), srovnejte text lokálně a podepište přes [Podepsat PDF online](/sign-pdf)."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-46",
+      "sourceSlug": "add-text-to-pdf-type-on-forms-guide",
+      "locale": "ur",
+      "slug": "pdf-mein-text-likhna-form-guide",
+      "title": "PDF پر آن لائن مفت ٹیکسٹ کیسے لکھیں (نان ایڈیٹیبل فارم بھی)",
+      "shortTitle": "PDF میں ٹیکسٹ شامل کریں",
+      "category": "ایڈیٹنگ گائیڈز",
+      "tags": [
+        "PDF ٹیکسٹ شامل کریں",
+        "PDF پر لکھنا",
+        "نان ایڈیٹیبل فارم",
+        "ویکٹر ٹیکسٹ"
+      ],
+      "seoTitle": "PDF پر مفت ٹیکسٹ لکھیں — نان ایڈیٹیبل فارم بھریں",
+      "seoDescription": "فلیٹ یا نان ایڈیٹیبل PDF فارم پر کہیں بھی کلک کر کے واضح ویکٹر ٹیکسٹ مفت لکھیں۔ براؤزر میں سائز، رنگ اور جگہ مقامی طور پر سیٹ کریں بغیر واٹر مارک۔",
+      "keywords": [
+        "pdf par text kaise likhen",
+        "pdf mein text likhna free",
+        "PDF پر ٹیکسٹ کیسے لکھیں",
+        "نان ایڈیٹیبل PDF فارم بھرنے کا طریقہ"
+      ],
+      "featuredImageAlt": "نان ایڈیٹیبل فلیٹ PDF فارم کی ڈاٹڈ لائنوں پر واضح ویکٹر ٹیکسٹ ٹائپ اور الائن کرنے کا منظر",
+      "visualGuideAlt": "فلیٹ PDF فارم پر ویکٹر ٹیکسٹ شامل کرنے، سائز، رنگ اور بیس لائن ترتیب دینے کی گائیڈ",
+      "visualGuideCaption": "کسی بھی خالی لائن پر کلک کریں، ویکٹر ٹیکسٹ لکھیں، بیس لائن ملائیں اور واٹر مارک کے بغیر ڈاؤن لوڈ کریں۔",
+      "excerpt": "کیا آپ کے پاس اسکول سلپ، میڈیکل فارم یا کرایہ نامے کی فلیٹ PDF ہے جہاں کلک کرنے سے ٹائپ نہیں ہوتا؟ بغیر واٹر مارک مفت ویکٹر ٹیکسٹ لکھیں۔",
+      "intro": [
+        "اکثر اہم درخواست یا اجازت نامہ PDF کھول کر نام والی لائن پر کلک کرنے سے کچھ نہیں ہوتا کیونکہ فائل فلیٹ اور نان ایڈیٹیبل ہوتی ہے۔ ایسے میں پرنٹ نکال کر ہاتھ سے لکھنا مجبوری لگتا ہے۔",
+        "[PDF میں ٹیکسٹ شامل کریں](/add-text-to-pdf) سے آپ براہِ راست براؤزر میں واضح ویکٹر ٹیکسٹ لکھ سکتے ہیں اور بغیر واٹر مارک مقامی میموری سے محفوظ کر سکتے ہیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "ٹیکسٹ شامل کریں، فارم بھریں یا PDF ایڈٹ کریں — کون سا ٹول چنیں؟",
+          "paragraphs": [
+            "اپنی فائل کی قسم کے مطابق درست ٹول چننے سے وقت بچتا ہے:"
+          ],
+          "bullets": [
+            "[PDF میں ٹیکسٹ شامل کریں](/add-text-to-pdf): فلیٹ فارم اور ڈاٹڈ لائنیں۔",
+            "[PDF فارم بھریں](/fill-pdf-forms): کلک ایبل AcroForm فیلڈز۔",
+            "[آن لائن PDF ایڈٹ کریں](/edit-pdf): سفید کور، ہائی لائٹ اور اشکال۔",
+            "لمبی ترمیم کے لیے پہلے [PDF سے Word](/pdf-to-word) استعمال کریں۔"
+          ],
+          "subsections": [
+            {
+              "heading": "بیس لائن الائنمنٹ اور فونٹ سائز کے مفید مشورے",
+              "paragraphs": [
+                "تنگ خانوں میں 9–11 pt اور ہیڈنگ میں 14–18 pt رکھیں، پھر [آن لائن PDF سائن کریں](/sign-pdf)۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "فلیٹ PDF فارم پر ٹائپ کرنے کا 4 مرحلہ وار طریقہ",
+          "paragraphs": [
+            "ڈیسک ٹاپ یا موبائل براؤزر پر یہ کام دو منٹ میں مکمل ہوتا ہے:"
+          ],
+          "bullets": [
+            "مرحلہ 1: [PDF میں ٹیکسٹ شامل کریں](/add-text-to-pdf) کھولیں اور اپنا PDF فارم لوڈ کریں۔",
+            "مرحلہ 2: متعلقہ صفحے پر جا کر خالی لائن پر کلک کریں جہاں جواب لکھنا ہے۔",
+            "مرحلہ 3: ٹیکسٹ ٹائپ کریں، مناسب سائز (عام طور پر 10–12 pt) اور رنگ چنیں۔",
+            "مرحلہ 4: حروف کو لائن کے اوپر درست طریقے سے رکھ کر واٹر مارک کے بغیر PDF ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "مسائل کا حل، فونٹ کی حد اور مقامی رازداری",
+          "paragraphs": [
+            "pdf-lib مقامی میموری میں چلتا ہے؛ فائل سرور پر نہیں جاتی۔ خالی صفحات [PDF صفحات حذف کریں](/delete-pdf-pages) سے ہٹائیں۔"
+          ],
+          "bullets": [
+            "فائل لاک ہو تو مجاز دستاویز کو پہلے [PDF ان لاک کریں](/unlock-pdf) سے کھولیں۔",
+            "خفیہ ڈیٹا چھپانے کے لیے سفید کور نہیں بلکہ ہمیشہ [PDF ریڈیکٹ کریں](/redact-pdf) استعمال کریں۔",
+            "معیاری Helvetica لاطینی حروف کو بہترین دکھاتا ہے؛ اردو یا عربی ٹیکسٹ بھیجنے سے پہلے پری ویو لازمی چیک کریں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کلک فیلڈز کے بغیر فلیٹ PDF پر کیسے ٹائپ کریں؟",
+          "answer": "خالی لائن پر کلک کریں، ٹائپ کریں، سائز اور رنگ سیٹ کر کے بغیر واٹر مارک ڈاؤن لوڈ کریں۔"
+        },
+        {
+          "question": "کیا شامل کیا گیا ٹیکسٹ پرنٹ میں واضح اور سرچ ایبل ہے؟",
+          "answer": "جی ہاں۔ لاطینی Helvetica ویکٹر پرنٹ میں واضح اور Ctrl+F سے سرچ ایبل ہے۔"
+        },
+        {
+          "question": "کیا کئی صفحات پر لکھنے سے نیچے کی لائنیں مٹ جاتی ہیں؟",
+          "answer": "نہیں۔ الگ صفحات پر لکھ کر ایک PDF ڈاؤن لوڈ کریں؛ اصل لائنیں اور بارڈرز نیچے واضح رہتے ہیں۔"
+        }
+      ],
+      "conclusion": [
+        "[PDF میں ٹیکسٹ شامل کریں](/add-text-to-pdf) سے فارم بھریں اور [آن لائن PDF سائن کریں](/sign-pdf)۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}

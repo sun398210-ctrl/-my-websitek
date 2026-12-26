@@ -21,11 +21,11 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
     iconColor: "text-rose-600 dark:text-rose-400",
     badgeText: "Authorized Only",
     processingMode: "browser-only",
-    searchAliases: ["remove pdf password", "decrypt pdf", "unprotect pdf"],
-    seoTitle: "Unlock PDF Online Free — Remove Password With Authorization",
+    searchAliases: ["remove pdf password", "decrypt pdf", "unprotect pdf", "unlock bank statement pdf"],
+    seoTitle: "Unlock PDF Free — Remove Known Password Locally",
     seoDescription:
-      "Remove password protection from PDF files you own or have legal authorization to access. Fast browser decryption using QPDF WebAssembly.",
-    keywords: ["Unlock PDF", "remove PDF password", "decrypt authorized PDF", "unprotect PDF"],
+      "Remove password protection from authorized PDFs and bank statements locally using QPDF WebAssembly. Your file and password never leave your device.",
+    keywords: ["Unlock PDF", "unlock PDF online free with password", "remove PDF password locally", "decrypt bank statement PDF"],
     sampleIds: [],
     relatedSlugs: ["protect-pdf", "sign-pdf", "redact-pdf", "merge-pdf"],
     steps: [
@@ -99,11 +99,11 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
     badgeText: "QPDF AES-256",
     popular: true,
     processingMode: "browser-only",
-    searchAliases: ["password protect pdf", "encrypt pdf", "lock pdf with password"],
-    seoTitle: "Protect PDF Online Free — Password Encrypt PDF in Browser",
+    searchAliases: ["password protect pdf", "encrypt pdf", "lock pdf with password", "aes 256 pdf encryption"],
+    seoTitle: "Protect PDF Free — AES-256 Password Encrypt Locally",
     seoDescription:
-      "Password protect PDF files online free with QPDF WASM AES-256 encryption and print/copy permission controls—100% locally in your browser.",
-    keywords: ["Protect PDF", "password protect PDF", "encrypt PDF online", "lock PDF file"],
+      "Password protect PDF files with QPDF WASM AES-256 encryption and print/copy restrictions. Encrypt contracts privately in browser—zero password upload.",
+    keywords: ["Protect PDF", "password protect PDF free AES 256", "encrypt PDF online locally", "lock PDF no upload"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["unlock-pdf", "redact-pdf", "sign-pdf", "add-watermark"],
     steps: [
@@ -173,11 +173,11 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
     popular: true,
     featured: true,
     processingMode: "browser-only",
-    searchAliases: ["add digital signature", "e-sign pdf", "electronic signature pdf"],
-    seoTitle: "Sign PDF Online Free — Draw & Place E-Signatures",
+    searchAliases: ["add digital signature", "e-sign pdf", "electronic signature pdf", "sign pdf no signup"],
+    seoTitle: "Sign PDF Online Free — E-Sign With No Signup",
     seoDescription:
-      "Sign PDF documents electronically online free. Draw with mouse/touch, type cursive signature, or upload a stamp locally in your browser.",
-    keywords: ["Sign PDF Online", "electronic signature PDF", "e-sign PDF free", "add signature to PDF"],
+      "Sign PDF contracts electronically online free with no account or watermark. Draw, type, or upload a visual signature with date stamp in your browser.",
+    keywords: ["Sign PDF Online", "sign PDF free no signup", "electronic signature PDF browser", "e-sign PDF no watermark"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["fill-pdf-forms", "protect-pdf", "edit-pdf", "add-images-to-pdf"],
     steps: [
@@ -246,11 +246,11 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
     iconColor: "text-slate-900 dark:text-slate-100",
     badgeText: "Permanent Burn-In",
     processingMode: "browser-only",
-    searchAliases: ["black out text in pdf", "hide ssn in pdf", "sanitize pdf"],
-    seoTitle: "Redact PDF Free Online — Permanent Data Blackout",
+    searchAliases: ["black out text in pdf", "hide ssn in pdf", "sanitize pdf", "permanent pdf redaction"],
+    seoTitle: "Redact PDF Permanently Free — True 216 DPI Blackout",
     seoDescription:
-      "Permanently redact sensitive data from PDFs online free inside your browser. Irreversibly destroys underlying text bytes on redacted pages.",
-    keywords: ["Redact PDF", "redact sensitive information PDF", "permanently black out PDF"],
+      "Permanently redact SSNs, bank numbers, and private text from PDFs free. Burns 216 DPI blackout images and clears metadata locally—no Acrobat Pro needed.",
+    keywords: ["Redact PDF", "redact PDF permanently free", "black out sensitive text PDF", "permanent PDF redaction no upload"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["protect-pdf", "unlock-pdf", "pdf-document-analysis", "edit-pdf"],
     steps: [

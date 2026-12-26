@@ -21,7 +21,7 @@ export interface BlogRegistryEntry {
 }
 
 /**
- * Central blog asset, keyword, and internal-linking registry covering all 46 English articles.
+ * Central blog asset, keyword, and internal-linking registry covering all 51 English articles.
  * Each visual guide points to a unique, descriptive 1200x675 WebP file built from authentic
  * PDF-Converter7 workspace screenshots paired with original workflow/comparison diagrams.
  */
@@ -897,6 +897,101 @@ export const BLOG_REGISTRY: Record<string, BlogRegistryEntry> = {
       alt: "PDF Document Analysis forensic audit guide covering metadata, embedded fonts, page sizes, and word counts",
       caption:
         "Inspect PDF metadata, font inventories, mixed A4/Letter dimensions, forms, and word counts locally—exported as JSON or Markdown.",
+      afterSectionIndex: 1,
+    },
+  },
+  "delete-pdf-pages-remove-unwanted-guide": {
+    sourceSlug: "delete-pdf-pages-remove-unwanted-guide",
+    primaryKeyword: "Delete PDF Pages",
+    relatedToolSlug: "delete-pdf-pages",
+    relatedBlogSlugs: [
+      "organize-delete-number-pdf-pages-guide",
+      "extract-pdf-pages-save-selected-guide",
+      "how-to-split-pdf-pages",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/delete-pdf-pages-workflow.webp",
+      width: 1200,
+      height: 675,
+      alt: "Three-step Delete PDF Pages workflow showing thumbnail flagging, zero-page safety guard, and lossless output",
+      caption:
+        "Remove blank duplex scans, stray separator sheets, and outdated pages visually inside browser RAM without re-printing.",
+      afterSectionIndex: 1,
+    },
+  },
+  "crop-pdf-margins-print-kindle-guide": {
+    sourceSlug: "crop-pdf-margins-print-kindle-guide",
+    primaryKeyword: "Crop PDF Margins",
+    relatedToolSlug: "crop-pdf",
+    relatedBlogSlugs: [
+      "rotate-pdf-pages-permanently-guide",
+      "delete-pdf-pages-remove-unwanted-guide",
+      "redact-pdf-permanently-black-out-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/crop-pdf-cropbox-before-after.webp",
+      width: 1200,
+      height: 675,
+      alt: "Before and after Crop PDF comparison showing wasted scanner borders trimmed via vector CropBox coordinates",
+      caption:
+        "Trim oversized whitespace and dark copier shadows using vector CropBox percentages—keeping fonts crisp on phones, Kindles, and print.",
+      afterSectionIndex: 1,
+    },
+  },
+  "add-text-to-pdf-type-on-forms-guide": {
+    sourceSlug: "add-text-to-pdf-type-on-forms-guide",
+    primaryKeyword: "Add Text to PDF",
+    relatedToolSlug: "add-text-to-pdf",
+    relatedBlogSlugs: [
+      "fill-pdf-forms-acroform-flat-guide",
+      "how-to-edit-pdf-online",
+      "sign-pdf-online-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/add-text-to-pdf-form-placement.webp",
+      width: 1200,
+      height: 675,
+      alt: "Add Text to PDF placement checklist comparing Add Text, Fill PDF Forms, and Edit PDF Online",
+      caption:
+        "Align crisp Helvetica vector text cleanly above flat form baselines—and pick the right tool for AcroForms vs. full page edits.",
+      afterSectionIndex: 1,
+    },
+  },
+  "add-images-to-pdf-logos-photos-guide": {
+    sourceSlug: "add-images-to-pdf-logos-photos-guide",
+    primaryKeyword: "Add Images to PDF",
+    relatedToolSlug: "add-images-to-pdf",
+    relatedBlogSlugs: [
+      "add-watermark-to-pdf-text-logo-guide",
+      "sign-pdf-online-guide",
+      "pdf-to-image-extract-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/add-images-to-pdf-logo-ratio.webp",
+      width: 1200,
+      height: 675,
+      alt: "Add Images to PDF guide covering transparent PNG logos, locked aspect scaling, and common invoice/ID uses",
+      caption:
+        "Embed transparent PNG logos, passport portraits, and payment QR codes locally while keeping proportions and vector text sharp.",
+      afterSectionIndex: 1,
+    },
+  },
+  "add-page-numbers-to-pdf-guide": {
+    sourceSlug: "add-page-numbers-to-pdf-guide",
+    primaryKeyword: "Add Page Numbers to PDF",
+    relatedToolSlug: "add-page-numbers",
+    relatedBlogSlugs: [
+      "how-to-merge-pdf-online-free",
+      "organize-delete-number-pdf-pages-guide",
+      "add-watermark-to-pdf-text-logo-guide",
+    ],
+    visualGuide: {
+      src: "/images/blog/guides/add-page-numbers-positions-guide.webp",
+      width: 1200,
+      height: 675,
+      alt: "Add Page Numbers 6-zone placement map showing header/footer anchors, Skip Cover Page, and Page X of Y formats",
+      caption:
+        "Stamp crisp vector page numbers in any of 6 margin-safe header/footer positions with Skip Cover Page and custom starting numbers.",
       afterSectionIndex: 1,
     },
   },

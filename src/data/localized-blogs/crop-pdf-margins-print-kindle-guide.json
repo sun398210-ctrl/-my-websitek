@@ -1,0 +1,2450 @@
+{
+  "sourceId": "art-45",
+  "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "es",
+      "slug": "recortar-margenes-pdf-impresion-kindle",
+      "title": "Cómo recortar márgenes de un PDF gratis (impresión y Kindle)",
+      "shortTitle": "Recortar PDF",
+      "category": "Guías de organización",
+      "tags": [
+        "Recortar PDF",
+        "Márgenes PDF",
+        "Kindle PDF",
+        "CropBox vectorial"
+      ],
+      "seoTitle": "Recortar márgenes PDF gratis — Impresión y Kindle",
+      "seoDescription": "Elimina bordes blancos y sombras de escáner en PDF gratis en el navegador mediante ajuste vectorial CropBox y MediaBox sin perder nitidez.",
+      "keywords": [
+        "recortar margenes pdf gratis",
+        "quitar bordes blancos pdf",
+        "recortar pdf para kindle",
+        "cortar pdf sin perder calidad"
+      ],
+      "featuredImageAlt": "Recorte de márgenes exteriores anchos de una página PDF mediante porcentajes CropBox vectoriales",
+      "visualGuideAlt": "Comparativa antes y después de recortar bordes sobrantes en PDF con coordenadas CropBox vectoriales",
+      "visualGuideCaption": "Recorta bordes blancos y sombras oscuras en porcentaje manteniendo el texto nítido para Kindle, móvil e impresión.",
+      "excerpt": "Los márgenes amplios encogen el texto en móviles y Kindle. Recorta bordes sobrantes sin pérdida con control porcentual.",
+      "intro": [
+        "Revistas académicas y libros escaneados suelen rodear el texto con amplios bordes blancos o franjas oscuras que lo vuelven diminuto en Kindle o móvil.",
+        "Con [Recortar PDF](/crop-pdf) ajustas las cajas vectoriales CropBox y MediaBox en porcentaje sin rasterizar fuentes ni perder enlaces."
+      ],
+      "sections": [
+        {
+          "heading": "Cómo funciona el recorte vectorial CropBox",
+          "paragraphs": [
+            "Cada página guarda rectángulos de límite (MediaBox y CropBox). Ajustarlos oculta los márgenes sobrantes manteniendo texto seleccionable, ecuaciones y códigos de barras nítidos al 400 %."
+          ],
+          "bullets": [
+            "Sin desenfoque: fuentes y gráficos siguen vectoriales.",
+            "Porcentajes independientes para arriba, derecha, abajo e izquierda.",
+            "Respeta rotaciones de 90° o 270° automáticamente.",
+            "Procesamiento 100 % local en memoria RAM."
+          ],
+          "subsections": [
+            {
+              "heading": "Porcentajes recomendados",
+              "paragraphs": [
+                "Para Kindle usa 8 % arriba/abajo y 10 % a los lados; para quitar encabezados 10–12 % vertical. Si hay páginas torcidas, corrígelas antes con [Rotar PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso para recortar márgenes",
+          "paragraphs": [
+            "Ajusta un PDF entero o solo un rango en segundos:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Recortar PDF](/crop-pdf) y carga tu documento.",
+            "Paso 2: Elige un ajuste rápido o introduce porcentajes T/R/B/L.",
+            "Paso 3: Opcionalmente define rangos como 2-12 para respetar la portada.",
+            "Paso 4: Exporta y comprueba que ninguna nota al pie quede cortada."
+          ]
+        },
+        {
+          "heading": "Aviso crítico de privacidad: recorte vs. censura",
+          "paragraphs": [
+            "CropBox oculta los márgenes visualmente pero no destruye el texto oculto fuera del borde. Para borrar números confidenciales para siempre usa [Censurar PDF](/redact-pdf). Puedes quitar hojas vacías con [Eliminar páginas PDF](/delete-pdf-pages), revisar dimensiones en [Análisis de documentos PDF](/pdf-document-analysis), reducir peso con [Comprimir PDF](/compress-pdf) o añadir búsqueda con [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Consejos para etiquetas, libros escaneados e impresión comercial",
+          "paragraphs": [
+            "Al recortar etiquetas de envío generadas sobre hojas A4 o Carta completas, deja siempre un pequeño borde blanco alrededor del código de barras y compruébalo con la cámara del móvil antes de enviarlo a una impresora térmica.",
+            "Los libros escaneados suelen alternar márgenes anchos a la izquierda en páginas impares y a la derecha en las pares; ejecuta dos pasadas cortas con rangos en vez de recortar en exceso todo el documento."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Recortar un PDF reduce la nitidez del texto?",
+          "answer": "No. Solo cambia coordenadas vectoriales CropBox y MediaBox sin convertir texto en imagen."
+        },
+        {
+          "question": "¿Puedo recortar solo algunas páginas?",
+          "answer": "Sí. Indica un rango como 2-10 para dejar intacta la portada."
+        },
+        {
+          "question": "¿El recorte borra datos secretos del margen?",
+          "answer": "No. Oculta visualmente el área; para destrucción irreversible usa siempre Censurar PDF."
+        }
+      ],
+      "conclusion": [
+        "Mejora la lectura en Kindle, móvil e impresión al instante con [Recortar PDF](/crop-pdf), 100 % privado en local."
+      ],
+      "readTime": "4 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "fr",
+      "slug": "rogner-marges-pdf-impression-kindle",
+      "title": "Comment rogner les marges d’un PDF gratuitement (impression et Kindle)",
+      "shortTitle": "Rogner un PDF",
+      "category": "Guides d’organisation",
+      "tags": [
+        "Rogner PDF",
+        "Marges PDF",
+        "Kindle PDF",
+        "CropBox vectoriel"
+      ],
+      "seoTitle": "Rogner les marges PDF gratuit — Impression et Kindle",
+      "seoDescription": "Supprimez bordures blanches et ombres de scan gratuitement dans le navigateur grâce à CropBox/MediaBox vectoriels sans flou ni upload.",
+      "keywords": [
+        "rogner pdf gratuit",
+        "couper marges blanches pdf",
+        "recadrer pdf pour kindle",
+        "rogner pdf sans perte"
+      ],
+      "featuredImageAlt": "Rognage des larges marges extérieures d’un PDF grâce aux pourcentages CropBox vectoriels",
+      "visualGuideAlt": "Comparaison avant et après rognage vectoriel CropBox des bordures PDF",
+      "visualGuideCaption": "Réduisez marges blanches et ombres sombres en pourcentage tout en gardant un texte net.",
+      "excerpt": "Les larges marges rendent le texte minuscule sur mobile et Kindle. Rognez sans perte grâce au réglage pourcentuel.",
+      "intro": [
+        "Revues scientifiques et livres scannés entourent souvent le texte de vastes bordures blanches ou ombres sombres pénibles sur Kindle ou smartphone.",
+        "Avec [Rogner un PDF](/crop-pdf) vous ajustez CropBox et MediaBox en pourcentage sans pixelliser les polices ni casser les liens."
+      ],
+      "sections": [
+        {
+          "heading": "Principe du rognage vectoriel CropBox",
+          "paragraphs": [
+            "Chaque page stocke des boîtes de limites (MediaBox et CropBox). Les ajuster masque le blanc inutile en gardant texte sélectionnable, formules et codes-barres nets à 400 %."
+          ],
+          "bullets": [
+            "Zéro pixellisation : polices et graphiques restent vectoriels.",
+            "Réglages distincts haut, droite, bas et gauche.",
+            "Gère les pages pivotées à 90° ou 270°.",
+            "Traitement 100 % local en mémoire RAM."
+          ],
+          "subsections": [
+            {
+              "heading": "Pourcentages conseillés",
+              "paragraphs": [
+                "Pour Kindle essayez 8 % haut/bas et 10 % côtés ; pour en-têtes 10–12 % vertical. Redressez d’abord les pages via [Pivoter un PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour rogner vos marges",
+          "paragraphs": [
+            "Traitez tout le document ou une plage en quelques secondes :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Rogner un PDF](/crop-pdf) et chargez votre fichier.",
+            "Étape 2 : Choisissez un préréglage ou saisissez vos pourcentages.",
+            "Étape 3 : Ciblez par exemple 2-12 pour préserver la couverture.",
+            "Étape 4 : Exportez et vérifiez qu’aucune note n’est coupée."
+          ]
+        },
+        {
+          "heading": "Note critique : rognage vs censure définitive",
+          "paragraphs": [
+            "CropBox masque visuellement les marges mais ne détruit pas le texte caché en dehors. Pour effacer des secrets définitivement utilisez [Censurer un PDF](/redact-pdf). Retirez les feuilles vides avec [Supprimer des pages PDF](/delete-pdf-pages), contrôlez les formats dans [Analyse de document PDF](/pdf-document-analysis), allégez avec [Compresser un PDF](/compress-pdf) ou ajoutez la recherche via [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Astuces pour étiquettes, livres scannés et impression pro",
+          "paragraphs": [
+            "Pour rogner une étiquette d’expédition placée sur une feuille A4 entière, laissez toujours une zone blanche autour du code-barres et testez sa lecture au téléphone avant l’impression thermique.",
+            "Les livres numérisés alternent souvent une marge gauche large sur les pages impaires et droite sur les paires : préférez deux passes ciblées par plage plutôt qu’un rognage excessif global.",
+            "Vérifiez toujours une page dense et une page de fin avant l’impression finale pour assurer un équilibre parfait."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Le rognage réduit-il la netteté du texte ?",
+          "answer": "Non. Il modifie seulement les coordonnées vectorielles CropBox et MediaBox sans rastériser."
+        },
+        {
+          "question": "Puis-je rogner seulement certaines pages ?",
+          "answer": "Oui. Indiquez une plage telle que 2-10 pour épargner la couverture."
+        },
+        {
+          "question": "Le rognage efface-t-il les données confidentielles ?",
+          "answer": "Non. Il masque visuellement la zone ; utilisez toujours Censurer un PDF pour supprimer des secrets."
+        }
+      ],
+      "conclusion": [
+        "Rendez vos PDF confortables sur Kindle, mobile et papier avec [Rogner un PDF](/crop-pdf), local et gratuit."
+      ],
+      "readTime": "4 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "de",
+      "slug": "pdf-zuschneiden-raender-druck-kindle",
+      "title": "PDF-Ränder kostenlos zuschneiden (Druck & Kindle)",
+      "shortTitle": "PDF zuschneiden",
+      "category": "Organisationsratgeber",
+      "tags": [
+        "PDF zuschneiden",
+        "Ränder entfernen",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "PDF-Ränder kostenlos zuschneiden — Druck & Kindle",
+      "seoDescription": "Schneiden Sie weiße Ränder und Scan-Schatten kostenlos im Browser per vektoriellem CropBox/MediaBox-Zuschnitt ohne Qualitätsverlust ab.",
+      "keywords": [
+        "pdf zuschneiden kostenlos",
+        "pdf ränder entfernen",
+        "pdf für kindle zuschneiden",
+        "pdf beschneiden ohne qualitätsverlust"
+      ],
+      "featuredImageAlt": "Zuschneiden breiter Außenränder einer PDF-Seite über vektorielle CropBox-Prozentsätze",
+      "visualGuideAlt": "Vorher-Nachher-Vergleich beim Entfernen überflüssiger PDF-Ränder via CropBox",
+      "visualGuideCaption": "Weiße Ränder und dunkle Scan-Ränder prozentual kürzen bei gestochen scharfer Schrift.",
+      "excerpt": "Breite Ränder machen Text auf Smartphone und Kindle winzig. Kürzen Sie Außenkanten verlustfrei per Prozentwert.",
+      "intro": [
+        "Fachzeitschriften und Buchscans umgeben den Text oft mit breiten weißen Rändern oder dunklen Schatten, was auf Kindle und Handy kaum lesbar ist.",
+        "Mit [PDF zuschneiden](/crop-pdf) passen Sie CropBox und MediaBox prozentual an, ohne Schriften zu rastern oder Links zu verlieren."
+      ],
+      "sections": [
+        {
+          "heading": "So funktioniert der vektorielle CropBox-Zuschnitt",
+          "paragraphs": [
+            "Jede Seite enthält Grenzboxen (MediaBox und CropBox). Deren Anpassung blendet überflüssiges Weiß aus und lässt Formeln, Text und Barcodes bei 400 % Zoom scharf."
+          ],
+          "bullets": [
+            "Kein Weichzeichnen: Schriften bleiben reine Vektoren.",
+            "Getrennte Prozentwerte für oben, rechts, unten und links.",
+            "Berücksichtigt 90°- oder 270°-Rotationen automatisch.",
+            "100 % lokal im Browser-Arbeitsspeicher."
+          ],
+          "subsections": [
+            {
+              "heading": "Bewährte Prozentwerte",
+              "paragraphs": [
+                "Für Kindle 8 % oben/unten und 10 % seitlich; für Kopfzeilen 10–12 % vertikal. Schiefe Scans vorab mit [PDF drehen](/rotate-pdf) richten."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt-Zuschnitt",
+          "paragraphs": [
+            "Kürzen Sie alle Seiten oder einen Bereich in Sekunden:"
+          ],
+          "bullets": [
+            "Schritt 1: [PDF zuschneiden](/crop-pdf) öffnen und Datei laden.",
+            "Schritt 2: Vorlage wählen oder Prozentwerte eintragen.",
+            "Schritt 3: Optional Seitenbereich wie 2-12 wählen, um das Cover zu schonen.",
+            "Schritt 4: Laden und prüfen, dass keine Fußnote angeschnitten wurde."
+          ]
+        },
+        {
+          "heading": "Wichtiger Datenschutzhinweis: Zuschnitt vs. Schwärzung",
+          "paragraphs": [
+            "CropBox verbirgt Ränder nur optisch, entfernt aber keinen versteckten Text außerhalb. Für dauerhafte Geheimdatenlöschung nutzen Sie [PDF schwärzen](/redact-pdf). Leerseiten entfernen Sie mit [PDF-Seiten löschen](/delete-pdf-pages), Maße prüfen Sie in [PDF-Dokumentanalyse](/pdf-document-analysis), verkleinern mit [PDF komprimieren](/compress-pdf) und Text erkennen per [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Tipps für Versandetiketten, Buchscans und Profidruck",
+          "paragraphs": [
+            "Wenn Sie Versandetiketten von einer ganzen A4-Seite zuschneiden, lassen Sie rund um den Barcode stets einen kleinen weißen Sicherheitsrand und testen Sie die Lesbarkeit kurz mit der Handykamera.",
+            "Buchscans wechseln häufig zwischen breitem linken Rand auf ungeraden und breitem rechten Rand auf geraden Seiten. Nutzen Sie lieber zwei vorsichtige Durchgänge per Seitenbereich, statt pauschal zu viel abzuschneiden.",
+            "Prüfen Sie vor dem Versand an eine Druckerei immer kurz, ob Schnittmarken, Seitenzahlen und dünne Tabellenlinien vollständig innerhalb des gewählten Rahmens geblieben sind. Bei großen gescannten Fachbüchern lohnt sich anschließend oft ein Schritt über [PDF komprimieren](/compress-pdf).",
+            "Wer wissenschaftliche PDFs häufig auf E-Ink-Readern liest, spart durch das Entfernen leerer Seitenränder ständiges Zoomen und Blättern. Achten Sie darauf, bei doppelseitigem Druck genügend weißen Bundsteg innen frei zu lassen, damit keine Zeile im Falz verschwindet. Mit einer kurzen Sichtkontrolle der ersten und letzten Seite stellen Sie sicher, dass jedes Detail gestochen scharf erhalten bleibt."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mindert PDF-Zuschneiden die Textschärfe?",
+          "answer": "Nein. Es werden nur vektorielle CropBox- und MediaBox-Grenzen ohne Rasterung geändert."
+        },
+        {
+          "question": "Kann ich nur einzelne Seiten zuschneiden?",
+          "answer": "Ja. Geben Sie einen Bereich wie 2-10 ein, um Titelseiten unverändert zu lassen."
+        },
+        {
+          "question": "Löscht Zuschneiden vertrauliche Randdaten dauerhaft?",
+          "answer": "Nein. Es verbirgt sie nur visuell; nutzen Sie für echte Löschung immer PDF schwärzen."
+        }
+      ],
+      "conclusion": [
+        "Lesen Sie PDFs auf Kindle, Tablet und Papier größer und klarer dank [PDF zuschneiden](/crop-pdf) — lokal und gratis."
+      ],
+      "readTime": "4 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "it",
+      "slug": "ritagliare-margini-pdf-stampa-kindle",
+      "title": "Come ritagliare i margini di un PDF gratis (stampa e Kindle)",
+      "shortTitle": "Ritaglia PDF",
+      "category": "Guide organizzazione",
+      "tags": [
+        "Ritaglia PDF",
+        "Margini PDF",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Ritaglia margini PDF gratis — Stampa e Kindle",
+      "seoDescription": "Rimuovi bordi bianchi e ombre di scansione gratis nel browser regolando CropBox e MediaBox vettoriali senza perdere nitidezza né caricare file.",
+      "keywords": [
+        "ritagliare margini pdf gratis",
+        "togliere bordi bianchi pdf",
+        "ritagliare pdf per kindle",
+        "tagliare margini pdf online"
+      ],
+      "featuredImageAlt": "Ritaglio di ampi margini esterni di una pagina PDF tramite percentuali CropBox vettoriali",
+      "visualGuideAlt": "Confronto prima e dopo il ritaglio vettoriale CropBox dei bordi PDF",
+      "visualGuideCaption": "Elimina bordi bianchi e ombre scure in percentuale lasciando nitidi i caratteri.",
+      "excerpt": "Margini larghi rimpiccioliscono il testo su smartphone e Kindle. Ritaglia senza perdita con percentuali precise.",
+      "intro": [
+        "Articoli scientifici e libri scansionati aggiungono spesso larghi margini bianchi o ombre che rendono il testo minuscolo su Kindle e telefono.",
+        "Con [Ritaglia PDF](/crop-pdf) regoli CropBox e MediaBox vettoriali in percentuale senza sfocare i caratteri né perdere i collegamenti."
+      ],
+      "sections": [
+        {
+          "heading": "Come funziona il ritaglio vettoriale CropBox",
+          "paragraphs": [
+            "Ogni pagina ha riquadri limite (MediaBox e CropBox). Stringerli nasconde il bianco superfluo mantenendo testo selezionabile, formule e codici a barre nitidi."
+          ],
+          "bullets": [
+            "Zero sfocature: font e vettori restano intatti.",
+            "Percentuali separate sopra, destra, sotto e sinistra.",
+            "Gestisce automaticamente pagine ruotate di 90° o 270°.",
+            "Elaborazione 100 % locale nella RAM."
+          ],
+          "subsections": [
+            {
+              "heading": "Valori consigliati",
+              "paragraphs": [
+                "Per Kindle prova 8 % sopra/sotto e 10 % ai lati; per intestazioni 10–12 % verticale. Raddrizza prima eventuali fogli con [Ruota PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Procedura passo dopo passo",
+          "paragraphs": [
+            "Ritaglia tutto il file o un intervallo in pochi secondi:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Ritaglia PDF](/crop-pdf) e carica il documento.",
+            "Passo 2: Scegli un preset o inserisci le percentuali.",
+            "Passo 3: Opzionalmente imposta 2-12 per proteggere la copertina.",
+            "Passo 4: Esporta e controlla che le note a piè di pagina siano visibili."
+          ]
+        },
+        {
+          "heading": "Avviso privacy: ritaglio vs oscuramento definitivo",
+          "paragraphs": [
+            "CropBox nasconde visivamente i bordi ma non distrugge il testo esterno. Per rimuovere dati segreti definitivamente usa [Oscura PDF](/redact-pdf). Elimina fogli bianchi con [Elimina pagine PDF](/delete-pdf-pages), verifica dimensioni in [Analisi documento PDF](/pdf-document-analysis), riduci peso con [Comprimi PDF](/compress-pdf) o attiva la ricerca via [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Consigli per etichette, libri scansionati e stampa tipografica",
+          "paragraphs": [
+            "Quando ritagli etichette di spedizione su fogli A4 o Letter, lascia sempre un margine bianco attorno al codice a barre e verifica la scansione con lo smartphone prima della stampa termica.",
+            "I libri scansionati alternano spesso bordi larghi a sinistra sulle pagine dispari e a destra su quelle pari: esegui due passaggi delicati per intervallo anziché tagliare troppo tutto il file.",
+            "Prima della rilegatura o della stampa fronte-retro, controlla rapidamente che numeri di pagina, note a piè di pagina e linee sottili delle tabelle restino protetti all’interno del riquadro."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Il ritaglio abbassa la nitidezza del testo?",
+          "answer": "No. Aggiorna solo le coordinate vettoriali CropBox e MediaBox senza rasterizzare."
+        },
+        {
+          "question": "Posso ritagliare solo alcune pagine?",
+          "answer": "Sì. Inserisci un intervallo come 2-10 per lasciare intatta la copertina."
+        },
+        {
+          "question": "Il ritaglio elimina i dati segreti nel margine?",
+          "answer": "No. Li nasconde soltanto; per cancellarli per sempre usa Oscura PDF."
+        }
+      ],
+      "conclusion": [
+        "Rendi i PDF più leggibili su Kindle, telefono e carta con [Ritaglia PDF](/crop-pdf) in locale."
+      ],
+      "readTime": "4 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "pt",
+      "slug": "cortar-margens-pdf-impressao-kindle",
+      "title": "Como cortar margens de PDF grátis (impressão e Kindle)",
+      "shortTitle": "Cortar PDF",
+      "category": "Guias de organização",
+      "tags": [
+        "Cortar PDF",
+        "Margens PDF",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Cortar margens de PDF grátis — Impressão e Kindle",
+      "seoDescription": "Remova bordas brancas e sombras de scanner grátis no navegador com ajuste vetorial CropBox e MediaBox sem perda de nitidez.",
+      "keywords": [
+        "cortar margens pdf gratis",
+        "remover bordas brancas pdf",
+        "recortar pdf para kindle",
+        "cortar pdf sem perder qualidade"
+      ],
+      "featuredImageAlt": "Corte de margens externas largas de uma página PDF usando porcentagens vetoriais CropBox",
+      "visualGuideAlt": "Comparação antes e depois do corte vetorial CropBox das bordas de um PDF",
+      "visualGuideCaption": "Corte bordas brancas e sombras escuras em porcentagem mantendo fontes nítidas.",
+      "excerpt": "Margens enormes encolhem o texto no celular e no Kindle. Corte bordas sem perda com ajuste percentual.",
+      "intro": [
+        "Artigos científicos e livros digitalizados costumam trazer bordas brancas largas ou sombras que deixam o texto minúsculo no Kindle e no celular.",
+        "Com [Cortar PDF](/crop-pdf) você ajusta CropBox e MediaBox em porcentagem sem rasterizar fontes nem quebrar links."
+      ],
+      "sections": [
+        {
+          "heading": "Como funciona o corte vetorial CropBox",
+          "paragraphs": [
+            "Cada página possui caixas de limite (MediaBox e CropBox). Reduzi-las esconde o excesso branco preservando texto selecionável, equações e códigos de barras."
+          ],
+          "bullets": [
+            "Sem borrão: fontes e vetores seguem nítidos.",
+            "Porcentagens separadas no topo, direita, base e esquerda.",
+            "Respeita rotações de 90° ou 270° automaticamente.",
+            "Execução 100% local na memória RAM."
+          ],
+          "subsections": [
+            {
+              "heading": "Porcentagens sugeridas",
+              "paragraphs": [
+                "Para Kindle teste 8% topo/base e 10% laterais; para cabeçalhos 10–12% vertical. Acerte páginas tortas antes em [Girar PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para cortar margens",
+          "paragraphs": [
+            "Ajuste todo o arquivo ou apenas um trecho em segundos:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Cortar PDF](/crop-pdf) e carregue o PDF.",
+            "Passo 2: Use um atalho ou digite as porcentagens.",
+            "Passo 3: Opcionalmente defina 2-12 para poupar a capa.",
+            "Passo 4: Baixe e confirme que nenhum rodapé foi cortado."
+          ]
+        },
+        {
+          "heading": "Aviso crítico: corte vs ocultação permanente",
+          "paragraphs": [
+            "CropBox esconde margens apenas visualmente sem destruir texto fora do limite. Para apagar dados sigilosos definitivamente use [Ocultar PDF](/redact-pdf). Exclua folhas vazias com [Excluir páginas PDF](/delete-pdf-pages), confira medidas em [Análise de documento PDF](/pdf-document-analysis), reduza tamanho em [Comprimir PDF](/compress-pdf) ou gere busca via [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Dicas para etiquetas, livros digitalizados e impressão",
+          "paragraphs": [
+            "Ao cortar etiquetas de envio em folhas A4 ou Carta, deixe sempre uma pequena margem branca ao redor do código de barras e teste a leitura com a câmera do celular antes de imprimir.",
+            "Livros digitalizados costumam alternar bordas largas à esquerda em páginas ímpares e à direita nas pares: faça dois cortes suaves por intervalo em vez de cortar demais o arquivo inteiro.",
+            "Antes de encadernar ou enviar à gráfica, verifique rapidamente se números de página, rodapés e bordas de tabela continuam seguros dentro da nova área visível.",
+            "Antes de imprimir ou transferir para o leitor digital, faça uma leitura rápida da primeira e da última página recortadas para garantir que títulos, rodapés e códigos continuem totalmente visíveis. Como o ajuste é não destrutivo, você pode guardar o arquivo original e gerar novas versões quando precisar."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Cortar um PDF reduz a qualidade do texto?",
+          "answer": "Não. Altera apenas coordenadas vetoriais CropBox e MediaBox sem converter em imagem."
+        },
+        {
+          "question": "Posso cortar apenas páginas específicas?",
+          "answer": "Sim. Use um intervalo como 2-10 para deixar a capa intacta."
+        },
+        {
+          "question": "O corte apaga dados confidenciais da borda?",
+          "answer": "Não. Apenas oculta visualmente; use Ocultar PDF para remoção definitiva."
+        }
+      ],
+      "conclusion": [
+        "Ganhe legibilidade imediata no Kindle, celular e impressão usando [Cortar PDF](/crop-pdf) em local."
+      ],
+      "readTime": "4 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "nl",
+      "slug": "pdf-bijsnijden-marges-print-kindle",
+      "title": "PDF-marges gratis bijsnijden (afdrukken en Kindle)",
+      "shortTitle": "PDF bijsnijden",
+      "category": "Organisatiegidsen",
+      "tags": [
+        "PDF bijsnijden",
+        "Marges verwijderen",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "PDF-marges gratis bijsnijden — Print & Kindle",
+      "seoDescription": "Snijd witte randen en scanschaduwen gratis bij in je browser met vectoriële CropBox/MediaBox-aanpassing zonder kwaliteitsverlies.",
+      "keywords": [
+        "pdf bijsnijden gratis",
+        "witte randen pdf verwijderen",
+        "pdf voor kindle bijsnijden",
+        "pdf marges verkleinen"
+      ],
+      "featuredImageAlt": "Bijsnijden van brede buitenmarges van een PDF-pagina met vectoriële CropBox-percentages",
+      "visualGuideAlt": "Voor-en-na vergelijking van vectorieel CropBox bijsnijden op PDF-randen",
+      "visualGuideCaption": "Verwijder overbodige randen in procenten met vlijmscherpe tekst voor Kindle en print.",
+      "excerpt": "Brede marges maken tekst minuscuul op telefoon en Kindle. Snijd randen verliesvrij bij op percentage.",
+      "intro": [
+        "Wetenschappelijke artikelen en boekscans hebben vaak brede witte randen of donkere schaduwen waardoor tekst op een Kindle piepklein oogt.",
+        "Met [PDF bijsnijden](/crop-pdf) stel je CropBox en MediaBox in procenten in zonder lettertypes te rasteren."
+      ],
+      "sections": [
+        {
+          "heading": "Zo werkt vectorieel CropBox bijsnijden",
+          "paragraphs": [
+            "Elke pagina bevat grenskaders (MediaBox en CropBox). Door ze te verkleinen verdwijnt overbodig wit terwijl tekst en barcodes haarscherp blijven."
+          ],
+          "bullets": [
+            "Geen onscherpte: lettertypes blijven puur vector.",
+            "Aparte percentages voor boven, rechts, onder en links.",
+            "Houdt automatisch rekening met 90° of 270° rotatie.",
+            "100% lokaal in het browsergeheugen."
+          ],
+          "subsections": [
+            {
+              "heading": "Aanbevolen percentages",
+              "paragraphs": [
+                "Voor Kindle: 8% boven/onder en 10% zijkanten; voor kopteksten 10–12% verticaal. Zet scheve pagina’s eerst recht met [PDF draaien](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan bijsnijden",
+          "paragraphs": [
+            "Pas een hele PDF of een bereik aan in seconden:"
+          ],
+          "bullets": [
+            "Stap 1: Open [PDF bijsnijden](/crop-pdf) en laad je bestand.",
+            "Stap 2: Kies een voorinstelling of vul percentages in.",
+            "Stap 3: Gebruik optioneel 2-12 om de omslag te sparen.",
+            "Stap 4: Download en check of voetnoten vrij blijven."
+          ]
+        },
+        {
+          "heading": "Privacywaarschuwing: bijsnijden vs zwartmaken",
+          "paragraphs": [
+            "CropBox verbergt marges visueel maar verwijdert geen verborgen tekst erbuiten. Voor echte verwijdering van geheimen gebruik je [PDF zwartmaken](/redact-pdf). Verwijder lege bladen via [PDF-pagina’s verwijderen](/delete-pdf-pages), bekijk maten in [PDF-documentanalyse](/pdf-document-analysis), verklein via [PDF comprimeren](/compress-pdf) of voeg zoektekst toe met [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Tips voor verzendlabels, boekscans en professioneel drukwerk",
+          "paragraphs": [
+            "Laat bij het bijsnijden van verzendlabels op volledige A4-vellen altijd een smalle witte rand rond de streepjescode vrij en test de scan even met je telefooncamera vóór het thermisch printen.",
+            "Ingescande boeken hebben vaak een brede linkermarge op oneven pagina’s en een brede rechtermarge op even pagina’s. Draai liever twee voorzichtige rondes per paginabereik dan te agressief alles tegelijk af te snijden.",
+            "Controleer vóór het inbinden of printen bij een drukkerij kort of dunne tabelranden, paginanummers en voetnoten ruim binnen het nieuwe kader vallen. Zware boekscans maak je daarna eenvoudig lichter via [PDF comprimeren](/compress-pdf).",
+            "Wie vaak wetenschappelijke artikelen op een e-reader of compacte tablet leest, bespaart met smalle marges veel knijpen en zoomen. Bewaar voor de zekerheid altijd een kopie van het origineel en controleer voor het definitief printen of geen enkel paginanummer, formule-index of tabelrand tegen de nieuwe buitenrand schuurt. Zo blijft elk document prettig leesbaar op zowel scherm als papier."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Verliest PDF bijsnijden scherpte?",
+          "answer": "Nee. Alleen vectoriële CropBox- en MediaBox-kaders wijzigen zonder omzetting naar beeld."
+        },
+        {
+          "question": "Kan ik alleen bepaalde pagina’s bijsnijden?",
+          "answer": "Ja. Vul een bereik in zoals 2-10 zodat het voorblad intact blijft."
+        },
+        {
+          "question": "Wist bijsnijden geheime randtekst?",
+          "answer": "Nee. Het verbergt die alleen visueel; gebruik altijd PDF zwartmaken voor geheimen."
+        }
+      ],
+      "conclusion": [
+        "Lees PDF’s comfortabel op Kindle, telefoon en papier met [PDF bijsnijden](/crop-pdf)."
+      ],
+      "readTime": "4 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "ru",
+      "slug": "obrezat-polya-pdf-pechat-kindle",
+      "title": "Как бесплатно обрезать поля PDF (для печати и Kindle)",
+      "shortTitle": "Обрезать PDF",
+      "category": "Организация PDF",
+      "tags": [
+        "Обрезать PDF",
+        "Поля PDF",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Обрезать поля PDF бесплатно — Печать и Kindle",
+      "seoDescription": "Убирайте белые рамки и тени сканера бесплатно в браузере через векторную настройку CropBox и MediaBox без потери четкости.",
+      "keywords": [
+        "обрезать поля pdf бесплатно",
+        "убрать белые рамки pdf",
+        "обрезать pdf для kindle",
+        "обрезка pdf без потери качества"
+      ],
+      "featuredImageAlt": "Обрезка широких внешних полей страницы PDF через векторные проценты CropBox",
+      "visualGuideAlt": "Сравнение до и после векторной обрезки рамок PDF с помощью CropBox",
+      "visualGuideCaption": "Срезайте лишние поля в процентах, сохраняя шрифты четкими для Kindle и печати.",
+      "excerpt": "Широкие поля делают текст мелким на смартфоне и Kindle. Срезайте рамки без потерь в процентах.",
+      "intro": [
+        "Научные журналы и сканы книг часто окружены широкими белыми полями или темными тенями, мешающими чтению на Kindle и телефоне.",
+        "С [Обрезать PDF](/crop-pdf) вы меняете векторные CropBox и MediaBox в процентах без растеризации шрифтов и потери ссылок."
+      ],
+      "sections": [
+        {
+          "heading": "Как работает векторная обрезка CropBox",
+          "paragraphs": [
+            "Каждая страница хранит границы MediaBox и CropBox. Их сжатие прячет пустые края, оставляя текст, формулы и штрихкоды четкими при 400 % зуме."
+          ],
+          "bullets": [
+            "Без размытия: шрифты и графика остаются векторными.",
+            "Отдельные проценты сверху, справа, снизу и слева.",
+            "Автоматически учитывает поворот на 90° и 270°.",
+            "100 % локальная работа в памяти браузера."
+          ],
+          "subsections": [
+            {
+              "heading": "Рекомендуемые значения",
+              "paragraphs": [
+                "Для Kindle задайте 8 % сверху/снизу и 10 % по бокам; для колонтитулов 10–12 % по вертикали. Кривые сканы сперва поверните в [Повернуть PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошаговая обрезка",
+          "paragraphs": [
+            "Обработайте весь файл или диапазон за секунды:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Обрезать PDF](/crop-pdf) и загрузите файл.",
+            "Шаг 2: Выберите шаблон или задайте проценты вручную.",
+            "Шаг 3: При желании укажите 2-12, чтобы не трогать обложку.",
+            "Шаг 4: Скачайте и проверьте сохранность сносок."
+          ]
+        },
+        {
+          "heading": "Важно для приватности: обрезка против цензуры",
+          "paragraphs": [
+            "CropBox скрывает поля визуально, но не стирает текст за границей. Для необратимого удаления секретов используйте [Цензурирование PDF](/redact-pdf). Пустые листы удаляйте в [Удалить страницы PDF](/delete-pdf-pages), размеры смотрите в [Анализ документа PDF](/pdf-document-analysis), сжимайте в [Сжать PDF](/compress-pdf) и распознавайте текст через [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Советы для этикеток, сканов книг и типографии",
+          "paragraphs": [
+            "Обрезая транспортные этикетки на листе A4, всегда оставляйте белое поле вокруг штрихкода и проверьте его камерой телефона перед термопечатью.",
+            "У сканированных книг широкое поле часто чередуется: слева на нечетных страницах и справа на четных. Лучше сделать два аккуратных прохода по диапазонам, чем срезать лишнее глобально.",
+            "Перед сдачей макета в типографию или брошюровкой убедитесь, что номера страниц, сноски и тонкие рамки таблиц не оказались у самого края. Тяжелые сканы удобно затем уменьшить в [Сжать PDF](/compress-pdf).",
+            "При регулярном чтении научных статей на электронной книге или смартфоне обрезка пустых полей избавляет от постоянного масштабирования каждой строки. Обязательно храните копию исходника на случай будущей переверстки и бегло просмотрите первую и последнюю страницы перед печатью, чтобы номера, сноски и рамки таблиц не оказались слишком близко к краю листа и легко считывались на любом устройстве."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Ухудшается ли четкость текста при обрезке?",
+          "answer": "Нет. Меняются только векторные координаты CropBox и MediaBox без превращения в картинку."
+        },
+        {
+          "question": "Можно ли обрезать лишь часть страниц?",
+          "answer": "Да. Укажите диапазон 2-10, чтобы обложка осталась нетронутой."
+        },
+        {
+          "question": "Удаляет ли обрезка секретные данные на краях?",
+          "answer": "Нет. Она лишь прячет их; для полного удаления всегда используйте Цензурирование PDF."
+        }
+      ],
+      "conclusion": [
+        "Сделайте чтение на Kindle, смартфоне и бумаге удобным с [Обрезать PDF](/crop-pdf)."
+      ],
+      "readTime": "4 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "ar",
+      "slug": "qas-hawamish-pdf-tibaa-kindle",
+      "title": "كيفية قص هوامش PDF مجاناً (للطباعة وأجهزة Kindle)",
+      "shortTitle": "قص PDF",
+      "category": "أدلة التنظيم",
+      "tags": [
+        "قص PDF",
+        "إزالة الهوامش",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "قص هوامش PDF مجاناً — تجهيز للطباعة وKindle",
+      "seoDescription": "أزل الحواف البيضاء وظلال الماسح من PDF مجاناً داخل المتصفح عبر تعديل CropBox وMediaBox المتجهي دون فقدان حدة النص أو رفع الملفات.",
+      "keywords": [
+        "قص هوامش pdf مجانا",
+        "ازالة الحواف البيضاء pdf",
+        "قص pdf لاجهزة كيندل",
+        "تعديل حدود صفحات pdf"
+      ],
+      "featuredImageAlt": "قص الهوامش الخارجية الواسعة من صفحة PDF بنسب CropBox متجهية داخل المتصفح",
+      "visualGuideAlt": "مقارنة قبل وبعد قص حواف PDF المتجهي عبر CropBox",
+      "visualGuideCaption": "اقطع الهوامش البيضاء والظلال بنسبة مئوية مع بقاء الخطوط حادة للطباعة والقراءة.",
+      "excerpt": "الهوامش العريضة تصغّر الخط على الهاتف وKindle. قص الحواف دون فقدان جودة عبر نسب مئوية دقيقة.",
+      "intro": [
+        "الأبحاث الأكاديمية والكتب الممسوحة تحيط النص بهوامش بيضاء عريضة أو ظلال داكنة تجعل القراءة متعبة على Kindle والهاتف.",
+        "بأداة [قص PDF](/crop-pdf) تضبط مربعي CropBox وMediaBox بالنسبة المئوية دون تحويل الخطوط إلى صور أو فقدان الروابط."
+      ],
+      "sections": [
+        {
+          "heading": "كيف يعمل القص المتجهي عبر CropBox",
+          "paragraphs": [
+            "تحفظ كل صفحة حدود MediaBox وCropBox. تقليصها يخفي الفراغ الزائد بينما تبقى النصوص والمعادلات والباركود حادة عند التكبير."
+          ],
+          "bullets": [
+            "بلا ضبابية: الخطوط والرسوم تظل متجهة بالكامل.",
+            "نسب مستقلة للأعلى واليمين والأسفل واليسار.",
+            "يدعم الصفحات المدوّرة 90° أو 270° تلقائياً.",
+            "تنفيذ محلي 100% داخل ذاكرة المتصفح."
+          ],
+          "subsections": [
+            {
+              "heading": "نسب مقترحة للبداية",
+              "paragraphs": [
+                "لأجهزة Kindle جرّب 8% أعلى/أسفل و10% جوانب؛ ولإزالة الترويسات 10–12% عمودياً. عدّل الصفحات المائلة أولاً عبر [تدوير PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات قص الهوامش",
+          "paragraphs": [
+            "اضبط الملف بالكامل أو نطاقاً محدداً في ثوانٍ:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [قص PDF](/crop-pdf) وحمّل مستندك.",
+            "الخطوة 2: اختر إعداداً جاهزاً أو أدخل النسب المئوية.",
+            "الخطوة 3: اختيارياً اكتب 2-12 لترك الغلاف كما هو.",
+            "الخطوة 4: نزّل الملف وتأكد من سلامة الحواشي."
+          ]
+        },
+        {
+          "heading": "تنبيه خصوصية مهم: القص مقابل التنقيح الدائم",
+          "paragraphs": [
+            "CropBox يخفي الهوامش بصرياً فقط ولا يمحو النص المخفي خارجها. لإزالة البيانات السرية نهائياً استخدم [تنقيح PDF](/redact-pdf). أزل الصفحات الفارغة عبر [حذف صفحات PDF](/delete-pdf-pages)، افحص المقاسات في [تحليل مستند PDF](/pdf-document-analysis)، صغّر الحجم بـ [ضغط PDF](/compress-pdf) وفعّل البحث بـ [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "نصائح لملصقات الشحن والكتب الممسوحة والطباعة الاحترافية",
+          "paragraphs": [
+            "عند قص ملصقات الشحن المصدّرة على ورقة A4 كاملة، اترك دائماً مساحة بيضاء كافية حول الرمز الشريطي واختبر قراءته بكاميرا الهاتف قبل الطباعة الحرارية.",
+            "الكتب الممسوحة غالباً ما تتناوب فيها الهوامش العريضة بين اليسار في الصفحات الفردية واليمين في الزوجية؛ لذلك يُفضّل تنفيذ عمليتي قص لطيف عبر النطاقات بدلاً من قص عام مفرط.",
+            "قبل التجليد أو الإرسال إلى المطبعة التجارية، تحقّق بسرعة من بقاء أرقام الصفحات والحواشي السفلية وحدود الجداول الدقيقة آمنة داخل الإطار الجديد دون أي اقتطاع.",
+            "إذا كنت تقرأ الأبحاث العلمية أو الكتب على قارئ إلكتروني أو هاتف صغير، فإن إزالة الهوامش البيضاء الزائدة توفر عليك عناء التكبير المستمر في كل صفحة. احتفظ دائماً بنسخة احتياطية من الملف الأصلي عند الحاجة، وألقِ نظرة سريعة على الصفحة الأولى والأخيرة قبل الطباعة أو الإرسال للتأكد من وضوح الأرقام والحواشي وحدود الجداول الدقيقة دون أي قص غير مقصود."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يقلل قص PDF من وضوح النص؟",
+          "answer": "لا. يعدل فقط إحداثيات CropBox وMediaBox المتجهة دون تحويل النص لصورة."
+        },
+        {
+          "question": "هل يمكن قص صفحات معينة فقط؟",
+          "answer": "نعم. أدخل نطاقاً مثل 2-10 لإبقاء صفحة الغلاف دون تغيير."
+        },
+        {
+          "question": "هل يمحو القص المعلومات السرية في الهامش؟",
+          "answer": "لا. يخفيها بصرياً فقط؛ استخدم تنقيح PDF للمحو النهائي."
+        }
+      ],
+      "conclusion": [
+        "اجعل ملفات PDF أوضح على Kindle والجوال والطباعة مع [قص PDF](/crop-pdf) محلياً ومجاناً."
+      ],
+      "readTime": "4 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "zh",
+      "slug": "caijian-pdf-bianju-dayin-kindle",
+      "title": "如何免费裁剪PDF页边距（打印与Kindle优化）",
+      "shortTitle": "裁剪PDF",
+      "category": "页面整理指南",
+      "tags": [
+        "裁剪PDF",
+        "去白边",
+        "Kindle阅读",
+        "CropBox"
+      ],
+      "seoTitle": "免费裁剪PDF页边距 — 去除白边适配Kindle与打印",
+      "seoDescription": "在浏览器本地通过矢量CropBox与MediaBox百分比调整，免费裁剪PDF白边和扫描阴影，保留文字锐利与链接，适配Kindle与打印且无水印。",
+      "keywords": [
+        "裁剪pdf页边距免费",
+        "pdf去白边在线",
+        "kindle裁剪pdf",
+        "无损调整pdf边框"
+      ],
+      "featuredImageAlt": "通过矢量CropBox百分比裁剪PDF页面宽大外边距的示意图",
+      "visualGuideAlt": "PDF页边距矢量CropBox裁剪前后对比图",
+      "visualGuideCaption": "按百分比裁掉白边和黑边，保持手机、Kindle和打印文字锐利。",
+      "excerpt": "宽大白边让文字在手机和Kindle上变得极小。按百分比无损裁剪边框。",
+      "intro": [
+        "学术论文和书籍扫描件常带有宽大白边或黑影，放到 Kindle 或手机上字体缩得很小。",
+        "用 [裁剪PDF](/crop-pdf) 按百分比修改矢量 CropBox 与 MediaBox，不栅格化文字，不损坏链接。"
+      ],
+      "sections": [
+        {
+          "heading": "矢量CropBox裁剪原理",
+          "paragraphs": [
+            "每页记录 MediaBox 和 CropBox 边界。缩小边界可隐藏多余白边，文字、公式和条码放大 400% 依旧清晰。"
+          ],
+          "bullets": [
+            "零模糊：字体图形维持矢量。",
+            "上下左右独立百分比设置。",
+            "自动适配 90° 或 270° 旋转页。",
+            "100% 浏览器内存本地处理。"
+          ],
+          "subsections": [
+            {
+              "heading": "常用建议比例",
+              "paragraphs": [
+                "Kindle 推荐上下 8%、左右 10%；去页眉页脚试上下 10–12%。歪斜页面先用 [旋转PDF](/rotate-pdf)。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "四步快速裁剪",
+          "paragraphs": [
+            "数秒处理整份文档或指定范围："
+          ],
+          "bullets": [
+            "1. 打开 [裁剪PDF](/crop-pdf) 导入文件。",
+            "2. 选择预设或填写四边百分比。",
+            "3. 可填 2-12 保留封面原边距。",
+            "4. 下载并确认脚注未被切掉。"
+          ]
+        },
+        {
+          "heading": "隐私提醒：裁剪不同于彻底涂黑",
+          "paragraphs": [
+            "CropBox 仅在视觉上隐藏外边，不会销毁边界外文本。清除机密务必改用 [PDF密文涂黑](/redact-pdf)。空白页用 [删除PDF页面](/delete-pdf-pages)，检查尺寸用 [PDF文档分析](/pdf-document-analysis)，缩小体积用 [压缩PDF](/compress-pdf)，扫描件搜字用 [OCR PDF](/ocr-pdf)。"
+          ]
+        },
+        {
+          "heading": "快递标签、扫描书籍与商业印刷实用技巧",
+          "paragraphs": [
+            "裁剪整张 A4 导出的快递运单或条码标签时，请务必在条码四周保留白色静区，热敏打印前先用手机扫一扫确认能清晰识别。",
+            "批量扫描的书籍经常出现奇数页左白边宽、偶数页右白边宽的情况。此时分两次按奇偶范围轻度裁剪，比全局大幅切割更稳妥。",
+            "送往印刷厂或打孔装订前，记得快速翻阅首尾页，确保页脚页码、公式上标和细表格线都安全留在新边框以内。",
+            "经常在电子墨水阅读器或小屏手机上阅读论文与手册的用户，适度裁去外边框可以明显放大正文字号并减少频繁缩放。建议同时保留一份原始文件备份，并在正式打印前快速翻查首页与末页，确认页码、公式角标以及表格细线都处于安全距离以内。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "裁剪会让文字变模糊吗？",
+          "answer": "不会。只修改矢量 CropBox 和 MediaBox 坐标。"
+        },
+        {
+          "question": "能只裁部分页面吗？",
+          "answer": "可以，填写范围如 2-10 即可避开封面。"
+        },
+        {
+          "question": "裁剪能彻底删掉边缘隐私吗？",
+          "answer": "不能，仅视觉隐藏；彻底删除请用PDF密文涂黑。"
+        }
+      ],
+      "conclusion": [
+        "立即使用 [裁剪PDF](/crop-pdf) 提升 Kindle、手机和打印阅读体验。"
+      ],
+      "readTime": "4 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "ja",
+      "slug": "pdf-yohaku-trimming-kindle-print",
+      "title": "PDFの余白を無料でトリミングする方法（印刷・Kindle向け）",
+      "shortTitle": "PDFトリミング",
+      "category": "整理ガイド",
+      "tags": [
+        "PDFトリミング",
+        "余白カット",
+        "Kindle",
+        "CropBox"
+      ],
+      "seoTitle": "PDF余白トリミング 無料 — 印刷・Kindle用に最適化",
+      "seoDescription": "ブラウザ上でベクターCropBox/MediaBoxを％調整し、PDFの白い余白やスキャン影を画質劣化や送信なしで無料トリミング。Kindleや印刷に最適です。",
+      "keywords": [
+        "PDF 余白 トリミング 無料",
+        "PDF 白枠 カット",
+        "Kindle PDF 余白",
+        "PDF 切り抜き 無劣化"
+      ],
+      "featuredImageAlt": "ベクターCropBoxパーセント指定でPDFの広い外枠余白を切り取る図",
+      "visualGuideAlt": "PDFの余白をCropBoxでトリミングする前後比較図",
+      "visualGuideCaption": "白枠や黒影を割合で切り取り、文字を鮮明なまま読みやすくします。",
+      "excerpt": "広い余白はスマホやKindleで文字を小さくします。割合指定で無劣化カット。",
+      "intro": [
+        "論文や書籍スキャンは広い余白や影があり、Kindleやスマホでは文字が小さくなりがちです。",
+        "[PDFトリミング](/crop-pdf) なら CropBox と MediaBox を割合調整でき、画像化せず鮮明なまま整えられます。"
+      ],
+      "sections": [
+        {
+          "heading": "ベクターCropBoxトリミングの仕組み",
+          "paragraphs": [
+            "各ページは MediaBox と CropBox の枠を持ちます。枠を縮めると文字・数式・バーコードは400%でもシャープです。"
+          ],
+          "bullets": [
+            "ぼやけなし：ベクター品質を維持。",
+            "上下左右を個別に％指定。",
+            "90°・270°回転ページも自動補正。",
+            "端末メモリ内で100%ローカル処理。"
+          ],
+          "subsections": [
+            {
+              "heading": "目安の％設定",
+              "paragraphs": [
+                "Kindleは上下8%、左右10%、ヘッダー除去は上下10〜12%が目安。傾きは先に [PDF回転](/rotate-pdf)。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "4ステップの手順",
+          "paragraphs": [
+            "全体や一部ページを数秒で調整："
+          ],
+          "bullets": [
+            "1. [PDFトリミング](/crop-pdf) でファイルを選択。",
+            "2. プリセットか％を入力。",
+            "3. 表紙を残す場合は 2-12 などを指定。",
+            "4. 保存し脚注が切れていないか確認。"
+          ]
+        },
+        {
+          "heading": "プライバシー注意：トリミングと墨消し",
+          "paragraphs": [
+            "CropBoxは見た目を隠すだけで外側テキストは消えません。機密抹消には必ず [PDF墨消し](/redact-pdf) を使用。白紙除去は [PDFページ削除](/delete-pdf-pages)、サイズ確認は [PDF分析](/pdf-document-analysis)、軽量化は [PDF圧縮](/compress-pdf)、検索化は [OCR PDF](/ocr-pdf)。"
+          ]
+        },
+        {
+          "heading": "配送ラベル・書籍スキャン・商業印刷のコツ",
+          "paragraphs": [
+            "A4用紙全体に出力された配送ラベルを切り抜く際は、バーコード周囲の白い余白を少し残し、サーマル印刷前にスマホカメラで読み取れるか確認してください。",
+            "書籍スキャンでは奇数頁の左側、偶数頁の右側が広くなりやすいため、一括で大きく切るより範囲指定で2回に分けて整える方が安全です。",
+            "製本や印刷所への入稿前には、ページ番号や脚注、細い表枠が新しい枠内に収まっているかを軽く確認しておくと安心です。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "文字の画質は落ちますか？",
+          "answer": "いいえ。ベクター座標のみ変更し画像化しません。"
+        },
+        {
+          "question": "一部ページだけ切れますか？",
+          "answer": "はい。2-10のような範囲指定で表紙を守れます。"
+        },
+        {
+          "question": "端の機密文字は完全に消えますか？",
+          "answer": "いいえ。非表示のみなので完全削除はPDF墨消しを使ってください。"
+        }
+      ],
+      "conclusion": [
+        "[PDFトリミング](/crop-pdf) でKindle・スマホ・印刷の読みやすさを改善しましょう。"
+      ],
+      "readTime": "4分で読める"
+    },
+    "ko": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "ko",
+      "slug": "pdf-yeobaek-jareugi-print-kindle",
+      "title": "PDF 여백을 무료로 자르는 방법 (인쇄 및 Kindle 최적화)",
+      "shortTitle": "PDF 자르기",
+      "category": "정리 가이드",
+      "tags": [
+        "PDF 자르기",
+        "여백 제거",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "PDF 여백 자르기 무료 — 인쇄·Kindle 최적화",
+      "seoDescription": "화질 저하나 업로드 없이 브라우저에서 벡터 CropBox/MediaBox 조정으로 PDF 흰 여백과 스캔 테두리를 무료로 자르세요.",
+      "keywords": [
+        "pdf 여백 자르기 무료",
+        "pdf 테두리 제거",
+        "킨들 pdf 여백 줄이기",
+        "무손실 pdf 자르기"
+      ],
+      "featuredImageAlt": "벡터 CropBox 비율 설정으로 PDF 페이지의 넓은 바깥 여백을 잘라내는 이미지",
+      "visualGuideAlt": "PDF 여백 CropBox 벡터 자르기 전후 비교 가이드",
+      "visualGuideCaption": "비율로 불필요한 테두리와 그림자를 잘라내고 글자는 선명하게 유지합니다.",
+      "excerpt": "넓은 여백은 모바일과 Kindle에서 글자를 작게 만듭니다. 비율 설정으로 무손실 자르기를 하세요.",
+      "intro": [
+        "학술 논문이나 책 스캔은 넓은 흰 여백과 어두운 그림자 때문에 Kindle이나 스마트폰에서 글자가 작아집니다.",
+        "[PDF 자르기](/crop-pdf)는 글자를 이미지화하지 않고 CropBox와 MediaBox 좌표만 비율로 조절해 선명도를 지킵니다."
+      ],
+      "sections": [
+        {
+          "heading": "벡터 CropBox 자르기 원리",
+          "paragraphs": [
+            "각 페이지는 MediaBox와 CropBox 경계 상자를 가집니다. 이를 줄이면 빈 테두리는 숨겨지고 글자와 바코드는 400%에서도 또렷합니다."
+          ],
+          "bullets": [
+            "흐림 없음: 글꼴과 벡터 그래픽 유지.",
+            "상·우·하·좌 개별 비율 조절 가능.",
+            "90°·270° 회전 페이지 자동 보정.",
+            "브라우저 RAM 내 100% 로컬 처리."
+          ],
+          "subsections": [
+            {
+              "heading": "추천 시작 비율",
+              "paragraphs": [
+                "Kindle용은 상하 8%, 좌우 10%, 머리글 제거는 상하 10~12%가 적당합니다. 기울어진 장은 먼저 [PDF 회전](/rotate-pdf)을 쓰세요."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "단계별 여백 자르기",
+          "paragraphs": [
+            "전체 또는 일부 페이지 범위를 몇 초 만에 다듬습니다:"
+          ],
+          "bullets": [
+            "1단계: [PDF 자르기](/crop-pdf)를 열고 PDF를 불러옵니다.",
+            "2단계: 프리셋을 고르거나 비율을 입력합니다.",
+            "3단계: 표지를 남기려면 2-12 같은 범위를 적습니다.",
+            "4단계: 내려받고 각주가 잘리지 않았는지 확인합니다."
+          ]
+        },
+        {
+          "heading": "보안 주의: 자르기 vs 영구 가리기",
+          "paragraphs": [
+            "CropBox는 테두리를 화면에서만 가리며 바깥 텍스트를 파기하지 않습니다. 기밀 정보는 반드시 [PDF 영구 가리기](/redact-pdf)로 지우세요. 빈 장은 [PDF 페이지 삭제](/delete-pdf-pages), 치수 확인은 [PDF 문서 분석](/pdf-document-analysis), 용량 축소는 [PDF 압축](/compress-pdf), 검색 활성화는 [OCR PDF](/ocr-pdf)를 활용하세요."
+          ]
+        },
+        {
+          "heading": "택배 라벨·책 스캔·인쇄소 작업을 위한 실전 팁",
+          "paragraphs": [
+            "A4 전체 용지로 출력된 택배 송장이나 바코드 라벨을 자를 때는 바코드 주변에 얇은 흰색 여백을 남기고 감열 인쇄 전 스마트폰 카메라로 정상 인식되는지 테스트하세요.",
+            "책 스캔본은 홀수 페이지 왼쪽, 짝수 페이지 오른쪽 여백이 넓어지는 경우가 흔합니다. 전체에 큰 값을 한 번에 적용하기보다 범위 기능으로 두 번 나누어 부드럽게 자르는 편이 안전합니다.",
+            "제본이나 상업 인쇄소 전송 전에는 페이지 번호, 각주, 얇은 표 테두리가 새 프레임 안쪽에 안전하게 남아 있는지 반드시 확인하세요. 용량이 큰 스캔 문서는 이후 [PDF 압축](/compress-pdf)으로 가볍게 줄이면 모바일과 이메일에서도 훨씬 쾌적하게 열립니다.",
+            "전자잉크 리더기나 작은 스마트폰으로 논문과 교재를 자주 읽는다면 넓은 흰 여백을 줄이는 것만으로도 글자가 훨씬 크게 보여 매번 확대할 필요가 없습니다. 작업 전 원본 파일은 별도로 안전하게 보관하고, 양면 인쇄나 제본용이라면 안쪽 제본 여백이 너무 좁아지지 않도록 약간 여유를 남기세요. 출력 직전에 첫 장과 마지막 장을 빠르게 훑어보며 각주 번호, 수식 기호, 얇은 표 테두리와 바코드 주변 공간이 모두 정상적으로 보이는지 확인하면 실수를 막을 수 있습니다. 또한 모든 처리가 기기 내부 브라우저 메모리에서만 이루어져 미발표 원고나 기밀 자료도 안심하고 다듬을 수 있습니다.",
+            "여백 조정 후에도 파일 크기가 크다면 용량 줄이기를 이어서 실행하면 이메일이나 과제 제출 포털 제한에 손쉽게 맞출 수 있습니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF를 자르면 글자 선명도가 떨어지나요?",
+          "answer": "아니요. 이미지화 없이 벡터 CropBox와 MediaBox 좌표만 조정합니다."
+        },
+        {
+          "question": "특정 페이지만 자를 수 있나요?",
+          "answer": "네. 2-10처럼 범위를 지정해 표지 여백을 그대로 둘 수 있습니다."
+        },
+        {
+          "question": "여백의 민감한 글자가 완전히 삭제되나요?",
+          "answer": "아니요. 시각적으로만 숨겨지므로 완전 삭제는 PDF 영구 가리기를 쓰세요."
+        }
+      ],
+      "conclusion": [
+        "[PDF 자르기](/crop-pdf)로 Kindle, 휴대폰, 인쇄물의 가독성을 손쉽게 높이세요."
+      ],
+      "readTime": "4분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "hi",
+      "slug": "pdf-margin-crop-kaise-karen-print-kindle",
+      "title": "PDF मार्जिन ऑनलाइन मुफ्त कैसे क्रॉप करें (प्रिंट व Kindle)",
+      "shortTitle": "PDF क्रॉप करें",
+      "category": "संगठन गाइड",
+      "tags": [
+        "PDF क्रॉप",
+        "मार्जिन हटाएं",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "PDF मार्जिन मुफ्त क्रॉप करें — प्रिंट और Kindle गाइड",
+      "seoDescription": "वेक्टर CropBox और MediaBox प्रतिशत से ब्राउज़र में PDF की सफेद किनारी और स्कैनर छाया मुफ्त काटें — बिना क्वालिटी घटाए और बिना अपलोड।",
+      "keywords": [
+        "pdf crop kaise karen free",
+        "pdf white margin hatana",
+        "PDF मार्जिन क्रॉप करें",
+        "crop pdf for kindle"
+      ],
+      "featuredImageAlt": "वेक्टर CropBox प्रतिशत से PDF पेज के चौड़े बाहरी मार्जिन क्रॉप करने का दृश्य",
+      "visualGuideAlt": "वेक्टर CropBox से PDF मार्जिन काटने से पहले और बाद की तुलना",
+      "visualGuideCaption": "सफेद बॉर्डर और काली छाया प्रतिशत में काटकर Kindle और प्रिंट के लिए टेक्स्ट स्पष्ट रखें।",
+      "excerpt": "चौड़े बॉर्डर मोबाइल और Kindle पर टेक्स्ट छोटा कर देते हैं। प्रतिशत कंट्रोल से बिना धुंधले हुए मार्जिन काटें।",
+      "intro": [
+        "जर्नल पेपर और किताबों के स्कैन में बड़े सफेद मार्जिन या काली पट्टी होती है जिससे फोन व Kindle पर टेक्स्ट छोटा दिखता है।",
+        "[PDF क्रॉप करें](/crop-pdf) से बिना फ़ॉन्ट रास्टराइज़ किए CropBox व MediaBox प्रतिशत में एडजस्ट करें।"
+      ],
+      "sections": [
+        {
+          "heading": "वेक्टर CropBox क्रॉपिंग कैसे काम करती है",
+          "paragraphs": [
+            "हर पेज में MediaBox और CropBox सीमा होती है। इन्हें छोटा करने पर फालतू बॉर्डर छिपते हैं और टेक्स्ट व बारकोड साफ बने रहते हैं।"
+          ],
+          "bullets": [
+            "कोई धुंधलापन नहीं: फ़ॉन्ट वेक्टर रहते हैं।",
+            "ऊपर, दाएं, नीचे व बाएं अलग प्रतिशत।",
+            "90°/270° घूमे पेज अपने-आप संभालता है।",
+            "100% लोकल ब्राउज़र RAM प्रोसेसिंग।"
+          ],
+          "subsections": [
+            {
+              "heading": "उपयोगी प्रतिशत सुझाव",
+              "paragraphs": [
+                "Kindle के लिए ऊपर-नीचे 8% व किनारे 10%; हेडर हटाने हेतु 10–12% ऊपर-नीचे। टेढ़े पेज पहले [PDF घुमाएं](/rotate-pdf) से सीधे करें।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "क्रॉप करने के 4 कदम",
+          "paragraphs": [
+            "पूरे दस्तावेज़ या रेंज को सेकंडों में सेट करें:"
+          ],
+          "bullets": [
+            "1. [PDF क्रॉप करें](/crop-pdf) खोलकर फाइल लोड करें।",
+            "2. प्रीसेट चुनें या प्रतिशत दर्ज करें।",
+            "3. कवर बचाने के लिए 2-12 रेंज डालें।",
+            "4. डाउनलोड कर फुटनोट जांच लें।"
+          ]
+        },
+        {
+          "heading": "प्राइवेसी नोट: क्रॉप बनाम स्थायी रिडैक्ट",
+          "paragraphs": [
+            "CropBox केवल बाहर का हिस्सा छिपाता है, टेक्स्ट मिटाता नहीं। गोपनीय डेटा के लिए हमेशा [PDF रिडैक्ट करें](/redact-pdf) चुनें। खाली पेज [PDF पेज हटाएं](/delete-pdf-pages) से हटाएं, साइज [PDF विश्लेषण](/pdf-document-analysis) में देखें, फाइल [PDF कंप्रेस करें](/compress-pdf) से छोटी करें व खोज के लिए [OCR PDF](/ocr-pdf) उपयोग करें।"
+          ]
+        },
+        {
+          "heading": "शिपिंग लेबल, किताब स्कैन और प्रिंटिंग के उपयोगी टिप्स",
+          "paragraphs": [
+            "पूरे A4 या Letter पेज पर बने शिपिंग लेबल को क्रॉप करते समय बारकोड के चारों तरफ थोड़ी सफेद जगह जरूर छोड़ें और थर्मल प्रिंट से पहले फोन कैमरे से स्कैन जांच लें।",
+            "किताबों के स्कैन में विषम पेजों पर बायां मार्जिन और सम पेजों पर दायां मार्जिन बड़ा होता है। एक साथ ज्यादा काटने के बजाय पेज रेंज से दो हल्के पास लगाना बेहतर रहता है।",
+            "बाइंडिंग या कमर्शियल प्रिंट के लिए फाइल भेजने से पहले जांच लें कि पेज नंबर, फुटनोट और पतली टेबल लाइनें नए बॉक्स के भीतर सुरक्षित हैं।",
+            "ई-रीडर या छोटे फोन पर पेपर पढ़ते समय खाली मार्जिन घटाने से बार-बार ज़ूम नहीं करना पड़ता। मूल फाइल सुरक्षित रखें और प्रिंट से पहले पहला व आखिरी पेज जांच लें ताकि फुटनोट और टेबल बॉर्डर साफ रहें।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या क्रॉप से टेक्स्ट धुंधला होता है?",
+          "answer": "नहीं। केवल वेक्टर CropBox और MediaBox निर्देशांक बदलते हैं।"
+        },
+        {
+          "question": "क्या सिर्फ कुछ पेज क्रॉप कर सकते हैं?",
+          "answer": "हाँ। 2-10 रेंज डालकर कवर पेज सुरक्षित रख सकते हैं।"
+        },
+        {
+          "question": "क्या क्रॉप गोपनीय मार्जिन टेक्स्ट मिटा देता है?",
+          "answer": "नहीं। वह केवल छिपाता है; स्थायी हटाने के लिए PDF रिडैक्ट करें उपयोग करें।"
+        }
+      ],
+      "conclusion": [
+        "[PDF क्रॉप करें](/crop-pdf) से Kindle, मोबाइल और प्रिंट में PDF को बड़ा और साफ बनाएं।"
+      ],
+      "readTime": "4 मिनट पठन"
+    },
+    "tr": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "tr",
+      "slug": "pdf-kenar-bosluklari-kirpma-kindle",
+      "title": "PDF kenar boşlukları ücretsiz nasıl kırpılır (baskı ve Kindle)",
+      "shortTitle": "PDF Kırp",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF kırp",
+        "Kenar boşluğu",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "PDF kenar boşlukları ücretsiz kırp — Baskı ve Kindle",
+      "seoDescription": "Tarayıcıda vektörel CropBox ve MediaBox ayarıyla PDF beyaz kenarlarını ve tarama gölgelerini netlik kaybı olmadan ücretsiz kırpın.",
+      "keywords": [
+        "pdf kenar boslugu kirpma ucretsiz",
+        "pdf beyaz kenar kaldirma",
+        "kindle icin pdf kirp",
+        "kalite kayipsiz pdf kirpma"
+      ],
+      "featuredImageAlt": "Vektörel CropBox yüzdeleriyle geniş PDF dış kenar boşluklarını kırpma görseli",
+      "visualGuideAlt": "CropBox ile PDF kenar kırpma öncesi ve sonrası karşılaştırma rehberi",
+      "visualGuideCaption": "Beyaz kenarları ve gölgeleri yüzdeyle kırparken yazı tipini net koruyun.",
+      "excerpt": "Geniş kenar boşlukları mobilde ve Kindle’da metni küçültür. Yüzde kontrolüyle kayıpsız kırpın.",
+      "intro": [
+        "Akademik makaleler ve kitap taramaları geniş beyaz kenarlar ya da koyu gölgeler barındırdığından Kindle ve telefonda okunması zorlaşır.",
+        "[PDF Kırp](/crop-pdf) ile yazı tiplerini bozmadan CropBox ve MediaBox sınırlarını yüzdeyle ayarlayabilirsiniz."
+      ],
+      "sections": [
+        {
+          "heading": "Vektörel CropBox kırpma nasıl çalışır?",
+          "paragraphs": [
+            "Her sayfa MediaBox ve CropBox kutularına sahiptir. Bunları daraltmak fazla beyazı gizlerken metin, formül ve barkodları net tutar."
+          ],
+          "bullets": [
+            "Bulanıklık yok: yazı tipleri vektörel kalır.",
+            "Üst, sağ, alt ve sol için ayrı yüzdeler.",
+            "90° veya 270° dönmüş sayfaları otomatik eşler.",
+            "Tarayıcı RAM belleğinde %100 yerel."
+          ],
+          "subsections": [
+            {
+              "heading": "Önerilen başlangıç değerleri",
+              "paragraphs": [
+                "Kindle için üst/alt %8, yanlar %10; üst bilgi için dikey %10–12 deneyin. Yan sayfaları önce [PDF Döndür](/rotate-pdf) ile düzeltin."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adım adım kırpma",
+          "paragraphs": [
+            "Tüm belgeyi veya aralığı saniyeler içinde ayarlayın:"
+          ],
+          "bullets": [
+            "Adım 1: [PDF Kırp](/crop-pdf) aracını açıp PDF yükleyin.",
+            "Adım 2: Hazır ayarı seçin veya yüzdeleri yazın.",
+            "Adım 3: Kapağı korumak için isteğe bağlı 2-12 girin.",
+            "Adım 4: İndirin ve dipnotların kesilmediğini doğrulayın."
+          ]
+        },
+        {
+          "heading": "Gizlilik uyarısı: kırpma vs kalıcı sansür",
+          "paragraphs": [
+            "CropBox kenarları yalnızca görsel olarak gizler, dışarıdaki metni yok etmez. Gizli bilgileri kalıcı silmek için [PDF Sansürle](/redact-pdf) kullanın. Boş sayfaları [PDF Sayfa Sil](/delete-pdf-pages) ile kaldırın, ölçüleri [PDF Belge Analizi](/pdf-document-analysis) içinde görün, boyutu [PDF Sıkıştır](/compress-pdf) ile azaltın veya [OCR PDF](/ocr-pdf) çalıştırın."
+          ]
+        },
+        {
+          "heading": "Kargo etiketi, kitap taraması ve profesyonel baskı ipuçları",
+          "paragraphs": [
+            "Tam A4 veya Letter sayfasında oluşan kargo etiketlerini kırparken barkod çevresinde her zaman ince beyaz boşluk bırakın ve termal baskı öncesi telefon kamerasıyla okunabildiğini doğrulayın.",
+            "Kitap taramalarında tek sayfalarda sol, çift sayfalarda sağ boşluk geniş olur. Tüm belgeyi tek seferde agresifçe kesmek yerine sayfa aralığıyla iki hafif geçiş yapmak çok daha güvenlidir.",
+            "Ciltleme veya matbaaya göndermeden önce sayfa numaraları, dipnotlar ve ince tablo çizgilerinin yeni sınırlar içinde eksiksiz kaldığını mutlaka kontrol edin. Büyük taramaları ardından [PDF Sıkıştır](/compress-pdf) ile hafifletebilirsiniz.",
+            "E-okuyucu veya küçük telefon ekranlarında makale okurken gereksiz beyaz boşlukları daraltmak sürekli yakınlaştırma ihtiyacını ortadan kaldırır. Her zaman orijinal dosyanın yedeğini saklayın ve çift taraflı baskı öncesinde zımba veya cilt payının yeterince geniş kaldığını kontrol edin. Son indirmeden hemen sonra ilk ve son sayfayı kısaca açarak sayfa numaraları, dipnot işaretleri, tablo çizgileri ve barkod çevrelerinin tertemiz göründüğünden emin olabilirsiniz. Tüm işlemler cihaz belleğinde gerçekleştiği için yayımlanmamış belgeleriniz dışarı çıkmaz."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PDF kırpma metin netliğini azaltır mı?",
+          "answer": "Hayır. Yalnızca vektörel CropBox ve MediaBox koordinatlarını değiştirir."
+        },
+        {
+          "question": "Sadece belirli sayfaları kırpabilir miyim?",
+          "answer": "Evet. 2-10 aralığı girerek kapak sayfasını koruyabilirsiniz."
+        },
+        {
+          "question": "Kırpma kenardaki gizli veriyi siler mi?",
+          "answer": "Hayır. Yalnızca gizler; kalıcı silme için daima PDF Sansürle kullanın."
+        }
+      ],
+      "conclusion": [
+        "[PDF Kırp](/crop-pdf) ile Kindle, telefon ve baskı çıktılarında daha rahat okuyun."
+      ],
+      "readTime": "4 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "pl",
+      "slug": "przycinanie-marginesow-pdf-druk-kindle",
+      "title": "Jak za darmo przyciąć marginesy PDF (druk i Kindle)",
+      "shortTitle": "Przytnij PDF",
+      "category": "Poradniki organizacji",
+      "tags": [
+        "Przytnij PDF",
+        "Marginesy PDF",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Przycinanie marginesów PDF za darmo — Druk i Kindle",
+      "seoDescription": "Usuwaj białe ramki i cienie skanera za darmo w przeglądarce przez wektorowe CropBox i MediaBox bez utraty ostrości.",
+      "keywords": [
+        "przycinanie marginesow pdf za darmo",
+        "usun biale ramki pdf",
+        "przytnij pdf na kindle",
+        "kadrowanie pdf bez strat"
+      ],
+      "featuredImageAlt": "Przycinanie szerokich marginesów zewnętrznych strony PDF za pomocą procentów CropBox",
+      "visualGuideAlt": "Porównanie przed i po wektorowym przycinaniu ramek PDF przez CropBox",
+      "visualGuideCaption": "Przycinaj białe krawędzie i cienie procentowo, zachowując ostre czcionki.",
+      "excerpt": "Szerokie marginesy zmniejszają tekst na telefonie i Kindle. Przytnij brzegi bezstratnie w procentach.",
+      "intro": [
+        "Prace naukowe i skany książek często mają szerokie białe marginesy lub ciemne pasy, przez co tekst na Kindle jest bardzo mały.",
+        "W [Przytnij PDF](/crop-pdf) dostosujesz wektorowe CropBox i MediaBox bez rastrowania czcionek i psucia linków."
+      ],
+      "sections": [
+        {
+          "heading": "Jak działa wektorowe przycinanie CropBox",
+          "paragraphs": [
+            "Każda strona ma ramki MediaBox i CropBox. Ich zawężenie chowa zbędną biel, zachowując ostre czcionki, wzory i kody kreskowe."
+          ],
+          "bullets": [
+            "Zero rozmycia: tekst i grafika zostają wektorowe.",
+            "Osobne procenty dla góry, prawej, dołu i lewej.",
+            "Automatycznie obsługuje obrót 90° lub 270°.",
+            "100% lokalnie w pamięci przeglądarki."
+          ],
+          "subsections": [
+            {
+              "heading": "Zalecane wartości",
+              "paragraphs": [
+                "Dla Kindle: 8% góra/dół i 10% boki; nagłówki 10–12% pionowo. Krzywe strony najpierw popraw w [Obróć PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Przycinanie krok po kroku",
+          "paragraphs": [
+            "Przytnij cały plik lub zakres w kilka sekund:"
+          ],
+          "bullets": [
+            "Krok 1: Otwórz [Przytnij PDF](/crop-pdf) i wgraj plik.",
+            "Krok 2: Wybierz gotowy szablon lub wpisz procenty.",
+            "Krok 3: Opcjonalnie ustaw 2-12, aby oszczędzić okładkę.",
+            "Krok 4: Pobierz i sprawdź, czy przypisy nie są ucięte."
+          ]
+        },
+        {
+          "heading": "Ważna prywatność: przycinanie a trwała cenzura",
+          "paragraphs": [
+            "CropBox ukrywa marginesy wizualnie, ale nie usuwa tekstu na zewnątrz. Do trwałego wymazania sekretów użyj [Zamaż PDF](/redact-pdf). Puste kartki wyrzuć w [Usuń strony PDF](/delete-pdf-pages), wymiary sprawdź w [Analiza dokumentu PDF](/pdf-document-analysis), wagę zmniejsz przez [Kompresuj PDF](/compress-pdf), a wyszukiwanie dodaj z [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Wskazówki dla etykiet, skanów książek i druku",
+          "paragraphs": [
+            "Przycinając etykiety kurierskie wyeksportowane na pełnym arkuszu A4, zostaw zawsze cienką białą ramkę wokół kodu kreskowego i sprawdź jego odczyt aparatem telefonu przed drukiem termicznym.",
+            "Skany książek często mają szerszy lewy margines na stronach nieparzystych i prawy na parzystych. Bezpieczniej wykonać dwa delikatne przejścia zakresami niż ucinać za dużo globalnie.",
+            "Przed bindowaniem lub oddaniem do drukarni upewnij się, że numery stron, przypisy i cienkie linie tabel mieszczą się bezpiecznie w nowej ramce. Ciężkie pliki łatwo później zmniejszyć w [Kompresuj PDF](/compress-pdf).",
+            "Jeśli często czytasz artykuły naukowe na czytniku e-ink lub smartfonie, zwężenie pustych marginesów pozwala uniknąć ciągłego powiększania tekstu. Zawsze zostawiaj kopię oryginalnego pliku na dysku oraz pamiętaj o niewielkim zapasie przy krawędzi do zszywania lub bindowania. Przed drukiem zerknij na pierwszą i ostatnią stronę, sprawdzając czy numery stron, przypisy i cienkie obramowania tabel pozostały w bezpiecznej odległości od krawędzi. Dzięki lokalnemu przetwarzaniu w przeglądarce prywatne materiały nigdy nie opuszczają urządzenia."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy przycinanie pogarsza ostrość tekstu?",
+          "answer": "Nie. Zmienia jedynie wektorowe współrzędne CropBox i MediaBox bez rasteryzacji."
+        },
+        {
+          "question": "Czy mogę przyciąć wybrane strony?",
+          "answer": "Tak. Podaj zakres np. 2-10, aby okładka pozostała pełna."
+        },
+        {
+          "question": "Czy przycinanie usuwa poufne dane z marginesu?",
+          "answer": "Nie. Jedynie je ukrywa; do trwałego usunięcia zawsze używaj Zamaż PDF."
+        }
+      ],
+      "conclusion": [
+        "Popraw czytelność na Kindle, telefonie i w druku dzięki [Przytnij PDF](/crop-pdf)."
+      ],
+      "readTime": "4 min czytania"
+    },
+    "id": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "id",
+      "slug": "potong-margin-pdf-cetak-kindle",
+      "title": "Cara Memotong Margin PDF Gratis (Untuk Cetak & Kindle)",
+      "shortTitle": "Potong PDF",
+      "category": "Panduan Organisasi",
+      "tags": [
+        "Potong PDF",
+        "Margin PDF",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Potong Margin PDF Gratis — Rapikan untuk Cetak & Kindle",
+      "seoDescription": "Pangkas tepi putih dan bayangan pindai dari PDF gratis di browser lewat CropBox & MediaBox vektor tanpa blur atau unggahan.",
+      "keywords": [
+        "potong margin pdf gratis",
+        "hapus tepi putih pdf",
+        "crop pdf untuk kindle",
+        "pangkas pdf tanpa blur"
+      ],
+      "featuredImageAlt": "Pemotongan margin luar lebar pada halaman PDF dengan persentase CropBox vektor",
+      "visualGuideAlt": "Perbandingan sebelum dan sesudah pemotongan tepi PDF vektor via CropBox",
+      "visualGuideCaption": "Pangkas border putih dan bayangan gelap dalam persen sambil menjaga teks tetap tajam.",
+      "excerpt": "Margin lebar membuat huruf mengecil di ponsel dan Kindle. Pangkas tepi tanpa kehilangan ketajaman.",
+      "intro": [
+        "Jurnal akademik dan buku pindaian sering memiliki margin putih tebal atau bayangan gelap sehingga teks terlihat kecil di Kindle dan HP.",
+        "Lewat [Potong PDF](/crop-pdf), Anda mengatur CropBox dan MediaBox vektor dalam persen tanpa mengaburkan font."
+      ],
+      "sections": [
+        {
+          "heading": "Cara kerja pemotongan vektor CropBox",
+          "paragraphs": [
+            "Tiap halaman menyimpan kotak batas MediaBox dan CropBox. Memperkecilnya menyembunyikan ruang kosong sambil menjaga teks dan kode batang tetap tajam."
+          ],
+          "bullets": [
+            "Tanpa blur: teks dan grafik tetap vektor.",
+            "Persentase terpisah atas, kanan, bawah, dan kiri.",
+            "Menyesuaikan rotasi 90° atau 270° secara otomatis.",
+            "Diproses 100% lokal di RAM browser."
+          ],
+          "subsections": [
+            {
+              "heading": "Rekomendasi persentase",
+              "paragraphs": [
+                "Untuk Kindle coba 8% atas/bawah dan 10% samping; hapus header 10–12% vertikal. Luruskan dulu halaman miring dengan [Putar PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah memotong margin",
+          "paragraphs": [
+            "Atur semua halaman atau rentang dalam hitungan detik:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Potong PDF](/crop-pdf) dan pilih dokumen.",
+            "Langkah 2: Pilih preset atau masukkan persentase.",
+            "Langkah 3: Opsional ketik 2-12 agar sampul tetap utuh.",
+            "Langkah 4: Unduh lalu cek catatan kaki tidak terpotong."
+          ]
+        },
+        {
+          "heading": "Peringatan privasi: potong vs sensor permanen",
+          "paragraphs": [
+            "CropBox menyembunyikan tepi secara visual tanpa menghancurkan teks di luar kotak. Untuk menghapus rahasia permanen gunakan [Sensor PDF](/redact-pdf). Buang lembar kosong dengan [Hapus Halaman PDF](/delete-pdf-pages), cek ukuran di [Analisis Dokumen PDF](/pdf-document-analysis), kecilkan di [Kompres PDF](/compress-pdf), atau cari teks dengan [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Tips untuk Label Pengiriman, Scan Buku, dan Cetak",
+          "paragraphs": [
+            "Saat memotong label pengiriman pada lembar A4 penuh, sisakan sedikit batas putih di sekitar barcode lalu uji pindai dengan kamera ponsel sebelum dicetak pada printer termal.",
+            "Buku hasil pindai kerap memiliki margin kiri lebar di halaman ganjil dan kanan lebar di halaman genap. Lakukan dua sapuan tipis berbasis rentang ketimbang memotong berlebihan secara global.",
+            "Sebelum penjilidan atau kirim ke percetakan, cek sekilas agar nomor halaman, catatan kaki, dan garis tipis tabel tetap aman di dalam batas baru. Berkas besar juga bisa diringankan setelahnya di [Kompres PDF](/compress-pdf).",
+            "Bagi pembaca yang sering membuka jurnal di tablet, ponsel, atau e-reader, memangkas margin putih membuat huruf jauh lebih lega tanpa harus sering melakukan zoom. Selalu simpan salinan berkas asli sebagai cadangan dan sisakan ruang jilid secukupnya bila dokumen akan dicetak bolak-balik. Sebelum mencetak massal, periksa sebentar halaman awal dan akhir agar nomor halaman, catatan kaki, serta garis tipis tabel tetap utuh dan tidak menyentuh tepi kertas. Karena seluruh proses berjalan di RAM browser, naskah pribadi tetap aman."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah potong PDF membuat teks buram?",
+          "answer": "Tidak. Hanya koordinat vektor CropBox dan MediaBox yang berubah tanpa rasterisasi."
+        },
+        {
+          "question": "Bisakah memotong halaman tertentu saja?",
+          "answer": "Ya. Masukkan rentang seperti 2-10 agar sampul tetap utuh."
+        },
+        {
+          "question": "Apakah data rahasia di margin terhapus?",
+          "answer": "Tidak. Hanya disembunyikan; gunakan Sensor PDF untuk penghapusan permanen."
+        }
+      ],
+      "conclusion": [
+        "Baca lebih nyaman di Kindle, ponsel, dan cetakan dengan [Potong PDF](/crop-pdf)."
+      ],
+      "readTime": "4 menit baca"
+    },
+    "th": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "th",
+      "slug": "krop-khop-pdf-phim-kindle",
+      "title": "วิธีครอบตัดขอบ PDF ฟรี (เหมาะกับงานพิมพ์และ Kindle)",
+      "shortTitle": "ตัดขอบ PDF",
+      "category": "คู่มือจัดระเบียบ",
+      "tags": [
+        "ตัดขอบ PDF",
+        "ลบขอบขาว",
+        "Kindle",
+        "CropBox"
+      ],
+      "seoTitle": "ตัดขอบ PDF ฟรี — ปรับขอบสำหรับงานพิมพ์และ Kindle",
+      "seoDescription": "ตัดขอบขาวและเงาสแกนออกจาก PDF ฟรีในเบราว์เซอร์ด้วยการปรับ CropBox และ MediaBox เวกเตอร์ ไม่เบลอ ไม่อัปโหลด",
+      "keywords": [
+        "ตัดขอบ pdf ฟรี",
+        "ลบขอบขาว pdf",
+        "ครอป pdf สำหรับ kindle",
+        "ครอบตัด pdf คมชัด"
+      ],
+      "featuredImageAlt": "การครอบตัดขอบนอกที่กว้างของหน้า PDF ด้วยเปอร์เซ็นต์ CropBox แบบเวกเตอร์",
+      "visualGuideAlt": "ภาพเปรียบเทียบก่อนและหลังการตัดขอบ PDF แบบเวกเตอร์ด้วย CropBox",
+      "visualGuideCaption": "ตัดขอบขาวและเงามืดเป็นเปอร์เซ็นต์โดยที่ตัวอักษรยังคงคมชัด",
+      "excerpt": "ขอบกระดาษกว้างทำให้ตัวหนังสือเล็กบนมือถือและ Kindle ตัดขอบออกได้ฟรีไม่เสียความคมชัด",
+      "intro": [
+        "เอกสารวิชาการและหนังสือสแกนมักมีขอบขาวหนาหรือเงามืด ทำให้อ่านบน Kindle หรือมือถือได้ลำบาก",
+        "ด้วย [ตัดขอบ PDF](/crop-pdf) คุณปรับ CropBox และ MediaBox เป็นเปอร์เซ็นต์ได้โดยไม่แปลงข้อความเป็นภาพ"
+      ],
+      "sections": [
+        {
+          "heading": "หลักการตัดขอบเวกเตอร์ CropBox",
+          "paragraphs": [
+            "ทุกหน้ามีกรอบ MediaBox และ CropBox การบีบกรอบช่วยซ่อนขอบเกินโดยคงความคมของตัวอักษรและบาร์โค้ด"
+          ],
+          "bullets": [
+            "ไม่เบลอ: ฟอนต์และกราฟิกยังเป็นเวกเตอร์",
+            "ปรับเปอร์เซ็นต์แยกบน ขวา ล่าง และซ้าย",
+            "รองรับหน้าหมุน 90° หรือ 270° อัตโนมัติ",
+            "ทำงานใน RAM เบราว์เซอร์ 100%"
+          ],
+          "subsections": [
+            {
+              "heading": "สัดส่วนแนะนำ",
+              "paragraphs": [
+                "สำหรับ Kindle ใช้บนล่าง 8% ด้านข้าง 10% ถ้าตัดหัวกระดาษใช้ 10–12% หน้าเอียงหมุนก่อนที่ [หมุน PDF](/rotate-pdf)"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "4 ขั้นตอนตัดขอบ PDF",
+          "paragraphs": [
+            "ปรับได้ทั้งไฟล์หรือเฉพาะช่วงหน้า:"
+          ],
+          "bullets": [
+            "1. เปิด [ตัดขอบ PDF](/crop-pdf) แล้วเลือกไฟล์",
+            "2. เลือกค่าสำเร็จหรือกรอกเปอร์เซ็นต์",
+            "3. กรอก 2-12 หากต้องการเว้นหน้าปก",
+            "4. ดาวน์โหลดแล้วตรวจเชิงอรรถ"
+          ]
+        },
+        {
+          "heading": "ข้อควรระวังด้านความเป็นส่วนตัว",
+          "paragraphs": [
+            "CropBox ซ่อนขอบแค่สายตา ไม่ได้ลบข้อมูลลับด้านนอก หากต้องการลบถาวรใช้ [ปกปิดข้อมูล PDF](/redact-pdf) หน้าว่างลบได้ที่ [ลบหน้า PDF](/delete-pdf-pages) ตรวจขนาดใน [วิเคราะห์ PDF](/pdf-document-analysis) ลดไฟล์ที่ [บีบอัด PDF](/compress-pdf) และแปลงข้อความด้วย [OCR PDF](/ocr-pdf)"
+          ]
+        },
+        {
+          "heading": "เคล็ดลับสำหรับฉลากขนส่ง หนังสือสแกน และงานพิมพ์จริง",
+          "paragraphs": [
+            "หากตัดขอบฉลากขนส่งที่อยู่บนหน้า A4 เต็ม ควรเหลือพื้นที่สีขาวรอบบาร์โค้ดไว้เล็กน้อยและลองสแกนด้วยกล้องมือถือก่อนสั่งพิมพ์ลงเครื่องพิมพ์ความร้อน",
+            "หนังสือสแกนมักมีขอบซ้ายกว้างในหน้าคี่และขอบขวากว้างในหน้าคู่ การตัดแบบเลือกช่วงหน้าสองรอบเล็ก ๆ จึงปลอดภัยกว่าการตัดหนักครั้งเดียวทั้งเล่ม",
+            "ก่อนนำไปเข้าเล่มหรือส่งโรงพิมพ์ ควรตรวจดูเลขหน้า เชิงอรรถ และเส้นตารางบาง ๆ ว่ายังอยู่ภายในกรอบใหม่อย่างครบถ้วน"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ตัดขอบทำให้ข้อความเบลอไหม?",
+          "answer": "ไม่เบลอ เพราะปรับเฉพาะพิกัด CropBox และ MediaBox เวกเตอร์"
+        },
+        {
+          "question": "ตัดเฉพาะบางหน้าได้ไหม?",
+          "answer": "ได้ พิมพ์ช่วงหน้าเช่น 2-10 เพื่อเว้นหน้าปก"
+        },
+        {
+          "question": "ข้อมูลลับที่ขอบหายถาวรไหม?",
+          "answer": "ไม่หาย แค่ซ่อนสายตา ต้องใช้ปกปิดข้อมูล PDF เท่านั้น"
+        }
+      ],
+      "conclusion": [
+        "อ่าน PDF สบายตาขึ้นบน Kindle และมือถือด้วย [ตัดขอบ PDF](/crop-pdf)"
+      ],
+      "readTime": "4 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "vi",
+      "slug": "cat-le-pdf-in-an-kindle",
+      "title": "Cách cắt lề PDF miễn phí (chuẩn in ấn và Kindle)",
+      "shortTitle": "Cắt PDF",
+      "category": "Hướng dẫn sắp xếp",
+      "tags": [
+        "Cắt PDF",
+        "Cắt lề trắng",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Cắt lề PDF miễn phí — Tối ưu cho in ấn và Kindle",
+      "seoDescription": "Cắt viền trắng và bóng máy scan trên PDF miễn phí ngay trên trình duyệt bằng CropBox/MediaBox vector, giữ nguyên độ sắc nét.",
+      "keywords": [
+        "cat le pdf mien phi",
+        "xoa vien trang pdf",
+        "cat pdf cho kindle",
+        "crop pdf khong mo chu"
+      ],
+      "featuredImageAlt": "Cắt lề ngoài rộng của trang PDF bằng phần trăm CropBox vector",
+      "visualGuideAlt": "So sánh trước và sau khi cắt viền PDF vector bằng CropBox",
+      "visualGuideCaption": "Thu gọn lề trắng và bóng tối theo phần trăm mà chữ vẫn sắc nét.",
+      "excerpt": "Lề rộng làm chữ nhỏ xíu trên điện thoại và Kindle. Cắt viền không giảm nét bằng phần trăm.",
+      "intro": [
+        "Bài báo học thuật và sách scan thường dư lề trắng dày hoặc bóng đen khiến chữ rất nhỏ khi đọc trên Kindle hay điện thoại.",
+        "Với [Cắt PDF](/crop-pdf), bạn chỉnh CropBox và MediaBox theo phần trăm mà không biến chữ thành ảnh mờ."
+      ],
+      "sections": [
+        {
+          "heading": "Cơ chế cắt vector CropBox",
+          "paragraphs": [
+            "Mỗi trang lưu hộp giới hạn MediaBox và CropBox. Thu gọn chúng sẽ giấu phần trắng thừa nhưng vẫn giữ chữ, công thức và mã vạch sắc nét."
+          ],
+          "bullets": [
+            "Không mờ: phông chữ và đồ họa giữ nguyên vector.",
+            "Chỉnh riêng phần trăm trên, phải, dưới, trái.",
+            "Tự động xử lý trang xoay 90° hay 270°.",
+            "100% cục bộ trong RAM trình duyệt."
+          ],
+          "subsections": [
+            {
+              "heading": "Tỷ lệ gợi ý",
+              "paragraphs": [
+                "Đọc Kindle thử 8% trên/dưới và 10% hai bên; bỏ đầu/chân trang thử 10–12%. Trang nghiêng hãy chỉnh bằng [Xoay PDF](/rotate-pdf) trước."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Các bước cắt lề PDF",
+          "paragraphs": [
+            "Xử lý cả tệp hoặc một khoảng trang trong vài giây:"
+          ],
+          "bullets": [
+            "Bước 1: Mở [Cắt PDF](/crop-pdf) và nạp tài liệu.",
+            "Bước 2: Chọn mẫu nhanh hoặc nhập phần trăm.",
+            "Bước 3: Tùy chọn nhập 2-12 để giữ nguyên trang bìa.",
+            "Bước 4: Tải về và kiểm tra chú thích chân trang."
+          ]
+        },
+        {
+          "heading": "Lưu ý bảo mật: cắt lề khác với che mật",
+          "paragraphs": [
+            "CropBox chỉ ẩn viền khi xem chứ không xóa chữ bên ngoài. Để hủy thông tin mật vĩnh viễn hãy dùng [Che mật PDF](/redact-pdf). Xóa trang trống ở [Xóa trang PDF](/delete-pdf-pages), xem kích thước tại [Phân tích PDF](/pdf-document-analysis), giảm nhẹ bằng [Nén PDF](/compress-pdf) hoặc nhận chữ qua [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Mẹo cho nhãn giao hàng, sách scan và in ấn",
+          "paragraphs": [
+            "Khi cắt nhãn vận chuyển trên khổ A4 đầy đủ, luôn giữ một viền trắng nhỏ quanh mã vạch và quét thử bằng camera điện thoại trước khi in nhiệt.",
+            "Sách scan thường dư lề trái ở trang lẻ và dư lề phải ở trang chẵn. Hãy chạy hai lượt cắt nhẹ theo khoảng trang thay vì cắt mạnh toàn bộ.",
+            "Trước khi đóng gáy hoặc gửi nhà in, kiểm tra nhanh xem số trang, chú thích và viền bảng mảnh còn nằm trọn trong khung mới hay không."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Cắt PDF có làm mờ chữ không?",
+          "answer": "Không. Chỉ thay đổi tọa độ vector CropBox và MediaBox."
+        },
+        {
+          "question": "Có cắt riêng vài trang được không?",
+          "answer": "Có. Nhập khoảng như 2-10 để giữ bìa."
+        },
+        {
+          "question": "Thông tin mật ở lề có mất vĩnh viễn không?",
+          "answer": "Không. Nó chỉ bị ẩn hiển thị; hãy dùng Che mật PDF."
+        }
+      ],
+      "conclusion": [
+        "Đọc rõ nét hơn trên Kindle, điện thoại và bản in với [Cắt PDF](/crop-pdf)."
+      ],
+      "readTime": "4 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "sv",
+      "slug": "beskar-pdf-marginaler-utskrift-kindle",
+      "title": "Så beskär du PDF-marginaler gratis (utskrift och Kindle)",
+      "shortTitle": "Beskär PDF",
+      "category": "Organisationsguider",
+      "tags": [
+        "Beskär PDF",
+        "Marginaler",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Beskär PDF-marginaler gratis — Utskrift & Kindle",
+      "seoDescription": "Trimma vita kanter och skannerskuggor gratis i webbläsaren med vektorbaserad CropBox/MediaBox utan skärpeförlust eller uppladdning.",
+      "keywords": [
+        "beskar pdf marginaler gratis",
+        "ta bort vita kanter pdf",
+        "beskar pdf for kindle",
+        "trimma pdf online"
+      ],
+      "featuredImageAlt": "Beskärning av breda yttermarginaler på en PDF-sida med vektorprocent i CropBox",
+      "visualGuideAlt": "Jämförelse före och efter vektorbeskärning av PDF-kanter via CropBox",
+      "visualGuideCaption": "Trimma vita ramar och mörka skuggor i procent med skarp text.",
+      "excerpt": "Breda marginaler gör texten pytteliten på mobil och Kindle. Trimma kanter förlustfritt.",
+      "intro": [
+        "Forskningsartiklar och skannade böcker har ofta breda vita ramar eller skuggor som krymper texten på Kindle och telefon.",
+        "Med [Beskär PDF](/crop-pdf) ändrar du CropBox och MediaBox i procent utan att rastra teckensnitt."
+      ],
+      "sections": [
+        {
+          "heading": "Så fungerar vektorbeskärning med CropBox",
+          "paragraphs": [
+            "Varje sida har gränsrutor (MediaBox och CropBox). Att minska dem döljer tomt utrymme medan text, formler och streckkoder förblir skarpa."
+          ],
+          "bullets": [
+            "Ingen oskärpa: teckensnitt förblir vektorer.",
+            "Separata procent för topp, höger, botten och vänster.",
+            "Hanterar 90° och 270° rotation automatiskt.",
+            "100 % lokalt i webbläsarens RAM."
+          ],
+          "subsections": [
+            {
+              "heading": "Rekommenderade procenttal",
+              "paragraphs": [
+                "För Kindle: 8 % topp/botten och 10 % sidor; sidhuvuden 10–12 % vertikalt. Räta upp sneda sidor först i [Rotera PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Steg-för-steg",
+          "paragraphs": [
+            "Justera hela filen eller ett intervall på sekunder:"
+          ],
+          "bullets": [
+            "Steg 1: Öppna [Beskär PDF](/crop-pdf) och ladda upp.",
+            "Steg 2: Välj förval eller ange procent.",
+            "Steg 3: Skriv eventuellt 2-12 för att skona omslaget.",
+            "Steg 4: Ladda ner och kontrollera fotnoterna."
+          ]
+        },
+        {
+          "heading": "Sekretessnotis: beskärning vs maskering",
+          "paragraphs": [
+            "CropBox döljer bara marginaler visuellt utan att radera dold text utanför. Använd [Maskera PDF](/redact-pdf) för hemlig data. Rensa tomma ark med [Ta bort PDF-sidor](/delete-pdf-pages), se mått i [PDF-dokumentanalys](/pdf-document-analysis), krymp med [Komprimera PDF](/compress-pdf) och gör sökbar med [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Tips för fraktsedlar, bokskanningar och tryck",
+          "paragraphs": [
+            "När du beskär fraktsedlar från hela A4-ark bör du alltid lämna en tunn vit marginal runt streckkoden och testskanna med mobilen före termoskrivning.",
+            "Skannade böcker har ofta bred vänstermarginal på udda sidor och bred högermarginal på jämna sidor. Kör hellre två försiktiga intervallpass än ett kraftigt globalt snitt.",
+            "Kontrollera kort före bindning eller tryckeriinlämning att sidnummer, fotnoter och tunna tabellinjer ryms säkert innanför ramen. Tunga skanningar kan sedan lätt minskas med [Komprimera PDF](/compress-pdf) utan att försämra läsbarheten.",
+            "Den som ofta läser forskningsartiklar på läsplatta eller mobil slipper ständigt zoomande när onödiga vita marginaler tas bort. Spara alltid en säkerhetskopia av originalfilen och lämna tillräcklig plats vid innerkanten om dokumentet ska häftas eller bindas in dubbelsidigt. Gör en snabb kontroll av första och sista sidan före utskrift så att sidnummer, fotnoter, formler och tunna tabellinjer sitter på tryggt avstånd från kanten. Eftersom all bearbetning sker lokalt i webbläsarens minne stannar opublicerat material kvar på din enhet."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Blir texten suddig vid beskärning?",
+          "answer": "Nej. Bara vektorgränserna CropBox och MediaBox ändras."
+        },
+        {
+          "question": "Kan jag beskära bara vissa sidor?",
+          "answer": "Ja. Ange till exempel 2-10 för att spara omslaget."
+        },
+        {
+          "question": "Raderas hemlig marginaltext permanent?",
+          "answer": "Nej. Den döljs bara; använd alltid Maskera PDF."
+        }
+      ],
+      "conclusion": [
+        "Få större och klarare läsning på Kindle, mobil och papper med [Beskär PDF](/crop-pdf)."
+      ],
+      "readTime": "4 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "ca",
+      "slug": "retallar-marges-pdf-impressio-kindle",
+      "title": "Com retallar marges d’un PDF gratis (impressió i Kindle)",
+      "shortTitle": "Retallar PDF",
+      "category": "Guies d’organització",
+      "tags": [
+        "Retallar PDF",
+        "Marges PDF",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Retallar marges PDF gratis — Impressió i Kindle",
+      "seoDescription": "Elimina vores blanques i ombres d’escàner gratis al navegador ajustant CropBox i MediaBox vectorials sense perdre nitidesa.",
+      "keywords": [
+        "retallar marges pdf gratis",
+        "treure vores blanques pdf",
+        "retallar pdf per a kindle",
+        "tallar pdf sense perdua"
+      ],
+      "featuredImageAlt": "Retall dels marges exteriors amples d’una pàgina PDF amb percentatges CropBox vectorials",
+      "visualGuideAlt": "Comparativa abans i després del retall vectorial CropBox de vores PDF",
+      "visualGuideCaption": "Retalla vores blanques i ombres en percentatge mantenint fonts nítides.",
+      "excerpt": "Els marges amples fan el text diminut al mòbil i Kindle. Retalla sense pèrdua per percentatge.",
+      "intro": [
+        "Articles acadèmics i llibres escanejats envolten el text amb grans vores blanques o ombres molestes al Kindle i mòbil.",
+        "Amb [Retallar PDF](/crop-pdf) ajustes CropBox i MediaBox en percentatge sense rasteritzar fonts ni perdre enllaços."
+      ],
+      "sections": [
+        {
+          "heading": "Com funciona el retall vectorial CropBox",
+          "paragraphs": [
+            "Cada pàgina guarda quadres límit (MediaBox i CropBox). Reduir-los amaga el blanc sobrant deixant text, equacions i codis de barres nítids."
+          ],
+          "bullets": [
+            "Zero desenfocament: les fonts segueixen vectorials.",
+            "Percentatges separats dalt, dreta, baix i esquerra.",
+            "Gestiona rotacions de 90° o 270° automàticament.",
+            "100 % local a la RAM del navegador."
+          ],
+          "subsections": [
+            {
+              "heading": "Percentatges recomanats",
+              "paragraphs": [
+                "Per a Kindle prova 8 % dalt/baix i 10 % als costats; capçaleres 10–12 % vertical. Redreça abans amb [Girar PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pas a pas per retallar marges",
+          "paragraphs": [
+            "Ajusta tot el fitxer o un rang en segons:"
+          ],
+          "bullets": [
+            "Pas 1: Obre [Retallar PDF](/crop-pdf) i carrega el document.",
+            "Pas 2: Tria un preajust o posa percentatges.",
+            "Pas 3: Opcionalment escriu 2-12 per preservar la portada.",
+            "Pas 4: Baixa i revisa que cap nota quedi tallada."
+          ]
+        },
+        {
+          "heading": "Avís de privadesa: retall vs censura permanent",
+          "paragraphs": [
+            "CropBox amaga els marges visualment però no destrueix el text extern. Per esborrar secrets definitivament usa [Censurar PDF](/redact-pdf). Treu fulls blancs amb [Eliminar pàgines PDF](/delete-pdf-pages), mira mides a [Anàlisi de document PDF](/pdf-document-analysis), comprimeix amb [Comprimir PDF](/compress-pdf) o afegeix cerca amb [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Consells per a etiquetes, llibres escanejats i impremta",
+          "paragraphs": [
+            "En retallar etiquetes d’enviament sobre fulls A4 complets, deixa sempre un marge blanc al voltant del codi de barres i prova de llegir-lo amb la càmera del mòbil abans d’imprimir.",
+            "Els llibres escanejats solen alternar marges amples a l’esquerra a les pàgines senars i a la dreta a les parells: fes dues passades suaus per rang en lloc de tallar massa globalment.",
+            "Abans d’enquadernar o enviar a impremta, comprova que números de pàgina, notes i línies fines de taula quedin segurs dins el nou requadre. Els fitxers grans es poden reduir després amb [Comprimir PDF](/compress-pdf).",
+            "Si llegeixes sovint articles acadèmics en un lector electrònic o al mòbil, reduir els marges blancs evita haver de fer zoom a cada línia. Desa sempre una còpia de seguretat del fitxer original i deixa marge suficient al costat d’enquadernació si imprimeixes a doble cara. Revisa breument la primera i l’última pàgina per confirmar que els números de pàgina, les notes i les línies de taula continuen lluny de la vora. Com que tot s’executa en memòria local, els teus manuscrits no surten del dispositiu."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Retallar redueix la nitidesa?",
+          "answer": "No. Només actualitza coordenades vectorials CropBox i MediaBox."
+        },
+        {
+          "question": "Puc retallar només algunes pàgines?",
+          "answer": "Sí. Indica un rang com 2-10 per protegir la portada."
+        },
+        {
+          "question": "S’esborra text secret del marge?",
+          "answer": "No. Només s’amaga; usa sempre Censurar PDF."
+        }
+      ],
+      "conclusion": [
+        "Millora la lectura a Kindle, mòbil i paper amb [Retallar PDF](/crop-pdf)."
+      ],
+      "readTime": "4 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "bg",
+      "slug": "izryazvane-poleta-pdf-pechat-kindle",
+      "title": "Как да изрежете полета на PDF безплатно (печат и Kindle)",
+      "shortTitle": "Изрязване на PDF",
+      "category": "Организация на PDF",
+      "tags": [
+        "Изрязване PDF",
+        "Бели полета",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Изрязване на полета PDF безплатно — Печат и Kindle",
+      "seoDescription": "Премахвайте бели рамки и сенки от скенер безплатно в браузъра с векторна настройка CropBox/MediaBox без загуба на острота.",
+      "keywords": [
+        "izryazvane poleta pdf bezplatno",
+        "premahvane beli ramki pdf",
+        "izryazvane pdf za kindle",
+        "crop pdf bez zaguba"
+      ],
+      "featuredImageAlt": "Изрязване на широки външни полета на PDF страница чрез векторни проценти CropBox",
+      "visualGuideAlt": "Сравнение преди и след векторното изрязване на PDF рамки с CropBox",
+      "visualGuideCaption": "Режете бели граници и тъмни сенки в проценти при остър шрифт.",
+      "excerpt": "Широките полета правят текста ситен на телефон и Kindle. Изрежете рамките без загуба.",
+      "intro": [
+        "Научни статии и сканирани книги често имат широки бели полета или сенки, затрудняващи четенето на Kindle и телефон.",
+        "С [Изрязване на PDF](/crop-pdf) настройвате CropBox и MediaBox в проценти без растеризация."
+      ],
+      "sections": [
+        {
+          "heading": "Как работи векторното изрязване CropBox",
+          "paragraphs": [
+            "Всяка страница съхранява граници MediaBox и CropBox. Свиването им крие празното пространство, оставяйки текста и баркодовете остри."
+          ],
+          "bullets": [
+            "Без размазване: шрифтовете остават векторни.",
+            "Отделни проценти за горе, дясно, долу и ляво.",
+            "Отчита автоматично завъртане на 90° или 270°.",
+            "100% локално в RAM на браузъра."
+          ],
+          "subsections": [
+            {
+              "heading": "Препоръчителни стойности",
+              "paragraphs": [
+                "За Kindle: 8% горе/долу и 10% отстрани; за хедъри 10–12% вертикално. Изправете криви страници с [Завъртане на PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Изрязване стъпка по стъпка",
+          "paragraphs": [
+            "Обработете целия файл или диапазон за секунди:"
+          ],
+          "bullets": [
+            "Стъпка 1: Отворете [Изрязване на PDF](/crop-pdf) и качете файла.",
+            "Стъпка 2: Изберете готов профил или проценти.",
+            "Стъпка 3: По желание задайте 2-12, за да запазите корицата.",
+            "Стъпка 4: Свалете и проверете бележките под линия."
+          ]
+        },
+        {
+          "heading": "Важно за поверителността",
+          "paragraphs": [
+            "CropBox крие полетата само визуално и не трие скрития текст. За тайни данни ползвайте [Цензуриране на PDF](/redact-pdf). Празните страници махайте с [Изтриване на страници PDF](/delete-pdf-pages), размерите вижте в [Анализ на PDF](/pdf-document-analysis), намалявайте с [Компресиране на PDF](/compress-pdf) и добавяйте търсене с [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Съвети за етикети, сканирани книги и печатница",
+          "paragraphs": [
+            "При изрязване на товарителници върху цял лист A4 винаги оставяйте тънък бял кант около баркода и го тествайте с камерата на телефона преди термопечат.",
+            "Сканираните книги често имат широк ляв поле на нечетни страници и широк десен на четни. Направете две внимателни минавания по диапазон вместо грубо глобално рязане.",
+            "Преди подвързване или печат проверете дали номерата на страниците, бележките и тънките линии в таблиците са изцяло вътре в новата рамка. Тежките файлове лесно се свиват след това чрез [Компресиране на PDF](/compress-pdf).",
+            "Ако често четете научни статии на електронен четец или телефон, стесняването на белите полета спестява постоянното увеличаване на всяка страница. Винаги пазете резервно копие на оригинала и оставяйте достатъчно място от вътрешната страна при двустранно подвързване. Прегледайте накратко първата и последната страница преди печат, за да сте сигурни, че номерата, бележките и тънките линии в таблиците са на безопасно разстояние от ръба. Тъй като обработката е локална, поверителните файлове не напускат устройството ви."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Влошава ли се яснотата на текста?",
+          "answer": "Не. Променят се само векторните граници CropBox и MediaBox."
+        },
+        {
+          "question": "Мога ли да изрежа само някои страници?",
+          "answer": "Да. Задайте диапазон като 2-10, за да остане корицата цяла."
+        },
+        {
+          "question": "Изтриват ли се тайните данни в полето?",
+          "answer": "Не. Само се скриват визуално; ползвайте Цензуриране на PDF."
+        }
+      ],
+      "conclusion": [
+        "Четете по-комфортно на Kindle, телефон и хартия с [Изрязване на PDF](/crop-pdf)."
+      ],
+      "readTime": "4 мин четене"
+    },
+    "el": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "el",
+      "slug": "perikopi-perithorion-pdf-ektyposi-kindle",
+      "title": "Πώς να περικόψετε περιθώρια PDF δωρεάν (εκτύπωση & Kindle)",
+      "shortTitle": "Περικοπή PDF",
+      "category": "Οδηγοί οργάνωσης",
+      "tags": [
+        "Περικοπή PDF",
+        "Περιθώρια",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Περικοπή περιθωρίων PDF δωρεάν — Εκτύπωση & Kindle",
+      "seoDescription": "Αφαιρέστε λευκά πλαίσια και σκιές σάρωσης δωρεάν στον browser με διανυσματική ρύθμιση CropBox/MediaBox χωρίς απώλεια ευκρίνειας.",
+      "keywords": [
+        "perikopi perithorion pdf dorean",
+        "afairesi lefkou perigrammatos pdf",
+        "crop pdf gia kindle",
+        "περικοπή pdf online"
+      ],
+      "featuredImageAlt": "Περικοπή φαρδιών εξωτερικών περιθωρίων σελίδας PDF με ποσοστά CropBox",
+      "visualGuideAlt": "Σύγκριση πριν και μετά τη διανυσματική περικοπή CropBox σε PDF",
+      "visualGuideCaption": "Κόψτε λευκά όρια και σκιές σε ποσοστό κρατώντας ευκρινείς γραμματοσειρές.",
+      "excerpt": "Τα φαρδιά περιθώρια μικραίνουν το κείμενο σε κινητό και Kindle. Περικόψτε χωρίς απώλεια.",
+      "intro": [
+        "Επιστημονικά άρθρα και σαρωμένα βιβλία έχουν συχνά παχιά λευκά περιθώρια ή σκιές που δυσκολεύουν την ανάγνωση στο Kindle.",
+        "Με το [Περικοπή PDF](/crop-pdf) ρυθμίζετε CropBox και MediaBox ποσοστιαία χωρίς ραστεροποίηση γραμματοσειρών."
+      ],
+      "sections": [
+        {
+          "heading": "Πώς λειτουργεί η διανυσματική περικοπή CropBox",
+          "paragraphs": [
+            "Κάθε σελίδα έχει όρια MediaBox και CropBox. Η σμίκρυνσή τους κρύβει το κενό κρατώντας κείμενο και barcode αιχμηρά."
+          ],
+          "bullets": [
+            "Χωρίς θόλωμα: οι γραμματοσειρές μένουν διανυσματικές.",
+            "Ξεχωριστά ποσοστά πάνω, δεξιά, κάτω, αριστερά.",
+            "Χειρίζεται περιστροφές 90° ή 270° αυτόματα.",
+            "100% τοπικά στη RAM του browser."
+          ],
+          "subsections": [
+            {
+              "heading": "Προτεινόμενες τιμές",
+              "paragraphs": [
+                "Για Kindle: 8% πάνω/κάτω, 10% πλάγια. Κεφαλίδες 10–12% κάθετα. Ισιώστε πρώτα σελίδες με [Περιστροφή PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Βήμα-βήμα περικοπή",
+          "paragraphs": [
+            "Ρυθμίστε ολόκληρο το αρχείο ή εύρος σε δευτερόλεπτα:"
+          ],
+          "bullets": [
+            "Βήμα 1: Ανοίξτε [Περικοπή PDF](/crop-pdf) και φορτώστε.",
+            "Βήμα 2: Διαλέξτε προρύθμιση ή ποσοστά.",
+            "Βήμα 3: Προαιρετικά 2-12 για να μείνει το εξώφυλλο.",
+            "Βήμα 4: Κατεβάστε και ελέγξτε τις υποσημειώσεις."
+          ]
+        },
+        {
+          "heading": "Σημείωση απορρήτου: περικοπή έναντι απόκρυψης",
+          "paragraphs": [
+            "Το CropBox κρύβει οπτικά τα όρια αλλά δεν διαγράφει κείμενο έξω από αυτά. Για απόρρητα χρησιμοποιήστε [Απόκρυψη PDF](/redact-pdf). Αφαιρέστε κενές σελίδες με [Διαγραφή σελίδων PDF](/delete-pdf-pages), δείτε διαστάσεις στην [Ανάλυση PDF](/pdf-document-analysis), μειώστε όγκο με [Συμπίεση PDF](/compress-pdf) ή τρέξτε [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Συμβουλές για ετικέτες, σαρωμένα βιβλία και τυπογραφείο",
+          "paragraphs": [
+            "Όταν περικόπτετε ετικέτες αποστολής σε ολόκληρο φύλλο A4, αφήνετε πάντα ένα μικρό λευκό περιθώριο γύρω από το barcode και δοκιμάστε το με την κάμερα του κινητού πριν τη θερμική εκτύπωση.",
+            "Τα σαρωμένα βιβλία έχουν συχνά πλατύ αριστερό περιθώριο στις μονές σελίδες και δεξί στις ζυγές. Προτιμήστε δύο ήπιες διελεύσεις ανά εύρος σελίδων αντί για υπερβολικό γενικό κόψιμο.",
+            "Πριν τη βιβλιοδεσία ή την αποστολή σε τυπογραφείο βεβαιωθείτε ότι οι αριθμοί σελίδων, οι υποσημειώσεις και οι λεπτές γραμμές πινάκων παραμένουν ασφαλώς μέσα στο νέο πλαίσιο.",
+            "Όσοι διαβάζουν συχνά ακαδημαϊκά άρθρα σε e-reader ή μικρό κινητό γλιτώνουν το συνεχές ζουμ αφαιρώντας τα περιττά λευκά περιθώρια. Κρατάτε πάντα ένα αντίγραφο ασφαλείας του αρχικού αρχείου και αφήνετε αρκετό κενό στη ράχη αν πρόκειται να βιβλιοδετηθεί διπλής όψης. Ελέγξτε γρήγορα την πρώτη και την τελευταία σελίδα πριν την εκτύπωση ώστε οι αριθμοί σελίδων, οι υποσημειώσεις και οι λεπτές γραμμές πινάκων να απέχουν με ασφάλεια από το άκρο. Όλη η επεξεργασία γίνεται τοπικά στη μνήμη του browser χωρίς αποστολή αρχείων."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Μειώνεται η ευκρίνεια κειμένου;",
+          "answer": "Όχι. Αλλάζουν μόνο οι διανυσματικές συντεταγμένες CropBox και MediaBox."
+        },
+        {
+          "question": "Μπορώ να κόψω μόνο ορισμένες σελίδες;",
+          "answer": "Ναι. Ορίστε εύρος όπως 2-10 για να κρατήσετε το εξώφυλλο."
+        },
+        {
+          "question": "Σβήνονται μυστικά δεδομένα στο περιθώριο;",
+          "answer": "Όχι. Μόνο αποκρύπτονται οπτικά· χρησιμοποιήστε Απόκρυψη PDF."
+        }
+      ],
+      "conclusion": [
+        "Διαβάστε άνετα σε Kindle, κινητό και χαρτί με το [Περικοπή PDF](/crop-pdf)."
+      ],
+      "readTime": "4 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "uk",
+      "slug": "obrizaty-polya-pdf-druk-kindle",
+      "title": "Як безкоштовно обрізати поля PDF (друк і Kindle)",
+      "shortTitle": "Обрізати PDF",
+      "category": "Організація PDF",
+      "tags": [
+        "Обрізати PDF",
+        "Поля PDF",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Обрізати поля PDF безкоштовно — Друк і Kindle",
+      "seoDescription": "Прибирайте білі рамки та тіні сканера безкоштовно в браузері векторним налаштуванням CropBox/MediaBox без втрати чіткості.",
+      "keywords": [
+        "obrizaty polya pdf bezkoshtovno",
+        "prubraty bili ramky pdf",
+        "obrizaty pdf dlya kindle",
+        "crop pdf bez vtrat"
+      ],
+      "featuredImageAlt": "Обрізання широких зовнішніх полів сторінки PDF за допомогою відсотків CropBox",
+      "visualGuideAlt": "Порівняння до і після векторного обрізання меж PDF через CropBox",
+      "visualGuideCaption": "Зрізайте білі межі й тіні у відсотках зі збереженням чіткого шрифту.",
+      "excerpt": "Широкі поля роблять текст дрібним на смартфоні й Kindle. Обрізайте рамки без втрат.",
+      "intro": [
+        "Наукові статті та скани книжок часто мають широкі білі поля чи темні тіні, що зменшують текст на Kindle.",
+        "З [Обрізати PDF](/crop-pdf) ви змінюєте векторні CropBox і MediaBox у відсотках без растеризації."
+      ],
+      "sections": [
+        {
+          "heading": "Як працює векторне обрізання CropBox",
+          "paragraphs": [
+            "Кожна сторінка зберігає рамки MediaBox та CropBox. Їх звуження ховає зайву білизну й залишає текст і штрихкоди чіткими."
+          ],
+          "bullets": [
+            "Без розмиття: шрифти й графіка векторні.",
+            "Окремі відсотки зверху, справа, знизу і зліва.",
+            "Автоматично враховує поворот 90° або 270°.",
+            "100% локально в RAM браузера."
+          ],
+          "subsections": [
+            {
+              "heading": "Рекомендовані відсотки",
+              "paragraphs": [
+                "Для Kindle: 8% верх/низ і 10% збоку; для колонтитулів 10–12% вертикально. Перевернуті сторінки рівняйте у [Повернути PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Покрокове обрізання",
+          "paragraphs": [
+            "Обробити весь файл або діапазон можна за секунди:"
+          ],
+          "bullets": [
+            "Крок 1: Відкрийте [Обрізати PDF](/crop-pdf) і завантажте файл.",
+            "Крок 2: Оберіть шаблон або введіть відсотки.",
+            "Крок 3: За бажанням вкажіть 2-12 для збереження обкладинки.",
+            "Крок 4: Завантажте та перевірте виноски."
+          ]
+        },
+        {
+          "heading": "Примітка щодо приватності",
+          "paragraphs": [
+            "CropBox лише візуально приховує поля, не знищуючи текст зовні. Для секретів використовуйте [Цензура PDF](/redact-pdf). Порожні аркуші прибирайте через [Видалити сторінки PDF](/delete-pdf-pages), розміри дивіться в [Аналіз PDF](/pdf-document-analysis), стискайте з [Стиснути PDF](/compress-pdf) та додавайте пошук у [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Поради для етикеток, сканів книжок і типографії",
+          "paragraphs": [
+            "Обрізаючи транспортні етикетки на повному аркуші A4, завжди залишайте невелике біле поле навколо штрихкоду та перевірте його камерою смартфона перед термодруком.",
+            "У сканованих книжках широке поле часто чергується: ліворуч на непарних сторінках і праворуч на парних. Краще виконати два обережні проходи за діапазонами, ніж зрізати зайве по всьому документу.",
+            "Перед палітуркою чи друкарнею перевірте, щоб номери сторінок, виноски й тонкі рамки таблиць лишилися всередині нової межі. Великі файли легко потім стиснути в [Стиснути PDF](/compress-pdf).",
+            "Якщо ви часто читаєте наукові статті на електронній книзі чи смартфоні, зменшення широких білих полів рятує від постійного масштабування кожної сторінки. Завжди зберігайте резервну копію вихідного файлу й залишайте запас біля внутрішнього краю для двостороннього друку чи палітурки. Перед остаточним друком швидко перегляньте першу й останню сторінки, щоб номери, виноски, формули та тонкі межі таблиць не опинилися впритул до зрізу. Усі операції виконуються локально в пам’яті браузера, тому неопубліковані матеріали ніколи не потрапляють на сторонні сервери.",
+            "Якщо після обрізання файл усе ще завеликий для пошти чи порталу, просто стисніть його додатково, щоб легко вкластися в потрібні мегабайти без втрати чіткості."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи погіршиться чіткість тексту?",
+          "answer": "Ні. Змінюються лише векторні координати CropBox і MediaBox."
+        },
+        {
+          "question": "Чи можна обрізати лише частину сторінок?",
+          "answer": "Так. Задайте 2-10, щоб не чіпати обкладинку."
+        },
+        {
+          "question": "Чи видаляє обрізання таємний текст з країв?",
+          "answer": "Ні. Лише приховує візуально; використовуйте Цензура PDF."
+        }
+      ],
+      "conclusion": [
+        "Читайте комфортніше на Kindle, телефоні та папері з [Обрізати PDF](/crop-pdf)."
+      ],
+      "readTime": "4 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "ms",
+      "slug": "potong-margin-pdf-cetak-kindle-percuma",
+      "title": "Cara Potong Margin PDF Percuma (Untuk Cetakan & Kindle)",
+      "shortTitle": "Potong PDF",
+      "category": "Panduan Organisasi",
+      "tags": [
+        "Potong PDF",
+        "Margin PDF",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Potong Margin PDF Percuma — Cetakan & Kindle",
+      "seoDescription": "Buang sempadan putih dan bayang pengimbas daripada PDF percuma di pelayar melalui CropBox/MediaBox vektor tanpa kabur atau muat naik.",
+      "keywords": [
+        "potong margin pdf percuma",
+        "buang tepi putih pdf",
+        "crop pdf untuk kindle",
+        "pangkas pdf tanpa kabur"
+      ],
+      "featuredImageAlt": "Pemotongan margin luar lebar pada halaman PDF dengan peratusan CropBox vektor",
+      "visualGuideAlt": "Perbandingan sebelum dan selepas pemotongan tepi PDF vektor via CropBox",
+      "visualGuideCaption": "Pangkas tepi putih dan bayang gelap mengikut peratus sambil mengekalkan teks tajam.",
+      "excerpt": "Margin lebar mengecilkan teks pada telefon dan Kindle. Pangkas tepi tanpa hilang ketajaman.",
+      "intro": [
+        "Kertas akademik dan buku imbasan sering mempunyai margin putih tebal atau bayang gelap sehingga tulisan kecil di Kindle.",
+        "Dengan [Potong PDF](/crop-pdf), anda laraskan CropBox dan MediaBox vektor dalam peratus tanpa mengaburkan fon."
+      ],
+      "sections": [
+        {
+          "heading": "Cara kerja potongan vektor CropBox",
+          "paragraphs": [
+            "Setiap muka menyimpan sempadan MediaBox dan CropBox. Mengecilkannya menyembunyikan ruang kosong sambil mengekalkan teks dan kod bar tajam."
+          ],
+          "bullets": [
+            "Tiada kabur: teks dan grafik kekal vektor.",
+            "Peratusan berasingan atas, kanan, bawah dan kiri.",
+            "Menyelaraskan putaran 90° atau 270° secara automatik.",
+            "100% lokal dalam RAM pelayar."
+          ],
+          "subsections": [
+            {
+              "heading": "Cadangan peratusan",
+              "paragraphs": [
+                "Untuk Kindle cuba 8% atas/bawah dan 10% sisi; buang pengepala 10–12% menegak. Luruskan halaman senget melalui [Putar PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Langkah memotong margin",
+          "paragraphs": [
+            "Laras semua halaman atau julat dalam beberapa saat:"
+          ],
+          "bullets": [
+            "Langkah 1: Buka [Potong PDF](/crop-pdf) dan muat naik fail.",
+            "Langkah 2: Pilih praset atau masukkan peratusan.",
+            "Langkah 3: Taip 2-12 jika mahu kekalkan kulit.",
+            "Langkah 4: Muat turun dan semak nota kaki."
+          ]
+        },
+        {
+          "heading": "Amaran privasi: potong vs padam kekal",
+          "paragraphs": [
+            "CropBox menyembunyikan tepi secara visual tanpa memusnahkan teks di luar kotak. Bagi rahsia kekal guna [Padam Kekal PDF](/redact-pdf). Buang muka kosong di [Padam Halaman PDF](/delete-pdf-pages), semak saiz di [Analisis Dokumen PDF](/pdf-document-analysis), kecilkan di [Mampatkan PDF](/compress-pdf) atau jadikan boleh dicari melalui [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Tip untuk Label Penghantaran, Imbasan Buku dan Cetakan",
+          "paragraphs": [
+            "Apabila memotong label kurier pada helaian A4 penuh, tinggalkan sedikit ruang putih di sekeliling kod bar dan uji imbas menggunakan kamera telefon sebelum dicetak secara terma.",
+            "Buku imbasan sering mempunyai margin kiri lebar pada halaman ganjil dan kanan lebar pada halaman genap. Lakukan dua laluan ringan mengikut julat berbanding memotong terlalu banyak secara menyeluruh.",
+            "Sebelum penjilidan atau dihantar ke pencetak komersial, pastikan nombor muka surat, nota kaki dan garisan nipis jadual kekal selamat dalam bingkai baharu. Fail besar boleh dikecilkan selepas itu melalui [Mampatkan PDF](/compress-pdf).",
+            "Bagi pengguna yang kerap membaca artikel akademik pada peranti e-ink atau telefon kecil, memotong margin putih berlebihan membolehkan teks dipaparkan lebih besar tanpa kerap dizum. Sentiasa simpan salinan sandaran fail asal dan biarkan ruang jilid mencukupi jika dokumen akan dicetak dwimuka. Lakukan semakan pantas pada halaman pertama dan terakhir sebelum cetakan besar bagi memastikan nombor halaman, nota kaki dan garisan halus jadual kekal jauh dari birai. Semua pemprosesan berjalan secara lokal dalam memori pelayar."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah potong PDF mengaburkan teks?",
+          "answer": "Tidak. Hanya koordinat vektor CropBox dan MediaBox berubah."
+        },
+        {
+          "question": "Bolehkah memotong halaman tertentu sahaja?",
+          "answer": "Ya. Masukkan julat seperti 2-10 untuk melindungi kulit."
+        },
+        {
+          "question": "Adakah data rahsia di margin terpadam kekal?",
+          "answer": "Tidak. Hanya disembunyikan; gunakan Padam Kekal PDF."
+        }
+      ],
+      "conclusion": [
+        "Nikmati bacaan lebih jelas di Kindle, telefon dan cetakan dengan [Potong PDF](/crop-pdf)."
+      ],
+      "readTime": "4 minit bacaan"
+    },
+    "cs": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "cs",
+      "slug": "oriznout-okraje-pdf-tisk-kindle",
+      "title": "Jak zdarma oříznout okraje PDF (tisk a Kindle)",
+      "shortTitle": "Oříznout PDF",
+      "category": "Organizace PDF",
+      "tags": [
+        "Oříznout PDF",
+        "Okraje PDF",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "Oříznutí okrajů PDF zdarma — Tisk a Kindle",
+      "seoDescription": "Odstraňte bílé rámy a stíny skeneru zdarma v prohlížeči vektorovou úpravou CropBox/MediaBox bez ztráty ostrosti.",
+      "keywords": [
+        "oriznout okraje pdf zdarma",
+        "odstranit bile okraje pdf",
+        "oriznout pdf pro kindle",
+        "orez pdf bez ztraty"
+      ],
+      "featuredImageAlt": "Oříznutí širokých vnějších okrajů stránky PDF pomocí vektorových procent CropBox",
+      "visualGuideAlt": "Srovnání před a po vektorovém ořezu okrajů PDF pomocí CropBox",
+      "visualGuideCaption": "Zkraťte bílé okraje a tmavé stíny procentuálně při ostrém písmu.",
+      "excerpt": "Široké okraje zmenšují text na mobilu a Kindle. Ořízněte hrany bezztrátově v procentech.",
+      "intro": [
+        "Odborné články a skeny knih často obklopují text širokými bílými okraji nebo stíny, kvůli nimž je čtení na Kindle náročné.",
+        "S [Oříznout PDF](/crop-pdf) upravíte vektorové CropBox a MediaBox procentuálně bez rastrování písma."
+      ],
+      "sections": [
+        {
+          "heading": "Jak funguje vektorový ořez CropBox",
+          "paragraphs": [
+            "Každá stránka má rámečky MediaBox a CropBox. Jejich zmenšení skryje prázdno, zatímco písmo i čárové kódy zůstanou ostré."
+          ],
+          "bullets": [
+            "Žádné rozmazání: písma zůstávají vektorová.",
+            "Samostatná procenta nahoře, vpravo, dole i vlevo.",
+            "Automaticky zvládá otočení 90° či 270°.",
+            "100% lokálně v RAM prohlížeče."
+          ],
+          "subsections": [
+            {
+              "heading": "Doporučené hodnoty",
+              "paragraphs": [
+                "Pro Kindle zkuste 8 % nahoře/dole a 10 % po stranách; pro záhlaví 10–12 % svisle. Nakloněné listy narovnejte v [Otočit PDF](/rotate-pdf)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Postup oříznutí",
+          "paragraphs": [
+            "Ořízněte celý soubor nebo rozsah během chvilky:"
+          ],
+          "bullets": [
+            "Krok 1: Otevřete [Oříznout PDF](/crop-pdf) a nahrajte soubor.",
+            "Krok 2: Vyberte předvolbu nebo zadejte procenta.",
+            "Krok 3: Volitelně napište 2-12 pro ochranu obálky.",
+            "Krok 4: Stáhněte a ověřte poznámky pod čarou."
+          ]
+        },
+        {
+          "heading": "Upozornění k soukromí",
+          "paragraphs": [
+            "CropBox okraje pouze vizuálně skryje a nemaže skrytý text vně. Pro trvalé odstranění tajných dat použijte [Redigovat PDF](/redact-pdf). Prázdné listy odeberte přes [Smazat stránky PDF](/delete-pdf-pages), rozměry ověřte v [Analýza PDF](/pdf-document-analysis), zmenšete v [Komprimovat PDF](/compress-pdf) nebo přidejte hledání s [OCR PDF](/ocr-pdf)."
+          ]
+        },
+        {
+          "heading": "Tipy pro přepravní štítky, skeny knih a tisk",
+          "paragraphs": [
+            "Při ořezávání přepravních štítků z celého listu A4 vždy nechte tenký bílý okraj kolem čárového kódu a před termotiskem jej krátce otestujte fotoaparátem telefonu.",
+            "Skenované knihy mívají široký levý okraj na lichých stránkách a pravý na sudých. Raději proveďte dva opatrné průchody podle rozsahů než hrubý globální ořez.",
+            "Před vazbou nebo předáním tiskárně zkontrolujte, zda čísla stránek, poznámky pod čarou i tenké linky tabulek zůstaly bezpečně uvnitř nového rámečku. Velké skeny pak snadno zmenšíte v [Komprimovat PDF](/compress-pdf).",
+            "Kdo často čte odborné články na čtečce nebo malém displeji telefonu, zbaví se neustálého přibližování pouhým zúžením zbytečných bílých okrajů. Vždy si ponechte záložní kopii originálu a při oboustranném tisku či vazbě nechte uvnitř dostatečný hřbetní prostor. Před finálním tiskem rychle zkontrolujte první a poslední stranu, zda čísla stránek, poznámky pod čarou, vzorce a tenké linky tabulek zůstaly bezpečně daleko od ořezu. Veškeré zpracování probíhá pouze lokálně v paměti prohlížeče bez nahrávání souborů."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Zhorší oříznutí ostrost textu?",
+          "answer": "Ne. Upravují se jen vektorové souřadnice CropBox a MediaBox."
+        },
+        {
+          "question": "Lze oříznout jen vybrané stránky?",
+          "answer": "Ano. Napište rozsah třeba 2-10 pro zachování obálky."
+        },
+        {
+          "question": "Smaže ořez tajný text na okraji?",
+          "answer": "Ne. Pouze ho skryje; k trvalému vymazání použijte Redigovat PDF."
+        }
+      ],
+      "conclusion": [
+        "Čtěte pohodlněji na Kindle, mobilu i papíře díky [Oříznout PDF](/crop-pdf)."
+      ],
+      "readTime": "4 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-45",
+      "sourceSlug": "crop-pdf-margins-print-kindle-guide",
+      "locale": "ur",
+      "slug": "pdf-crop-margins-hatana-kindle-guide",
+      "title": "PDF کے مارجن مفت کراپ کرنے کا طریقہ (پرنٹ اور Kindle)",
+      "shortTitle": "PDF کراپ کریں",
+      "category": "تنظیم گائیڈز",
+      "tags": [
+        "PDF کراپ",
+        "مارجن ہٹائیں",
+        "Kindle PDF",
+        "CropBox"
+      ],
+      "seoTitle": "PDF مارجن مفت کراپ کریں — پرنٹ اور Kindle گائیڈ",
+      "seoDescription": "براؤزر میں ویکٹر CropBox اور MediaBox فیصد سے PDF کی سفید کناریاں اور اسکینر سایہ مفت کاٹیں، کوالٹی اور رازداری برقرار رکھتے ہوئے۔",
+      "keywords": [
+        "pdf crop kaise karen margins hatayen",
+        "pdf white border hatane ka tarika",
+        "PDF مارجن کیسے کاٹیں",
+        "kindle pdf crop"
+      ],
+      "featuredImageAlt": "ویکٹر CropBox فیصد کی مدد سے PDF صفحے کے چوڑے بیرونی مارجن کراپ کرنے کا منظر",
+      "visualGuideAlt": "CropBox ویکٹر کے ذریعے PDF مارجن کراپ سے پہلے اور بعد کا موازنہ",
+      "visualGuideCaption": "سفید کناریاں اور گہرے سائے فیصد میں کاٹ کر Kindle اور پرنٹ کے لیے تحریر واضح رکھیں۔",
+      "excerpt": "چوڑے مارجن موبائل اور Kindle پر ٹیکسٹ چھوٹا کر دیتے ہیں۔ فیصد کنٹرول سے بغیر دھندلاہٹ کنارے کاٹیں۔",
+      "intro": [
+        "تحقیقی مقالات اور کتابوں کے اسکین میں چوڑے سفید مارجن یا کالے سائے ہوتے ہیں جن سے Kindle پر تحریر چھوٹی لگتی ہے۔",
+        "[PDF کراپ کریں](/crop-pdf) کے ذریعے فونٹ دھندلا کیے بغیر CropBox اور MediaBox فیصد میں سیٹ کریں۔"
+      ],
+      "sections": [
+        {
+          "heading": "ویکٹر CropBox کراپنگ کیسے کام کرتی ہے",
+          "paragraphs": [
+            "ہر صفحے میں MediaBox اور CropBox حدود ہوتی ہیں۔ انہیں کم کرنے سے اضافی کنارہ چھپتا ہے جبکہ تحریر اور بارکوڈ صاف رہتے ہیں۔"
+          ],
+          "bullets": [
+            "کوئی دھندلا پن نہیں: فونٹ ویکٹر رہتے ہیں۔",
+            "اوپر، دائیں، نیچے اور بائیں الگ فیصد۔",
+            "90°/270° گھمے صفحات خودکار سنبھالتا ہے۔",
+            "100% مقامی براؤزر RAM پروسیسنگ۔"
+          ],
+          "subsections": [
+            {
+              "heading": "بہتر ابتدائی فیصد",
+              "paragraphs": [
+                "Kindle کے لیے اوپر نیچے 8% اور اطراف 10%؛ ہیڈر ہٹانے کے لیے عمودی 10–12%۔ ٹیڑھے صفحات پہلے [PDF گھمائیں](/rotate-pdf) سے سیدھے کریں۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "چار آسان مراحل",
+          "paragraphs": [
+            "پوری فائل یا مخصوص رینج سیکنڈوں میں سیٹ کریں:"
+          ],
+          "bullets": [
+            "1. [PDF کراپ کریں](/crop-pdf) کھول کر فائل لوڈ کریں۔",
+            "2. پری سیٹ چنیں یا فیصد درج کریں۔",
+            "3. کور بچانے کے لیے 2-12 لکھیں۔",
+            "4. ڈاؤن لوڈ کر کے فٹ نوٹ جانچ لیں۔"
+          ]
+        },
+        {
+          "heading": "اہم رازداری نوٹ: کراپ بمقابلہ مستقل ریڈیکٹ",
+          "paragraphs": [
+            "CropBox صرف باہر کا حصہ چھپاتا ہے، ٹیکسٹ مٹاتا نہیں۔ خفیہ معلومات مستقل مٹانے کے لیے [PDF ریڈیکٹ کریں](/redact-pdf) استعمال کریں۔ خالی صفحات [PDF صفحات حذف کریں](/delete-pdf-pages) سے ہٹائیں، سائز [PDF تجزیہ](/pdf-document-analysis) میں دیکھیں، فائل [PDF کمپریس کریں](/compress-pdf) سے چھوٹی کریں اور سرچ کے لیے [OCR PDF](/ocr-pdf) چلائیں۔"
+          ]
+        },
+        {
+          "heading": "شپنگ لیبل، کتابوں کے اسکین اور پرنٹنگ کے مفید مشورے",
+          "paragraphs": [
+            "مکمل A4 صفحے پر موجود شپنگ لیبل کو کراپ کرتے وقت بارکوڈ کے گرد تھوڑی سفید جگہ لازمی چھوڑیں اور تھرمل پرنٹ سے پہلے موبائل کیمرے سے اسکین چیک کر لیں۔",
+            "اسکین شدہ کتابوں میں عموماً طاق صفحات پر بایاں مارجن اور جفت صفحات پر دایاں مارجن بڑا ہوتا ہے۔ پوری فائل ایک ساتھ زیادہ کاٹنے کے بجائے پیج رینج سے دو ہلکے مراحل چلائیں۔",
+            "بائنڈنگ یا کمرشل پرنٹ سے پہلے دیکھ لیں کہ صفحہ نمبر، فٹ نوٹ اور ٹیبل لائنیں نئی حدود کے اندر محفوظ ہیں۔ بھاری فائلوں کو بعد میں [PDF کمپریس کریں](/compress-pdf) سے چھوٹا کر لیں۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا کراپ کرنے سے تحریر دھندلی ہوتی ہے؟",
+          "answer": "نہیں۔ صرف ویکٹر CropBox اور MediaBox ہدایات بدلتی ہیں۔"
+        },
+        {
+          "question": "کیا صرف کچھ صفحات کراپ ہو سکتے ہیں؟",
+          "answer": "جی ہاں۔ 2-10 رینج دے کر کور صفحہ محفوظ رکھیں۔"
+        },
+        {
+          "question": "کیا کراپ خفیہ مارجن ڈیٹا مٹاتا ہے؟",
+          "answer": "نہیں۔ صرف چھپاتا ہے؛ مستقل مٹانے کے لیے PDF ریڈیکٹ کریں استعمال کریں۔"
+        }
+      ],
+      "conclusion": [
+        "[PDF کراپ کریں](/crop-pdf) سے Kindle، موبائل اور پرنٹ کے لیے PDF کو واضح اور بڑا بنائیں۔"
+      ],
+      "readTime": "4 منٹ مطالعہ"
+    }
+  }
+}

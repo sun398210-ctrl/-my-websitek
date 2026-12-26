@@ -23,11 +23,11 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
     popular: true,
     featured: true,
     processingMode: "browser-only",
-    searchAliases: ["reduce pdf file size", "optimize pdf", "shrink pdf", "pdf compressor"],
-    seoTitle: "Compress PDF Online Free — Fit Portal KB Caps",
+    searchAliases: ["reduce pdf file size", "optimize pdf", "shrink pdf", "pdf compressor", "compress pdf to 100kb", "compress pdf to 200kb", "compress pdf to 500kb"],
+    seoTitle: "Compress PDF to 100KB, 200KB or 500KB Free — No Upload",
     seoDescription:
-      "Compress PDF files online free in seconds. Choose Lossless, Recommended, or Maximum compression with guaranteed size savings and browser privacy.",
-    keywords: ["Compress PDF", "reduce PDF file size", "optimize PDF", "shrink PDF online"],
+      "Compress PDFs to 100 KB, 200 KB, 500 KB, or custom KB limits online free. Lossless, balanced, or target-size optimization locally in browser—no uploads.",
+    keywords: ["Compress PDF", "compress PDF to 100KB", "compress PDF to 200KB", "reduce PDF file size no upload", "optimize PDF free"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["batch-compress-pdf", "merge-pdf", "split-pdf", "pdf-to-jpg"],
     steps: [
@@ -48,10 +48,10 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
         ],
       },
       {
-        heading: "Choosing Between Lossless, Recommended, and Extreme Modes",
+        heading: "Choosing Between Lossless, Recommended, Extreme, and Target KB Modes",
         paragraphs: [
-          "Different portals impose strict megabyte or kilobyte caps. Visa applications, university admissions systems, and government procurement websites frequently reject uploads above 2 MB or even 500 KB. Picking the right compression profile prevents blurry signatures while meeting strict file-size rules.",
-          "Lossless optimization removes redundant object streams, unused font subsets, and hidden metadata without touching page images or sharp vector typography. Recommended mode re-renders bitmap-heavy pages at 1.35x clarity using tuned JPEG quantization, cutting multi-megabyte phone scans down dramatically. Extreme mode targets aggressive email or SMS attachments where legibility of coarse text is sufficient.",
+          "Different portals impose strict megabyte or kilobyte caps. Visa applications, university admissions systems, and government recruitment websites (such as UPSC, SSC, FPSC, PPSC, NTS, and IRCC) frequently reject uploads above 100 KB, 200 KB, 500 KB, or 2 MB. Picking the right compression profile prevents blurry signatures while meeting strict file-size rules.",
+          "Lossless optimization removes redundant object streams, unused font subsets, and hidden metadata without touching page images or sharp vector typography. Recommended mode optimizes embedded images while keeping crisp readability. Target File Size mode offers one-click 100 KB, 200 KB, and 500 KB presets (plus a custom KB limit) that try lossless and vector-preserving reduction before falling back to tuned raster passes only when necessary.",
         ],
         bullets: [
           "Invoices, legal contracts, and resumes with selectable fonts benefit most from Lossless or Recommended profiles.",
@@ -70,8 +70,8 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
         answer: "Tiny vector-only PDFs are already near minimum byte size. Our smart size guard detects when re-encoding would not help and keeps the smallest valid file.",
       },
       {
-        question: "Can I shrink a PDF under 200 KB for job or scholarship portals?",
-        answer: "Yes. Start with Recommended compression and review the output readout. If a scan still exceeds the portal quota, run Extreme mode or split unneeded appendix pages first.",
+        question: "Can I shrink a PDF under 100 KB, 200 KB, or 500 KB for job or exam portals?",
+        answer: "Yes. Select Target File Size mode and choose the 100 KB, 200 KB, or 500 KB preset (or type a custom KB cap down to 20 KB). The engine tries vector-preserving passes first before raster fallback.",
       },
       {
         question: "Does compression strip digital form fields or bookmarks?",
@@ -99,11 +99,11 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
     iconColor: "text-teal-600 dark:text-teal-400",
     badgeText: "Multi-File Batch",
     processingMode: "browser-only",
-    searchAliases: ["bulk compress pdf", "compress multiple pdfs at once", "zip compressed pdfs"],
-    seoTitle: "Batch Compress PDFs Free — Shrink Files to ZIP",
+    searchAliases: ["bulk compress pdf", "compress multiple pdfs at once", "zip compressed pdfs", "batch pdf compressor free"],
+    seoTitle: "Batch Compress Multiple PDFs Free — Shrink to One ZIP",
     seoDescription:
-      "Compress multiple PDF files at once inside your browser. Compare per-file size savings and download every optimized PDF in a single ZIP.",
-    keywords: ["Batch PDF compression", "bulk compress PDF", "compress multiple PDFs online"],
+      "Compress multiple PDF files at once free with no signup. Inspect per-file savings and download every optimized PDF in one ZIP—100% local in browser.",
+    keywords: ["Batch PDF compression", "batch compress multiple PDFs free", "bulk compress PDF ZIP", "compress multiple PDFs no upload"],
     sampleIds: ["quarterly-report", "appendix-pdf"],
     relatedSlugs: ["compress-pdf", "merge-pdf", "split-pdf", "organize-pdf"],
     steps: [

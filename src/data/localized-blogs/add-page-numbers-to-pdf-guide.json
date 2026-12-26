@@ -1,0 +1,2422 @@
+{
+  "sourceId": "art-48",
+  "sourceSlug": "add-page-numbers-to-pdf-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "es",
+      "slug": "agregar-numeros-de-pagina-a-pdf-gratis",
+      "title": "Cómo añadir números de página a un PDF (omitir portada y X de Y)",
+      "shortTitle": "Añadir números de página",
+      "category": "Guías de edición",
+      "tags": [
+        "Números de página PDF",
+        "Omitir portada",
+        "Página X de Y",
+        "Paginación"
+      ],
+      "seoTitle": "Añadir números de página a PDF gratis — Sin portada",
+      "seoDescription": "Inserta números vectoriales en encabezados o pies PDF gratis: 6 posiciones, formato 1 / N o Página 1 de N, inicio propio y omitir portada.",
+      "keywords": [
+        "agregar numeros de pagina pdf gratis",
+        "enumerar paginas pdf sin portada",
+        "pagina x de y pdf",
+        "numerar pdf tesis legal"
+      ],
+      "featuredImageAlt": "Numeración de un paquete PDF empezando Página 1 de 12 en la segunda hoja y dejando libre la portada",
+      "visualGuideAlt": "Mapa de 6 zonas de anclaje, omitir portada y formatos 1, 1/N y Página 1 de N en PDF",
+      "visualGuideCaption": "Estampa números vectoriales en 6 posiciones con margen seguro de 26 pt, inicio propio y opción de omitir portada.",
+      "excerpt": "Al unir varios informes se rompe la numeración. Inserta cabeceras o pies vectoriales omitiendo la portada gratis en local.",
+      "intro": [
+        "Al combinar portada, informe y anexo con [Unir PDF](/merge-pdf), la numeración se desordena rápido: la hoja 2 vuelve a 1 y otras carecen de número, complicando cualquier reunión.",
+        "Con [Añadir números de página](/add-page-numbers) estampas cifras vectoriales nítidas en 6 posiciones desde memoria local, con formato 1, 1 / N o Página 1 de N y sin marcas de agua."
+      ],
+      "sections": [
+        {
+          "heading": "Tres formatos y seis posiciones con margen de 26 pt",
+          "paragraphs": [
+            "El motor respeta un margen seguro de 26 pt para alejar las cifras de grapas, perforaciones y zonas muertas de impresoras incluso en hojas apaisadas."
+          ],
+          "bullets": [
+            "Formato '1': numeración limpia para libros y dosieres.",
+            "Formato '1 / N': compacto para diapositivas y folletos.",
+            "Formato 'Página 1 de N': ideal para lotes legales, licitaciones y auditorías.",
+            "6 anclajes: arriba/abajo × izquierda, centro o derecha."
+          ],
+          "subsections": [
+            {
+              "heading": "Orden correcto antes de numerar",
+              "paragraphs": [
+                "Hazlo siempre al final: une en [Unir PDF](/merge-pdf), borra hojas vacías con [Eliminar páginas PDF](/delete-pdf-pages), gira anexos en [Rotar PDF](/rotate-pdf), recorta en [Recortar PDF](/crop-pdf) y luego numera."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso para omitir la portada",
+          "paragraphs": [
+            "Deja limpia la carátula y empieza a contar en 1 en la segunda hoja:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Añadir números de página](/add-page-numbers) y carga el PDF.",
+            "Paso 2: Elige posición (Abajo-Centro o Abajo-Derecha evita grapas).",
+            "Paso 3: Selecciona '1', '1 / N' o 'Página 1 de N' y tamaño legible.",
+            "Paso 4: Activa Omitir primera página (Portada), fija inicio opcional (ej. 41 para Vol. II) y descarga."
+          ]
+        },
+        {
+          "heading": "Solución de conflictos y privacidad local",
+          "paragraphs": [
+            "Si el PDF ya trae pie impreso, pon los nuevos dígitos Arriba-Derecha o recorta el antiguo con [Recortar PDF](/crop-pdf). Para borradores internos añade un sello suave con [Añadir marcas de agua](/add-watermark), los protegidos ábrelos antes en [Desbloquear PDF](/unlock-pdf) y cierra archivos confidenciales con [Proteger PDF](/protect-pdf). Todo corre en RAM sin subir tesis ni contratos."
+          ]
+        },
+        {
+          "heading": "Por qué el estampado vectorial protege calidad y velocidad",
+          "paragraphs": [
+            "pdf-lib agrega únicamente texto vectorial ligero sin rasterizar fotos ni dañar enlaces ni búsqueda Ctrl+F. Solo añade unos pocos kilobytes y mantiene listos informes, tesis y expedientes para revisión o imprenta en segundos."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Puedo omitir la portada para empezar en la página 2?",
+          "answer": "Sí. Activa Omitir primera página (Portada) y la numeración arrancará como '1' en la segunda hoja."
+        },
+        {
+          "question": "¿Admite 'Página 1 de N' y número inicial personalizado?",
+          "answer": "Sí. Elige entre '1', '1 / N' y 'Página 1 de N' y define cualquier entero inicial para volúmenes consecutivos."
+        },
+        {
+          "question": "¿El estampado borra enlaces o emborrona texto?",
+          "answer": "No. Se insertan números vectoriales ligeros conservando nitidez, Ctrl+F e hipervínculos."
+        }
+      ],
+      "conclusion": [
+        "Uniforma informes, tesis y carpetas legales en segundos con [Añadir números de página](/add-page-numbers) sin marcas de agua."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "fr",
+      "slug": "ajouter-numeros-de-page-pdf-gratuit",
+      "title": "Comment ajouter des numéros de page à un PDF (sans couverture et X sur Y)",
+      "shortTitle": "Numéros de page PDF",
+      "category": "Guides d’édition",
+      "tags": [
+        "Numéros de page PDF",
+        "Ignorer couverture",
+        "Page X sur Y",
+        "Pagination"
+      ],
+      "seoTitle": "Numéroter un PDF gratuit — Sans couverture & X/N",
+      "seoDescription": "Insérez des numéros vectoriels dans un PDF gratuitement : 6 positions, formats 1, 1/N ou Page 1 sur N, début personnalisé et couverture ignorée.",
+      "keywords": [
+        "numeroter pages pdf gratuit",
+        "ajouter numeros page sans couverture",
+        "page 1 sur n pdf",
+        "paginer memoire pdf"
+      ],
+      "featuredImageAlt": "Numérotation d’un dossier PDF commençant Page 1 of 12 sur la deuxième feuille avec couverture vierge",
+      "visualGuideAlt": "Carte des 6 positions, option ignorer la couverture et formats 1, 1/N et Page 1 sur N",
+      "visualGuideCaption": "Ajoutez des numéros vectoriels sur 6 zones avec marge sûre de 26 pt et couverture ignorée.",
+      "excerpt": "Fusionner plusieurs PDF casse la pagination. Numérotez en-têtes ou pieds proprement sans marquer la couverture.",
+      "intro": [
+        "En combinant couverture, rapport et annexe via [Fusionner un PDF](/merge-pdf), la pagination se dérègle vite et complique les réunions ou relectures.",
+        "Avec [Ajouter des numéros de page](/add-page-numbers), vous imprimez des chiffres vectoriels nets sur 6 zones en mémoire locale, aux formats 1, 1 / N ou Page 1 of N."
+      ],
+      "sections": [
+        {
+          "heading": "Trois formats et six zones avec marge de 26 pt",
+          "paragraphs": [
+            "La marge de sécurité de 26 pt éloigne les chiffres des agrafes, perforations et bordures d’impression, même sur les pages paysage."
+          ],
+          "bullets": [
+            "Format '1' : épuré pour livres et dossiers.",
+            "Format '1 / N' : compact pour présentations.",
+            "Format 'Page 1 of N' : idéal pour dossiers juridiques et appels d’offres.",
+            "6 positions : haut/bas × gauche, centre ou droite."
+          ],
+          "subsections": [
+            {
+              "heading": "Ordre idéal avant de numéroter",
+              "paragraphs": [
+                "Numérotez toujours en dernier : assemblez dans [Fusionner un PDF](/merge-pdf), retirez le vide via [Supprimer des pages PDF](/delete-pdf-pages), pivotez via [Pivoter un PDF](/rotate-pdf), rognez via [Rogner un PDF](/crop-pdf), puis numérotez."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour ignorer la page de garde",
+          "paragraphs": [
+            "Préservez la couverture et commencez à compter 1 dès la page 2 :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Ajouter des numéros de page](/add-page-numbers) et chargez le PDF.",
+            "Étape 2 : Choisissez Bas-Centre ou Bas-Droite (évite les agrafes).",
+            "Étape 3 : Sélectionnez '1', '1 / N' ou 'Page 1 of N' et la taille.",
+            "Étape 4 : Cochez Ignorer la première page, réglez le départ (ex. 41 pour Tome II) et téléchargez."
+          ]
+        },
+        {
+          "heading": "Dépannage et confidentialité locale",
+          "paragraphs": [
+            "Si un ancien pied de page gêne, placez les chiffres Haut-Droite ou rognez l’ancien via [Rogner un PDF](/crop-pdf). Pour un brouillon ajoutez un tampon avec [Ajouter un filigrane](/add-watermark), ouvrez un fichier protégé via [Déverrouiller un PDF](/unlock-pdf) et sécurisez la fin avec [Protéger un PDF](/protect-pdf). Tout reste en RAM locale."
+          ]
+        },
+        {
+          "heading": "Pourquoi l’estampage vectoriel préserve qualité et vitesse",
+          "paragraphs": [
+            "pdf-lib ajoute uniquement du texte vectoriel léger sans rastériser ni casser liens et recherche Ctrl+F, n’alourdissant le PDF que de quelques kilo-octets."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puis-je ignorer la couverture et démarrer page 2 ?",
+          "answer": "Oui. Activez Ignorer la première page pour démarrer proprement à '1' sur la seconde feuille."
+        },
+        {
+          "question": "Prend-il en charge 'Page 1 of N' et un départ personnalisé ?",
+          "answer": "Oui. Choisissez '1', '1 / N' ou 'Page 1 of N' avec n’importe quel numéro de départ."
+        },
+        {
+          "question": "Les liens ou le texte deviennent-ils flous ?",
+          "answer": "Non. Les chiffres sont vectoriels et conservent netteté, Ctrl+F et hyperliens."
+        }
+      ],
+      "conclusion": [
+        "Uniformisez mémoires, contrats et dossiers clients localement grâce à [Ajouter des numéros de page](/add-page-numbers)."
+      ],
+      "readTime": "5 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "de",
+      "slug": "seitenzahlen-in-pdf-einfuegen-deckblatt-auslassen",
+      "title": "Seitenzahlen in PDF einfügen kostenlos (Deckblatt auslassen & X von Y)",
+      "shortTitle": "Seitenzahlen einfügen",
+      "category": "Bearbeitungsratgeber",
+      "tags": [
+        "Seitenzahlen PDF",
+        "Deckblatt überspringen",
+        "Seite X von Y",
+        "Paginierung"
+      ],
+      "seoTitle": "Seitenzahlen in PDF einfügen gratis — Ohne Deckblatt",
+      "seoDescription": "Stempeln Sie Vektor-Seitenzahlen kostenlos ins PDF: 6 Positionen, Formate '1', '1 / N' oder 'Page 1 of N', Startzahl und Deckblatt überspringen.",
+      "keywords": [
+        "seitenzahlen in pdf einfügen kostenlos",
+        "pdf nummerieren ohne deckblatt",
+        "seite x von y pdf",
+        "pdf paginieren"
+      ],
+      "featuredImageAlt": "Nummerierung eines PDF-Pakets ab Seite 1 von 12 auf Blatt zwei ohne Deckblatt",
+      "visualGuideAlt": "6-Zonen-Positionskarte mit Deckblatt-Option und Formaten 1, 1/N sowie Page 1 of N",
+      "visualGuideCaption": "Vektor-Seitenzahlen an 6 sicheren Positionen mit 26 pt Randabstand und optionaler Deckblatt-Auslassung.",
+      "excerpt": "Zusammengeführte Berichte verlieren schnell eine einheitliche Nummerierung. Stempeln Sie Vektorzahlen sauber ohne Deckblatt.",
+      "intro": [
+        "Wer Deckblatt, Bericht und Anhang mit [PDF zusammenfügen](/merge-pdf) verbindet, landet oft bei springenden Seitenzahlen oder fehlenden Fußzeilen.",
+        "Mit [Seitenzahlen hinzufügen](/add-page-numbers) fügen Sie gestochen scharfe Vektorzahlen an 6 Ankerpunkten lokal im Browser ein — als '1', '1 / N' oder 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Drei Formate und sechs Zonen mit 26 pt Sicherheitsrand",
+          "paragraphs": [
+            "Der 26-pt-Rand hält Zahlen sicher von Heftklammern, Lochungen und Druckerrändern fern — auch bei gedrehten Querformatseiten."
+          ],
+          "bullets": [
+            "Format '1': schlicht für Bücher und Skripte.",
+            "Format '1 / N': kompakt für Folien und Handouts.",
+            "Format 'Page 1 of N': klar für Gerichtsakten, Ausschreibungen und Prüfberichte.",
+            "6 Positionen: oben/unten × links, mittig oder rechts."
+          ],
+          "subsections": [
+            {
+              "heading": "Richtige Reihenfolge vor dem Nummerieren",
+              "paragraphs": [
+                "Immer zuletzt stempeln: erst [PDF zusammenfügen](/merge-pdf), Leerseiten weg mit [PDF-Seiten löschen](/delete-pdf-pages), drehen per [PDF drehen](/rotate-pdf), beschneiden mit [PDF zuschneiden](/crop-pdf), dann nummerieren."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: Deckblatt überspringen",
+          "paragraphs": [
+            "Halten Sie die Titelseite frei und starten Sie sauber mit 1 auf Blatt 2:"
+          ],
+          "bullets": [
+            "Schritt 1: [Seitenzahlen hinzufügen](/add-page-numbers) öffnen und PDF laden.",
+            "Schritt 2: Unten-Mitte oder Unten-Rechts wählen (klammerfrei).",
+            "Schritt 3: '1', '1 / N' oder 'Page 1 of N' sowie Schriftgröße setzen.",
+            "Schritt 4: Erste Seite überspringen aktivieren, ggf. Startzahl (z. B. 41 für Band II) setzen und laden."
+          ]
+        },
+        {
+          "heading": "Fehlerhilfe und lokaler Datenschutz",
+          "paragraphs": [
+            "Stört eine alte Fußzeile, nutzen Sie Oben-Rechts oder kürzen vorher mit [PDF zuschneiden](/crop-pdf). Entwürfe markieren Sie mit [Wasserzeichen hinzufügen](/add-watermark), gesperrte PDFs öffnen Sie über [PDF entsperren](/unlock-pdf) und schützen das Ergebnis mit [PDF schützen](/protect-pdf). Alles bleibt im RAM."
+          ]
+        },
+        {
+          "heading": "Warum Vektor-Stempel Qualität und Tempo bewahren",
+          "paragraphs": [
+            "pdf-lib ergänzt lediglich kompakte Vektorschrift ohne Bilder neu zu kodieren. Links und Strg+F bleiben intakt und die Datei wächst nur um wenige Kilobyte.",
+            "Prüfen Sie nach dem Export kurz Seite 2, ob die Deckblatt-Auslassung wirklich mit „1“ beginnt, sowie die letzte Seite auf korrekte Gesamtzahl. Diese kurze Qualitätskontrolle stellt sicher, dass gedruckte Handbücher, Dissertationen und Gerichtsakten bei jeder Übergabe professionell, vollständig und sofort referenzierbar bleiben. Dank rein lokaler Ausführung in Ihrem Browser können selbst strenge Vertraulichkeitsunterlagen ohne jedes Risiko nummeriert werden."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kann ich Seite 1 (Deckblatt) überspringen?",
+          "answer": "Ja. Aktivieren Sie Erste Seite überspringen, sodass Seite 2 sauber mit '1' beginnt."
+        },
+        {
+          "question": "Werden 'Page 1 of N' und eigene Startzahlen unterstützt?",
+          "answer": "Ja. Wählen Sie '1', '1 / N' oder 'Page 1 of N' samt beliebiger Startnummer für Folgebände."
+        },
+        {
+          "question": "Gehen Links oder Schärfe verloren?",
+          "answer": "Nein. Leichte Vektorziffern erhalten Schärfe, Strg+F und Hyperlinks."
+        }
+      ],
+      "conclusion": [
+        "Sorgen Sie in Sekunden für konsistente Seitenzahlen in Berichten und Thesen mit [Seitenzahlen hinzufügen](/add-page-numbers)."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "it",
+      "slug": "aggiungere-numeri-pagina-pdf-gratis",
+      "title": "Come aggiungere numeri di pagina a un PDF (salta copertina e X di Y)",
+      "shortTitle": "Numeri di pagina PDF",
+      "category": "Guide di modifica",
+      "tags": [
+        "Numeri pagina PDF",
+        "Salta copertina",
+        "Pagina X di Y",
+        "Paginazione"
+      ],
+      "seoTitle": "Aggiungi numeri di pagina PDF gratis — Salta copertina",
+      "seoDescription": "Inserisci numeri vettoriali su PDF gratis: 6 posizioni, formati '1', '1 / N' o 'Page 1 of N', numero iniziale e opzione salta copertina.",
+      "keywords": [
+        "numerare pagine pdf gratis",
+        "numeri pagina pdf senza copertina",
+        "pagina x di y pdf",
+        "impaginare tesi pdf"
+      ],
+      "featuredImageAlt": "Numerazione di un fascicolo PDF che parte da Page 1 of 12 sulla seconda pagina lasciando libera la copertina",
+      "visualGuideAlt": "Mappa delle 6 posizioni, opzione salta copertina e formati 1, 1/N e Page 1 of N",
+      "visualGuideCaption": "Numera il PDF in 6 zone sicure con margine di 26 pt, inizio personalizzato e copertina libera.",
+      "excerpt": "Unire più PDF rompe la numerazione. Inserisci intestazioni o piè di pagina vettoriali saltando la copertina in locale.",
+      "intro": [
+        "Unendo copertina, relazione e allegati con [Unisci PDF](/merge-pdf), la numerazione si sballa subito rendendo difficile orientarsi nelle riunioni.",
+        "Con [Aggiungi numeri di pagina](/add-page-numbers) imprimi numeri vettoriali nitidi in 6 posizioni dalla RAM locale nei formati '1', '1 / N' o 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Tre formati e sei posizioni con margine da 26 pt",
+          "paragraphs": [
+            "Il margine di sicurezza di 26 pt tiene i numeri lontani da punti metallici, fori e bordi non stampabili anche su pagine orizzontali."
+          ],
+          "bullets": [
+            "Formato '1': essenziale per libri e dispense.",
+            "Formato '1 / N': compatto per slide e fascicoli.",
+            "Formato 'Page 1 of N': ideale per atti legali, bandi e audit.",
+            "6 ancoraggi: alto/basso × sinistra, centro o destra."
+          ],
+          "subsections": [
+            {
+              "heading": "Ordine corretto prima di numerare",
+              "paragraphs": [
+                "Fallo sempre per ultimo: unisci in [Unisci PDF](/merge-pdf), togli vuoti con [Elimina pagine PDF](/delete-pdf-pages), raddrizza con [Ruota PDF](/rotate-pdf), rifila in [Ritaglia PDF](/crop-pdf) e poi numera."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo dopo passo per saltare la copertina",
+          "paragraphs": [
+            "Lascia intatta la prima pagina e parti da 1 sulla seconda:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Aggiungi numeri di pagina](/add-page-numbers) e carica il PDF.",
+            "Passo 2: Scegli Basso-Centro o Basso-Destra (evita graffette).",
+            "Passo 3: Imposta '1', '1 / N' o 'Page 1 of N' e dimensione.",
+            "Passo 4: Attiva Salta prima pagina, indica l’inizio (es. 41 per Vol. II) e scarica."
+          ]
+        },
+        {
+          "heading": "Risoluzione problemi e privacy locale",
+          "paragraphs": [
+            "Se c’è un vecchio piè di pagina, metti i numeri in Alto-Destra o ritaglia prima con [Ritaglia PDF](/crop-pdf). Per bozze usa [Aggiungi filigrana](/add-watermark), sblocca i file protetti con [Sblocca PDF](/unlock-pdf) e chiudi i documenti riservati con [Proteggi PDF](/protect-pdf). Tutto resta nella RAM."
+          ]
+        },
+        {
+          "heading": "Perché i numeri vettoriali preservano qualità e velocità",
+          "paragraphs": [
+            "pdf-lib aggiunge solo testo vettoriale leggero senza rasterizzare foto né rompere link e Ctrl+F, aumentando il file di pochi kilobyte.",
+            "Dopo il download controlla rapidamente pagina 2 per confermare che inizi da “1” senza toccare la copertina, e l’ultima pagina per verificare il conteggio complessivo. Questo rapido controllo garantisce che relazioni, tesi universitarie e fascicoli legali arrivino completi e professionali su qualsiasi dispositivo."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso saltare la copertina e iniziare da pagina 2?",
+          "answer": "Sì. Attiva Salta prima pagina affinché la seconda inizi pulita da '1'."
+        },
+        {
+          "question": "Supporta 'Page 1 of N' e numero iniziale scelto?",
+          "answer": "Sì. Scegli tra '1', '1 / N' e 'Page 1 of N' con qualsiasi intero di partenza."
+        },
+        {
+          "question": "Si rovinano link o nitidezza?",
+          "answer": "No. I numeri vettoriali preservano nitidezza, Ctrl+F e collegamenti."
+        }
+      ],
+      "conclusion": [
+        "Rendi coerenti tesi, bandi e fascicoli legali in pochi secondi con [Aggiungi numeri di pagina](/add-page-numbers)."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "pt",
+      "slug": "adicionar-numeros-de-pagina-pdf-gratis",
+      "title": "Como adicionar números de página em PDF (pular capa e X de Y)",
+      "shortTitle": "Números de página PDF",
+      "category": "Guias de edição",
+      "tags": [
+        "Números página PDF",
+        "Pular capa",
+        "Página X de Y",
+        "Paginação"
+      ],
+      "seoTitle": "Adicionar números de página em PDF grátis — Pular capa",
+      "seoDescription": "Aplique números vetoriais em PDF grátis: 6 posições, formatos '1', '1 / N' ou 'Page 1 of N', início personalizado e pular capa.",
+      "keywords": [
+        "numerar paginas pdf gratis",
+        "numero pagina pdf pular capa",
+        "pagina x de y pdf",
+        "paginar tcc pdf"
+      ],
+      "featuredImageAlt": "Numeração de pacote PDF iniciando Page 1 of 12 na segunda folha com capa limpa",
+      "visualGuideAlt": "Mapa das 6 posições, opção pular capa e formatos 1, 1/N e Page 1 of N",
+      "visualGuideCaption": "Aplique números vetoriais em 6 zonas seguras com margem de 26 pt e capa livre.",
+      "excerpt": "Juntar vários relatórios bagunça a numeração. Adicione cabeçalhos ou rodapés vetoriais pulando a capa em local.",
+      "intro": [
+        "Ao combinar capa, relatório e anexos com [Juntar PDF](/merge-pdf), as páginas perdem sequência e atrapalham reuniões e revisões.",
+        "Com [Adicionar números de página](/add-page-numbers) você grava números vetoriais nítidos em 6 zonas pela RAM local nos formatos '1', '1 / N' ou 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Três formatos e seis posições com margem de 26 pt",
+          "paragraphs": [
+            "A margem segura de 26 pt mantém dígitos longe de grampos, furos e cortes de impressora mesmo em folhas paisagem."
+          ],
+          "bullets": [
+            "Formato '1': limpo para livros e apostilas.",
+            "Formato '1 / N': compacto para slides e resumos.",
+            "Formato 'Page 1 of N': padrão para autos, licitações e auditorias.",
+            "6 posições: topo/base × esquerda, centro ou direita."
+          ],
+          "subsections": [
+            {
+              "heading": "Ordem certa antes de numerar",
+              "paragraphs": [
+                "Faça sempre por último: junte em [Juntar PDF](/merge-pdf), tire vazias com [Excluir páginas PDF](/delete-pdf-pages), acerte com [Girar PDF](/rotate-pdf), corte em [Cortar PDF](/crop-pdf) e numere."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo para pular a capa",
+          "paragraphs": [
+            "Deixe o título limpo e comece a contar em 1 na segunda página:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Adicionar números de página](/add-page-numbers) e carregue o PDF.",
+            "Passo 2: Escolha Base-Centro ou Base-Direita (evita grampos).",
+            "Passo 3: Defina '1', '1 / N' ou 'Page 1 of N' e o tamanho.",
+            "Passo 4: Ative Pular primeira página, ajuste o início (ex. 41 para Vol. II) e baixe."
+          ]
+        },
+        {
+          "heading": "Solução de conflitos e privacidade local",
+          "paragraphs": [
+            "Se houver rodapé antigo, use Topo-Direita ou apare antes com [Cortar PDF](/crop-pdf). Rascunhos pedem [Adicionar marca d’água](/add-watermark), arquivos bloqueados exigem [Desbloquear PDF](/unlock-pdf) e cópias finais podem usar [Proteger PDF](/protect-pdf). Tudo roda localmente."
+          ]
+        },
+        {
+          "heading": "Por que números vetoriais preservam nitidez e leveza",
+          "paragraphs": [
+            "A biblioteca pdf-lib insere apenas texto vetorial leve sem rasterizar fotos nem quebrar links ou Ctrl+F, somando poucos kilobytes.",
+            "Após baixar, abra rapidamente a página 2 para confirmar que o início após a capa aparece como “1” e confira a última folha para validar o total exato. Esse cuidado rápido evita falhas em TCCs, contratos e relatórios corporativos, mantendo privacidade total dentro do navegador."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Posso pular a capa e começar na página 2?",
+          "answer": "Sim. Ative Pular primeira página para começar limpo como '1' na segunda folha."
+        },
+        {
+          "question": "Aceita 'Page 1 of N' e número inicial próprio?",
+          "answer": "Sim. Escolha '1', '1 / N' ou 'Page 1 of N' com qualquer início para múltiplos volumes."
+        },
+        {
+          "question": "Links ou nitidez são afetados?",
+          "answer": "Não. Os números vetoriais preservam nitidez, Ctrl+F e hiperlinks."
+        }
+      ],
+      "conclusion": [
+        "Padronize teses, contratos e pacotes jurídicos em segundos com [Adicionar números de página](/add-page-numbers)."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "nl",
+      "slug": "paginanummers-toevoegen-aan-pdf-gratis",
+      "title": "Paginanummers toevoegen aan PDF gratis (voorblad overslaan & X van Y)",
+      "shortTitle": "Paginanummers PDF",
+      "category": "Bewerkingsgidsen",
+      "tags": [
+        "Paginanummers PDF",
+        "Voorblad overslaan",
+        "Pagina X van Y",
+        "Paginering"
+      ],
+      "seoTitle": "Paginanummers toevoegen aan PDF gratis — Zonder kaft",
+      "seoDescription": "Zet vectoriële paginanummers gratis in je PDF: 6 posities, formaten '1', '1 / N' of 'Page 1 of N', startnummer en voorblad overslaan.",
+      "keywords": [
+        "paginanummers toevoegen pdf gratis",
+        "pdf nummeren zonder voorblad",
+        "pagina x van y pdf",
+        "scriptie pdf nummeren"
+      ],
+      "featuredImageAlt": "Nummering van een PDF-bundel vanaf Page 1 of 12 op pagina twee met schoon voorblad",
+      "visualGuideAlt": "Kaart van 6 posities, optie voorblad overslaan en formaten 1, 1/N en Page 1 of N",
+      "visualGuideCaption": "Plaats vectornummers op 6 veilige posities met 26 pt marge en vrije voorpagina.",
+      "excerpt": "Samenvoegen verstoort paginanummers. Zet strakke vectornummers in kop- of voettekst zonder het voorblad.",
+      "intro": [
+        "Na het bundelen van voorblad, rapport en bijlagen in [PDF samenvoegen](/merge-pdf) springen paginanummers vaak door elkaar.",
+        "Met [Paginanummers toevoegen](/add-page-numbers) stempel je scherpe vectornummers op 6 plekken in RAM als '1', '1 / N' of 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Drie formaten en zes posities met 26 pt marge",
+          "paragraphs": [
+            "De marge van 26 pt houdt cijfers weg bij nietjes, perforaties en printerranden, ook bij liggende pagina’s."
+          ],
+          "bullets": [
+            "Formaat '1': rustig voor boeken en verslagen.",
+            "Formaat '1 / N': compact voor slides en hand-outs.",
+            "Formaat 'Page 1 of N': duidelijk voor juridische dossiers en aanbestedingen.",
+            "6 ankers: boven/onder × links, midden of rechts."
+          ],
+          "subsections": [
+            {
+              "heading": "Juiste volgorde vóór het nummeren",
+              "paragraphs": [
+                "Altijd als laatste: bundel via [PDF samenvoegen](/merge-pdf), wis leeg met [PDF-pagina’s verwijderen](/delete-pdf-pages), draai met [PDF draaien](/rotate-pdf), snijd met [PDF bijsnijden](/crop-pdf), daarna nummeren."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan: voorblad overslaan",
+          "paragraphs": [
+            "Houd de titelpagina vrij en start netjes op 1 op pagina 2:"
+          ],
+          "bullets": [
+            "Stap 1: Open [Paginanummers toevoegen](/add-page-numbers) en laad je PDF.",
+            "Stap 2: Kies Onder-Midden of Onder-Rechts (nietjesvrij).",
+            "Stap 3: Kies '1', '1 / N' of 'Page 1 of N' en lettergrootte.",
+            "Stap 4: Zet Eerste pagina overslaan aan, kies optioneel startnummer (bv. 41) en download."
+          ]
+        },
+        {
+          "heading": "Conflicten oplossen en lokale privacy",
+          "paragraphs": [
+            "Botst een oude voettekst? Zet cijfers Boven-Rechts of snijd eerst bij in [PDF bijsnijden](/crop-pdf). Concepten markeer je via [Watermerk toevoegen](/add-watermark), beveiligde PDF’s open je in [PDF ontgrendelen](/unlock-pdf) en versleutel je daarna met [PDF beveiligen](/protect-pdf). Alles blijft lokaal."
+          ]
+        },
+        {
+          "heading": "Waarom vectorstempels kwaliteit en snelheid sparen",
+          "paragraphs": [
+            "pdf-lib voegt alleen lichte vectortekst toe zonder foto’s te rasteren. Links en Ctrl+F blijven werken en het bestand groeit nauwelijks.",
+            "Controleer na het downloaden kort pagina 2 om te zien of de telling netjes bij “1” begint na het voorblad, en blader naar de laatste pagina om het eindtotaal te checken. Met die snelle dubbelcheck weet je zeker dat scripties, contracten en juridische dossiers volledig en professioneel aankomen op elk apparaat. Doordat alles lokaal in je browser gebeurt, blijven ook gevoelige stukken privé.",
+            "Zo heb je binnen enkele tellen een volledig genummerd en direct deelbaar document zonder watermerk."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan ik pagina 1 (voorblad) overslaan?",
+          "answer": "Ja. Schakel Eerste pagina overslaan in zodat pagina 2 netjes begint met '1'."
+        },
+        {
+          "question": "Werkt 'Page 1 of N' en eigen startnummer?",
+          "answer": "Ja. Kies '1', '1 / N' of 'Page 1 of N' met elk gewenst startgetal."
+        },
+        {
+          "question": "Gaan links of scherpte verloren?",
+          "answer": "Nee. Lichte vectorcijfers behouden scherpte, Ctrl+F en hyperlinks."
+        }
+      ],
+      "conclusion": [
+        "Maak scripties, contracten en dossiers direct overzichtelijk met [Paginanummers toevoegen](/add-page-numbers)."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "ru",
+      "slug": "dobavit-nomera-stranic-v-pdf-besplatno",
+      "title": "Как добавить номера страниц в PDF (пропуск обложки и X из Y)",
+      "shortTitle": "Номера страниц PDF",
+      "category": "Руководства по правке",
+      "tags": [
+        "Номера страниц PDF",
+        "Пропуск обложки",
+        "Страница X из Y",
+        "Нумерация"
+      ],
+      "seoTitle": "Добавить номера страниц PDF бесплатно — Без обложки",
+      "seoDescription": "Векторная нумерация PDF бесплатно: 6 позиций, форматы '1', '1 / N' или 'Page 1 of N', свой старт и пропуск титульного листа.",
+      "keywords": [
+        "добавить номера страниц в pdf бесплатно",
+        "пронумеровать pdf без обложки",
+        "страница x из y pdf",
+        "нумерация диплома pdf"
+      ],
+      "featuredImageAlt": "Нумерация пакета PDF начиная с Page 1 of 12 на втором листе с чистой обложкой",
+      "visualGuideAlt": "Схема 6 позиций, пропуска обложки и форматов 1, 1/N и Page 1 of N",
+      "visualGuideCaption": "Ставьте векторные номера в 6 зонах с отступом 26 pt, своим стартом и чистой обложкой.",
+      "excerpt": "После склейки файлов нумерация сбивается. Проставьте четкие векторные цифры локально, пропуская обложку.",
+      "intro": [
+        "При объединении обложки, отчета и приложений через [Объединить PDF](/merge-pdf) номера начинают прыгать, мешая на встречах и проверках.",
+        "В [Добавить номера страниц](/add-page-numbers) вы ставите векторные цифры в 6 зонах из RAM в форматах '1', '1 / N' или 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Три формата и шесть зон с отступом 26 pt",
+          "paragraphs": [
+            "Безопасный отступ 26 pt держит цифры вдали от степлера, дырокола и краев печати даже на альбомных листах."
+          ],
+          "bullets": [
+            "Формат '1': лаконично для книг и отчетов.",
+            "Формат '1 / N': компактно для слайдов.",
+            "Формат 'Page 1 of N': стандарт для судебных папок, тендеров и аудитов.",
+            "6 позиций: верх/низ × слева, центр или справа."
+          ],
+          "subsections": [
+            {
+              "heading": "Правильный порядок действий",
+              "paragraphs": [
+                "Нумеруйте последним шагом: склейте в [Объединить PDF](/merge-pdf), удалите пустые в [Удалить страницы PDF](/delete-pdf-pages), поверните в [Повернуть PDF](/rotate-pdf), обрежьте в [Обрезать PDF](/crop-pdf), потом нумеруйте."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Пошагово: как пропустить обложку",
+          "paragraphs": [
+            "Оставьте титульный лист чистым и начните счет с 1 на втором листе:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Добавить номера страниц](/add-page-numbers) и загрузите PDF.",
+            "Шаг 2: Выберите Снизу-Центр или Снизу-Справа.",
+            "Шаг 3: Задайте '1', '1 / N' или 'Page 1 of N' и размер.",
+            "Шаг 4: Включите Пропустить первую страницу, при желании укажите старт (напр. 41) и скачайте."
+          ]
+        },
+        {
+          "heading": "Конфликты колонтитулов и локальная приватность",
+          "paragraphs": [
+            "Мешает старый подвал? Ставьте сверху справа или срежьте край через [Обрезать PDF](/crop-pdf). Черновики отметьте в [Добавить водяной знак](/add-watermark), запароленные файлы снимите в [Разблокировать PDF](/unlock-pdf), а финал закройте в [Защитить PDF](/protect-pdf). Все работает в RAM."
+          ]
+        },
+        {
+          "heading": "Почему векторный штамп сохраняет четкость и скорость",
+          "paragraphs": [
+            "pdf-lib добавляет легкий векторный текст без растеризации фото. Ссылки и Ctrl+F работают как прежде, а файл растет лишь на пару килобайт.",
+            "После сохранения быстро откройте вторую страницу, чтобы убедиться в начале счета с «1» без пометки на обложке, и последнюю страницу для проверки общего количества. Эта простая проверка избавляет от ошибок в дипломах, договорах и судебных папках, а локальная обработка в браузере полностью защищает закрытые материалы.",
+            "В итоге вы получаете аккуратно пронумерованный документ без водяных знаков, готовый к печати, пересылке и архивированию. Все исходные ссылки и четкость текста полностью сохраняются на каждом листе."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Можно ли пропустить обложку и начать со 2-й страницы?",
+          "answer": "Да. Включите Пропустить первую страницу — второй лист начнется с '1'."
+        },
+        {
+          "question": "Есть ли формат 'Page 1 of N' и свой стартовый номер?",
+          "answer": "Да. Доступны '1', '1 / N', 'Page 1 of N' и любой стартовый номер для многотомников."
+        },
+        {
+          "question": "Портятся ли ссылки или четкость?",
+          "answer": "Нет. Легкие векторные цифры сохраняют четкость, Ctrl+F и гиперссылки."
+        }
+      ],
+      "conclusion": [
+        "Приведите отчеты, дипломы и договоры к единой нумерации в [Добавить номера страниц](/add-page-numbers)."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "ar",
+      "slug": "idafat-arqam-safahat-pdf-majanan",
+      "title": "كيفية إضافة أرقام الصفحات إلى PDF (تخطي الغلاف و X من Y)",
+      "shortTitle": "أرقام صفحات PDF",
+      "category": "أدلة التعديل",
+      "tags": [
+        "ترقيم صفحات PDF",
+        "تخطي الغلاف",
+        "Page X of Y",
+        "ترقيم"
+      ],
+      "seoTitle": "ترقيم صفحات PDF مجاناً — تخطي الغلاف و X من Y",
+      "seoDescription": "أضف أرقام صفحات متجهة إلى PDF مجاناً: 6 مواضع، صيغ '1' و'1 / N' و'Page 1 of N'، رقم بداية مخصص وخيار تخطي الغلاف.",
+      "keywords": [
+        "ترقيم صفحات pdf مجانا",
+        "اضافة ارقام صفحات بدون الغلاف",
+        "ترقيم بحث pdf",
+        "page 1 of n pdf"
+      ],
+      "featuredImageAlt": "ترقيم حزمة PDF ابتداءً من Page 1 of 12 في الصفحة الثانية مع إبقاء الغلاف نظيفاً",
+      "visualGuideAlt": "خريطة المواضع الستة مع خيار تخطي الغلاف وصيغ 1 و1/N وPage 1 of N",
+      "visualGuideCaption": "أضف أرقاماً متجهة في 6 مناطق بهامش أمان 26 نقطة وبداية مخصصة دون المساس بالغلاف.",
+      "excerpt": "دمج التقارير يكسر تسلسل الصفحات. أضف رؤوساً أو تذييلات متجهة وتخطَّ الغلاف مجاناً محلياً.",
+      "intro": [
+        "عند دمج غلاف وتقرير وملحق عبر [دمج PDF](/merge-pdf)، تتعثر الأرقام فوراً مما يصعّب الإشارة للصفحات أثناء الاجتماعات.",
+        "بأداة [إضافة أرقام الصفحات](/add-page-numbers) تضع أرقاماً متجهة حادة في 6 مواضع داخل RAM بصيغة '1' أو '1 / N' أو 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "ثلاث صيغ وستة مواضع بهامش أمان 26 نقطة",
+          "paragraphs": [
+            "يبعد هامش الأمان 26 نقطة الأرقام عن الدباسات والثقب وحدود الطابعة حتى في الصفحات الأفقية."
+          ],
+          "bullets": [
+            "صيغة '1': أنيقة للكتب والأبحاث.",
+            "صيغة '1 / N': مدمجة للشرائح والملخصات.",
+            "صيغة 'Page 1 of N': مثالية للملفات القانونية والمناقصات والتدقيق.",
+            "6 مواضع: أعلى/أسفل × يمين أو وسط أو يسار."
+          ],
+          "subsections": [
+            {
+              "heading": "الترتيب الصحيح قبل الترقيم",
+              "paragraphs": [
+                "رقّم في النهاية دائماً: ادمج بـ [دمج PDF](/merge-pdf)، احذف الفارغ بـ [حذف صفحات PDF](/delete-pdf-pages)، عدّل الدوران بـ [تدوير PDF](/rotate-pdf)، قص بـ [قص PDF](/crop-pdf) ثم رقّم."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "خطوات تخطي صفحة الغلاف",
+          "paragraphs": [
+            "أبقِ الغلاف نظيفاً وابدأ العد من 1 في الصفحة الثانية:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [إضافة أرقام الصفحات](/add-page-numbers) وحمّل الملف.",
+            "الخطوة 2: اختر أسفل-وسط أو أسفل-يمين لتجنب الدباسات.",
+            "الخطوة 3: حدد '1' أو '1 / N' أو 'Page 1 of N' والحجم.",
+            "الخطوة 4: فعّل تخطي الصفحة الأولى، وحدد بداية اختيارية (مثل 41) وحمّل."
+          ]
+        },
+        {
+          "heading": "حل التداخلات والخصوصية المحلية",
+          "paragraphs": [
+            "إن وجد تذييل قديم فضع الأرقام أعلى-يمين أو قصه بـ [قص PDF](/crop-pdf). للمسودات استخدم [إضافة علامة مائية](/add-watermark)، وللمحمي افتحه بـ [إلغاء قفل PDF](/unlock-pdf) ثم احمِ النسخة بـ [حماية PDF](/protect-pdf). كل شيء داخل RAM."
+          ]
+        },
+        {
+          "heading": "لماذا يحافظ الختم المتجهي على الجودة والسرعة",
+          "paragraphs": [
+            "تضيف pdf-lib نصاً متجهياً خفيفاً دون تحويل الصور أو تعطيل الروابط وCtrl+F بزيادة بضعة كيلوبايت فقط.",
+            "بعد التحميل راجع الصفحة الثانية سريعاً للتأكد من بدء الترقيم بالرقم «1» مع بقاء الغلاف نظيفاً، وتحقق من الصفحة الأخيرة لضبط العدد الإجمالي. هذه الخطوة السريعة تضمن احترافية الرسائل الجامعية والعقود والملفات القانونية عند الطباعة أو المراجعة، مع حماية تامة داخل ذاكرة المتصفح دون رفع أي ملفات حساسة.",
+            "بهذه الطريقة تحصل على مستند مرقّم بدقة وخالٍ من العلامات المائية، جاهز للطباعة أو الأرشفة أو المشاركة الرسمية عبر البريد الإلكتروني. كما تبقى جميع الروابط والنصوص الأصلية واضحة وحادة تماماً في كل صفحة دون زيادة كبيرة في الحجم."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل يمكن تخطي الغلاف والبدء من الصفحة 2؟",
+          "answer": "نعم. فعّل تخطي الصفحة الأولى ليبدأ العد من '1' في الورقة الثانية."
+        },
+        {
+          "question": "هل يدعم 'Page 1 of N' ورقم بداية مخصص؟",
+          "answer": "نعم. اختر بين الصيغ الثلاث وحدد أي رقم بداية للأجزاء المتتابعة."
+        },
+        {
+          "question": "هل تتضرر الروابط أو الوضوح؟",
+          "answer": "لا. الأرقام المتجهة تحفظ الحدة وCtrl+F والروابط."
+        }
+      ],
+      "conclusion": [
+        "اجعل الرسائل الجامعية والتقارير والملفات القانونية منظمة فوراً مع [إضافة أرقام الصفحات](/add-page-numbers)."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "zh",
+      "slug": "pdf-tianjia-yema-tiaoguo-fengmian-zhinan",
+      "title": "如何免费给PDF添加页码（跳过封面与第X页/共Y页）",
+      "shortTitle": "PDF添加页码",
+      "category": "编辑指南",
+      "tags": [
+        "PDF加页码",
+        "跳过封面",
+        "Page X of Y",
+        "页码排版"
+      ],
+      "seoTitle": "免费给PDF添加页码 — 跳过封面与自定义起始页",
+      "seoDescription": "在浏览器本地为PDF免费添加矢量页码：支持6个位置、'1' / '1 / N' / 'Page 1 of N' 格式、起始页设置及跳过封面。",
+      "keywords": [
+        "pdf添加页码免费",
+        "pdf跳过封面编页码",
+        "pdf第x页共y页",
+        "合并pdf重新编页码"
+      ],
+      "featuredImageAlt": "从第二页开始标注 Page 1 of 12 且保持封面干净的多页PDF示意图",
+      "visualGuideAlt": "6个页眉页脚位置、跳过封面及三种页码格式示意图",
+      "visualGuideCaption": "在6个含26pt安全边距的位置盖印矢量页码，支持跳过封面和起始编号。",
+      "excerpt": "合并多份PDF后页码常会混乱。在本地免费为页眉页脚加上清晰矢量页码并跳过封面。",
+      "intro": [
+        "使用 [合并PDF](/merge-pdf) 拼接封面、正文和附录后，原有页码经常重复或缺失，开会核对十分不便。",
+        "用 [添加页码](/add-page-numbers) 在浏览器内存里于6个位置盖印锐利矢量数字，支持 '1'、'1 / N' 和 'Page 1 of N'，无水印。"
+      ],
+      "sections": [
+        {
+          "heading": "三种格式与带26pt安全边距的六个位置",
+          "paragraphs": [
+            "26pt 安全边距让数字远离订书钉、装订孔与打印机裁切边，横版页面同样精准。"
+          ],
+          "bullets": [
+            "格式 '1'：简洁清爽，适合书籍与报告。",
+            "格式 '1 / N'：紧凑省地，适合课件与讲义。",
+            "格式 'Page 1 of N'：适合法务卷宗、标书与审计报告。",
+            "6 个锚点：顶部/底部 × 左、中、右。"
+          ],
+          "subsections": [
+            {
+              "heading": "最稳妥的操作顺序",
+              "paragraphs": [
+                "务必最后编页码：先 [合并PDF](/merge-pdf)，再 [删除PDF页面](/delete-pdf-pages)，接着 [旋转PDF](/rotate-pdf) 和 [裁剪PDF](/crop-pdf)，最后加页码。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "四步实现跳过封面从1开始",
+          "paragraphs": [
+            "保持封面干净，从第二页起重新编号："
+          ],
+          "bullets": [
+            "1. 打开 [添加页码](/add-page-numbers) 导入PDF。",
+            "2. 选择底部居中或右下角（避开订书钉）。",
+            "3. 选择格式 '1'、'1 / N' 或 'Page 1 of N' 与字号。",
+            "4. 勾选跳过首页，可选设起始号（如第二册从41起）并导出。"
+          ]
+        },
+        {
+          "heading": "重叠排查与本地隐私",
+          "paragraphs": [
+            "若底部已有旧页码，改放右上角或先用 [裁剪PDF](/crop-pdf) 裁边。草稿可用 [添加水印](/add-watermark)，加密先去 [解锁PDF](/unlock-pdf)，成稿可用 [保护PDF](/protect-pdf) 加密。全程留在本地RAM。"
+          ]
+        },
+        {
+          "heading": "为什么矢量盖印不降清晰度",
+          "paragraphs": [
+            "pdf-lib 只写入轻量矢量文字而不重编码图片，链接和 Ctrl+F 全部保留，体积仅增加数KB。",
+            "导出完成后建议快速翻到第2页确认已跳过封面并从“1”开始，再查看末页核对总页数。这个简单习惯能让论文、招标书和法律卷宗在打印或邮件转发时始终准确无误，同时全程在本地保护文档隐私。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "能跳过封面从第2页标1吗？",
+          "answer": "可以。勾选跳过首页，第2页即自动显示 '1'。"
+        },
+        {
+          "question": "支持 'Page 1 of N' 和自定义起始号吗？",
+          "answer": "支持全部三种格式以及任意起始整数，方便多册连编。"
+        },
+        {
+          "question": "会影响链接或画质吗？",
+          "answer": "不会。矢量数字保持原画质、超链接和搜索功能。"
+        }
+      ],
+      "conclusion": [
+        "立即用 [添加页码](/add-page-numbers) 让论文、合同与汇总卷宗拥有统一清晰的页码。"
+      ],
+      "readTime": "4 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "ja",
+      "slug": "pdf-page-bango-tsuika-hyoshi-skip-guide",
+      "title": "PDFにページ番号を無料で追加する方法（表紙スキップ・X/Y形式）",
+      "shortTitle": "ページ番号追加",
+      "category": "編集ガイド",
+      "tags": [
+        "PDFページ番号",
+        "表紙スキップ",
+        "Page X of Y",
+        "ノンブル"
+      ],
+      "seoTitle": "PDFページ番号追加 無料 — 表紙スキップ & X/N形式",
+      "seoDescription": "ブラウザ上でPDFにベクターページ番号を無料挿入。6位置・'1' / '1 / N' / 'Page 1 of N'・開始番号指定・表紙スキップ対応。",
+      "keywords": [
+        "PDF ページ番号 追加 無料",
+        "PDF 表紙 除く ページ番号",
+        "PDF ノンブル 挿入",
+        "PDF Page 1 of N"
+      ],
+      "featuredImageAlt": "表紙を空けて2ページ目から Page 1 of 12 を振るPDFの図",
+      "visualGuideAlt": "6つの配置ゾーン・表紙スキップ・3形式の図解マップ",
+      "visualGuideCaption": "26ptの安全余白を備えた6位置にベクター番号を刻印。表紙除外と開始番号に対応。",
+      "excerpt": "結合後のPDFは番号がバラバラになりがち。表紙を除いた綺麗なベクター番号をローカル追加。",
+      "intro": [
+        "[PDF結合](/merge-pdf) で表紙・本文・別紙をつなげると番号が途切れ、会議でページを指しにくくなります。",
+        "[ページ番号追加](/add-page-numbers) なら端末メモリ内の6位置へ '1'・'1 / N'・'Page 1 of N' の鮮やかなベクター番号を追加できます。"
+      ],
+      "sections": [
+        {
+          "heading": "3つの形式と26pt安全余白の6位置",
+          "paragraphs": [
+            "26ptの余白によりホチキスやパンチ穴、印刷余白切れを回避し横向きページにも対応します。"
+          ],
+          "bullets": [
+            "形式 '1'：冊子やレポートに。",
+            "形式 '1 / N'：資料やスライドに。",
+            "形式 'Page 1 of N'：法務・監査・入札書類に。",
+            "6位置：上下×左・中央・右。"
+          ],
+          "subsections": [
+            {
+              "heading": "作業の正しい順番",
+              "paragraphs": [
+                "必ず最後に実施：[PDF結合](/merge-pdf)→[PDFページ削除](/delete-pdf-pages)→[PDF回転](/rotate-pdf)→[PDFトリミング](/crop-pdf)→番号追加。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "表紙を飛ばして1から振る4ステップ",
+          "paragraphs": [
+            "表紙を汚さず2ページ目から始めます："
+          ],
+          "bullets": [
+            "1. [ページ番号追加](/add-page-numbers) でPDFを開く。",
+            "2. 下中央または右下を選択。",
+            "3. '1'・'1 / N'・'Page 1 of N' と文字サイズを決定。",
+            "4. 表紙スキップをON（必要なら開始番号41等）にして保存。"
+          ]
+        },
+        {
+          "heading": "重なり回避とローカル安全性",
+          "paragraphs": [
+            "旧フッターがあれば右上配置か先に [PDFトリミング](/crop-pdf)。下書きは [透かし追加](/add-watermark)、ロック時は [PDFロック解除](/unlock-pdf)、仕上げは [PDF保護](/protect-pdf)。全処理RAM完結。"
+          ]
+        },
+        {
+          "heading": "ベクター刻印が軽量かつ鮮明な理由",
+          "paragraphs": [
+            "pdf-libは軽量ベクター文字だけを追加し画像化しないため、リンクやCtrl+Fも保ち増加は数KBだけです。",
+            "書き出し後は2ページ目を開き、表紙を飛ばして「1」から始まっていることと最終ページの総数を確認すると安心です。わずか数秒の点検で論文・契約書・資料の信頼性が高まり、端末内ローカル処理のため機密文書でも安全に使えます。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "1ページ目（表紙）を除外できますか？",
+          "answer": "はい。表紙スキップをONにすると2ページ目から '1' が始まります。"
+        },
+        {
+          "question": "'Page 1 of N' と開始番号指定は対応？",
+          "answer": "はい。3形式と分冊向けの任意開始番号に対応しています。"
+        },
+        {
+          "question": "リンクや画質は落ちますか？",
+          "answer": "いいえ。ベクター数字なので鮮明さとCtrl+F・リンクを維持します。"
+        }
+      ],
+      "conclusion": [
+        "[ページ番号追加](/add-page-numbers) で論文・契約書・資料を一瞬で整った番号付きPDFに。"
+      ],
+      "readTime": "4分で読める"
+    },
+    "ko": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "ko",
+      "slug": "pdf-peiji-beonho-chuga-pyoji-jeoe",
+      "title": "PDF 페이지 번호 무료 추가 방법 (표지 제외 & X / Y 형식)",
+      "shortTitle": "페이지 번호 추가",
+      "category": "편집 가이드",
+      "tags": [
+        "PDF 페이지 번호",
+        "표지 제외",
+        "Page X of Y",
+        "쪽 번호"
+      ],
+      "seoTitle": "PDF 페이지 번호 무료 추가 — 표지 제외 & X/N 형식",
+      "seoDescription": "브라우저에서 무료로 벡터 쪽 번호 삽입: 6개 위치, '1', '1 / N', 'Page 1 of N' 형식, 시작 번호 지정 및 표지 건너뛰기 지원.",
+      "keywords": [
+        "pdf 페이지 번호 추가 무료",
+        "pdf 표지 제외 쪽번호",
+        "page x of y pdf",
+        "합친 pdf 번호 매기기"
+      ],
+      "featuredImageAlt": "표지를 비우고 2페이지부터 Page 1 of 12로 시작하는 PDF 번호 매기기 화면",
+      "visualGuideAlt": "6개 위치, 표지 제외 옵션, 1/N 및 Page 1 of N 형식 지도",
+      "visualGuideCaption": "26pt 안전 여백을 갖춘 6개 구역에 벡터 번호를 찍고 표지 제외와 시작 번호를 설정하세요.",
+      "excerpt": "여러 PDF를 합치면 쪽 번호가 엉킵니다. 표지를 건너뛴 깔끔한 벡터 번호를 로컬에서 무료로 넣으세요.",
+      "intro": [
+        "[PDF 병합](/merge-pdf)으로 표지, 본문, 부록을 합치면 번호가 다시 1로 뛰거나 빠져 회의에서 페이지를 찾기 어렵습니다.",
+        "[페이지 번호 추가](/add-page-numbers)는 로컬 RAM에서 6개 위치에 '1', '1 / N', 'Page 1 of N' 벡터 숫자를 워터마크 없이 찍습니다."
+      ],
+      "sections": [
+        {
+          "heading": "3가지 형식과 26pt 안전 여백의 6개 위치",
+          "paragraphs": [
+            "26pt 여백 덕분에 스테이플러, 펀칭 구멍, 프린터 잘림 구역을 피할 수 있으며 가로 페이지에서도 정확합니다."
+          ],
+          "bullets": [
+            "'1' 형식: 책자 및 보고서에 깔끔합니다.",
+            "'1 / N' 형식: 발표 자료와 유인물에 간결합니다.",
+            "'Page 1 of N' 형식: 법률 기록, 입찰서, 감사 문서에 표준입니다.",
+            "6개 위치: 상단/하단 × 좌, 중앙, 우."
+          ],
+          "subsections": [
+            {
+              "heading": "번호 매기기 전 올바른 순서",
+              "paragraphs": [
+                "항상 마지막에 적용하세요: [PDF 병합](/merge-pdf) → [PDF 페이지 삭제](/delete-pdf-pages) → [PDF 회전](/rotate-pdf) → [PDF 자르기](/crop-pdf) → 번호 추가."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "표지 제외 4단계 방법",
+          "paragraphs": [
+            "제목 표지는 깨끗하게 두고 2페이지부터 1번으로 시작합니다:"
+          ],
+          "bullets": [
+            "1단계: [페이지 번호 추가](/add-page-numbers)를 열고 PDF를 올립니다.",
+            "2단계: 하단 중앙 또는 하단 우측을 고릅니다(스테이플 회피).",
+            "3단계: '1', '1 / N', 'Page 1 of N'과 글자 크기를 선택합니다.",
+            "4단계: 첫 페이지 제외를 켜고 필요시 시작 번호(예: 41)를 정해 내려받습니다."
+          ]
+        },
+        {
+          "heading": "겹침 해결과 로컬 보안",
+          "paragraphs": [
+            "기존 바닥글과 겹치면 상단 우측으로 옮기거나 먼저 [PDF 자르기](/crop-pdf)를 쓰세요. 초안 표시는 [워터마크 추가](/add-watermark), 잠금 해제는 [PDF 잠금 해제](/unlock-pdf), 최종 보안은 [PDF 보호](/protect-pdf)를 쓰며 모든 과정은 RAM에서 끝납니다."
+          ]
+        },
+        {
+          "heading": "벡터 스탬프가 가볍고 선명한 이유",
+          "paragraphs": [
+            "pdf-lib가 이미지를 다시 압축하지 않고 가벼운 벡터 텍스트만 추가하므로 링크와 Ctrl+F가 그대로 유지되며 용량은 몇 KB만 늘어납니다.",
+            "내려받은 뒤에는 두 번째 페이지를 열어 표지를 건너뛰고 ‘1’부터 시작하는지 확인하고, 마지막 페이지에서 전체 장수가 맞는지 점검하세요. 이 짧은 확인만으로 논문, 입찰서, 계약서, 법률 기록을 회의나 인쇄소에 넘길 때 발생할 수 있는 번호 오류를 완벽히 예방할 수 있습니다. 가로·세로 혼합 문서에서도 여백 26pt가 유지되며, 모든 작업이 기기 내부 브라우저 메모리에서만 끝나므로 대외비 파일도 안심하고 정리할 수 있습니다.",
+            "이제 표지는 깔끔하게 비워 두고 본문만 체계적으로 번호를 매긴 문서를 워터마크 없이 즉시 내려받을 수 있습니다. 긴 연구 보고서나 회의 안건지, 계약서 묶음에서도 상대방이 정확한 쪽수를 바로 찾을 수 있어 의사소통이 훨씬 빨라집니다. 가로·세로 혼합 문서에서도 26pt 여백이 안전하게 유지됩니다.",
+            "추가 프로그램 설치나 회원가입 없이 컴퓨터와 모바일 어디서나 필요할 때 바로 열어 반복해서 사용할 수 있어 업무 효율을 높이는 데 도움이 됩니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "1페이지(표지)를 건너뛰고 2페이지부터 매길 수 있나요?",
+          "answer": "네. 첫 페이지 제외를 켜면 두 번째 페이지부터 깔끔하게 '1'로 시작합니다."
+        },
+        {
+          "question": "'Page 1 of N'과 시작 번호 지정을 지원하나요?",
+          "answer": "네. 3가지 형식과 분권 문서를 위한 임의 시작 정수를 지원합니다."
+        },
+        {
+          "question": "하이퍼링크나 화질이 망가지나요?",
+          "answer": "아니요. 벡터 숫자라 선명도, Ctrl+F, 링크가 모두 유지됩니다."
+        }
+      ],
+      "conclusion": [
+        "[페이지 번호 추가](/add-page-numbers)로 논문, 계약서, 보고서 쪽 번호를 몇 초 만에 통일하세요."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "hi",
+      "slug": "pdf-mein-page-number-kaise-lagayen-guide",
+      "title": "PDF में पेज नंबर मुफ्त कैसे जोड़ें (कवर छोड़ें व X of Y)",
+      "shortTitle": "पेज नंबर जोड़ें",
+      "category": "संपादन गाइड",
+      "tags": [
+        "PDF पेज नंबर",
+        "कवर पेज छोड़ें",
+        "Page X of Y",
+        "पेजिंग"
+      ],
+      "seoTitle": "PDF में पेज नंबर मुफ्त जोड़ें — कवर पेज छोड़ें",
+      "seoDescription": "ब्राउज़र में PDF पर वेक्टर पेज नंबर मुफ्त लगाएं: 6 पोजीशन, '1' / '1 / N' / 'Page 1 of N', कस्टम शुरुआती नंबर और कवर पेज छोड़ें।",
+      "keywords": [
+        "pdf mein page number kaise lagaye",
+        "pdf page numbering skip cover",
+        "page 1 of n pdf free",
+        "PDF पेज नंबर जोड़ना"
+      ],
+      "featuredImageAlt": "कवर पेज साफ छोड़कर दूसरे पन्ने से Page 1 of 12 नंबर वाली PDF फाइल",
+      "visualGuideAlt": "6 पोजीशन मैप, कवर पेज स्किप और 1, 1/N, Page 1 of N फॉर्मेट गाइड",
+      "visualGuideCaption": "26 pt सुरक्षित मार्जिन सहित 6 जगहों पर वेक्टर नंबर और कवर छोड़ने का विकल्प।",
+      "excerpt": "मर्ज की गई PDF में पेज नंबर बिगड़ जाते हैं। कवर छोड़कर बिना वॉटरमार्क साफ वेक्टर नंबर जोड़ें।",
+      "intro": [
+        "[PDF मर्ज करें](/merge-pdf) से कवर, रिपोर्ट और परिशिष्ट जोड़ने पर पेज नंबर उलझ जाते हैं और मीटिंग में पन्ना ढूंढना कठिन होता है।",
+        "[पेज नंबर जोड़ें](/add-page-numbers) से लोकल RAM में 6 जगहों पर '1', '1 / N' या 'Page 1 of N' वेक्टर नंबर मुफ्त लगाएं।"
+      ],
+      "sections": [
+        {
+          "heading": "तीन फॉर्मेट और 26 pt मार्जिन वाले छह स्थान",
+          "paragraphs": [
+            "26 pt सुरक्षित मार्जिन स्टेपल, पंच छेद और प्रिंटर किनारे से नंबर दूर रखता है, चाहे पेज लैंडस्केप हो।"
+          ],
+          "bullets": [
+            "फॉर्मेट '1': किताबों और साधारण नोट्स के लिए।",
+            "फॉर्मेट '1 / N': स्लाइड और हैंडआउट हेतु।",
+            "फॉर्मेट 'Page 1 of N': कानूनी फाइल, टेंडर व ऑडिट हेतु।",
+            "6 स्थान: ऊपर/नीचे × बाएं, बीच या दाएं।"
+          ],
+          "subsections": [
+            {
+              "heading": "नंबर लगाने से पहले सही क्रम",
+              "paragraphs": [
+                "हमेशा आखिर में लगाएं: पहले [PDF मर्ज करें](/merge-pdf), खाली पेज [PDF पेज हटाएं](/delete-pdf-pages), सीधा [PDF घुमाएं](/rotate-pdf), बॉर्डर [PDF क्रॉप करें](/crop-pdf), फिर नंबर।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "कवर पेज छोड़कर नंबर लगाने के 4 चरण",
+          "paragraphs": [
+            "पहला पन्ना साफ रखें और दूसरे से 1 शुरू करें:"
+          ],
+          "bullets": [
+            "1. [पेज नंबर जोड़ें](/add-page-numbers) खोलकर PDF लोड करें।",
+            "2. नीचे-बीच या नीचे-दाएं चुनें।",
+            "3. '1', '1 / N' या 'Page 1 of N' और साइज चुनें।",
+            "4. पहला पेज छोड़ें चालू करें, शुरुआती नंबर (जैसे 41) सेट करें और डाउनलोड करें।"
+          ]
+        },
+        {
+          "heading": "टकराव सुधार व लोकल प्राइवेसी",
+          "paragraphs": [
+            "पुराने फुटर से बचने को ऊपर-दाएं चुनें या पहले [PDF क्रॉप करें](/crop-pdf)। ड्राफ्ट के लिए [वॉटरमार्क जोड़ें](/add-watermark), लॉक फाइल [PDF अनलॉक करें](/unlock-pdf) से खोलें और अंत में [PDF सुरक्षित करें](/protect-pdf)। सब ब्राउज़र RAM में रहता है।"
+          ]
+        },
+        {
+          "heading": "वेक्टर नंबरिंग क्यों तेज़ और साफ है",
+          "paragraphs": [
+            "pdf-lib फोटो दोबारा कंप्रेस किए बिना हल्का वेक्टर टेक्स्ट जोड़ता है, जिससे Ctrl+F व लिंक बने रहते हैं और साइज केवल कुछ KB बढ़ता है।",
+            "डाउनलोड के बाद तुरंत पेज 2 देखकर जांच लें कि कवर छोड़कर गिनती ‘1’ से शुरू हुई है और आखिरी पेज पर कुल संख्या सही है। थीसिस, रिपोर्ट और कानूनी फाइल के लिए यह जांच बहुत उपयोगी रहती है और सारा काम लोकल सुरक्षित रहता है।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या पहला कवर पेज छोड़कर पेज 2 से गिनती शुरू होगी?",
+          "answer": "हाँ। पहला पेज छोड़ें चालू करते ही दूसरा पेज '1' से शुरू होगा।"
+        },
+        {
+          "question": "क्या 'Page 1 of N' और कस्टम स्टार्ट नंबर मिलता है?",
+          "answer": "हाँ। तीनों फॉर्मेट और अगले वॉल्यूम के लिए कोई भी शुरुआती नंबर चुनें।"
+        },
+        {
+          "question": "क्या लिंक या क्वालिटी खराब होती है?",
+          "answer": "नहीं। हल्के वेक्टर नंबर क्वालिटी, Ctrl+F और हाइपरलिंक सुरक्षित रखते हैं।"
+        }
+      ],
+      "conclusion": [
+        "[पेज नंबर जोड़ें](/add-page-numbers) से थीसिस, रिपोर्ट और कानूनी फाइलों को सेकंडों में सही क्रम दें।"
+      ],
+      "readTime": "4 मिनट पठन"
+    },
+    "tr": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "tr",
+      "slug": "pdf-sayfa-numarasi-ekleme-kapak-atla",
+      "title": "PDF’e ücretsiz sayfa numarası ekleme (kapak atla & X / Y)",
+      "shortTitle": "Sayfa Numarası Ekle",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF sayfa numarası",
+        "Kapak atlama",
+        "Page X of Y",
+        "Numaralandırma"
+      ],
+      "seoTitle": "PDF sayfa numarası ücretsiz ekle — Kapak atla",
+      "seoDescription": "Tarayıcıda ücretsiz vektör sayfa numarası basın: 6 konum, '1', '1 / N' veya 'Page 1 of N' biçimleri, başlangıç sayısı ve kapak atlama.",
+      "keywords": [
+        "pdf sayfa numarasi ekleme ucretsiz",
+        "kapak haric pdf numaralandirma",
+        "page 1 of n pdf",
+        "tez pdf sayfa no"
+      ],
+      "featuredImageAlt": "Kapağı boş bırakıp ikinci sayfadan Page 1 of 12 olarak numaralanan PDF paketi",
+      "visualGuideAlt": "6 konum haritası, kapak atlama seçeneği ve 1, 1/N, Page 1 of N biçimleri",
+      "visualGuideCaption": "26 pt güvenli kenar boşluğuyla 6 bölgede vektör numara, özel başlangıç ve kapak atlama.",
+      "excerpt": "Birleştirilen PDF’lerde sayfa sırası bozulur. Kapağı atlayarak temiz vektör numaralarını yerelde ücretsiz ekleyin.",
+      "intro": [
+        "[PDF Birleştir](/merge-pdf) ile kapak, rapor ve ekler toplandığında sayfa numaraları kaybolur veya başa döner; toplantılarda takip zorlaşır.",
+        "[Sayfa Numarası Ekle](/add-page-numbers) ile yerel RAM’de 6 konuma '1', '1 / N' veya 'Page 1 of N' biçiminde keskin vektör sayılar ekleyebilirsiniz."
+      ],
+      "sections": [
+        {
+          "heading": "Üç biçim ve 26 pt güvenli kenar boşluklu altı konum",
+          "paragraphs": [
+            "26 pt güvenlik payı rakamları zımba, delgeç ve yazıcı kesim alanından uzak tutar; yatay sayfalarda bile düzgündür."
+          ],
+          "bullets": [
+            "'1' biçimi: kitap ve raporlar için sade.",
+            "'1 / N' biçimi: sunum ve föyler için kompakt.",
+            "'Page 1 of N' biçimi: hukuk dosyaları, ihaleler ve denetimler için standart.",
+            "6 nokta: üst/alt × sol, orta veya sağ."
+          ],
+          "subsections": [
+            {
+              "heading": "Numaralandırmadan önce doğru sıra",
+              "paragraphs": [
+                "Her zaman en son yapın: [PDF Birleştir](/merge-pdf) → [PDF Sayfa Sil](/delete-pdf-pages) → [PDF Döndür](/rotate-pdf) → [PDF Kırp](/crop-pdf) → numara."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kapağı atlayıp 1’den başlatma adımları",
+          "paragraphs": [
+            "İlk sayfayı temiz bırakıp ikinci sayfada 1 ile başlayın:"
+          ],
+          "bullets": [
+            "1. [Sayfa Numarası Ekle](/add-page-numbers) aracını açıp PDF yükleyin.",
+            "2. Alt-Orta veya Alt-Sağ seçin (zımba dostu).",
+            "3. '1', '1 / N' veya 'Page 1 of N' ve boyutu belirleyin.",
+            "4. İlk sayfayı atlayı açın, isterseniz başlangıç girin (örn. 41) ve indirin."
+          ]
+        },
+        {
+          "heading": "Çakışma çözümü ve yerel gizlilik",
+          "paragraphs": [
+            "Eski altbilgi varsa Üst-Sağ kullanın veya [PDF Kırp](/crop-pdf) ile kırpın. Taslaklarda [Filigran Ekle](/add-watermark), şifreli dosyada [PDF Kilidini Aç](/unlock-pdf), finalde [PDF Koru](/protect-pdf) kullanın. Her şey RAM’de kalır."
+          ]
+        },
+        {
+          "heading": "Vektör damga neden kaliteli ve hızlıdır?",
+          "paragraphs": [
+            "pdf-lib görselleri yeniden sıkıştırmadan hafif vektör metin ekler; bağlantılar ve Ctrl+F korunur, dosya sadece birkaç KB büyür.",
+            "İndirme bittikten sonra ikinci sayfayı açarak kapağın boş kaldığını ve numaranın “1” ile başladığını, ardından son sayfada toplam sayının doğru olduğunu hızla kontrol edin. Bu kısa doğrulama tez, sözleşme ve resmi ihale dosyalarında olası sıra hatalarını önler. Yatay ve dikey sayfaların karışık olduğu belgelerde bile 26 pt güvenlik payı korunur; işlemler tamamen tarayıcı belleğinde gerçekleştiğinden gizli belgeleriniz güvende kalır.",
+            "Sonuç olarak filigransız, tutarlı numaralanmış ve doğrudan yazdırılmaya hazır bir dosya elde edersiniz. Uzun toplantı paketlerinde ve resmi başvurularda herkes aradığı sayfaya anında ulaşır; metin kalitesi ve bağlantılar hiç bozulmaz.",
+            "Bilgisayar ve mobil cihazlarda kurulum veya üyelik gerektirmeden anında kullanılabilir."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kapak sayfasını atlayıp 2. sayfadan başlayabilir miyim?",
+          "answer": "Evet. İlk sayfayı atla seçeneğiyle 2. sayfa temiz biçimde '1' ile başlar."
+        },
+        {
+          "question": "'Page 1 of N' ve özel başlangıç numarası var mı?",
+          "answer": "Evet. 3 biçim ve çok ciltli belgeler için dilediğiniz başlangıç tam sayısı desteklenir."
+        },
+        {
+          "question": "Bağlantılar veya netlik bozulur mu?",
+          "answer": "Hayır. Vektör rakamlar netliği, Ctrl+F’i ve linkleri korur."
+        }
+      ],
+      "conclusion": [
+        "Tez, sözleşme ve raporları saniyeler içinde düzenli numaralayın: [Sayfa Numarası Ekle](/add-page-numbers)."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "pl",
+      "slug": "dodawanie-numerow-stron-pdf-pomin-okladke",
+      "title": "Jak za darmo dodać numery stron w PDF (pomiń okładkę i X z Y)",
+      "shortTitle": "Numery stron PDF",
+      "category": "Poradniki edycji",
+      "tags": [
+        "Numery stron PDF",
+        "Pomiń okładkę",
+        "Page X of Y",
+        "Paginacja"
+      ],
+      "seoTitle": "Numerowanie stron PDF za darmo — Pomiń okładkę",
+      "seoDescription": "Dodaj wektorowe numery stron do PDF za darmo: 6 pozycji, formaty '1', '1 / N' i 'Page 1 of N', numer początkowy i pomijanie okładki.",
+      "keywords": [
+        "numerowanie stron pdf za darmo",
+        "dodaj numery bez okladki pdf",
+        "strona x z y pdf",
+        "paginacja pracy pdf"
+      ],
+      "featuredImageAlt": "Numeracja pakietu PDF zaczynająca się od Page 1 of 12 na drugiej stronie z czystą okładką",
+      "visualGuideAlt": "Mapa 6 pozycji, opcja pomijania okładki oraz formaty 1, 1/N i Page 1 of N",
+      "visualGuideCaption": "Stempluj wektorowe numery w 6 strefach z marginesem 26 pt, własnym startem i czystą okładką.",
+      "excerpt": "Po połączeniu PDF numeracja się sypie. Wstaw czyste wektorowe nagłówki lub stopki bez okładki lokalnie.",
+      "intro": [
+        "Po złączeniu okładki, raportu i załączników w [Połącz PDF](/merge-pdf) numery stron skaczą lub znikają, utrudniając spotkania.",
+        "W [Dodaj numery stron](/add-page-numbers) stawiasz ostre cyfry wektorowe w 6 miejscach w RAM w formacie '1', '1 / N' lub 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Trzy formaty i sześć pozycji z marginesem 26 pt",
+          "paragraphs": [
+            "Margines bezpieczeństwa 26 pt trzyma numery z dala od zszywek, dziurkacza i krawędzi drukarki także na stronach poziomych."
+          ],
+          "bullets": [
+            "Format '1': prosty do książek i raportów.",
+            "Format '1 / N': zwięzły do prezentacji.",
+            "Format 'Page 1 of N': standard do akt, przetargów i audytów.",
+            "6 miejsc: góra/dół × lewo, środek lub prawo."
+          ],
+          "subsections": [
+            {
+              "heading": "Właściwa kolejność prac",
+              "paragraphs": [
+                "Numeruj na samym końcu: [Połącz PDF](/merge-pdf) → [Usuń strony PDF](/delete-pdf-pages) → [Obróć PDF](/rotate-pdf) → [Przytnij PDF](/crop-pdf) → numery."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pomijanie okładki w czterech krokach",
+          "paragraphs": [
+            "Zostaw stronę tytułową czystą i zacznij od 1 na drugiej karcie:"
+          ],
+          "bullets": [
+            "1. Otwórz [Dodaj numery stron](/add-page-numbers) i wgraj PDF.",
+            "2. Wybierz Dół-Środek lub Dół-Prawo (z dala od zszywki).",
+            "3. Ustaw '1', '1 / N' lub 'Page 1 of N' i rozmiar.",
+            "4. Włącz Pomiń pierwszą stronę, opcjonalnie start (np. 41) i pobierz."
+          ]
+        },
+        {
+          "heading": "Unikanie kolizji i lokalna prywatność",
+          "paragraphs": [
+            "Przy starej stopce użyj Góra-Prawo albo zetnij dół w [Przytnij PDF](/crop-pdf). Szkice oznacz w [Dodaj znak wodny](/add-watermark), zablokowane otwórz w [Odblokuj PDF](/unlock-pdf), a gotowy plik zabezpiecz przez [Chroń PDF](/protect-pdf). Wszystko zostaje w RAM."
+          ]
+        },
+        {
+          "heading": "Dlaczego stemplowanie wektorowe jest szybkie",
+          "paragraphs": [
+            "pdf-lib dopisuje wyłącznie lekki tekst wektorowy bez ponownego kodowania zdjęć — linki i Ctrl+F działają, a plik rośnie o parę kilobajtów.",
+            "Po pobraniu zajrzyj szybko na drugą stronę, aby upewnić się, że okładka została pominęta i licznik startuje od „1”, a następnie sprawdź łączną liczbę na ostatniej karcie. Taka krótka kontrola eliminuje błędy w pracach dyplomowych, umowach i aktach sądowych. Bezpieczny margines 26 pt działa również na stronach poziomych, a lokalna obróbka w przeglądarce chroni poufne dokumenty.",
+            "Otrzymujesz dzięki temu spójnie ponumerowany plik bez znaków wodnych, gotowy do druku i archiwizacji. Zarówno łącza, jak i ostrość oryginalnego tekstu pozostają nienaruszone na każdej stronie."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy można pominąć okładkę i zacząć od 2. strony?",
+          "answer": "Tak. Włącz Pomiń pierwszą stronę, aby druga zaczęła się od '1'."
+        },
+        {
+          "question": "Czy działa 'Page 1 of N' i własny numer startowy?",
+          "answer": "Tak. Wybierz jeden z trzech formatów i dowolny start dla kolejnych tomów."
+        },
+        {
+          "question": "Czy linki albo ostrość ucierpią?",
+          "answer": "Nie. Lekkie wektorowe cyfry zachowują ostrość, Ctrl+F i odnośniki."
+        }
+      ],
+      "conclusion": [
+        "Uporządkuj prace, umowy i pakiety raportów w sekundy dzięki [Dodaj numery stron](/add-page-numbers)."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "id",
+      "slug": "tambah-nomor-halaman-pdf-lewati-sampul",
+      "title": "Cara Menambahkan Nomor Halaman PDF Gratis (Lewati Sampul & X dari Y)",
+      "shortTitle": "Nomor Halaman PDF",
+      "category": "Panduan Pengeditan",
+      "tags": [
+        "Nomor Halaman PDF",
+        "Lewati Sampul",
+        "Page X of Y",
+        "Paginasi"
+      ],
+      "seoTitle": "Tambah Nomor Halaman PDF Gratis — Lewati Sampul",
+      "seoDescription": "Bubuhkan nomor halaman vektor ke PDF gratis: 6 posisi, format '1', '1 / N' atau 'Page 1 of N', angka awal kustom, dan lewati halaman sampul.",
+      "keywords": [
+        "tambah nomor halaman pdf gratis",
+        "nomor halaman pdf tanpa sampul",
+        "page 1 of n pdf",
+        "beri nomor skripsi pdf"
+      ],
+      "featuredImageAlt": "Penomoran bundel PDF mulai Page 1 of 12 pada halaman kedua dengan sampul bersih",
+      "visualGuideAlt": "Peta 6 posisi, opsi lewati sampul, serta format 1, 1/N dan Page 1 of N",
+      "visualGuideCaption": "Terapkan nomor vektor pada 6 zona aman dengan margin 26 pt dan opsi tanpa sampul.",
+      "excerpt": "Menggabungkan banyak PDF merusak urutan halaman. Tambahkan nomor vektor rapi secara lokal tanpa menandai sampul.",
+      "intro": [
+        "Setelah menyatukan sampul, laporan, dan lampiran lewat [Gabungkan PDF](/merge-pdf), nomor halaman sering melompat atau hilang saat rapat.",
+        "Dengan [Tambah Nomor Halaman](/add-page-numbers), Anda menempel angka vektor tajam di 6 posisi dalam RAM dengan format '1', '1 / N', atau 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Tiga format dan enam posisi dengan margin 26 pt",
+          "paragraphs": [
+            "Margin aman 26 pt menjauhkan angka dari staples, lubang binder, dan batas cetak termasuk pada halaman lanskap."
+          ],
+          "bullets": [
+            "Format '1': bersih untuk buku dan laporan.",
+            "Format '1 / N': ringkas untuk presentasi dan handout.",
+            "Format 'Page 1 of N': standar berkas hukum, tender, dan audit.",
+            "6 posisi: atas/bawah × kiri, tengah, atau kanan."
+          ],
+          "subsections": [
+            {
+              "heading": "Urutan kerja paling rapi",
+              "paragraphs": [
+                "Selalu lakukan paling akhir: [Gabungkan PDF](/merge-pdf) → [Hapus Halaman PDF](/delete-pdf-pages) → [Putar PDF](/rotate-pdf) → [Potong PDF](/crop-pdf) → beri nomor."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Empat langkah melewati halaman sampul",
+          "paragraphs": [
+            "Biarkan judul bersih dan mulai angka 1 dari halaman 2:"
+          ],
+          "bullets": [
+            "1. Buka [Tambah Nomor Halaman](/add-page-numbers) lalu pilih PDF.",
+            "2. Pilih Bawah-Tengah atau Bawah-Kanan (aman staples).",
+            "3. Tentukan '1', '1 / N', atau 'Page 1 of N' dan ukuran font.",
+            "4. Aktifkan Lewati halaman pertama, set awal opsional (mis. 41) lalu unduh."
+          ]
+        },
+        {
+          "heading": "Mengatasi tabrakan footer dan privasi lokal",
+          "paragraphs": [
+            "Bila ada footer lama, taruh angka di Atas-Kanan atau potong dulu via [Potong PDF](/crop-pdf). Draf bisa diberi [Tambah Watermark](/add-watermark), file terkunci dibuka lewat [Buka Kunci PDF](/unlock-pdf), dan file akhir dikunci dengan [Lindungi PDF](/protect-pdf). Semua di RAM."
+          ]
+        },
+        {
+          "heading": "Mengapa nomor vektor menjaga kualitas dan kecepatan",
+          "paragraphs": [
+            "pdf-lib hanya menambah teks vektor ringan tanpa meraster foto sehingga tautan dan Ctrl+F tetap utuh dan ukuran hanya naik beberapa kilobita.",
+            "Setelah diunduh, buka sekilas halaman 2 untuk memastikan sampul tetap bersih dan angka mulai dari “1”, lalu cek lembar terakhir agar jumlah total akurat. Langkah singkat ini mencegah salah urutan pada skripsi, kontrak, maupun berkas lelang. Margin aman 26 pt tetap rapi di halaman potret maupun lanskap, sementara seluruh proses lokal menjaga kerahasiaan dokumen penting Anda.",
+            "Hasilnya adalah dokumen bernomor rapi tanpa watermark yang langsung siap cetak maupun kirim lewat email. Semua tautan serta ketajaman huruf asli tetap utuh."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bisakah melewati sampul dan mulai di halaman 2?",
+          "answer": "Ya. Aktifkan Lewati halaman pertama agar lembar kedua mulai bersih dari '1'."
+        },
+        {
+          "question": "Mendukung 'Page 1 of N' dan nomor awal kustom?",
+          "answer": "Ya. Tersedia 3 format serta angka mulai bebas untuk dokumen berjilid."
+        },
+        {
+          "question": "Apakah tautan atau ketajaman berubah?",
+          "answer": "Tidak. Angka vektor menjaga ketajaman, Ctrl+F, dan hyperlink."
+        }
+      ],
+      "conclusion": [
+        "Rapikan penomoran skripsi, kontrak, dan laporan dalam hitungan detik di [Tambah Nomor Halaman](/add-page-numbers)."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "th",
+      "slug": "phoem-lek-na-pdf-khamsan-pak",
+      "title": "วิธีเพิ่มเลขหน้า PDF ฟรี (ข้ามหน้าปก และรูปแบบ X จาก Y)",
+      "shortTitle": "เพิ่มเลขหน้า PDF",
+      "category": "คู่มือการแก้ไข",
+      "tags": [
+        "เพิ่มเลขหน้า PDF",
+        "ข้ามหน้าปก",
+        "Page X of Y",
+        "จัดหน้า"
+      ],
+      "seoTitle": "เพิ่มเลขหน้า PDF ฟรี — ข้ามหน้าปก & Page 1 of N",
+      "seoDescription": "ใส่เลขหน้าเวกเตอร์ลง PDF ฟรีในเบราว์เซอร์: 6 ตำแหน่ง รูปแบบ '1', '1 / N', 'Page 1 of N' ตั้งเลขเริ่มต้น และข้ามหน้าปกได้",
+      "keywords": [
+        "เพิ่มเลขหน้า pdf ฟรี",
+        "ใส่เลขหน้าไม่นับปก pdf",
+        "page 1 of n pdf",
+        "รันเลขหน้ารายงาน pdf"
+      ],
+      "featuredImageAlt": "ตัวอย่างไฟล์ PDF ที่เว้นหน้าปกว่างและเริ่ม Page 1 of 12 ในหน้าที่สอง",
+      "visualGuideAlt": "แผนผัง 6 ตำแหน่ง ตัวเลือกข้ามหน้าปก และรูปแบบ 1, 1/N และ Page 1 of N",
+      "visualGuideCaption": "วางเลขหน้าเวกเตอร์ใน 6 จุดปลอดภัยระยะขอบ 26pt พร้อมตัวเลือกข้ามปกและเลขเริ่มต้น",
+      "excerpt": "รวมไฟล์ PDF แล้วเลขหน้ามักเพี้ยน เพิ่มหัวหรือท้ายกระดาษเวกเตอร์แบบข้ามปกได้ฟรีในเครื่อง",
+      "intro": [
+        "หลังรวมปก รายงาน และภาคผนวกด้วย [รวม PDF](/merge-pdf) เลขหน้ามักกระโดดหรือหาย ทำให้ประชุมและตรวจงานยาก",
+        "ด้วย [เพิ่มเลขหน้า](/add-page-numbers) คุณใส่เลขเวกเตอร์คมชัดใน 6 ตำแหน่งผ่าน RAM แบบ '1', '1 / N' หรือ 'Page 1 of N'"
+      ],
+      "sections": [
+        {
+          "heading": "3 รูปแบบและ 6 ตำแหน่งระยะขอบปลอดภัย 26pt",
+          "paragraphs": [
+            "ระยะห่าง 26pt ช่วยให้ตัวเลขพ้นลวดเย็บกระดาษ รูเจาะ และขอบพิมพ์ตัดขาด แม้เป็นหน้าแนวนอน"
+          ],
+          "bullets": [
+            "รูปแบบ '1': เรียบง่ายสำหรับหนังสือและรายงาน",
+            "รูปแบบ '1 / N': กระชับสำหรับสไลด์และเอกสารแจก",
+            "รูปแบบ 'Page 1 of N': มาตรฐานงานกฎหมาย ประมูล และตรวจสอบ",
+            "6 จุด: บน/ล่าง × ซ้าย กลาง หรือขวา"
+          ],
+          "subsections": [
+            {
+              "heading": "ลำดับงานที่ถูกต้องก่อนรันเลข",
+              "paragraphs": [
+                "ทำเป็นขั้นสุดท้ายเสมอ: [รวม PDF](/merge-pdf) → [ลบหน้า PDF](/delete-pdf-pages) → [หมุน PDF](/rotate-pdf) → [ตัดขอบ PDF](/crop-pdf) → ใส่เลขหน้า"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "4 ขั้นตอนข้ามหน้าปก",
+          "paragraphs": [
+            "เว้นปกสะอาดและเริ่มนับ 1 ที่หน้า 2:"
+          ],
+          "bullets": [
+            "1. เปิด [เพิ่มเลขหน้า](/add-page-numbers) แล้วเลือกไฟล์",
+            "2. เลือกล่างกลางหรือล่างขวาเพื่อเลี่ยงลวดเย็บ",
+            "3. เลือกรูปแบบและขนาดตัวเลข",
+            "4. เปิดข้ามหน้าแรก ตั้งเลขเริ่ม (เช่น 41) แล้วดาวน์โหลด"
+          ]
+        },
+        {
+          "heading": "แก้ปัญหาซ้อนทับและความเป็นส่วนตัว",
+          "paragraphs": [
+            "หากชนเลขเดิมให้วางบนขวาหรือตัดด้วย [ตัดขอบ PDF](/crop-pdf) ฉบับร่างใช้ [เพิ่มลายน้ำ](/add-watermark) ไฟล์ล็อกใช้ [ปลดล็อก PDF](/unlock-pdf) และปิดท้ายด้วย [ล็อก PDF](/protect-pdf) ทุกอย่างอยู่ใน RAM"
+          ]
+        },
+        {
+          "heading": "ทำไมเลขเวกเตอร์จึงเร็วและคม",
+          "paragraphs": [
+            "pdf-lib เพิ่มเพียงข้อความเวกเตอร์เบา ๆ ไม่แปลงรูปภาพ ลิงก์และ Ctrl+F ยังใช้งานได้ เพิ่มขนาดเพียงไม่กี่กิโลไบต์",
+            "หลังดาวน์โหลดให้เปิดดูหน้าที่ 2 เพื่อยืนยันว่าข้ามหน้าปกแล้วเริ่มที่เลข “1” และดูหน้าสุดท้ายว่าจำนวนรวมถูกต้อง ขั้นตอนสั้น ๆ นี้ช่วยป้องกันความผิดพลาดในรายงานและแฟ้มกฎหมาย"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ข้ามหน้าปกแล้วเริ่มที่หน้า 2 ได้ไหม?",
+          "answer": "ได้ เปิดตัวเลือกข้ามหน้าแรก หน้าสองจะเริ่มเป็น '1' ทันที"
+        },
+        {
+          "question": "รองรับ 'Page 1 of N' และเลขเริ่มเองหรือไม่?",
+          "answer": "ได้ เลือกได้ทั้ง 3 รูปแบบและกำหนดเลขเริ่มต้นใดก็ได้"
+        },
+        {
+          "question": "ลิงก์หรือความคมชัดหายไหม?",
+          "answer": "ไม่หาย เลขเวกเตอร์รักษาความคม Ctrl+F และลิงก์ครบ"
+        }
+      ],
+      "conclusion": [
+        "จัดเลขหน้ารายงาน วิทยานิพนธ์ และแฟ้มกฎหมายให้เป็นระบบด้วย [เพิ่มเลขหน้า](/add-page-numbers)"
+      ],
+      "readTime": "4 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "vi",
+      "slug": "them-so-trang-pdf-bo-qua-bia",
+      "title": "Cách thêm số trang vào PDF miễn phí (bỏ qua bìa & X / Y)",
+      "shortTitle": "Thêm số trang PDF",
+      "category": "Hướng dẫn chỉnh sửa",
+      "tags": [
+        "Đánh số trang PDF",
+        "Bỏ qua bìa",
+        "Page X of Y",
+        "Số trang"
+      ],
+      "seoTitle": "Thêm số trang PDF miễn phí — Bỏ qua bìa & X/N",
+      "seoDescription": "Đóng số trang vector vào PDF miễn phí: 6 vị trí, định dạng '1', '1 / N' hoặc 'Page 1 of N', số bắt đầu riêng và tùy chọn bỏ qua bìa.",
+      "keywords": [
+        "danh so trang pdf mien phi",
+        "them so trang bo qua bia pdf",
+        "page 1 of n pdf",
+        "danh so luan van pdf"
+      ],
+      "featuredImageAlt": "Đánh số bộ PDF bắt đầu Page 1 of 12 ở trang hai trong khi trang bìa để trống",
+      "visualGuideAlt": "Sơ đồ 6 vị trí neo, tùy chọn bỏ qua bìa và định dạng 1, 1/N, Page 1 of N",
+      "visualGuideCaption": "In số vector tại 6 vùng an toàn với lề 26 pt, số bắt đầu tùy chọn và bìa sạch.",
+      "excerpt": "Ghép nhiều PDF dễ làm lệch số trang. Đóng đầu hoặc chân trang vector cục bộ mà không đánh dấu bìa.",
+      "intro": [
+        "Khi ghép bìa, báo cáo và phụ lục qua [Ghép PDF](/merge-pdf), số trang dễ nhảy lung tung gây khó theo dõi trong cuộc họp.",
+        "Với [Thêm số trang](/add-page-numbers), bạn đóng số vector sắc nét tại 6 vị trí trong RAM theo kiểu '1', '1 / N' hoặc 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Ba định dạng và sáu vị trí lề an toàn 26 pt",
+          "paragraphs": [
+            "Lề an toàn 26 pt giúp con số tránh ghim bấm, lỗ đục và mép cắt máy in kể cả trên trang ngang."
+          ],
+          "bullets": [
+            "Kiểu '1': gọn đẹp cho sách và báo cáo.",
+            "Kiểu '1 / N': ngắn gọn cho slide và tài liệu phát tay.",
+            "Kiểu 'Page 1 of N': chuẩn cho hồ sơ pháp lý, đấu thầu và kiểm toán.",
+            "6 điểm: trên/dưới × trái, giữa hoặc phải."
+          ],
+          "subsections": [
+            {
+              "heading": "Thứ tự chuẩn trước khi đánh số",
+              "paragraphs": [
+                "Luôn làm sau cùng: [Ghép PDF](/merge-pdf) → [Xóa trang PDF](/delete-pdf-pages) → [Xoay PDF](/rotate-pdf) → [Cắt PDF](/crop-pdf) → đánh số."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bốn bước bỏ qua trang bìa",
+          "paragraphs": [
+            "Giữ bìa trống sạch và bắt đầu đếm 1 từ trang 2:"
+          ],
+          "bullets": [
+            "1. Mở [Thêm số trang](/add-page-numbers) và nạp PDF.",
+            "2. Chọn Giữa-Dưới hoặc Phải-Dưới (tránh kim bấm).",
+            "3. Chọn '1', '1 / N' hoặc 'Page 1 of N' và cỡ chữ.",
+            "4. Bật Bỏ qua trang đầu, đặt số bắt đầu (vd 41) rồi tải về."
+          ]
+        },
+        {
+          "heading": "Xử lý chồng chéo và bảo mật cục bộ",
+          "paragraphs": [
+            "Trùng chân trang cũ thì chuyển sang Trên-Phải hoặc cắt bớt bằng [Cắt PDF](/crop-pdf). Bản nháp thêm [Thêm hình mờ](/add-watermark), tệp khóa mở ở [Mở khóa PDF](/unlock-pdf) và khóa cuối bằng [Bảo vệ PDF](/protect-pdf). Mọi bước ở trong RAM."
+          ]
+        },
+        {
+          "heading": "Vì sao số vector nhẹ và sắc nét",
+          "paragraphs": [
+            "pdf-lib chỉ chèn chữ vector nhẹ mà không nén lại ảnh — liên kết và Ctrl+F giữ nguyên, dung lượng chỉ tăng vài kilobyte."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có bỏ qua trang bìa để bắt đầu ở trang 2 không?",
+          "answer": "Có. Bật Bỏ qua trang đầu để trang thứ hai hiển thị '1' gọn gàng."
+        },
+        {
+          "question": "Hỗ trợ 'Page 1 of N' và số bắt đầu riêng?",
+          "answer": "Có. Đủ 3 định dạng và số nguyên bắt đầu tùy ý cho nhiều tập tài liệu."
+        },
+        {
+          "question": "Liên kết hoặc độ nét có bị hỏng không?",
+          "answer": "Không. Chữ số vector giữ nguyên độ nét, Ctrl+F và liên kết."
+        }
+      ],
+      "conclusion": [
+        "Đồng bộ số trang cho luận văn, hợp đồng và báo cáo trong vài giây với [Thêm số trang](/add-page-numbers)."
+      ],
+      "readTime": "5 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "sv",
+      "slug": "lagg-till-sidnummer-i-pdf-hoppa-over-omslag",
+      "title": "Så lägger du till sidnummer i en PDF gratis (hoppa över omslag & X av Y)",
+      "shortTitle": "Sidnummer i PDF",
+      "category": "Redigeringsguider",
+      "tags": [
+        "Sidnummer PDF",
+        "Hoppa över omslag",
+        "Page X of Y",
+        "Paginering"
+      ],
+      "seoTitle": "Lägg till sidnummer i PDF gratis — Utan omslag",
+      "seoDescription": "Stämpla vektoriserade sidnummer gratis i PDF: 6 lägen, formaten '1', '1 / N' eller 'Page 1 of N', egen start och hoppa över omslag.",
+      "keywords": [
+        "lagg till sidnummer pdf gratis",
+        "numrera pdf utan omslag",
+        "page 1 of n pdf",
+        "paginera uppsats pdf"
+      ],
+      "featuredImageAlt": "Numrering av PDF-paket som börjar Page 1 of 12 på sida två med rent omslag",
+      "visualGuideAlt": "Karta över 6 zoner, omslagsalternativ samt formaten 1, 1/N och Page 1 of N",
+      "visualGuideCaption": "Sätt vektornummer i 6 säkra zoner med 26 pt marginal, valfri start och fritt omslag.",
+      "excerpt": "Sammanfogade rapporter tappar lätt sidföljden. Lägg till skarpa vektornummer lokalt utan att märka omslaget.",
+      "intro": [
+        "Efter att ha bundit omslag, rapport och bilagor i [Sammanfoga PDF](/merge-pdf) hoppar sidnumren ofta, vilket försvårar möten.",
+        "Med [Lägg till sidnummer](/add-page-numbers) sätter du skarpa vektorsiffror i 6 lägen i RAM som '1', '1 / N' eller 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Tre format och sex lägen med 26 pt marginal",
+          "paragraphs": [
+            "Säkerhetsmarginalen på 26 pt håller siffrorna borta från häftklamrar, hålslag och skrivarkanter även på liggande sidor."
+          ],
+          "bullets": [
+            "Format '1': rent för böcker och rapporter.",
+            "Format '1 / N': kompakt för presentationer.",
+            "Format 'Page 1 of N': tydligt för juridik, upphandling och revision.",
+            "6 ankare: topp/botten × vänster, mitt eller höger."
+          ],
+          "subsections": [
+            {
+              "heading": "Rätt arbetsordning",
+              "paragraphs": [
+                "Gör alltid sist: [Sammanfoga PDF](/merge-pdf) → [Ta bort PDF-sidor](/delete-pdf-pages) → [Rotera PDF](/rotate-pdf) → [Beskär PDF](/crop-pdf) → sidnummer."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Fyra steg för att hoppa över omslaget",
+          "paragraphs": [
+            "Håll titelsidan ren och börja räkna 1 på sida 2:"
+          ],
+          "bullets": [
+            "1. Öppna [Lägg till sidnummer](/add-page-numbers) och ladda PDF:en.",
+            "2. Välj Nederst-Mitt eller Nederst-Höger (klammerfritt).",
+            "3. Välj '1', '1 / N' eller 'Page 1 of N' samt storlek.",
+            "4. Slå på Hoppa över första sidan, ange valfri start (t.ex. 41) och hämta."
+          ]
+        },
+        {
+          "heading": "Krockar och lokal integritet",
+          "paragraphs": [
+            "Stör en gammal sidfot? Lägg siffrorna Överst-Höger eller trimma med [Beskär PDF](/crop-pdf). Utkast märks med [Lägg till vattenstämpel](/add-watermark), låsta öppnas via [Lås upp PDF](/unlock-pdf) och skyddas med [Skydda PDF](/protect-pdf). Allt stannar i RAM."
+          ]
+        },
+        {
+          "heading": "Varför vektorstämpling bevarar skärpa och fart",
+          "paragraphs": [
+            "pdf-lib lägger bara till lätt vektortext utan att rastra bilder — länkar och Ctrl+F förblir intakta och filen växer bara några kilobyte.",
+            "Efter nedladdningen bör du snabbt öppna sida 2 för att se att omslaget är rent och numreringen börjar på ”1”, samt sista sidan för att stämma av totalantalet. Denna korta kontroll förhindrar misstag i uppsatser, avtal och styrelsepaket. Säkerhetsmarginalen på 26 pt fungerar även på liggande sidor och hela processen stannar lokalt i webbläsarens minne så att känsliga handlingar förblir privata.",
+            "Resultatet blir en enhetligt numrerad PDF utan vattenstämpel, klar för utskrift, arkivering eller styrelsemöte. Alla ursprungliga länkar och skarp text bevaras på varenda sida."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kan jag hoppa över omslaget och börja på sida 2?",
+          "answer": "Ja. Slå på Hoppa över första sidan så börjar sida 2 med '1'."
+        },
+        {
+          "question": "Stöds 'Page 1 of N' och eget startnummer?",
+          "answer": "Ja. Välj mellan 3 format och valfritt starttal för flerdelade band."
+        },
+        {
+          "question": "Skadas länkar eller textskärpa?",
+          "answer": "Nej. Vektorsiffrorna behåller skärpa, Ctrl+F och hyperlänkar."
+        }
+      ],
+      "conclusion": [
+        "Ge uppsatser, avtal och rapporter konsekventa sidnummer på sekunder med [Lägg till sidnummer](/add-page-numbers)."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "ca",
+      "slug": "afegir-numeros-pagina-pdf-ometre-portada",
+      "title": "Com afegir números de pàgina a un PDF gratis (ometre portada i X de Y)",
+      "shortTitle": "Números de pàgina PDF",
+      "category": "Guies d’edició",
+      "tags": [
+        "Números pàgina PDF",
+        "Ometre portada",
+        "Page X of Y",
+        "Paginació"
+      ],
+      "seoTitle": "Afegir números de pàgina PDF gratis — Sense portada",
+      "seoDescription": "Estampa números vectorials a un PDF gratis: 6 posicions, formats '1', '1 / N' o 'Page 1 of N', inici propi i ometre portada.",
+      "keywords": [
+        "afegir numeros pagina pdf gratis",
+        "numerar pdf sense portada",
+        "page 1 of n pdf",
+        "paginar tesi pdf"
+      ],
+      "featuredImageAlt": "Numeració d’un paquet PDF començant Page 1 of 12 al segon full amb portada neta",
+      "visualGuideAlt": "Mapa de 6 posicions, opció ometre portada i formats 1, 1/N i Page 1 of N",
+      "visualGuideCaption": "Afegeix números vectorials en 6 zones segures amb marge de 26 pt i portada lliure.",
+      "excerpt": "Unir diversos PDF trenca la numeració. Afegeix capçaleres o peus vectorials ometent la portada en local.",
+      "intro": [
+        "En combinar portada, informe i annexos amb [Unir PDF](/merge-pdf), la numeració salta o desapareix i dificulta les reunions.",
+        "Amb [Afegir números de pàgina](/add-page-numbers) poses xifres vectorials nítides a 6 zones en RAM amb formats '1', '1 / N' o 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Tres formats i sis posicions amb marge de 26 pt",
+          "paragraphs": [
+            "El marge de 26 pt allunya les xifres de grapes, forats i vores d’impressió fins i tot en fulls apaïsats."
+          ],
+          "bullets": [
+            "Format '1': net per a llibres i informes.",
+            "Format '1 / N': compacte per a diapositives i dosiers.",
+            "Format 'Page 1 of N': estàndard en expedients legals, licitacions i auditories.",
+            "6 ancoratges: dalt/baix × esquerra, centre o dreta."
+          ],
+          "subsections": [
+            {
+              "heading": "Ordre ideal abans de numerar",
+              "paragraphs": [
+                "Fes-ho sempre al final: [Unir PDF](/merge-pdf) → [Eliminar pàgines PDF](/delete-pdf-pages) → [Girar PDF](/rotate-pdf) → [Retallar PDF](/crop-pdf) → numerar."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Quatre passos per ometre la portada",
+          "paragraphs": [
+            "Mantén la coberta neta i comença a comptar 1 al segon full:"
+          ],
+          "bullets": [
+            "1. Obre [Afegir números de pàgina](/add-page-numbers) i puja el PDF.",
+            "2. Tria Baix-Centre o Baix-Dreta (evita grapes).",
+            "3. Selecciona '1', '1 / N' o 'Page 1 of N' i mida.",
+            "4. Activa Ometre primera pàgina, fixa inici opcional (ex. 41) i baixa’l."
+          ]
+        },
+        {
+          "heading": "Solapaments i privadesa local",
+          "paragraphs": [
+            "Si hi ha un peu antic, col·loca’ls Dalt-Dreta o retalla amb [Retallar PDF](/crop-pdf). Esborranys amb [Afegir marca d’aigua](/add-watermark), fitxers protegits amb [Desbloquejar PDF](/unlock-pdf) i tancament amb [Protegir PDF](/protect-pdf). Tot roman en RAM."
+          ]
+        },
+        {
+          "heading": "Per què el segell vectorial manté qualitat i rapidesa",
+          "paragraphs": [
+            "pdf-lib afegeix només text vectorial lleuger sense rasteritzar imatges; enllaços i Ctrl+F es conserven i només creix uns quilobytes.",
+            "Després de baixar-lo, obre un moment la pàgina 2 per confirmar que la portada ha quedat neta i el compte arrenca a “1”, i comprova el total a l’últim full. Aquesta revisió breu evita errors en tesis, contractes i licitacions, amb marge segur de 26 pt fins i tot en pàgines apaïsades i privadesa total al navegador."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Puc ometre la portada i començar a la pàgina 2?",
+          "answer": "Sí. Activa Ometre primera pàgina perquè el segon full comenci com a '1'."
+        },
+        {
+          "question": "Suporta 'Page 1 of N' i inici personalitzat?",
+          "answer": "Sí. Tria entre 3 formats i qualsevol enter inicial per a volums seguits."
+        },
+        {
+          "question": "S’espatllen els enllaços o la nitidesa?",
+          "answer": "No. Les xifres vectorials conserven nitidesa, Ctrl+F i hipervincles."
+        }
+      ],
+      "conclusion": [
+        "Uniforma tesis, contractes i dosiers en segons amb [Afegir números de pàgina](/add-page-numbers)."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "bg",
+      "slug": "dobavyane-nomera-stranici-pdf-propuskane-korica",
+      "title": "Как да добавите номера на страници в PDF (без корица и X от Y)",
+      "shortTitle": "Номера на страници PDF",
+      "category": "Редактиране на PDF",
+      "tags": [
+        "Номера страници PDF",
+        "Пропуск корица",
+        "Page X of Y",
+        "Номериране"
+      ],
+      "seoTitle": "Номера на страници в PDF безплатно — Без корица",
+      "seoDescription": "Сложете векторни номера в PDF безплатно: 6 позиции, формати '1', '1 / N' или 'Page 1 of N', начално число и пропускане на корица.",
+      "keywords": [
+        "nomerirane na stranici pdf bezplatno",
+        "nomera bez korica pdf",
+        "page 1 of n pdf",
+        "nomera za referat pdf"
+      ],
+      "featuredImageAlt": "Номериране на PDF пакет от Page 1 of 12 на втора страница с чиста корица",
+      "visualGuideAlt": "Карта на 6 позиции, опция за корица и формати 1, 1/N и Page 1 of N",
+      "visualGuideCaption": "Поставете векторни номера в 6 зони с 26 pt отстъп, свой старт и чиста корица.",
+      "excerpt": "Сливането на PDF обърква номерацията. Добавете векторни номера локално, пропускайки корицата.",
+      "intro": [
+        "След обединяване на корица, отчет и приложения в [Обединяване на PDF](/merge-pdf) номерата често прескачат или липсват.",
+        "С [Добавяне на номера](/add-page-numbers) слагате остри векторни цифри в 6 зони в RAM като '1', '1 / N' или 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Три формата и шест зони с отстъп 26 pt",
+          "paragraphs": [
+            "Защитният отстъп от 26 pt пази цифрите от телбод, перфоратор и краища на принтера дори при пейзажни листа."
+          ],
+          "bullets": [
+            "Формат '1': изчистен за книги и отчети.",
+            "Формат '1 / N': компактен за слайдове.",
+            "Формат 'Page 1 of N': стандарт за правни папки, търгове и одити.",
+            "6 позиции: горе/долу × ляво, център или дясно."
+          ],
+          "subsections": [
+            {
+              "heading": "Правилен ред преди номериране",
+              "paragraphs": [
+                "Винаги накрая: [Обединяване на PDF](/merge-pdf) → [Изтриване на страници PDF](/delete-pdf-pages) → [Завъртане на PDF](/rotate-pdf) → [Изрязване на PDF](/crop-pdf) → номера."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Четири стъпки без корица",
+          "paragraphs": [
+            "Оставете корицата чиста и започнете от 1 на втора страница:"
+          ],
+          "bullets": [
+            "1. Отворете [Добавяне на номера](/add-page-numbers) и качете файла.",
+            "2. Изберете Долу-Център или Долу-Дясно.",
+            "3. Задайте '1', '1 / N' или 'Page 1 of N' и размер.",
+            "4. Включете Пропусни първата страница, опционален старт (напр. 41) и свалете."
+          ]
+        },
+        {
+          "heading": "Конфликти и локална поверителност",
+          "paragraphs": [
+            "Стари номера долу? Сложете новите Горе-Дясно или изрежете в [Изрязване на PDF](/crop-pdf). Чернови маркирайте с [Воден знак](/add-watermark), заключени отворете с [Отключване на PDF](/unlock-pdf), а готовото защитете с [Защита на PDF](/protect-pdf). Всичко остава в RAM."
+          ]
+        },
+        {
+          "heading": "Защо векторното щамповане е бързо и остро",
+          "paragraphs": [
+            "pdf-lib добавя само лек векторен текст без растеризиране на снимки — линковете и Ctrl+F остават, а файлът расте с няколко KB.",
+            "След сваляне отворете набързо втора страница, за да потвърдите, че корицата е чиста и броенето започва от „1“, както и последната страница за общия брой. Тази кратка проверка предотвратява грешки в дипломни работи, договори и съдебни папки. Защитният отстъп от 26 pt важи и за пейзажни листове, а локалната обработка пази поверителните файлове.",
+            "Така получавате прецизно номериран документ без воден знак, готов за печат, архив или официално изпращане. Всички линкове и остротата на шрифтовете се запазват напълно върху всяка страница."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Мога ли да пропусна корицата и да започна от стр. 2?",
+          "answer": "Да. Включете Пропусни първата страница и втората ще стартира с '1'."
+        },
+        {
+          "question": "Поддържа ли 'Page 1 of N' и начален номер?",
+          "answer": "Да. Има 3 формата и произволен старт за многотомни документи."
+        },
+        {
+          "question": "Губят ли се линкове или качество?",
+          "answer": "Не. Векторните цифри пазят остротата, Ctrl+F и хипервръзките."
+        }
+      ],
+      "conclusion": [
+        "Подредете дипломни, договори и отчети за секунди с [Добавяне на номера](/add-page-numbers)."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "el",
+      "slug": "prosthiki-arithmon-selidas-pdf-paraleipsi-exofyllou",
+      "title": "Πώς να προσθέσετε αριθμούς σελίδας σε PDF δωρεάν (χωρίς εξώφυλλο & X από Y)",
+      "shortTitle": "Αριθμοί σελίδας PDF",
+      "category": "Οδηγοί επεξεργασίας",
+      "tags": [
+        "Αριθμοί σελίδας PDF",
+        "Παράλειψη εξωφύλλου",
+        "Page X of Y",
+        "Αρίθμηση"
+      ],
+      "seoTitle": "Αριθμοί σελίδας σε PDF δωρεάν — Χωρίς εξώφυλλο",
+      "seoDescription": "Βάλτε διανυσματικούς αριθμούς σελίδας σε PDF δωρεάν: 6 θέσεις, μορφές '1', '1 / N' ή 'Page 1 of N', αρχικός αριθμός και παράλειψη εξωφύλλου.",
+      "keywords": [
+        "arithmisi selidon pdf dorean",
+        "arithmoi xoris exofyllo pdf",
+        "page 1 of n pdf",
+        "arithmisi ergasias pdf"
+      ],
+      "featuredImageAlt": "Αρίθμηση πακέτου PDF που ξεκινά Page 1 of 12 στη δεύτερη σελίδα με καθαρό εξώφυλλο",
+      "visualGuideAlt": "Χάρτης 6 θέσεων, επιλογή παράλειψης εξωφύλλου και μορφές 1, 1/N και Page 1 of N",
+      "visualGuideCaption": "Τοποθετήστε διανυσματικούς αριθμούς σε 6 ζώνες με περιθώριο 26 pt και καθαρό εξώφυλλο.",
+      "excerpt": "Η συγχώνευση PDF χαλάει την αρίθμηση. Προσθέστε καθαρούς διανυσματικούς αριθμούς τοπικά χωρίς εξώφυλλο.",
+      "intro": [
+        "Μετά τη συνένωση εξωφύλλου, έκθεσης και παραρτημάτων στο [Συγχώνευση PDF](/merge-pdf), οι αριθμοί συχνά χάνονται ή επανεκκινούν.",
+        "Με το [Προσθήκη αριθμών σελίδας](/add-page-numbers) βάζετε αιχμηρούς διανυσματικούς αριθμούς σε 6 θέσεις στη RAM ως '1', '1 / N' ή 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Τρεις μορφές και έξι θέσεις με περιθώριο 26 pt",
+          "paragraphs": [
+            "Το περιθώριο 26 pt κρατά τους αριθμούς μακριά από συρραπτικά, τρύπες και όρια εκτυπωτή ακόμα και σε οριζόντιες σελίδες."
+          ],
+          "bullets": [
+            "Μορφή '1': λιτή για βιβλία και αναφορές.",
+            "Μορφή '1 / N': συμπαγής για παρουσιάσεις.",
+            "Μορφή 'Page 1 of N': πρότυπο για νομικούς φακέλους και ελέγχους.",
+            "6 σημεία: πάνω/κάτω × αριστερά, κέντρο ή δεξιά."
+          ],
+          "subsections": [
+            {
+              "heading": "Σωστή σειρά πριν την αρίθμηση",
+              "paragraphs": [
+                "Πάντα τελευταία: [Συγχώνευση PDF](/merge-pdf) → [Διαγραφή σελίδων PDF](/delete-pdf-pages) → [Περιστροφή PDF](/rotate-pdf) → [Περικοπή PDF](/crop-pdf) → αρίθμηση."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Τέσσερα βήματα παράλειψης εξωφύλλου",
+          "paragraphs": [
+            "Κρατήστε το εξώφυλλο καθαρό και ξεκινήστε από 1 στη 2η σελίδα:"
+          ],
+          "bullets": [
+            "1. Ανοίξτε [Προσθήκη αριθμών σελίδας](/add-page-numbers) και φορτώστε.",
+            "2. Διαλέξτε Κάτω-Κέντρο ή Κάτω-Δεξιά.",
+            "3. Ορίστε '1', '1 / N' ή 'Page 1 of N' και μέγεθος.",
+            "4. Ενεργοποιήστε Παράλειψη πρώτης σελίδας, προαιρετικό ξεκίνημα (π.χ. 41) και κατεβάστε."
+          ]
+        },
+        {
+          "heading": "Επίλυση επικαλύψεων και τοπικό απόρρητο",
+          "paragraphs": [
+            "Υπάρχει παλιό υποσέλιδο; Βάλτε τους αριθμούς Πάνω-Δεξιά ή κόψτε με [Περικοπή PDF](/crop-pdf). Πρόχειρα με [Υδατογράφημα](/add-watermark), κλειδωμένα με [Ξεκλείδωμα PDF](/unlock-pdf) και κλείσιμο με [Προστασία PDF](/protect-pdf). Όλα μένουν στη RAM."
+          ]
+        },
+        {
+          "heading": "Γιατί η διανυσματική σφράγιση μένει ελαφριά",
+          "paragraphs": [
+            "Η pdf-lib γράφει μόνο ελαφρύ διανυσματικό κείμενο χωρίς να ραστεροποιεί εικόνες — οι σύνδεσμοι και το Ctrl+F παραμένουν με ελάχιστα KB.",
+            "Μετά τη λήψη ανοίξτε γρήγορα τη 2η σελίδα για να επιβεβαιώσετε ότι το εξώφυλλο έμεινε καθαρό και η αρίθμηση αρχίζει από «1», καθώς και την τελευταία για το σύνολο. Αυτός ο σύντομος έλεγχος αποτρέπει λάθη σε εργασίες, συμβάσεις και νομικούς φακέλους. Το ασφαλές περιθώριο 26 pt ισχύει και σε οριζόντιες σελίδες με πλήρες τοπικό απόρρητο.",
+            "Έτσι αποκτάτε ένα ομοιόμορφα αριθμημένο PDF χωρίς υδατογράφημα, έτοιμο για εκτύπωση, αρχειοθέτηση ή επίσημη αποστολή. Όλοι οι αρχικοί σύνδεσμοι και η ευκρίνεια κειμένου μένουν άθικτα σε κάθε σελίδα.",
+            "Λειτουργεί άμεσα σε υπολογιστή και κινητό χωρίς εγκατάσταση ή λογαριασμό."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Μπορώ να παραλείψω το εξώφυλλο και να αρχίσω στη σελ. 2;",
+          "answer": "Ναι. Ενεργοποιήστε Παράλειψη πρώτης σελίδας ώστε η δεύτερη να ξεκινά από '1'."
+        },
+        {
+          "question": "Υποστηρίζεται 'Page 1 of N' και δική μου αφετηρία;",
+          "answer": "Ναι. Επιλέξτε από 3 μορφές και οποιονδήποτε αρχικό ακέραιο για τόμους."
+        },
+        {
+          "question": "Χάνονται σύνδεσμοι ή ευκρίνεια;",
+          "answer": "Όχι. Οι διανυσματικοί αριθμοί κρατούν ευκρίνεια, Ctrl+F και υπερσυνδέσμους."
+        }
+      ],
+      "conclusion": [
+        "Δώστε ενιαία αρίθμηση σε εργασίες, συμβάσεις και φακέλους με το [Προσθήκη αριθμών σελίδας](/add-page-numbers)."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "uk",
+      "slug": "dodaty-nomery-storinok-pdf-bez-obkladynky",
+      "title": "Як безкоштовно додати номери сторінок у PDF (без обкладинки та X з Y)",
+      "shortTitle": "Номери сторінок PDF",
+      "category": "Посібники з редагування",
+      "tags": [
+        "Номери сторінок PDF",
+        "Пропуск обкладинки",
+        "Page X of Y",
+        "Нумерація"
+      ],
+      "seoTitle": "Номери сторінок у PDF безкоштовно — Без обкладинки",
+      "seoDescription": "Додайте векторні номери сторінок у PDF безкоштовно: 6 позицій, формати '1', '1 / N' або 'Page 1 of N', власний старт і пропуск обкладинки.",
+      "keywords": [
+        "dodaty nomery storinok pdf bezkoshtovno",
+        "prostorinuvaty pdf bez obkladynky",
+        "page 1 of n pdf",
+        "numeraciya dyplomu pdf"
+      ],
+      "featuredImageAlt": "Нумерація пакета PDF починаючи з Page 1 of 12 на другій сторінці з чистою обкладинкою",
+      "visualGuideAlt": "Карта 6 позицій, пропуск обкладинки та формати 1, 1/N і Page 1 of N",
+      "visualGuideCaption": "Ставте векторні номери у 6 зонах із відступом 26 pt, власним стартом і чистою обкладинкою.",
+      "excerpt": "Злиття файлів ламає послідовність сторінок. Додайте векторні номери локально, пропускаючи обкладинку.",
+      "intro": [
+        "Після об’єднання обкладинки, звіту й додатків через [Об’єднати PDF](/merge-pdf) номери часто стрибають або зникають.",
+        "З [Додати номери сторінок](/add-page-numbers) ви ставите чіткі векторні цифри у 6 зонах в RAM у форматах '1', '1 / N' або 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Три формати та шість позицій із відступом 26 pt",
+          "paragraphs": [
+            "Захисний відступ 26 pt тримає цифри подалі від скоб, діркопробивача та країв друку навіть на альбомних сторінках."
+          ],
+          "bullets": [
+            "Формат '1': лаконічно для книжок і звітів.",
+            "Формат '1 / N': компактно для слайдів.",
+            "Формат 'Page 1 of N': стандарт для судових папок, тендерів і аудитів.",
+            "6 точок: верх/низ × зліва, центр або справа."
+          ],
+          "subsections": [
+            {
+              "heading": "Правильний порядок перед нумерацією",
+              "paragraphs": [
+                "Завжди останнім кроком: [Об’єднати PDF](/merge-pdf) → [Видалити сторінки PDF](/delete-pdf-pages) → [Повернути PDF](/rotate-pdf) → [Обрізати PDF](/crop-pdf) → нумерація."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Чотири кроки без обкладинки",
+          "paragraphs": [
+            "Залиште титулку чистою і почніть з 1 на другій сторінці:"
+          ],
+          "bullets": [
+            "1. Відкрийте [Додати номери сторінок](/add-page-numbers) і завантажте PDF.",
+            "2. Оберіть Внизу-Центр або Внизу-Справа.",
+            "3. Задайте '1', '1 / N' або 'Page 1 of N' і розмір.",
+            "4. Увімкніть Пропустити першу сторінку, задайте старт (напр. 41) і збережіть."
+          ]
+        },
+        {
+          "heading": "Конфлікти колонтитулів і приватність",
+          "paragraphs": [
+            "Заважає старий низ? Ставте вгорі справа або обріжте у [Обрізати PDF](/crop-pdf). Чернетки позначайте в [Додати водяний знак](/add-watermark), заблоковані відкривайте в [Розблокувати PDF](/unlock-pdf), а фінал захистіть у [Захистити PDF](/protect-pdf). Усе в RAM."
+          ]
+        },
+        {
+          "heading": "Чому векторний штамп лишається легким",
+          "paragraphs": [
+            "pdf-lib додає лише легкий векторний текст без растеризації фото — посилання та Ctrl+F працюють, файл росте на кілька кілобайтів.",
+            "Після збереження швидко відкрийте другу сторінку, щоб переконатися, що обкладинка залишилася чистою і відлік стартує з «1», а також останню сторінку для перевірки загальної кількості. Ця коротка перевірка допомагає уникнути помилок у дипломах, договорах і тендерних пакетах. Захисний відступ 26 pt діє навіть на альбомних аркушах, а локальна обробка в браузері надійно береже конфіденційні документи.",
+            "У підсумку ви отримуєте охайно пронумерований PDF без водяних знаків, одразу готовий до друку, архівування чи офіційної подачі. Усі гіперпосилання, пошук Ctrl+F та чіткість шрифтів повністю зберігаються на кожній сторінці, а вага файлу зростає мінімально.",
+            "Працює безпосередньо на комп’ютері та телефоні без жодних інсталяцій чи реєстрації."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи можна пропустити обкладинку і почати з 2-ї сторінки?",
+          "answer": "Так. Увімкніть Пропустити першу сторінку, щоб друга почалася з '1'."
+        },
+        {
+          "question": "Чи підтримується 'Page 1 of N' і власний старт?",
+          "answer": "Так. Є 3 формати й будь-який початковий номер для багатотомників."
+        },
+        {
+          "question": "Чи зіпсуються посилання або якість?",
+          "answer": "Ні. Векторні цифри зберігають чіткість, Ctrl+F і гіперпосилання."
+        }
+      ],
+      "conclusion": [
+        "Упорядкуйте дипломи, договори й звіти за секунди з [Додати номери сторінок](/add-page-numbers)."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "ms",
+      "slug": "tambah-nombor-halaman-pdf-langkau-kulit",
+      "title": "Cara Tambah Nombor Halaman PDF Percuma (Langkau Kulit & X daripada Y)",
+      "shortTitle": "Nombor Halaman PDF",
+      "category": "Panduan Suntingan",
+      "tags": [
+        "Nombor Halaman PDF",
+        "Langkau Kulit",
+        "Page X of Y",
+        "Penomboran"
+      ],
+      "seoTitle": "Tambah Nombor Halaman PDF Percuma — Langkau Kulit",
+      "seoDescription": "Cop nombor halaman vektor ke PDF percuma: 6 kedudukan, format '1', '1 / N' atau 'Page 1 of N', nombor mula tersuai dan langkau muka kulit.",
+      "keywords": [
+        "tambah nombor halaman pdf percuma",
+        "nombor halaman tanpa kulit pdf",
+        "page 1 of n pdf",
+        "nombor tesis pdf"
+      ],
+      "featuredImageAlt": "Penomboran pakej PDF bermula Page 1 of 12 pada halaman kedua dengan kulit bersih",
+      "visualGuideAlt": "Peta 6 kedudukan, pilihan langkau kulit dan format 1, 1/N dan Page 1 of N",
+      "visualGuideCaption": "Cop nombor vektor di 6 zon selamat berjidal 26 pt dengan pilihan langkau kulit.",
+      "excerpt": "Cantuman beberapa PDF merosakkan urutan muka surat. Tambah nombor vektor kemas secara lokal tanpa tanda pada kulit.",
+      "intro": [
+        "Selepas menggabung kulit, laporan dan lampiran melalui [Gabungkan PDF](/merge-pdf), nombor halaman mudah melompat atau hilang.",
+        "Dengan [Tambah Nombor Halaman](/add-page-numbers), anda cap angka vektor tajam di 6 posisi dalam RAM mengikut '1', '1 / N' atau 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Tiga format dan enam kedudukan jidal 26 pt",
+          "paragraphs": [
+            "Jidal selamat 26 pt menjauhkan nombor dari kokot, lubang penebuk dan tepi cetakan walaupun pada halaman landskap."
+          ],
+          "bullets": [
+            "Format '1': ringkas untuk buku dan laporan.",
+            "Format '1 / N': padat untuk slaid dan nota.",
+            "Format 'Page 1 of N': piawai bagi dokumen undang-undang, tender dan audit.",
+            "6 titik: atas/bawah × kiri, tengah atau kanan."
+          ],
+          "subsections": [
+            {
+              "heading": "Susunan betul sebelum menombor",
+              "paragraphs": [
+                "Buat paling akhir: [Gabungkan PDF](/merge-pdf) → [Padam Halaman PDF](/delete-pdf-pages) → [Putar PDF](/rotate-pdf) → [Potong PDF](/crop-pdf) → nombor."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Empat langkah langkau muka kulit",
+          "paragraphs": [
+            "Biarkan kulit bersih dan mula kiraan 1 pada halaman 2:"
+          ],
+          "bullets": [
+            "1. Buka [Tambah Nombor Halaman](/add-page-numbers) dan muat naik PDF.",
+            "2. Pilih Bawah-Tengah atau Bawah-Kanan.",
+            "3. Tentukan '1', '1 / N' atau 'Page 1 of N' dan saiz.",
+            "4. Aktifkan Langkau halaman pertama, set mula (cth 41) lalu muat turun."
+          ]
+        },
+        {
+          "heading": "Atasi pertindihan dan privasi lokal",
+          "paragraphs": [
+            "Ada kaki lama? Letak Atas-Kanan atau potong dulu di [Potong PDF](/crop-pdf). Draf guna [Tambah Tera Air](/add-watermark), fail berkunci buka di [Buka Kunci PDF](/unlock-pdf) dan lindungi akhir melalui [Lindungi PDF](/protect-pdf). Semua kekal dalam RAM."
+          ]
+        },
+        {
+          "heading": "Mengapa cap vektor kekal pantas dan tajam",
+          "paragraphs": [
+            "pdf-lib hanya menambah teks vektor ringan tanpa meraster foto — pautan serta Ctrl+F utuh dan saiz hanya bertambah beberapa KB.",
+            "Selepas dimuat turun, buka sebentar halaman 2 untuk mengesahkan kulit kekal bersih dan kiraan bermula pada “1”, serta semak halaman akhir bagi memastikan jumlah tepat. Semakan ringkas ini mengelakkan kesilapan urutan pada tesis, kontrak dan fail tender. Jidal selamat 26 pt berfungsi juga pada halaman landskap manakala pemprosesan lokal memastikan dokumen sulit kekal selamat.",
+            "Hasilnya ialah dokumen bernombor seragam tanpa tera air yang sedia dicetak, difailkan atau dihantar melalui e-mel. Semua pautan asal dan ketajaman huruf kekal terpelihara pada setiap muka surat.",
+            "Boleh digunakan terus di komputer dan telefon tanpa pemasangan atau akaun."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bolehkah langkau kulit dan mula di halaman 2?",
+          "answer": "Ya. Aktifkan Langkau halaman pertama supaya halaman kedua bermula dengan '1'."
+        },
+        {
+          "question": "Menyokong 'Page 1 of N' dan nombor mula bebas?",
+          "answer": "Ya. Tersedia 3 format serta angka permulaan pilihan untuk dokumen berjilid."
+        },
+        {
+          "question": "Adakah pautan atau ketajaman terjejas?",
+          "answer": "Tidak. Angka vektor mengekalkan ketajaman, Ctrl+F dan hiperpautan."
+        }
+      ],
+      "conclusion": [
+        "Seragamkan penomboran tesis, kontrak dan laporan dalam beberapa saat di [Tambah Nombor Halaman](/add-page-numbers)."
+      ],
+      "readTime": "5 minit bacaan"
+    },
+    "cs": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "cs",
+      "slug": "pridat-cisla-stranek-pdf-preskocit-obalku",
+      "title": "Jak zdarma přidat čísla stránek do PDF (přeskočit obálku & X z Y)",
+      "shortTitle": "Čísla stránek PDF",
+      "category": "Úpravy PDF",
+      "tags": [
+        "Čísla stránek PDF",
+        "Přeskočit obálku",
+        "Page X of Y",
+        "Stránkování"
+      ],
+      "seoTitle": "Čísla stránek do PDF zdarma — Bez obálky & X/N",
+      "seoDescription": "Vložte vektorová čísla stránek do PDF zdarma: 6 pozic, formáty '1', '1 / N' nebo 'Page 1 of N', vlastní start a přeskočení obálky.",
+      "keywords": [
+        "pridat cisla stranek pdf zdarma",
+        "cislovani pdf bez obalky",
+        "page 1 of n pdf",
+        "ocislovani prace pdf"
+      ],
+      "featuredImageAlt": "Číslování balíku PDF začínající Page 1 of 12 na druhé stránce s čistou obálkou",
+      "visualGuideAlt": "Mapa 6 pozic, volba přeskočení obálky a formáty 1, 1/N a Page 1 of N",
+      "visualGuideCaption": "Otiskněte vektorová čísla v 6 bezpečných zónách s okrajem 26 pt a volnou obálkou.",
+      "excerpt": "Sloučení více PDF rozbije pořadí. Přidejte ostrá vektorová čísla lokálně bez označení obálky.",
+      "intro": [
+        "Po spojení obálky, zprávy a příloh ve [Sloučit PDF](/merge-pdf) čísla stránek často skáčou nebo chybí.",
+        "S [Přidat čísla stránek](/add-page-numbers) vložíte ostré vektorové číslice do 6 pozic v RAM jako '1', '1 / N' nebo 'Page 1 of N'."
+      ],
+      "sections": [
+        {
+          "heading": "Tři formáty a šest pozic s okrajem 26 pt",
+          "paragraphs": [
+            "Bezpečný okraj 26 pt drží čísla mimo sešívačku, děrovačku i ořez tiskárny i na listech na šířku."
+          ],
+          "bullets": [
+            "Formát '1': čistý pro knihy a zprávy.",
+            "Formát '1 / N': úsporný pro prezentace.",
+            "Formát 'Page 1 of N': standard pro právní svazky, tendry a audity.",
+            "6 kotev: nahoře/dole × vlevo, střed nebo vpravo."
+          ],
+          "subsections": [
+            {
+              "heading": "Správný postup před číslováním",
+              "paragraphs": [
+                "Vždy až nakonec: [Sloučit PDF](/merge-pdf) → [Smazat stránky PDF](/delete-pdf-pages) → [Otočit PDF](/rotate-pdf) → [Oříznout PDF](/crop-pdf) → číslovat."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Čtyři kroky bez obálky",
+          "paragraphs": [
+            "Nechte titulní stranu čistou a začněte jedničkou na druhé stránce:"
+          ],
+          "bullets": [
+            "1. Otevřete [Přidat čísla stránek](/add-page-numbers) a nahrajte PDF.",
+            "2. Vyberte Dole-Střed nebo Dole-Vpravo.",
+            "3. Zvolte '1', '1 / N' nebo 'Page 1 of N' a velikost.",
+            "4. Zapněte Přeskočit první stranu, volitelný start (např. 41) a stáhněte."
+          ]
+        },
+        {
+          "heading": "Kolize patiček a lokální soukromí",
+          "paragraphs": [
+            "Překáží stará patička? Dejte čísla Nahoře-Vpravo nebo ořízněte v [Oříznout PDF](/crop-pdf). Koncepty označte přes [Přidat vodoznak](/add-watermark), zamčené otevřete s [Odemknout PDF](/unlock-pdf) a výsledné chraňte přes [Chránit PDF](/protect-pdf). Vše v RAM."
+          ]
+        },
+        {
+          "heading": "Proč vektorové razítko šetří kvalitu i velikost",
+          "paragraphs": [
+            "pdf-lib přidá jen lehký vektorový text bez rastrování fotek — odkazy a Ctrl+F fungují a soubor naroste o pár KB.",
+            "Po stažení rychle otevřete druhou stranu a ověřte, že obálka zůstala čistá a číslování začíná „1“, poté na poslední stránce zkontrolujte celkový počet. Tato krátká kontrola zabrání chybám v diplomových pracích, smlouvách i soudních svazcích. Bezpečný okraj 26 pt platí i na listech na šířku a lokální zpracování v prohlížeči chrání důvěrné dokumenty.",
+            "Výsledkem je přehledně očíslované PDF bez vodoznaku, připravené k tisku, archivaci i formálnímu odeslání. Původní odkazy, vyhledávání Ctrl+F i ostrost písma zůstávají zachovány na každé stránce při minimálním nárůstu velikosti.",
+            "Funguje okamžitě na počítači i v telefonu bez instalace nebo registrace."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Mohu přeskočit obálku a začít na 2. straně?",
+          "answer": "Ano. Zapněte Přeskočit první stranu a druhá začne čistě jako '1'."
+        },
+        {
+          "question": "Podporuje 'Page 1 of N' a vlastní začátek?",
+          "answer": "Ano. Na výběr jsou 3 formáty a libovolné počáteční číslo pro více svazků."
+        },
+        {
+          "question": "Poškodí se odkazy nebo ostrost?",
+          "answer": "Ne. Vektorové číslice drží ostrost, Ctrl+F i hypertextové odkazy."
+        }
+      ],
+      "conclusion": [
+        "Sjednoťte stránkování prací, smluv a zpráv za pár sekund v [Přidat čísla stránek](/add-page-numbers)."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-48",
+      "sourceSlug": "add-page-numbers-to-pdf-guide",
+      "locale": "ur",
+      "slug": "pdf-mein-page-number-lagana-cover-skip-guide",
+      "title": "PDF میں صفحہ نمبر مفت لگانے کا طریقہ (کور چھوڑیں اور X از Y)",
+      "shortTitle": "صفحہ نمبر شامل کریں",
+      "category": "ایڈیٹنگ گائیڈز",
+      "tags": [
+        "PDF صفحہ نمبر",
+        "کور پیج چھوڑیں",
+        "Page X of Y",
+        "نمبرنگ"
+      ],
+      "seoTitle": "PDF میں صفحہ نمبر مفت لگائیں — کور پیج چھوڑیں",
+      "seoDescription": "براؤزر میں PDF پر ویکٹر صفحہ نمبر مفت لگائیں: 6 جگہیں، '1' / '1 / N' / 'Page 1 of N' فارمیٹ، حسبِ منشا آغاز اور کور پیج چھوڑیں۔",
+      "keywords": [
+        "pdf mein page number kaise lagayen",
+        "pdf page number skip cover urdu",
+        "PDF صفحہ نمبر کیسے لگائیں",
+        "page 1 of n pdf"
+      ],
+      "featuredImageAlt": "کور پیج صاف رکھ کر دوسرے صفحے سے Page 1 of 12 نمبر لگی PDF کا منظر",
+      "visualGuideAlt": "6 مقامات کا نقشہ، کور پیج چھوڑنے اور 1، 1/N و Page 1 of N فارمیٹس کی گائیڈ",
+      "visualGuideCaption": "26 pt محفوظ مارجن کے ساتھ 6 جگہوں پر ویکٹر نمبر اور کور پیج چھوڑنے کا آپشن۔",
+      "excerpt": "ملائی ہوئی PDF فائلوں میں صفحہ نمبر ٹوٹ جاتے ہیں۔ کور چھوڑ کر صاف ویکٹر نمبر مقامی طور پر مفت لگائیں۔",
+      "intro": [
+        "[PDF ملائیں](/merge-pdf) سے کور، رپورٹ اور ضمیمے جوڑنے پر صفحہ نمبر الٹ پلٹ ہو جاتے ہیں جس سے میٹنگ میں حوالہ دینا مشکل ہوتا ہے۔",
+        "[صفحہ نمبر شامل کریں](/add-page-numbers) سے مقامی RAM میں 6 جگہوں پر '1'، '1 / N' یا 'Page 1 of N' ویکٹر نمبر مفت لگائیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "تین فارمیٹس اور 26 pt محفوظ مارجن والی چھ جگہیں",
+          "paragraphs": [
+            "26 pt محفوظ مارجن نمبروں کو اسٹیپل، سوراخ اور پرنٹر کے کٹے ہوئے کناروں سے دور رکھتا ہے چاہے صفحہ لینڈ اسکیپ ہو۔"
+          ],
+          "bullets": [
+            "فارمیٹ '1': کتابوں اور عام رپورٹس کے لیے سادہ۔",
+            "فارمیٹ '1 / N': سلائیڈز اور ہینڈ آؤٹ کے لیے۔",
+            "فارمیٹ 'Page 1 of N': قانونی فائلوں، ٹینڈرز اور آڈٹ کے لیے۔",
+            "6 جگہیں: اوپر/نیچے × بائیں، درمیان یا دائیں۔"
+          ],
+          "subsections": [
+            {
+              "heading": "نمبرنگ سے پہلے درست ترتیب",
+              "paragraphs": [
+                "ہمیشہ آخر میں لگائیں: [PDF ملائیں](/merge-pdf) → [PDF صفحات حذف کریں](/delete-pdf-pages) → [PDF گھمائیں](/rotate-pdf) → [PDF کراپ کریں](/crop-pdf) → نمبرنگ۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "کور پیج چھوڑ کر نمبر لگانے کے 4 مراحل",
+          "paragraphs": [
+            "پہلا صفحہ صاف رکھ کر دوسرے صفحے سے 1 شروع کریں:"
+          ],
+          "bullets": [
+            "1. [صفحہ نمبر شامل کریں](/add-page-numbers) کھول کر PDF لوڈ کریں۔",
+            "2. نیچے درمیان یا نیچے دائیں چنیں۔",
+            "3. '1'، '1 / N' یا 'Page 1 of N' اور سائز منتخب کریں۔",
+            "4. پہلا صفحہ چھوڑیں آن کریں، ابتدائی نمبر (مثلاً 41) لکھیں اور ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "ٹکراؤ کا حل اور مقامی رازداری",
+          "paragraphs": [
+            "پرانے فوٹر سے ٹکرائیں تو اوپر دائیں لگائیں یا [PDF کراپ کریں](/crop-pdf) سے کنارہ کاٹیں۔ ڈرافٹ پر [واٹر مارک شامل کریں](/add-watermark)، لاک فائل [PDF ان لاک کریں](/unlock-pdf) اور آخر میں [PDF محفوظ کریں](/protect-pdf)۔ سب براؤزر RAM میں رہتا ہے۔"
+          ]
+        },
+        {
+          "heading": "ویکٹر اسٹیمپ کیوں تیز اور واضح ہے",
+          "paragraphs": [
+            "pdf-lib تصاویر کو دوبارہ کمپریس کیے بغیر ہلکا ویکٹر ٹیکسٹ لکھتا ہے؛ لنکس اور Ctrl+F محفوظ رہتے ہیں اور سائز صرف چند KB بڑھتا ہے۔",
+            "ڈاؤن لوڈ کے بعد فوراً صفحہ 2 چیک کریں کہ کور صاف رہے اور گنتی ’1‘ سے شروع ہو۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا کور پیج چھوڑ کر دوسرے صفحے سے 1 شروع ہوگا؟",
+          "answer": "جی ہاں۔ پہلا صفحہ چھوڑیں آن کرتے ہی دوسرا صفحہ '1' سے شروع ہوگا۔"
+        },
+        {
+          "question": "کیا 'Page 1 of N' اور مرضی کا ابتدائی نمبر ہے؟",
+          "answer": "جی ہاں۔ تینوں فارمیٹس اور متعدد جلدوں کے لیے کوئی بھی ابتدائی نمبر چنیں۔"
+        },
+        {
+          "question": "کیا لنکس یا کوالٹی خراب ہوتی ہے؟",
+          "answer": "نہیں۔ ہلکے ویکٹر نمبر وضاحت، Ctrl+F اور ہائپر لنکس کو محفوظ رکھتے ہیں۔"
+        }
+      ],
+      "conclusion": [
+        "[صفحہ نمبر شامل کریں](/add-page-numbers) سے مقالوں، معاہدوں اور رپورٹس کو سیکنڈوں میں درست نمبر دیں۔"
+      ],
+      "readTime": "4 منٹ مطالعہ"
+    }
+  }
+}

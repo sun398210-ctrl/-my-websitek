@@ -7,6 +7,7 @@ import { EXPANSION_ARTICLES_24_TO_28 } from "./blog-articles-6";
 import { EXPANSION_ARTICLES_29_TO_33 } from "./blog-articles-7";
 import { EXPANSION_ARTICLES_34_TO_38 } from "./blog-articles-8";
 import { EXPANSION_ARTICLES_39_TO_43 } from "./blog-articles-9";
+import { EXPANSION_ARTICLES_44_TO_48 } from "./blog-articles-10";
 import { EDITORIAL_AUTHORS, LEGACY_EXTRA_POSTS } from "./blog-legacy";
 import type { BlogPost, BlogQualityReport } from "./blog-types";
 
@@ -27,6 +28,7 @@ export const BLOG_POSTS: BlogPost[] = [
   ...EXPANSION_ARTICLES_29_TO_33,
   ...EXPANSION_ARTICLES_34_TO_38,
   ...EXPANSION_ARTICLES_39_TO_43,
+  ...EXPANSION_ARTICLES_44_TO_48,
   ...LEGACY_EXTRA_POSTS,
 ];
 

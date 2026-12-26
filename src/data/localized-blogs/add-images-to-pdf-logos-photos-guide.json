@@ -1,0 +1,2437 @@
+{
+  "sourceId": "art-47",
+  "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+  "translations": {
+    "es": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "es",
+      "slug": "agregar-imagenes-logos-fotos-a-pdf-gratis",
+      "title": "Cómo añadir imágenes, fotos y logotipos a un PDF gratis",
+      "shortTitle": "Añadir imágenes a PDF",
+      "category": "Guías de edición",
+      "tags": [
+        "Añadir imágenes PDF",
+        "Logo en PDF",
+        "PNG transparente",
+        "Fotos PDF"
+      ],
+      "seoTitle": "Añadir imágenes, fotos y logos a PDF gratis",
+      "seoDescription": "Inserta logotipos PNG transparentes, fotos de carné, códigos QR o imágenes JPG en cualquier página PDF gratis manteniendo proporciones en local.",
+      "keywords": [
+        "insertar imagen en pdf gratis",
+        "agregar logo a pdf online",
+        "pegar foto en pdf",
+        "poner png transparente en pdf"
+      ],
+      "featuredImageAlt": "Colocación de un logotipo PNG transparente y una imagen gráfica sobre una página PDF limpia",
+      "visualGuideAlt": "Guía visual de transparencia PNG, proporción bloqueada y usos comunes al añadir imágenes a un PDF",
+      "visualGuideCaption": "Inserta logotipos PNG, retratos y códigos QR en memoria local manteniendo proporciones exactas y texto vectorial.",
+      "excerpt": "Añade tu logotipo a una factura, pega una foto de pasaporte o inserta un código QR manteniendo transparencia PNG y proporción.",
+      "intro": [
+        "Muchas facturas de hojas de cálculo salen sin logo, QR ni foto; abrir editores pesados suele desajustar tablas.",
+        "Con [Añadir imágenes a PDF](/add-images-to-pdf) colocas archivos JPG o PNG transparentes en cualquier página del navegador conservando la nitidez del texto y las proporciones originales sin marcas de agua."
+      ],
+      "sections": [
+        {
+          "heading": "Añadir imágenes a PDF frente a Imagen a PDF",
+          "paragraphs": [
+            "Aunque suenan parecidas, cada herramienta resuelve una tarea distinta:"
+          ],
+          "bullets": [
+            "[Añadir imágenes a PDF](/add-images-to-pdf): estampa logos, fotos o QR sobre páginas de un PDF ya existente.",
+            "[Imagen a PDF](/image-to-pdf): convierte fotos sueltas JPG, PNG, WebP o HEIC en páginas nuevas (1, 2 o 4 por hoja).",
+            "[Añadir marcas de agua](/add-watermark): repite un sello translúcido DRAFT o confidencial en todas las hojas.",
+            "[Firmar PDF online](/sign-pdf): añade firmas manuscritas o tipográficas con fecha."
+          ],
+          "subsections": [
+            {
+              "heading": "PNG transparente frente a JPG fotográfico",
+              "paragraphs": [
+                "Usa PNG con canal alfa para logotipos, sellos y códigos QR para evitar recuadros blancos sobre membretes de color. Reserva JPG (600–1200 px) para retratos y fotos de producto sin inflar el peso."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paso a paso para insertar fotos o logotipos",
+          "paragraphs": [
+            "Colocar una superposición nítida requiere cuatro pasos:"
+          ],
+          "bullets": [
+            "Paso 1: Abre [Añadir imágenes a PDF](/add-images-to-pdf) y carga tu PDF.",
+            "Paso 2: Selecciona la página donde irá la imagen.",
+            "Paso 3: Sube el JPG o PNG transparente y haz clic para situarlo.",
+            "Paso 4: Ajusta posición, ancho y opacidad, y descarga tu PDF limpio."
+          ]
+        },
+        {
+          "heading": "Casos prácticos: facturas, visados, QR y certificados",
+          "paragraphs": [
+            "Autónomos y agencias colocan un PNG nítido de su marca en la cabecera de facturas junto a un QR de pago al 100 % de opacidad en el pie para que cualquier móvil lo escanee sin fallos. Estudiantes y solicitantes de visado insertan su retrato recortado en el recuadro exacto sin imprimir ni pegar fotos en papel.",
+            "Antes de enviar, revisa el archivo al 100 % de escala y recuerda dejar un margen blanco limpio alrededor de cualquier QR. Si las fotos originales aumentaron mucho el peso del correo, optimiza el resultado después en [Comprimir PDF](/compress-pdf). Para extraer gráficos antiguos primero usa [PDF a imagen](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Privacidad local para retratos y activos sin publicar",
+          "paragraphs": [
+            "Las fotos de identidad, sellos autorizados y prototipos de producto son sensibles. Todo se incrusta en la memoria RAM del navegador sin subir ni el PDF ni las imágenes a servidores externos, y al cerrar la pestaña desaparecen las copias temporales."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "¿Conserva la transparencia de los PNG?",
+          "answer": "Sí. Los PNG con canal alfa real mantienen su fondo transparente sin generar cajas blancas detrás del logotipo."
+        },
+        {
+          "question": "¿Se deforma la imagen al cambiar el tamaño?",
+          "answer": "No. El ajuste de ancho bloquea automáticamente la proporción para no estirar rostros ni logotipos."
+        },
+        {
+          "question": "¿Puedo poner imágenes distintas en varias páginas?",
+          "answer": "Sí. Elige la miniatura de cada página antes de insertar y descarga todo unido en un solo PDF."
+        }
+      ],
+      "conclusion": [
+        "Mejora facturas, formularios y certificados al instante con [Añadir imágenes a PDF](/add-images-to-pdf) en local y sin marcas de agua."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "fr": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "fr",
+      "slug": "ajouter-images-logos-photos-pdf-gratuit",
+      "title": "Comment ajouter des images, photos et logos à un PDF gratuitement",
+      "shortTitle": "Ajouter des images PDF",
+      "category": "Guides d’édition",
+      "tags": [
+        "Ajouter image PDF",
+        "Logo PDF",
+        "PNG transparent",
+        "Photo PDF"
+      ],
+      "seoTitle": "Ajouter images, photos et logos à un PDF gratuit",
+      "seoDescription": "Insérez logos PNG transparents, photos d’identité, QR codes ou JPG sur n’importe quelle page PDF gratuitement en gardant les proportions.",
+      "keywords": [
+        "ajouter image pdf gratuit",
+        "inserer logo dans pdf",
+        "coller photo sur pdf",
+        "png transparent sur pdf"
+      ],
+      "featuredImageAlt": "Placement d’un logo PNG transparent et d’une illustration graphique sur une page PDF propre",
+      "visualGuideAlt": "Guide visuel sur la transparence PNG, le ratio verrouillé et les usages courants dans un PDF",
+      "visualGuideCaption": "Intégrez logos PNG, portraits et QR codes en local en gardant proportions exactes et texte net.",
+      "excerpt": "Ajoutez un logo sur une facture, une photo d’identité ou un QR code tout en préservant transparence PNG et proportions.",
+      "intro": [
+        "Les factures et devis issus d’un tableur manquent souvent de logo, de QR code ou de photo. Ouvrir un logiciel lourd pour un seul PNG dérègle souvent les bordures.",
+        "Avec [Ajouter des images au PDF](/add-images-to-pdf), insérez des JPG ou PNG transparents sur n’importe quelle page dans le navigateur sans filigrane ni déformation."
+      ],
+      "sections": [
+        {
+          "heading": "Ajouter des images au PDF ou Image en PDF ?",
+          "paragraphs": [
+            "Ces deux outils proches répondent à deux besoins bien distincts :"
+          ],
+          "bullets": [
+            "[Ajouter des images au PDF](/add-images-to-pdf) : colle logo, photo ou QR sur une page PDF existante.",
+            "[Image en PDF](/image-to-pdf) : transforme des JPG, PNG, WebP ou HEIC en nouvelles pages (1, 2 ou 4 par page).",
+            "[Ajouter un filigrane](/add-watermark) : répète un tampon BROUILLON translucide sur tout le fichier.",
+            "[Signer un PDF en ligne](/sign-pdf) : ajoute signatures manuscrites ou dactylographiées avec date."
+          ],
+          "subsections": [
+            {
+              "heading": "PNG transparent vs JPG photo",
+              "paragraphs": [
+                "Privilégiez le PNG alpha pour logos, sceaux et QR codes afin d’éviter tout rectangle blanc sur un en-tête teinté. Utilisez JPG (600–1200 px) pour les portraits afin d’alléger le fichier."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Étapes pour placer un logo ou une photo",
+          "paragraphs": [
+            "Quatre clics suffisent dans n’importe quel navigateur :"
+          ],
+          "bullets": [
+            "Étape 1 : Ouvrez [Ajouter des images au PDF](/add-images-to-pdf) et chargez le PDF.",
+            "Étape 2 : Choisissez la page cible.",
+            "Étape 3 : Importez votre JPG ou PNG transparent et cliquez pour le poser.",
+            "Étape 4 : Ajustez position, largeur et opacité puis exportez."
+          ]
+        },
+        {
+          "heading": "Cas d’usage : factures, visas, QR et certificats",
+          "paragraphs": [
+            "Les indépendants placent leur logo PNG en haut de facture et un QR code de paiement à 100 % d’opacité en bas pour une lecture instantanée au téléphone. Les candidats à un visa ou une bourse intègrent leur photo d’identité sans imprimer ni coller de papier.",
+            "Avant envoi, contrôlez le rendu à 100 % et laissez un espace blanc autour du QR code. Si des photos alourdissent l’e-mail, passez ensuite par [Compresser un PDF](/compress-pdf). Pour récupérer des images d’une brochure, ouvrez [PDF en image](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Confidentialité locale pour portraits et visuels",
+          "paragraphs": [
+            "Photos de passeport, cachets officiels et maquettes restent sensibles. Tout est intégré en RAM dans le navigateur sans envoi serveur et disparaît dès la fermeture de l’onglet."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "La transparence PNG est-elle conservée ?",
+          "answer": "Oui. Les vrais PNG avec canal alpha restent propres sans rectangle blanc derrière le logo."
+        },
+        {
+          "question": "Le redimensionnement déforme-t-il l’image ?",
+          "answer": "Non. Le ratio largeur/hauteur est verrouillé automatiquement."
+        },
+        {
+          "question": "Puis-je ajouter des images différentes sur plusieurs pages ?",
+          "answer": "Oui. Changez de page avant chaque ajout puis exportez un PDF unique."
+        }
+      ],
+      "conclusion": [
+        "Valorisez factures, formulaires et certificats en local grâce à [Ajouter des images au PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 min de lecture"
+    },
+    "de": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "de",
+      "slug": "bilder-logos-fotos-in-pdf-einfuegen-gratis",
+      "title": "Bilder, Fotos und Logos kostenlos in ein PDF einfügen",
+      "shortTitle": "Bilder in PDF einfügen",
+      "category": "Bearbeitungsratgeber",
+      "tags": [
+        "Bild in PDF einfügen",
+        "Logo PDF",
+        "Transparenter PNG",
+        "Foto PDF"
+      ],
+      "seoTitle": "Bilder, Fotos & Logos kostenlos in PDF einfügen",
+      "seoDescription": "Platzieren Sie transparente PNG-Logos, Passfotos, QR-Codes oder JPGs kostenlos im Browser auf jeder PDF-Seite — proportional und ohne Upload.",
+      "keywords": [
+        "bild in pdf einfügen kostenlos",
+        "logo in pdf einsetzen",
+        "foto in pdf einfügen",
+        "transparentes png pdf"
+      ],
+      "featuredImageAlt": "Platzieren eines transparenten Firmenlogos und einer Fotografie auf einer PDF-Seite",
+      "visualGuideAlt": "Visueller Leitfaden zu PNG-Transparenz, gesperrtem Seitenverhältnis und Praxisbeispielen",
+      "visualGuideCaption": "Logos, Porträts und QR-Codes lokal im Browser mit sauberem Seitenverhältnis einbetten.",
+      "excerpt": "Firmenlogo auf eine Rechnung, Passfoto ins Formular oder QR-Code einfügen — mit echter PNG-Transparenz und ohne Verzerrung.",
+      "intro": [
+        "Tabellen-Exporte liefern oft schlichte PDF-Rechnungen ohne Firmenlogo, Zahlungs-QR oder Passfoto. Desktop-Layoutprogramme nur für ein einzelnes PNG zu öffnen verschiebt leicht Tabellenränder.",
+        "Mit [Bilder zu PDF hinzufügen](/add-images-to-pdf) betten Sie JPGs und transparente PNGs lokal im Browser auf jeder Seite ein, ohne Wasserzeichen oder Verzerrung."
+      ],
+      "sections": [
+        {
+          "heading": "Bilder zu PDF hinzufügen vs. Bild in PDF",
+          "paragraphs": [
+            "Zwei ähnlich klingende Werkzeuge erfüllen unterschiedliche Aufgaben:"
+          ],
+          "bullets": [
+            "[Bilder zu PDF hinzufügen](/add-images-to-pdf): Logos, Fotos oder QR-Codes auf bestehende PDF-Seiten setzen.",
+            "[Bild in PDF](/image-to-pdf): Einzelne JPG, PNG, WebP oder HEIC zu neuen PDF-Seiten bündeln (1/2/4 pro Blatt).",
+            "[Wasserzeichen hinzufügen](/add-watermark): Schwachen ENTWURF-Stempel automatisch über alle Seiten legen.",
+            "[PDF online unterschreiben](/sign-pdf): Gezeichnete oder getippte Signaturen samt Datum einfügen."
+          ],
+          "subsections": [
+            {
+              "heading": "Transparentes PNG vs. JPG-Foto",
+              "paragraphs": [
+                "Nutzen Sie echte Alpha-PNGs für Logos, Stempel und QR-Codes ohne weiße Boxen über farbigen Briefköpfen. JPG (600–1200 px) hält Porträts und Produktfotos schlank."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt-Anleitung",
+          "paragraphs": [
+            "In vier Klicks direkt im Browser erledigt:"
+          ],
+          "bullets": [
+            "Schritt 1: [Bilder zu PDF hinzufügen](/add-images-to-pdf) öffnen und PDF laden.",
+            "Schritt 2: Zielseite über die Miniatur auswählen.",
+            "Schritt 3: JPG oder transparentes PNG hochladen und positionieren.",
+            "Schritt 4: Breite und Deckkraft einstellen und fertiges PDF speichern."
+          ]
+        },
+        {
+          "heading": "Praxiseinsatz: Rechnungen, Visa, QR-Codes und Zertifikate",
+          "paragraphs": [
+            "Selbstständige setzen ihr PNG-Logo oben links in die Rechnung und einen Zahlungs-QR-Code mit 100 % Deckkraft in die Fußzeile, damit Kunden mobil direkt scannen können. Studierende und Visum-Antragsteller fügen ihr zugeschnittenes Passfoto sauber in das vorgesehene Feld ein, ohne auszudrucken und aufzukleben.",
+            "Prüfen Sie das Ergebnis vor dem Versand bei 100 % Druckgröße und lassen Sie rund um QR-Codes weißen Rand. Falls große Fotos die Mail zu schwer machen, schließen Sie [PDF komprimieren](/compress-pdf) an. Alte Grafiken holen Sie vorab über [PDF in Bild](/pdf-to-image) heraus."
+          ]
+        },
+        {
+          "heading": "Lokale Privatsphäre für Ausweisfotos und Assets",
+          "paragraphs": [
+            "Passbilder, Stempel und unveröffentlichte Produktgrafiken bleiben streng privat im Browser-RAM. Weder PDF noch Bild verlassen Ihr Gerät, und beim Schließen des Tabs verschwinden alle temporären Daten.",
+            "Achten Sie darauf, vor dem Versand hochauflösende Logos sauber auszurichten und keine wichtigen Formularzeilen zu verdecken. Über eine kurze Vorschau im PDF-Reader erkennen Sie sofort, ob Stempel, Unterschriften oder QR-Codes auf jedem Gerät klar und ohne störende Ränder wirken. Bewahren Sie zudem Ihre Originaldatei als Master-Vorlage auf, um bei späteren Preis- oder Adressänderungen blitzschnell neue Versionen direkt lokal im Browser auszugeben."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Bleibt PNG-Transparenz erhalten?",
+          "answer": "Ja. Echte PNGs mit Alpha-Kanal behalten ihren durchsichtigen Hintergrund ohne weiße Box."
+        },
+        {
+          "question": "Verzieht sich ein Logo beim Skalieren?",
+          "answer": "Nein. Das Seitenverhältnis bleibt automatisch gesperrt."
+        },
+        {
+          "question": "Kann ich verschiedene Bilder auf mehreren Seiten einfügen?",
+          "answer": "Ja. Wählen Sie vor jedem Einfügen die Zielseite und laden Sie alles in einem PDF herunter."
+        }
+      ],
+      "conclusion": [
+        "Werten Sie Rechnungen, Formulare und Zertifikate sicher lokal mit [Bilder zu PDF hinzufügen](/add-images-to-pdf) auf."
+      ],
+      "readTime": "5 Min. Lesezeit"
+    },
+    "it": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "it",
+      "slug": "aggiungere-immagini-loghi-foto-pdf-gratis",
+      "title": "Come aggiungere immagini, foto e loghi a un PDF gratis",
+      "shortTitle": "Aggiungi immagini al PDF",
+      "category": "Guide di modifica",
+      "tags": [
+        "Aggiungi immagini PDF",
+        "Logo PDF",
+        "PNG trasparente",
+        "Foto PDF"
+      ],
+      "seoTitle": "Aggiungi immagini, foto e loghi a PDF gratis",
+      "seoDescription": "Inserisci loghi PNG trasparenti, fototessere, codici QR o JPG su qualsiasi pagina PDF gratis nel browser mantenendo proporzioni e privacy.",
+      "keywords": [
+        "inserire immagine in pdf gratis",
+        "aggiungere logo a pdf",
+        "incollare foto su pdf",
+        "png trasparente pdf"
+      ],
+      "featuredImageAlt": "Applicazione di un logo PNG trasparente e di una foto grafica sopra una pagina PDF pulita",
+      "visualGuideAlt": "Guida visiva su trasparenza PNG, proporzioni bloccate e casi d’uso comuni nei PDF",
+      "visualGuideCaption": "Incorpora loghi PNG, ritratti e QR in locale mantenendo proporzioni e testo nitido.",
+      "excerpt": "Inserisci un logo su una fattura, una fototessera in un modulo o un codice QR mantenendo trasparenza PNG e proporzioni.",
+      "intro": [
+        "Fatture e preventivi esportati da fogli di calcolo spesso mancano di logo, QR di pagamento o foto identificativa. Aprire programmi pesanti per un solo PNG rischia di spostare le tabelle.",
+        "Con [Aggiungi immagini al PDF](/add-images-to-pdf) inserisci JPG o PNG trasparenti su qualsiasi pagina dal browser senza filigrana né distorsioni."
+      ],
+      "sections": [
+        {
+          "heading": "Aggiungi immagini al PDF vs Immagine in PDF",
+          "paragraphs": [
+            "Due strumenti simili ma con scopi molto diversi:"
+          ],
+          "bullets": [
+            "[Aggiungi immagini al PDF](/add-images-to-pdf): applica loghi, foto o QR su un PDF già esistente.",
+            "[Immagine in PDF](/image-to-pdf): trasforma JPG, PNG, WebP o HEIC in nuove pagine PDF (1, 2 o 4 per foglio).",
+            "[Aggiungi filigrana](/add-watermark): ripete un timbro BOZZA traslucido su tutte le pagine.",
+            "[Firma PDF online](/sign-pdf): inserisce firme scritte o disegnate con data."
+          ],
+          "subsections": [
+            {
+              "heading": "PNG trasparente vs JPG fotografico",
+              "paragraphs": [
+                "Scegli PNG con canale alfa per loghi, timbri e QR senza riquadri bianchi su intestazioni colorate. Usa JPG (600–1200 px) per foto e ritratti leggeri."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Procedura in quattro clic",
+          "paragraphs": [
+            "Semplice su desktop e smartphone senza installazioni:"
+          ],
+          "bullets": [
+            "Passo 1: Apri [Aggiungi immagini al PDF](/add-images-to-pdf) e carica il PDF.",
+            "Passo 2: Seleziona la pagina di destinazione.",
+            "Passo 3: Carica il JPG o PNG trasparente e posizionalo.",
+            "Passo 4: Regola larghezza e opacità e scarica il file."
+          ]
+        },
+        {
+          "heading": "Esempi concreti: fatture, visti, QR e attestati",
+          "paragraphs": [
+            "Freelance e studi applicano il logo PNG nell’intestazione e un QR di pagamento opaco al 100 % nel piè di pagina per scansioni mobili immediate. Studenti e richiedenti visto inseriscono la fototessera ritagliata senza stampare e incollare su carta.",
+            "Prima di spedire, controlla il PDF al 100 % e mantieni margine bianco attorno al QR. Se le foto gonfiano il peso, passa poi a [Comprimi PDF](/compress-pdf). Per estrarre grafiche vecchie usa [PDF in immagine](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Privacy locale per documenti d’identità e grafiche",
+          "paragraphs": [
+            "Fototessere, timbri aziendali e bozze non pubblicate restano interamente nella RAM del browser senza caricamenti cloud e spariscono chiudendo la scheda.",
+            "Prima di inviare fatture o domande ufficiali, controlla che ogni immagine non copra campi di testo essenziali e mantenga bordi netti anche allo zoom del 100%. Conserva sempre il PDF originale come modello riutilizzabile: così potrai aggiornare loghi aziendali, QR di pagamento o fototessere in pochi secondi restando interamente nella memoria locale del browser senza caricare file sensibili."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "La trasparenza PNG viene preservata?",
+          "answer": "Sì. I PNG con canale alfa reale restano puliti senza rettangoli bianchi dietro il logo."
+        },
+        {
+          "question": "Ridimensionare deforma loghi o volti?",
+          "answer": "No. Il rapporto d’aspetto rimane bloccato automaticamente."
+        },
+        {
+          "question": "Posso inserire immagini diverse su più pagine?",
+          "answer": "Sì. Cambia pagina prima di ogni inserimento e scarica un unico PDF."
+        }
+      ],
+      "conclusion": [
+        "Rendi più curati fatture, moduli e attestati in locale con [Aggiungi immagini al PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 min di lettura"
+    },
+    "pt": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "pt",
+      "slug": "adicionar-imagens-logos-fotos-pdf-gratis",
+      "title": "Como adicionar imagens, fotos e logotipos a um PDF grátis",
+      "shortTitle": "Adicionar imagens ao PDF",
+      "category": "Guias de edição",
+      "tags": [
+        "Adicionar imagens PDF",
+        "Logo em PDF",
+        "PNG transparente",
+        "Fotos PDF"
+      ],
+      "seoTitle": "Adicionar imagens, fotos e logos em PDF grátis",
+      "seoDescription": "Insira logos PNG transparentes, fotos 3x4, códigos QR ou JPG em qualquer página PDF grátis no navegador preservando proporções e privacidade.",
+      "keywords": [
+        "inserir imagem em pdf gratis",
+        "adicionar logo em pdf",
+        "colocar foto no pdf online",
+        "png transparente no pdf"
+      ],
+      "featuredImageAlt": "Inserção de logotipo PNG transparente e imagem gráfica em uma página PDF limpa",
+      "visualGuideAlt": "Guia visual sobre transparência PNG, proporção travada e usos práticos em PDFs",
+      "visualGuideCaption": "Incorpore logos PNG, retratos e QR localmente mantendo proporções e texto vetorial.",
+      "excerpt": "Coloque sua marca em faturas, adicione foto 3x4 em formulários ou insira QR Code mantendo transparência PNG e proporção.",
+      "intro": [
+        "Faturas e orçamentos gerados em planilhas quase sempre saem sem logotipo, QR de pagamento ou foto. Abrir editores pesados só para um PNG costuma desconfigurar tabelas.",
+        "Com [Adicionar imagens ao PDF](/add-images-to-pdf), você aplica JPG ou PNG transparentes direto no navegador mantendo o texto nítido e sem marca d’água."
+      ],
+      "sections": [
+        {
+          "heading": "Adicionar imagens ao PDF vs Imagem para PDF",
+          "paragraphs": [
+            "Duas ferramentas parecidas com objetivos diferentes:"
+          ],
+          "bullets": [
+            "[Adicionar imagens ao PDF](/add-images-to-pdf): aplica logo, foto ou QR em um PDF que já existe.",
+            "[Imagem para PDF](/image-to-pdf): cria páginas novas a partir de JPG, PNG, WebP ou HEIC (1, 2 ou 4 por folha).",
+            "[Adicionar marca d’água](/add-watermark): repete um carimbo RASCUNHO translúcido em todas as páginas.",
+            "[Assinar PDF online](/sign-pdf): adiciona assinaturas desenhadas ou digitadas com data."
+          ],
+          "subsections": [
+            {
+              "heading": "PNG transparente vs JPG fotográfico",
+              "paragraphs": [
+                "Prefira PNG com alfa para logos, selos e QR Codes sem caixa branca sobre cabeçalhos coloridos. Use JPG (600–1200 px) em retratos e produtos para reduzir peso."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Passo a passo em quatro cliques",
+          "paragraphs": [
+            "Rápido no computador e no celular sem instalação:"
+          ],
+          "bullets": [
+            "Passo 1: Abra [Adicionar imagens ao PDF](/add-images-to-pdf) e carregue o PDF.",
+            "Passo 2: Escolha a página onde a imagem entrará.",
+            "Passo 3: Envie o JPG ou PNG transparente e clique para posicionar.",
+            "Passo 4: Ajuste largura e opacidade e baixe o PDF pronto."
+          ]
+        },
+        {
+          "heading": "Usos reais: faturas, vistos, QR e certificados",
+          "paragraphs": [
+            "Profissionais autônomos colocam o logo PNG no topo da fatura e um QR de pagamento com 100% de opacidade no rodapé para leitura imediata. Candidatos a visto ou bolsa posicionam a foto recortada sem imprimir nem colar papel.",
+            "Revise a 100% antes de enviar e mantenha margem branca ao redor do QR. Se fotos aumentarem demais o arquivo, otimize depois em [Comprimir PDF](/compress-pdf). Para extrair artes antigas use [PDF para imagem](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Privacidade local para fotos pessoais e logos",
+          "paragraphs": [
+            "Fotos de documento, carimbos e peças inéditas ficam somente na RAM do navegador sem upload para servidores e desaparecem ao fechar a guia.",
+            "Antes de enviar faturas ou cadastros oficiais, verifique rapidamente se nenhuma imagem cobriu informações importantes e se os códigos QR abrem sem dificuldade no celular. Mantenha sempre uma cópia limpa do arquivo original para atualizar logotipos, fotos ou selos em segundos direto no navegador."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Preserva transparência de arquivos PNG?",
+          "answer": "Sim. PNGs com canal alfa real ficam limpos sem fundo branco atrás do logo."
+        },
+        {
+          "question": "Redimensionar distorce a imagem?",
+          "answer": "Não. A proporção original é preservada automaticamente ao ajustar a largura."
+        },
+        {
+          "question": "Posso inserir imagens diferentes em páginas distintas?",
+          "answer": "Sim. Selecione cada página antes de posicionar e baixe tudo em um único PDF."
+        }
+      ],
+      "conclusion": [
+        "Deixe faturas, cadastros e certificados impecáveis localmente com [Adicionar imagens ao PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 min de leitura"
+    },
+    "nl": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "nl",
+      "slug": "afbeeldingen-logos-fotos-toevoegen-aan-pdf-gratis",
+      "title": "Afbeeldingen, foto’s en logo’s gratis toevoegen aan een PDF",
+      "shortTitle": "Afbeeldingen toevoegen",
+      "category": "Bewerkingsgidsen",
+      "tags": [
+        "Afbeelding in PDF",
+        "Logo PDF",
+        "Transparante PNG",
+        "Foto PDF"
+      ],
+      "seoTitle": "Afbeeldingen, foto’s & logo’s gratis in PDF zetten",
+      "seoDescription": "Plaats transparante PNG-logo’s, pasfoto’s, QR-codes of JPG’s gratis in je browser op elke PDF-pagina met vaste verhouding en zonder upload.",
+      "keywords": [
+        "afbeelding toevoegen aan pdf gratis",
+        "logo in pdf zetten",
+        "foto in pdf plakken",
+        "transparante png pdf"
+      ],
+      "featuredImageAlt": "Plaatsen van een transparant bedrijfslogo en foto op een schone PDF-pagina",
+      "visualGuideAlt": "Visuele gids over PNG-transparantie, vaste beeldverhouding en praktijkgebruik in PDF",
+      "visualGuideCaption": "Voeg PNG-logo’s, pasfoto’s en QR-codes lokaal toe zonder vervorming of wazige tekst.",
+      "excerpt": "Zet je logo op een factuur, voeg een pasfoto toe aan een formulier of plaats een QR-code met behoud van PNG-transparantie.",
+      "intro": [
+        "Facturen en offertes uit spreadsheets missen vaak een logo, betaal-QR of pasfoto. Een zwaar ontwerpprogramma openen voor één PNG verschuift al snel tabelranden.",
+        "Met [Afbeeldingen toevoegen aan PDF](/add-images-to-pdf) plaats je JPG’s of transparante PNG’s lokaal in je browser op elke pagina zonder watermerk."
+      ],
+      "sections": [
+        {
+          "heading": "Afbeeldingen toevoegen vs Afbeelding naar PDF",
+          "paragraphs": [
+            "Twee vergelijkbare namen voor heel andere taken:"
+          ],
+          "bullets": [
+            "[Afbeeldingen toevoegen aan PDF](/add-images-to-pdf): stempel logo, foto of QR op een bestaande PDF.",
+            "[Afbeelding naar PDF](/image-to-pdf): maak nieuwe pagina’s van JPG, PNG, WebP of HEIC (1, 2 of 4 per blad).",
+            "[Watermerk toevoegen](/add-watermark): zet een lichte CONCEPT-stempel over alle pagina’s.",
+            "[PDF online ondertekenen](/sign-pdf): voeg handgeschreven of getypte handtekeningen met datum toe."
+          ],
+          "subsections": [
+            {
+              "heading": "Transparante PNG vs JPG-foto",
+              "paragraphs": [
+                "Gebruik echte alfa-PNG’s voor logo’s, stempels en QR-codes zonder wit vierkant op gekleurd briefpapier. Gebruik JPG (600–1200 px) voor lichte portretten en productfoto’s."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stappenplan in vier klikken",
+          "paragraphs": [
+            "Snel op laptop en telefoon zonder installatie:"
+          ],
+          "bullets": [
+            "Stap 1: Open [Afbeeldingen toevoegen aan PDF](/add-images-to-pdf) en laad je PDF.",
+            "Stap 2: Kies de juiste pagina.",
+            "Stap 3: Upload JPG of transparante PNG en klik op de plek.",
+            "Stap 4: Stel breedte en dekking in en download direct."
+          ]
+        },
+        {
+          "heading": "Praktijkgebruik: facturen, visa, QR en certificaten",
+          "paragraphs": [
+            "Zzp’ers zetten hun PNG-logo bovenaan de factuur en een betaal-QR op 100% dekking onderaan zodat klanten direct scannen. Studenten en visumaanvragers plaatsen een bijgesneden pasfoto zonder te printen en lijmen.",
+            "Controleer op 100% zoom vóór verzending en laat wat witruimte rond de QR-code. Wordt de bijlage te groot, verklein deze dan met [PDF comprimeren](/compress-pdf). Oude afbeeldingen haal je op met [PDF naar afbeelding](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Lokale privacy voor pasfoto’s en ontwerpen",
+          "paragraphs": [
+            "Pasfoto’s, officiële stempels en nieuwe productbeelden blijven strikt in het browser-RAM. Niets wordt geüpload en tijdelijke data verdwijnt bij het sluiten van het tabblad.",
+            "Controleer vóór het versturen van facturen of aanvragen kort of geen enkel tekstveld wordt afgedekt en of QR-codes scherp genoeg zijn om met een telefoon te scannen. Bewaar altijd het originele PDF-bestand als schone sjabloon, zodat je logo’s, pasfoto’s of betaalcodes later binnen enkele seconden lokaal kunt vervangen. Zo combineer je een professionele uitstraling met volledige privacy in je eigen browsergeheugen zonder extra software."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Blijft PNG-transparantie behouden?",
+          "answer": "Ja. Echte PNG’s met alfakanaal blijven schoon zonder wit blok achter het logo."
+        },
+        {
+          "question": "Raakt het logo uitgerekt bij verschalen?",
+          "answer": "Nee. De beeldverhouding blijft automatisch behouden."
+        },
+        {
+          "question": "Kan ik andere afbeeldingen op meerdere pagina’s zetten?",
+          "answer": "Ja. Kies per afbeelding eerst de pagina en exporteer één PDF."
+        }
+      ],
+      "conclusion": [
+        "Geef facturen, formulieren en certificaten professionele afwerking in [Afbeeldingen toevoegen aan PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 min leestijd"
+    },
+    "ru": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "ru",
+      "slug": "dobavit-izobrazhenie-logo-foto-v-pdf-besplatno",
+      "title": "Как бесплатно добавить изображения, фото и логотип в PDF",
+      "shortTitle": "Добавить фото в PDF",
+      "category": "Руководства по правке",
+      "tags": [
+        "Добавить фото PDF",
+        "Логотип в PDF",
+        "Прозрачный PNG",
+        "QR в PDF"
+      ],
+      "seoTitle": "Добавить изображения, фото и логотип в PDF бесплатно",
+      "seoDescription": "Вставляйте прозрачные PNG-логотипы, фото на документы, QR-коды или JPG на любую страницу PDF бесплатно в браузере с сохранением пропорций.",
+      "keywords": [
+        "вставить изображение в pdf бесплатно",
+        "добавить логотип в pdf",
+        "вставить фото в pdf онлайн",
+        "прозрачный png pdf"
+      ],
+      "featuredImageAlt": "Размещение прозрачного логотипа PNG и фотографии на чистой странице PDF",
+      "visualGuideAlt": "Наглядное руководство по прозрачности PNG, сохранению пропорций и примерам вставки в PDF",
+      "visualGuideCaption": "Встраивайте логотипы PNG, портреты и QR-коды локально без искажений и водяных знаков.",
+      "excerpt": "Добавьте логотип в счет, фото на визу в анкету или QR-код оплаты с сохранением прозрачности PNG и пропорций.",
+      "intro": [
+        "Счета и сметы из таблиц часто выходят без логотипа, QR-кода или фотографии. Открывать тяжелый редактор ради одного PNG долго и рискованно для таблиц.",
+        "С [Добавить изображения в PDF](/add-images-to-pdf) вы размещаете JPG и прозрачный PNG прямо в браузере с сохранением четкости текста и без водяных знаков."
+      ],
+      "sections": [
+        {
+          "heading": "Добавить изображения в PDF или Изображение в PDF?",
+          "paragraphs": [
+            "Два похожих названия решают разные задачи:"
+          ],
+          "bullets": [
+            "[Добавить изображения в PDF](/add-images-to-pdf): наложить логотип, фото или QR на готовый PDF.",
+            "[Изображение в PDF](/image-to-pdf): создать новые страницы из JPG, PNG, WebP или HEIC (1, 2 или 4 на лист).",
+            "[Добавить водяной знак](/add-watermark): повторить полупрозрачный штамп ЧЕРНОВИК на всех листах.",
+            "[Подписать PDF онлайн](/sign-pdf): вставить рукописную или печатную подпись с датой."
+          ],
+          "subsections": [
+            {
+              "heading": "Прозрачный PNG против JPG",
+              "paragraphs": [
+                "Выбирайте PNG с альфа-каналом для логотипов, печатей и QR-кодов, чтобы избежать белых квадратов на цветных бланках. JPG (600–1200 px) подходит для легких портретов и товаров."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Четыре шага вставки картинки",
+          "paragraphs": [
+            "Работает на компьютере и телефоне без установок:"
+          ],
+          "bullets": [
+            "Шаг 1: Откройте [Добавить изображения в PDF](/add-images-to-pdf) и загрузите PDF.",
+            "Шаг 2: Выберите страницу назначения.",
+            "Шаг 3: Загрузите JPG или прозрачный PNG и нажмите в нужное место.",
+            "Шаг 4: Настройте ширину и прозрачность и скачайте результат."
+          ]
+        },
+        {
+          "heading": "Практические сценарии: счета, анкеты, QR и грамоты",
+          "paragraphs": [
+            "Фрилансеры и компании ставят логотип PNG в шапку счета и платежный QR со 100% непрозрачностью в подвал для быстрой оплаты со смартфона. Соискатели виз вставляют портрет прямо в нужную рамку без печати и клея.",
+            "Проверьте файл в масштабе 100% и оставьте белый отступ вокруг QR-кода. Если тяжелые фото раздули вес, уменьшите файл в [Сжать PDF](/compress-pdf). Старые картинки удобно достать через [PDF в изображение](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Локальная приватность для фото и макетов",
+          "paragraphs": [
+            "Фотографии паспортов, печати и неопубликованные макеты остаются в RAM браузера, не загружаются на сервер и очищаются при закрытии вкладки.",
+            "Перед отправкой счетов, анкет или сертификатов обязательно проверьте, что изображения не перекрывают важные подписи и номера, а платежный QR-код уверенно читается камерой смартфона. Сохраните исходный чистый PDF как шаблон, чтобы при обновлении логотипа, печати или фотографии быстро собрать новую версию за пару секунд прямо в браузере, не передавая личные данные на сторонние облачные серверы."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Сохраняется ли прозрачность PNG?",
+          "answer": "Да. Настоящие PNG с альфа-каналом не создают белых рамок позади логотипа."
+        },
+        {
+          "question": "Не растянется ли картинка при изменении размера?",
+          "answer": "Нет. Пропорции сторон блокируются автоматически."
+        },
+        {
+          "question": "Можно ли вставить разные картинки на разные страницы?",
+          "answer": "Да. Выбирайте нужную страницу перед каждым добавлением и сохраните один PDF."
+        }
+      ],
+      "conclusion": [
+        "Оформляйте счета, анкеты и сертификаты аккуратно и локально в [Добавить изображения в PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 мин чтения"
+    },
+    "ar": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "ar",
+      "slug": "idafat-suwar-shiaarat-ila-pdf-majanan",
+      "title": "كيفية إضافة الصور والصور الشخصية والشعارات إلى PDF مجاناً",
+      "shortTitle": "إضافة صور إلى PDF",
+      "category": "أدلة التعديل",
+      "tags": [
+        "إضافة صور PDF",
+        "شعار في PDF",
+        "PNG شفاف",
+        "رمز QR"
+      ],
+      "seoTitle": "إضافة صور وشعارات إلى PDF مجاناً — شفافية PNG",
+      "seoDescription": "أدرج شعارات PNG الشفافة والصور الشخصية ورموز QR أو صور JPG داخل أي صفحة PDF مجاناً مع حفظ التناسب والخصوصية داخل المتصفح.",
+      "keywords": [
+        "اضافة صورة الى pdf مجانا",
+        "وضع شعار على pdf",
+        "لصق صورة شخصية في pdf",
+        "png شفاف على pdf"
+      ],
+      "featuredImageAlt": "وضع شعار شركة بصيغة PNG شفافة وصورة جرافيكية على صفحة PDF نظيفة",
+      "visualGuideAlt": "دليل مرئي حول شفافية PNG وتثبيت التناسب والاستخدامات الشائعة داخل PDF",
+      "visualGuideCaption": "أدرج شعارات PNG والصور ورموز QR محلياً مع حفظ التناسب ونص PDF الحاد.",
+      "excerpt": "أضف شعار شركتك إلى فاتورة أو صورة جواز إلى استمارة أو رمز QR مع بقاء شفافية PNG وتناسق الأبعاد.",
+      "intro": [
+        "الفواتير والعروض المصدّرة من الجداول تفتقر غالباً إلى الشعار أو رمز الدفع QR أو الصورة الشخصية. فتح برامج التصميم لملف PNG واحد قد يربك حدود الجداول.",
+        "مع [إضافة صور إلى PDF](/add-images-to-pdf) تدرج صور JPG وPNG الشفافة في أي صفحة داخل المتصفح دون تشويه أو علامات مائية."
+      ],
+      "sections": [
+        {
+          "heading": "الفرق بين إضافة صور إلى PDF وتحويل صور إلى PDF",
+          "paragraphs": [
+            "رغم تشابه الاسم، لكل أداة دور محدد:"
+          ],
+          "bullets": [
+            "[إضافة صور إلى PDF](/add-images-to-pdf): وضع شعار أو صورة أو QR فوق صفحة PDF موجودة.",
+            "[تحويل الصور إلى PDF](/image-to-pdf): إنشاء صفحات جديدة من صور JPG وPNG وWebP وHEIC.",
+            "[إضافة علامة مائية](/add-watermark): تكرار ختم مسودة شفاف على كافة الصفحات.",
+            "[توقيع PDF عبر الإنترنت](/sign-pdf): إضافة توقيع مرسوم أو مكتوب مع التاريخ."
+          ],
+          "subsections": [
+            {
+              "heading": "PNG الشفاف مقابل JPG",
+              "paragraphs": [
+                "اختر PNG بشفافية حقيقية للشعارات والأختام ورموز QR لتفادي المربع الأبيض خلف الشعار. واستخدم JPG (600–1200 بكسل) للصور الشخصية لتخفيف الحجم."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "أربع خطوات لإدراج الصور والشعارات",
+          "paragraphs": [
+            "سريعة على الحاسوب والهاتف دون تثبيت برامج:"
+          ],
+          "bullets": [
+            "الخطوة 1: افتح [إضافة صور إلى PDF](/add-images-to-pdf) وارفع المستند.",
+            "الخطوة 2: اختر الصفحة المطلوبة.",
+            "الخطوة 3: ارفع JPG أو PNG شفاف وانقر لوضعه.",
+            "الخطوة 4: اضبط العرض والشفافية ونزّل الملف."
+          ]
+        },
+        {
+          "heading": "أمثلة عملية: الفواتير والتأشيرات ورموز QR والشهادات",
+          "paragraphs": [
+            "يضع المستقلون شعارهم الشفاف أعلى الفاتورة ورمز دفع QR بشفافية 100% أسفلها ليمسحه العميل بهاتفه فوراً. كما يدرج المتقدمون للتأشيرات والمنح صورتهم الشخصية المقصوصة دون طباعة ولصق الورق.",
+            "قبل الإرسال راجع الملف بنسبة 100% واترك هامشاً أبيض حول رمز QR. إذا كبر حجم المرفق فصغّره عبر [ضغط PDF](/compress-pdf). ولاستخراج صور قديمة استخدم [PDF إلى صورة](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "خصوصية محلية لصور الهوية والتصاميم",
+          "paragraphs": [
+            "صور الجواز والأختام الرسمية والتصاميم الخاصة تبقى داخل ذاكرة RAM للمتصفح دون أي رفع إلى الخوادم وتزول فور إغلاق الصفحة.",
+            "قبل إرسال الفواتير أو طلبات التقديم الرسمية، تحقّق بسرعة من أن الصور المضافة لا تغطي أي نصوص ضرورية وأن رمز الدفع QR يُقرأ بسهولة بكاميرا الهاتف. احتفظ دائماً بنسخة نظيفة من الملف الأصلي لتتمكن لاحقاً من تحديث الشعارات أو الصور الشخصية أو الأختام في ثوانٍ داخل المتصفح دون الحاجة لرفع مستنداتك الحساسة أو إعادة تصميم المستند من الصفر.",
+            "بهذه الخطوة السريعة تحصل على مستند رسمي جاهز للطباعة أو المشاركة الفورية بأعلى وضوح."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "هل تحافظ الأداة على شفافية PNG؟",
+          "answer": "نعم. ملفات PNG ذات القناة الشفافة الحقيقية تبقى نظيفة بلا مربع أبيض."
+        },
+        {
+          "question": "هل تتشوه الصورة عند تغيير الحجم؟",
+          "answer": "لا. يحفظ العرض التلقائي نسبة الطول إلى العرض دون مط."
+        },
+        {
+          "question": "هل يمكن إدراج صور مختلفة في صفحات متعددة؟",
+          "answer": "نعم. بدّل الصفحة قبل كل إضافة ثم صدّر ملف PDF واحداً."
+        }
+      ],
+      "conclusion": [
+        "ارتقِ بمظهر الفواتير والاستمارات والشهادات محلياً عبر [إضافة صور إلى PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 دقائق قراءة"
+    },
+    "zh": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "zh",
+      "slug": "pdf-tianjia-tupian-logo-zhaopian-zhinan",
+      "title": "如何免费在PDF中添加图片、照片和Logo",
+      "shortTitle": "PDF添加图片",
+      "category": "编辑指南",
+      "tags": [
+        "PDF添加图片",
+        "Logo盖章",
+        "透明PNG",
+        "二维码PDF"
+      ],
+      "seoTitle": "免费在PDF中添加图片、照片与Logo — 保留透明背景",
+      "seoDescription": "在浏览器本地免费向任意PDF页面插入透明PNG Logo、证件照、收款二维码或JPG图片，自动锁定纵横比，保留原文字锐利且无水印不上传任何文件。",
+      "keywords": [
+        "pdf添加图片免费",
+        "pdf插入logo",
+        "pdf贴证件照",
+        "透明png放在pdf"
+      ],
+      "featuredImageAlt": "在干净的PDF文档页面上放置透明公司Logo与图片素材示意图",
+      "visualGuideAlt": "PNG透明通道、锁定纵横比与常见PDF插图场景可视化指南",
+      "visualGuideCaption": "在本地内存中嵌入透明PNG Logo、肖像与二维码，保持比例准确且原文字锐利。",
+      "excerpt": "给账单加Logo、往申请表贴证件照或放二维码，保留透明PNG背景且不拉伸变形。",
+      "intro": [
+        "表格导出的发票和报价单常缺少Logo、二维码或照片；为了插入一张PNG去开专业排版软件容易打乱表格边框。",
+        "用 [添加图片到PDF](/add-images-to-pdf) 在浏览器任意页插入JPG或透明PNG，文字不模糊且无水印。"
+      ],
+      "sections": [
+        {
+          "heading": "添加图片到PDF 与 图片转PDF 的区别",
+          "paragraphs": [
+            "两个名称相近但用途完全不同："
+          ],
+          "bullets": [
+            "[添加图片到PDF](/add-images-to-pdf)：把Logo、照片或二维码盖到已有PDF上。",
+            "[图片转PDF](/image-to-pdf)：将多张JPG、PNG、WebP或HEIC生成新页面（1/2/4宫格）。",
+            "[添加水印](/add-watermark)：在每一页重复铺设半透明草稿印章。",
+            "[在线签署PDF](/sign-pdf)：添加手写或打字签名及日期。"
+          ],
+          "subsections": [
+            {
+              "heading": "透明PNG与JPG如何选",
+              "paragraphs": [
+                "Logo、公章和二维码选透明PNG，避免彩色抬头出现白框。证件照和产品图用JPG（600–1200px）更轻巧。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "四步快速插图",
+          "paragraphs": [
+            "电脑和手机无需安装软件："
+          ],
+          "bullets": [
+            "1. 打开 [添加图片到PDF](/add-images-to-pdf) 上传PDF。",
+            "2. 选中目标页。",
+            "3. 上传JPG或透明PNG并点击放置。",
+            "4. 调节宽度与透明度后导出。"
+          ]
+        },
+        {
+          "heading": "常见场景：发票、签证、二维码与证书",
+          "paragraphs": [
+            "自由职业者常在发票左上角放PNG商标，并在页脚放100%不透明收款码方便扫码；申请签证或奖学金时直接把裁剪好的证件照填入框内，免去打印贴纸。",
+            "发送前按100%比例检查并给二维码保留白边。若高清照片让文件过大，再用 [压缩PDF](/compress-pdf) 优化；提取旧图则用 [PDF转图片](/pdf-to-image)。"
+          ]
+        },
+        {
+          "heading": "证件照与未发布素材隐私",
+          "paragraphs": [
+            "护照头像、公章及产品图仅在浏览器RAM中嵌入，不传外部服务器，关闭标签页即清空临时副本。",
+            "在正式发送发票、申请表或获奖证书前，请确认插入的Logo或照片没有遮挡关键文字，并确保收款二维码在电脑屏幕或纸面上都能被手机顺畅扫出。建议留存一份未盖章的原始母版PDF，日后更换商标、头像或新二维码时直接在浏览器本地重新生成即可，既高效又保护个人与商业隐私。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "会保留PNG透明背景吗？",
+          "answer": "会的，真正的Alpha透明PNG不会在Logo后留白框。"
+        },
+        {
+          "question": "调整大小会拉伸图片吗？",
+          "answer": "不会，缩放宽度时会自动锁定纵横比。"
+        },
+        {
+          "question": "不同页面能放不同图片吗？",
+          "answer": "可以，切换页面放置后一次导出完整PDF。"
+        }
+      ],
+      "conclusion": [
+        "立即用 [添加图片到PDF](/add-images-to-pdf) 在本地轻松美化发票、表格与证书。"
+      ],
+      "readTime": "4 分钟阅读"
+    },
+    "ja": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "ja",
+      "slug": "pdf-gazou-logo-shashin-tsuika-guide",
+      "title": "PDFに画像・写真・ロゴを無料で追加する方法",
+      "shortTitle": "PDF画像追加",
+      "category": "編集ガイド",
+      "tags": [
+        "PDF画像追加",
+        "ロゴ挿入",
+        "透過PNG",
+        "QRコード"
+      ],
+      "seoTitle": "PDFに画像・写真・ロゴを無料追加 — 透過PNG対応",
+      "seoDescription": "透過PNGロゴ、証明写真、QRコード、JPGをブラウザ上で任意PDFページへ無料配置。縦横比を自動維持し、透かしやサーバー送信なしで保存できます。",
+      "keywords": [
+        "PDF 画像 追加 無料",
+        "PDF ロゴ 挿入",
+        "PDF 写真 貼り付け",
+        "透過 PNG PDF"
+      ],
+      "featuredImageAlt": "PDFページ上に透過PNGロゴと写真を綺麗に配置する図",
+      "visualGuideAlt": "透過PNG・縦横比固定・活用シーンの図解ガイド",
+      "visualGuideCaption": "透過PNGやQRコードを端末メモリ内で縦横比を崩さず配置できます。",
+      "excerpt": "請求書へのロゴ追加や申請書への証明写真・QR挿入を、透過PNGのまま崩さず実施。",
+      "intro": [
+        "表計算から出した請求書はロゴやQRコードが抜けがちです。PNG1枚のためにデザインソフトを開くと表が崩れやすくなります。",
+        "[PDFに画像を追加](/add-images-to-pdf) ならブラウザ上でJPGや透過PNGを歪みなく配置し透かし無料で保存できます。"
+      ],
+      "sections": [
+        {
+          "heading": "PDFに画像を追加 と 画像をPDF変換 の違い",
+          "paragraphs": [
+            "似た名前でも役割は異なります："
+          ],
+          "bullets": [
+            "[PDFに画像を追加](/add-images-to-pdf)：既存PDFへロゴや写真、QRを貼る。",
+            "[画像をPDFに変換](/image-to-pdf)：JPG/PNG/WebP/HEICから新規ページを作る。",
+            "[透かし追加](/add-watermark)：全ページへ薄いDRAFT等を自動配置。",
+            "[PDF署名](/sign-pdf)：手書きや活字の署名と日付を入れる。"
+          ],
+          "subsections": [
+            {
+              "heading": "透過PNGとJPGの使い分け",
+              "paragraphs": [
+                "ロゴ・印影・QRは白枠が出ない透過PNG、証明写真や商品写真は軽いJPG（600〜1200px）が最適です。"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "4ステップで配置",
+          "paragraphs": [
+            "PCでもスマホでもすぐ完了："
+          ],
+          "bullets": [
+            "1. [PDFに画像を追加](/add-images-to-pdf) でPDFを開く。",
+            "2. 貼り付けるページを選択。",
+            "3. JPGか透過PNGを読み込みクリック配置。",
+            "4. 幅と透明度を整えて出力。"
+          ]
+        },
+        {
+          "heading": "実用例：請求書・ビザ・QRコード・証明書",
+          "paragraphs": [
+            "個人事業主は請求書上部にロゴ、下部に不透明度100%の決済QRを置くとスマホ決済がスムーズです。ビザや奨学金申請の顔写真も印刷して貼る手間がいりません。",
+            "送信前に100%表示でQR周囲の余白を確認。重くなったら [PDF圧縮](/compress-pdf)、既存画像の抽出は [PDFを画像へ](/pdf-to-image)。"
+          ]
+        },
+        {
+          "heading": "顔写真・未公開素材のローカル安全性",
+          "paragraphs": [
+            "証明写真や社印はブラウザRAMだけで合成し外部送信ゼロ。タブを閉じれば一時データも消えます。"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PNGの透過背景は保てますか？",
+          "answer": "はい。アルファ付きPNGなら白い四角枠は出ません。"
+        },
+        {
+          "question": "サイズ変更で伸び縮みしますか？",
+          "answer": "いいえ。縦横比は自動で固定されます。"
+        },
+        {
+          "question": "別ページに違う画像を貼れますか？",
+          "answer": "はい。ページを選んで配置し1ファイルで書き出せます。"
+        }
+      ],
+      "conclusion": [
+        "[PDFに画像を追加](/add-images-to-pdf) で請求書や申請書を端末内で綺麗に仕上げましょう。"
+      ],
+      "readTime": "4分で読める"
+    },
+    "ko": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "ko",
+      "slug": "pdf-imiji-rogo-sajin-chuga-guide",
+      "title": "PDF에 이미지, 사진, 로고를 무료로 추가하는 방법",
+      "shortTitle": "PDF 이미지 추가",
+      "category": "편집 가이드",
+      "tags": [
+        "PDF 이미지 추가",
+        "로고 삽입",
+        "투명 PNG",
+        "QR 코드"
+      ],
+      "seoTitle": "PDF 이미지·사진·로고 무료 추가 — 투명 PNG 지원",
+      "seoDescription": "투명 PNG 로고, 증명사진, 결제 QR, JPG를 비율 왜곡과 업로드 없이 브라우저에서 원하는 PDF 페이지에 무료로 삽입하세요.",
+      "keywords": [
+        "pdf 이미지 추가 무료",
+        "pdf 로고 삽입",
+        "pdf 사진 붙이기",
+        "투명 png pdf 넣기"
+      ],
+      "featuredImageAlt": "깔끔한 PDF 문서 페이지 위에 투명 PNG 로고와 이미지를 배치하는 모습",
+      "visualGuideAlt": "투명 PNG, 비율 고정, 주요 활용 사례를 안내하는 시각 가이드",
+      "visualGuideCaption": "브라우저 메모리에서 로고와 증명사진, QR을 원본 비율 그대로 선명하게 삽입합니다.",
+      "excerpt": "청구서 로고, 신청서 증명사진, 결제 QR을 투명 PNG와 원본 비율 그대로 삽입하세요.",
+      "intro": [
+        "스프레드시트에서 뽑은 청구서에는 로고나 결제 QR이 없는 경우가 많습니다. PNG 한 장 때문에 무거운 디자인 프로그램을 열면 표가 어긋나기 쉽습니다.",
+        "[PDF에 이미지 추가](/add-images-to-pdf)를 쓰면 브라우저에서 JPG나 투명 PNG를 워터마크와 왜곡 없이 원하는 페이지에 놓을 수 있습니다."
+      ],
+      "sections": [
+        {
+          "heading": "PDF에 이미지 추가 vs 이미지를 PDF로 변환",
+          "paragraphs": [
+            "이름은 비슷하지만 용도가 완전히 다릅니다:"
+          ],
+          "bullets": [
+            "[PDF에 이미지 추가](/add-images-to-pdf): 기존 PDF 페이지 위에 로고·사진·QR을 얹습니다.",
+            "[이미지를 PDF로](/image-to-pdf): JPG, PNG, WebP, HEIC로 새 페이지를 만듭니다(1/2/4 분할).",
+            "[워터마크 추가](/add-watermark): 모든 페이지에 반투명 초안 스탬프를 반복합니다.",
+            "[PDF 온라인 서명](/sign-pdf): 손글씨·타이핑 서명과 날짜를 삽입합니다."
+          ],
+          "subsections": [
+            {
+              "heading": "투명 PNG vs JPG 선택 기준",
+              "paragraphs": [
+                "로고, 직인, QR 코드는 컬러 배경에 흰 네모가 생기지 않는 투명 PNG를 쓰세요. 증명사진과 제품 사진은 600–1200px JPG가 용량 관리에 유리합니다."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "4단계 간편 삽입 방법",
+          "paragraphs": [
+            "PC와 모바일 브라우저에서 바로 완료됩니다:"
+          ],
+          "bullets": [
+            "1단계: [PDF에 이미지 추가](/add-images-to-pdf)를 열고 PDF를 올립니다.",
+            "2단계: 삽입할 페이지 썸네일을 고릅니다.",
+            "3단계: JPG 또는 투명 PNG를 올려 원하는 위치에 클릭합니다.",
+            "4단계: 너비와 투명도를 조절한 뒤 바로 내려받습니다."
+          ]
+        },
+        {
+          "heading": "실전 활용: 청구서, 비자 사진, QR, 수료증",
+          "paragraphs": [
+            "프리랜서는 청구서 상단에 투명 PNG 로고를 넣고 하단에 불투명도 100% 결제 QR을 두어 모바일 스캔을 편하게 만듭니다. 비자나 장학금 신청서에도 종이 출력·부착 없이 잘라둔 증명사진을 깔끔하게 넣을 수 있습니다.",
+            "전송 전 100% 배율로 확인하고 QR 주변에 흰 여백을 남기세요. 고해상도 사진 때문에 파일이 커지면 [PDF 압축](/compress-pdf)으로 줄이고, 기존 그림을 추출할 땐 [PDF를 이미지로](/pdf-to-image)를 활용하세요."
+          ]
+        },
+        {
+          "heading": "증명사진과 미공개 자료의 로컬 보안",
+          "paragraphs": [
+            "여권 사진, 직인, 신제품 이미지는 모두 브라우저 RAM 안에서만 결합되어 외부 서버로 올라가지 않으며 탭을 닫는 즉시 임시 복사본이 사라집니다. 본문 텍스트도 벡터 상태로 그대로 유지되므로 안심하고 사용하세요.",
+            "청구서, 신청서, 수료증을 최종 발송하기 전에 삽입한 이미지가 필수 입력 문구나 서명란을 가리지 않았는지 꼭 살펴보세요. 결제용 QR 코드는 인쇄 전 스마트폰 카메라로 실제 화면을 비추어 인식 속도를 확인하는 것이 안전합니다. 로고나 증명사진이 바뀔 수 있으므로 원본 PDF와 투명 PNG 파일은 별도 폴더에 정리해 두면 필요할 때 몇 초 만에 다시 만들 수 있습니다. 또한 여러 페이지에 서로 다른 그림을 배치해도 본문 벡터 글꼴은 선명하게 유지되어 인쇄 품질이 떨어지지 않고, 모든 작업이 기기 내부 브라우저 메모리에서만 처리됩니다.",
+            "이 과정을 통해 워터마크 없는 선명한 결과물을 즉시 내려받을 수 있어 비즈니스 견적서나 학술 서류의 신뢰도를 높이는 데 큰 도움이 됩니다. 여러 장을 다룰 때도 원본 글자는 흐려지지 않습니다."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PNG 투명 배경이 그대로 유지되나요?",
+          "answer": "네. 실제 알파 채널이 있는 PNG는 로고 뒤에 흰 상자가 생기지 않습니다."
+        },
+        {
+          "question": "크기를 조절하면 사진이 찌그러지나요?",
+          "answer": "아니요. 너비 조절 시 가로세로 비율이 자동으로 고정됩니다."
+        },
+        {
+          "question": "페이지마다 다른 이미지를 넣을 수 있나요?",
+          "answer": "네. 대상 페이지를 바꾼 뒤 배치하고 한 파일로 내려받으면 됩니다."
+        }
+      ],
+      "conclusion": [
+        "[PDF에 이미지 추가](/add-images-to-pdf)로 청구서, 신청서, 수료증을 브라우저에서 안전하고 깔끔하게 완성하세요."
+      ],
+      "readTime": "5분 읽기"
+    },
+    "hi": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "hi",
+      "slug": "pdf-mein-image-photo-logo-kaise-lagayen",
+      "title": "PDF में इमेज, फोटो और लोगो ऑनलाइन मुफ्त कैसे जोड़ें",
+      "shortTitle": "PDF में इमेज जोड़ें",
+      "category": "संपादन गाइड",
+      "tags": [
+        "PDF में इमेज",
+        "लोगो जोड़ें",
+        "पारदर्शी PNG",
+        "QR कोड"
+      ],
+      "seoTitle": "PDF में फोटो, इमेज और लोगो मुफ्त जोड़ें — PNG सपोर्ट",
+      "seoDescription": "पारदर्शी PNG लोगो, पासपोर्ट फोटो, QR कोड या JPG को ब्राउज़र में किसी भी PDF पेज पर मुफ्त लगाएं — बिना आकार बिगाड़े और बिना अपलोड।",
+      "keywords": [
+        "pdf mein photo kaise lagaye",
+        "pdf me logo add free",
+        "PDF में इमेज जोड़ना",
+        "transparent png on pdf"
+      ],
+      "featuredImageAlt": "साफ PDF पेज पर पारदर्शी कंपनी लोगो और फोटो ग्राफिक लगाने का दृश्य",
+      "visualGuideAlt": "पारदर्शी PNG, सही अनुपात और PDF में इमेज लगाने के सामान्य उपयोगों की गाइड",
+      "visualGuideCaption": "PNG लोगो, फोटो और QR को लोकल मेमोरी में बिना अनुपात बिगाड़े और साफ वेक्टर टेक्स्ट के साथ लगाएं।",
+      "excerpt": "बिल पर लोगो लगाएं, फॉर्म में पासपोर्ट फोटो रखें या QR कोड जोड़ें — PNG पारदर्शिता और अनुपात सुरक्षित रखकर।",
+      "intro": [
+        "स्प्रेडशीट से बने इनवॉइस में अक्सर लोगो, QR या फोटो नहीं होता। एक PNG लगाने के लिए भारी सॉफ्टवेयर खोलने से टेबल बिगड़ सकती है।",
+        "[PDF में इमेज जोड़ें](/add-images-to-pdf) से ब्राउज़र में ही JPG या पारदर्शी PNG बिना वॉटरमार्क और बिना खिंचाव लगाएं।"
+      ],
+      "sections": [
+        {
+          "heading": "PDF में इमेज जोड़ें बनाम इमेज से PDF",
+          "paragraphs": [
+            "दो मिलते-जुलते टूल्स अलग काम करते हैं:"
+          ],
+          "bullets": [
+            "[PDF में इमेज जोड़ें](/add-images-to-pdf): मौजूदा PDF पेज पर लोगो, फोटो या QR स्टैम्प करें।",
+            "[इमेज से PDF](/image-to-pdf): JPG, PNG, WebP, HEIC से नए पेज बनाएं (1/2/4 ग्रिड)।",
+            "[वॉटरमार्क जोड़ें](/add-watermark): सभी पेजों पर हल्का DRAFT स्टैम्प दोहराएं।",
+            "[ऑनलाइन PDF साइन करें](/sign-pdf): तारीख सहित हस्तलिखित या टाइप हस्ताक्षर जोड़ें।"
+          ],
+          "subsections": [
+            {
+              "heading": "पारदर्शी PNG बनाम JPG फोटो",
+              "paragraphs": [
+                "लोगो, मुहर और QR के लिए असली अल्फा PNG चुनें ताकि सफेद डिब्बा न दिखे। फोटो के लिए 600–1200 px JPG हल्का रहता है।"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "4 आसान चरणों में इमेज जोड़ें",
+          "paragraphs": [
+            "डेस्कटॉप और मोबाइल पर तुरंत पूरा करें:"
+          ],
+          "bullets": [
+            "1. [PDF में इमेज जोड़ें](/add-images-to-pdf) खोलकर PDF अपलोड करें।",
+            "2. वह पेज चुनें जहां इमेज लगानी है।",
+            "3. JPG या पारदर्शी PNG अपलोड कर क्लिक से रखें।",
+            "4. चौड़ाई और ओपैसिटी सेट कर साफ PDF डाउनलोड करें।"
+          ]
+        },
+        {
+          "heading": "उपयोगी उदाहरण: बिल, वीज़ा फोटो, QR और प्रमाणपत्र",
+          "paragraphs": [
+            "फ्रीलांसर बिल के ऊपर PNG लोगो और नीचे 100% ओपैसिटी वाला पेमेंट QR लगाते हैं ताकि ग्राहक तुरंत स्कैन कर सकें। छात्र और वीज़ा आवेदक प्रिंट कर चिपकाए बिना अपनी क्रॉप फोटो सीधे बॉक्स में जोड़ते हैं।",
+            "भेजने से पहले 100% ज़ूम पर चेक करें और QR के आसपास सफेद जगह छोड़ें। फाइल बड़ी हो जाए तो [PDF कंप्रेस करें](/compress-pdf) से हल्की करें; पुरानी इमेज निकालने हेतु [PDF से इमेज](/pdf-to-image) उपयोग करें।"
+          ]
+        },
+        {
+          "heading": "निजी फोटो और लोगो की लोकल सुरक्षा",
+          "paragraphs": [
+            "पासपोर्ट फोटो, मुहर और अप्रकाशित ग्राफिक्स पूरी तरह ब्राउज़र RAM में रहते हैं और किसी सर्वर पर नहीं भेजे जाते। टैब बंद करते ही अस्थायी डेटा मिट जाता है।",
+            "बिल, आवेदन या प्रमाणपत्र भेजने से पहले देख लें कि कोई इमेज ज़रूरी टेक्स्ट को न ढके और QR कोड फोन से तुरंत स्कैन हो सके। मूल PDF की साफ कॉपी सुरक्षित रखें ताकि भविष्य में लोगो या फोटो बदलना सेकंडों का काम रहे।"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "क्या PNG पारदर्शिता बनी रहती है?",
+          "answer": "हाँ। असली अल्फा PNG लोगो के पीछे सफेद बॉक्स नहीं छोड़ता।"
+        },
+        {
+          "question": "क्या साइज बदलने से फोटो खिंच जाती है?",
+          "answer": "नहीं। चौड़ाई बदलने पर अनुपात अपने-आप सुरक्षित रहता है।"
+        },
+        {
+          "question": "क्या अलग-अलग पेज पर अलग इमेज लगा सकते हैं?",
+          "answer": "हाँ। हर बार पेज चुनकर लगाएं और एक ही PDF डाउनलोड करें।"
+        }
+      ],
+      "conclusion": [
+        "[PDF में इमेज जोड़ें](/add-images-to-pdf) से बिल, फॉर्म और प्रमाणपत्र आसानी से लोकल तैयार करें।"
+      ],
+      "readTime": "5 मिनट पठन"
+    },
+    "tr": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "tr",
+      "slug": "pdf-resim-logo-fotograf-ekleme-ucretsiz",
+      "title": "PDF’e ücretsiz resim, fotoğraf ve logo ekleme rehberi",
+      "shortTitle": "PDF’e Resim Ekle",
+      "category": "Düzenleme Rehberleri",
+      "tags": [
+        "PDF resim ekle",
+        "Logo ekle",
+        "Şeffaf PNG",
+        "QR kodu"
+      ],
+      "seoTitle": "PDF’e resim, fotoğraf ve logo ücretsiz ekle",
+      "seoDescription": "Tarayıcıda şeffaf PNG logo, vesikalık fotoğraf, QR kodu veya JPG görselleri oran bozulmadan ve yükleme yapmadan herhangi bir PDF sayfasına ekleyin.",
+      "keywords": [
+        "pdf resim ekleme ucretsiz",
+        "pdf logo koyma online",
+        "pdf fotograf ekleme",
+        "seffaf png pdf"
+      ],
+      "featuredImageAlt": "Temiz bir PDF sayfasına şeffaf şirket logosu ve grafik fotoğraf yerleştirme görünümü",
+      "visualGuideAlt": "PNG şeffaflığı, kilitli oran ve yaygın kullanım örneklerini gösteren görsel rehber",
+      "visualGuideCaption": "Şeffaf PNG logo, portre ve QR kodları yerel bellekte oranı koruyarak yerleştirin.",
+      "excerpt": "Faturaya logo, forma vesikalık fotoğraf veya ödeme QR kodu ekleyin — PNG şeffaflığı ve oranı korunarak.",
+      "intro": [
+        "Tablodan dışa aktarılan fatura ve tekliflerde çoğu zaman logo, QR kod veya fotoğraf eksiktir. Tek bir PNG için ağır tasarım yazılımı açmak tabloları kaydırabilir.",
+        "[PDF’e Resim Ekle](/add-images-to-pdf) ile tarayıcıda JPG veya şeffaf PNG’leri filigransız ve bozulma olmadan istediğiniz sayfaya yerleştirebilirsiniz."
+      ],
+      "sections": [
+        {
+          "heading": "PDF’e Resim Ekle ile Görselden PDF farkı",
+          "paragraphs": [
+            "Benzer adlara sahip bu iki araç farklı işler yapar:"
+          ],
+          "bullets": [
+            "[PDF’e Resim Ekle](/add-images-to-pdf): mevcut PDF sayfasına logo, foto veya QR ekler.",
+            "[Görselden PDF](/image-to-pdf): JPG, PNG, WebP veya HEIC’ten yeni sayfalar üretir (1/2/4 ızgara).",
+            "[Filigran Ekle](/add-watermark): tüm sayfalara yarı şeffaf TASLAK damgası basar.",
+            "[PDF İmzala](/sign-pdf): tarihli el yazısı veya yazılı imza ekler."
+          ],
+          "subsections": [
+            {
+              "heading": "Şeffaf PNG vs JPG seçimi",
+              "paragraphs": [
+                "Logo, kaşe ve QR için renkli antetlerde beyaz kutu bırakmayan şeffaf PNG kullanın. Vesikalık ve ürün fotoğraflarında 600–1200 px JPG dosyayı hafif tutar."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Dört adımda görsel yerleştirme",
+          "paragraphs": [
+            "Bilgisayar ve mobilde kurulumsuz tamamlayın:"
+          ],
+          "bullets": [
+            "1. [PDF’e Resim Ekle](/add-images-to-pdf) aracında PDF’i açın.",
+            "2. Hedef sayfa küçük resmini seçin.",
+            "3. JPG veya şeffaf PNG yükleyip sayfaya tıklayın.",
+            "4. Genişlik ile opaklığı ayarlayıp indirin."
+          ]
+        },
+        {
+          "heading": "Gerçek kullanımlar: fatura, vize, QR ve sertifika",
+          "paragraphs": [
+            "Serbest çalışanlar fatura üstüne PNG logo ve alt köşeye %100 opak ödeme QR’ı koyarak hızlı mobil tarama sağlar. Vize veya burs başvurularında da çıktı alıp yapıştırmadan kırpılmış fotoğrafı doğrudan kutuya yerleştirebilirsiniz.",
+            "Göndermeden önce %100 ölçekte kontrol edip QR çevresinde beyaz boşluk bırakın. Dosya büyürse [PDF Sıkıştır](/compress-pdf) ile küçültün; eski görselleri almak için [PDF’ten Görsele](/pdf-to-image) kullanın."
+          ]
+        },
+        {
+          "heading": "Kimlik fotoğrafları ve taslaklarda yerel gizlilik",
+          "paragraphs": [
+            "Pasaport fotoğrafları, resmi kaşeler ve yayımlanmamış ürünler yalnızca tarayıcı RAM belleğinde işlenir; sunucuya gönderilmez ve sekme kapanınca silinir.",
+            "Fatura, başvuru formu veya sertifika göndermeden önce eklenen görsellerin önemli alanları kapatmadığını ve ödeme QR kodunun telefon kamerasıyla kolayca okunduğunu mutlaka doğrulayın. İleride logo, vesikalık fotoğraf ya da kaşe güncellerken baştan uğraşmamak için orijinal temiz PDF dosyasını şablon olarak saklayın. Tüm birleştirme işlemi tarayıcınızın yerel belleğinde yapıldığından yüksek kaliteli metinler bozulmaz ve gizli belgeleriniz hiçbir üçüncü taraf sunucusuna aktarılmaz.",
+            "Bu yöntemle filigransız ve net belgeleri saniyeler içinde hazırlayabilirsiniz. Çok sayfalı tekliflerde, sertifikalarda veya başvurularda logo oranları daima düzgün kalır ve profesyonel görünüm korunur. Ekstra program kurmak ya da hesap açmak gerekmez."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "PNG şeffaflığı korunur mu?",
+          "answer": "Evet. Gerçek alfa kanallı PNG logolar arkasında beyaz kutu bırakmaz."
+        },
+        {
+          "question": "Yeniden boyutlandırırken görüntü bozulur mu?",
+          "answer": "Hayır. Genişlik ayarı doğal en-boy oranını otomatik kilitler."
+        },
+        {
+          "question": "Farklı sayfalara ayrı görseller ekleyebilir miyim?",
+          "answer": "Evet. Her görselden önce sayfayı seçin ve tek PDF indirin."
+        }
+      ],
+      "conclusion": [
+        "[PDF’e Resim Ekle](/add-images-to-pdf) ile fatura, form ve sertifikaları yerelde profesyonelce tamamlayın."
+      ],
+      "readTime": "5 dk okuma"
+    },
+    "pl": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "pl",
+      "slug": "dodawanie-obrazow-logo-zdjec-do-pdf-za-darmo",
+      "title": "Jak za darmo dodać obrazy, zdjęcia i logo do PDF",
+      "shortTitle": "Dodaj obrazy do PDF",
+      "category": "Poradniki edycji",
+      "tags": [
+        "Dodaj obraz PDF",
+        "Logo PDF",
+        "Przezroczysty PNG",
+        "Kod QR"
+      ],
+      "seoTitle": "Dodaj obrazy, zdjęcia i logo do PDF za darmo",
+      "seoDescription": "Wstawiaj przezroczyste logo PNG, zdjęcia dowodowe, kody QR i JPG na dowolną stronę PDF za darmo w przeglądarce z zachowaniem proporcji.",
+      "keywords": [
+        "dodaj obraz do pdf za darmo",
+        "wstaw logo do pdf",
+        "wklej zdjecie do pdf",
+        "przezroczysty png pdf"
+      ],
+      "featuredImageAlt": "Umieszczanie przezroczystego logo PNG i grafiki zdjęciowej na czystej stronie PDF",
+      "visualGuideAlt": "Poradnik wizualny o przezroczystości PNG, blokadzie proporcji i zastosowaniach w PDF",
+      "visualGuideCaption": "Osadzaj logo PNG, portrety i QR lokalnie, zachowując proporcje i ostry tekst wektorowy.",
+      "excerpt": "Wstaw logo na fakturze, wklej zdjęcie do formularza lub dodaj kod QR z zachowaniem przezroczystości PNG.",
+      "intro": [
+        "Faktury i kosztorysy z arkuszy często nie mają logo, QR do płatności ani zdjęcia. Otwieranie ciężkich programów dla jednego PNG łatwo przesuwa tabele.",
+        "Dzięki [Dodaj obrazy do PDF](/add-images-to-pdf) wklejasz JPG lub przezroczyste PNG w przeglądarce bez znaku wodnego i zniekształceń."
+      ],
+      "sections": [
+        {
+          "heading": "Dodaj obrazy do PDF a Obraz do PDF",
+          "paragraphs": [
+            "Dwie podobne nazwy rozwiązują różne potrzeby:"
+          ],
+          "bullets": [
+            "[Dodaj obrazy do PDF](/add-images-to-pdf): nanosi logo, foto lub QR na istniejący PDF.",
+            "[Obraz do PDF](/image-to-pdf): tworzy nowe strony z JPG, PNG, WebP lub HEIC (1/2/4 na arkusz).",
+            "[Dodaj znak wodny](/add-watermark): powtarza półprzezroczystą pieczątkę KOPIA na każdej stronie.",
+            "[Podpisz PDF online](/sign-pdf): dodaje podpis odręczny lub tekstowy z datą."
+          ],
+          "subsections": [
+            {
+              "heading": "Przezroczysty PNG czy JPG",
+              "paragraphs": [
+                "Do logo, pieczęci i kodów QR wybieraj prawdziwy alfa PNG bez białego prostokąta. Do portretów i zdjęć produktów lekki JPG (600–1200 px) sprawdzi się najlepiej."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cztery kroki wstawiania grafiki",
+          "paragraphs": [
+            "Na komputerze i telefonie bez instalacji:"
+          ],
+          "bullets": [
+            "1. Otwórz [Dodaj obrazy do PDF](/add-images-to-pdf) i wgraj dokument.",
+            "2. Wybierz właściwą stronę.",
+            "3. Załaduj JPG lub przezroczysty PNG i kliknij miejsce.",
+            "4. Ustaw szerokość oraz krycie i pobierz PDF."
+          ]
+        },
+        {
+          "heading": "Przykłady: faktury, wizy, QR i certyfikaty",
+          "paragraphs": [
+            "Freelancerzy umieszczają logo PNG w nagłówku faktury oraz QR do płatności (100% krycia) w stopce do szybkiego skanowania. Osoby składające wnioski wizowe wstawiają przycięte zdjęcie bez drukowania i klejenia.",
+            "Przed wysyłką sprawdź podgląd w skali 100% i zostaw biały margines wokół QR. Gdy zdjęcia powiększą plik, użyj [Kompresuj PDF](/compress-pdf). Stare grafiki wyodrębnisz w [PDF na obraz](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Lokalna prywatność zdjęć i materiałów",
+          "paragraphs": [
+            "Zdjęcia do paszportu, pieczątki i niepublikowane projekty pozostają wyłącznie w pamięci RAM przeglądarki i znikają po zamknięciu karty.",
+            "Przed wysłaniem faktury, wniosku czy certyfikatu upewnij się, że wstawione grafiki nie zasłaniają ważnych pól tekstowych, a kod QR bez problemu skanuje się telefonem. Warto zachować czystą kopię źródłowego pliku PDF oraz logo PNG z przezroczystością, aby w razie potrzeby błyskawicznie podmienić zdjęcie lub pieczątkę lokalnie. Dzięki temu zachowasz spójny profesjonalny wygląd dokumentów bez wysyłania wrażliwych plików na zewnętrzne serwery.",
+            "Dzięki temu bez trudu przygotujesz przejrzyste, pozbawione znaków wodnych pliki gotowe do druku lub wysyłki mailowej. Wszystkie napisy na stronie pozostają ostre i możliwe do wyszukania."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Czy przezroczystość PNG zostaje zachowana?",
+          "answer": "Tak. Prawdziwe PNG z kanałem alfa nie tworzą białej ramki pod logo."
+        },
+        {
+          "question": "Czy skalowanie rozciąga obraz?",
+          "answer": "Nie. Proporcje szerokości i wysokości są blokowane automatycznie."
+        },
+        {
+          "question": "Czy mogę dodać różne obrazy na kilku stronach?",
+          "answer": "Tak. Przed każdym dodaniem wybierz stronę i wyeksportuj jeden PDF."
+        }
+      ],
+      "conclusion": [
+        "Uzupełniaj faktury, wnioski i certyfikaty lokalnie za pomocą [Dodaj obrazy do PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 min czytania"
+    },
+    "id": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "id",
+      "slug": "tambah-gambar-logo-foto-ke-pdf-gratis",
+      "title": "Cara Menambahkan Gambar, Foto, dan Logo ke PDF Gratis",
+      "shortTitle": "Tambah Gambar ke PDF",
+      "category": "Panduan Pengeditan",
+      "tags": [
+        "Tambah Gambar PDF",
+        "Logo di PDF",
+        "PNG Transparan",
+        "Kode QR"
+      ],
+      "seoTitle": "Tambah Gambar, Foto & Logo ke PDF Gratis — PNG",
+      "seoDescription": "Sisipkan logo PNG transparan, pasfoto, kode QR, atau JPG ke halaman PDF mana saja gratis di browser dengan rasio tetap tanpa unggahan.",
+      "keywords": [
+        "tambah gambar ke pdf gratis",
+        "sisipkan logo di pdf",
+        "tempel foto ke pdf online",
+        "png transparan pdf"
+      ],
+      "featuredImageAlt": "Penempatan logo PNG transparan dan foto grafis di atas halaman PDF yang rapi",
+      "visualGuideAlt": "Panduan visual transparansi PNG, penguncian rasio, dan contoh penggunaan di PDF",
+      "visualGuideCaption": "Sematkan logo PNG, potret, dan QR secara lokal dengan rasio utuh serta teks tajam.",
+      "excerpt": "Pasang logo di faktur, tempel pasfoto di formulir, atau sisipkan kode QR dengan transparansi PNG dan rasio terjaga.",
+      "intro": [
+        "Faktur dan penawaran dari spreadsheet sering keluar tanpa logo, QR pembayaran, atau foto identitas. Membuka aplikasi desain berat untuk satu PNG bisa menggeser tabel.",
+        "Lewat [Tambah Gambar ke PDF](/add-images-to-pdf), Anda menempatkan JPG atau PNG transparan di halaman mana pun tanpa watermark atau distorsi."
+      ],
+      "sections": [
+        {
+          "heading": "Tambah Gambar ke PDF vs Gambar ke PDF",
+          "paragraphs": [
+            "Dua nama serupa namun fungsinya berbeda jauh:"
+          ],
+          "bullets": [
+            "[Tambah Gambar ke PDF](/add-images-to-pdf): menempel logo, foto, atau QR ke PDF yang sudah ada.",
+            "[Gambar ke PDF](/image-to-pdf): mengubah JPG, PNG, WebP, HEIC menjadi halaman baru (grid 1/2/4).",
+            "[Tambah Watermark](/add-watermark): mengulang cap DRAF transparan di semua halaman.",
+            "[Tanda Tangani PDF](/sign-pdf): menempatkan tanda tangan tulisan atau ketikan beserta tanggal."
+          ],
+          "subsections": [
+            {
+              "heading": "PNG Transparan vs JPG Foto",
+              "paragraphs": [
+                "Pilih PNG alfa asli untuk logo, stempel, dan QR agar tidak muncul kotak putih di kop berwarna. Pakai JPG (600–1200 px) untuk foto ringan."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Empat langkah menyisipkan gambar",
+          "paragraphs": [
+            "Cepat di laptop maupun ponsel tanpa instalasi:"
+          ],
+          "bullets": [
+            "1. Buka [Tambah Gambar ke PDF](/add-images-to-pdf) lalu pilih PDF.",
+            "2. Pilih halaman tujuan.",
+            "3. Unggah JPG atau PNG transparan lalu klik lokasi.",
+            "4. Atur lebar dan opasitas kemudian unduh hasilnya."
+          ]
+        },
+        {
+          "heading": "Contoh Nyata: Faktur, Visa, QR, dan Sertifikat",
+          "paragraphs": [
+            "Freelancer menaruh logo PNG di header faktur serta QR pembayaran 100% solid di footer agar mudah dipindai. Pelamar visa dan beasiswa cukup menyisipkan pasfoto terpotong tanpa mencetak dan menempel kertas.",
+            "Periksa pada zoom 100% dan sisakan ruang putih di sekitar QR. Bila ukuran membesar, rapikan lewat [Kompres PDF](/compress-pdf). Untuk mengambil gambar lama gunakan [PDF ke Gambar](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Privasi Lokal untuk Pasfoto dan Aset Rahasia",
+          "paragraphs": [
+            "Foto paspor, stempel resmi, dan aset belum rilis tetap di RAM browser tanpa diunggah ke server serta hilang saat tab ditutup.",
+            "Sebelum mengirim faktur, formulir resmi, atau sertifikat, pastikan gambar yang disisipkan tidak menutupi teks penting dan kode QR dapat dipindai dengan lancar menggunakan kamera ponsel. Simpan pula salinan bersih berkas PDF asli serta logo PNG transparan di folder terpisah agar pembaruan foto atau cap di masa depan cukup memakan beberapa detik secara lokal. Karena proses berlangsung penuh di browser, teks asli tetap tajam dan dokumen pribadi aman."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Apakah transparansi PNG tetap terjaga?",
+          "answer": "Ya. File PNG alfa asli tampil bersih tanpa kotak putih di belakang logo."
+        },
+        {
+          "question": "Apakah gambar jadi melar saat diubah ukurannya?",
+          "answer": "Tidak. Lebar otomatis mengunci rasio asli agar logo dan wajah tidak penyok."
+        },
+        {
+          "question": "Bisakah menempel gambar berbeda di tiap halaman?",
+          "answer": "Bisa. Ganti halaman sebelum tiap penyisipan lalu unduh satu PDF utuh."
+        }
+      ],
+      "conclusion": [
+        "Percantik faktur, formulir, dan sertifikat secara lokal lewat [Tambah Gambar ke PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 menit baca"
+    },
+    "th": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "th",
+      "slug": "phoem-rupphap-logo-bon-pdf-fri",
+      "title": "วิธีเพิ่มรูปภาพ ภาพถ่าย และโลโก้ลงใน PDF ฟรี",
+      "shortTitle": "เพิ่มรูปลง PDF",
+      "category": "คู่มือการแก้ไข",
+      "tags": [
+        "เพิ่มรูป PDF",
+        "ใส่โลโก้ PDF",
+        "PNG โปร่งใส",
+        "คิวอาร์โค้ด"
+      ],
+      "seoTitle": "เพิ่มรูปภาพ ภาพถ่าย และโลโก้ลง PDF ฟรี — รองรับ PNG",
+      "seoDescription": "วางโลโก้ PNG โปร่งใส รูปติดบัตร คิวอาร์โค้ด หรือ JPG ลงหน้า PDF ใดก็ได้ฟรีในเบราว์เซอร์ คงสัดส่วนเดิม ไร้ลายน้ำ ไม่อัปโหลด",
+      "keywords": [
+        "เพิ่มรูปใน pdf ฟรี",
+        "ใส่โลโก้ใน pdf",
+        "แปะรูปลง pdf ออนไลน์",
+        "png โปร่งใส pdf"
+      ],
+      "featuredImageAlt": "การวางโลโก้ PNG โปร่งใสและรูปภาพลงบนหน้าเอกสาร PDF ที่สะอาดตา",
+      "visualGuideAlt": "คู่มือภาพแสดงความโปร่งใสของ PNG การล็อกสัดส่วน และตัวอย่างการใช้งานจริง",
+      "visualGuideCaption": "ฝังโลโก้ PNG รูปติดบัตร และ QR ในเครื่องโดยคงสัดส่วนและตัวอักษรคมชัด",
+      "excerpt": "ใส่โลโก้ในใบแจ้งหนี้ แปะรูปถ่ายในใบสมัคร หรือเพิ่ม QR ชำระเงิน โดยคงพื้นโปร่งใส PNG และสัดส่วน",
+      "intro": [
+        "ใบแจ้งหนี้จากสเปรดชีตมักขาดโลโก้หรือ QR ชำระเงิน การเปิดโปรแกรมออกแบบเพื่อใส่ PNG รูปเดียวอาจทำให้ตารางเคลื่อน",
+        "ด้วย [เพิ่มรูปลง PDF](/add-images-to-pdf) คุณวาง JPG หรือ PNG โปร่งใสได้ในเบราว์เซอร์โดยไม่บิดสัดส่วนและไร้ลายน้ำ"
+      ],
+      "sections": [
+        {
+          "heading": "ต่างจากเครื่องมือ รูปภาพเป็น PDF อย่างไร",
+          "paragraphs": [
+            "สองเครื่องมือชื่อคล้ายแต่คนละหน้าที่:"
+          ],
+          "bullets": [
+            "[เพิ่มรูปลง PDF](/add-images-to-pdf): แปะโลโก้ รูป หรือ QR ลงบนไฟล์ PDF เดิม",
+            "[รูปภาพเป็น PDF](/image-to-pdf): แปลง JPG, PNG, WebP, HEIC เป็นหน้าใหม่ (1/2/4 ช่อง)",
+            "[เพิ่มลายน้ำ](/add-watermark): ปั๊มคำว่า DRAFT โปร่งแสงทุกหน้าอัตโนมัติ",
+            "[เซ็น PDF ออนไลน์](/sign-pdf): วางลายเซ็นและวันที่"
+          ],
+          "subsections": [
+            {
+              "heading": "เลือก PNG โปร่งใส หรือ JPG",
+              "paragraphs": [
+                "โลโก้ ตราประทับ และ QR ควรใช้ PNG โปร่งใสไม่ให้เกิดกรอบขาว ส่วนรูปถ่ายใช้ JPG ขนาด 600–1200px เพื่อไม่ให้ไฟล์หนัก"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "4 ขั้นตอนวางรูปภาพ",
+          "paragraphs": [
+            "ทำได้ทั้งคอมและมือถือไม่ต้องติดตั้งแอป:"
+          ],
+          "bullets": [
+            "1. เปิด [เพิ่มรูปลง PDF](/add-images-to-pdf) แล้วเลือกไฟล์",
+            "2. เลือกหน้าที่ต้องการ",
+            "3. อัปโหลด JPG หรือ PNG โปร่งใสแล้วคลิกวาง",
+            "4. ปรับความกว้างและความทึบแล้วดาวน์โหลด"
+          ]
+        },
+        {
+          "heading": "ตัวอย่างจริง: ใบแจ้งหนี้ วีซ่า QR และเกียรติบัตร",
+          "paragraphs": [
+            "ฟรีแลนซ์นิยมวางโลโก้ PNG ด้านบนใบแจ้งหนี้และ QR ชำระเงินแบบทึบ 100% ด้านล่างเพื่อให้ลูกค้าสแกนจ่ายทันที ส่วนผู้ยื่นวีซ่าก็ใส่รูปหน้าตรงลงกรอบได้โดยไม่ต้องพิมพ์มาแปะกาว",
+            "ตรวจดูที่ 100% ก่อนส่งและเว้นขอบขาวรอบ QR หากไฟล์ใหญ่เกินไปค่อยลดด้วย [บีบอัด PDF](/compress-pdf) และดึงรูปเก่าได้ที่ [PDF เป็นรูปภาพ](/pdf-to-image)"
+          ]
+        },
+        {
+          "heading": "ความเป็นส่วนตัวสำหรับรูปบัตรและไฟล์ลับ",
+          "paragraphs": [
+            "รูปพาสปอร์ต ตราบริษัท และแบบงานใหม่จะอยู่ใน RAM เบราว์เซอร์เท่านั้น ไม่ถูกส่งขึ้นเซิร์ฟเวอร์และหายทันทีเมื่อปิดแท็บ"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "ยังเก็บพื้นหลังโปร่งใสของ PNG ได้ไหม?",
+          "answer": "ได้ ไฟล์ PNG ที่มี alpha จริงจะไม่มีกล่องขาวหลังโลโก้"
+        },
+        {
+          "question": "ปรับขนาดแล้วภาพจะยืดไหม?",
+          "answer": "ไม่ยืด เพราะความกว้างจะล็อกสัดส่วนจริงให้อัตโนมัติ"
+        },
+        {
+          "question": "ใส่รูปคนละภาพในหลายหน้าได้หรือไม่?",
+          "answer": "ได้ เปลี่ยนหน้าก่อนวางแต่ละรูปแล้วส่งออกเป็นไฟล์เดียว"
+        }
+      ],
+      "conclusion": [
+        "ทำให้ใบแจ้งหนี้ แบบฟอร์ม และเกียรติบัตรดูดีขึ้นได้ในเครื่องด้วย [เพิ่มรูปลง PDF](/add-images-to-pdf)"
+      ],
+      "readTime": "4 นาทีในการอ่าน"
+    },
+    "vi": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "vi",
+      "slug": "chen-anh-logo-hinh-vao-pdf-mien-phi",
+      "title": "Cách chèn hình ảnh, ảnh thẻ và logo vào PDF miễn phí",
+      "shortTitle": "Chèn ảnh vào PDF",
+      "category": "Hướng dẫn chỉnh sửa",
+      "tags": [
+        "Chèn ảnh PDF",
+        "Logo PDF",
+        "PNG trong suốt",
+        "Mã QR"
+      ],
+      "seoTitle": "Chèn ảnh, logo và mã QR vào PDF miễn phí",
+      "seoDescription": "Đặt logo PNG trong suốt, ảnh thẻ, mã QR hoặc JPG lên bất kỳ trang PDF nào miễn phí ngay trên trình duyệt, giữ nguyên tỷ lệ và bảo mật.",
+      "keywords": [
+        "chen anh vao pdf mien phi",
+        "chen logo vao pdf online",
+        "dan anh the vao pdf",
+        "png trong suot pdf"
+      ],
+      "featuredImageAlt": "Đặt logo PNG trong suốt và hình ảnh đồ họa lên trang PDF gọn gàng",
+      "visualGuideAlt": "Hướng dẫn trực quan về độ trong suốt PNG, khóa tỷ lệ và các ứng dụng PDF phổ biến",
+      "visualGuideCaption": "Nhúng logo PNG, chân dung và QR cục bộ mà không méo tỷ lệ hay mờ chữ vector.",
+      "excerpt": "Gắn logo vào hóa đơn, dán ảnh thẻ vào tờ khai hay chèn mã QR thanh toán với PNG trong suốt nguyên vẹn.",
+      "intro": [
+        "Hóa đơn xuất từ bảng tính thường thiếu logo, QR hay ảnh thẻ. Mở phần mềm thiết kế nặng chỉ vì một tệp PNG dễ làm lệch khung bảng.",
+        "Với [Thêm ảnh vào PDF](/add-images-to-pdf), bạn chèn JPG hoặc PNG trong suốt ngay trên trình duyệt, không méo hình và không watermark."
+      ],
+      "sections": [
+        {
+          "heading": "Khác biệt giữa Thêm ảnh vào PDF và Ảnh sang PDF",
+          "paragraphs": [
+            "Hai tên gần giống nhau nhưng khác hoàn toàn mục đích:"
+          ],
+          "bullets": [
+            "[Thêm ảnh vào PDF](/add-images-to-pdf): dán logo, ảnh hoặc QR lên PDF có sẵn.",
+            "[Ảnh sang PDF](/image-to-pdf): tạo trang PDF mới từ JPG, PNG, WebP, HEIC (1/2/4 ô).",
+            "[Thêm hình mờ](/add-watermark): đóng dấu BẢN NHÁP mờ đều trên mọi trang.",
+            "[Ký PDF online](/sign-pdf): chèn chữ ký tay hoặc chữ ký đánh máy kèm ngày."
+          ],
+          "subsections": [
+            {
+              "heading": "Chọn PNG trong suốt hay JPG",
+              "paragraphs": [
+                "Logo, con dấu và QR nên dùng PNG có kênh alpha để tránh hộp trắng trên nền màu. Ảnh chân dung và sản phẩm nên dùng JPG 600–1200 px cho nhẹ."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bốn bước chèn ảnh nhanh",
+          "paragraphs": [
+            "Thao tác gọn trên máy tính và điện thoại:"
+          ],
+          "bullets": [
+            "1. Mở [Thêm ảnh vào PDF](/add-images-to-pdf) và nạp PDF.",
+            "2. Chọn trang đích cần đặt.",
+            "3. Tải JPG hoặc PNG trong suốt rồi nhấp để đặt.",
+            "4. Chỉnh chiều rộng, độ mờ rồi tải xuống."
+          ]
+        },
+        {
+          "heading": "Ứng dụng thực tế: hóa đơn, visa, QR và chứng chỉ",
+          "paragraphs": [
+            "Freelancer đặt logo PNG đầu hóa đơn và mã QR 100% đậm dưới chân trang để khách quét trả ngay. Hồ sơ xin visa hay học bổng cũng chèn ảnh thẻ ngay trong khung mà không cần in rồi dán keo.",
+            "Kiểm tra ở mức 100% trước khi gửi và giữ lề trắng quanh QR. Nếu ảnh làm nặng tệp hãy dùng [Nén PDF](/compress-pdf). Để tách ảnh cũ dùng [PDF sang ảnh](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Bảo mật cục bộ cho ảnh cá nhân",
+          "paragraphs": [
+            "Ảnh hộ chiếu, con dấu công ty và bản vẽ chưa công bố chỉ nằm trong RAM trình duyệt, không tải lên máy chủ và tự xóa khi đóng thẻ."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có giữ được nền trong suốt PNG không?",
+          "answer": "Có. PNG có kênh alpha thật sẽ hiển thị sạch không dính viền trắng."
+        },
+        {
+          "question": "Chỉnh kích thước có bị méo ảnh không?",
+          "answer": "Không. Chiều rộng tự khóa đúng tỷ lệ gốc."
+        },
+        {
+          "question": "Có thể đặt ảnh khác nhau lên nhiều trang?",
+          "answer": "Có. Chuyển trang trước mỗi lần đặt rồi tải về một PDF duy nhất."
+        }
+      ],
+      "conclusion": [
+        "Hoàn thiện hóa đơn, biểu mẫu và chứng chỉ chuyên nghiệp ngay trên máy với [Thêm ảnh vào PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 phút đọc"
+    },
+    "sv": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "sv",
+      "slug": "lagg-till-bilder-logotyper-foton-pdf-gratis",
+      "title": "Så lägger du till bilder, foton och logotyper i en PDF gratis",
+      "shortTitle": "Lägg till bilder i PDF",
+      "category": "Redigeringsguider",
+      "tags": [
+        "Lägg till bild PDF",
+        "Logotyp PDF",
+        "Transparent PNG",
+        "QR-kod"
+      ],
+      "seoTitle": "Lägg till bilder, foton & logotyper i PDF gratis",
+      "seoDescription": "Placera transparenta PNG-loggor, passfoton, QR-koder eller JPG på valfri PDF-sida gratis i webbläsaren med låst bildproportion utan uppladdning.",
+      "keywords": [
+        "lagg till bild i pdf gratis",
+        "infoga logotyp i pdf",
+        "klistra foto i pdf",
+        "transparent png pdf"
+      ],
+      "featuredImageAlt": "Placering av en transparent PNG-logotyp och grafikbild på en ren PDF-sida",
+      "visualGuideAlt": "Visuell guide om PNG-transparens, låst bildformat och vanliga användningsområden",
+      "visualGuideCaption": "Bädda in PNG-loggor, porträtt och QR lokalt med korrekta proportioner och skarp text.",
+      "excerpt": "Lägg logotyp på fakturan, passfoto i blanketten eller QR-kod med bibehållen PNG-transparens och proportion.",
+      "intro": [
+        "Fakturor från kalkylblad saknar ofta logotyp, betal-QR eller foto. Att öppna tunga designprogram för en enda PNG flyttar lätt tabellkanter.",
+        "Med [Lägg till bilder i PDF](/add-images-to-pdf) placerar du JPG eller transparent PNG direkt i webbläsaren utan vattenstämpel."
+      ],
+      "sections": [
+        {
+          "heading": "Lägg till bilder i PDF vs Bild till PDF",
+          "paragraphs": [
+            "Två snarlika namn med olika användning:"
+          ],
+          "bullets": [
+            "[Lägg till bilder i PDF](/add-images-to-pdf): stämpla logo, foto eller QR på befintlig PDF.",
+            "[Bild till PDF](/image-to-pdf): gör nya sidor av JPG, PNG, WebP eller HEIC (1/2/4 per blad).",
+            "[Lägg till vattenstämpel](/add-watermark): upprepa UTKAST över alla sidor.",
+            "[Signera PDF online](/sign-pdf): infoga ritad eller skriven signatur med datum."
+          ],
+          "subsections": [
+            {
+              "heading": "Transparent PNG vs JPG",
+              "paragraphs": [
+                "Använd äkta alfa-PNG för loggor, sigill och QR utan vit ruta. Använd JPG (600–1200 px) för porträtt och produktfoton."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Fyra steg för att infoga grafik",
+          "paragraphs": [
+            "Enkelt på dator och mobil utan installation:"
+          ],
+          "bullets": [
+            "1. Öppna [Lägg till bilder i PDF](/add-images-to-pdf) och ladda PDF:en.",
+            "2. Välj rätt sida.",
+            "3. Ladda upp JPG eller transparent PNG och klicka.",
+            "4. Justera bredd och opacitet och ladda ner."
+          ]
+        },
+        {
+          "heading": "Verkliga användningar: fakturor, visum, QR och intyg",
+          "paragraphs": [
+            "Frilansare sätter sin PNG-logo i fakturahuvudet och en 100 % täckande betal-QR i sidfoten för snabb mobilskanning. Vid visum- eller stipendieansökan lägger du in ditt beskurna foto utan att skriva ut och limma.",
+            "Granska på 100 % zoom före utskick och lämna vit kant runt QR-koden. Om filen blir tung kan du köra [Komprimera PDF](/compress-pdf). Gamla bilder hämtar du med [PDF till bild](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Lokal integritet för ID-foton och original",
+          "paragraphs": [
+            "Passfoton, stämplar och opublicerade skisser stannar helt i webbläsarens RAM, laddas aldrig upp och rensas när fliken stängs.",
+            "Innan du skickar fakturor, ansökningar eller intyg bör du kontrollera att ingen bild täcker viktig text och att eventuella QR-koder går snabbt att skanna med mobilen. Spara alltid en ren kopia av originalfilen och din transparenta PNG-logga så att du smidigt kan uppdatera foton eller stämplar vid behov. Eftersom allt fogas samman lokalt i webbläsarens minne behåller originaltexten full vektorskärpa utan att privata filer lämnar din enhet.",
+            "Därmed får du snabbt en tydlig, vattenstämpelfri fil redo för utskrift eller delning via e-post."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Behålls PNG-transparensen?",
+          "answer": "Ja. Äkta alfa-PNG läggs in utan vit ruta bakom logotypen."
+        },
+        {
+          "question": "Tänjs bilden ut när storleken ändras?",
+          "answer": "Nej. Proportionerna låses automatiskt när du ändrar bredden."
+        },
+        {
+          "question": "Kan jag lägga olika bilder på flera sidor?",
+          "answer": "Ja. Byt sida före varje placering och hämta en samlad PDF."
+        }
+      ],
+      "conclusion": [
+        "Ge fakturor, blanketter och intyg en prydlig finish lokalt med [Lägg till bilder i PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 min läsning"
+    },
+    "ca": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "ca",
+      "slug": "afegir-imatges-logotips-fotos-pdf-gratis",
+      "title": "Com afegir imatges, fotos i logotips a un PDF gratis",
+      "shortTitle": "Afegir imatges a PDF",
+      "category": "Guies d’edició",
+      "tags": [
+        "Afegir imatges PDF",
+        "Logo PDF",
+        "PNG transparent",
+        "Codi QR"
+      ],
+      "seoTitle": "Afegir imatges, fotos i logos a PDF gratis",
+      "seoDescription": "Insereix logotips PNG transparents, fotos de carnet, codis QR o JPG a qualsevol pàgina PDF gratis al navegador mantenint proporcions.",
+      "keywords": [
+        "afegir imatge a pdf gratis",
+        "posar logo a pdf",
+        "enganxar foto en pdf",
+        "png transparent pdf"
+      ],
+      "featuredImageAlt": "Col·locació d’un logotip PNG transparent i una imatge gràfica sobre una pàgina PDF neta",
+      "visualGuideAlt": "Guia visual sobre transparència PNG, proporció bloquejada i usos habituals en PDF",
+      "visualGuideCaption": "Incrusta logotips PNG, retrats i QR en local amb proporcions exactes i text nítid.",
+      "excerpt": "Afegeix el logotip a una factura, una foto de carnet o un codi QR conservant transparència PNG i proporcions.",
+      "intro": [
+        "Moltes factures exportades de fulls de càlcul surten sense logotip, QR de pagament ni foto. Obrir programes pesants per a un PNG sovint mou les taules.",
+        "Amb [Afegir imatges a PDF](/add-images-to-pdf) insereixes JPG o PNG transparents al navegador sense marques d’aigua ni deformacions."
+      ],
+      "sections": [
+        {
+          "heading": "Afegir imatges a PDF vs Imatge a PDF",
+          "paragraphs": [
+            "Dues eines semblants pensades per a tasques distintes:"
+          ],
+          "bullets": [
+            "[Afegir imatges a PDF](/add-images-to-pdf): estampa logo, foto o QR sobre un PDF existent.",
+            "[Imatge a PDF](/image-to-pdf): crea pàgines noves des de JPG, PNG, WebP o HEIC (1/2/4 per full).",
+            "[Afegir marca d’aigua](/add-watermark): repeteix un segell ESBORRANY translúcid a totes les pàgines.",
+            "[Signar PDF en línia](/sign-pdf): afegeix signatures manuscrites o escrites amb data."
+          ],
+          "subsections": [
+            {
+              "heading": "PNG transparent vs JPG",
+              "paragraphs": [
+                "Fes servir PNG amb canal alfa per a logos, segells i QR sense quadre blanc. Usa JPG (600–1200 px) per a retrats lleugers."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Quatre passos per col·locar la imatge",
+          "paragraphs": [
+            "Ràpid en ordinador i mòbil sense instal·lacions:"
+          ],
+          "bullets": [
+            "1. Obre [Afegir imatges a PDF](/add-images-to-pdf) i carrega el PDF.",
+            "2. Tria la pàgina destí.",
+            "3. Puja el JPG o PNG transparent i clica on vagi.",
+            "4. Ajusta amplada i opacitat i descarrega’l."
+          ]
+        },
+        {
+          "heading": "Casos pràctics: factures, visats, QR i certificats",
+          "paragraphs": [
+            "Autònoms col·loquen el logo PNG a la capçalera i un QR de pagament al 100 % al peu perquè els clients escanegin fàcilment. Els sol·licitants de visats insereixen el retrat sense imprimir ni enganxar.",
+            "Revisa al 100 % abans d’enviar i deixa marge blanc al voltant del QR. Si pesa massa, passa-ho per [Comprimir PDF](/compress-pdf). Per extreure gràfics antics usa [PDF a imatge](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Privadesa local per a retrats i actius",
+          "paragraphs": [
+            "Fotos de passaport, segells oficials i maquetes resten únicament a la RAM del navegador sense pujar-se al núvol i s’esborren en tancar la pestanya.",
+            "Abans d’enviar factures, sol·licituds o certificats, comprova que cap imatge tapi text essencial i que els codis QR es puguin escanejar amb facilitat des del mòbil. Desa sempre una còpia neta del PDF original i del logotip PNG transparent per actualitzar fotos o segells en segons directament en local sense exposar fitxers confidencials."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Conserva la transparència dels PNG?",
+          "answer": "Sí. Els PNG amb alfa real mantenen el fons net sense caixa blanca."
+        },
+        {
+          "question": "Es deforma en canviar la mida?",
+          "answer": "No. La proporció queda bloquejada automàticament en ajustar l’amplada."
+        },
+        {
+          "question": "Puc afegir imatges diferents a diverses pàgines?",
+          "answer": "Sí. Selecciona cada pàgina abans d’inserir i baixa un sol PDF."
+        }
+      ],
+      "conclusion": [
+        "Dona un acabat professional a factures, formularis i certificats en local amb [Afegir imatges a PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 min de lectura"
+    },
+    "bg": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "bg",
+      "slug": "dobavyane-izobrazheniya-logo-snimki-pdf-bezplatno",
+      "title": "Как да добавите изображения, снимки и лого в PDF безплатно",
+      "shortTitle": "Добавяне на снимки PDF",
+      "category": "Редактиране на PDF",
+      "tags": [
+        "Добави снимка PDF",
+        "Лого в PDF",
+        "Прозрачен PNG",
+        "QR код"
+      ],
+      "seoTitle": "Добави изображения, снимки и лого в PDF безплатно",
+      "seoDescription": "Поставяйте прозрачни PNG лога, снимки за документи, QR кодове или JPG върху всяка PDF страница безплатно с точни пропорции.",
+      "keywords": [
+        "dobavyane na snimka v pdf bezplatno",
+        "logo v pdf online",
+        "dobavi izobrazhenie pdf",
+        "prozrachen png pdf"
+      ],
+      "featuredImageAlt": "Поставяне на прозрачно фирмено лого PNG и графика върху чиста PDF страница",
+      "visualGuideAlt": "Визуално ръководство за PNG прозрачност, пропорции и практични приложения в PDF",
+      "visualGuideCaption": "Вграждайте PNG лога, портрети и QR локално с точни пропорции и остър текст.",
+      "excerpt": "Добавете лого на фактура, снимка във формуляр или QR код със запазена PNG прозрачност.",
+      "intro": [
+        "Фактурите от таблици често нямат лого, платежен QR или снимка. Отварянето на тежки програми за един PNG лесно размества таблиците.",
+        "С [Добавяне на изображения в PDF](/add-images-to-pdf) слагате JPG или прозрачен PNG в браузъра без воден знак и изкривяване."
+      ],
+      "sections": [
+        {
+          "heading": "Добавяне в PDF срещу Изображение към PDF",
+          "paragraphs": [
+            "Две близки имена за различни задачи:"
+          ],
+          "bullets": [
+            "[Добавяне на изображения в PDF](/add-images-to-pdf): слага лого, снимка или QR върху готов PDF.",
+            "[Изображение към PDF](/image-to-pdf): създава нови страници от JPG, PNG, WebP или HEIC.",
+            "[Воден знак](/add-watermark): повтаря блед печат ЧЕРНОВА на всяка страница.",
+            "[Подпиши PDF](/sign-pdf): добавя подпис с дата."
+          ],
+          "subsections": [
+            {
+              "heading": "Прозрачен PNG или JPG",
+              "paragraphs": [
+                "Използвайте истински алфа PNG за лога, печати и QR без бяла кутия. JPG (600–1200 px) е по-лек за портрети."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Четири стъпки за вмъкване",
+          "paragraphs": [
+            "Бързо на компютър и телефон без инсталация:"
+          ],
+          "bullets": [
+            "1. Отворете [Добавяне на изображения в PDF](/add-images-to-pdf) и качете файла.",
+            "2. Изберете целевата страница.",
+            "3. Качете JPG или прозрачен PNG и кликнете мястото.",
+            "4. Настройте ширина и прозрачност и свалете."
+          ]
+        },
+        {
+          "heading": "Практични примери: фактури, визи, QR и грамоти",
+          "paragraphs": [
+            "Специалистите поставят PNG лого в горната част на фактурата и 100% плътен QR код долу за бързо сканиране. Кандидатите за виза добавят снимка без печат и лепене.",
+            "Проверете на 100% увеличение и оставете бяла рамка около QR. Тежките файлове свийте в [Компресиране на PDF](/compress-pdf). Стари графики извлечете с [PDF към изображение](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Локална поверителност за снимки и печати",
+          "paragraphs": [
+            "Паспортни снимки, фирмени печати и нови проекти остават в RAM паметта без качване на сървър и изчезват при затваряне на раздела.",
+            "Преди да изпратите фактури, заявления или сертификати, проверете дали поставените изображения не покриват важен текст и дали QR кодът се сканира лесно с телефон. Винаги пазете чисто копие на оригиналния PDF и прозрачното PNG лого, за да можете при нужда бързо да обновите снимка или печат директно в браузъра. Всичко остава в локалната памет без качване на лични документи към външни сървъри и без загуба на острота на текста.",
+            "По този начин получавате чисти документи без водни знаци, готови за печат или споделяне по имейл. Оригиналните текстове и таблици остават остри и напълно четими на всяко устройство."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Запазва ли се прозрачността на PNG?",
+          "answer": "Да. Истинските PNG с алфа канал нямат бял фон зад логото."
+        },
+        {
+          "question": "Разтяга ли се изображението при мащабиране?",
+          "answer": "Не. Съотношението на страните се заключва автоматично."
+        },
+        {
+          "question": "Мога ли да сложа различни снимки на няколко страници?",
+          "answer": "Да. Избирайте страницата преди всяко добавяне и свалете един PDF."
+        }
+      ],
+      "conclusion": [
+        "Оформяйте фактури, заявления и грамоти професионално в [Добавяне на изображения в PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 мин четене"
+    },
+    "el": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "el",
+      "slug": "prosthiki-eikonon-logo-fotografion-pdf-dorean",
+      "title": "Πώς να προσθέσετε εικόνες, φωτογραφίες και λογότυπα σε PDF δωρεάν",
+      "shortTitle": "Προσθήκη εικόνων PDF",
+      "category": "Οδηγοί επεξεργασίας",
+      "tags": [
+        "Προσθήκη εικόνας PDF",
+        "Λογότυπο PDF",
+        "Διαφανές PNG",
+        "QR code"
+      ],
+      "seoTitle": "Προσθήκη εικόνων, φωτογραφιών & logo σε PDF δωρεάν",
+      "seoDescription": "Τοποθετήστε διαφανή PNG λογότυπα, φωτογραφίες ταυτότητας, QR ή JPG σε οποιαδήποτε σελίδα PDF δωρεάν με κλειδωμένη αναλογία στον browser.",
+      "keywords": [
+        "prosthiki eikonas se pdf dorean",
+        "logo se pdf online",
+        "fotografia se pdf",
+        "diafanes png pdf"
+      ],
+      "featuredImageAlt": "Τοποθέτηση διαφανούς λογοτύπου PNG και γραφικού σε καθαρή σελίδα PDF",
+      "visualGuideAlt": "Οπτικός οδηγός διαφάνειας PNG, σταθερής αναλογίας και κοινών χρήσεων σε PDF",
+      "visualGuideCaption": "Ενσωματώστε PNG λογότυπα, πορτρέτα και QR τοπικά με σωστές αναλογίες και ευκρινές κείμενο.",
+      "excerpt": "Προσθέστε λογότυπο σε τιμολόγιο, φωτογραφία σε αίτηση ή QR πληρωμής διατηρώντας διαφάνεια PNG.",
+      "intro": [
+        "Τιμολόγια από υπολογιστικά φύλλα συχνά δεν έχουν λογότυπο, QR ή φωτογραφία. Το άνοιγμα βαριών προγραμμάτων για ένα PNG συχνά μετακινεί πίνακες.",
+        "Με το [Προσθήκη εικόνων σε PDF](/add-images-to-pdf) βάζετε JPG ή διαφανές PNG απευθείας στον browser χωρίς υδατογράφημα."
+      ],
+      "sections": [
+        {
+          "heading": "Προσθήκη εικόνων σε PDF έναντι Εικόνα σε PDF",
+          "paragraphs": [
+            "Δύο παρόμοια ονόματα με διαφορετικό σκοπό:"
+          ],
+          "bullets": [
+            "[Προσθήκη εικόνων σε PDF](/add-images-to-pdf): σφραγίζει logo, foto ή QR σε υπάρχον PDF.",
+            "[Εικόνα σε PDF](/image-to-pdf): δημιουργεί νέες σελίδες από JPG, PNG, WebP ή HEIC.",
+            "[Υδατογράφημα](/add-watermark): επαναλαμβάνει ημιδιαφανή σφραγίδα παντού.",
+            "[Υπογραφή PDF](/sign-pdf): εισάγει υπογραφή με ημερομηνία."
+          ],
+          "subsections": [
+            {
+              "heading": "Διαφανές PNG vs JPG",
+              "paragraphs": [
+                "Προτιμήστε PNG με άλφα για λογότυπα, σφραγίδες και QR χωρίς λευκό πλαίσιο. Το JPG (600–1200 px) κρατά τα πορτρέτα ελαφριά."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Τέσσερα βήματα τοποθέτησης",
+          "paragraphs": [
+            "Γρήγορα σε υπολογιστή και κινητό χωρίς εγκατάσταση:"
+          ],
+          "bullets": [
+            "1. Ανοίξτε το [Προσθήκη εικόνων σε PDF](/add-images-to-pdf) και φορτώστε.",
+            "2. Επιλέξτε τη σελίδα προορισμού.",
+            "3. Ανεβάστε JPG ή διαφανές PNG και κάντε κλικ.",
+            "4. Ρυθμίστε πλάτος και αδιαφάνεια και κατεβάστε."
+          ]
+        },
+        {
+          "heading": "Πρακτικές χρήσεις: τιμολόγια, βίζες, QR και πιστοποιητικά",
+          "paragraphs": [
+            "Ελεύθεροι επαγγελματίες βάζουν λογότυπο PNG στην κορυφή και QR πληρωμής 100% στο υποσέλιδο για άμεση σάρωση. Αιτούντες βίζας τοποθετούν τη φωτογραφία τους χωρίς εκτύπωση και κόλλα.",
+            "Ελέγξτε στο 100% πριν την αποστολή και αφήστε λευκό περιθώριο γύρω από το QR. Αν βαρύνει, μικρύνετε στο [Συμπίεση PDF](/compress-pdf). Για εξαγωγή παλιών εικόνων δείτε [PDF σε εικόνα](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Τοπικό απόρρητο για φωτογραφίες και σφραγίδες",
+          "paragraphs": [
+            "Φωτογραφίες διαβατηρίου, σφραγίδες και προσχέδια μένουν στη RAM του browser χωρίς αποστολή σε διακομιστές και σβήνονται όταν κλείσει η καρτέλα.",
+            "Πριν στείλετε τιμολόγια, αιτήσεις ή πιστοποιητικά, βεβαιωθείτε ότι καμία εικόνα δεν καλύπτει σημαντικά πεδία και ότι ο κωδικός QR σαρώνεται εύκολα με κινητό. Κρατήστε πάντα ένα καθαρό αντίγραφο του αρχικού PDF και του διαφανούς PNG λογοτύπου ώστε να ενημερώνετε φωτογραφίες ή σφραγίδες μέσα σε δευτερόλεπτα τοπικά. Η διαδικασία μένει εξ ολοκλήρου στη μνήμη του browser διατηρώντας ευκρινές το κείμενο και προστατεύοντας τα προσωπικά σας δεδομένα.",
+            "Έτσι αποκτάτε καθαρά έγγραφα χωρίς υδατογραφήματα, έτοιμα για εκτύπωση ή άμεση αποστολή μέσω email. Τα αρχικά κείμενα και οι πίνακες παραμένουν απόλυτα ευκρινή σε κάθε οθόνη και εκτυπωτή."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Διατηρείται η διαφάνεια PNG;",
+          "answer": "Ναι. Τα PNG με πραγματικό κανάλι άλφα δεν αφήνουν λευκό κουτί πίσω από το logo."
+        },
+        {
+          "question": "Παραμορφώνεται η εικόνα στην αλλαγή μεγέθους;",
+          "answer": "Όχι. Η αναλογία πλάτους/ύψους κλειδώνει αυτόματα."
+        },
+        {
+          "question": "Μπορώ να βάλω διαφορετικές εικόνες σε πολλές σελίδες;",
+          "answer": "Ναι. Αλλάξτε σελίδα πριν από κάθε εισαγωγή και κατεβάστε ένα PDF."
+        }
+      ],
+      "conclusion": [
+        "Αναβαθμίστε τιμολόγια, αιτήσεις και πιστοποιητικά τοπικά με το [Προσθήκη εικόνων σε PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 λεπτά ανάγνωσης"
+    },
+    "uk": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "uk",
+      "slug": "dodaty-zobrazhennya-logo-foto-v-pdf-bezkoshtovno",
+      "title": "Як безкоштовно додати зображення, фото та логотип у PDF",
+      "shortTitle": "Додати фото в PDF",
+      "category": "Посібники з редагування",
+      "tags": [
+        "Додати фото PDF",
+        "Логотип PDF",
+        "Прозорий PNG",
+        "QR-код"
+      ],
+      "seoTitle": "Додати зображення, фото та логотип у PDF безкоштовно",
+      "seoDescription": "Вставляйте прозорі PNG-логотипи, фото на документи, QR-коди чи JPG на будь-яку сторінку PDF безкоштовно зі збереженням пропорцій.",
+      "keywords": [
+        "dodaty zobrazhennya v pdf bezkoshtovno",
+        "vstavuty logo v pdf",
+        "foto v pdf online",
+        "prozoryi png pdf"
+      ],
+      "featuredImageAlt": "Розміщення прозорого логотипа PNG та графічної ілюстрації на чистій сторінці PDF",
+      "visualGuideAlt": "Наочний посібник щодо прозорості PNG, пропорцій та типових сценаріїв вставки в PDF",
+      "visualGuideCaption": "Вбудовуйте PNG-логотипи, портрети й QR локально без викривлення та водяних знаків.",
+      "excerpt": "Додайте логотип на рахунок, фото в анкету або платіжний QR зі збереженням прозорості PNG.",
+      "intro": [
+        "Рахунки з таблиць часто виходять без логотипа, QR чи фото. Відкривати важкий редактор заради одного PNG незручно й ризиковано для сітки.",
+        "З [Додати зображення в PDF](/add-images-to-pdf) ви розміщуєте JPG або прозорий PNG просто в браузері без водяних знаків."
+      ],
+      "sections": [
+        {
+          "heading": "Додати зображення в PDF проти Зображення в PDF",
+          "paragraphs": [
+            "Два схожі інструменти виконують різні задачі:"
+          ],
+          "bullets": [
+            "[Додати зображення в PDF](/add-images-to-pdf): накладає лого, фото чи QR на наявний PDF.",
+            "[Зображення в PDF](/image-to-pdf): створює нові сторінки з JPG, PNG, WebP чи HEIC.",
+            "[Додати водяний знак](/add-watermark): повторює штамп ЧЕРНЕТКА на всіх аркушах.",
+            "[Підписати PDF](/sign-pdf): додає підпис із датою."
+          ],
+          "subsections": [
+            {
+              "heading": "Прозорий PNG чи JPG",
+              "paragraphs": [
+                "Обирайте PNG із каналом альфа для логотипів, печаток і QR без білої рамки. JPG (600–1200 px) легший для портретів і товарів."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Чотири кроки вставки",
+          "paragraphs": [
+            "Швидко на комп’ютері та телефоні без інсталяції:"
+          ],
+          "bullets": [
+            "1. Відкрийте [Додати зображення в PDF](/add-images-to-pdf) і завантажте файл.",
+            "2. Оберіть потрібну сторінку.",
+            "3. Додайте JPG або прозорий PNG і клацніть місце.",
+            "4. Налаштуйте ширину й прозорість та збережіть."
+          ]
+        },
+        {
+          "heading": "Практичні кейси: рахунки, візи, QR і сертифікати",
+          "paragraphs": [
+            "Фрилансери ставлять PNG-логотип у шапці рахунку та 100% чіткий платіжний QR унизу для сканування. Заявники на візу вставляють портрет без друку й клею.",
+            "Перевірте файл у масштабі 100% та залиште біле поле навколо QR. Завеликий розмір зменште у [Стиснути PDF](/compress-pdf). Старі картинки витягуйте через [PDF у зображення](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Локальна приватність фото й макетів",
+          "paragraphs": [
+            "Фотографії паспортів, печатки та неопубліковані макети лишаються в RAM браузера, не надсилаються на сервер і зникають при закритті вкладки.",
+            "Перед надсиланням рахунків, анкет або сертифікатів переконайтеся, що вставлені зображення не перекривають важливі підписи чи номери, а платіжний QR-код легко зчитується смартфоном. Збережіть чисту копію вихідного PDF і прозорий PNG-логотип, щоб за потреби за кілька секунд оновити фото чи печатку локально в браузері. Оскільки складання виконується виключно в оперативній пам’яті пристрою, текст лишається чітким, а особисті документи — у безпеці.",
+            "Завдяки цьому ви отримуєте охайні документи без водяних знаків, готові до друку або миттєвої відправки електронною поштою. Усі підписи, формули, тонкі лінії таблиць та клікабельні посилання на сторінці лишаються повністю чіткими й зручними для читання на ноутбуці та смартфоні.",
+            "Працює швидко як на комп’ютері, так і на смартфоні без реєстрації."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Чи зберігається прозорість PNG?",
+          "answer": "Так. Справжні PNG із каналом альфа не залишають білого прямокутника позаду."
+        },
+        {
+          "question": "Чи спотворюється зображення при зміні ширини?",
+          "answer": "Ні. Пропорції сторін фіксуються автоматично."
+        },
+        {
+          "question": "Чи можна додати різні картинки на кілька сторінок?",
+          "answer": "Так. Змінюйте сторінку перед кожною вставкою та збережіть один PDF."
+        }
+      ],
+      "conclusion": [
+        "Оформлюйте рахунки, анкети й сертифікати охайно та локально з [Додати зображення в PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 хв читання"
+    },
+    "ms": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "ms",
+      "slug": "tambah-imej-logo-foto-ke-pdf-percuma",
+      "title": "Cara Tambah Imej, Foto dan Logo ke PDF Percuma",
+      "shortTitle": "Tambah Imej ke PDF",
+      "category": "Panduan Suntingan",
+      "tags": [
+        "Tambah Imej PDF",
+        "Logo di PDF",
+        "PNG Lutsinar",
+        "Kod QR"
+      ],
+      "seoTitle": "Tambah Imej, Foto & Logo ke PDF Percuma — PNG",
+      "seoDescription": "Sisip logo PNG lutsinar, foto pasport, kod QR atau JPG pada mana-mana halaman PDF percuma di pelayar dengan nisbah kekal tanpa muat naik.",
+      "keywords": [
+        "tambah imej ke pdf percuma",
+        "letak logo dalam pdf",
+        "tampal foto ke pdf",
+        "png lutsinar pdf"
+      ],
+      "featuredImageAlt": "Penempatan logo PNG lutsinar dan grafik foto di atas halaman PDF kemas",
+      "visualGuideAlt": "Panduan visual ketelusan PNG, kunci nisbah aspek dan kegunaan lazim dalam PDF",
+      "visualGuideCaption": "Semat logo PNG, potret dan QR secara lokal dengan nisbah tepat serta teks tajam.",
+      "excerpt": "Letak logo pada invois, tampal foto pasport dalam borang atau tambah kod QR dengan PNG lutsinar utuh.",
+      "intro": [
+        "Invois dan sebut harga dari hamparan sering ketiadaan logo, kod QR bayaran atau foto. Membuka perisian berat untuk satu PNG mudah menggerakkan jadual.",
+        "Melalui [Tambah Imej ke PDF](/add-images-to-pdf), anda sisip JPG atau PNG lutsinar tanpa tera air dan tanpa herotan."
+      ],
+      "sections": [
+        {
+          "heading": "Tambah Imej ke PDF vs Imej ke PDF",
+          "paragraphs": [
+            "Dua nama serupa tetapi berbeza tugas:"
+          ],
+          "bullets": [
+            "[Tambah Imej ke PDF](/add-images-to-pdf): lekat logo, foto atau QR pada PDF sedia ada.",
+            "[Imej ke PDF](/image-to-pdf): cipta halaman baharu dari JPG, PNG, WebP atau HEIC (1/2/4 grid).",
+            "[Tambah Tera Air](/add-watermark): ulang cop DRAF lutcahaya pada semua halaman.",
+            "[Tandatangan PDF](/sign-pdf): tambah tandatangan bertulis atau ditaip bertarikh."
+          ],
+          "subsections": [
+            {
+              "heading": "PNG Lutsinar vs JPG Foto",
+              "paragraphs": [
+                "Guna PNG alfa tulen bagi logo, cop dan QR tanpa kotak putih atas kepala surat berwarna. JPG (600–1200 px) sesuai untuk foto ringan."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Empat langkah menyisip gambar",
+          "paragraphs": [
+            "Pantas di komputer dan telefon tanpa pemasangan:"
+          ],
+          "bullets": [
+            "1. Buka [Tambah Imej ke PDF](/add-images-to-pdf) dan muat naik PDF.",
+            "2. Pilih halaman sasaran.",
+            "3. Muat naik JPG atau PNG lutsinar lalu klik lokasi.",
+            "4. Laras lebar dan kelegapan kemudian muat turun."
+          ]
+        },
+        {
+          "heading": "Contoh Praktikal: Invois, Visa, QR dan Sijil",
+          "paragraphs": [
+            "Pekerja bebas meletak logo PNG di kepala invois serta QR bayaran 100% padat di kaki halaman agar mudah diimbas. Pemohon visa pula menyisip foto pasport tanpa mencetak dan menampal kertas.",
+            "Semak pada zum 100% dan biar sedikit ruang putih sekitar QR. Jika fail membesar, kecilkan di [Mampatkan PDF](/compress-pdf). Untuk mengeluarkan gambar lama guna [PDF ke Imej](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Privasi Lokal untuk Foto ID dan Aset",
+          "paragraphs": [
+            "Foto pasport, cop rasmi dan lakaran belum terbit kekal dalam RAM pelayar tanpa muat naik pelayan dan padam apabila tab ditutup.",
+            "Sebelum menghantar invois, borang rasmi atau sijil, pastikan tiada imej menutup maklumat penting dan kod QR pembayaran mudah diimbas dengan kamera telefon. Simpan salinan bersih PDF asal serta logo PNG lutsinar agar pengemaskinian foto atau cop pada masa hadapan dapat dibuat dalam beberapa saat secara lokal. Memandangkan keseluruhan proses dijalankan di dalam memori pelayar, teks vektor kekal tajam dan dokumen peribadi tidak dihantar ke mana-mana pelayan luar.",
+            "Dengan cara ini anda memperoleh fail bersih tanpa tera air yang sedia dicetak atau dihantar melalui e-mel."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Adakah ketelusan PNG dikekalkan?",
+          "answer": "Ya. Fail PNG alfa tulen kekal bersih tanpa kotak putih di belakang logo."
+        },
+        {
+          "question": "Adakah imej jadi herot apabila diubah saiz?",
+          "answer": "Tidak. Lebar secara automatik mengunci nisbah asal."
+        },
+        {
+          "question": "Bolehkah letak imej berbeza pada beberapa halaman?",
+          "answer": "Ya. Tukar halaman sebelum setiap sisipan lalu muat turun satu PDF."
+        }
+      ],
+      "conclusion": [
+        "Kemaskan invois, borang dan sijil secara lokal dengan [Tambah Imej ke PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 minit bacaan"
+    },
+    "cs": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "cs",
+      "slug": "pridat-obrazky-logo-fotky-do-pdf-zdarma",
+      "title": "Jak zdarma přidat obrázky, fotky a logo do PDF",
+      "shortTitle": "Přidat obrázky do PDF",
+      "category": "Úpravy PDF",
+      "tags": [
+        "Přidat obrázek PDF",
+        "Logo v PDF",
+        "Průhledný PNG",
+        "QR kód"
+      ],
+      "seoTitle": "Přidat obrázky, fotky a logo do PDF zdarma",
+      "seoDescription": "Vkládejte průhledná loga PNG, průkazové fotky, QR kódy či JPG na libovolnou stránku PDF zdarma v prohlížeči se zachováním poměru stran.",
+      "keywords": [
+        "pridat obrazek do pdf zdarma",
+        "vlozit logo do pdf",
+        "nalepit fotku do pdf",
+        "pruhledny png pdf"
+      ],
+      "featuredImageAlt": "Umístění průhledného firemního loga PNG a grafické fotky na čistou stránku PDF",
+      "visualGuideAlt": "Vizuální průvodce průhledností PNG, uzamčením poměru a použitím v PDF",
+      "visualGuideCaption": "Vkládejte PNG loga, portréty a QR kódy lokálně se správným poměrem a ostrým textem.",
+      "excerpt": "Doplňte logo na fakturu, vložte průkazovou fotku nebo QR kód při zachování průhlednosti PNG.",
+      "intro": [
+        "Faktury z tabulek často postrádají logo, platební QR či fotografii. Spouštět těžký editor kvůli jednomu PNG snadno rozhodí rozložení.",
+        "S [Přidat obrázky do PDF](/add-images-to-pdf) vložíte JPG nebo průhledný PNG v prohlížeči bez vodoznaku a zkreslení."
+      ],
+      "sections": [
+        {
+          "heading": "Přidat obrázky do PDF vs Obrázek do PDF",
+          "paragraphs": [
+            "Dva podobné názvy řeší odlišné úkoly:"
+          ],
+          "bullets": [
+            "[Přidat obrázky do PDF](/add-images-to-pdf): razítkuje logo, foto či QR na stávající PDF.",
+            "[Obrázek do PDF](/image-to-pdf): tvoří nové stránky z JPG, PNG, WebP nebo HEIC (1/2/4 na list).",
+            "[Přidat vodoznak](/add-watermark): opakuje průsvitný štítek KONCEPT na každé straně.",
+            "[Podepsat PDF](/sign-pdf): vloží podpis s datem."
+          ],
+          "subsections": [
+            {
+              "heading": "Průhledný PNG vs JPG",
+              "paragraphs": [
+                "Pro loga, razítka a QR zvolte pravý alfa PNG bez bílého obdélníku. Pro portréty a produkty stačí lehký JPG (600–1200 px)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Čtyři kroky vložení obrázku",
+          "paragraphs": [
+            "Rychle na počítači i mobilu bez instalace:"
+          ],
+          "bullets": [
+            "1. Otevřete [Přidat obrázky do PDF](/add-images-to-pdf) a nahrajte PDF.",
+            "2. Vyberte cílovou stránku.",
+            "3. Nahrajte JPG nebo průhledný PNG a klikněte na místo.",
+            "4. Upravte šířku i průhlednost a stáhněte."
+          ]
+        },
+        {
+          "heading": "Praxe: faktury, víza, QR a certifikáty",
+          "paragraphs": [
+            "Živnostníci dávají PNG logo do hlavičky faktury a 100% sytý platební QR kód do patičky pro rychlé skenování. Žadatelé o vízum zas vkládají fotku bez tisku a lepidla.",
+            "Před odesláním zkontrolujte 100% náhled a nechte bílý okraj kolem QR. Velký soubor zmenšete v [Komprimovat PDF](/compress-pdf). Staré obrázky vytáhnete přes [PDF na obrázek](/pdf-to-image)."
+          ]
+        },
+        {
+          "heading": "Lokální soukromí pro fotky a podklady",
+          "paragraphs": [
+            "Pasové fotky, firemní razítka a nepublikované návrhy zůstávají jen v RAM prohlížeče bez odeslání na server a mizí po zavření karty.",
+            "Před odesláním faktury, formuláře či certifikátu si ověřte, že vložené obrázky nezakrývají důležitý text a platební QR kód lze snadno naskenovat mobilním telefonem. Vždy si uschovejte čistou kopii původního PDF i průhledného PNG loga, abyste mohli fotku nebo razítko kdykoli během pár sekund lokálně obměnit. Protože celé vkládání probíhá výhradně v paměti prohlížeče, původní text zůstává ostrý a soukromé podklady neopouštějí vaše zařízení.",
+            "Získáte tak čisté soubory bez vodoznaků připravené k okamžitému tisku nebo odeslání e-mailem. Původní texty, tabulky i odkazy zůstávají ostré a snadno čitelné na počítači, mobilu i papíře bez nutnosti cokoli instalovat."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Zůstane průhlednost PNG zachována?",
+          "answer": "Ano. Pravé alfa PNG nenechává za logem bílý rámeček."
+        },
+        {
+          "question": "Nedeformuje se obrázek při změně velikosti?",
+          "answer": "Ne. Šířka automaticky udržuje původní poměr stran."
+        },
+        {
+          "question": "Lze přidat různé obrázky na různé stránky?",
+          "answer": "Ano. Před každým vložením přepněte stránku a exportujte jedno PDF."
+        }
+      ],
+      "conclusion": [
+        "Vylepšete faktury, formuláře a certifikáty lokálně v [Přidat obrázky do PDF](/add-images-to-pdf)."
+      ],
+      "readTime": "5 min čtení"
+    },
+    "ur": {
+      "sourceId": "art-47",
+      "sourceSlug": "add-images-to-pdf-logos-photos-guide",
+      "locale": "ur",
+      "slug": "pdf-mein-photo-logo-images-lagana-guide",
+      "title": "PDF میں تصاویر، فوٹو اور لوگو مفت شامل کرنے کا طریقہ",
+      "shortTitle": "PDF میں تصاویر لگائیں",
+      "category": "ایڈیٹنگ گائیڈز",
+      "tags": [
+        "PDF تصاویر",
+        "لوگو لگائیں",
+        "شفاف PNG",
+        "QR کوڈ"
+      ],
+      "seoTitle": "PDF میں فوٹو، تصاویر اور لوگو مفت شامل کریں",
+      "seoDescription": "شفاف PNG لوگو، پاسپورٹ فوٹو، QR کوڈ یا JPG کو براؤزر میں کسی بھی PDF صفحے پر مفت لگائیں، درست تناسب اور رازداری کے ساتھ۔",
+      "keywords": [
+        "pdf mein photo logo kaise lagayen",
+        "pdf mein image lagane ka tarika",
+        "PDF میں لوگو کیسے لگائیں",
+        "transparent png pdf"
+      ],
+      "featuredImageAlt": "صاف PDF صفحے پر شفاف کمپنی لوگو اور گرافک فوٹو لگانے کا منظر",
+      "visualGuideAlt": "شفاف PNG، تناسب کے تحفظ اور عام PDF استعمال کی بصری گائیڈ",
+      "visualGuideCaption": "PNG لوگو، تصاویر اور QR کو مقامی میموری میں درست تناسب اور واضح ٹیکسٹ کے ساتھ لگائیں۔",
+      "excerpt": "انوائس پر لوگو لگائیں، فارم میں پاسپورٹ فوٹو رکھیں یا QR کوڈ شامل کریں — شفاف PNG اور تناسب محفوظ رکھ کر۔",
+      "intro": [
+        "اسپریڈشیٹ سے بنے بلز میں اکثر لوگو، ادائیگی کا QR یا تصویر نہیں ہوتی۔ ایک PNG لگانے کے لیے بھاری سافٹ ویئر کھولنا جدول بگاڑ سکتا ہے۔",
+        "[PDF میں تصاویر شامل کریں](/add-images-to-pdf) کے ذریعے آپ براؤزر میں JPG یا شفاف PNG بغیر واٹر مارک اور بغیر کھنچاؤ لگا سکتے ہیں۔"
+      ],
+      "sections": [
+        {
+          "heading": "PDF میں تصاویر شامل کریں بمقابلہ تصویر سے PDF",
+          "paragraphs": [
+            "ملتے جلتے ناموں والے یہ دو ٹولز الگ کام کرتے ہیں:"
+          ],
+          "bullets": [
+            "[PDF میں تصاویر شامل کریں](/add-images-to-pdf): موجودہ PDF صفحے پر لوگو، تصویر یا QR لگائیں۔",
+            "[تصویر سے PDF](/image-to-pdf): JPG، PNG، WebP یا HEIC سے نئے صفحات بنائیں (1/2/4 گرڈ)۔",
+            "[واٹر مارک شامل کریں](/add-watermark): ہر صفحے پر ہلکا DRAFT مہر دہرائیں۔",
+            "[آن لائن PDF سائن کریں](/sign-pdf): تاریخ سمیت دستخط شامل کریں۔"
+          ],
+          "subsections": [
+            {
+              "heading": "شفاف PNG بمقابلہ JPG",
+              "paragraphs": [
+                "لوگو، مہر اور QR کے لیے اصلی شفاف PNG چنیں تاکہ پیچھے سفید ڈبہ نہ آئے۔ تصاویر کے لیے 600–1200 px JPG ہلکا رہتا ہے۔"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "چار آسان مراحل",
+          "paragraphs": [
+            "ڈیسک ٹاپ اور موبائل پر بغیر ایپ انسٹال کیے:"
+          ],
+          "bullets": [
+            "1. [PDF میں تصاویر شامل کریں](/add-images-to-pdf) کھول کر PDF لوڈ کریں۔",
+            "2. مطلوبہ صفحہ منتخب کریں۔",
+            "3. JPG یا شفاف PNG اپ لوڈ کر کے کلک سے رکھیں۔",
+            "4. چوڑائی اور شفافیت سیٹ کر کے ڈاؤن لوڈ کریں۔"
+          ]
+        },
+        {
+          "heading": "عملی استعمال: انوائس، ویزا، QR اور اسناد",
+          "paragraphs": [
+            "فری لانسر بل کے اوپر PNG لوگو اور نیچے 100% گہرا ادائیگی QR لگاتے ہیں تاکہ کلائنٹ فوراً اسکین کر سکیں۔ ویزا اور اسکالرشپ فارم میں پرنٹ نکال کر چپکانے کے بجائے کراپ شدہ فوٹو سیدھا رکھیں۔",
+            "بھیجنے سے پہلے 100% زوم پر دیکھیں اور QR کے گرد سفید جگہ چھوڑیں۔ فائل بھاری ہو جائے تو [PDF کمپریس کریں](/compress-pdf) چلائیں، اور پرانی تصاویر [PDF سے تصویر](/pdf-to-image) سے نکالیں۔"
+          ]
+        },
+        {
+          "heading": "شناختی تصاویر اور لوگو کی مقامی رازداری",
+          "paragraphs": [
+            "پاسپورٹ فوٹو، سرکاری مہر اور نئے ڈیزائن صرف براؤزر RAM میں پروسیس ہوتے ہیں، سرور پر نہیں جاتے اور ٹیب بند ہوتے ہی صاف ہو جاتے ہیں۔",
+            "انوائس، فارم یا اسناد بھیجنے سے پہلے دیکھ لیں کہ کوئی تصویر ضروری تحریر کو نہ چھپائے اور QR کوڈ موبائل سے فوراً اسکین ہو سکے۔"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "کیا PNG شفافیت برقرار رہتی ہے؟",
+          "answer": "جی ہاں۔ اصلی الفا PNG لوگو کے پیچھے سفید باکس نہیں چھوڑتا۔"
+        },
+        {
+          "question": "کیا سائز بدلنے سے تصویر کھنچ جاتی ہے؟",
+          "answer": "نہیں۔ چوڑائی بدلنے پر قدرتی تناسب خودکار برقرار رہتا ہے۔"
+        },
+        {
+          "question": "کیا الگ صفحات پر مختلف تصاویر لگ سکتی ہیں؟",
+          "answer": "جی ہاں۔ ہر بار صفحہ چن کر رکھیں اور ایک PDF ڈاؤن لوڈ کریں۔"
+        }
+      ],
+      "conclusion": [
+        "[PDF میں تصاویر شامل کریں](/add-images-to-pdf) سے بل، فارم اور اسناد مقامی طور پر خوبصورت بنائیں۔"
+      ],
+      "readTime": "5 منٹ مطالعہ"
+    }
+  }
+}
