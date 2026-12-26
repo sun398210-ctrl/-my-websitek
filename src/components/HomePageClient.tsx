@@ -20,7 +20,6 @@ import { useTranslations } from "next-intl";
 import { isTopTranslatedTool, useTranslatedToolLabel } from "@/i18n/useToolTranslation";
 import {
   FEATURED_TOOL_SLUGS,
-  POPULAR_TOOL_SLUGS,
   TOOLS,
   type ToolDefinition,
 } from "@/lib/tools";
@@ -38,33 +37,6 @@ export interface SerializedHomePost {
   excerpt: string;
   relatedToolSlug: string;
   relatedToolName: string;
-}
-
-function PopularToolCard({ tool }: { tool: ToolDefinition }) {
-  const { name, tagline } = useTranslatedToolLabel(tool);
-  return (
-    <Link
-      href={`/${tool.slug}`}
-      className="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-2xs hover:border-blue-400 dark:hover:border-blue-500 hover:shadow-lg hover:-translate-y-0.5 transition-all"
-    >
-      <div className="flex items-center justify-between mb-3.5">
-        <div
-          className={`flex h-11 w-11 items-center justify-center rounded-xl ${tool.iconBg} ${tool.iconColor} group-hover:scale-105 transition-transform`}
-        >
-          <ToolIcon slug={tool.slug} className="w-5 h-5" />
-        </div>
-        <span className="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-0.5 text-[10px] font-bold text-slate-600 dark:text-slate-300">
-          {tool.fromLabel} → {tool.toLabel}
-        </span>
-      </div>
-      <h3 className="text-base font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400">
-        {name}
-      </h3>
-      <p className="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400 line-clamp-2">
-        {tagline}
-      </p>
-    </Link>
-  );
 }
 
 function FeaturedToolCard({ tool }: { tool: ToolDefinition }) {
@@ -108,10 +80,6 @@ export function HomePageClient({
 }) {
   const tHome = useTranslations("home");
   const tTools = useTranslations("tools");
-
-  const popularTools = POPULAR_TOOL_SLUGS.map((slug) =>
-    TOOLS.find((t) => t.slug === slug)
-  ).filter((t): t is NonNullable<typeof t> => Boolean(t));
 
   const featuredTools = FEATURED_TOOL_SLUGS.map((slug) =>
     TOOLS.find((t) => t.slug === slug)
@@ -185,40 +153,13 @@ export function HomePageClient({
         </div>
       </section>
 
+      {/* 2. ALL 46 PDF TOOLS (iLovePDF-style Visible Grid + Category Tabs) */}
+      <div className="bg-slate-50/70 dark:bg-slate-900/40 border-b border-slate-200 dark:border-slate-800">
+        <ToolsCatalogSection />
+      </div>
+
       {/* Optional Sample Test Files Strip */}
       <SampleFilesSection />
-
-      {/* 2. POPULAR PDF TOOLS */}
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-          <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">
-              {tHome("popularEyebrow")}
-            </span>
-            <h2 className="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-              {tHome("popularTitle")}
-            </h2>
-          </div>
-          <Link
-            href="#all-tools"
-            className="inline-flex items-center gap-1.5 text-sm font-bold text-blue-600 dark:text-blue-400 hover:underline"
-          >
-            {tHome("jumpAllTools", { count: TOOLS.length })}
-            <ArrowRight className="w-4 h-4" />
-          </Link>
-        </div>
-
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {popularTools.map((tool) => (
-            <PopularToolCard key={tool.slug} tool={tool} />
-          ))}
-        </div>
-      </section>
-
-      {/* 3. ALL PDF TOOLS (INTERACTIVE SEARCH + 6 CATEGORY TABS) */}
-      <div className="bg-slate-50 dark:bg-slate-900/40 border-y border-slate-200 dark:border-slate-800">
-        <ToolsCatalogSection maxInitialAll={12} />
-      </div>
 
       {/* 4. FEATURED PDF TOOLS */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
