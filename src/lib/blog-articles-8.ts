@@ -314,6 +314,8 @@ export const EXPANSION_ARTICLES_34_TO_38: BlogPost[] = [
       "fillable PDF form editor",
       "fill out non-fillable PDF form",
       "flatten PDF form fields",
+      "fill and sign W-9 tax form PDF",
+      "fill PDF form no signup",
     ],
     relatedToolSlug: "fill-pdf-forms",
     relatedToolName: "Fill PDF Forms",

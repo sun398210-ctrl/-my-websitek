@@ -23,11 +23,11 @@ export const AI_TOOLS: ToolDefinition[] = [
     popular: true,
     featured: true,
     processingMode: "hybrid-ai",
-    searchAliases: ["summarize pdf", "tldr pdf", "executive summary pdf", "offline pdf summarizer"],
+    searchAliases: ["summarize pdf", "tldr pdf", "executive summary pdf", "offline pdf summarizer", "summarize long pdf free", "pdf tldr generator"],
     seoTitle: "AI PDF Summarizer Free — Local Offline or Cloud AI",
     seoDescription:
       "Summarize long PDF reports online free with no login. Run 100% local extractive NLP offline or consent-based Cloud AI—export Markdown, DOCX, or TXT.",
-    keywords: ["AI PDF Summarizer", "AI PDF summarizer free no login", "offline PDF summarizer", "summarize long PDF locally"],
+    keywords: ["AI PDF Summarizer", "AI PDF summarizer free no login", "offline PDF summarizer", "summarize long PDF locally", "PDF TLDR summary generator", "executive summary from PDF"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["chat-with-pdf", "pdf-to-notes", "pdf-translator", "pdf-to-text"],
     steps: [
@@ -96,11 +96,11 @@ export const AI_TOOLS: ToolDefinition[] = [
     badgeText: "Page Citations",
     featured: true,
     processingMode: "hybrid-ai",
-    searchAliases: ["ask questions about pdf", "pdf chatbot", "query pdf", "chatpdf free alternative"],
+    searchAliases: ["ask questions about pdf", "pdf chatbot", "query pdf", "chatpdf free alternative", "ask pdf questions free", "private chatpdf alternative", "pdf qa no daily limit"],
     seoTitle: "Chat With PDF Free — Page-Cited Q&A, No Account",
     seoDescription:
       "Ask questions about any PDF and get grounded, page-cited answers free. Local BM25 passage search works offline with optional consent-based LLM mode.",
-    keywords: ["Chat With PDF", "chat with PDF free no signup", "PDF Q&A page citations", "local ChatPDF alternative"],
+    keywords: ["Chat With PDF", "chat with PDF free no signup", "PDF Q&A page citations", "local ChatPDF alternative", "ask questions to PDF free", "private PDF chatbot offline"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["ai-pdf-summarizer", "pdf-to-notes", "pdf-document-analysis", "pdf-to-text"],
     steps: [
@@ -145,6 +145,10 @@ export const AI_TOOLS: ToolDefinition[] = [
         question: "Can I query multi-column academic PDFs cleanly?",
         answer: "Yes. Text extraction normalizes column reading order per page before indexing paragraphs so passages remain coherent.",
       },
+      {
+        question: "How is this different from cloud-only PDF chatbots?",
+        answer: "Unlike cloud tools that require account login or cap daily questions, our built-in BM25 passage index runs offline inside browser memory with exact page citations—and never sends files to an external LLM unless you explicitly opt in.",
+      },
     ],
   }),
 
@@ -168,11 +172,11 @@ export const AI_TOOLS: ToolDefinition[] = [
     badgeText: "20+ Languages",
     popular: true,
     processingMode: "hybrid-ai",
-    searchAliases: ["translate pdf", "ai pdf translator", "convert pdf language", "translate pdf english to urdu", "translate pdf arabic rtl"],
+    searchAliases: ["translate pdf", "ai pdf translator", "convert pdf language", "translate pdf english to urdu", "translate pdf arabic rtl", "translate pdf preserving paragraphs"],
     seoTitle: "PDF Translator Free — Spanish, Arabic, Urdu & RTL",
     seoDescription:
       "Translate PDF documents while preserving paragraphs—incl. Urdu & Arabic RTL—using on-device Chrome Translator or consent-based AI. Export DOCX or TXT.",
-    keywords: ["PDF Translator", "translate PDF free keep layout", "PDF translator English to Urdu Arabic", "RTL PDF translator"],
+    keywords: ["PDF Translator", "translate PDF free keep layout", "PDF translator English to Urdu Arabic", "RTL PDF translator", "translate PDF preserving paragraphs", "document translator Chrome API"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["pdf-to-word", "ocr-pdf", "ai-pdf-summarizer", "pdf-to-text"],
     steps: [
@@ -310,11 +314,11 @@ export const AI_TOOLS: ToolDefinition[] = [
     iconColor: "text-emerald-600 dark:text-emerald-400",
     badgeText: "XLSX / CSV / JSON",
     processingMode: "browser-only",
-    searchAliases: ["pdf table extractor", "pdf to csv", "pdf to json table", "pdf to markdown table"],
+    searchAliases: ["pdf table extractor", "pdf to csv", "pdf to json table", "pdf to markdown table", "bank statement table extractor", "pdf to csv converter free"],
     seoTitle: "Extract PDF Tables Free — CSV, XLSX, JSON & Markdown",
     seoDescription:
       "Detect and preview PDF table rows locally, then export clean CSV, Excel (.xlsx), JSON, or Markdown files free. Zero uploads for financial records.",
-    keywords: ["Extract tables from PDF", "extract PDF tables to CSV JSON", "PDF to Markdown table", "PDF table extractor no upload"],
+    keywords: ["Extract tables from PDF", "extract PDF tables to CSV JSON", "PDF to Markdown table", "PDF table extractor no upload", "bank statement table extractor", "PDF to CSV converter free"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["pdf-to-excel", "excel-to-pdf", "pdf-document-analysis", "pdf-to-text"],
     steps: [
@@ -388,11 +392,11 @@ export const AI_TOOLS: ToolDefinition[] = [
     badgeText: "Tesseract WASM",
     featured: true,
     processingMode: "browser-only",
-    searchAliases: ["searchable pdf", "scanned pdf to text", "optical character recognition pdf", "urdu ocr pdf", "hindi ocr pdf", "arabic ocr pdf"],
+    searchAliases: ["searchable pdf", "scanned pdf to text", "optical character recognition pdf", "urdu ocr pdf", "hindi ocr pdf", "arabic ocr pdf", "make scanned pdf searchable", "convert image pdf to searchable pdf"],
     seoTitle: "OCR PDF Free — Searchable PDF (EN, UR, AR, HI & More)",
     seoDescription:
       "Make scanned PDFs searchable free using local Tesseract WASM OCR—English, Urdu, Arabic, Hindi, Spanish, French, German & Chinese. Zero uploads.",
-    keywords: ["OCR PDF", "OCR PDF free searchable PDF", "Urdu Arabic Hindi OCR PDF", "Tesseract OCR browser no upload"],
+    keywords: ["OCR PDF", "OCR PDF free searchable PDF", "Urdu Arabic Hindi OCR PDF", "Tesseract OCR browser no upload", "make scanned PDF searchable free", "convert image PDF to searchable PDF"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["image-to-text", "pdf-to-word", "pdf-to-text", "pdf-translator"],
     steps: [

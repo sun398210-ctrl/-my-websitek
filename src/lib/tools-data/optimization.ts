@@ -23,11 +23,11 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
     popular: true,
     featured: true,
     processingMode: "browser-only",
-    searchAliases: ["reduce pdf file size", "optimize pdf", "shrink pdf", "pdf compressor", "compress pdf to 100kb", "compress pdf to 200kb", "compress pdf to 500kb"],
+    searchAliases: ["reduce pdf file size", "optimize pdf", "shrink pdf", "pdf compressor", "compress pdf to 100kb", "compress pdf to 200kb", "compress pdf to 500kb", "compress pdf to 1mb", "compress pdf for email", "compress pdf without losing quality"],
     seoTitle: "Compress PDF to 100KB, 200KB or 500KB Free — No Upload",
     seoDescription:
       "Compress PDFs to 100 KB, 200 KB, 500 KB, or custom KB limits online free. Lossless, balanced, or target-size optimization locally in browser—no uploads.",
-    keywords: ["Compress PDF", "compress PDF to 100KB", "compress PDF to 200KB", "reduce PDF file size no upload", "optimize PDF free"],
+    keywords: ["Compress PDF", "compress PDF to 100KB", "compress PDF to 200KB", "reduce PDF file size no upload", "optimize PDF free", "compress PDF for email", "compress PDF to 1MB", "compress PDF without losing quality"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["batch-compress-pdf", "merge-pdf", "split-pdf", "pdf-to-jpg"],
     steps: [
@@ -76,6 +76,10 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
       {
         question: "Does compression strip digital form fields or bookmarks?",
         answer: "Lossless optimization preserves structural metadata cleanly, while rasterized modes flatten visual layers into compact standalone pages suited for static archiving.",
+      },
+      {
+        question: "How do I compress a large PDF for email or under 1 MB?",
+        answer: "Use Recommended mode for balanced email attachments, or switch to Target File Size mode and enter 1024 KB (or pick 100/200/500 KB presets for portal uploads) while previewing exact byte savings locally.",
       },
     ],
   }),

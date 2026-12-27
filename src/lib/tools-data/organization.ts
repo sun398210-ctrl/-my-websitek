@@ -23,11 +23,11 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
     popular: true,
     featured: true,
     processingMode: "browser-only",
-    searchAliases: ["combine pdf", "join pdf files", "merge multiple pdfs", "merge pdf no upload"],
+    searchAliases: ["combine pdf", "join pdf files", "merge multiple pdfs", "merge pdf no upload", "combine pdf files into one", "merge pdf without adobe acrobat", "merge pdf no daily limit"],
     seoTitle: "Merge PDF Online Free — No Upload, No Daily Limits",
     seoDescription:
       "Combine multiple PDF files losslessly online free with no signup or watermark. Reorder documents freely and merge privately inside your browser.",
-    keywords: ["Merge PDF", "merge PDF online free no upload", "combine PDF files losslessly", "join PDF no watermark"],
+    keywords: ["Merge PDF", "merge PDF online free no upload", "combine PDF files losslessly", "join PDF no watermark", "combine PDF files into one", "merge PDF without Adobe Acrobat"],
     sampleIds: ["quarterly-report", "appendix-pdf"],
     relatedSlugs: ["split-pdf", "organize-pdf", "compress-pdf", "add-page-numbers"],
     steps: [
@@ -73,6 +73,10 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
         question: "Can I merge a password-protected PDF?",
         answer: "Encrypted files cannot be merged while locked. Unlock authorized PDFs first with Unlock PDF, then append them seamlessly.",
       },
+      {
+        question: "Do I hit a daily or hourly limit when combining PDFs?",
+        answer: "No. Standard browser-based merges run locally in device memory with no forced account signup, no hourly task lockout, and no promotional watermark stamps.",
+      },
     ],
   }),
 
@@ -96,11 +100,11 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
     badgeText: "Visual Picker",
     popular: true,
     processingMode: "browser-only",
-    searchAliases: ["separate pdf pages", "divide pdf", "split pdf by range", "burst pdf zip"],
+    searchAliases: ["separate pdf pages", "divide pdf", "split pdf by range", "burst pdf zip", "split pdf into individual pages", "extract chapters from pdf", "split pdf without adobe acrobat"],
     seoTitle: "Split PDF Online Free — Ranges, Chunks & Single ZIP",
     seoDescription:
       "Split PDF pages online free by visual thumbnails, custom ranges (1-3, 5), equal chunks, or every page as a ZIP—losslessly inside your browser.",
-    keywords: ["Split PDF", "split PDF online free by page range", "separate PDF pages ZIP", "split large PDF into chunks"],
+    keywords: ["Split PDF", "split PDF online free by page range", "separate PDF pages ZIP", "split large PDF into chunks", "split PDF into individual pages", "extract chapters from PDF"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["extract-pdf-pages", "delete-pdf-pages", "merge-pdf", "organize-pdf"],
     steps: [
@@ -245,11 +249,11 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
     iconColor: "text-red-600 dark:text-red-400",
     badgeText: "Remove Pages",
     processingMode: "browser-only",
-    searchAliases: ["remove pages from pdf", "trim pdf pages", "delete blank page pdf"],
+    searchAliases: ["remove pages from pdf", "trim pdf pages", "delete blank page pdf", "delete pages from pdf without acrobat", "remove blank duplex pages pdf"],
     seoTitle: "Delete PDF Pages Free — Remove Blank & Extra Pages",
     seoDescription:
       "Remove blank, outdated, or unwanted pages from any PDF online free. Mark thumbnails visually and download a clean trimmed PDF—100% browser private.",
-    keywords: ["Delete PDF pages", "delete pages from PDF online free", "remove blank pages from PDF", "trim PDF pages no upload"],
+    keywords: ["Delete PDF pages", "delete pages from PDF online free", "remove blank pages from PDF", "trim PDF pages no upload", "delete PDF pages without Acrobat", "remove blank duplex pages"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["extract-pdf-pages", "organize-pdf", "split-pdf", "compress-pdf"],
     steps: [

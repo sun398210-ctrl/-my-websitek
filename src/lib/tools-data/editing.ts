@@ -23,11 +23,11 @@ export const EDITING_TOOLS: ToolDefinition[] = [
     popular: true,
     featured: true,
     processingMode: "browser-only",
-    searchAliases: ["pdf editor free", "online pdf editor", "modify pdf online", "whiteout pdf", "edit pdf no signup"],
+    searchAliases: ["pdf editor free", "online pdf editor", "modify pdf online", "whiteout pdf", "edit pdf no signup", "edit pdf text online free", "free pdf editor without adobe acrobat", "edit pdf no hourly limit"],
     seoTitle: "Edit PDF Online Free — No Watermark, No Signup",
     seoDescription:
       "Edit PDFs online free with no account or watermark. Add text, logos, highlights, shapes, whiteout, and drawings with undo/redo inside your browser.",
-    keywords: ["Edit PDF Online", "edit PDF online free no watermark", "free PDF editor no signup", "browser PDF editor"],
+    keywords: ["Edit PDF Online", "edit PDF online free no watermark", "free PDF editor no signup", "browser PDF editor", "edit PDF without Adobe Acrobat", "edit PDF text online free"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["add-text-to-pdf", "add-images-to-pdf", "annotate-pdf", "sign-pdf"],
     steps: [
@@ -237,11 +237,11 @@ export const EDITING_TOOLS: ToolDefinition[] = [
     iconColor: "text-indigo-600 dark:text-indigo-400",
     badgeText: "Bates & Page #",
     processingMode: "browser-only",
-    searchAliases: ["number pdf pages", "bates numbering pdf", "footer page numbers pdf", "skip cover page pdf"],
+    searchAliases: ["number pdf pages", "bates numbering pdf", "footer page numbers pdf", "skip cover page pdf", "insert page x of y pdf", "legal exhibit page numbering"],
     seoTitle: "Add Page Numbers to PDF Free — Skip Cover & X of Y",
     seoDescription:
       "Number PDF pages online free with headers or footers in 6 positions. Choose Page 1 of N, custom start numbers, and skip cover page—100% private.",
-    keywords: ["Add page numbers to PDF", "number PDF pages skip cover", "insert Page X of Y PDF", "thesis PDF pagination"],
+    keywords: ["Add page numbers to PDF", "number PDF pages skip cover", "insert Page X of Y PDF", "thesis PDF pagination", "legal exhibit page numbering", "skip cover page PDF"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["merge-pdf", "add-watermark", "organize-pdf", "edit-pdf"],
     steps: [
@@ -617,11 +617,11 @@ export const EDITING_TOOLS: ToolDefinition[] = [
     iconColor: "text-violet-600 dark:text-violet-400",
     badgeText: "AcroForm + Flat",
     processingMode: "browser-only",
-    searchAliases: ["fillable pdf editor", "fill out pdf form", "flatten pdf form", "fill pdf form no signup"],
+    searchAliases: ["fillable pdf editor", "fill out pdf form", "flatten pdf form", "fill pdf form no signup", "fill and sign pdf online free", "fill w-9 pdf online", "fill tax form pdf", "flatten pdf online free"],
     seoTitle: "Fill PDF Forms Free — No Signup, Editable or Flatten",
     seoDescription:
       "Fill interactive AcroForm fields (text, checkboxes, radio, dropdown) or flat PDF forms free locally. Save editable or flattened—zero cloud uploads.",
-    keywords: ["Fill PDF forms", "fill PDF form online free no signup", "AcroForm filler browser", "flatten PDF form fields"],
+    keywords: ["Fill PDF forms", "fill PDF form online free no signup", "AcroForm filler browser", "flatten PDF form fields", "fill and sign PDF online free", "fill W-9 tax form PDF locally"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["sign-pdf", "add-text-to-pdf", "protect-pdf", "edit-pdf"],
     steps: [
@@ -666,6 +666,10 @@ export const EDITING_TOOLS: ToolDefinition[] = [
       {
         question: "Can I leave fields editable instead of flattening?",
         answer: "Yes. Uncheck the Flatten Form option before saving if a colleague or supervisor still needs to edit fields afterward.",
+      },
+      {
+        question: "Is it safe to fill tax forms like W-9, HMRC, or CRA PDFs here?",
+        answer: "Yes. Form fields and typed entries process strictly inside local browser memory (RAM) with zero server uploads, keeping taxpayer IDs, SSNs, and bank routing numbers private on your device.",
       },
     ],
   }),

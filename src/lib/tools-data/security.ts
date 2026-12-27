@@ -173,11 +173,11 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
     popular: true,
     featured: true,
     processingMode: "browser-only",
-    searchAliases: ["add digital signature", "e-sign pdf", "electronic signature pdf", "sign pdf no signup"],
+    searchAliases: ["add digital signature", "e-sign pdf", "electronic signature pdf", "sign pdf no signup", "fill and sign pdf free", "sign pdf contract online free", "type or draw signature on pdf", "sign pdf no daily limit"],
     seoTitle: "Sign PDF Online Free — E-Sign With No Signup",
     seoDescription:
       "Sign PDF contracts electronically online free with no account or watermark. Draw, type, or upload a visual signature with date stamp in your browser.",
-    keywords: ["Sign PDF Online", "sign PDF free no signup", "electronic signature PDF browser", "e-sign PDF no watermark"],
+    keywords: ["Sign PDF Online", "sign PDF free no signup", "electronic signature PDF browser", "e-sign PDF no watermark", "fill and sign PDF contract free", "type or draw signature on PDF"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["fill-pdf-forms", "protect-pdf", "edit-pdf", "add-images-to-pdf"],
     steps: [
@@ -246,11 +246,11 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
     iconColor: "text-slate-900 dark:text-slate-100",
     badgeText: "Permanent Burn-In",
     processingMode: "browser-only",
-    searchAliases: ["black out text in pdf", "hide ssn in pdf", "sanitize pdf", "permanent pdf redaction"],
+    searchAliases: ["black out text in pdf", "hide ssn in pdf", "sanitize pdf", "permanent pdf redaction", "redact ssn from pdf", "remove sensitive info from pdf", "whiteout vs redact pdf"],
     seoTitle: "Redact PDF Permanently Free — True 216 DPI Blackout",
     seoDescription:
       "Permanently redact SSNs, bank numbers, and private text from PDFs free. Burns 216 DPI blackout images and clears metadata locally—no Acrobat Pro needed.",
-    keywords: ["Redact PDF", "redact PDF permanently free", "black out sensitive text PDF", "permanent PDF redaction no upload"],
+    keywords: ["Redact PDF", "redact PDF permanently free", "black out sensitive text PDF", "permanent PDF redaction no upload", "redact SSN from PDF free", "remove sensitive information from PDF"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["protect-pdf", "unlock-pdf", "pdf-document-analysis", "edit-pdf"],
     steps: [

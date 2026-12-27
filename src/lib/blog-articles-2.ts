@@ -451,6 +451,8 @@ export const CORE_ARTICLES_6_TO_10: BlogPost[] = [
       "extract PDF tables to Excel",
       "PDF to XLSX free",
       "bank statement PDF to Excel",
+      "convert bank statement to Excel no upload",
+      "extract PDF tables to CSV",
     ],
     relatedToolSlug: "pdf-to-excel",
     relatedToolName: "PDF to Excel",

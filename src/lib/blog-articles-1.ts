@@ -448,6 +448,8 @@ export const CORE_ARTICLES_1_TO_5: BlogPost[] = [
       "reduce PDF file size",
       "shrink PDF without losing quality",
       "optimize PDF online",
+      "compress PDF to 100KB 200KB 500KB",
+      "compress PDF for email attachment",
     ],
     relatedToolSlug: "compress-pdf",
     relatedToolName: "Compress PDF",

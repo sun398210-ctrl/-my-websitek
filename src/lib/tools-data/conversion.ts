@@ -23,11 +23,11 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
     popular: true,
     featured: true,
     processingMode: "browser-only",
-    searchAliases: ["pdf to docx", "convert pdf to word", "editable word from pdf", "pdf to word no watermark"],
+    searchAliases: ["pdf to docx", "convert pdf to word", "editable word from pdf", "pdf to word no watermark", "pdf to word without losing formatting", "pdf to word no daily limit"],
     seoTitle: "PDF to Word Converter Free — No Upload, No Watermark",
     seoDescription:
       "Convert PDF to editable Word (.docx) online free with zero uploads or watermarks. Preserves headings, lists, and tables locally in browser RAM.",
-    keywords: ["PDF to Word", "PDF to Word converter free no upload", "PDF to Word no watermark", "convert PDF to editable DOCX"],
+    keywords: ["PDF to Word", "PDF to Word converter free no upload", "PDF to Word no watermark", "convert PDF to editable DOCX", "PDF to Word without losing formatting", "convert PDF to Word no daily limit"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["word-to-pdf", "pdf-to-excel", "ocr-pdf", "edit-pdf"],
     steps: [
@@ -78,6 +78,10 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
         question: "How well does PDF to Word keep resume or multi-column layouts?",
         answer: "Simple headings, bullets, and tables reconstruct cleanly in flow order. Complex newsletter multi-column spreads may flatten sequentially so paragraphs remain easily editable without rigid text boxes.",
       },
+      {
+        question: "Is there a daily task limit or watermark on free PDF to Word conversions?",
+        answer: "No. Local browser PDF-to-DOCX conversions run without watermarks, forced signups, or hourly/daily task lockouts (files up to 25 MB on free local RAM processing).",
+      },
     ],
   }),
 
@@ -101,11 +105,11 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
     badgeText: "Tables & CSV",
     popular: true,
     processingMode: "browser-only",
-    searchAliases: ["pdf to xlsx", "pdf to spreadsheet", "pdf to csv", "bank statement pdf to excel"],
+    searchAliases: ["pdf to xlsx", "pdf to spreadsheet", "pdf to csv", "bank statement pdf to excel", "convert bank statement to excel", "extract financial tables from pdf"],
     seoTitle: "PDF to Excel Converter Free — Private XLSX & CSV",
     seoDescription:
       "Convert PDF tables and bank statements to editable Excel (.xlsx) and CSV locally. Keeps numeric cells ready for formulas with zero server uploads.",
-    keywords: ["PDF to Excel", "PDF to Excel converter free no upload", "bank statement PDF to Excel", "PDF to XLSX and CSV"],
+    keywords: ["PDF to Excel", "PDF to Excel converter free no upload", "bank statement PDF to Excel", "PDF to XLSX and CSV", "convert bank statement PDF to Excel free", "extract financial tables from PDF"],
     sampleIds: ["quarterly-report"],
     relatedSlugs: ["extract-tables-from-pdf", "excel-to-pdf", "pdf-to-word", "pdf-to-text"],
     steps: [
@@ -154,6 +158,10 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
       {
         question: "What happens if my PDF spreadsheet contains currency symbols like $ or €?",
         answer: "Numeric amounts are parsed cleanly so spreadsheet calculations succeed quickly, while surrounding text labels keep their full Unicode formatting.",
+      },
+      {
+        question: "How do I convert a bank statement PDF to Excel accurately?",
+        answer: "Upload digital text-based statements directly so X/Y column clustering maps dates, descriptions, debits, and credits into separate Excel columns locally. If your statement is a paper scan, run OCR PDF first before exporting to .xlsx.",
       },
     ],
   }),
