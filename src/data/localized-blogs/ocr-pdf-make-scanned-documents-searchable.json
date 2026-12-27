@@ -22,7 +22,12 @@
         "OCR PDF online gratis",
         "hacer PDF escaneado buscable",
         "convertir PDF escaneado a texto",
-        "editar texto en PDF escaneado"
+        "editar texto en PDF escaneado",
+        "OCR PDF sin marca de agua",
+        "OCR PDF sin subir archivos privado",
+        "OCR PDF sin perder calidad",
+        "OCR PDF en móvil y PC",
+        "OCR PDF sin Adobe Acrobat"
       ],
       "featuredImageAlt": "Reconocimiento óptico de caracteres convirtiendo páginas PDF escaneadas en texto buscable",
       "visualGuideAlt": "Diagrama OCR PDF antes y después comparando escaneos planos con capas de texto Tesseract WebAssembly",
@@ -112,7 +117,12 @@
         "OCR PDF gratuit",
         "rendre PDF scanné recherchable",
         "convertir PDF scanné en texte",
-        "modifier PDF scanné"
+        "modifier PDF scanné",
+        "OCR PDF sans filigrane",
+        "OCR PDF sans envoi serveur privé",
+        "OCR PDF sans perte de qualité",
+        "OCR PDF sur mobile et PC",
+        "OCR PDF sans Adobe Acrobat"
       ],
       "featuredImageAlt": "Reconnaissance optique de caractères transformant un PDF scanné en texte recherchable",
       "visualGuideAlt": "Schéma OCR PDF avant et après comparant un scan plat à une couche texte Tesseract WebAssembly",
@@ -202,7 +212,12 @@
         "OCR PDF online kostenlos",
         "gescanntes PDF durchsuchbar machen",
         "Scan PDF in Text",
-        "Text in Scan PDF bearbeiten"
+        "Text in Scan PDF bearbeiten",
+        "OCR PDF ohne Wasserzeichen",
+        "OCR PDF ohne Upload im Browser",
+        "OCR PDF auf Handy und PC",
+        "OCR PDF ohne Adobe Acrobat",
+        "ohne Wasserzeichen"
       ],
       "featuredImageAlt": "Texterkennung wandelt gescannte PDF-Bildseiten in durchsuchbaren Text um",
       "visualGuideAlt": "Vorher-Nachher-Diagramm für OCR PDF mit unsichtbarer Tesseract-WebAssembly-Textebene",
@@ -293,7 +308,12 @@
         "OCR PDF online gratis",
         "rendere PDF scansionato ricercabile",
         "convertire scan PDF in testo",
-        "modificare PDF scansionato"
+        "modificare PDF scansionato",
+        "OCR PDF senza filigrana",
+        "OCR PDF senza caricare file privato",
+        "OCR PDF senza perdita di qualità",
+        "OCR PDF da smartphone e PC",
+        "OCR PDF senza Adobe Acrobat"
       ],
       "featuredImageAlt": "Riconoscimento ottico dei caratteri che trasforma pagine PDF scansionate in testo ricercabile",
       "visualGuideAlt": "Diagramma OCR PDF prima e dopo con livello testuale invisibile Tesseract WebAssembly",
@@ -383,7 +403,12 @@
         "OCR PDF online grátis",
         "tornar PDF escaneado pesquisável",
         "converter PDF escaneado em texto",
-        "editar texto PDF escaneado"
+        "editar texto PDF escaneado",
+        "deixar PDF escaneado pesquisável OCR",
+        "OCR PDF sem marca d'água",
+        "OCR PDF sem enviar arquivos privado",
+        "OCR PDF sem perder qualidade",
+        "OCR PDF no celular e PC"
       ],
       "featuredImageAlt": "Reconhecimento óptico de caracteres convertendo páginas PDF escaneadas em texto pesquisável",
       "visualGuideAlt": "Diagrama OCR PDF antes e depois comparando escaneamento plano com camada de texto Tesseract WebAssembly",
@@ -473,7 +498,12 @@
         "OCR PDF online gratis",
         "gescande PDF doorzoekbaar maken",
         "scan PDF naar tekst",
-        "tekst in gescande PDF bewerken"
+        "tekst in gescande PDF bewerken",
+        "OCR PDF zonder watermerk",
+        "OCR PDF zonder upload privé",
+        "OCR PDF op mobiel en pc",
+        "OCR PDF zonder Adobe Acrobat",
+        "op mobiel en pc"
       ],
       "featuredImageAlt": "Optische tekenherkenning die gescande PDF-pagina's omzet in doorzoekbare tekst",
       "visualGuideAlt": "OCR PDF voor-en-na schema van vlakke scan naar onzichtbare Tesseract WebAssembly tekstlaag",
@@ -564,7 +594,12 @@
         "OCR PDF онлайн бесплатно",
         "сделать скан PDF с поиском",
         "конвертировать скан PDF в текст",
-        "распознать текст PDF"
+        "распознать текст PDF",
+        "сделать скан PDF доступным для поиска",
+        "OCR PDF без водяных знаков",
+        "OCR PDF без загрузки на сервер",
+        "OCR PDF без потери качества",
+        "OCR PDF на телефоне и ПК"
       ],
       "featuredImageAlt": "Оптическое распознавание символов превращает отсканированные страницы PDF в текст с поиском",
       "visualGuideAlt": "Схема OCR PDF до и после: сравнение плоского скана со слоем текста Tesseract WebAssembly",
@@ -655,7 +690,12 @@
         "OCR PDF مجاناً",
         "تحويل PDF ممسوح إلى نص",
         "جعل PDF قابل للبحث",
-        "تعديل PDF ممسوح ضوئياً"
+        "تعديل PDF ممسوح ضوئياً",
+        "تحويل PDF ممسوح ضوئياً إلى نص قابل للبحث",
+        "OCR PDF بدون علامة مائية",
+        "OCR PDF بدون رفع الملفات",
+        "OCR PDF بدون فقدان الجودة",
+        "OCR PDF للجوال والكمبيوتر"
       ],
       "featuredImageAlt": "التعرف الضوئي على الحروف لتحويل صفحات PDF الممسوحة إلى نص قابل للبحث",
       "visualGuideAlt": "مخطط OCR PDF قبل وبعد يقارن المسح المسطح بطبقة نص Tesseract WebAssembly",
@@ -747,7 +787,12 @@
         "免费OCR PDF",
         "扫描PDF转可搜索",
         "扫描PDF提取文字",
-        "编辑扫描PDF"
+        "编辑扫描PDF",
+        "扫描PDF识别可搜索文字OCR",
+        "OCR PDF无水印",
+        "OCR PDF不上传本地处理",
+        "OCR PDF无损保持清晰",
+        "OCR PDF手机电脑通用"
       ],
       "featuredImageAlt": "光学字符识别将扫描图片PDF转换为可搜索文本层",
       "visualGuideAlt": "OCR PDF前后对比图：普通平面扫描与Tesseract WebAssembly隐藏文本层",
@@ -837,7 +882,12 @@
         "OCR PDF 無料",
         "スキャン PDF 検索可能",
         "スキャン PDF テキスト変換",
-        "PDF 文字認識"
+        "PDF 文字認識",
+        "スキャンPDFを検索可能にするOCR",
+        "OCR PDF 透かしなし",
+        "OCR PDF アップロードなし安全",
+        "OCR PDF 画質を落とさず",
+        "OCR PDF スマホ・PC対応"
       ],
       "featuredImageAlt": "光学文字認識でスキャンPDFページを検索可能なテキストへ変換するイメージ",
       "visualGuideAlt": "画像スキャンとTesseract WebAssembly透明テキスト層を比較するOCR PDF図解",
@@ -926,7 +976,12 @@
         "OCR PDF 무료",
         "스캔 PDF 검색 가능",
         "스캔 PDF 텍스트 변환",
-        "스캔 PDF 편집"
+        "스캔 PDF 편집",
+        "스캔 PDF 검색 가능 변환 OCR",
+        "OCR PDF 워터마크 없음",
+        "OCR PDF 업로드 없이 브라우저 처리",
+        "OCR PDF 화질 저하 없이",
+        "OCR PDF 모바일 PC 가능"
       ],
       "featuredImageAlt": "광학 문자 인식으로 스캔된 PDF 페이지를 검색 가능한 텍스트로 변환",
       "visualGuideAlt": "일반 스캔과 Tesseract WebAssembly 투명 텍스트 층을 비교한 OCR PDF 도표",
@@ -1018,7 +1073,12 @@
         "OCR PDF ऑनलाइन मुफ्त",
         "स्कैन PDF सर्च योग्य बनाएं",
         "स्कैन PDF से टेक्स्ट",
-        "स्कैन PDF एडिट करें"
+        "स्कैन PDF एडिट करें",
+        "स्कैन PDF को सर्च करने लायक बनाएं",
+        "OCR PDF मुफ्त बिना वॉटरमार्क",
+        "OCR PDF मुफ्त बिना अपलोड सुरक्षित",
+        "OCR PDF मुफ्त बिना क्वालिटी खोए",
+        "OCR PDF मुफ्त मोबाइल और कंप्यूटर से"
       ],
       "featuredImageAlt": "ऑप्टिकल कैरेक्टर रिकग्निशन द्वारा स्कैन PDF पेज को सर्च योग्य टेक्स्ट में बदलना",
       "visualGuideAlt": "सादे स्कैन और Tesseract WebAssembly अदृश्य टेक्स्ट लेयर की तुलना वाला OCR PDF डायग्राम",
@@ -1108,7 +1168,12 @@
         "ücretsiz OCR PDF",
         "taranmış PDF aranabilir yapma",
         "taranmış PDF metne çevirme",
-        "taranmış PDF düzenleme"
+        "taranmış PDF düzenleme",
+        "OCR PDF filigransız",
+        "OCR PDF dosya yüklemeden güvenli",
+        "OCR PDF kalite bozulmadan",
+        "OCR PDF telefon ve bilgisayardan",
+        "OCR PDF Adobe Acrobat olmadan"
       ],
       "featuredImageAlt": "Optik karakter tanıma ile taranmış PDF sayfalarının aranabilir metne dönüşmesi",
       "visualGuideAlt": "Düz taramaları Tesseract WebAssembly görünmez metin katmanıyla karşılaştıran OCR PDF şeması",
@@ -1200,7 +1265,12 @@
         "OCR PDF online za darmo",
         "przeszukiwalny skan PDF",
         "skan PDF na tekst",
-        "edycja tekstu w skanie PDF"
+        "edycja tekstu w skanie PDF",
+        "skan PDF z możliwością wyszukiwania OCR",
+        "OCR PDF bez znaku wodnego",
+        "OCR PDF bez wysyłania pliku lokalnie",
+        "OCR PDF bez utraty jakości",
+        "OCR PDF na telefon i komputer"
       ],
       "featuredImageAlt": "Optyczne rozpoznawanie znaków przekształcające zeskanowane strony PDF w przeszukiwalny tekst",
       "visualGuideAlt": "Schemat OCR PDF porównujący płaski skan z niewidoczną warstwą tekstu Tesseract WebAssembly",
@@ -1291,7 +1361,12 @@
         "OCR PDF online gratis",
         "jadikan PDF scan bisa dicari",
         "ubah scan PDF ke teks",
-        "edit teks PDF scan"
+        "edit teks PDF scan",
+        "ubah PDF scan bisa dicari OCR",
+        "OCR PDF tanpa watermark",
+        "OCR PDF tanpa upload aman",
+        "OCR PDF tanpa mengurangi kualitas",
+        "OCR PDF di HP dan laptop"
       ],
       "featuredImageAlt": "Pengenalan karakter optik mengubah halaman PDF pindaian menjadi teks yang dapat dicari",
       "visualGuideAlt": "Diagram sebelum dan sesudah OCR PDF membandingkan pindaian datar dengan lapisan teks Tesseract WebAssembly",
@@ -1382,7 +1457,12 @@
         "OCR PDF ฟรี",
         "แปลง PDF สแกนให้ค้นหาได้",
         "ดึงข้อความจาก PDF สแกน",
-        "แก้ไข PDF สแกน"
+        "แก้ไข PDF สแกน",
+        "แปลงไฟล์สแกน PDF ให้ค้นหาข้อความได้",
+        "OCR PDF ไม่มีลายน้ำ",
+        "OCR PDF ไม่ต้องอัปโหลดปลอดภัย",
+        "OCR PDF ไม่เสียความคมชัด",
+        "OCR PDF บนมือถือและคอมพิวเตอร์"
       ],
       "featuredImageAlt": "ระบบรู้จำอักขระด้วยแสงเปลี่ยนหน้า PDF สแกนเป็นข้อความที่ค้นหาได้",
       "visualGuideAlt": "แผนภาพ OCR PDF ก่อนและหลังเปรียบเทียบภาพสแกนกับเลเยอร์ข้อความ Tesseract WebAssembly",
@@ -1473,7 +1553,12 @@
         "OCR PDF miễn phí",
         "tìm kiếm trong PDF scan",
         "chuyển PDF scan thành chữ",
-        "sửa chữ PDF scan"
+        "sửa chữ PDF scan",
+        "chuyển PDF scan tìm kiếm được OCR",
+        "OCR PDF không logo mờ",
+        "OCR PDF không tải lên bảo mật",
+        "OCR PDF không giảm chất lượng",
+        "OCR PDF trên điện thoại và máy tính"
       ],
       "featuredImageAlt": "Nhận dạng ký tự quang học biến trang PDF scan thành văn bản có thể tìm kiếm",
       "visualGuideAlt": "Sơ đồ OCR PDF trước và sau so sánh bản scan phẳng với lớp chữ Tesseract WebAssembly",
@@ -1564,7 +1649,12 @@
         "OCR PDF online gratis",
         "gör skannad PDF sökbar",
         "skannad PDF till text",
-        "redigera skannad PDF"
+        "redigera skannad PDF",
+        "OCR PDF utan vattenstämpel",
+        "OCR PDF utan uppladdning privat",
+        "OCR PDF på mobil och dator",
+        "OCR PDF utan Adobe Acrobat",
+        "utan vattenstämpel"
       ],
       "featuredImageAlt": "Optisk teckenigenkänning som förvandlar skannade PDF-sidor till sökbar text",
       "visualGuideAlt": "OCR PDF-diagram före och efter med osynligt Tesseract WebAssembly-textlager",
@@ -1656,7 +1746,12 @@
         "OCR PDF en línia gratis",
         "fer PDF escanejat cercable",
         "escaneig PDF a text",
-        "editar PDF escanejat"
+        "editar PDF escanejat",
+        "OCR PDF sense marca d'aigua",
+        "OCR PDF sense pujar fitxers privat",
+        "OCR PDF sense perdre qualitat",
+        "OCR PDF des del mòbil i PC",
+        "OCR PDF sense Adobe Acrobat"
       ],
       "featuredImageAlt": "Reconeixement òptic de caràcters convertint pàgines PDF escanejades en text cercable",
       "visualGuideAlt": "Diagrama OCR PDF abans i després comparant escanejos plans amb capa Tesseract WebAssembly",
@@ -1747,7 +1842,12 @@
         "OCR PDF безплатно",
         "сканиран PDF с търсене",
         "сканиран PDF в текст",
-        "редактиране на скан PDF"
+        "редактиране на скан PDF",
+        "сканиран PDF с търсене на текст OCR",
+        "OCR PDF без воден знак",
+        "OCR PDF без качване на сървър",
+        "OCR PDF без загуба на качество",
+        "OCR PDF на телефон и компютър"
       ],
       "featuredImageAlt": "Оптично разпознаване на символи превръща сканирани PDF страници в текст с търсене",
       "visualGuideAlt": "Диаграма OCR PDF преди и след, сравняваща плосък скан с текстов слой Tesseract WebAssembly",
@@ -1839,7 +1939,12 @@
         "OCR PDF online δωρεάν",
         "σκαναρισμένο PDF αναζητήσιμο",
         "σάρωση PDF σε κείμενο",
-        "επεξεργασία σκαναρισμένου PDF"
+        "επεξεργασία σκαναρισμένου PDF",
+        "σαρωμένο PDF με αναζήτηση κειμένου OCR",
+        "OCR PDF χωρίς υδατογράφημα",
+        "OCR PDF χωρίς ανέβασμα αρχείων",
+        "OCR PDF χωρίς απώλεια ποιότητας",
+        "OCR PDF σε κινητό και υπολογιστή"
       ],
       "featuredImageAlt": "Οπτική αναγνώριση χαρακτήρων που μετατρέπει σκαναρισμένες σελίδες PDF σε αναζητήσιμο κείμενο",
       "visualGuideAlt": "Διάγραμμα OCR PDF πριν και μετά με αόρατο επίπεδο κειμένου Tesseract WebAssembly",
@@ -1931,7 +2036,12 @@
         "OCR PDF онлайн безплатно",
         "зробити скан PDF пошуковим",
         "скан PDF у текст",
-        "розпізнати текст PDF"
+        "розпізнати текст PDF",
+        "зробити скан PDF доступним для пошуку",
+        "OCR PDF без водяних знаків",
+        "OCR PDF без завантаження на сервер",
+        "OCR PDF без втрати якості",
+        "OCR PDF на телефоні та ПК"
       ],
       "featuredImageAlt": "Оптичне розпізнавання символів перетворює скановані сторінки PDF на пошуковий текст",
       "visualGuideAlt": "Схема OCR PDF до і після: порівняння плоского скану з текстовим шаром Tesseract WebAssembly",
@@ -2023,7 +2133,12 @@
         "OCR PDF dalam talian percuma",
         "jadikan PDF imbasan boleh cari",
         "tukar PDF imbasan ke teks",
-        "sunting PDF imbasan"
+        "sunting PDF imbasan",
+        "tukar PDF imbasan boleh dicari OCR",
+        "OCR PDF tanpa tera air",
+        "OCR PDF tanpa muat naik selamat",
+        "OCR PDF tanpa hilang kualiti",
+        "OCR PDF di telefon dan komputer"
       ],
       "featuredImageAlt": "Pengecaman aksara optik menukar halaman PDF imbasan menjadi teks boleh cari",
       "visualGuideAlt": "Gambar rajah sebelum dan selepas OCR PDF membandingkan imbasan rata dengan lapisan teks Tesseract WebAssembly",
@@ -2115,7 +2230,12 @@
         "OCR PDF online zdarma",
         "prohledávatelné skenované PDF",
         "sken PDF na text",
-        "úprava skenovaného PDF"
+        "úprava skenovaného PDF",
+        "naskenované PDF s vyhledáváním OCR",
+        "OCR PDF bez vodoznaku",
+        "OCR PDF bez nahrávání soukromě",
+        "OCR PDF bez ztráty kvality",
+        "OCR PDF na mobilu i PC"
       ],
       "featuredImageAlt": "Optické rozpoznávání znaků převádí naskenované stránky PDF na prohledávatelný text",
       "visualGuideAlt": "Schéma OCR PDF před a po porovnávající plochý sken s neviditelnou vrstvou Tesseract WebAssembly",
@@ -2207,7 +2327,12 @@
         "OCR PDF kaise karen",
         "scan PDF text nikalna",
         "searchable PDF Urdu tarika",
-        "Tesseract OCR"
+        "Tesseract OCR",
+        "اسکین شدہ پی ڈی ایف کو قابلِ تلاش بنائیں",
+        "اردو او سی آر پی ڈی ایف مفت",
+        "urdu scanned pdf to text ocr",
+        "scan pdf ko searchable kaise banayen",
+        "hindi arabic urdu ocr pdf free"
       ],
       "featuredImageAlt": "آپٹیکل کریکٹر ریکگنیشن سے اسکین PDF صفحات کو قابلِ تلاش متن میں بدلنا",
       "visualGuideAlt": "سادہ اسکین اور Tesseract WebAssembly ٹیکسٹ لیئر کا موازنہ کرنے والا OCR PDF خاکہ",

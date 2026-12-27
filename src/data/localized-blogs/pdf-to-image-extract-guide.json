@@ -22,7 +22,12 @@
         "PDF a imagen",
         "extraer imágenes de PDF",
         "guardar fotos de PDF",
-        "PDF a WebP PNG JPG"
+        "PDF a WebP PNG JPG",
+        "PDF a imagen sin marca de agua",
+        "PDF a imagen sin subir archivos privado",
+        "PDF a imagen sin perder calidad",
+        "PDF a imagen en móvil y PC",
+        "PDF a imagen sin Adobe Acrobat"
       ],
       "featuredImageAlt": "Extracción de imágenes ráster incrustadas y renderizado de páginas PDF",
       "visualGuideAlt": "Comparación entre extraer Image XObjects incrustados y renderizar páginas completas a WebP, PNG o JPG",
@@ -113,7 +118,12 @@
         "PDF en image",
         "extraire images PDF",
         "récupérer photos PDF",
-        "PDF en WebP PNG JPG"
+        "PDF en WebP PNG JPG",
+        "PDF en image sans filigrane",
+        "PDF en image sans envoi serveur privé",
+        "PDF en image sans perte de qualité",
+        "PDF en image sur mobile et PC",
+        "PDF en image sans Adobe Acrobat"
       ],
       "featuredImageAlt": "Extraction de photos raster intégrées et rendu de pages PDF en images",
       "visualGuideAlt": "Comparaison entre l'extraction Image XObject et le rendu complet des pages PDF en WebP, PNG ou JPG",
@@ -204,7 +214,12 @@
         "PDF in Bild",
         "Bilder aus PDF extrahieren",
         "Fotos aus PDF speichern",
-        "PDF in WebP PNG JPG"
+        "PDF in WebP PNG JPG",
+        "PDF in Bild ohne Wasserzeichen",
+        "PDF in Bild ohne Upload im Browser",
+        "PDF in Bild auf Handy und PC",
+        "PDF in Bild ohne Adobe Acrobat",
+        "PDF in Bild kostenlos online"
       ],
       "featuredImageAlt": "Extraktion eingebetteter Rastergrafiken und Rendern ganzer PDF-Seiten als Bild",
       "visualGuideAlt": "Vergleich zwischen direkter Image-XObject-Extraktion und vollständigem Seitenrendering in WebP, PNG oder JPG",
@@ -295,7 +310,12 @@
         "PDF in immagine",
         "estrarre immagini da PDF",
         "salvare foto incorporate PDF",
-        "PDF in WebP PNG JPG"
+        "PDF in WebP PNG JPG",
+        "PDF in immagine senza filigrana",
+        "PDF in immagine senza caricare file privato",
+        "PDF in immagine senza perdita di qualità",
+        "PDF in immagine da smartphone e PC",
+        "PDF in immagine senza Adobe Acrobat"
       ],
       "featuredImageAlt": "Estrazione di immagini raster incorporate e rendering di pagine PDF in formato immagine",
       "visualGuideAlt": "Confronto tra estrazione di oggetti Image XObject e rendering completo delle pagine in WebP, PNG o JPG",
@@ -386,7 +406,12 @@
         "PDF para imagem",
         "extrair imagens de PDF",
         "salvar fotos embutidas PDF",
-        "PDF para WebP PNG JPG"
+        "PDF para WebP PNG JPG",
+        "PDF para imagem sem marca d'água",
+        "PDF para imagem sem enviar arquivos privado",
+        "PDF para imagem sem perder qualidade",
+        "PDF para imagem sem Adobe Acrobat",
+        "PDF para imagem grátis online"
       ],
       "featuredImageAlt": "Extração de imagens raster embutidas e renderização de páginas PDF em imagens",
       "visualGuideAlt": "Comparação entre extração de Image XObjects e renderização completa de páginas em WebP, PNG ou JPG",
@@ -477,7 +502,12 @@
         "PDF naar afbeelding",
         "afbeeldingen uit PDF halen",
         "foto's uit PDF opslaan",
-        "PDF naar WebP PNG JPG"
+        "PDF naar WebP PNG JPG",
+        "PDF naar afbeelding zonder watermerk",
+        "PDF naar afbeelding zonder upload privé",
+        "PDF naar afbeelding zonder Adobe Acrobat",
+        "PDF naar afbeelding gratis online",
+        "op mobiel en pc"
       ],
       "featuredImageAlt": "Ingesloten PDF-afbeeldingen extraheren en pagina's renderen als PNG, JPG of WebP",
       "visualGuideAlt": "Vergelijking tussen Image XObject-extractie en volledige paginarender in WebP, PNG of JPG",
@@ -568,7 +598,12 @@
         "PDF в изображение",
         "извлечь изображения из PDF",
         "сохранить фото из PDF",
-        "PDF в WebP PNG JPG"
+        "PDF в WebP PNG JPG",
+        "PDF в изображение без водяных знаков",
+        "PDF в изображение без загрузки на сервер",
+        "PDF в изображение без потери качества",
+        "PDF в изображение на телефоне и ПК",
+        "PDF в изображение без Adobe Acrobat"
       ],
       "featuredImageAlt": "Извлечение встроенных растровых изображений и рендеринг страниц PDF",
       "visualGuideAlt": "Сравнение извлечения объектов Image XObject и рендеринга полных страниц PDF в WebP, PNG или JPG",
@@ -659,7 +694,12 @@
         "PDF إلى صورة",
         "استخراج الصور من PDF",
         "حفظ صور PDF الأصلية",
-        "PDF إلى WebP PNG JPG"
+        "PDF إلى WebP PNG JPG",
+        "PDF إلى صورة بدون علامة مائية",
+        "PDF إلى صورة بدون رفع الملفات",
+        "PDF إلى صورة بدون فقدان الجودة",
+        "PDF إلى صورة للجوال والكمبيوتر",
+        "PDF إلى صورة بدون برنامج Adobe Acrobat"
       ],
       "featuredImageAlt": "استخراج الصور النقطية المدمجة وتصيير صفحات PDF كصور عالية الدقة",
       "visualGuideAlt": "مقارنة بين استخراج كائنات Image XObject وتصيير الصفحات الكاملة إلى WebP أو PNG أو JPG",
@@ -750,7 +790,12 @@
         "PDF转图片",
         "提取PDF内嵌图片",
         "保存PDF照片",
-        "PDF转WebP PNG JPG"
+        "PDF转WebP PNG JPG",
+        "PDF转图片无水印",
+        "PDF转图片不上传本地处理",
+        "PDF转图片无损保持清晰",
+        "PDF转图片手机电脑通用",
+        "PDF转图片无需Adobe Acrobat软件"
       ],
       "featuredImageAlt": "提取PDF内嵌位图照片及将完整页面渲染为图像",
       "visualGuideAlt": "对比提取PDF内嵌Image XObject原图与整页渲染为WebP、PNG或JPG",
@@ -841,7 +886,12 @@
         "PDF 画像 抽出",
         "PDF 埋め込み写真 保存",
         "PDF WebP PNG JPG",
-        "PDFを画像に変換"
+        "PDFを画像に変換",
+        "PDF 画像 抽出 透かしなし",
+        "PDF 画像 抽出 アップロードなし安全",
+        "PDF 画像 抽出 画質を落とさず",
+        "PDF 画像 抽出 スマホ・PC対応",
+        "PDF 画像 抽出 Adobe Acrobat不要"
       ],
       "featuredImageAlt": "PDF内部の埋め込み画像抽出とページ全体の画像レンダリング",
       "visualGuideAlt": "Image XObject抽出とWebP・PNG・JPGへのページ全体レンダリング比較図",
@@ -928,7 +978,12 @@
         "PDF 이미지 변환",
         "PDF 사진 추출",
         "PDF 내장 이미지 저장",
-        "PDF WebP PNG JPG"
+        "PDF WebP PNG JPG",
+        "PDF 이미지 변환 워터마크 없음",
+        "PDF 이미지 변환 업로드 없이 브라우저 처리",
+        "PDF 이미지 변환 화질 저하 없이",
+        "PDF 이미지 변환 모바일 PC 가능",
+        "PDF 이미지 변환 어도비 아크로뱃 없이"
       ],
       "featuredImageAlt": "PDF 내부 래스터 이미지 추출 및 전체 페이지 이미지 렌더링 화면",
       "visualGuideAlt": "Image XObject 직접 추출과 WebP·PNG·JPG 전체 페이지 렌더링 비교 도표",
@@ -1019,7 +1074,12 @@
         "PDF to Image",
         "PDF से फोटो निकालें",
         "PDF embedded image extract",
-        "PDF to WebP PNG JPG"
+        "PDF to WebP PNG JPG",
+        "PDF to Image बिना वॉटरमार्क",
+        "PDF to Image बिना अपलोड सुरक्षित",
+        "PDF to Image बिना क्वालिटी खोए",
+        "PDF to Image मोबाइल और कंप्यूटर से",
+        "PDF to Image बिना सॉफ्टवेयर Adobe Acrobat"
       ],
       "featuredImageAlt": "PDF से एम्बेड फोटो निकालने और पूरे पेज को इमेज में रेंडर करने का दृश्य",
       "visualGuideAlt": "Image XObject एक्सट्रैक्शन बनाम पूरे पेज को WebP, PNG या JPG में रेंडर करने की तुलना",
@@ -1108,7 +1168,12 @@
         "PDF'den görsele",
         "PDF resim çıkarma",
         "PDF gömülü fotoğraf kaydetme",
-        "PDF WebP PNG JPG"
+        "PDF WebP PNG JPG",
+        "PDF'den görsele filigransız",
+        "PDF'den görsele dosya yüklemeden güvenli",
+        "PDF'den görsele kalite bozulmadan",
+        "PDF'den görsele telefon ve bilgisayardan",
+        "PDF'den görsele Adobe Acrobat olmadan"
       ],
       "featuredImageAlt": "Gömülü PDF raster görsellerini çıkarma ve sayfaları görsele dönüştürme",
       "visualGuideAlt": "Image XObject çıkarma ile tam sayfa WebP, PNG veya JPG oluşturma karşılaştırması",
@@ -1199,7 +1264,12 @@
         "PDF do obrazu",
         "wyodrębnij zdjęcia z PDF",
         "zapisz obrazy z PDF",
-        "PDF do WebP PNG JPG"
+        "PDF do WebP PNG JPG",
+        "PDF do obrazu bez znaku wodnego",
+        "PDF do obrazu bez wysyłania pliku lokalnie",
+        "PDF do obrazu bez utraty jakości",
+        "PDF do obrazu na telefon i komputer",
+        "PDF do obrazu bez Adobe Acrobat"
       ],
       "featuredImageAlt": "Wyodrębnianie osadzonych grafik rastrowych i renderowanie stron PDF do obrazów",
       "visualGuideAlt": "Porównanie wyodrębniania Image XObject oraz pełnego renderowania stron do WebP, PNG lub JPG",
@@ -1290,7 +1360,12 @@
         "PDF ke gambar",
         "ekstrak gambar dari PDF",
         "simpan foto dalam PDF",
-        "PDF ke WebP PNG JPG"
+        "PDF ke WebP PNG JPG",
+        "PDF ke gambar tanpa watermark",
+        "PDF ke gambar tanpa upload aman",
+        "PDF ke gambar tanpa mengurangi kualitas",
+        "PDF ke gambar di HP dan laptop",
+        "PDF ke gambar tanpa Adobe Acrobat"
       ],
       "featuredImageAlt": "Ekstraksi aset gambar raster tersemat dan rendering halaman PDF menjadi gambar",
       "visualGuideAlt": "Perbandingan ekstraksi Image XObject dan rendering halaman utuh ke WebP, PNG, atau JPG",
@@ -1381,7 +1456,12 @@
         "PDF เป็นรูปภาพ",
         "ดึงรูปจาก PDF",
         "บันทึกรูปใน PDF",
-        "PDF เป็น WebP PNG JPG"
+        "PDF เป็น WebP PNG JPG",
+        "PDF เป็นรูปภาพ ไม่มีลายน้ำ",
+        "PDF เป็นรูปภาพ ไม่ต้องอัปโหลดปลอดภัย",
+        "PDF เป็นรูปภาพ ไม่เสียความคมชัด",
+        "PDF เป็นรูปภาพ บนมือถือและคอมพิวเตอร์",
+        "PDF เป็นรูปภาพ ไม่ต้องใช้ Adobe Acrobat"
       ],
       "featuredImageAlt": "การดึงภาพราสเตอร์ที่ฝังใน PDF และการแปลงหน้าเอกสารเป็นรูปภาพ",
       "visualGuideAlt": "เปรียบเทียบการดึง Image XObject กับการเรนเดอร์เต็มหน้าเป็น WebP, PNG หรือ JPG",
@@ -1469,7 +1549,12 @@
         "PDF sang ảnh",
         "trích xuất ảnh từ PDF",
         "lưu ảnh nhúng trong PDF",
-        "PDF sang WebP PNG JPG"
+        "PDF sang WebP PNG JPG",
+        "PDF sang ảnh không logo mờ",
+        "PDF sang ảnh không tải lên bảo mật",
+        "PDF sang ảnh không giảm chất lượng",
+        "PDF sang ảnh trên điện thoại và máy tính",
+        "PDF sang ảnh không cần Adobe Acrobat"
       ],
       "featuredImageAlt": "Trích xuất hình ảnh raster nhúng và kết xuất toàn bộ trang PDF thành ảnh",
       "visualGuideAlt": "So sánh trích xuất Image XObject và xuất toàn bộ trang PDF sang WebP, PNG hoặc JPG",
@@ -1557,7 +1642,12 @@
         "PDF till bild",
         "extrahera bilder från PDF",
         "spara foton från PDF",
-        "PDF till WebP PNG JPG"
+        "PDF till WebP PNG JPG",
+        "PDF till bild utan vattenstämpel",
+        "PDF till bild utan uppladdning privat",
+        "PDF till bild på mobil och dator",
+        "PDF till bild utan Adobe Acrobat",
+        "PDF till bild gratis online"
       ],
       "featuredImageAlt": "Extrahering av inbäddade PDF-bilder och rendering av hela sidor som bildfiler",
       "visualGuideAlt": "Jämförelse mellan Image XObject-extrahering och helsidesrendering i WebP, PNG eller JPG",
@@ -1648,7 +1738,12 @@
         "PDF a imatge",
         "extreure imatges de PDF",
         "desar fotos PDF",
-        "PDF a WebP PNG JPG"
+        "PDF a WebP PNG JPG",
+        "PDF a imatge sense marca d'aigua",
+        "PDF a imatge sense pujar fitxers privat",
+        "PDF a imatge sense perdre qualitat",
+        "PDF a imatge des del mòbil i PC",
+        "PDF a imatge sense Adobe Acrobat"
       ],
       "featuredImageAlt": "Extracció d'imatges ràster incrustades i renderització de pàgines PDF",
       "visualGuideAlt": "Comparació entre extreure Image XObjects i renderitzar pàgines completes a WebP, PNG o JPG",
@@ -1739,7 +1834,12 @@
         "PDF в изображение",
         "извличане на снимки от PDF",
         "запазване на изображения от PDF",
-        "PDF в WebP PNG JPG"
+        "PDF в WebP PNG JPG",
+        "PDF в изображение без воден знак",
+        "PDF в изображение без качване на сървър",
+        "PDF в изображение без загуба на качество",
+        "PDF в изображение на телефон и компютър",
+        "PDF в изображение без Adobe Acrobat"
       ],
       "featuredImageAlt": "Извличане на вградени растерни изображения и рендиране на PDF страници",
       "visualGuideAlt": "Сравнение между извличане на Image XObject и рендиране на цели страници в WebP, PNG или JPG",
@@ -1830,7 +1930,12 @@
         "PDF σε εικόνα",
         "εξαγωγή εικόνων από PDF",
         "αποθήκευση φωτογραφιών PDF",
-        "PDF σε WebP PNG JPG"
+        "PDF σε WebP PNG JPG",
+        "PDF σε εικόνα χωρίς υδατογράφημα",
+        "PDF σε εικόνα χωρίς ανέβασμα αρχείων",
+        "PDF σε εικόνα χωρίς απώλεια ποιότητας",
+        "PDF σε εικόνα σε κινητό και υπολογιστή",
+        "PDF σε εικόνα χωρίς Adobe Acrobat"
       ],
       "featuredImageAlt": "Εξαγωγή ενσωματωμένων ράστερ εικόνων και απόδοση σελίδων PDF σε εικόνες",
       "visualGuideAlt": "Σύγκριση εξαγωγής Image XObject και πλήρους απόδοσης σελίδας σε WebP, PNG ή JPG",
@@ -1921,7 +2026,12 @@
         "PDF у зображення",
         "вилучити зображення з PDF",
         "зберегти фото з PDF",
-        "PDF у WebP PNG JPG"
+        "PDF у WebP PNG JPG",
+        "PDF у зображення без водяних знаків",
+        "PDF у зображення без завантаження на сервер",
+        "PDF у зображення без втрати якості",
+        "PDF у зображення на телефоні та ПК",
+        "PDF у зображення без Adobe Acrobat"
       ],
       "featuredImageAlt": "Вилучення вбудованих растрових фотографій і рендер сторінок PDF у зображення",
       "visualGuideAlt": "Порівняння вилучення об'єктів Image XObject і повного рендерингу сторінок у WebP, PNG або JPG",
@@ -2012,7 +2122,12 @@
         "PDF ke imej",
         "ekstrak imej dari PDF",
         "simpan foto dalam PDF",
-        "PDF ke WebP PNG JPG"
+        "PDF ke WebP PNG JPG",
+        "PDF ke imej tanpa tera air",
+        "PDF ke imej tanpa muat naik selamat",
+        "PDF ke imej tanpa hilang kualiti",
+        "PDF ke imej di telefon dan komputer",
+        "PDF ke imej tanpa Adobe Acrobat"
       ],
       "featuredImageAlt": "Pengekstrakan imej raster terbenam dan rendering halaman PDF sebagai imej",
       "visualGuideAlt": "Perbandingan antara pengekstrakan Image XObject dan rendering halaman penuh ke WebP, PNG atau JPG",
@@ -2103,7 +2218,12 @@
         "PDF do obrázku",
         "extrahovat obrázky z PDF",
         "uložit fotky z PDF",
-        "PDF do WebP PNG JPG"
+        "PDF do WebP PNG JPG",
+        "PDF do obrázku bez vodoznaku",
+        "PDF do obrázku bez nahrávání soukromě",
+        "PDF do obrázku bez ztráty kvality",
+        "PDF do obrázku na mobilu i PC",
+        "PDF do obrázku bez Adobe Acrobat"
       ],
       "featuredImageAlt": "Extrakce vložených rastrových obrázků a renderování stránek PDF",
       "visualGuideAlt": "Srovnání extrakce objektů Image XObject a úplného renderování stránek do WebP, PNG nebo JPG",
@@ -2194,7 +2314,12 @@
         "PDF se image kaise nikalen",
         "PDF photo extract tarika",
         "PDF to WebP Urdu",
-        "PDF to image"
+        "PDF to image",
+        "پی ڈی ایف سے تصاویر نکالیں",
+        "پی ڈی ایف کے اندر کی فوٹو سیو کریں",
+        "extract photos from pdf free urdu",
+        "pdf se png jpg webp image nikalna",
+        "hd image extract pdf tarika"
       ],
       "featuredImageAlt": "PDF سے ایمبیڈ تصاویر نکالنے اور پورے صفحات کو امیج میں رینڈر کرنے کا منظر",
       "visualGuideAlt": "Image XObject نکالنے اور پورے صفحے کو WebP، PNG یا JPG میں تبدیل کرنے کا موازنہ",

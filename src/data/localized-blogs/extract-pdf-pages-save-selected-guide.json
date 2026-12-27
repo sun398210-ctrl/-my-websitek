@@ -22,7 +22,12 @@
         "extraer páginas de PDF",
         "guardar páginas seleccionadas PDF",
         "sacar hojas PDF gratis",
-        "rango páginas PDF"
+        "rango páginas PDF",
+        "dividir PDF por páginas gratis",
+        "extraer páginas de PDF sin marca de agua",
+        "extraer páginas de PDF sin subir archivos privado",
+        "extraer páginas de PDF sin perder calidad",
+        "extraer páginas de PDF sin Adobe Acrobat"
       ],
       "featuredImageAlt": "Selector visual de miniaturas extrayendo rangos de páginas 2 y 4-7 de un PDF",
       "visualGuideAlt": "Guía visual de Extraer páginas PDF con ejemplos de rangos",
@@ -110,7 +115,12 @@
         "extraire pages PDF",
         "enregistrer pages sélectionnées PDF",
         "sortir pages PDF gratuit",
-        "plage pages PDF"
+        "plage pages PDF",
+        "diviser PDF par pages ZIP",
+        "extraire pages PDF sans filigrane",
+        "extraire pages PDF sans envoi serveur privé",
+        "extraire pages PDF sans perte de qualité",
+        "extraire pages PDF sur mobile et PC"
       ],
       "featuredImageAlt": "Sélecteur visuel extrayant les pages 2 et 4-7 d'un document PDF",
       "visualGuideAlt": "Guide visuel Extraire pages PDF avec syntaxe de plages",
@@ -199,7 +209,12 @@
         "PDF Seiten extrahieren",
         "einzelne Seiten aus PDF speichern",
         "PDF Seitenbereich extrahieren",
-        "PDF Seiten rauskopieren"
+        "PDF Seiten rauskopieren",
+        "PDF teilen nach Seiten kostenlos",
+        "PDF Seiten extrahieren ohne Wasserzeichen",
+        "PDF Seiten extrahieren ohne Upload im Browser",
+        "PDF Seiten extrahieren auf Handy und PC",
+        "PDF Seiten extrahieren ohne Adobe Acrobat"
       ],
       "featuredImageAlt": "Visuelle Miniaturauswahl beim Extrahieren der Seiten 2 und 4-7 aus einem PDF",
       "visualGuideAlt": "Visuelle Anleitung PDF-Seiten extrahieren mit Bereichssyntax",
@@ -288,7 +303,12 @@
         "estrarre pagine PDF",
         "salvare pagine selezionate PDF",
         "prendere pagine da PDF gratis",
-        "intervallo pagine PDF"
+        "intervallo pagine PDF",
+        "dividere PDF per pagine gratis",
+        "estrarre pagine PDF senza filigrana",
+        "estrarre pagine PDF senza caricare file privato",
+        "estrarre pagine PDF senza perdita di qualità",
+        "estrarre pagine PDF senza Adobe Acrobat"
       ],
       "featuredImageAlt": "Selettore visivo di miniature per estrarre le pagine 2 e 4-7 da un PDF",
       "visualGuideAlt": "Guida visiva Estrai pagine PDF con esempi di intervallo",
@@ -377,7 +397,12 @@
         "extrair páginas PDF",
         "salvar páginas selecionadas PDF",
         "tirar páginas PDF grátis",
-        "intervalo páginas PDF"
+        "intervalo páginas PDF",
+        "dividir PDF por páginas grátis",
+        "extrair páginas PDF sem marca d'água",
+        "extrair páginas PDF sem enviar arquivos privado",
+        "extrair páginas PDF sem perder qualidade",
+        "extrair páginas PDF sem Adobe Acrobat"
       ],
       "featuredImageAlt": "Seletor visual de miniaturas extraindo as páginas 2 e 4-7 de um PDF",
       "visualGuideAlt": "Guia visual Extrair páginas PDF com exemplos de intervalo",
@@ -466,7 +491,12 @@
         "PDF pagina's extraheren",
         "geselecteerde pagina's PDF opslaan",
         "pagina's uit PDF halen",
-        "PDF bereik opslaan"
+        "PDF bereik opslaan",
+        "PDF splitsen per pagina gratis",
+        "PDF pagina's extraheren zonder watermerk",
+        "PDF pagina's extraheren zonder upload privé",
+        "PDF pagina's extraheren zonder Adobe Acrobat",
+        "PDF pagina's extraheren gratis online"
       ],
       "featuredImageAlt": "Visuele miniatuurselectie om pagina's 2 en 4-7 uit een PDF te extraheren",
       "visualGuideAlt": "Visuele gids PDF-pagina's extraheren met bereikvoorbeelden",
@@ -556,7 +586,12 @@
         "извлечь страницы из PDF",
         "сохранить выбранные страницы PDF",
         "достать листы PDF бесплатно",
-        "диапазон страниц PDF"
+        "диапазон страниц PDF",
+        "разделить PDF на страницы ZIP",
+        "извлечь страницы из PDF без водяных знаков",
+        "извлечь страницы из PDF без загрузки на сервер",
+        "извлечь страницы из PDF без потери качества",
+        "извлечь страницы из PDF без Adobe Acrobat"
       ],
       "featuredImageAlt": "Выбор миниатюр для извлечения страниц 2 и 4-7 из файла PDF",
       "visualGuideAlt": "Наглядная схема Извлечь страницы PDF с синтаксисом диапазонов",
@@ -646,7 +681,12 @@
         "استخراج صفحات من PDF",
         "حفظ صفحات محددة PDF",
         "سحب صفحات PDF مجانا",
-        "نطاق صفحات PDF"
+        "نطاق صفحات PDF",
+        "تقسيم PDF واستخراج صفحات",
+        "استخراج صفحات من PDF بدون علامة مائية",
+        "استخراج صفحات من PDF بدون رفع الملفات",
+        "استخراج صفحات من PDF بدون فقدان الجودة",
+        "استخراج صفحات من PDF للجوال والكمبيوتر"
       ],
       "featuredImageAlt": "اختيار الصور المصغرة لاستخراج الصفحات 2 و4-7 من ملف PDF",
       "visualGuideAlt": "دليل مرئي لاستخراج صفحات PDF مع أمثلة النطاقات",
@@ -736,7 +776,12 @@
         "提取 PDF 页面",
         "保存指定 PDF 页",
         "PDF 提取页码范围",
-        "无损提取 PDF"
+        "无损提取 PDF",
+        "拆分PDF按页导出ZIP",
+        "提取 PDF 页面不上传本地处理",
+        "提取 PDF 页面无损保持清晰",
+        "提取 PDF 页面手机电脑通用",
+        "提取 PDF 页面无需Adobe Acrobat软件"
       ],
       "featuredImageAlt": "通过缩略图可视化提取 PDF 第 2 页及第 4-7 页",
       "visualGuideAlt": "提取 PDF 页面操作流程图解与范围示例",
@@ -824,7 +869,12 @@
         "PDF ページ 抽出",
         "PDF 一部 ページ 保存",
         "PDF 範囲 抽出",
-        "PDF 抜き出し 無料"
+        "PDF 抜き出し 無料",
+        "PDF分割ページ抽出ZIP",
+        "PDF ページ 抽出 透かしなし",
+        "PDF ページ 抽出 アップロードなし安全",
+        "PDF ページ 抽出 画質を落とさず",
+        "PDF ページ 抽出 スマホ・PC対応"
       ],
       "featuredImageAlt": "サムネイルから PDF の 2 ページと 4-7 ページを抽出する操作画面",
       "visualGuideAlt": "範囲指定の例を示す PDF ページ抽出ワークフロー図解",
@@ -912,7 +962,12 @@
         "PDF 페이지 추출",
         "PDF 특정 페이지 저장",
         "PDF 페이지 범위 추출",
-        "PDF 쪽 빼기 무료"
+        "PDF 쪽 빼기 무료",
+        "PDF 나누기 페이지 추출 ZIP",
+        "PDF 페이지 추출 워터마크 없음",
+        "PDF 페이지 추출 업로드 없이 브라우저 처리",
+        "PDF 페이지 추출 화질 저하 없이",
+        "PDF 페이지 추출 모바일 PC 가능"
       ],
       "featuredImageAlt": "썸네일 선택기로 PDF에서 2페이지와 4-7페이지를 추출하는 화면",
       "visualGuideAlt": "페이지 범위 입력 예시가 담긴 PDF 페이지 추출 가이드",
@@ -1003,7 +1058,12 @@
         "PDF से पेज निकालें",
         "PDF में से पन्ने सेव करें",
         "PDF पेज रेंज मुफ्त",
-        "अलग पेज निकालें"
+        "अलग पेज निकालें",
+        "PDF के पेज अलग कैसे करें",
+        "PDF से पेज निकालें बिना वॉटरमार्क",
+        "PDF से पेज निकालें बिना अपलोड सुरक्षित",
+        "PDF से पेज निकालें बिना क्वालिटी खोए",
+        "PDF से पेज निकालें मोबाइल और कंप्यूटर से"
       ],
       "featuredImageAlt": "थंबनेल सेलेक्ट कर PDF से पेज 2 और 4-7 निकालने का तरीका",
       "visualGuideAlt": "रेंज उदाहरण सहित PDF पेज निकालने का विज़ुअल गाइड",
@@ -1092,7 +1152,12 @@
         "PDF sayfa çıkarma",
         "PDF seçili sayfa kaydet",
         "PDF sayfa aralığı ayır",
-        "PDF sayfa alma ücretsiz"
+        "PDF sayfa alma ücretsiz",
+        "PDF sayfa ayırma bölme ZIP",
+        "PDF sayfa çıkarma dosya yüklemeden güvenli",
+        "PDF sayfa çıkarma kalite bozulmadan",
+        "PDF sayfa çıkarma telefon ve bilgisayardan",
+        "PDF sayfa çıkarma Adobe Acrobat olmadan"
       ],
       "featuredImageAlt": "Küçük resimlerle PDF içinden 2 ve 4-7 sayfalarını çıkarma ekranı",
       "visualGuideAlt": "Sayfa aralığı örnekleri gösteren PDF sayfa çıkarma rehberi",
@@ -1182,7 +1247,12 @@
         "wyodrębnij strony PDF",
         "zapisz wybrane strony PDF",
         "wyciągnij strony z PDF",
-        "zakres stron PDF"
+        "zakres stron PDF",
+        "dzielenie PDF na strony ZIP",
+        "wyodrębnij strony PDF bez znaku wodnego",
+        "wyodrębnij strony PDF bez wysyłania pliku lokalnie",
+        "wyodrębnij strony PDF bez utraty jakości",
+        "wyodrębnij strony PDF na telefon i komputer"
       ],
       "featuredImageAlt": "Wizualny wybór miniatur do wyodrębnienia stron 2 i 4-7 z dokumentu PDF",
       "visualGuideAlt": "Poradnik Wyodrębnij strony PDF z przykładami zakresów",
@@ -1273,7 +1343,12 @@
         "ekstrak halaman PDF",
         "simpan halaman pilihan PDF",
         "ambil halaman dari PDF gratis",
-        "rentang halaman PDF"
+        "rentang halaman PDF",
+        "pisah halaman PDF ZIP gratis",
+        "ekstrak halaman PDF tanpa watermark",
+        "ekstrak halaman PDF tanpa mengurangi kualitas",
+        "ekstrak halaman PDF di HP dan laptop",
+        "ekstrak halaman PDF tanpa Adobe Acrobat"
       ],
       "featuredImageAlt": "Pemilih thumbnail visual untuk mengekstrak halaman 2 dan 4-7 dari PDF",
       "visualGuideAlt": "Panduan visual Ekstrak Halaman PDF dengan contoh penulisan rentang",
@@ -1363,7 +1438,12 @@
         "ดึงหน้า PDF",
         "บันทึกบางหน้า PDF",
         "แยกเฉพาะหน้า PDF ฟรี",
-        "เลือกช่วงหน้า PDF"
+        "เลือกช่วงหน้า PDF",
+        "แยกหน้า PDF ดาวน์โหลด ZIP",
+        "ดึงหน้า PDF ไม่มีลายน้ำ",
+        "ดึงหน้า PDF ไม่ต้องอัปโหลดปลอดภัย",
+        "ดึงหน้า PDF ไม่เสียความคมชัด",
+        "ดึงหน้า PDF บนมือถือและคอมพิวเตอร์"
       ],
       "featuredImageAlt": "ตัวเลือกภาพตัวอย่างสำหรับดึงหน้า 2 และ 4-7 จากไฟล์ PDF",
       "visualGuideAlt": "แผนภาพคู่มือการดึงหน้า PDF พร้อมตัวอย่างช่วงหน้า",
@@ -1451,7 +1531,12 @@
         "trích xuất trang PDF",
         "lưu trang tùy chọn PDF",
         "tách một vài trang PDF",
-        "chọn khoảng trang PDF"
+        "chọn khoảng trang PDF",
+        "tách trang PDF thành file ZIP",
+        "trích xuất trang PDF không logo mờ",
+        "trích xuất trang PDF không tải lên bảo mật",
+        "trích xuất trang PDF không giảm chất lượng",
+        "trích xuất trang PDF trên điện thoại và máy tính"
       ],
       "featuredImageAlt": "Chọn ảnh thu nhỏ để trích xuất trang 2 và 4-7 từ tệp PDF",
       "visualGuideAlt": "Sơ đồ hướng dẫn trích xuất trang PDF theo khoảng số",
@@ -1539,7 +1624,12 @@
         "extrahera PDF sidor",
         "spara valda sidor PDF",
         "plocka ut sidor ur PDF gratis",
-        "sidintervall PDF"
+        "sidintervall PDF",
+        "dela PDF per sida ZIP",
+        "extrahera PDF sidor utan vattenstämpel",
+        "extrahera PDF sidor utan uppladdning privat",
+        "extrahera PDF sidor på mobil och dator",
+        "extrahera PDF sidor utan Adobe Acrobat"
       ],
       "featuredImageAlt": "Visuell miniatyrväljare som extraherar sidorna 2 och 4-7 ur en PDF",
       "visualGuideAlt": "Visuell guide Extrahera PDF-sidor med intervallsyntax",
@@ -1629,7 +1719,12 @@
         "extreure pàgines PDF",
         "desar pàgines seleccionades PDF",
         "treure fulles PDF gratis",
-        "interval pàgines PDF"
+        "interval pàgines PDF",
+        "dividir PDF per pàgines ZIP",
+        "extreure pàgines PDF sense marca d'aigua",
+        "extreure pàgines PDF sense pujar fitxers privat",
+        "extreure pàgines PDF sense perdre qualitat",
+        "extreure pàgines PDF des del mòbil i PC"
       ],
       "featuredImageAlt": "Selector visual de miniatures extraient les pàgines 2 i 4-7 d'un PDF",
       "visualGuideAlt": "Guia visual Extreure pàgines PDF amb exemples d'intervals",
@@ -1718,7 +1813,12 @@
         "извличане на страници PDF",
         "запазване избрани страници PDF",
         "отделяне на листове PDF",
-        "диапазон страници PDF"
+        "диапазон страници PDF",
+        "разделяне на PDF на страници ZIP",
+        "извличане на страници PDF без воден знак",
+        "извличане на страници PDF без качване на сървър",
+        "извличане на страници PDF без загуба на качество",
+        "извличане на страници PDF на телефон и компютър"
       ],
       "featuredImageAlt": "Визуален избор на миниатюри за извличане на страници 2 и 4-7 от PDF",
       "visualGuideAlt": "Визуално ръководство за извличане на PDF страници с примери",
@@ -1809,7 +1909,12 @@
         "εξαγωγή σελίδων PDF",
         "αποθήκευση επιλεγμένων σελίδων PDF",
         "αφαίρεση σελίδων από PDF",
-        "εύρος σελίδων PDF"
+        "εύρος σελίδων PDF",
+        "διαχωρισμός PDF ανά σελίδα ZIP",
+        "εξαγωγή σελίδων PDF χωρίς υδατογράφημα",
+        "εξαγωγή σελίδων PDF χωρίς ανέβασμα αρχείων",
+        "εξαγωγή σελίδων PDF χωρίς απώλεια ποιότητας",
+        "εξαγωγή σελίδων PDF σε κινητό και υπολογιστή"
       ],
       "featuredImageAlt": "Επιλογέας μικρογραφιών για εξαγωγή των σελίδων 2 και 4-7 από PDF",
       "visualGuideAlt": "Οπτικός οδηγός εξαγωγής σελίδων PDF με παραδείγματα εύρους",
@@ -1899,7 +2004,12 @@
         "витягнути сторінки з PDF",
         "зберегти вибрані сторінки PDF",
         "дістати аркуші PDF",
-        "діапазон сторінок PDF"
+        "діапазон сторінок PDF",
+        "розділити PDF на сторінки ZIP",
+        "витягнути сторінки з PDF без водяних знаків",
+        "витягнути сторінки з PDF без завантаження на сервер",
+        "витягнути сторінки з PDF без втрати якості",
+        "витягнути сторінки з PDF без Adobe Acrobat"
       ],
       "featuredImageAlt": "Вибір мініатюр для витягування сторінок 2 та 4-7 із документа PDF",
       "visualGuideAlt": "Наочна схема Витягнути сторінки PDF із прикладами діапазонів",
@@ -1990,7 +2100,12 @@
         "ekstrak halaman PDF",
         "simpan halaman pilihan PDF",
         "tarik halaman PDF percuma",
-        "julat halaman PDF"
+        "julat halaman PDF",
+        "pisah halaman PDF ZIP percuma",
+        "ekstrak halaman PDF tanpa tera air",
+        "ekstrak halaman PDF tanpa muat naik selamat",
+        "ekstrak halaman PDF tanpa hilang kualiti",
+        "ekstrak halaman PDF di telefon dan komputer"
       ],
       "featuredImageAlt": "Pemilih imej kecil visual untuk mengekstrak halaman 2 dan 4-7 daripada PDF",
       "visualGuideAlt": "Panduan visual Ekstrak Halaman PDF dengan contoh julat",
@@ -2080,7 +2195,12 @@
         "extrahovat stránky PDF",
         "uložit vybrané stránky PDF",
         "vytáhnout listy z PDF",
-        "rozsah stránek PDF"
+        "rozsah stránek PDF",
+        "rozdělit PDF po stránkách ZIP",
+        "extrahovat stránky PDF bez vodoznaku",
+        "extrahovat stránky PDF bez nahrávání soukromě",
+        "extrahovat stránky PDF bez ztráty kvality",
+        "extrahovat stránky PDF bez Adobe Acrobat"
       ],
       "featuredImageAlt": "Vizuální výběr náhledů pro extrakci stránek 2 a 4-7 z dokumentu PDF",
       "visualGuideAlt": "Vizuální návod Extrahovat stránky PDF s příklady rozsahů",
@@ -2171,7 +2291,12 @@
         "pdf se selected pages kaise nikalen",
         "extract pdf pages Urdu",
         "pdf page range tarika",
-        "save selected PDF pages"
+        "save selected PDF pages",
+        "پی ڈی ایف سے مخصوص صفحات نکالیں",
+        "پی ڈی ایف کے چند صفحے الگ محفوظ کریں",
+        "extract selected pages from pdf free",
+        "badi pdf se ek page kaise nikalen",
+        "pdf page range save karne ka tarika"
       ],
       "featuredImageAlt": "تھمب نیل سلیکٹر سے PDF کے صفحہ 2 اور 4-7 نکالنے کا طریقہ",
       "visualGuideAlt": "رینج مثالوں کے ساتھ PDF صفحات نکالنے کی بصری رہنمائی",

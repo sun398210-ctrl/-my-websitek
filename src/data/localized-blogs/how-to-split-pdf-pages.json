@@ -22,7 +22,12 @@
         "dividir PDF",
         "separar páginas PDF",
         "extraer páginas de PDF",
-        "dividir PDF por rangos"
+        "dividir PDF por rangos",
+        "dividir PDF por páginas gratis",
+        "dividir PDF sin marca de agua",
+        "dividir PDF sin subir archivos privado",
+        "dividir PDF sin perder calidad",
+        "dividir PDF en móvil y PC"
       ],
       "featuredImageAlt": "Cuadrícula visual de miniaturas para dividir páginas PDF en PDF-Converter7",
       "visualGuideAlt": "Interfaz Dividir PDF mostrando modos Extraer rangos, Separar cada página en ZIP y Bloques iguales",
@@ -127,7 +132,12 @@
         "diviser PDF",
         "séparer pages PDF",
         "extraire pages PDF",
-        "couper PDF par plage"
+        "couper PDF par plage",
+        "diviser PDF par pages ZIP",
+        "diviser PDF sans filigrane",
+        "diviser PDF sans envoi serveur privé",
+        "diviser PDF sans perte de qualité",
+        "diviser PDF sur mobile et PC"
       ],
       "featuredImageAlt": "Grille visuelle de vignettes pour diviser des pages PDF sur PDF-Converter7",
       "visualGuideAlt": "Interface Diviser PDF montrant Extraction par plages, Burst ZIP et Lots égaux",
@@ -232,7 +242,12 @@
         "PDF teilen",
         "PDF Seiten trennen",
         "Seiten aus PDF extrahieren",
-        "PDF nach Bereich teilen"
+        "PDF nach Bereich teilen",
+        "PDF teilen nach Seiten kostenlos",
+        "PDF teilen ohne Wasserzeichen",
+        "PDF teilen ohne Upload im Browser",
+        "PDF teilen auf Handy und PC",
+        "PDF teilen ohne Adobe Acrobat"
       ],
       "featuredImageAlt": "Visuelles Vorschaubild-Raster zum Teilen von PDF-Seiten auf PDF-Converter7",
       "visualGuideAlt": "PDF-teilen-Oberfläche mit Bereichen, Einzelseiten-ZIP und gleichen Blöcken",
@@ -340,7 +355,12 @@
         "dividere PDF",
         "separare pagine PDF",
         "estrarre pagine da PDF",
-        "dividere PDF per intervallo"
+        "dividere PDF per intervallo",
+        "dividere PDF per pagine gratis",
+        "dividere PDF senza filigrana",
+        "dividere PDF senza caricare file privato",
+        "dividere PDF senza perdita di qualità",
+        "dividere PDF da smartphone e PC"
       ],
       "featuredImageAlt": "Griglia visiva di miniature per dividere pagine PDF su PDF-Converter7",
       "visualGuideAlt": "Interfaccia Dividi PDF con modalità Intervalli, Pagina singola ZIP e Blocchi uguali",
@@ -446,7 +466,12 @@
         "dividir PDF",
         "separar páginas PDF",
         "extrair páginas de PDF",
-        "dividir PDF por intervalo"
+        "dividir PDF por intervalo",
+        "dividir PDF por páginas grátis",
+        "dividir PDF sem marca d'água",
+        "dividir PDF sem enviar arquivos privado",
+        "dividir PDF sem perder qualidade",
+        "dividir PDF no celular e PC"
       ],
       "featuredImageAlt": "Grade visual de miniaturas para dividir páginas PDF no PDF-Converter7",
       "visualGuideAlt": "Interface Dividir PDF com modos Intervalos, Página única ZIP e Blocos iguais",
@@ -552,7 +577,12 @@
         "PDF splitsen",
         "PDF pagina's scheiden",
         "pagina's uit PDF halen",
-        "PDF op bereik splitsen"
+        "PDF op bereik splitsen",
+        "PDF splitsen per pagina gratis",
+        "PDF splitsen zonder watermerk",
+        "PDF splitsen zonder upload privé",
+        "PDF splitsen op mobiel en pc",
+        "PDF splitsen zonder Adobe Acrobat"
       ],
       "featuredImageAlt": "Visueel miniatuurraster voor het splitsen van PDF-pagina's op PDF-Converter7",
       "visualGuideAlt": "PDF splitsen met modi Bereiken, Losse pagina's ZIP en Gelijke blokken",
@@ -660,7 +690,12 @@
         "разделить PDF",
         "отделить страницы PDF",
         "извлечь страницы из PDF",
-        "разбить PDF по диапазону"
+        "разбить PDF по диапазону",
+        "разделить PDF на страницы ZIP",
+        "разделить PDF без водяных знаков",
+        "разделить PDF без загрузки на сервер",
+        "разделить PDF без потери качества",
+        "разделить PDF на телефоне и ПК"
       ],
       "featuredImageAlt": "Сетка миниатюр для разделения страниц PDF в PDF-Converter7",
       "visualGuideAlt": "Интерфейс Разделить PDF с режимами Диапазоны, Постранично ZIP и Равные части",
@@ -769,7 +804,12 @@
         "تقسيم PDF",
         "فصل صفحات PDF",
         "استخراج صفحات من PDF",
-        "تقطيع PDF حسب النطاق"
+        "تقطيع PDF حسب النطاق",
+        "تقسيم PDF واستخراج صفحات",
+        "تقسيم PDF بدون علامة مائية",
+        "تقسيم PDF بدون رفع الملفات",
+        "تقسيم PDF بدون فقدان الجودة",
+        "تقسيم PDF للجوال والكمبيوتر"
       ],
       "featuredImageAlt": "شبكة مصغرات مرئية لتقسيم صفحات PDF في PDF-Converter7",
       "visualGuideAlt": "واجهة تقسيم PDF تعرض أوضاع النطاقات وكل صفحة ZIP والأجزاء المتساوية",
@@ -878,7 +918,12 @@
         "拆分 PDF",
         "分割 PDF 页面",
         "提取 PDF 页面",
-        "PDF 按范围拆分"
+        "PDF 按范围拆分",
+        "拆分PDF按页导出ZIP",
+        "拆分 PDF无水印",
+        "拆分 PDF不上传本地处理",
+        "拆分 PDF无损保持清晰",
+        "拆分 PDF手机电脑通用"
       ],
       "featuredImageAlt": "PDF-Converter7 中用于拆分 PDF 页面的可视化缩略图网格",
       "visualGuideAlt": "拆分 PDF 界面展示提取范围、逐页 ZIP 与等分模式",
@@ -982,7 +1027,12 @@
         "PDF 分割",
         "PDF ページ 分離",
         "PDF ページ 抽出",
-        "PDF 範囲 分割"
+        "PDF 範囲 分割",
+        "PDF分割ページ抽出ZIP",
+        "PDF 分割 透かしなし",
+        "PDF 分割 アップロードなし安全",
+        "PDF 分割 画質を落とさず",
+        "PDF 分割 スマホ・PC対応"
       ],
       "featuredImageAlt": "PDF-Converter7 で PDF ページを分割するためのサムネイルグリッド",
       "visualGuideAlt": "範囲抽出・個別ページ ZIP・等分割の 3 モードを表示する PDF 分割画面",
@@ -1086,7 +1136,12 @@
         "PDF 분할",
         "PDF 페이지 나누기",
         "PDF 페이지 추출",
-        "PDF 범위 분할"
+        "PDF 범위 분할",
+        "PDF 분할 워터마크 없음",
+        "PDF 분할 업로드 없이 브라우저 처리",
+        "PDF 분할 화질 저하 없이",
+        "PDF 분할 모바일 PC 가능",
+        "PDF 분할 어도비 아크로뱃 없이"
       ],
       "featuredImageAlt": "PDF-Converter7에서 PDF 페이지를 분할하는 시각적 썸네일 그리드",
       "visualGuideAlt": "범위 추출, 개별 페이지 ZIP, 균등 분할 모드를 보여주는 PDF 분할 화면",
@@ -1195,7 +1250,12 @@
         "PDF स्प्लिट",
         "PDF पेज अलग करें",
         "PDF से पेज निकालें",
-        "रेंज से PDF बाँटें"
+        "रेंज से PDF बाँटें",
+        "PDF स्प्लिट बिना वॉटरमार्क",
+        "PDF स्प्लिट बिना अपलोड सुरक्षित",
+        "PDF स्प्लिट बिना क्वालिटी खोए",
+        "PDF स्प्लिट मोबाइल और कंप्यूटर से",
+        "PDF स्प्लिट बिना सॉफ्टवेयर Adobe Acrobat"
       ],
       "featuredImageAlt": "PDF-Converter7 पर PDF पेज बाँटने का विज़ुअल थंबनेल ग्रिड",
       "visualGuideAlt": "रेंज एक्सट्रैक्ट, हर पेज ZIP और बराबर हिस्सों वाला Split PDF इंटरफ़ेस",
@@ -1301,7 +1361,12 @@
         "PDF bölme",
         "PDF sayfa ayırma",
         "PDF sayfa çıkarma",
-        "aralığa göre PDF böl"
+        "aralığa göre PDF böl",
+        "PDF sayfa ayırma bölme ZIP",
+        "PDF bölme filigransız",
+        "PDF bölme dosya yüklemeden güvenli",
+        "PDF bölme kalite bozulmadan",
+        "PDF bölme telefon ve bilgisayardan"
       ],
       "featuredImageAlt": "PDF-Converter7 üzerinde PDF sayfalarını bölmek için küçük resim ızgarası",
       "visualGuideAlt": "Aralık çıkarma, tek sayfa ZIP ve eşit parçaları gösteren PDF Bölme ekranı",
@@ -1410,7 +1475,12 @@
         "dzielenie PDF",
         "rozdzielanie stron PDF",
         "wyodrębnij strony z PDF",
-        "podziel PDF według zakresu"
+        "podziel PDF według zakresu",
+        "dzielenie PDF na strony ZIP",
+        "dzielenie PDF bez znaku wodnego",
+        "dzielenie PDF bez wysyłania pliku lokalnie",
+        "dzielenie PDF bez utraty jakości",
+        "dzielenie PDF na telefon i komputer"
       ],
       "featuredImageAlt": "Siatka miniatur do dzielenia stron PDF w PDF-Converter7",
       "visualGuideAlt": "Interfejs Dzielenie PDF pokazujący zakresy, pojedyncze strony ZIP i równe bloki",
@@ -1519,7 +1589,12 @@
         "pisah PDF",
         "memisahkan halaman PDF",
         "ekstrak halaman PDF",
-        "bagi PDF per rentang"
+        "bagi PDF per rentang",
+        "pisah halaman PDF ZIP gratis",
+        "pisah PDF tanpa watermark",
+        "pisah PDF tanpa upload aman",
+        "pisah PDF tanpa mengurangi kualitas",
+        "pisah PDF di HP dan laptop"
       ],
       "featuredImageAlt": "Kisi pratinjau visual untuk memisahkan halaman PDF di PDF-Converter7",
       "visualGuideAlt": "Antarmuka Pisah PDF dengan mode Rentang, Satu Halaman ZIP, dan Potongan Rata",
@@ -1627,7 +1702,12 @@
         "แยก PDF",
         "แบ่งหน้า PDF",
         "ดึงหน้าจาก PDF",
-        "แยก PDF ตามช่วงหน้า"
+        "แยก PDF ตามช่วงหน้า",
+        "แยกหน้า PDF ดาวน์โหลด ZIP",
+        "แยก PDF ไม่มีลายน้ำ",
+        "แยก PDF ไม่ต้องอัปโหลดปลอดภัย",
+        "แยก PDF ไม่เสียความคมชัด",
+        "แยก PDF บนมือถือและคอมพิวเตอร์"
       ],
       "featuredImageAlt": "ตารางภาพตัวอย่างสำหรับแยกหน้า PDF บน PDF-Converter7",
       "visualGuideAlt": "หน้าจอ Split PDF แสดงโหมดเลือกช่วงหน้า แยกทุกหน้า ZIP และแบ่งชุดเท่ากัน",
@@ -1731,7 +1811,12 @@
         "tách PDF",
         "chia trang PDF",
         "trích xuất trang PDF",
-        "cắt PDF theo khoảng"
+        "cắt PDF theo khoảng",
+        "tách trang PDF thành file ZIP",
+        "tách PDF không logo mờ",
+        "tách PDF không tải lên bảo mật",
+        "tách PDF không giảm chất lượng",
+        "tách PDF trên điện thoại và máy tính"
       ],
       "featuredImageAlt": "Lưới ảnh thu nhỏ trực quan để tách trang PDF trên PDF-Converter7",
       "visualGuideAlt": "Giao diện Tách PDF hiển thị khoảng trang, tách từng trang ZIP và chia đều",
@@ -1836,7 +1921,12 @@
         "dela PDF",
         "separera PDF-sidor",
         "extrahera sidor ur PDF",
-        "dela PDF efter intervall"
+        "dela PDF efter intervall",
+        "dela PDF per sida ZIP",
+        "dela PDF utan vattenstämpel",
+        "dela PDF utan uppladdning privat",
+        "dela PDF på mobil och dator",
+        "dela PDF utan Adobe Acrobat"
       ],
       "featuredImageAlt": "Visuellt miniatyrrutnät för att dela PDF-sidor på PDF-Converter7",
       "visualGuideAlt": "Gränssnitt för Dela PDF med lägena Intervall, Varje sida ZIP och Jämna block",
@@ -1944,7 +2034,12 @@
         "dividir PDF",
         "separar pàgines PDF",
         "extreure pàgines PDF",
-        "tallar PDF per rang"
+        "tallar PDF per rang",
+        "dividir PDF per pàgines ZIP",
+        "dividir PDF sense marca d'aigua",
+        "dividir PDF sense pujar fitxers privat",
+        "dividir PDF sense perdre qualitat",
+        "dividir PDF des del mòbil i PC"
       ],
       "featuredImageAlt": "Graella visual de miniatures per dividir pàgines PDF a PDF-Converter7",
       "visualGuideAlt": "Interfície Dividir PDF amb modes Intervals, Pàgina única ZIP i Blocs iguals",
@@ -2052,7 +2147,12 @@
         "разделяне на PDF",
         "отделяне на страници PDF",
         "извличане на страници PDF",
-        "разбиване на PDF по диапазон"
+        "разбиване на PDF по диапазон",
+        "разделяне на PDF на страници ZIP",
+        "разделяне на PDF без воден знак",
+        "разделяне на PDF без качване на сървър",
+        "разделяне на PDF без загуба на качество",
+        "разделяне на PDF на телефон и компютър"
       ],
       "featuredImageAlt": "Мрежа от миниатюри за разделяне на PDF страници в PDF-Converter7",
       "visualGuideAlt": "Интерфейс Разделяне на PDF с режими Диапазони, Всяка страница ZIP и Равни части",
@@ -2161,7 +2261,12 @@
         "διαίρεση PDF",
         "διαχωρισμός σελίδων PDF",
         "εξαγωγή σελίδων PDF",
-        "κοπή PDF ανά εύρος"
+        "κοπή PDF ανά εύρος",
+        "διαχωρισμός PDF ανά σελίδα ZIP",
+        "διαίρεση PDF χωρίς υδατογράφημα",
+        "διαίρεση PDF χωρίς ανέβασμα αρχείων",
+        "διαίρεση PDF χωρίς απώλεια ποιότητας",
+        "διαίρεση PDF σε κινητό και υπολογιστή"
       ],
       "featuredImageAlt": "Πλέγμα μικρογραφιών για διαίρεση σελίδων PDF στο PDF-Converter7",
       "visualGuideAlt": "Διεπαφή Διαίρεσης PDF με λειτουργίες Εύρους, Κάθε σελίδα ZIP και Ίσα τμήματα",
@@ -2269,7 +2374,12 @@
         "розділити PDF",
         "відокремити сторінки PDF",
         "витягти сторінки з PDF",
-        "поділити PDF за діапазоном"
+        "поділити PDF за діапазоном",
+        "розділити PDF на сторінки ZIP",
+        "розділити PDF без водяних знаків",
+        "розділити PDF без завантаження на сервер",
+        "розділити PDF без втрати якості",
+        "розділити PDF на телефоні та ПК"
       ],
       "featuredImageAlt": "Сітка мініатюр для розділення сторінок PDF у PDF-Converter7",
       "visualGuideAlt": "Інтерфейс Розділити PDF із режимами Діапазони, Кожна сторінка ZIP та Рівні блоки",
@@ -2378,7 +2488,12 @@
         "pisah PDF",
         "asingkan halaman PDF",
         "ekstrak halaman PDF",
-        "bahagi PDF ikut julat"
+        "bahagi PDF ikut julat",
+        "pisah halaman PDF ZIP percuma",
+        "pisah PDF tanpa tera air",
+        "pisah PDF tanpa muat naik selamat",
+        "pisah PDF tanpa hilang kualiti",
+        "pisah PDF di telefon dan komputer"
       ],
       "featuredImageAlt": "Grid lakaran kecil visual untuk memisahkan halaman PDF di PDF-Converter7",
       "visualGuideAlt": "Antaramuka Pisah PDF menunjukkan Julat, Setiap halaman ZIP dan Blok sama",
@@ -2487,7 +2602,12 @@
         "rozdělit PDF",
         "oddělit stránky PDF",
         "vyjmout stránky z PDF",
-        "rozdělit PDF podle rozsahu"
+        "rozdělit PDF podle rozsahu",
+        "rozdělit PDF po stránkách ZIP",
+        "rozdělit PDF bez vodoznaku",
+        "rozdělit PDF bez nahrávání soukromě",
+        "rozdělit PDF bez ztráty kvality",
+        "rozdělit PDF na mobilu i PC"
       ],
       "featuredImageAlt": "Vizuální mřížka náhledů pro dělení stránek PDF v PDF-Converter7",
       "visualGuideAlt": "Rozhraní Rozdělit PDF s režimy Rozsahy, Jednotlivé stránky ZIP a Stejné bloky",
@@ -2596,7 +2716,12 @@
         "PDF split kaise karen",
         "PDF pages alag karna",
         "PDF se page nikalne ka tarika",
-        "split PDF Urdu free"
+        "split PDF Urdu free",
+        "پی ڈی ایف الگ الگ کریں",
+        "پی ڈی ایف صفحات تقسیم کرنے کا طریقہ",
+        "ek pdf ko do hisson mein kaise banten",
+        "badi pdf se chapter alag karen",
+        "split pdf pages zip free urdu"
       ],
       "featuredImageAlt": "PDF-Converter7 پر PDF صفحات تقسیم کرنے کی تھمب نیل گرڈ",
       "visualGuideAlt": "رینج، ہر صفحہ ZIP اور برابر حصوں کے موڈز دکھانے والا Split PDF انٹرفیس",

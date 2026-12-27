@@ -22,7 +22,12 @@
         "firmar PDF online",
         "firma electrónica PDF",
         "firmar PDF gratis",
-        "dibujar firma en PDF"
+        "dibujar firma en PDF",
+        "firmar PDF online gratis sin cuenta",
+        "firmar PDF sin marca de agua",
+        "firmar PDF sin subir archivos privado",
+        "firmar PDF sin perder calidad",
+        "firmar PDF en móvil y PC"
       ],
       "featuredImageAlt": "Dibujo, escritura y colocación de firmas electrónicas sobre una página PDF",
       "visualGuideAlt": "Interfaz de Firmar PDF online con modos Dibujar, Escribir y Subir junto a aviso legal",
@@ -113,7 +118,12 @@
         "signer PDF en ligne",
         "signature électronique PDF",
         "signer PDF gratuit",
-        "dessiner signature PDF"
+        "dessiner signature PDF",
+        "signer PDF sans filigrane",
+        "signer PDF sans envoi serveur privé",
+        "signer PDF sans perte de qualité",
+        "signer PDF sur mobile et PC",
+        "signer PDF sans Adobe Acrobat"
       ],
       "featuredImageAlt": "Dessin, saisie et placement de signatures électroniques sur un PDF",
       "visualGuideAlt": "Interface Sign PDF Online avec modes Dessiner, Taper et Importer plus mention légale",
@@ -204,7 +214,12 @@
         "PDF online unterschreiben",
         "elektronische Signatur PDF",
         "PDF gratis signieren",
-        "Unterschrift zeichnen PDF"
+        "Unterschrift zeichnen PDF",
+        "PDF unterschreiben ohne Wasserzeichen",
+        "PDF unterschreiben ohne Upload im Browser",
+        "PDF unterschreiben auf Handy und PC",
+        "PDF unterschreiben ohne Adobe Acrobat",
+        "ohne Wasserzeichen"
       ],
       "featuredImageAlt": "Zeichnen, Tippen und Platzieren elektronischer Unterschriften auf einer PDF-Seite",
       "visualGuideAlt": "Sign PDF Online Oberfläche mit Zeichnen, Tippen und Hochladen plus rechtlichem Hinweis",
@@ -295,7 +310,12 @@
         "firmare PDF online",
         "firma elettronica PDF",
         "firmare PDF gratis",
-        "disegnare firma PDF"
+        "disegnare firma PDF",
+        "firmare PDF senza filigrana",
+        "firmare PDF senza caricare file privato",
+        "firmare PDF senza perdita di qualità",
+        "firmare PDF da smartphone e PC",
+        "firmare PDF senza Adobe Acrobat"
       ],
       "featuredImageAlt": "Disegno, digitazione e posizionamento di firme elettroniche su una pagina PDF",
       "visualGuideAlt": "Interfaccia Sign PDF Online con modalità Disegna, Digita e Carica e avviso legale",
@@ -386,7 +406,12 @@
         "assinar PDF online",
         "assinatura eletrônica PDF",
         "assinar PDF grátis",
-        "desenhar assinatura PDF"
+        "desenhar assinatura PDF",
+        "assinar PDF sem marca d'água",
+        "assinar PDF sem enviar arquivos privado",
+        "assinar PDF sem perder qualidade",
+        "assinar PDF no celular e PC",
+        "assinar PDF sem Adobe Acrobat"
       ],
       "featuredImageAlt": "Desenho, digitação e posicionamento de assinaturas eletrônicas em PDF",
       "visualGuideAlt": "Interface Sign PDF Online com modos Desenhar, Digitar e Enviar mais aviso legal",
@@ -477,7 +502,12 @@
         "PDF online ondertekenen",
         "elektronische handtekening PDF",
         "gratis PDF tekenen",
-        "handtekening zetten PDF"
+        "handtekening zetten PDF",
+        "PDF ondertekenen zonder watermerk",
+        "PDF ondertekenen zonder upload privé",
+        "PDF ondertekenen op mobiel en pc",
+        "PDF ondertekenen zonder Adobe Acrobat",
+        "op mobiel en pc"
       ],
       "featuredImageAlt": "Tekenen, typen en plaatsen van elektronische handtekeningen op een PDF-pagina",
       "visualGuideAlt": "Sign PDF Online interface met Tekenen, Typen en Uploaden plus juridische toelichting",
@@ -568,7 +598,12 @@
         "подписать PDF онлайн",
         "электронная подпись PDF",
         "поставить подпись в PDF",
-        "подпись PDF бесплатно"
+        "подпись PDF бесплатно",
+        "подписать PDF без водяных знаков",
+        "подписать PDF без загрузки на сервер",
+        "подписать PDF без потери качества",
+        "подписать PDF на телефоне и ПК",
+        "подписать PDF без Adobe Acrobat"
       ],
       "featuredImageAlt": "Рисование, ввод и размещение электронной подписи на странице PDF",
       "visualGuideAlt": "Интерфейс Sign PDF Online: режимы Рисовать, Ввести и Загрузить с правовым пояснением",
@@ -660,7 +695,12 @@
         "توقيع PDF أونلاين",
         "توقيع إلكتروني PDF",
         "توقيع PDF مجاناً",
-        "رسم التوقيع على PDF"
+        "رسم التوقيع على PDF",
+        "توقيع PDF بدون علامة مائية",
+        "توقيع PDF بدون رفع الملفات",
+        "توقيع PDF بدون فقدان الجودة",
+        "توقيع PDF للجوال والكمبيوتر",
+        "توقيع PDF بدون برنامج Adobe Acrobat"
       ],
       "featuredImageAlt": "رسم وكتابة ووضع التوقيع الإلكتروني على صفحة PDF",
       "visualGuideAlt": "واجهة Sign PDF Online مع أوضاع الرسم والكتابة والرفع وتنبيه النطاق القانوني",
@@ -752,7 +792,12 @@
         "在线签署PDF",
         "PDF电子签名",
         "免费签PDF",
-        "手写签名PDF"
+        "手写签名PDF",
+        "在线给PDF电子签名免费",
+        "签署PDF无水印",
+        "签署PDF不上传本地处理",
+        "签署PDF无损保持清晰",
+        "签署PDF手机电脑通用"
       ],
       "featuredImageAlt": "在PDF页面上绘制、输入并定位电子签名",
       "visualGuideAlt": "Sign PDF Online界面展示手绘、文字输入与上传签名模式及法律说明",
@@ -842,7 +887,12 @@
         "PDF オンライン 署名",
         "PDF 電子署名",
         "PDF サイン 無料",
-        "手書き 署名 PDF"
+        "手書き 署名 PDF",
+        "PDF電子署名無料オンライン",
+        "PDF オンライン 署名 透かしなし",
+        "PDF オンライン 署名 アップロードなし安全",
+        "PDF オンライン 署名 画質を落とさず",
+        "PDF オンライン 署名 スマホ・PC対応"
       ],
       "featuredImageAlt": "PDFページ上に電子署名を描画・入力・配置する画面",
       "visualGuideAlt": "描画・入力・アップロードの3モードと法的説明を示すSign PDF Online画面",
@@ -932,7 +982,12 @@
         "PDF 온라인 서명",
         "PDF 전자서명",
         "PDF 무료 사인",
-        "PDF 서명 그리기"
+        "PDF 서명 그리기",
+        "PDF 전자서명 무료 온라인",
+        "PDF 온라인 서명 워터마크 없음",
+        "PDF 온라인 서명 업로드 없이 브라우저 처리",
+        "PDF 온라인 서명 화질 저하 없이",
+        "PDF 온라인 서명 모바일 PC 가능"
       ],
       "featuredImageAlt": "PDF 페이지 위에 전자서명을 그리거나 입력해 배치하는 화면",
       "visualGuideAlt": "그리기, 입력, 업로드 모드와 법적 안내가 포함된 Sign PDF Online 인터페이스",
@@ -1024,7 +1079,12 @@
         "Sign PDF Online",
         "PDF इलेक्ट्रॉनिक साइन",
         "PDF पर साइन कैसे करें",
-        "मुफ्त ई-साइन PDF"
+        "मुफ्त ई-साइन PDF",
+        "Sign PDF बिना वॉटरमार्क",
+        "Sign PDF बिना अपलोड सुरक्षित",
+        "Sign PDF बिना क्वालिटी खोए",
+        "Sign PDF मोबाइल और कंप्यूटर से",
+        "Sign PDF बिना सॉफ्टवेयर Adobe Acrobat"
       ],
       "featuredImageAlt": "PDF पेज पर इलेक्ट्रॉनिक हस्ताक्षर ड्रॉ, टाइप और लगाने का दृश्य",
       "visualGuideAlt": "ड्रॉ, टाइप और अपलोड मोड के साथ Sign PDF Online इंटरफेस और कानूनी नोट",
@@ -1115,7 +1175,12 @@
         "PDF online imzala",
         "PDF elektronik imza",
         "ücretsiz PDF imzalama",
-        "PDF imza çizme"
+        "PDF imza çizme",
+        "PDF imzala filigransız",
+        "PDF imzala dosya yüklemeden güvenli",
+        "PDF imzala kalite bozulmadan",
+        "PDF imzala telefon ve bilgisayardan",
+        "PDF imzala Adobe Acrobat olmadan"
       ],
       "featuredImageAlt": "PDF sayfasına elektronik imza çizme, yazma ve yerleştirme",
       "visualGuideAlt": "Çiz, Yaz ve Yükle modları ile yasal bilgi notu içeren Sign PDF Online arayüzü",
@@ -1207,7 +1272,12 @@
         "podpisz PDF online",
         "podpis elektroniczny PDF",
         "darmowy podpis PDF",
-        "rysuj podpis w PDF"
+        "rysuj podpis w PDF",
+        "podpisanie PDF online za darmo",
+        "podpisz PDF bez znaku wodnego",
+        "podpisz PDF bez wysyłania pliku lokalnie",
+        "podpisz PDF bez utraty jakości",
+        "podpisz PDF na telefon i komputer"
       ],
       "featuredImageAlt": "Rysowanie, wpisywanie i umieszczanie podpisu elektronicznego na stronie PDF",
       "visualGuideAlt": "Interfejs Sign PDF Online z trybami Rysuj, Wpisz i Wgraj oraz uwagą prawną",
@@ -1299,7 +1369,12 @@
         "tanda tangan PDF online",
         "e-signature PDF",
         "tanda tangan PDF gratis",
-        "gambar tanda tangan PDF"
+        "gambar tanda tangan PDF",
+        "tanda tangan PDF tanpa watermark",
+        "tanda tangan PDF tanpa upload aman",
+        "tanda tangan PDF tanpa mengurangi kualitas",
+        "tanda tangan PDF di HP dan laptop",
+        "tanda tangan PDF tanpa Adobe Acrobat"
       ],
       "featuredImageAlt": "Menggambar, mengetik, dan menempatkan tanda tangan elektronik pada PDF",
       "visualGuideAlt": "Antarmuka Sign PDF Online dengan mode Gambar, Ketik, dan Unggah serta catatan hukum",
@@ -1391,7 +1466,12 @@
         "เซ็น PDF ออนไลน์",
         "ลายเซ็นอิเล็กทรอนิกส์ PDF",
         "เซ็น PDF ฟรี",
-        "วาดลายเซ็น PDF"
+        "วาดลายเซ็น PDF",
+        "เซ็นชื่อใน PDF ออนไลน์ฟรี",
+        "เซ็น PDF ไม่มีลายน้ำ",
+        "เซ็น PDF ไม่ต้องอัปโหลดปลอดภัย",
+        "เซ็น PDF ไม่เสียความคมชัด",
+        "เซ็น PDF บนมือถือและคอมพิวเตอร์"
       ],
       "featuredImageAlt": "การวาด พิมพ์ และวางลายเซ็นอิเล็กทรอนิกส์ลงบนหน้า PDF",
       "visualGuideAlt": "หน้าจอ Sign PDF Online แสดงโหมดวาด พิมพ์ อัปโหลด และหมายเหตุด้านกฎหมาย",
@@ -1481,7 +1561,12 @@
         "ký PDF online",
         "chữ ký điện tử PDF",
         "ký PDF miễn phí",
-        "vẽ chữ ký trên PDF"
+        "vẽ chữ ký trên PDF",
+        "ký tên lên PDF online miễn phí",
+        "ký PDF không logo mờ",
+        "ký PDF không tải lên bảo mật",
+        "ký PDF không giảm chất lượng",
+        "ký PDF trên điện thoại và máy tính"
       ],
       "featuredImageAlt": "Vẽ, gõ và đặt chữ ký điện tử trực tiếp lên trang PDF",
       "visualGuideAlt": "Giao diện Sign PDF Online với chế độ Vẽ, Gõ và Tải lên kèm lưu ý pháp lý",
@@ -1571,7 +1656,12 @@
         "signera PDF online",
         "elektronisk underskrift PDF",
         "signera PDF gratis",
-        "rita signatur PDF"
+        "rita signatur PDF",
+        "signera PDF utan vattenstämpel",
+        "signera PDF utan uppladdning privat",
+        "signera PDF på mobil och dator",
+        "signera PDF utan Adobe Acrobat",
+        "utan vattenstämpel"
       ],
       "featuredImageAlt": "Rita, skriva och placera elektroniska underskrifter på en PDF-sida",
       "visualGuideAlt": "Sign PDF Online gränssnitt med lägena Rita, Skriv och Ladda upp samt juridisk notis",
@@ -1663,7 +1753,12 @@
         "signar PDF en línia",
         "signatura electrònica PDF",
         "signar PDF gratis",
-        "dibuixar signatura PDF"
+        "dibuixar signatura PDF",
+        "signar PDF sense marca d'aigua",
+        "signar PDF sense pujar fitxers privat",
+        "signar PDF sense perdre qualitat",
+        "signar PDF des del mòbil i PC",
+        "signar PDF sense Adobe Acrobat"
       ],
       "featuredImageAlt": "Dibuix, escriptura i col·locació de signatures electròniques en un PDF",
       "visualGuideAlt": "Interfície Sign PDF Online amb modes Dibuixar, Escriure i Pujar i avís legal",
@@ -1754,7 +1849,12 @@
         "подписване на PDF онлайн",
         "електронен подпис PDF",
         "безплатен подпис PDF",
-        "рисуване на подпис PDF"
+        "рисуване на подпис PDF",
+        "подписване на PDF без воден знак",
+        "подписване на PDF без качване на сървър",
+        "подписване на PDF без загуба на качество",
+        "подписване на PDF на телефон и компютър",
+        "подписване на PDF без Adobe Acrobat"
       ],
       "featuredImageAlt": "Рисуване, изписване и поставяне на електронен подпис върху страница на PDF",
       "visualGuideAlt": "Интерфейс Sign PDF Online с режими Рисуване, Въвеждане и Качване плюс правно пояснение",
@@ -1846,7 +1946,12 @@
         "υπογραφή PDF online",
         "ηλεκτρονική υπογραφή PDF",
         "δωρεάν υπογραφή PDF",
-        "σχεδίαση υπογραφής PDF"
+        "σχεδίαση υπογραφής PDF",
+        "υπογραφή PDF χωρίς υδατογράφημα",
+        "υπογραφή PDF χωρίς ανέβασμα αρχείων",
+        "υπογραφή PDF χωρίς απώλεια ποιότητας",
+        "υπογραφή PDF σε κινητό και υπολογιστή",
+        "υπογραφή PDF χωρίς Adobe Acrobat"
       ],
       "featuredImageAlt": "Σχεδίαση, πληκτρολόγηση και τοποθέτηση ηλεκτρονικής υπογραφής σε PDF",
       "visualGuideAlt": "Διεπαφή Sign PDF Online με λειτουργίες Σχεδίαση, Πληκτρολόγηση και Μεταφόρτωση",
@@ -1938,7 +2043,12 @@
         "підписати PDF онлайн",
         "електронний підпис PDF",
         "підпис PDF безплатно",
-        "намалювати підпис PDF"
+        "намалювати підпис PDF",
+        "підписати PDF без водяних знаків",
+        "підписати PDF без завантаження на сервер",
+        "підписати PDF без втрати якості",
+        "підписати PDF на телефоні та ПК",
+        "підписати PDF без Adobe Acrobat"
       ],
       "featuredImageAlt": "Малювання, введення та розміщення електронного підпису на сторінці PDF",
       "visualGuideAlt": "Інтерфейс Sign PDF Online з режимами Малювати, Ввести та Завантажити і правовою приміткою",
@@ -2030,7 +2140,12 @@
         "tandatangan PDF dalam talian",
         "e-tandatangan PDF",
         "tandatangan PDF percuma",
-        "lukis tandatangan PDF"
+        "lukis tandatangan PDF",
+        "tandatangan PDF tanpa tera air",
+        "tandatangan PDF tanpa muat naik selamat",
+        "tandatangan PDF tanpa hilang kualiti",
+        "tandatangan PDF di telefon dan komputer",
+        "tandatangan PDF tanpa Adobe Acrobat"
       ],
       "featuredImageAlt": "Melukis, menaip dan meletakkan tandatangan elektronik pada halaman PDF",
       "visualGuideAlt": "Antara muka Sign PDF Online dengan mod Lukis, Taip dan Muat Naik beserta notis undang-undang",
@@ -2122,7 +2237,12 @@
         "podepsat PDF online",
         "elektronický podpis PDF",
         "podpis PDF zdarma",
-        "nakreslit podpis PDF"
+        "nakreslit podpis PDF",
+        "podepsat PDF bez vodoznaku",
+        "podepsat PDF bez nahrávání soukromě",
+        "podepsat PDF bez ztráty kvality",
+        "podepsat PDF na mobilu i PC",
+        "podepsat PDF bez Adobe Acrobat"
       ],
       "featuredImageAlt": "Kreslení, psaní a umístění elektronického podpisu na stránku PDF",
       "visualGuideAlt": "Rozhraní Sign PDF Online s režimy Nakreslit, Napsat a Nahrát včetně právní poznámky",
@@ -2214,7 +2334,12 @@
         "PDF sign kaise karen",
         "online PDF dastakhat tarika",
         "electronic signature Urdu",
-        "Sign PDF"
+        "Sign PDF",
+        "پی ڈی ایف پر دستخط کیسے کریں",
+        "آن لائن پی ڈی ایف سگنیچر مفت",
+        "mobile par pdf sign karne ka tarika",
+        "contract pdf par e-sign free urdu",
+        "bina print kiye pdf sign karen"
       ],
       "featuredImageAlt": "PDF صفحے پر الیکٹرانک دستخط بنانے، ٹائپ کرنے اور لگانے کا منظر",
       "visualGuideAlt": "ڈرا، ٹائپ اور اپلوڈ موڈز اور قانونی وضاحت کے ساتھ Sign PDF Online انٹرفیس",

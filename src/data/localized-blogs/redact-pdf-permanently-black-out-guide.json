@@ -22,7 +22,12 @@
         "censurar pdf permanentemente",
         "tachar texto confidencial pdf",
         "ocultar datos sensibles pdf",
-        "redacción real pdf"
+        "redacción real pdf",
+        "proteger PDF con contraseña AES-256",
+        "censurar pdf permanentemente sin marca de agua",
+        "censurar pdf permanentemente sin subir archivos privado",
+        "censurar pdf permanentemente sin perder calidad",
+        "censurar pdf permanentemente sin Adobe Acrobat"
       ],
       "featuredImageAlt": "Comparativa entre un rectángulo blanco inseguro y la censura rasterizada irreversible en PDF",
       "visualGuideAlt": "Comparación de seguridad entre corrector visual inseguro y censura permanente quemada en imagen",
@@ -112,7 +117,12 @@
         "caviarder pdf définitivement",
         "noircir texte confidentiel pdf",
         "masquer données sensibles pdf",
-        "vrai caviardage pdf"
+        "vrai caviardage pdf",
+        "protéger un PDF par mot de passe",
+        "caviarder pdf définitivement sans filigrane",
+        "caviarder pdf définitivement sans envoi serveur privé",
+        "caviarder pdf définitivement sans perte de qualité",
+        "caviarder pdf définitivement sur mobile et PC"
       ],
       "featuredImageAlt": "Comparaison entre un cache blanc visuel peu sûr et un caviardage raster irréversible dans un PDF",
       "visualGuideAlt": "Comparaison de sécurité entre correcteur visuel et caviardage définitif brûlé dans l’image",
@@ -202,7 +212,12 @@
         "pdf dauerhaft schwärzen kostenlos",
         "text in pdf sicher schwärzen",
         "sensible daten aus pdf entfernen",
-        "echte schwärzung statt balken"
+        "echte schwärzung statt balken",
+        "PDF mit Passwort schützen AES-256",
+        "pdf dauerhaft schwärzen ohne Wasserzeichen",
+        "pdf dauerhaft schwärzen ohne Upload im Browser",
+        "pdf dauerhaft schwärzen auf Handy und PC",
+        "pdf dauerhaft schwärzen ohne Adobe Acrobat"
       ],
       "featuredImageAlt": "Vergleich zwischen unsicherem weißen Rechteck und unwiderruflicher rasterisierter PDF-Schwärzung",
       "visualGuideAlt": "Sicherheitsvergleich zwischen optischem Übermalen und echtem eingebranntem Schwärzen in PDF",
@@ -293,7 +308,12 @@
         "oscurare pdf definitivamente",
         "cancellare testo sensibile pdf",
         "nascondere dati riservati pdf",
-        "redazione reale pdf"
+        "redazione reale pdf",
+        "proteggere PDF con password AES-256",
+        "oscurare pdf definitivamente senza filigrana",
+        "oscurare pdf definitivamente senza caricare file privato",
+        "oscurare pdf definitivamente senza perdita di qualità",
+        "oscurare pdf definitivamente senza Adobe Acrobat"
       ],
       "featuredImageAlt": "Confronto tra rettangolo bianco insicuro e oscuramento raster permanente in un documento PDF",
       "visualGuideAlt": "Confronto di sicurezza tra bianchetto visivo e oscuramento irreversibile incorporato nell’immagine",
@@ -384,7 +404,12 @@
         "ocultar dados pdf permanentemente",
         "tarjar pdf com segurança",
         "redigir informações sensíveis pdf",
-        "apagar texto sigiloso pdf"
+        "apagar texto sigiloso pdf",
+        "proteger PDF com senha AES-256",
+        "no celular e PC",
+        "sem enviar arquivos privado",
+        "sem Adobe Acrobat",
+        "sem marca d'água"
       ],
       "featuredImageAlt": "Comparação entre retângulo branco inseguro e redação rasterizada irreversível em PDF",
       "visualGuideAlt": "Comparativo de segurança entre corretivo visual e tarja permanente gravada em imagem no PDF",
@@ -475,7 +500,12 @@
         "pdf permanent zwart maken",
         "gevoelige gegevens wissen pdf",
         "pdf tekst echt weglakken",
-        "redactie pdf gratis"
+        "redactie pdf gratis",
+        "PDF beveiligen met wachtwoord",
+        "pdf permanent zwart maken zonder watermerk",
+        "pdf permanent zwart maken zonder upload privé",
+        "pdf permanent zwart maken zonder Adobe Acrobat",
+        "pdf permanent zwart maken gratis online"
       ],
       "featuredImageAlt": "Vergelijking tussen onveilige witte deklaag en blijvende rasterredactie in een PDF",
       "visualGuideAlt": "Veiligheidsvergelijking tussen visuele correctie en blijvend ingebrande PDF-redactie",
@@ -566,7 +596,12 @@
         "скрыть данные в pdf навсегда",
         "закрасить текст в pdf безопасно",
         "удалить конфиденциальную информацию pdf",
-        "реальная цензура pdf"
+        "реальная цензура pdf",
+        "защитить PDF паролем AES-256",
+        "скрыть данные в pdf навсегда без водяных знаков",
+        "скрыть данные в pdf навсегда без загрузки на сервер",
+        "скрыть данные в pdf навсегда без потери качества",
+        "скрыть данные в pdf навсегда без Adobe Acrobat"
       ],
       "featuredImageAlt": "Сравнение небезопасного белого прямоугольника с необратимым растрированным скрытием данных в PDF",
       "visualGuideAlt": "Сравнение безопасности между визуальным корректором и настоящим необратимым скрытием в PDF",
@@ -659,7 +694,12 @@
         "تنقيح pdf نهائيا",
         "إخفاء نص حساس pdf بأمان",
         "تعتيم معلومات سرية pdf",
-        "حجب بيانات pdf دائم"
+        "حجب بيانات pdf دائم",
+        "حماية PDF بكلمة مرور قوية",
+        "تنقيح pdf نهائيا بدون علامة مائية",
+        "تنقيح pdf نهائيا بدون رفع الملفات",
+        "تنقيح pdf نهائيا بدون فقدان الجودة",
+        "تنقيح pdf نهائيا للجوال والكمبيوتر"
       ],
       "featuredImageAlt": "مقارنة بين مربع أبيض غير آمن وتنقيح نقطي نهائي لا رجعة فيه داخل ملف PDF",
       "visualGuideAlt": "مقارنة أمنية بين الطمس الشكلي والتنقيح الدائم المدمج في الصورة داخل PDF",
@@ -751,7 +791,12 @@
         "pdf 永久涂黑免费",
         "彻底删除 pdf 敏感信息",
         "pdf 涂黑防止复制",
-        "真密文涂黑 vs 白块"
+        "真密文涂黑 vs 白块",
+        "PDF加密设置密码AES-256",
+        "pdf 永久涂黑无水印",
+        "pdf 永久涂黑不上传本地处理",
+        "pdf 永久涂黑无损保持清晰",
+        "pdf 永久涂黑手机电脑通用"
       ],
       "featuredImageAlt": "对比不安全的白色遮挡矩形与不可逆的 PDF 光栅永久涂黑烧录",
       "visualGuideAlt": "视觉白块与不可逆图像扁平化永久涂黑的安全性对比图解",
@@ -841,7 +886,12 @@
         "pdf 墨消し 無料",
         "pdf 機密文字 完全削除",
         "pdf 黒塗り 復元不可",
-        "白塗り 墨消し 違い"
+        "白塗り 墨消し 違い",
+        "PDFにパスワード設定AES-256",
+        "pdf 墨消し 透かしなし",
+        "pdf 墨消し アップロードなし安全",
+        "pdf 墨消し 画質を落とさず",
+        "pdf 墨消し スマホ・PC対応"
       ],
       "featuredImageAlt": "安全でない白い四角の上書きと不可逆なPDFラスター墨消しの比較",
       "visualGuideAlt": "見た目だけの修正と画像焼き込みによる完全墨消しの安全性比較図解",
@@ -931,7 +981,12 @@
         "pdf 민감정보 가리기 무료",
         "pdf 검은박스 완전 삭제",
         "pdf 개인정보 영구 제거",
-        "pdf 화이트아웃 차이"
+        "pdf 화이트아웃 차이",
+        "PDF 비밀번호 설정 AES-256",
+        "pdf 민감정보 가리기 업로드 없이 브라우저 처리",
+        "pdf 민감정보 가리기 어도비 아크로뱃 없이",
+        "모바일 PC 가능",
+        "업로드 없이 브라우저 처리"
       ],
       "featuredImageAlt": "안전하지 않은 흰색 사각형 덮기와 영구 래스터 PDF 가리기 비교",
       "visualGuideAlt": "단순 가림 사각형과 영구 이미지 평탄화 가리기를 비교한 보안 가이드",
@@ -1024,7 +1079,12 @@
         "pdf स्थायी रिडैक्ट करें",
         "pdf से संवेदनशील जानकारी हटाएं",
         "pdf ब्लैकआउट सुरक्षा",
-        "वाइटआउट और रिडक्शन में अंतर"
+        "वाइटआउट और रिडक्शन में अंतर",
+        "PDF पर पासवर्ड कैसे लगाएं",
+        "pdf स्थायी रिडैक्ट करें बिना वॉटरमार्क",
+        "pdf स्थायी रिडैक्ट करें बिना अपलोड सुरक्षित",
+        "pdf स्थायी रिडैक्ट करें बिना क्वालिटी खोए",
+        "pdf स्थायी रिडैक्ट करें मोबाइल और कंप्यूटर से"
       ],
       "featuredImageAlt": "असुरक्षित सफ़ेद आयत बनाम स्थायी रास्टर PDF रिडक्शन की तुलना",
       "visualGuideAlt": "विज़ुअल वाइटआउट और अपरिवर्तनीय बर्न-इन PDF रिडक्शन की सुरक्षा तुलना गाइड",
@@ -1115,7 +1175,12 @@
         "pdf kalıcı karartma ücretsiz",
         "pdf hassas bilgi silme",
         "pdf siyah bant güvenli silme",
-        "gerçek pdf sansür"
+        "gerçek pdf sansür",
+        "PDF şifreleme AES-256",
+        "pdf kalıcı karartma dosya yüklemeden güvenli",
+        "pdf kalıcı karartma kalite bozulmadan",
+        "pdf kalıcı karartma telefon ve bilgisayardan",
+        "pdf kalıcı karartma Adobe Acrobat olmadan"
       ],
       "featuredImageAlt": "Güvensiz beyaz dikdörtgen ile geri döndürülemez raster PDF karartmanın karşılaştırması",
       "visualGuideAlt": "Görsel düzeltme ile görüntüye işlenmiş kalıcı PDF karartmanın güvenlik karşılaştırması",
@@ -1207,7 +1272,12 @@
         "trwała cenzura pdf za darmo",
         "bezpieczne zaczernianie pdf",
         "usuń dane wrażliwe z pdf",
-        "prawdziwa redakcja pdf"
+        "prawdziwa redakcja pdf",
+        "zabezpieczenie PDF hasłem AES-256",
+        "trwała cenzura pdf bez znaku wodnego",
+        "trwała cenzura pdf bez wysyłania pliku lokalnie",
+        "trwała cenzura pdf bez utraty jakości",
+        "trwała cenzura pdf na telefon i komputer"
       ],
       "featuredImageAlt": "Porównanie niebezpiecznego białego prostokąta z nieodwracalną rastrową cenzurą PDF",
       "visualGuideAlt": "Porównanie bezpieczeństwa między wizualnym korektorem a trwałym wypaleniem cenzury w obraz",
@@ -1298,7 +1368,12 @@
         "redaksi pdf permanen gratis",
         "sensor data sensitif pdf",
         "hitamkan teks rahasia pdf",
-        "hapus permanen info pdf"
+        "hapus permanen info pdf",
+        "kunci PDF dengan password AES-256",
+        "redaksi pdf permanen tanpa watermark",
+        "redaksi pdf permanen tanpa upload aman",
+        "redaksi pdf permanen tanpa mengurangi kualitas",
+        "redaksi pdf permanen di HP dan laptop"
       ],
       "featuredImageAlt": "Perbandingan kotak putih tidak aman dengan redaksi raster permanen pada dokumen PDF",
       "visualGuideAlt": "Perbandingan keamanan antara tip-ex visual dan sensor permanen yang dibakar ke gambar PDF",
@@ -1389,7 +1464,12 @@
         "ปิดบังข้อมูล pdf ถาวร",
         "ลบข้อความลับ pdf",
         "ถมดำ pdf ปลอดภัย",
-        "เซ็นเซอร์เอกสาร pdf"
+        "เซ็นเซอร์เอกสาร pdf",
+        "ตั้งรหัสผ่านป้องกัน PDF AES-256",
+        "ปิดบังข้อมูล pdf ถาวร ไม่ต้องใช้ Adobe Acrobat",
+        "บนมือถือและคอมพิวเตอร์",
+        "ไม่ต้องอัปโหลดปลอดภัย",
+        "ไม่มีลายน้ำ"
       ],
       "featuredImageAlt": "เปรียบเทียบระหว่างกล่องสีขาวที่ไม่ปลอดภัยกับการปิดบังข้อมูลถาวรแบบแรสเตอร์ใน PDF",
       "visualGuideAlt": "แผนภาพความปลอดภัยเทียบการลบทับเชิงภาพกับการปิดบังถาวรฝังภาพใน PDF",
@@ -1479,7 +1559,12 @@
         "che xóa pdf vĩnh viễn",
         "ẩn thông tin nhạy cảm pdf",
         "xóa chữ bí mật trong pdf",
-        "làm phẳng che đen pdf"
+        "làm phẳng che đen pdf",
+        "khóa PDF bằng mật khẩu AES-256",
+        "che xóa pdf vĩnh viễn không logo mờ",
+        "che xóa pdf vĩnh viễn không tải lên bảo mật",
+        "che xóa pdf vĩnh viễn không giảm chất lượng",
+        "che xóa pdf vĩnh viễn trên điện thoại và máy tính"
       ],
       "featuredImageAlt": "So sánh hình chữ nhật trắng không an toàn với che đen vĩnh viễn dạng ảnh trên PDF",
       "visualGuideAlt": "So sánh bảo mật giữa xóa trắng tạm thời và đốt phẳng che đen vĩnh viễn PDF",
@@ -1570,7 +1655,12 @@
         "maskera pdf permanent",
         "ta bort känslig text pdf",
         "stryka över uppgifter pdf säkert",
-        "äkta redigering pdf"
+        "äkta redigering pdf",
+        "lösenordsskydda PDF AES-256",
+        "maskera pdf permanent utan vattenstämpel",
+        "maskera pdf permanent utan uppladdning privat",
+        "maskera pdf permanent på mobil och dator",
+        "maskera pdf permanent utan Adobe Acrobat"
       ],
       "featuredImageAlt": "Jämförelse mellan osäker vit täckruta och oåterkallelig rastermaskering i PDF",
       "visualGuideAlt": "Säkerhetsjämförelse mellan visuell övertäckning och permanent inbränd PDF-maskering",
@@ -1662,7 +1752,12 @@
         "censurar pdf permanentment",
         "esborrar text confidencial pdf",
         "ocultar dades sensibles pdf",
-        "redacció real pdf"
+        "redacció real pdf",
+        "protegir PDF amb contrasenya AES-256",
+        "censurar pdf permanentment sense marca d'aigua",
+        "censurar pdf permanentment sense pujar fitxers privat",
+        "censurar pdf permanentment sense perdre qualitat",
+        "censurar pdf permanentment des del mòbil i PC"
       ],
       "featuredImageAlt": "Comparació entre un rectangle blanc insegur i la censura rasteritzada irreversible en PDF",
       "visualGuideAlt": "Comparativa de seguretat entre corrector visual i censura permanent gravada en imatge",
@@ -1753,7 +1848,12 @@
         "трайно цензуриране на pdf",
         "изтрий чувствителни данни pdf",
         "черно заличаване pdf безопасно",
-        "истинска редакция pdf"
+        "истинска редакция pdf",
+        "защита на PDF с парола AES-256",
+        "трайно цензуриране на pdf без воден знак",
+        "трайно цензуриране на pdf без качване на сървър",
+        "трайно цензуриране на pdf без загуба на качество",
+        "трайно цензуриране на pdf на телефон и компютър"
       ],
       "featuredImageAlt": "Сравнение между несигурен бял правоъгълник и необратима растерна цензура в PDF",
       "visualGuideAlt": "Сравнение на сигурността между визуално покритие и трайно вградена PDF цензура",
@@ -1845,7 +1945,12 @@
         "μόνιμη απόκρυψη pdf δωρεάν",
         "ασφαλής διαγραφή στοιχείων pdf",
         "μαύρισμα κειμένου pdf",
-        "πραγματική επεξεργασία απορρήτου pdf"
+        "πραγματική επεξεργασία απορρήτου pdf",
+        "προστασία PDF με κωδικό AES-256",
+        "μόνιμη απόκρυψη pdf χωρίς υδατογράφημα",
+        "μόνιμη απόκρυψη pdf χωρίς ανέβασμα αρχείων",
+        "μόνιμη απόκρυψη pdf χωρίς απώλεια ποιότητας",
+        "μόνιμη απόκρυψη pdf σε κινητό και υπολογιστή"
       ],
       "featuredImageAlt": "Σύγκριση ανασφαλούς λευκού ορθογωνίου με αμετάκλητη raster απόκρυψη σε PDF",
       "visualGuideAlt": "Σύγκριση ασφάλειας ανάμεσα σε οπτική κάλυψη και μόνιμη ενσωματωμένη απόκρυψη PDF",
@@ -1936,7 +2041,12 @@
         "цензура pdf назавжди",
         "видалити конфіденційні дані pdf",
         "чорне зафарбування pdf безпечно",
-        "реальна редакція pdf"
+        "реальна редакція pdf",
+        "захистити PDF паролем AES-256",
+        "цензура pdf назавжди без водяних знаків",
+        "цензура pdf назавжди без завантаження на сервер",
+        "цензура pdf назавжди без втрати якості",
+        "цензура pdf назавжди без Adobe Acrobat"
       ],
       "featuredImageAlt": "Порівняння небезпечного білого прямокутника з незворотною растровою цензурою PDF",
       "visualGuideAlt": "Порівняння безпеки між візуальним коректором і незворотно впеченою цензурою в PDF",
@@ -2029,7 +2139,12 @@
         "redaksi pdf kekal percuma",
         "padam maklumat sensitif pdf",
         "hitamkan teks rahsia pdf",
-        "sensor pdf selamat"
+        "sensor pdf selamat",
+        "kunci PDF dengan kata laluan AES-256",
+        "redaksi pdf kekal tanpa tera air",
+        "redaksi pdf kekal tanpa muat naik selamat",
+        "redaksi pdf kekal tanpa hilang kualiti",
+        "redaksi pdf kekal di telefon dan komputer"
       ],
       "featuredImageAlt": "Perbandingan kotak putih tidak selamat dengan redaksi raster kekal pada dokumen PDF",
       "visualGuideAlt": "Perbandingan keselamatan antara penutup visual dan redaksi kekal terbakar ke imej PDF",
@@ -2120,7 +2235,12 @@
         "trvalé začernění pdf zdarma",
         "bezpečně smazat citlivé údaje pdf",
         "černý pruh pdf bez obnovy",
-        "skutečná redakce pdf"
+        "skutečná redakce pdf",
+        "zabezpečit PDF heslem AES-256",
+        "trvalé začernění pdf bez vodoznaku",
+        "trvalé začernění pdf bez nahrávání soukromě",
+        "trvalé začernění pdf bez ztráty kvality",
+        "trvalé začernění pdf bez Adobe Acrobat"
       ],
       "featuredImageAlt": "Porovnání nebezpečného bílého obdélníku s nevratným rastrovým začerněním PDF",
       "visualGuideAlt": "Srovnání bezpečnosti vizuálního překrytí a trvalého vypálení začernění do obrazu",
@@ -2212,7 +2332,12 @@
         "pdf redact kaise karen",
         "hide sensitive info pdf urdu",
         "permanent blackout pdf free",
-        "pdf whiteout aur redaction farq"
+        "pdf whiteout aur redaction farq",
+        "پی ڈی ایف سے حساس معلومات مٹائیں",
+        "پی ڈی ایف مستقل بلیک آؤٹ اردو",
+        "pdf se cnic number kaise chhupayen",
+        "permanent pdf redaction free no upload",
+        "bank account number hide pdf urdu"
       ],
       "featuredImageAlt": "غیر محفوظ سفید ڈبے اور مستقل راسٹر PDF ریڈکشن کا واضح موازنہ",
       "visualGuideAlt": "ظاہری وائٹ آؤٹ اور مستقل امیج فلیٹن ریڈکشن کا حفاظتی موازنہ",

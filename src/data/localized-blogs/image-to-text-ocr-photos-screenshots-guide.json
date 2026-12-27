@@ -22,7 +22,12 @@
         "imagen a texto gratis",
         "extraer texto de imagen online",
         "ocr captura de pantalla",
-        "copiar texto de foto privado"
+        "copiar texto de foto privado",
+        "convertir PDF escaneado a texto buscable",
+        "imagen a texto sin marca de agua",
+        "imagen a texto sin subir archivos privado",
+        "imagen a texto sin perder calidad",
+        "imagen a texto en móvil y PC"
       ],
       "featuredImageAlt": "Extracción de texto editable desde capturas JPG, PNG, WebP y BMP usando OCR Tesseract local",
       "visualGuideAlt": "Flujo de OCR local Tesseract WebAssembly leyendo fotos y capturas en varios formatos",
@@ -111,7 +116,12 @@
         "image vers texte gratuit",
         "extraire texte image en ligne",
         "ocr capture écran",
-        "copier texte photo privé"
+        "copier texte photo privé",
+        "rendre un PDF scanné recherchable OCR",
+        "image vers texte sans filigrane",
+        "image vers texte sans envoi serveur privé",
+        "image vers texte sans perte de qualité",
+        "image vers texte sur mobile et PC"
       ],
       "featuredImageAlt": "Extraction de texte éditable depuis des captures JPG, PNG, WebP et BMP via Tesseract OCR local",
       "visualGuideAlt": "Flux OCR local Tesseract WebAssembly lisant photos et captures en plusieurs formats",
@@ -201,7 +211,12 @@
         "bild zu text kostenlos",
         "text aus bild erkennen online",
         "screenshot zu text ocr",
-        "text aus foto kopieren privat"
+        "text aus foto kopieren privat",
+        "gescanntes PDF durchsuchbar machen OCR",
+        "bild zu text ohne Wasserzeichen",
+        "bild zu text ohne Upload im Browser",
+        "bild zu text auf Handy und PC",
+        "bild zu text ohne Adobe Acrobat"
       ],
       "featuredImageAlt": "Extraktion von bearbeitbarem Text aus JPG, PNG, WebP und BMP per lokalem Tesseract OCR",
       "visualGuideAlt": "Lokaler Tesseract-WebAssembly-OCR-Prozess für Fotos und Screenshots in mehreren Formaten",
@@ -292,7 +307,12 @@
         "immagine in testo gratis",
         "estrarre testo da immagine online",
         "ocr screenshot",
-        "copiare testo da foto privato"
+        "copiare testo da foto privato",
+        "rendere PDF scansionato ricercabile OCR",
+        "immagine in testo senza filigrana",
+        "immagine in testo senza caricare file privato",
+        "immagine in testo senza perdita di qualità",
+        "immagine in testo da smartphone e PC"
       ],
       "featuredImageAlt": "Estrazione di testo modificabile da screenshot JPG, PNG, WebP e BMP con Tesseract OCR locale",
       "visualGuideAlt": "Flusso OCR locale Tesseract WebAssembly per foto e screenshot in più formati",
@@ -383,7 +403,12 @@
         "imagem para texto gratis",
         "extrair texto de imagem online",
         "ocr print de tela",
-        "copiar texto de foto privado"
+        "copiar texto de foto privado",
+        "deixar PDF escaneado pesquisável OCR",
+        "imagem para texto sem marca d'água",
+        "imagem para texto sem enviar arquivos privado",
+        "imagem para texto sem perder qualidade",
+        "imagem para texto sem Adobe Acrobat"
       ],
       "featuredImageAlt": "Extração de texto editável de capturas JPG, PNG, WebP e BMP com Tesseract OCR local",
       "visualGuideAlt": "Fluxo OCR local Tesseract WebAssembly lendo fotos e capturas em vários formatos",
@@ -474,7 +499,12 @@
         "afbeelding naar tekst gratis",
         "tekst uit afbeelding halen online",
         "screenshot naar tekst ocr",
-        "tekst uit foto kopiëren"
+        "tekst uit foto kopiëren",
+        "gescande PDF doorzoekbaar maken OCR",
+        "afbeelding naar tekst zonder watermerk",
+        "afbeelding naar tekst zonder upload privé",
+        "afbeelding naar tekst zonder Adobe Acrobat",
+        "op mobiel en pc"
       ],
       "featuredImageAlt": "Extraheren van bewerkbare tekst uit JPG, PNG, WebP en BMP screenshots met lokale Tesseract OCR",
       "visualGuideAlt": "Lokale Tesseract WebAssembly OCR-workflow voor foto’s en screenshots in meerdere formaten",
@@ -565,7 +595,12 @@
         "изображение в текст бесплатно",
         "распознать текст с картинки онлайн",
         "скриншот в текст ocr",
-        "скопировать текст с фото"
+        "скопировать текст с фото",
+        "сделать скан PDF доступным для поиска",
+        "изображение в текст без водяных знаков",
+        "изображение в текст без загрузки на сервер",
+        "изображение в текст без потери качества",
+        "изображение в текст на телефоне и ПК"
       ],
       "featuredImageAlt": "Извлечение редактируемого текста со скриншотов JPG, PNG, WebP и BMP через локальный Tesseract OCR",
       "visualGuideAlt": "Схема локального OCR Tesseract WebAssembly для фотографий и скриншотов",
@@ -656,7 +691,12 @@
         "تحويل الصورة إلى نص مجانا",
         "استخراج نص من صورة اونلاين",
         "ocr لقطة شاشة",
-        "نسخ نص من صورة بخصوصية"
+        "نسخ نص من صورة بخصوصية",
+        "تحويل PDF ممسوح ضوئياً إلى نص قابل للبحث",
+        "تحويل الصورة إلى نص بدون علامة مائية",
+        "تحويل الصورة إلى نص بدون رفع الملفات",
+        "تحويل الصورة إلى نص بدون فقدان الجودة",
+        "تحويل الصورة إلى نص للجوال والكمبيوتر"
       ],
       "featuredImageAlt": "استخراج نص قابل للتحرير من لقطات JPG وPNG وWebP وBMP باستخدام Tesseract OCR محلي",
       "visualGuideAlt": "مسار Tesseract WebAssembly OCR المحلي لقراءة الصور واللقطات بعدة صيغ",
@@ -747,7 +787,12 @@
         "图片转文字免费",
         "在线提取图片文字",
         "截图转文字 ocr",
-        "照片复制文字隐私"
+        "照片复制文字隐私",
+        "扫描PDF识别可搜索文字OCR",
+        "图片转文字无水印",
+        "图片转文字不上传本地处理",
+        "图片转文字无损保持清晰",
+        "图片转文字手机电脑通用"
       ],
       "featuredImageAlt": "使用本地 Tesseract OCR 从 JPG、PNG、WebP 和 BMP 截图提取可编辑文字",
       "visualGuideAlt": "多格式照片与截图的本地 Tesseract WebAssembly OCR 流程说明",
@@ -837,7 +882,12 @@
         "画像 文字起こし 無料",
         "スクショ テキスト 抽出",
         "写真 ocr ブラウザ",
-        "画像 コピー プライベート"
+        "画像 コピー プライベート",
+        "スキャンPDFを検索可能にするOCR",
+        "画像 文字起こし 透かしなし",
+        "画像 文字起こし アップロードなし安全",
+        "画像 文字起こし 画質を落とさず",
+        "画像 文字起こし スマホ・PC対応"
       ],
       "featuredImageAlt": "JPG・PNG・WebP・BMPスクショからローカルTesseract OCRで文字を抽出する図",
       "visualGuideAlt": "複数形式の写真やスクショを読み取るローカルTesseract WebAssembly OCR図解",
@@ -927,7 +977,12 @@
         "이미지 텍스트 추출 무료",
         "사진 글자 추출 온라인",
         "스크린샷 ocr",
-        "이미지 문자 변환 비공개"
+        "이미지 문자 변환 비공개",
+        "스캔 PDF 검색 가능 변환 OCR",
+        "이미지 텍스트 추출 워터마크 없음",
+        "이미지 텍스트 추출 업로드 없이 브라우저 처리",
+        "이미지 텍스트 추출 화질 저하 없이",
+        "이미지 텍스트 추출 모바일 PC 가능"
       ],
       "featuredImageAlt": "로컬 Tesseract OCR로 JPG, PNG, WebP, BMP 캡처에서 텍스트를 추출하는 화면",
       "visualGuideAlt": "여러 형식의 사진과 캡처를 읽는 로컬 Tesseract WebAssembly OCR 가이드",
@@ -1018,7 +1073,12 @@
         "इमेज से टेक्स्ट मुफ़्त",
         "फ़ोटो से टेक्स्ट कैसे निकालें",
         "स्क्रीनशॉट टू टेक्स्ट ocr",
-        "निजी इमेज ocr"
+        "निजी इमेज ocr",
+        "स्कैन PDF को सर्च करने लायक बनाएं",
+        "इमेज से टेक्स्ट मुफ़्त बिना वॉटरमार्क",
+        "इमेज से टेक्स्ट मुफ़्त बिना अपलोड सुरक्षित",
+        "इमेज से टेक्स्ट मुफ़्त बिना क्वालिटी खोए",
+        "इमेज से टेक्स्ट मुफ़्त मोबाइल और कंप्यूटर से"
       ],
       "featuredImageAlt": "लोकल Tesseract OCR से JPG, PNG, WebP और BMP स्क्रीनशॉट से टेक्स्ट निकालने का दृश्य",
       "visualGuideAlt": "कई फ़ॉर्मेट की फ़ोटो और स्क्रीनशॉट पढ़ने वाली लोकल Tesseract OCR गाइड",
@@ -1108,7 +1168,12 @@
         "görselden metne ücretsiz",
         "resimden yazı çıkarma online",
         "ekran görüntüsü ocr",
-        "fotoğraftan metin kopyala"
+        "fotoğraftan metin kopyala",
+        "taranmış PDF aranabilir yapma OCR",
+        "görselden metne filigransız",
+        "görselden metne dosya yüklemeden güvenli",
+        "görselden metne kalite bozulmadan",
+        "görselden metne telefon ve bilgisayardan"
       ],
       "featuredImageAlt": "Yerel Tesseract OCR ile JPG, PNG, WebP ve BMP ekran görüntülerinden metin çıkarma",
       "visualGuideAlt": "Çoklu format fotoğraf ve ekran görüntülerini okuyan yerel Tesseract OCR rehberi",
@@ -1199,7 +1264,12 @@
         "obraz na tekst za darmo",
         "wyodrębnij tekst ze zdjęcia",
         "zrzut ekranu na tekst ocr",
-        "kopiuj tekst z obrazka"
+        "kopiuj tekst z obrazka",
+        "skan PDF z możliwością wyszukiwania OCR",
+        "obraz na tekst bez znaku wodnego",
+        "obraz na tekst bez wysyłania pliku lokalnie",
+        "obraz na tekst bez utraty jakości",
+        "obraz na tekst na telefon i komputer"
       ],
       "featuredImageAlt": "Wyodrębnianie edytowalnego tekstu ze zrzutów JPG, PNG, WebP i BMP za pomocą lokalnego Tesseract OCR",
       "visualGuideAlt": "Lokalny przepływ OCR Tesseract WebAssembly dla zdjęć i zrzutów ekranu w wielu formatach",
@@ -1290,7 +1360,12 @@
         "gambar ke teks gratis",
         "ekstrak teks dari gambar online",
         "screenshot ke teks ocr",
-        "salin teks dari foto"
+        "salin teks dari foto",
+        "ubah PDF scan bisa dicari OCR",
+        "gambar ke teks tanpa watermark",
+        "gambar ke teks tanpa upload aman",
+        "gambar ke teks tanpa mengurangi kualitas",
+        "gambar ke teks di HP dan laptop"
       ],
       "featuredImageAlt": "Ekstraksi teks dari tangkapan layar JPG, PNG, WebP, dan BMP menggunakan Tesseract OCR lokal",
       "visualGuideAlt": "Alur Tesseract WebAssembly OCR lokal untuk membaca foto dan screenshot multi-format",
@@ -1381,7 +1456,12 @@
         "แปลงรูปเป็นข้อความ ฟรี",
         "ดึงข้อความจากรูป ออนไลน์",
         "ocr สกรีนช็อต",
-        "คัดลอกข้อความจากรูปถ่าย"
+        "คัดลอกข้อความจากรูปถ่าย",
+        "แปลงไฟล์สแกน PDF ให้ค้นหาข้อความได้",
+        "แปลงรูปเป็นข้อความ ไม่มีลายน้ำ",
+        "แปลงรูปเป็นข้อความ ไม่ต้องอัปโหลดปลอดภัย",
+        "แปลงรูปเป็นข้อความ ไม่เสียความคมชัด",
+        "แปลงรูปเป็นข้อความ บนมือถือและคอมพิวเตอร์"
       ],
       "featuredImageAlt": "การดึงข้อความที่แก้ไขได้จากภาพ JPG, PNG, WebP และ BMP ด้วย Tesseract OCR ในเครื่อง",
       "visualGuideAlt": "แผนภาพ Tesseract WebAssembly OCR ในเครื่องสำหรับภาพถ่ายและสกรีนช็อต",
@@ -1471,7 +1551,12 @@
         "ảnh thành văn bản miễn phí",
         "lấy chữ từ ảnh online",
         "ocr ảnh chụp màn hình",
-        "copy chữ từ ảnh riêng tư"
+        "copy chữ từ ảnh riêng tư",
+        "chuyển PDF scan tìm kiếm được OCR",
+        "ảnh thành văn bản không logo mờ",
+        "ảnh thành văn bản không tải lên bảo mật",
+        "ảnh thành văn bản không giảm chất lượng",
+        "ảnh thành văn bản trên điện thoại và máy tính"
       ],
       "featuredImageAlt": "Trích xuất chữ từ ảnh chụp JPG, PNG, WebP và BMP bằng Tesseract OCR cục bộ",
       "visualGuideAlt": "Sơ đồ Tesseract WebAssembly OCR cục bộ đọc ảnh và chụp màn hình nhiều định dạng",
@@ -1561,7 +1646,12 @@
         "bild till text gratis",
         "hämta text ur bild online",
         "skärmdump till text ocr",
-        "kopiera text från foto"
+        "kopiera text från foto",
+        "gör skannad PDF sökbar OCR",
+        "bild till text utan vattenstämpel",
+        "bild till text utan uppladdning privat",
+        "bild till text på mobil och dator",
+        "bild till text utan Adobe Acrobat"
       ],
       "featuredImageAlt": "Extraktion av redigerbar text ur JPG, PNG, WebP och BMP skärmdumpar med lokal Tesseract OCR",
       "visualGuideAlt": "Lokal Tesseract WebAssembly OCR-process för foton och skärmdumpar i flera format",
@@ -1652,7 +1742,12 @@
         "imatge a text gratis",
         "extreure text d imatge online",
         "ocr captura pantalla",
-        "copiar text de foto"
+        "copiar text de foto",
+        "fer cercable un PDF escanejat OCR",
+        "imatge a text sense marca d'aigua",
+        "imatge a text sense pujar fitxers privat",
+        "imatge a text sense perdre qualitat",
+        "imatge a text des del mòbil i PC"
       ],
       "featuredImageAlt": "Extracció de text editable de captures JPG, PNG, WebP i BMP amb Tesseract OCR local",
       "visualGuideAlt": "Flux OCR local Tesseract WebAssembly llegint fotos i captures en diversos formats",
@@ -1743,7 +1838,12 @@
         "изображение към текст безплатно",
         "извличане текст от снимка",
         "ocr скрийншот",
-        "копирай текст от изображение"
+        "копирай текст от изображение",
+        "сканиран PDF с търсене на текст OCR",
+        "изображение към текст без воден знак",
+        "изображение към текст без качване на сървър",
+        "изображение към текст без загуба на качество",
+        "изображение към текст на телефон и компютър"
       ],
       "featuredImageAlt": "Извличане на редактируем текст от скрийншоти JPG, PNG, WebP и BMP с локален Tesseract OCR",
       "visualGuideAlt": "Локален Tesseract WebAssembly OCR процес за снимки и скрийншоти",
@@ -1834,7 +1934,12 @@
         "εικόνα σε κείμενο δωρεάν",
         "εξαγωγή κειμένου από εικόνα",
         "ocr στιγμιότυπο οθόνης",
-        "αντιγραφή κειμένου από φωτογραφία"
+        "αντιγραφή κειμένου από φωτογραφία",
+        "σαρωμένο PDF με αναζήτηση κειμένου OCR",
+        "εικόνα σε κείμενο χωρίς υδατογράφημα",
+        "εικόνα σε κείμενο χωρίς ανέβασμα αρχείων",
+        "εικόνα σε κείμενο χωρίς απώλεια ποιότητας",
+        "εικόνα σε κείμενο σε κινητό και υπολογιστή"
       ],
       "featuredImageAlt": "Εξαγωγή επεξεργάσιμου κειμένου από screenshots JPG, PNG, WebP και BMP με τοπικό Tesseract OCR",
       "visualGuideAlt": "Τοπική ροή Tesseract WebAssembly OCR για φωτογραφίες και screenshots",
@@ -1926,7 +2031,12 @@
         "зображення в текст безкоштовно",
         "розпізнати текст із фото",
         "скріншот у текст ocr",
-        "скопіювати текст із картинки"
+        "скопіювати текст із картинки",
+        "зробити скан PDF доступним для пошуку",
+        "зображення в текст без водяних знаків",
+        "зображення в текст без завантаження на сервер",
+        "зображення в текст без втрати якості",
+        "зображення в текст на телефоні та ПК"
       ],
       "featuredImageAlt": "Вилучення редагованого тексту зі скріншотів JPG, PNG, WebP і BMP локальним Tesseract OCR",
       "visualGuideAlt": "Локальний потік Tesseract WebAssembly OCR для фото та скріншотів",
@@ -2018,7 +2128,12 @@
         "imej ke teks percuma",
         "ekstrak teks dari gambar online",
         "ocr tangkapan skrin",
-        "salin teks dari foto"
+        "salin teks dari foto",
+        "tukar PDF imbasan boleh dicari OCR",
+        "imej ke teks tanpa tera air",
+        "imej ke teks tanpa muat naik selamat",
+        "imej ke teks tanpa hilang kualiti",
+        "imej ke teks di telefon dan komputer"
       ],
       "featuredImageAlt": "Pengekstrakan teks daripada tangkapan skrin JPG, PNG, WebP dan BMP melalui Tesseract OCR tempatan",
       "visualGuideAlt": "Aliran Tesseract WebAssembly OCR tempatan membaca foto dan tangkapan skrin pelbagai format",
@@ -2109,7 +2224,12 @@
         "obrázek na text zdarma",
         "vytažení textu z obrázku",
         "screenshot na text ocr",
-        "kopírovat text z fotky"
+        "kopírovat text z fotky",
+        "naskenované PDF s vyhledáváním OCR",
+        "obrázek na text bez vodoznaku",
+        "obrázek na text bez nahrávání soukromě",
+        "obrázek na text bez ztráty kvality",
+        "obrázek na text na mobilu i PC"
       ],
       "featuredImageAlt": "Extrakce upravitelného textu ze snímků JPG, PNG, WebP a BMP lokálním Tesseract OCR",
       "visualGuideAlt": "Lokální postup Tesseract WebAssembly OCR pro fotky a snímky obrazovky",
@@ -2201,7 +2321,12 @@
         "image se text kaise nikalen",
         "image to text urdu",
         "screenshot ocr free",
-        "photo se text copy karne ka tarika"
+        "photo se text copy karne ka tarika",
+        "تصویر سے تحریر نکالنے کا طریقہ",
+        "فوٹو سے ٹیکسٹ کاپی کریں اردو",
+        "urdu image to text ocr free",
+        "screenshot se text kaise copy karen",
+        "kitab ki photo se text banana"
       ],
       "featuredImageAlt": "لوکل Tesseract OCR کے ساتھ JPG، PNG، WebP اور BMP اسکرین شاٹس سے متن نکالنے کا منظر",
       "visualGuideAlt": "مختلف فارمیٹ تصاویر پڑھنے والی لوکل Tesseract WebAssembly OCR گائیڈ",
