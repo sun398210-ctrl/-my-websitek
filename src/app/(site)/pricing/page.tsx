@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ChevronRight, Crown, Home } from "lucide-react";
+import { ChevronRight, Home, ShieldCheck } from "lucide-react";
 import { PricingCards } from "@/components/PricingCards";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Pricing & Plans — Free & Pro Preview",
+  title: "100% Free Forever — All 46 PDF Tools Unlocked",
   description:
-    "Compare PDF-Converter7 Free access across browser PDF tools (no signup, zero watermarks) with higher file-limit Pro Preview options.",
+    "Every PDF-Converter7 tool, 300 DPI Print HD export, batch compression mode, QPDF encryption, OCR, and offline AI feature is 100% free with zero paid tiers.",
   path: "/pricing",
 });
 
 export default function PricingPage() {
   const breadcrumbJsonLd = buildBreadcrumbSchema([
     { name: "Home", path: "/" },
-    { name: "Pricing", path: "/pricing" },
+    { name: "Free Access", path: "/pricing" },
   ]);
 
   return (
@@ -36,21 +36,22 @@ export default function PricingPage() {
           </Link>
           <ChevronRight className="w-3.5 h-3.5" />
           <span className="font-semibold text-slate-800 dark:text-slate-200">
-            Pricing
+            Free Access
           </span>
         </nav>
 
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 dark:bg-blue-950 border border-blue-200 dark:border-blue-800 px-3 py-1 text-xs font-bold text-blue-700 dark:text-blue-300">
-            <Crown className="w-3.5 h-3.5" />
-            Simple Transparent Plans
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950 border border-emerald-200 dark:border-emerald-800 px-3 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-300">
+            <ShieldCheck className="w-3.5 h-3.5" />
+            No Paid Plans · No Paywalls · No Subscriptions
           </span>
           <h1 className="mt-4 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-            Start Free Across All {TOOLS.length} Tools
+            All {TOOLS.length} PDF Tools Are 100% Free Forever
           </h1>
           <p className="mt-3 text-base text-slate-600 dark:text-slate-400">
-            Use PDF-Converter7 every day without registration, or preview unlimited local
-            batch mode inside your account dashboard.
+            There is no paid subscription, no checkout, and no locked HD or batch option on
+            PDF-Converter7. Open any tool and run full-quality processing directly in your
+            browser without creating an account.
           </p>
         </div>
 
@@ -59,41 +60,42 @@ export default function PricingPage() {
         <section className="mt-14 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-7 sm:p-10 shadow-xs space-y-6">
           <div className="space-y-2">
             <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
-              Transparent Plan Details &amp; Browser Processing Limits
+              Why Every Tool &amp; Feature Runs Free
             </h2>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-              PDF-Converter7 is designed so everyday document work remains accessible without
-              subscription walls. Because all core conversions, merging, splitting, cropping,
-              signing, redaction, and compression tools execute locally inside your browser RAM,
-              free visitors enjoy unlimited daily tasks (up to 25 MB per file) with zero
-              forced watermarks and zero account signup.
+              PDF-Converter7 executes all core conversions, merging, splitting, cropping,
+              signing, redaction, compression, OCR, and encryption locally inside your
+              browser memory instead of charging per upload on remote conversion servers.
+              Because your device handles processing directly, every visitor receives full
+              access to all {TOOLS.length} tools, Print HD (300 DPI) output, custom and
+              target-size compression, and multi-file ZIP exports with zero watermarks and
+              zero paywalls.
             </p>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-              Optional Pro Preview mode inside your account settings unlocks higher batch
-              thresholds (up to 150 MB per file where device memory permits) and larger AI
-              quotas when server-side inference is configured. No credit cards or automated
-              billing charges are collected while Pro Preview remains free during platform
-              expansion.
+              Display advertising helps keep the platform free and maintained while leaving
+              downloaded documents completely untouched and watermark-free. Optional user
+              accounts are strictly for saving workspace preferences such as theme settings—never
+              for unlocking tools or lifting artificial conversion caps.
             </p>
           </div>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             {[
               {
-                q: "Do free users get watermarks on converted or compressed PDFs?",
-                a: "Never. Every file downloaded from PDF-Converter7 is clean, watermark-free, and ready for university portals, job applications, or business contracts.",
+                q: "Are any PDF tools, HD DPI modes, or batch downloads paid?",
+                a: "No. Every single tool across all six categories—including 300 DPI Print HD rendering, custom compression sliders, batch ZIP exports, and QPDF AES-256 protection—is completely free for everyone.",
               },
               {
-                q: "Are credit cards required or charged in Pro Preview?",
-                a: "No. Payment checkout is disabled until an official payment gateway is live, so switching to Pro Preview inside your dashboard costs nothing.",
+                q: "Do exported PDFs, Word files, or images contain watermarks?",
+                a: "Never. Every file you download from PDF-Converter7 is clean, watermark-free, and ready for academic, legal, or business submissions.",
               },
               {
-                q: "Why is there a 25 MB default file guideline for free local jobs?",
-                a: "Processing large multi-hundred-megabyte scanned PDFs inside mobile browser tabs can exhaust device memory. Keeping default files under 25 MB keeps performance smooth.",
+                q: "Why is there a 150 MB practical guideline for in-browser files?",
+                a: "That guideline protects your device browser tab from running out of RAM—not a paid restriction. Splitting giant scanned packets into smaller batches helps mobile devices stay responsive.",
               },
               {
-                q: "Can I use AI PDF Summarizer or PDF Translator without a Pro account?",
-                a: "Yes. Local extractive summarization and BM25 document Q&A work offline for free, and you can supply your own Gemini/OpenAI key or supported Chrome Translator anytime.",
+                q: "Do AI PDF Summarizer, Chat, or Translator require a paid plan?",
+                a: "No. Local extractive summarization, study notes, and BM25 document Q&A work offline for free with no API key. If you choose optional external Cloud LLM mode, you may supply your own Gemini or OpenAI key or use supported Chrome on-device translation.",
               },
             ].map((item) => (
               <div

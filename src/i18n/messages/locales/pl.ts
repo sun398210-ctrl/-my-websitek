@@ -5,7 +5,7 @@ export const messages: AppMessages = {
     skipToContent: "Przejdź do treści",
     pdfTools: "Narzędzia PDF",
     guides: "Poradniki",
-    pricing: "Cennik",
+    pricing: "Za darmo",
     about: "O nas",
     more: "Więcej",
     browseAllTools: "Wszystkie {count} narzędzi",
@@ -14,10 +14,10 @@ export const messages: AppMessages = {
     exploreBlogHub: "Przejdź do bloga",
     searchPlaceholder: "Szukaj narzędzia PDF...",
     mobileSearchPlaceholder: "Szukaj w {count} narzędziach PDF...",
-    proPlan: "Plan Pro",
+    proPlan: "100% za darmo",
     freeLeft: "{remaining}/{limit} Darmowe",
-    proUnlimitedActive: "Pro Bez limitu aktywne",
-    freeLeftToday: "Dziś pozostało {remaining}/{limit} darmowych zadań",
+    proUnlimitedActive: "100% za darmo — wszystkie 46 narzędzi odblokowane",
+    freeLeftToday: "Wszystkie {limit} opcji za darmo ({remaining} widoczne)",
     signIn: "Zaloguj się",
     signOut: "Wyloguj",
     admin: "Admin",
@@ -137,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Zobacz wszystkie FAQ",
     faqs: [
       { question: "Czy moje pliki PDF trafiają na obce serwery?", answer: "Wszystkie kluczowe narzędzia działają lokalnie w pamięci RAM przeglądarki bez wysyłania plików." },
-      { question: "Czy serwis jest darmowy i bez znaków wodnych?", answer: "Tak. Wszystkie 46 narzędzia działają bez znaków wodnych (nielimitowane przetwarzanie lokalne do 25 MB/plik, 50 zadań serwera/AI dziennie)." },
+      { question: "Czy serwis jest darmowy i bez znaków wodnych?", answer: "Tak. Wszystkie 46 narzędzi — w tym eksport Print HD 300 DPI, własna i wsadowa kompresja, OCR oraz szyfrowanie QPDF — są w 100% darmowe, bez płatnych planów i bez znaków wodnych." },
       { question: "Czy PDF do Word zachowuje nagłówki?", answer: "Tak, analizujemy współrzędne X/Y tworząc prawdziwe dokumenty OpenXML .docx." },
       { question: "Czy obsłuży skanowane dokumenty?", answer: "Tak, użyj najpierw OCR PDF, aby rozpoznać warstwę tekstową." },
       { question: "Czy Odblokuj PDF usuwa zapomniane hasło?", answer: "Nie. Wymagane jest potwierdzenie uprawnień oraz podanie poprawnego hasła." },
@@ -148,21 +148,21 @@ export const messages: AppMessages = {
     privacyBody: "Podstawowe narzędzia przetwarzają pliki tylko w karcie przeglądarki.",
     readPrivacyPolicy: "Polityka prywatności",
     dataDeletionInfo: "Usuwanie danych",
-    planCardTitle: "Plan Darmowy vs Podgląd Pro",
-    planBullet1: "Darmowy: Nielimitowane narzędzia lokalne (46), do 25 MB/plik, 50 zadań Serwer/AI dziennie",
-    planBullet2: "Opcjonalne konto: zapis ustawień i podgląd Pro",
+    planCardTitle: "100% za darmo na zawsze — bez płatnych planów",
+    planBullet1: "Wszystkie 46 narzędzi PDF, 300 DPI Print HD i paczki ZIP za darmo",
+    planBullet2: "Bez planu Pro, bez płatności, bez rejestracji i bez dziennych blokad",
     planBullet3: "Zero znaków wodnych",
-    comparePlans: "Porównaj plany",
+    comparePlans: "Darmowy dostęp",
     openDashboard: "Otwórz panel",
   },
   workspace: {
     hybridAiBadge: "Lokalnie + Opcjonalne AI",
     browserPrivateBadge: "100% prywatne w przeglądarce",
-    proActiveBar: "Plan Pro aktywny — Bez limitu (do 150 MB)",
-    freeBarLead: "Plan Darmowy (bez rejestracji):",
-    freeBarTail: "darmowych zadań na dziś (do 25 MB)",
+    proActiveBar: "100% za darmo — wszystkie narzędzia i HD (300 DPI) otwarte (do 150 MB RAM)",
+    freeBarLead: "100% za darmo na zawsze:",
+    freeBarTail: "wszystkie funkcje otwarte (do 150 MB RAM)",
     of: "z",
-    upgradeToPro: "Przejdź na Pro",
+    upgradeToPro: "Darmowe zawsze",
     signIn: "Zaloguj się",
     dropMultiple: "Przeciągnij i upuść pliki tutaj",
     dropSingle: "Przeciągnij i upuść plik tutaj",
@@ -186,7 +186,7 @@ export const messages: AppMessages = {
     outputPreview: "Podgląd wyniku",
     runAction: "Uruchom {name}",
     privacyDetails: "Szczegóły prywatności",
-    enableProDemo: "Włącz demo Pro",
+    enableProDemo: "Wszystkie narzędzia gratis",
     resetQuota: "Resetuj dzienny licznik",
     compressionLevelLabel: "Poziom kompresji",
     levelLossless: "Bezstratna",
@@ -234,7 +234,7 @@ export const messages: AppMessages = {
       seoHeading: "Dlaczego warto konwertować PDF do Word w PDF-Converter7?",
       seoParagraphs: [
         "Tworzy standardowe pliki OpenXML .docx gotowe dla Word i Google Docs bezpośrednio przez Mozilla PDF.js.",
-        "Wszystkie operacje wykonują się wyłącznie w Twojej przeglądarce, dzięki czemu CV i faktury pozostają w pełni prywatne.",
+        "Wszystkie operacje wykonują się wyłącznie w Twojej przeglądarce, dzięki czemu CV i faktury pozostają w pełni prywatne. Ten darmowy konwerter PDF na Word nic nie kosztuje, tak jak wszystkie inne narzędzia w PDF-Converter7.",
       ],
       seoBullets: ["Zachowuje nagłówki, akapity i listy", "Wykrywa tabele i podziały stron", "Bez znaków wodnych"],
       faqs: [
@@ -258,7 +258,7 @@ export const messages: AppMessages = {
       seoHeading: "Bezpieczna zamiana .docx na PDF",
       seoParagraphs: [
         "Zapobiega rozjeżdżaniu czcionek bez wymaganego pakietu Office.",
-        "PDF-Converter7 odczytuje strukturę .docx lokalnie w pamięci przeglądarki i zapisuje gotowy PDF w formacie A4.",
+        "PDF-Converter7 odczytuje strukturę .docx lokalnie w pamięci przeglądarki i zapisuje gotowy PDF w formacie A4. Zamiana Word na PDF jest tu w pełni darmowa i w całym PDF-Converter7 nie ma płatnych planów.",
       ],
       seoBullets: ["Obsługa .docx i .txt UTF-8", "Zachowuje nagłówki H1–H3", "Pełna prywatność"],
       faqs: [
@@ -282,7 +282,7 @@ export const messages: AppMessages = {
       seoHeading: "Łącz dokumenty bez utraty ostrości",
       seoParagraphs: [
         "Kopiuje obiekty wektorowe przez pdf-lib bez zamiany tekstu w obraz.",
-        "Umowy, skany dokumentów i załączniki PDF łączą się prywatnie na Twoim urządzeniu bez wysyłki w chmurę.",
+        "Umowy, skany dokumentów i załączniki PDF łączą się prywatnie na Twoim urządzeniu bez wysyłki w chmurę. Narzędzie Łączenie PDF jest w 100% darmowe, a cała witryna PDF-Converter7 działa bez opłat.",
       ],
       seoBullets: ["Prawdziwe łączenie bezstratne", "Swobodna kolejność", "Zero znaków wodnych"],
       faqs: [
@@ -306,7 +306,7 @@ export const messages: AppMessages = {
       seoHeading: "Mniejsze pliki bez rozmytych liter",
       seoParagraphs: [
         "Strażnik rozmiaru chroni przed powiększeniem małych dokumentów.",
-        "Redukuj rozmiar załączników e-mail i dokumentów aplikacyjnych lokalnie w pamięci RAM przeglądarki.",
+        "Redukuj rozmiar załączników e-mail i dokumentów aplikacyjnych lokalnie w pamięci RAM przeglądarki. Zmniejsz pliki darmowym narzędziem Kompresuj PDF — wszystkie funkcje PDF-Converter7 są bez abonamentu.",
       ],
       seoBullets: ["Trzy poziomy redukcji", "Paczki ZIP dla wielu PDF", "Zero wysyłania na serwer"],
       faqs: [
@@ -330,7 +330,7 @@ export const messages: AppMessages = {
       seoHeading: "Trzy sposoby na podział dokumentu",
       seoParagraphs: [
         "Wyciągnij potrzebne strony bez drukowania wirtualnego.",
-        "Bezstratne wydobywanie stron wraz z miniaturami działa w 100% na Twoim urządzeniu bez znaków wodnych.",
+        "Bezstratne wydobywanie stron wraz z miniaturami działa w 100% na Twoim urządzeniu bez znaków wodnych. Dzielenie PDF to darmowa usługa, podobnie jak każda inna opcja na stronie PDF-Converter7.",
       ],
       seoBullets: ["Klikalne miniatury stron", "Eksport wszystkich stron do ZIP", "Bez znaku wodnego"],
       faqs: [
@@ -354,7 +354,7 @@ export const messages: AppMessages = {
       seoHeading: "Zamień zdjęcia na gotowy PDF",
       seoParagraphs: [
         "Automatyczne dopasowanie orientacji pionowej i poziomej.",
-        "Twoje prywatne skany, paragony i fotografie łączą się za pomocą HTML5 Canvas i pdf-lib całkowicie offline.",
+        "Twoje prywatne skany, paragony i fotografie łączą się za pomocą HTML5 Canvas i pdf-lib całkowicie offline. Konwertuj zdjęcia przez darmowy JPG na PDF w ramach całkowicie bezpłatnego pakietu PDF-Converter7.",
       ],
       seoBullets: ["Swobodna kolejność", "A4, Letter i siatki 2-Up / 4-Up", "Przetwarzanie offline"],
       faqs: [
@@ -378,7 +378,7 @@ export const messages: AppMessages = {
       seoHeading: "Czyste obrazy JPEG na białym tle",
       seoParagraphs: [
         "Wyraźniejsze niż zrzuty ekranu, z automatycznym białym tłem.",
-        "Obejrzyj każdą wyrenderowaną stronę od razu na ekranie i pobierz wybrane obrazy lub cały pakiet ZIP.",
+        "Obejrzyj każdą wyrenderowaną stronę od razu na ekranie i pobierz wybrane obrazy lub cały pakiet ZIP. Eksport HD w PDF na JPG pozostaje darmowy, dokładnie jak wszystkie narzędzia PDF-Converter7.",
       ],
       seoBullets: ["Rozdzielczości 72/144/216 DPI", "Białe tło w standardzie", "Pakiet ZIP"],
       faqs: [
@@ -402,7 +402,7 @@ export const messages: AppMessages = {
       seoHeading: "Wyciągaj tabele gotowe do formuł Excela",
       seoParagraphs: [
         "Liczby zapisywane są jako wartości numeryczne gotowe do SUMY.",
-        "Analiza współrzędnych X/Y precyzyjnie porządkuje wiersze i kolumny lokalnie do formatu OpenXML .xlsx oraz UTF-8 .csv.",
+        "Analiza współrzędnych X/Y precyzyjnie porządkuje wiersze i kolumny lokalnie do formatu OpenXML .xlsx oraz UTF-8 .csv. Wyodrębnij tabele darmowym PDF na Excel — żadna funkcja w PDF-Converter7 nie wymaga płatności.",
       ],
       seoBullets: ["Natywny .xlsx oraz .csv UTF-8", "Prawdziwe komórki liczbowe", "Bezpieczeństwo offline"],
       faqs: [

@@ -5,7 +5,7 @@ export const messages: AppMessages = {
     skipToContent: "Lompat ke konten",
     pdfTools: "Alat PDF",
     guides: "Panduan",
-    pricing: "Harga",
+    pricing: "Gratis",
     about: "Tentang",
     more: "Lainnya",
     browseAllTools: "Lihat Semua {count} Alat",
@@ -14,10 +14,10 @@ export const messages: AppMessages = {
     exploreBlogHub: "Jelajahi Blog",
     searchPlaceholder: "Cari alat PDF...",
     mobileSearchPlaceholder: "Cari dari {count} alat PDF...",
-    proPlan: "Paket Pro",
+    proPlan: "100% Gratis",
     freeLeft: "{remaining}/{limit} Gratis",
-    proUnlimitedActive: "Pro Tak Terbatas Aktif",
-    freeLeftToday: "Tersisa {remaining}/{limit} tugas gratis hari ini",
+    proUnlimitedActive: "100% Gratis — semua 46 alat terbuka",
+    freeLeftToday: "Semua {limit} opsi gratis ({remaining} tampil)",
     signIn: "Masuk",
     signOut: "Keluar",
     admin: "Admin",
@@ -137,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Lihat Semua FAQ",
     faqs: [
       { question: "Apakah file PDF saya diunggah ke server luar?", answer: "Semua alat inti berjalan lokal di memori browser tanpa mengirim file Anda ke server." },
-      { question: "Apakah PDF-Converter7 gratis tanpa tanda air?", answer: "Ya. Semua 46 alat bebas tanda air (pemrosesan lokal tanpa batas hingga 25 MB/file, 50 tugas server/AI harian)." },
+      { question: "Apakah PDF-Converter7 gratis tanpa tanda air?", answer: "Ya. Seluruh 46 alat — termasuk ekspor Print HD 300 DPI, kompresi kustom dan batch, OCR, serta enkripsi QPDF — 100% gratis tanpa paket berbayar, tanpa upgrade, dan tanpa watermark." },
       { question: "Bagaimana PDF ke Word menjaga judul tetap bisa diedit?", answer: "Mesin membaca koordinat X/Y serta ukuran font untuk membuat file .docx OpenXML asli." },
       { question: "Bisakah mengolah PDF hasil scan?", answer: "Ya, jalankan dulu OCR PDF untuk mengenali teks sebelum konversi." },
       { question: "Apakah Buka Kunci PDF membobol kata sandi yang lupa?", answer: "Tidak. Anda wajib menyatakan izin sah dan memasukkan kata sandi yang valid." },
@@ -148,21 +148,21 @@ export const messages: AppMessages = {
     privacyBody: "Semua alat inti memproses data langsung di tab browser tanpa arsip permanen di server.",
     readPrivacyPolicy: "Baca Kebijakan Privasi",
     dataDeletionInfo: "Info Penghapusan Data",
-    planCardTitle: "Paket Gratis vs Pratinjau Pro",
-    planBullet1: "Gratis: Alat browser lokal tanpa batas (46), maks 25 MB/file, 50 tugas Server/AI/hari",
-    planBullet2: "Akun opsional: simpan preferensi & coba Pratinjau Pro",
+    planCardTitle: "100% gratis selamanya — tanpa paket berbayar",
+    planBullet1: "Semua 46 alat PDF, Print HD 300 DPI & ZIP batch gratis",
+    planBullet2: "Tanpa paket Pro, tanpa pembayaran, tanpa daftar & tanpa batas harian",
     planBullet3: "Bebas tanda air di setiap unduhan",
-    comparePlans: "Bandingkan Paket",
+    comparePlans: "Detail Akses Gratis",
     openDashboard: "Buka Dasbor",
   },
   workspace: {
     hybridAiBadge: "Lokal + AI Opsional",
     browserPrivateBadge: "100% Privat di Browser",
-    proActiveBar: "Paket Pro Aktif — Tugas tak terbatas (hingga 150 MB)",
-    freeBarLead: "Paket Gratis (tanpa daftar):",
-    freeBarTail: "tugas gratis tersisa hari ini (maks 25 MB)",
+    proActiveBar: "100% gratis — semua alat & HD (300 DPI) terbuka (hingga 150 MB RAM)",
+    freeBarLead: "100% gratis selamanya:",
+    freeBarTail: "semua fitur terbuka (hingga 150 MB RAM)",
     of: "dari",
-    upgradeToPro: "Upgrade ke Pro",
+    upgradeToPro: "Gratis selamanya",
     signIn: "Masuk",
     dropMultiple: "Seret & lepas file Anda di sini",
     dropSingle: "Seret & lepas file Anda di sini",
@@ -186,7 +186,7 @@ export const messages: AppMessages = {
     outputPreview: "Pratinjau Hasil",
     runAction: "Jalankan {name}",
     privacyDetails: "Detail Privasi",
-    enableProDemo: "Aktifkan Demo Pro",
+    enableProDemo: "Semua alat gratis",
     resetQuota: "Reset Hitungan Harian",
     compressionLevelLabel: "Tingkat Kompresi",
     levelLossless: "Tanpa Kehilangan",
@@ -234,7 +234,7 @@ export const messages: AppMessages = {
       seoHeading: "Mengapa Konversi PDF ke Word di PDF-Converter7?",
       seoParagraphs: [
         "Menghasilkan file OpenXML .docx bersih untuk Word dan Google Docs secara lokal melalui Mozilla PDF.js.",
-        "Seluruh pemrosesan berjalan di dalam browser Anda sehingga CV, faktur, dan kontrak tetap aman di perangkat.",
+        "Seluruh pemrosesan berjalan di dalam browser Anda sehingga CV, faktur, dan kontrak tetap aman di perangkat. Konverter PDF ke Word gratis ini bebas biaya, sama seperti seluruh alat lain di situs PDF-Converter7.",
       ],
       seoBullets: ["Menjaga judul, paragraf, dan daftar poin", "Mendeteksi tabel dan jeda halaman", "Tanpa watermark dan registrasi"],
       faqs: [
@@ -258,7 +258,7 @@ export const messages: AppMessages = {
       seoHeading: "Ubah Dokumen Word ke PDF Portabel",
       seoParagraphs: [
         "Cegah pergeseran font antarperangkat tanpa butuh Microsoft Office.",
-        "PDF-Converter7 membaca struktur .docx langsung di memori browser dan menyusunnya ke halaman A4 yang rapi.",
+        "PDF-Converter7 membaca struktur .docx langsung di memori browser dan menyusunnya ke halaman A4 yang rapi. Mengubah Word ke PDF sepenuhnya gratis di sini tanpa paket berbayar di mana pun pada PDF-Converter7.",
       ],
       seoBullets: ["Dukung .docx & .txt UTF-8", "Pertahankan heading H1–H3", "Privasi browser penuh"],
       faqs: [
@@ -282,7 +282,7 @@ export const messages: AppMessages = {
       seoHeading: "Satukan Kontrak dan Lamaran Tanpa Mengurangi Kualitas",
       seoParagraphs: [
         "Menyalin objek vektor lewat pdf-lib tanpa mengubah teks menjadi gambar.",
-        "Kontrak, pindaian KTP, dan berkas pribadi digabung secara offline aman di perangkat Anda.",
+        "Kontrak, pindaian KTP, dan berkas pribadi digabung secara offline aman di perangkat Anda. Alat Gabung PDF 100% gratis dan seluruh platform PDF-Converter7 terbuka bebas biaya bagi semua pengguna.",
       ],
       seoBullets: ["Font & tautan tetap tajam", "Urutan dokumen fleksibel", "Zero watermark"],
       faqs: [
@@ -306,7 +306,7 @@ export const messages: AppMessages = {
       seoHeading: "Kompresi Pintar Tanpa Teks Buram",
       seoParagraphs: [
         "Penjaga ukuran memastikan PDF kecil tidak pernah bertambah besar.",
-        "Kurangi berat lampiran email atau unggahan portal langsung di RAM browser tanpa unggah ke server.",
+        "Kurangi berat lampiran email atau unggahan portal langsung di RAM browser tanpa unggah ke server. Perkecil berkas memakai Kompres PDF gratis; semua fitur PDF-Converter7 berjalan tanpa langganan.",
       ],
       seoBullets: ["Tiga mode terkalibrasi", "Kompresi massal ke ZIP", "Tanpa unggahan server"],
       faqs: [
@@ -330,7 +330,7 @@ export const messages: AppMessages = {
       seoHeading: "Tiga Cara Praktis Memisahkan PDF",
       seoParagraphs: [
         "Ambil halaman penting dengan mudah tanpa kehilangan kualitas.",
-        "Ekstraksi halaman vektor dan pembuatan pratinjau berjalan 100% di browser tanpa watermark.",
+        "Ekstraksi halaman vektor dan pembuatan pratinjau berjalan 100% di browser tanpa watermark. Pisahkan halaman dengan Pisah PDF gratis karena seluruh layanan PDF-Converter7 selalu tanpa biaya.",
       ],
       seoBullets: ["Thumbnail interaktif & sintaks rentang", "Simpan tiap halaman dalam ZIP", "Bebas watermark"],
       faqs: [
@@ -354,7 +354,7 @@ export const messages: AppMessages = {
       seoHeading: "Satukan Foto JPG ke PDF Siap Kirim",
       seoParagraphs: [
         "Cocok untuk KTP, kwitansi, dan berkas dengan rotasi otomatis.",
-        "Semua foto dan gambar Anda diproses secara lokal dengan HTML5 Canvas dan pdf-lib secara offline.",
+        "Semua foto dan gambar Anda diproses secara lokal dengan HTML5 Canvas dan pdf-lib secara offline. Ubah foto lewat JPG ke PDF gratis sebagai bagian dari koleksi alat 100% gratis PDF-Converter7.",
       ],
       seoBullets: ["Urutkan gambar bebas", "A4, Letter & tata letak 2-Up / 4-Up", "Proses offline pribadi"],
       faqs: [
@@ -378,7 +378,7 @@ export const messages: AppMessages = {
       seoHeading: "Ekspor Halaman PDF ke Gambar JPEG Bersih",
       seoParagraphs: [
         "Jauh lebih jernih dari screenshot dengan latar putih otomatis.",
-        "Pratinjau langsung setiap halaman yang dihasilkan dan unduh satu per satu atau sebagai arsip ZIP.",
+        "Pratinjau langsung setiap halaman yang dihasilkan dan unduh satu per satu atau sebagai arsip ZIP. Ekspor HD pada PDF ke JPG juga gratis, mencerminkan akses gratis ke seluruh alat PDF-Converter7.",
       ],
       seoBullets: ["Opsi 72, 144, dan 216 DPI", "Latar belakang putih bersih", "Paket ZIP otomatis"],
       faqs: [
@@ -402,7 +402,7 @@ export const messages: AppMessages = {
       seoHeading: "Ekstrak Tabel PDF Siap Rumus Excel",
       seoParagraphs: [
         "Menulis angka murni ke sel numerik Excel untuk rumus SUM.",
-        "Analisis koordinat spasial X/Y menyusun kembali baris dan kolom secara presisi ke .xlsx & .csv lokal.",
+        "Analisis koordinat spasial X/Y menyusun kembali baris dan kolom secara presisi ke .xlsx & .csv lokal. Ekstrak tabel memakai PDF ke Excel gratis; tidak ada satu pun fitur berbayar di PDF-Converter7.",
       ],
       seoBullets: ["Format .xlsx dan UTF-8 .csv", "Angka siap dihitung rumus", "Aman secara offline"],
       faqs: [

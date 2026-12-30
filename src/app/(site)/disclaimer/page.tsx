@@ -88,7 +88,7 @@ export default function DisclaimerPage() {
             },
             {
               title: "5. External Links & Advertising",
-              body: "PDF-Converter7 displays Google AdSense advertisements (ca-pub-5592778246694287) and cites external standards documentation (ISO, ECMA, Mozilla, OWASP). External destinations follow their own privacy policies and terms.",
+              body: "PDF-Converter7 displays Google AdSense advertisements (ca-pub-5592778246694287) and a single in-page Adsterra native banner unit (served via bauval.org) on public pages only—login, account, and admin screens stay ad-free, and pop-up social-bar overlays and adult ad categories remain disabled. External standards documentation (ISO, ECMA, Mozilla, OWASP) and ad networks follow their own privacy policies and terms.",
             },
             {
               title: "6. Device Memory Constraints & Large Document Stability",

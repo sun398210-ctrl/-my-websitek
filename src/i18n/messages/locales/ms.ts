@@ -5,7 +5,7 @@ export const msMessages: AppMessages = {
     skipToContent: "Langkau ke kandungan",
     pdfTools: "Alat PDF",
     guides: "Panduan",
-    pricing: "Harga",
+    pricing: "Percuma",
     about: "Tentang Kami",
     more: "Lagi",
     browseAllTools: "Teroka Semua {count} Alat",
@@ -14,10 +14,10 @@ export const msMessages: AppMessages = {
     exploreBlogHub: "Teroka Hab Blog",
     searchPlaceholder: "Cari alat PDF...",
     mobileSearchPlaceholder: "Cari semua {count} alat PDF...",
-    proPlan: "Pelan Pro",
+    proPlan: "100% Percuma",
     freeLeft: "{remaining}/{limit} Percuma",
-    proUnlimitedActive: "Pro Tanpa Had Aktif",
-    freeLeftToday: "{remaining}/{limit} fail percuma berbaki hari ini",
+    proUnlimitedActive: "100% Percuma — semua 46 alat dibuka",
+    freeLeftToday: "Semua {limit} pilihan percuma ({remaining} dipaparkan)",
     signIn: "Log Masuk",
     signOut: "Log Keluar",
     admin: "Admin",
@@ -156,7 +156,7 @@ export const msMessages: AppMessages = {
       {
         question: "Adakah PDF-Converter7 percuma sepenuhnya tanpa tera air?",
         answer:
-          "Ya. Kesemua 46 alat tersedia di pelan Percuma (pemprosesan setempat tanpa had sehingga 25 MB/fail, 50 tugasan pelayan/AI sehari) tanpa tera air paksa dan muat turun terus.",
+          "Ya. Kesemua 46 alat — termasuk eksport Print HD 300 DPI, mampatan tersuai dan kelompok, OCR serta penyulitan QPDF — 100% percuma tanpa pelan berbayar atau tera air.",
       },
       {
         question: "Bagaimanakah PDF ke Word mengekalkan tajuk dan jarak yang boleh disunting?",
@@ -185,21 +185,21 @@ export const msMessages: AppMessages = {
       "Setiap alat teras—termasuk PDF ke Word, Gabung, Pisah, Mampat, Tandatangan, Lindungi, Buka Kunci, Tutup Data dan OCR—memproses penimbal terus dalam tab pelayar tanpa arkib fail kekal.",
     readPrivacyPolicy: "Baca Dasar Privasi",
     dataDeletionInfo: "Maklumat Pemadaman & Pengekalan Data",
-    planCardTitle: "Pelan Percuma vs Ruang Kerja Pro",
-    planBullet1: "Pelan Percuma: Alat setempat tanpa had (46), sehingga 25 MB/fail, 50 tugasan Pelayan/AI/hari",
-    planBullet2: "Akaun Pilihan: Urus keutamaan, had harian & Pratonton Pro",
+    planCardTitle: "100% percuma selamanya — tiada pelan berbayar",
+    planBullet1: "Semua 46 alat PDF, Print HD 300 DPI & ZIP kelompok percuma",
+    planBullet2: "Tiada pelan Pro, tiada bayaran, tiada daftar & tiada sekatan harian",
     planBullet3: "Sifar Iklan Dalam Hasil & Sifar Tera Air PDF",
-    comparePlans: "Bandingkan Pelan",
+    comparePlans: "Akses Percuma",
     openDashboard: "Buka Papan Pemuka",
   },
   workspace: {
     hybridAiBadge: "Setempat + AI Pilihan",
     browserPrivateBadge: "100% Peribadi Dalam Pelayar",
-    proActiveBar: "Pelan Pro Aktif — Tugasan tanpa had (sehingga 150 MB/fail)",
-    freeBarLead: "Pelan Percuma (Tanpa daftar):",
-    freeBarTail: "tugasan percuma berbaki hari ini (sehingga 25 MB/fail)",
+    proActiveBar: "100% percuma — semua alat & HD (300 DPI) dibuka (hingga 150 MB RAM)",
+    freeBarLead: "100% percuma selamanya:",
+    freeBarTail: "semua ciri dibuka (hingga 150 MB RAM)",
     of: "daripada",
-    upgradeToPro: "Naik Taraf ke Pro",
+    upgradeToPro: "Percuma selamanya",
     signIn: "Log Masuk",
     dropMultiple: "Seret & lepaskan fail anda di sini",
     dropSingle: "Seret & lepaskan fail anda di sini",
@@ -223,7 +223,7 @@ export const msMessages: AppMessages = {
     outputPreview: "Pratonton Hasil",
     runAction: "Jalankan {name}",
     privacyDetails: "Butiran Privasi",
-    enableProDemo: "Aktifkan Demo Pro ($5/bulan Tanpa Had)",
+    enableProDemo: "Semua alat percuma",
     resetQuota: "Set Semula Kaunter Harian Percuma",
     compressionLevelLabel: "Tahap Pemampatan",
     levelLossless: "Tanpa Kehilangan",
@@ -271,7 +271,7 @@ export const msMessages: AppMessages = {
       seoHeading: "Mengapa Guna PDF-Converter7 Untuk Menukar PDF ke Word?",
       seoParagraphs: [
         "Fail PDF mengekalkan susun atur visual tetap yang menyukarkan penyuntingan terus. PDF-Converter7 mengubah PDF digital kepada dokumen OpenXML (.docx) bersih untuk Microsoft Word, Google Docs dan LibreOffice Writer.",
-        "Semua penghuraian berjalan dalam pelayar anda dengan Mozilla PDF.js agar resume, invois dan perjanjian peribadi kekal di peranti anda.",
+        "Semua penghuraian berjalan dalam pelayar anda dengan Mozilla PDF.js agar resume, invois dan perjanjian peribadi kekal di peranti anda. Penukar PDF ke Word percuma ini tiada caj, sama seperti semua alat lain di laman web PDF-Converter7.",
       ],
       seoBullets: [
         "Mengekalkan tajuk, perenggan, gaya tebal/condong dan senarai berbulet",
@@ -305,7 +305,7 @@ export const msMessages: AppMessages = {
       seoHeading: "Tukar Fail Word (.docx) Kepada PDF A4 Sedia Dikongsi",
       seoParagraphs: [
         "Berkongsi fail .docx mentah boleh menganjak fon dan jidar pada komputer atau telefon lain. Menukar Word ke PDF mengunci susun atur secara konsisten untuk perekrut, pelanggan dan pencetak.",
-        "PDF-Converter7 membaca struktur .docx secara setempat tanpa memerlukan Microsoft Office.",
+        "PDF-Converter7 membaca struktur .docx secara setempat tanpa memerlukan Microsoft Office. Menukar Word ke PDF sepenuhnya percuma di sini tanpa sebarang pelan berbayar pada PDF-Converter7.",
       ],
       seoBullets: [
         "Menyokong dokumen .docx moden dan teks biasa UTF-8 .txt",
@@ -339,7 +339,7 @@ export const msMessages: AppMessages = {
       seoHeading: "Gabungkan Kontrak, Resume dan Laporan Tanpa Hilang Kualiti",
       seoParagraphs: [
         "Menghantar banyak lampiran PDF berasingan berisiko tertinggal fail atau tersalah susunan halaman. Gabung PDF menyalin objek halaman vektor terus melalui pdf-lib tanpa merasterkan teks.",
-        "Himpunkan kontrak, salinan kad pengenalan dan resume dengan selamat tanpa memuat naik ke internet.",
+        "Himpunkan kontrak, salinan kad pengenalan dan resume dengan selamat tanpa memuat naik ke internet. Alat Gabung PDF ialah 100% percuma dan seluruh platform PDF-Converter7 dibuka tanpa langganan.",
       ],
       seoBullets: [
         "Penggabungan halaman tulen tanpa hilang kualiti dengan fon vektor dan pautan kekal utuh",
@@ -373,7 +373,7 @@ export const msMessages: AppMessages = {
       seoHeading: "Cara Pemampatan PDF Pintar Melindungi Kebolehbacaan",
       seoParagraphs: [
         "Lampiran e-mel dan portal permohonan kerap menolak PDF bersaiz besar. PDF-Converter7 menggabungkan pemadatan objek tanpa kehilangan dengan penskalaan imej pintar serta semakan saiz bait.",
-        "Smart Size Guard memastikan PDF vektor kecil tidak pernah menjadi lebih besar selepas pengoptimuman.",
+        "Smart Size Guard memastikan PDF vektor kecil tidak pernah menjadi lebih besar selepas pengoptimuman. Kecilkan fail dengan Mampat PDF percuma; kesemua 46 alat PDF-Converter7 bebas bayaran.",
       ],
       seoBullets: [
         "Tiga praset terkalibrasi: Tanpa Kehilangan, Disyorkan dan Maksimum",
@@ -407,7 +407,7 @@ export const msMessages: AppMessages = {
       seoHeading: "Tiga Cara Fleksibel Untuk Memisahkan Mana-Mana Dokumen PDF",
       seoParagraphs: [
         "Asingkan halaman tandatangan, ceraikan imbasan invois atau pecahkan manual besar kepada bab kecil tanpa kaedah Print-to-PDF yang mengaburkan.",
-        "Semua pengekstrakan halaman berjalan tanpa kehilangan kualiti dalam memori pelayar dengan pratonton langsung.",
+        "Semua pengekstrakan halaman berjalan tanpa kehilangan kualiti dalam memori pelayar dengan pratonton langsung. Asingkan halaman guna Pisah PDF percuma sebagai sebahagian daripada utiliti percuma PDF-Converter7.",
       ],
       seoBullets: [
         "Lakaran kecil halaman boleh klik serta sintaks julat seperti 1-3, 5",
@@ -441,7 +441,7 @@ export const msMessages: AppMessages = {
       seoHeading: "Gabungkan Foto JPG Menjadi PDF Sedia Dihantar",
       seoParagraphs: [
         "Portal rasmi, borang visa dan arkib resit mengutamakan satu PDF berformat berbanding lampiran foto berasingan. PDF-Converter7 memadankan dimensi landskap dan potret secara automatik.",
-        "Foto peribadi, resit dan dokumen pengenalan anda kekal dalam RAM pelayar setempat.",
+        "Foto peribadi, resit dan dokumen pengenalan anda kekal dalam RAM pelayar setempat. Cantumkan foto dengan JPG ke PDF percuma pada laman PDF-Converter7 yang serba percuma.",
       ],
       seoBullets: [
         "Susunan imej tersuai dengan kawalan Naik/Turun",
@@ -475,7 +475,7 @@ export const msMessages: AppMessages = {
       seoHeading: "Tukar Halaman PDF Kepada Imej JPEG Latar Putih Yang Tajam",
       seoParagraphs: [
         "Tangkapan skrin memotong halaman secara janggal dan merendahkan kejelasan teks. PDF-Converter7 memaparkan halaman vektor pada kanvas putih terang pada skala DPI terkalibrasi.",
-        "Pratonton setiap halaman yang dijana segera dan muat turun satu per satu atau sebagai ZIP.",
+        "Pratonton setiap halaman yang dijana segera dan muat turun satu per satu atau sebagai ZIP. Eksport HD bagi PDF ke JPG turut percuma, seiring semua alat percuma lain di PDF-Converter7.",
       ],
       seoBullets: [
         "Praset output boleh pilih 72, 144 dan 216 DPI",
@@ -509,7 +509,7 @@ export const msMessages: AppMessages = {
       seoHeading: "Ekstrak Jadual PDF Berstruktur Ke Lembaran Excel Sedia Formula",
       seoParagraphs: [
         "Menyalin dan menampal jadual PDF mencampurkan semua lajur ke satu baris. PDF-Converter7 membina semula garisan dasar Y dan sauh lajur X ke buku kerja OpenXML .xlsx.",
-        "Angka berangka menjadi nombor hamparan sebenar sedia untuk SUM, formula dan pengisihan tanpa fail keluar dari pelayar.",
+        "Angka berangka menjadi nombor hamparan sebenar sedia untuk SUM, formula dan pengisihan tanpa fail keluar dari pelayar. Ekstrak jadual dengan PDF ke Excel percuma — tiada satu ciri berbayar di PDF-Converter7.",
       ],
       seoBullets: [
         "Menulis buku kerja OpenXML .xlsx tulen bersama fail UTF-8 .csv",

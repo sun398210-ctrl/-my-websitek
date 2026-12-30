@@ -50,14 +50,13 @@ export function TermsContent() {
 
       <section className="space-y-2.5">
         <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
-          4. Accounts, Free Tier Limits &amp; Pro Plan Preview
+          4. Free Access &amp; Optional Accounts
         </h2>
         <p>
-          Core browser tools work without creating an account under fair daily client-side
-          usage guidelines. Optional user accounts allow saving plan preferences. Paid
-          billing checkout is currently disabled until a verified payment gateway is enabled;
-          the Pro Preview tier demonstrates higher processing and batch workflows without
-          charging your card.
+          All PDF-Converter7 tools, high-DPI rendering options, custom compression settings,
+          and batch ZIP exports are completely free to use with zero paid subscription tiers,
+          zero checkout flows, and zero registration requirements. Optional user accounts
+          are solely for saving workspace preferences or authorized CMS administration.
         </p>
       </section>
 

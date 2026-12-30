@@ -5,7 +5,7 @@ export const messages: AppMessages = {
     skipToContent: "跳至正文",
     pdfTools: "PDF 工具",
     guides: "使用指南",
-    pricing: "方案定价",
+    pricing: "免费使用",
     about: "关于我们",
     more: "更多",
     browseAllTools: "浏览全部 {count} 个工具",
@@ -14,10 +14,10 @@ export const messages: AppMessages = {
     exploreBlogHub: "探索教程中心",
     searchPlaceholder: "搜索 PDF 工具...",
     mobileSearchPlaceholder: "搜索全部 {count} 个 PDF 工具...",
-    proPlan: "Pro 专业版",
+    proPlan: "100% 免费",
     freeLeft: "免费 {remaining}/{limit}",
-    proUnlimitedActive: "Pro 无限版已启用",
-    freeLeftToday: "今日剩余 {remaining}/{limit} 次免费处理",
+    proUnlimitedActive: "100% 免费 — 全部 46 款工具已解锁",
+    freeLeftToday: "全部 {limit} 项功能免费开放（显示 {remaining}）",
     signIn: "登录",
     signOut: "退出",
     admin: "管理",
@@ -137,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "查看全部常见问题",
     faqs: [
       { question: "我的 PDF 会上传到外部服务器吗？", answer: "所有核心工具都在您的浏览器内存中本地运行，不会上传原始文档。" },
-      { question: "PDF-Converter7 免费且没有水印吗？", answer: "是的。全部 46 款工具均无水印，本地浏览器工具不限次数（单文件 25 MB 以内），服务器与 AI 任务每日 50 次。" },
+      { question: "PDF-Converter7 免费且没有水印吗？", answer: "是的。全部 46 款工具——包括 300 DPI Print HD 导出、自定义与批量压缩、OCR 以及 QPDF 加密——均 100% 免费，无付费套餐、无升级锁、无强制水印。" },
       { question: "PDF 转 Word 如何保持标题和段落可编辑？", answer: "引擎会识别文本 X/Y 坐标与字体大小，生成标准的 OpenXML .docx 文件。" },
       { question: "扫描版图片 PDF 可以提取文字或表格吗？", answer: "可以。请先使用 OCR PDF 工具识别文字后再导出为 Word 或 Excel。" },
       { question: "解锁 PDF 能在不知道密码时破解文件吗？", answer: "不能。必须确认拥有合法授权并输入正确的打开密码。" },
@@ -148,21 +148,21 @@ export const messages: AppMessages = {
     privacyBody: "核心工具仅在当前浏览器标签页内存中处理数据，不留存任何服务器副本。",
     readPrivacyPolicy: "查看隐私政策",
     dataDeletionInfo: "数据删除说明",
-    planCardTitle: "免费版与 Pro 预览版",
-    planBullet1: "免费版：46 款本地工具无限使用，单文件 25 MB，每日 50 次服务器/AI 任务",
-    planBullet2: "可选账号：管理偏好并体验 Pro 预览模式",
+    planCardTitle: "永久 100% 免费 — 无付费套餐",
+    planBullet1: "全部 46 款 PDF 工具、300 DPI Print HD 与批量 ZIP 免费",
+    planBullet2: "无 Pro 套餐、无需付款、无需注册、无每日锁定",
     planBullet3: "导出文件绝无水印",
-    comparePlans: "对比方案",
+    comparePlans: "免费使用说明",
     openDashboard: "打开用户面板",
   },
   workspace: {
     hybridAiBadge: "本地 + 可选 AI",
     browserPrivateBadge: "100% 浏览器本地私密",
-    proActiveBar: "Pro 方案已激活 — 无限次数（单文件最高 150 MB）",
-    freeBarLead: "免费方案（免登录）：",
-    freeBarTail: "今日剩余免费次数（单文件 25 MB）",
+    proActiveBar: "100% 免费 — 全部工具与 HD（300 DPI）已开放（最高 150 MB 浏览器内存）",
+    freeBarLead: "永久 100% 免费：",
+    freeBarTail: "全部功能已开放（最高 150 MB 内存）",
     of: "/",
-    upgradeToPro: "升级 Pro",
+    upgradeToPro: "永久免费",
     signIn: "登录",
     dropMultiple: "将多个文件拖放到此处",
     dropSingle: "将文件拖放到此处",
@@ -186,7 +186,7 @@ export const messages: AppMessages = {
     outputPreview: "输出预览",
     runAction: "立即{name}",
     privacyDetails: "隐私详情",
-    enableProDemo: "开启 Pro 试用演示",
+    enableProDemo: "全部工具免费",
     resetQuota: "重置今日免费计数",
     compressionLevelLabel: "压缩级别",
     levelLossless: "无损压缩",
@@ -234,7 +234,7 @@ export const messages: AppMessages = {
       seoHeading: "为什么选择 PDF-Converter7 将 PDF 转为 Word？",
       seoParagraphs: [
         "PDF 固定排版虽然适合阅读，却难以直接修改。PDF-Converter7 可将数字 PDF 转为标准的 OpenXML (.docx)，兼容 Word、Google Docs 和 WPS。",
-        "全部解析通过 Mozilla PDF.js 在本地完成，确保简历、合同与发票不泄露。",
+        "全部解析通过 Mozilla PDF.js 在本地完成，确保简历、合同与发票不泄露。 这款免费在线 PDF 转 Word 转换器完全零费用，PDF-Converter7 全站所有工具同样免费开放。",
       ],
       seoBullets: ["保留标题层级、段落与粗斜体样式", "识别表格与自然分页", "零水印、免注册，支持手机端"],
       faqs: [
@@ -256,7 +256,7 @@ export const messages: AppMessages = {
         { title: "下载 PDF", detail: "立即保存无水印通用 PDF。" },
       ],
       seoHeading: "将 Word (.docx) 转换为跨设备一致的 PDF",
-      seoParagraphs: ["避免因系统缺少字体导致的排版错乱。", "无需安装 Microsoft Office 即可在线转换。"],
+      seoParagraphs: ["避免因系统缺少字体导致的排版错乱。", "无需安装 Microsoft Office 即可在线转换。 在这里把 Word 转 PDF 完全免费，整个 PDF-Converter7 网站没有任何付费套餐。"],
       seoBullets: ["支持 .docx 与 UTF-8 纯文本 .txt", "保留 H1–H3 标题与项目符号", "纯本地处理保护隐私"],
       faqs: [
         { question: "电脑需要安装 Word 吗？", answer: "不需要，浏览器即可完成转换。" },
@@ -279,7 +279,7 @@ export const messages: AppMessages = {
       seoHeading: "无损合并合同、简历与多份报告",
       seoParagraphs: [
         "通过 pdf-lib 直接复制矢量页面对象，不把文字转成模糊图片。",
-        "所有合并操作均在本地浏览器内存中完成，敏感合同与扫描件绝不上传至网络。",
+        "所有合并操作均在本地浏览器内存中完成，敏感合同与扫描件绝不上传至网络。 合并 PDF 工具 100% 免费使用，PDF-Converter7 全站每一项功能都无需付费即可解锁。",
       ],
       seoBullets: ["保留矢量字体与超链接", "合并前可自由调序", "绝对无水印"],
       faqs: [
@@ -303,7 +303,7 @@ export const messages: AppMessages = {
       seoHeading: "在保证文字清晰的前提下缩小体积",
       seoParagraphs: [
         "轻松通过邮箱和网盘附件限制，内置保护确保文件绝不会越压越大。",
-        "无损压缩保持矢量文字锐利，个人简历和财务合同全程仅在本地设备处理。",
+        "无损压缩保持矢量文字锐利，个人简历和财务合同全程仅在本地设备处理。 使用这款免费的压缩 PDF 工具减小体积，PDF-Converter7 全部 46 款工具均免费提供。",
       ],
       seoBullets: ["三档模式：无损、推荐、极限", "支持多文件批量 ZIP 导出", "本地运行不泄露资料"],
       faqs: [
@@ -327,7 +327,7 @@ export const messages: AppMessages = {
       seoHeading: "三种灵活拆分方案满足日常办公",
       seoParagraphs: [
         "无需虚拟打印，无损抽出签字页或拆开批量扫描的发票。",
-        "页面缩略图生成与矢量页面提取 100% 在本地浏览器内完成，安全无水印。",
+        "页面缩略图生成与矢量页面提取 100% 在本地浏览器内完成，安全无水印。 拆分 PDF 工具免费提取页面，整个 PDF-Converter7 平台不存在订阅锁或付费墙。",
       ],
       seoBullets: ["交互式缩略图与范围输入", "支持单页批量打包 ZIP", "纯净无水印"],
       faqs: [
@@ -351,7 +351,7 @@ export const messages: AppMessages = {
       seoHeading: "将手机拍摄的照片合成为正式 PDF 文档",
       seoParagraphs: [
         "自动匹配横竖屏照片方向，适合证件照、发票与作业提交。",
-        "借助 HTML5 Canvas 与 pdf-lib 本地排版引擎，您的私人相片不会离开设备。",
+        "借助 HTML5 Canvas 与 pdf-lib 本地排版引擎，您的私人相片不会离开设备。 通过免费的 JPG 转 PDF 工具轻松合成图片，享受 PDF-Converter7 全站无收费服务。",
       ],
       seoBullets: ["自由调整图片顺序", "支持 A4、Letter 与 2-Up / 4-Up 拼图", "零云端传输"],
       faqs: [
@@ -375,7 +375,7 @@ export const messages: AppMessages = {
       seoHeading: "将 PDF 页面输出为白底清晰的 JPEG 图片",
       seoParagraphs: [
         "画质远超电脑截屏，自动填充纯白背景避免透明黑边。",
-        "所有页面渲染完毕后即可实时预览，并支持单张保存或一键导出 ZIP 打包文件。",
+        "所有页面渲染完毕后即可实时预览，并支持单张保存或一键导出 ZIP 打包文件。 PDF 转 JPG 的高清 HD 导出免费开放，与 PDF-Converter7 所有其他免费工具一致。",
       ],
       seoBullets: ["72、144、216 DPI 可调", "自动白底填充", "画廊预览与 ZIP 打包"],
       faqs: [
@@ -399,7 +399,7 @@ export const messages: AppMessages = {
       seoHeading: "提取可直接套用 SUM 公式的 Excel 表格",
       seoParagraphs: [
         "将表格中的纯数值写入原生数字单元格，同时保障账单数据不外泄。",
-        "通过 X/Y 空间坐标精准重建表格结构，直接生成标准 OpenXML .xlsx 与 UTF-8 .csv。",
+        "通过 X/Y 空间坐标精准重建表格结构，直接生成标准 OpenXML .xlsx 与 UTF-8 .csv。 免费使用 PDF 转 Excel 提取表格数据，PDF-Converter7 上没有任何工具需要付费升级。",
       ],
       seoBullets: ["输出标准 .xlsx 与 UTF-8 .csv", "保留真实数字用于公式计算", "本地安全执行"],
       faqs: [

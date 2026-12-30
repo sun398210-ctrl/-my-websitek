@@ -5,11 +5,9 @@ import Link from "next/link";
 import {
   ArrowRight,
   CheckCircle2,
-  Crown,
   LayoutDashboard,
   LogOut,
   Moon,
-  RefreshCw,
   ShieldCheck,
   Sun,
   User as UserIcon,
@@ -21,16 +19,10 @@ import { POPULAR_TOOL_SLUGS, TOOLS } from "@/lib/tools";
 export function AccountDashboardClient() {
   const {
     user,
-    plan,
     theme,
     toggleTheme,
-    dailyLimit,
     maxFileMb,
     conversionsUsedToday,
-    remainingFree,
-    upgradeToProDemo,
-    downgradeToFree,
-    resetDailyQuota,
     refreshServerSession,
     logout,
     hydrated,
@@ -86,8 +78,8 @@ export function AccountDashboardClient() {
             User Dashboard &amp; Workspace Preferences
           </h1>
           <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-            View your plan limits, switch theme, or manage optional PDF-Converter7
-            account settings.
+            View your workspace preferences, theme mode, or manage optional PDF-Converter7
+            account settings. All {TOOLS.length} tools remain 100% free without an account.
           </p>
         </div>
 
@@ -122,70 +114,36 @@ export function AccountDashboardClient() {
         </div>
       </div>
 
-      {/* Quota & Plan Status Cards */}
+      {/* Free Access & Usage Cards */}
       <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
         <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-2xs">
           <div className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-            Active Plan
+            Access Level
           </div>
           <div className="mt-2 flex items-center gap-2 text-xl font-extrabold text-slate-900 dark:text-white">
-            {plan === "pro" ? (
-              <>
-                <Crown className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-                Pro Preview
-              </>
-            ) : (
-              <>
-                <ShieldCheck className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
-                Free Plan
-              </>
-            )}
+            <ShieldCheck className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
+            100% Free Forever
           </div>
-          <div className="mt-4">
-            {plan === "pro" ? (
-              <button
-                type="button"
-                onClick={downgradeToFree}
-                className="text-xs font-bold text-slate-600 dark:text-slate-400 hover:underline cursor-pointer"
-              >
-                Switch back to Free tier →
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={upgradeToProDemo}
-                className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
-              >
-                Activate Pro Preview ($0, no card) →
-              </button>
-            )}
-          </div>
+          <p className="mt-4 text-xs text-slate-500 dark:text-slate-400">
+            All {TOOLS.length} tools, 300 DPI HD, and batch modes are unlocked for everyone.
+          </p>
         </div>
 
         <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-2xs">
           <div className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-            Daily Conversions Today
+            Files Processed Today
           </div>
           <div className="mt-2 text-xl font-extrabold text-slate-900 dark:text-white">
-            {plan === "pro"
-              ? `${conversionsUsedToday} used (Unlimited)`
-              : `${remainingFree} / ${dailyLimit} remaining`}
+            {conversionsUsedToday} processed (Unlimited)
           </div>
-          {plan === "free" && (
-            <button
-              type="button"
-              onClick={resetDailyQuota}
-              className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-slate-600 dark:text-slate-400 hover:text-blue-600 cursor-pointer"
-            >
-              <RefreshCw className="w-3 h-3" />
-              Reset local counter
-            </button>
-          )}
+          <p className="mt-4 text-xs text-slate-500 dark:text-slate-400">
+            No daily quota or paid upgrade required.
+          </p>
         </div>
 
         <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-2xs">
           <div className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-            Per-File Processing Cap
+            Browser RAM Guideline
           </div>
           <div className="mt-2 text-xl font-extrabold text-slate-900 dark:text-white">
             Up to {maxFileMb} MB

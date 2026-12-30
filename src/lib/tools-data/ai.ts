@@ -52,6 +52,7 @@ export const AI_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Legal briefs, medical chart exports, and pre-earnings board decks frequently prohibit routing text through third-party cloud APIs. Running the built-in TF-IDF and structural sentence scorer keeps every token strictly inside your browser tab while spotlighting thesis claims, numeric findings, and executive recommendations straight from the source wording.",
           "For public whitepapers, academic preprints, or multi-chapter policy drafts where paraphrased plain-English synthesis helps faster comprehension, enabling your own API key or the configured AI route transforms verbose sections into crisp action lists and executive recaps ready to paste into briefs or emails.",
+          "PDF-Converter7 provides its entire catalog without subscriptions, so extractive summaries, Markdown downloads, and every utility across the site stay open at zero cost.",
         ],
         bullets: [
           "Preserves factual exactness in extractive mode because sentences are ranked directly from original prose.",
@@ -124,6 +125,7 @@ export const AI_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Exact-phrase Ctrl+F fails whenever a document phrases concepts using synonyms or spreads obligations across appendix schedules. Because BM25 passage retrieval scores term combinations at the paragraph level, asking natural questions such as 'What notice period applies to early lease termination?' or 'List every safety warning for battery maintenance' surfaces relevant clauses even when words appear in different sentence order.",
           "Inspect each numbered page badge beside the returned snippet to verify facts directly against the original clause before signing agreements or quoting regulatory guidance in memos.",
+          "No membership gate blocks document Q&A here—citation-backed BM25 chat and all companion tools throughout PDF-Converter7 remain freely available to everyone.",
         ],
         bullets: [
           "Compare payment terms, warranty exclusions, or compliance deadlines inside dense procurement RFPs within seconds.",
@@ -200,6 +202,7 @@ export const AI_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Machine translation often breaks badly when raw PDF line breaks chop sentences halfway across narrow columns or right-to-left scripts like Arabic and Urdu mix with embedded English acronyms. PDF-Converter7 reconstructs continuous paragraphs from PDF spatial coordinates prior to translation so clauses, bullet lists, and headings translate as complete grammatical thoughts.",
           "Exporting finished translations as editable Word (.docx) makes post-editing effortless for bilingual reviewers, immigration attorneys, and international students submitting foreign academic transcripts or instruction manuals.",
+          "The whole PDF-Converter7 platform carries no license fee, letting you run on-device translation workflows and every adjacent conversion utility freely without checkout screens.",
         ],
         bullets: [
           "Supports European, South Asian, East Asian, and RTL languages including Arabic, Urdu, Hindi, Chinese, and Spanish.",
@@ -271,6 +274,7 @@ export const AI_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Passive reading or painting half a textbook yellow feels productive while producing low recall during timed exams. Turning raw lecture handouts into structured study outlines separates high-level section themes from core vocabulary terms, worked mechanisms, and active self-test prompts.",
           "Whether preparing for medical boards, law school case briefs, or engineering midterms, generating Markdown or Word notes directly in the browser lets you reorganize bullet hierarchies inside Notion or Obsidian within minutes instead of retyping chapter headers by hand.",
+          "Study outlines, structured bullet notes, and every single page utility on PDF-Converter7 operate completely free of charge with zero Pro tiers anywhere.",
         ],
         bullets: [
           "Groups glossary concepts and bolded terms cleanly underneath each detected chapter or slide heading.",
@@ -353,6 +357,7 @@ export const AI_TOOLS: ToolDefinition[] = [
         heading: "Checking Extracted Numbers Before Downstream Analysis",
         paragraphs: [
           "Always verify column counts, negative figures displayed in parentheses, and bottom summary rows directly in the preview table before loading exported CSV or XLSX files into spreadsheets or BI dashboards. Keeping the original PDF archived beside the extracted dataset makes financial auditing straightforward and repeatable.",
+          "Table extraction to CSV, Excel, and JSON comes with no paywall, reflecting how PDF-Converter7 keeps its full toolkit open without charging visitors.",
         ],
       },
     ],
@@ -421,6 +426,7 @@ export const AI_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Optical character recognition accuracy depends heavily on scan clarity, page orientation, and choosing the matching language traineddata pack before processing. Skewed smartphone photos snapped under yellow desk lamps or compressed below 150 DPI confuse thin serifs such as lowercase 'l', '1', and uppercase 'I'.",
           "Before running heavy batches of archival deeds, historical contracts, or textbook chapters, rotate sideways pages upright using Rotate PDF and confirm the source script (Latin, Arabic, Devanagari, or CJK). Tesseract processes high-contrast monochrome text cleanly inside your browser tab without uploading passports, birth certificates, or legal evidence abroad.",
+          "Unlike sites that lock scanned-text recognition behind monthly plans, Tesseract OCR and the entire PDF-Converter7 suite cost nothing to use.",
         ],
         bullets: [
           "Select the exact document language (including Urdu, Arabic, Hindi, or Chinese) before starting recognition.",
@@ -492,6 +498,7 @@ export const AI_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Modern workflows capture information as quick pixels: error codes in screenshots, nutrition labels, business card phone numbers, classroom whiteboards, and courier waybills. Image to Text handles crisp PNG screen captures alongside camera JPEGs, WebP downloads, and uncompressed BMP scans locally.",
           "After recognition finishes, inspect the confidence indicator beside your decoded text block. Scores above 85% usually mean dark sharp fonts on bright backgrounds ready for immediate copying into spreadsheets or docs, whereas harsh camera shadows or tilted angles benefit from cropping cleanly around the paragraph first.",
+          "Multilingual photo OCR carries zero per-page billing—every scanning, editing, and conversion workflow on PDF-Converter7 is permanently free for all readers.",
         ],
         bullets: [
           "Avoids cloud image storage of expense receipts, software license keys, and personal letters.",
@@ -564,6 +571,7 @@ export const AI_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Desktop word processors automatically write subtle fingerprints into exported PDF trailers—embedding employee usernames, internal folder paths, software versions, and edit timestamps. Checking those hidden headers beforehand stops accidental attribution leaks when submitting blind academic peer reviews, legal oppositions, or anonymous tender bids.",
           "Beyond metadata privacy, print production teams rely on structural diagnostics to spot mixed US Letter and A4 sheet dimensions, missing font subsets, or unexpectedly high word density before committing large offset print budgets.",
+          "Inspecting fonts, metadata, and structural diagnostics requires no trial upgrade because PDF-Converter7 offers every utility across its website entirely without fees.",
         ],
         bullets: [
           "Verify exact MediaBox and CropBox sheet dimensions in points, inches, or millimeters across every page.",

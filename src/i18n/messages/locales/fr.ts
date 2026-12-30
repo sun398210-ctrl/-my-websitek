@@ -5,7 +5,7 @@ export const messages: AppMessages = {
     skipToContent: "Aller au contenu",
     pdfTools: "Outils PDF",
     guides: "Guides",
-    pricing: "Tarifs",
+    pricing: "Gratuit",
     about: "À propos",
     more: "Plus",
     browseAllTools: "Voir les {count} outils",
@@ -14,10 +14,10 @@ export const messages: AppMessages = {
     exploreBlogHub: "Explorer le blog",
     searchPlaceholder: "Rechercher un outil PDF...",
     mobileSearchPlaceholder: "Rechercher parmi {count} outils PDF...",
-    proPlan: "Forfait Pro",
+    proPlan: "100% Gratuit",
     freeLeft: "{remaining}/{limit} Gratuits",
-    proUnlimitedActive: "Pro illimité actif",
-    freeLeftToday: "{remaining}/{limit} fichiers gratuits restants aujourd'hui",
+    proUnlimitedActive: "100% gratuit — les 46 outils débloqués",
+    freeLeftToday: "Les {limit} options sont gratuites ({remaining} affichées)",
     signIn: "Connexion",
     signOut: "Déconnexion",
     admin: "Admin",
@@ -137,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Voir toute la FAQ",
     faqs: [
       { question: "Mes PDF sont-ils envoyés vers des serveurs externes ?", answer: "Les outils principaux s'exécutent localement dans la mémoire de votre navigateur sans envoi sur serveur." },
-      { question: "PDF-Converter7 est-il gratuit et sans filigrane ?", answer: "Oui. Les 46 outils sont accessibles gratuitement sans filigrane (traitement local illimité jusqu'à 25 Mo/fichier, 50 tâches serveur/IA par jour)." },
+      { question: "PDF-Converter7 est-il gratuit et sans filigrane ?", answer: "Oui. Les 46 outils — y compris l'export Print HD 300 DPI, la compression personnalisée et par lots, l'OCR et le chiffrement QPDF — sont 100% gratuits, sans abonnement payant ni filigrane." },
       { question: "Comment PDF en Word garde-t-il une mise en page éditable ?", answer: "Notre moteur analyse les coordonnées et tailles de police pour créer des fichiers OpenXML .docx propres." },
       { question: "Puis-je traiter un PDF scanné ?", answer: "Oui. Utilisez d'abord OCR PDF pour reconnaître le texte avant la conversion en Word ou Excel." },
       { question: "Déverrouiller PDF contourne-t-il un mot de passe inconnu ?", answer: "Non. Vous devez confirmer votre autorisation légale et saisir le mot de passe valide." },
@@ -148,21 +148,21 @@ export const messages: AppMessages = {
     privacyBody: "Tous les outils principaux traitent les données dans votre onglet sans archivage sur serveur.",
     readPrivacyPolicy: "Politique de confidentialité",
     dataDeletionInfo: "Suppression des données",
-    planCardTitle: "Offre Gratuite vs Aperçu Pro",
-    planBullet1: "Gratuit : Outils locaux illimités (46), jusqu'à 25 Mo/fichier, 50 tâches IA/jour",
-    planBullet2: "Compte optionnel : gérez vos préférences et l'aperçu Pro",
+    planCardTitle: "100% gratuit à vie — aucune offre payante",
+    planBullet1: "Les 46 outils PDF, Print HD 300 DPI et ZIP par lots gratuits",
+    planBullet2: "Sans plan Pro, sans paiement, sans compte et sans quota bloquant",
     planBullet3: "Zéro filigrane sur tous les téléchargements",
-    comparePlans: "Comparer les offres",
+    comparePlans: "Accès gratuit",
     openDashboard: "Ouvrir le tableau de bord",
   },
   workspace: {
     hybridAiBadge: "Local + IA optionnelle",
     browserPrivateBadge: "100 % privé dans le navigateur",
-    proActiveBar: "Forfait Pro actif — Tâches illimitées (jusqu'à 150 Mo)",
-    freeBarLead: "Forfait Gratuit (sans inscription) :",
-    freeBarTail: "tâches gratuites restantes aujourd'hui (max 25 Mo)",
+    proActiveBar: "100% gratuit — tous les outils et HD (300 DPI) ouverts (jusqu'à 150 Mo RAM)",
+    freeBarLead: "100% gratuit à vie :",
+    freeBarTail: "toutes les options ouvertes (jusqu'à 150 Mo RAM)",
     of: "sur",
-    upgradeToPro: "Passer à Pro",
+    upgradeToPro: "Gratuit à vie",
     signIn: "Connexion",
     dropMultiple: "Glissez-déposez vos fichiers ici",
     dropSingle: "Glissez-déposez votre fichier ici",
@@ -186,7 +186,7 @@ export const messages: AppMessages = {
     outputPreview: "Aperçu du résultat",
     runAction: "Lancer {name}",
     privacyDetails: "Détails de confidentialité",
-    enableProDemo: "Activer la démo Pro",
+    enableProDemo: "Tous les outils gratuits",
     resetQuota: "Réinitialiser le compteur",
     compressionLevelLabel: "Niveau de compression",
     levelLossless: "Sans perte",
@@ -234,7 +234,7 @@ export const messages: AppMessages = {
       seoHeading: "Pourquoi convertir un PDF en Word avec PDF-Converter7 ?",
       seoParagraphs: [
         "Le format PDF fige la mise en page pour l'impression mais complique la modification. PDF-Converter7 crée de véritables fichiers OpenXML (.docx) modifiables sous Word, Google Docs et LibreOffice.",
-        "L'extraction s'effectue localement avec Mozilla PDF.js afin de garder CV et contrats confidentiels.",
+        "L'extraction s'effectue localement avec Mozilla PDF.js afin de garder CV et contrats confidentiels. Ce convertisseur PDF en Word gratuit ne coûte rien, comme tous les autres outils proposés sur PDF-Converter7.",
       ],
       seoBullets: [
         "Préserve titres, paragraphes, gras/italique et listes",
@@ -262,7 +262,7 @@ export const messages: AppMessages = {
       seoHeading: "Convertissez vos documents Word (.docx) en PDF portables",
       seoParagraphs: [
         "Partager un fichier .docx brut risque de décaler la mise en page selon les ordinateurs. Le PDF garantit un rendu identique.",
-        "PDF-Converter7 lit les fichiers .docx localement sans nécessiter Microsoft Office.",
+        "PDF-Converter7 lit les fichiers .docx localement sans nécessiter Microsoft Office. Transformer Word en PDF est entièrement gratuit ici, sans aucun abonnement payant sur PDF-Converter7.",
       ],
       seoBullets: [
         "Compatible .docx et fichiers texte .txt UTF-8",
@@ -290,7 +290,7 @@ export const messages: AppMessages = {
       seoHeading: "Assemblez contrats et dossiers sans perdre en qualité",
       seoParagraphs: [
         "Fusionner PDF copie les pages vectorielles directement via pdf-lib sans convertir le texte en image.",
-        "Vos dossiers restent strictement confidentiels sur votre poste.",
+        "Vos dossiers restent strictement confidentiels sur votre poste. Notre outil Fusionner PDF est 100% gratuit sur un site PDF-Converter7 intégralement ouvert sans frais.",
       ],
       seoBullets: [
         "Copie sans perte des polices vectorielles et liens",
@@ -318,7 +318,7 @@ export const messages: AppMessages = {
       seoHeading: "Réduisez le poids de vos PDF sans texte flou",
       seoParagraphs: [
         "Respectez facilement les limites de pièces jointes grâce au compactage d'objets et à la mise à l'échelle ciblée.",
-        "Notre garde-fou empêche qu'un PDF optimisé dépasse la taille d'origine.",
+        "Notre garde-fou empêche qu'un PDF optimisé dépasse la taille d'origine. Allégez vos fichiers grâce à Compresser PDF gratuit ; l'ensemble des outils PDF-Converter7 reste sans paiement.",
       ],
       seoBullets: [
         "Trois modes : Sans perte, Recommandé et Maximum",
@@ -346,7 +346,7 @@ export const messages: AppMessages = {
       seoHeading: "Trois façons souples de découper un document PDF",
       seoParagraphs: [
         "Isolez une page signée ou séparez des factures numérisées sans dégrader le texte.",
-        "Toutes les opérations restent privées sur votre appareil.",
+        "Toutes les opérations restent privées sur votre appareil. Séparez vos pages avec Diviser PDF gratuit ; toutes les fonctions de PDF-Converter7 sont libres d'accès.",
       ],
       seoBullets: [
         "Vignettes cliquables et syntaxe de plages 1-3, 5",
@@ -374,7 +374,7 @@ export const messages: AppMessages = {
       seoHeading: "Transformez vos photos JPG en PDF prêts à soumettre",
       seoParagraphs: [
         "Regroupez justificatifs et formulaires en un document unique avec rotation portrait/paysage automatique.",
-        "L'assemblage via HTML5 Canvas et pdf-lib reste 100 % local.",
+        "L'assemblage via HTML5 Canvas et pdf-lib reste 100 % local. Assemblez vos images via JPG en PDF gratuit, au cœur de la boîte à outils 100% gratuite PDF-Converter7.",
       ],
       seoBullets: [
         "Réorganisation des images avant conversion",
@@ -402,7 +402,7 @@ export const messages: AppMessages = {
       seoHeading: "Exportez chaque page PDF en image JPEG nette",
       seoParagraphs: [
         "Évitez les captures d'écran floues : PDF-Converter7 effectue un rendu haute précision sur fond blanc.",
-        "Visualisez la galerie et téléchargez tout en un clic.",
+        "Visualisez la galerie et téléchargez tout en un clic. L'export HD de PDF en JPG est gratuit, à l'image de chaque utilitaire proposé sur PDF-Converter7.",
       ],
       seoBullets: [
         "Niveaux 72, 144 et 216 DPI au choix",
@@ -430,7 +430,7 @@ export const messages: AppMessages = {
       seoHeading: "Transformez les tableaux PDF en feuilles Excel calculables",
       seoParagraphs: [
         "Le copier-coller mélange souvent les colonnes. PDF-Converter7 crée de véritables classeurs OpenXML .xlsx.",
-        "Les nombres propres restent exploitables par vos formules tout en préservant votre vie privée.",
+        "Les nombres propres restent exploitables par vos formules tout en préservant votre vie privée. Récupérez vos tableaux avec PDF en Excel gratuit : aucune option payante n'existe sur PDF-Converter7.",
       ],
       seoBullets: [
         "Exporte en .xlsx OpenXML et .csv UTF-8",

@@ -52,6 +52,7 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Different portals impose strict megabyte or kilobyte caps. Visa applications, university admissions systems, and government recruitment websites (such as UPSC, SSC, FPSC, PPSC, NTS, and IRCC) frequently reject uploads above 100 KB, 200 KB, 500 KB, or 2 MB. Picking the right compression profile prevents blurry signatures while meeting strict file-size rules.",
           "Lossless optimization removes redundant object streams, unused font subsets, and hidden metadata without touching page images or sharp vector typography. Recommended mode optimizes embedded images while keeping crisp readability. Target File Size mode offers one-click 100 KB, 200 KB, and 500 KB presets (plus a custom KB limit) that try lossless and vector-preserving reduction before falling back to tuned raster passes only when necessary.",
+          "Custom sliders, extreme reduction, lossless mode, and target-KB presets all remain unlocked at zero price across PDF-Converter7's entire free platform.",
         ],
         bullets: [
           "Invoices, legal contracts, and resumes with selectable fonts benefit most from Lossless or Recommended profiles.",
@@ -131,6 +132,7 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Accounting teams closing monthly books, HR departments collecting candidate dossiers, and students bundling semester lab reports often deal with dozens of oversized PDFs exported from scanners at 300 DPI or higher. Shrinking each attachment individually wastes valuable administrative time and invites missed files.",
           "Dropping an entire folder selection into the batch compressor processes every PDF sequentially inside your browser memory without uploading sensitive payroll records or ID scans to external servers. Once complete, the workspace displays per-file original megabytes, final kilobytes, and percentage saved side by side before packaging clean downloads into a single ZIP bundle.",
+          "Multi-file optimization and bundled ZIP downloads impose zero paid ceiling—PDF-Converter7 provides every tool and batch option completely free.",
         ],
         bullets: [
           "Ideal for trimming email attachments so large multi-document quotes stay well below common 10 MB or 25 MB mail relay limits.",

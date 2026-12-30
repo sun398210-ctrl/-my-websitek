@@ -5,7 +5,7 @@ export const messages: AppMessages = {
     skipToContent: "본문으로 건너뛰기",
     pdfTools: "PDF 도구",
     guides: "가이드",
-    pricing: "요금제",
+    pricing: "무료",
     about: "소개",
     more: "더보기",
     browseAllTools: "모든 {count}개 도구 보기",
@@ -14,10 +14,10 @@ export const messages: AppMessages = {
     exploreBlogHub: "블로그 전체 보기",
     searchPlaceholder: "PDF 도구 검색...",
     mobileSearchPlaceholder: "전체 {count}개 PDF 도구 검색...",
-    proPlan: "Pro 플랜",
+    proPlan: "100% 무료",
     freeLeft: "{remaining}/{limit} 무료",
-    proUnlimitedActive: "Pro 무제한 활성",
-    freeLeftToday: "오늘 남은 무료 작업 {remaining}/{limit}건",
+    proUnlimitedActive: "100% 무료 — 46개 전체 도구 잠금 해제",
+    freeLeftToday: "{limit}개 옵션 모두 무료 ({remaining} 표시)",
     signIn: "로그인",
     signOut: "로그아웃",
     admin: "관리자",
@@ -137,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "모든 FAQ 보기",
     faqs: [
       { question: "PDF가 외부 서버로 업로드되나요?", answer: "핵심 변환, 병합, 압축, OCR, 서명 및 보안 도구는 브라우저 RAM에서 로컬 실행됩니다." },
-      { question: "워터마크 없이 완전히 무료인가요?", answer: "네. 46개 도구 모두 워터마크 없이 사용 가능합니다(로컬 처리는 무제한·최대 25MB/파일, 서버/AI 작업 일일 50회)." },
+      { question: "워터마크 없이 완전히 무료인가요?", answer: "네. 300 DPI Print HD 내보내기, 사용자 지정 및 일괄 압축, OCR, QPDF 암호화를 포함한 46개 모든 도구가 유료 플랜, 업그레이드, 워터마크 없이 100% 무료입니다." },
       { question: "PDF를 Word로 바꿀 때 제목과 서식이 유지되나요?", answer: "X/Y 좌표와 글꼴 크기를 분석해 실제 편집 가능한 .docx 문서를 만듭니다." },
       { question: "스캔한 이미지 PDF도 변환할 수 있나요?", answer: "네, 먼저 OCR PDF로 텍스트를 인식시킨 후 내보내면 됩니다." },
       { question: "PDF 잠금 해제로 잊어버린 암호를 풀 수 있나요?", answer: "아니요. 법적 권한 확인과 유효한 비밀번호 입력이 필요합니다." },
@@ -148,21 +148,21 @@ export const messages: AppMessages = {
     privacyBody: "핵심 도구는 브라우저 탭 안에서만 처리되며 서버에 문서를 보관하지 않습니다.",
     readPrivacyPolicy: "개인정보 처리방침",
     dataDeletionInfo: "데이터 삭제 안내",
-    planCardTitle: "무료 플랜 vs Pro 미리보기",
-    planBullet1: "무료: 로컬 브라우저 도구 무제한(46개), 최대 25MB/파일, 서버/AI 일일 50회",
-    planBullet2: "선택적 계정: 설정 저장 및 Pro 미리보기 이용",
+    planCardTitle: "평생 100% 무료 — 유료 요금제 없음",
+    planBullet1: "46개 전체 PDF 도구, 300 DPI Print HD 및 일괄 ZIP 무료",
+    planBullet2: "Pro 요금제, 결제, 회원가입, 일일 제한 없음",
     planBullet3: "결과물 내 워터마크 없음",
-    comparePlans: "요금제 비교",
+    comparePlans: "무료 이용 안내",
     openDashboard: "대시보드 열기",
   },
   workspace: {
     hybridAiBadge: "로컬 + 선택 AI",
     browserPrivateBadge: "100% 브라우저 비공개",
-    proActiveBar: "Pro 플랜 활성 — 무제한 작업 (최대 150MB)",
-    freeBarLead: "무료 플랜 (로그인 불필요):",
-    freeBarTail: "오늘 남은 무료 작업 (최대 25MB)",
+    proActiveBar: "100% 무료 — 모든 도구 및 HD(300 DPI) 잠금 해제(최대 150 MB RAM)",
+    freeBarLead: "평생 100% 무료:",
+    freeBarTail: "모든 기능 열림 (최대 150 MB RAM)",
     of: "/",
-    upgradeToPro: "Pro 업그레이드",
+    upgradeToPro: "평생 무료",
     signIn: "로그인",
     dropMultiple: "여러 파일을 여기에 끌어다 놓으세요",
     dropSingle: "파일을 여기에 끌어다 놓으세요",
@@ -186,7 +186,7 @@ export const messages: AppMessages = {
     outputPreview: "출력 미리보기",
     runAction: "{name} 실행",
     privacyDetails: "개인정보 상세 안내",
-    enableProDemo: "Pro 데모 활성화",
+    enableProDemo: "모든 도구 무료",
     resetQuota: "오늘 횟수 초기화",
     compressionLevelLabel: "압축 수준",
     levelLossless: "무손실",
@@ -234,7 +234,7 @@ export const messages: AppMessages = {
       seoHeading: "PDF-Converter7에서 PDF를 Word로 변환해야 하는 이유",
       seoParagraphs: [
         "고정된 PDF 대신 Word 및 Google 문서에서 자유롭게 고칠 수 있는 표준 .docx 파일을 생성합니다.",
-        "Mozilla PDF.js를 통해 로컬 실행되므로 이력서와 계약서가 안전합니다.",
+        "Mozilla PDF.js를 통해 로컬 실행되므로 이력서와 계약서가 안전합니다. 이 무료 온라인 PDF Word 변환기는 완전 무료이며, PDF-Converter7의 모든 도구도 비용 없이 열려 있습니다.",
       ],
       seoBullets: ["제목, 본문, 글꼴 스타일 및 글머리 기호 유지", "표와 페이지 구분 감지", "워터마크 및 강제 가입 없음"],
       faqs: [
@@ -258,7 +258,7 @@ export const messages: AppMessages = {
       seoHeading: "Word 문서를 깨지지 않는 PDF로 공유하세요",
       seoParagraphs: [
         "기기별 글꼴 틀어짐을 방지하며 MS Office 설치가 필요 없습니다.",
-        "PDF-Converter7은 브라우저 메모리에서 직접 .docx 구조를 읽어 깔끔한 A4 PDF로 조판합니다.",
+        "PDF-Converter7은 브라우저 메모리에서 직접 .docx 구조를 읽어 깔끔한 A4 PDF로 조판합니다. 여기에서 Word PDF 변환은 전액 무료이고, PDF-Converter7 전체에 유료 요금제가 전혀 없습니다.",
       ],
       seoBullets: [".docx 및 UTF-8 .txt 지원", "H1–H3 제목 및 목록 유지", "브라우저 내 비공개 변환"],
       faqs: [
@@ -282,7 +282,7 @@ export const messages: AppMessages = {
       seoHeading: "화질 저하 없는 계약서 및 보고서 합치기",
       seoParagraphs: [
         "pdf-lib가 텍스트를 이미지화하지 않고 원본 벡터를 그대로 결합합니다.",
-        "민감한 계약서나 이력서 묶음도 외부 서버에 올리지 않고 기기 내에서 안전하게 통합됩니다.",
+        "민감한 계약서나 이력서 묶음도 외부 서버에 올리지 않고 기기 내에서 안전하게 통합됩니다. PDF 합치기 도구는 100% 무료이며 PDF-Converter7 웹사이트의 모든 기능을 누구나 무료로 씁니다.",
       ],
       seoBullets: ["글꼴 및 링크가 보존되는 무손실 결합", "자유로운 순서 조정", "워터마크 없음"],
       faqs: [
@@ -306,7 +306,7 @@ export const messages: AppMessages = {
       seoHeading: "글자 흐림을 최소화한 스마트 용량 축소",
       seoParagraphs: [
         "첨부 용량 제한에 맞추며, 최적화 후 오히려 용량이 커지지 않도록 자동 검증합니다.",
-        "계약서나 금융 문서는 기기 밖으로 전송되지 않으며 브라우저 RAM에서 바로 최적화됩니다.",
+        "계약서나 금융 문서는 기기 밖으로 전송되지 않으며 브라우저 RAM에서 바로 최적화됩니다. 무료 PDF 압축 도구로 용량을 줄여 보세요. PDF-Converter7의 모든 도구는 결제 없이 제공됩니다.",
       ],
       seoBullets: ["3단계 프리셋 지원", "다중 파일 ZIP 일괄 압축", "서버 업로드 없음"],
       faqs: [
@@ -330,7 +330,7 @@ export const messages: AppMessages = {
       seoHeading: "원하는 페이지만 골라내는 3가지 방법",
       seoParagraphs: [
         "서명 페이지만 뽑거나 스캔 묶음을 깔끔하게 낱장으로 나눕니다.",
-        "모든 페이지 추출은 워터마크나 화질 저하 없이 브라우저 메모리에서 즉시 실행됩니다.",
+        "모든 페이지 추출은 워터마크나 화질 저하 없이 브라우저 메모리에서 즉시 실행됩니다. PDF 나누기 도구는 무료로 제공되며 PDF-Converter7의 모든 부가 기능도 구독 없이 이용됩니다.",
       ],
       seoBullets: ["시각적 썸네일 및 범위 문법", "낱장 전체 ZIP 저장", "워터마크 없음"],
       faqs: [
@@ -354,7 +354,7 @@ export const messages: AppMessages = {
       seoHeading: "모바일 사진과 영수증을 제출용 PDF로",
       seoParagraphs: [
         "가로/세로 방향에 맞게 페이지가 자동 정렬됩니다.",
-        "HTML5 Canvas와 pdf-lib로 오프라인 처리되므로 개인 신분증과 영수증이 안전합니다.",
+        "HTML5 Canvas와 pdf-lib로 오프라인 처리되므로 개인 신분증과 영수증이 안전합니다. JPG PDF 변환기를 무료로 사용해 보세요. PDF-Converter7 전체가 완전 무료 플랫폼입니다.",
       ],
       seoBullets: ["자유로운 이미지 순서 지정", "A4, Letter 및 2-Up / 4-Up 그리드", "완전 오프라인 제작"],
       faqs: [
@@ -378,7 +378,7 @@ export const messages: AppMessages = {
       seoHeading: "깨끗한 흰 배경의 선명한 JPEG 이미지 변환",
       seoParagraphs: [
         "스크린샷보다 훨씬 선명하며 투명 PDF의 검은 배경 오류를 방지합니다.",
-        "변환된 모든 페이지를 바로 미리 보고 낱장 또는 ZIP 압축 파일로 내려받으세요.",
+        "변환된 모든 페이지를 바로 미리 보고 낱장 또는 ZIP 압축 파일로 내려받으세요. PDF JPG 변환의 HD 고화질 출력도 무료이며, PDF-Converter7 전 도구가 제한 없이 무료입니다.",
       ],
       seoBullets: ["3단계 DPI 품질 선택", "자동 흰색 배경", "미리보기 갤러리 및 ZIP"],
       faqs: [
@@ -402,7 +402,7 @@ export const messages: AppMessages = {
       seoHeading: "수식이 바로 작동하는 엑셀 시트로 변환",
       seoParagraphs: [
         "숫자 셀을 실제 수치 값으로 기록하여 바로 SUM 계산이 가능합니다.",
-        "X/Y 좌표 기반 공간 파싱으로 행과 열을 정확히 복원하며 파일이 서버로 나가지 않습니다.",
+        "X/Y 좌표 기반 공간 파싱으로 행과 열을 정확히 복원하며 파일이 서버로 나가지 않습니다. 무료 PDF Excel 변환기로 표를 추출하세요. PDF-Converter7에는 유료 잠금 기능이 없습니다.",
       ],
       seoBullets: ["표준 .xlsx 및 UTF-8 .csv 동시 제공", "합계 수식 지원 숫자 데이터", "오프라인 보안 처리"],
       faqs: [

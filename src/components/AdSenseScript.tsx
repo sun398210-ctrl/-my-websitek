@@ -18,7 +18,7 @@ export function AdSenseScript({ adsenseId }: { adsenseId: string }) {
   return (
     <Script
       id="google-adsense-loader"
-      strategy="lazyOnload"
+      strategy="afterInteractive"
       src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(
         adsenseId
       )}`}

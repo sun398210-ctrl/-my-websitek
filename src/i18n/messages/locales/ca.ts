@@ -5,7 +5,7 @@ export const caMessages: AppMessages = {
     skipToContent: "Salta al contingut",
     pdfTools: "Eines PDF",
     guides: "Guies",
-    pricing: "Preus",
+    pricing: "Gratuït",
     about: "Sobre nosaltres",
     more: "Més",
     browseAllTools: "Explora totes les {count} eines",
@@ -14,10 +14,10 @@ export const caMessages: AppMessages = {
     exploreBlogHub: "Explora el bloc",
     searchPlaceholder: "Cerca eina PDF...",
     mobileSearchPlaceholder: "Cerca entre les {count} eines PDF...",
-    proPlan: "Pla Pro",
+    proPlan: "100% gratuït",
     freeLeft: "{remaining}/{limit} gratis",
-    proUnlimitedActive: "Pro Il·limitat actiu",
-    freeLeftToday: "Queden {remaining}/{limit} fitxers gratis avui",
+    proUnlimitedActive: "100% gratuït — les 46 eines desbloquejades",
+    freeLeftToday: "Les {limit} opcions són gratuïtes ({remaining} mostrades)",
     signIn: "Inicia sessió",
     signOut: "Tanca sessió",
     admin: "Admin",
@@ -156,7 +156,7 @@ export const caMessages: AppMessages = {
       {
         question: "És PDF-Converter7 totalment gratuït i sense marques d'aigua?",
         answer:
-          "Sí. Totes 46 eines estan disponibles al nivell Gratuït (processament local il·limitat fins a 25 MB/fitxer, 50 tasques de servidor/IA al dia) sense marques d'aigua forçades i amb descàrrega directa.",
+          "Sí. Totes 46 eines — incloent Print HD de 300 DPI, compressió personalitzada i per lots, OCR i xifrat QPDF — són 100% gratuïtes sense plans de pagament ni marques d'aigua.",
       },
       {
         question: "Com manté PDF a Word els encapçalaments i els espais editables?",
@@ -185,21 +185,21 @@ export const caMessages: AppMessages = {
       "Cada eina essencial—incloent PDF a Word, Unir, Dividir, Comprimir, Signar, Protegir, Desbloquejar, Redactar i OCR—processa memòries intermèdies directament a la pestanya sense arxius permanents.",
     readPrivacyPolicy: "Llegeix la Política de privadesa",
     dataDeletionInfo: "Informació de supressió i retenció",
-    planCardTitle: "Pla Gratuït vs Espai Pro",
-    planBullet1: "Pla Gratuït: Eines locals il·limitades (46), fins a 25 MB/fitxer, 50 tasques servidor/IA/dia",
-    planBullet2: "Compte opcional: Gestiona preferències, pla diari i previsualització Pro",
+    planCardTitle: "100% gratuït per sempre — sense plans de pagament",
+    planBullet1: "Les 46 eines PDF, Print HD 300 DPI i ZIP per lots inclosos gratis",
+    planBullet2: "Sense pla Pro, sense pagament, sense registre ni límits diaris",
     planBullet3: "Zero anuncis als resultats i zero marques d'aigua PDF",
-    comparePlans: "Compara plans",
+    comparePlans: "Accés gratuït",
     openDashboard: "Obre el tauler",
   },
   workspace: {
     hybridAiBadge: "Local + IA opcional",
     browserPrivateBadge: "100% privat al navegador",
-    proActiveBar: "Pla Pro actiu — Tasques il·limitades (fins a 150 MB/fitxer)",
-    freeBarLead: "Pla Gratuït (Sense registre):",
-    freeBarTail: "tasques gratuïtes restants avui (fins a 25 MB/fitxer)",
+    proActiveBar: "100% gratuït — totes les eines i HD (300 DPI) desbloquejats (fins a 150 MB RAM)",
+    freeBarLead: "100% gratuït per sempre:",
+    freeBarTail: "totes les funcions desbloquejades (fins a 150 MB RAM)",
     of: "de",
-    upgradeToPro: "Millora a Pro",
+    upgradeToPro: "Gratuït per sempre",
     signIn: "Inicia sessió",
     dropMultiple: "Arrossega i deixa anar els fitxers aquí",
     dropSingle: "Arrossega i deixa anar el fitxer aquí",
@@ -223,7 +223,7 @@ export const caMessages: AppMessages = {
     outputPreview: "Previsualització del resultat",
     runAction: "Executa {name}",
     privacyDetails: "Detalls de privadesa",
-    enableProDemo: "Activa Demo Pro ($5/mes il·limitat)",
+    enableProDemo: "Totes les eines gratuïtes",
     resetQuota: "Restableix comptador gratuït diari",
     compressionLevelLabel: "Nivell de compressió",
     levelLossless: "Sense pèrdua",
@@ -271,7 +271,7 @@ export const caMessages: AppMessages = {
       seoHeading: "Per què utilitzar PDF-Converter7 per convertir PDF a Word?",
       seoParagraphs: [
         "Els fitxers PDF conserven dissenys visuals fixos que dificulten l'edició directa. PDF-Converter7 transforma PDF digitals en documents OpenXML (.docx) nets i editables per a Microsoft Word, Google Docs i LibreOffice Writer.",
-        "Tota l'anàlisi s'executa al navegador amb Mozilla PDF.js perquè currículums, factures i contractes privats es quedin estrictament al teu dispositiu.",
+        "Tota l'anàlisi s'executa al navegador amb Mozilla PDF.js perquè currículums, factures i contractes privats es quedin estrictament al teu dispositiu. Aquest convertidor gratuït de PDF a Word no té cost, com tota la resta d'eines de PDF-Converter7.",
       ],
       seoBullets: [
         "Conserva encapçalaments, paràgrafs, negretes/cursives i llistes amb vinyetes",
@@ -305,7 +305,7 @@ export const caMessages: AppMessages = {
       seoHeading: "Converteix fitxers Word (.docx) en PDF A4 llestos per compartir",
       seoParagraphs: [
         "Compartir fitxers .docx originals pot alterar tipografies i marges entre diferents equips i mòbils. Convertir Word a PDF fixa el disseny de manera consistent per a empreses, clients i impremtes.",
-        "PDF-Converter7 llegeix l'estructura .docx localment dins el navegador sense haver d'instal·lar Microsoft Office.",
+        "PDF-Converter7 llegeix l'estructura .docx localment dins el navegador sense haver d'instal·lar Microsoft Office. Passar Word a PDF és completament gratuït aquí i no hi ha cap pla de pagament a PDF-Converter7.",
       ],
       seoBullets: [
         "Admet documents moderns .docx i fitxers de text pla UTF-8 .txt",
@@ -339,7 +339,7 @@ export const caMessages: AppMessages = {
       seoHeading: "Combina contractes, currículums i informes sense perdre qualitat",
       seoParagraphs: [
         "Enviar diversos fitxers PDF per separat comporta risc d'oblidar adjunts o desordenar pàgines. Unir PDF copia objectes de pàgina vectorials mitjançant pdf-lib sense rasteritzar el text.",
-        "Reuneix contractes, documents escanejats i cartes de presentació de forma segura sense pujar-los a internet.",
+        "Reuneix contractes, documents escanejats i cartes de presentació de forma segura sense pujar-los a internet. L'eina Unir PDF és 100% gratuïta i tot el lloc web PDF-Converter7 roman obert sense quotes.",
       ],
       seoBullets: [
         "Combinació veritable sense pèrdua mantenint fonts vectorials i enllaços intactes",
@@ -373,7 +373,7 @@ export const caMessages: AppMessages = {
       seoHeading: "Com la compressió intel·ligent protegeix la llegibilitat",
       seoParagraphs: [
         "Els adjunts de correu i portals de sol·licitud sovint rebutgen PDF molt grans. PDF-Converter7 combina compactació d'objectes sense pèrdua amb escalat intel·ligent d'imatges verificant cada byte.",
-        "Smart Size Guard garanteix que els PDF vectorials petits mai no creixin després d'optimitzar-los.",
+        "Smart Size Guard garanteix que els PDF vectorials petits mai no creixin després d'optimitzar-los. Redueix fitxers amb Comprimir PDF gratis; totes les utilitats de PDF-Converter7 funcionen sense pagament.",
       ],
       seoBullets: [
         "Tres ajustos calibrats: Sense pèrdua, Recomanat i Màxima",
@@ -407,7 +407,7 @@ export const caMessages: AppMessages = {
       seoHeading: "Tres maneres flexibles de dividir qualsevol document PDF",
       seoParagraphs: [
         "Aïlla pàgines de signatura, separa factures escanejades juntes o divideix manuals llargs en capítols petits sense dreceres d'impressió que entelen el text.",
-        "Tota l'extracció s'executa sense pèrdua dins la memòria del navegador amb previsualització immediata.",
+        "Tota l'extracció s'executa sense pèrdua dins la memòria del navegador amb previsualització immediata. Separa pàgines amb Dividir PDF gratuït, part del conjunt totalment gratuït de PDF-Converter7.",
       ],
       seoBullets: [
         "Miniatures clicables més sintaxi d'intervals com 1-3, 5",
@@ -441,7 +441,7 @@ export const caMessages: AppMessages = {
       seoHeading: "Combina fotos JPG en PDF llestos per presentar",
       seoParagraphs: [
         "Portals, formularis de visat i arxius de rebuts prefereixen un únic PDF formatat en lloc d'imatges soltes. PDF-Converter7 adapta automàticament orientacions horitzontals i verticals.",
-        "Les teves fotos personals, tiquets i documents romanen estrictament a la memòria RAM local.",
+        "Les teves fotos personals, tiquets i documents romanen estrictament a la memòria RAM local. Converteix fotos amb JPG a PDF gratis dins la plataforma sense cost PDF-Converter7.",
       ],
       seoBullets: [
         "Seqüenciació personalitzada d'imatges amb controls Amunt/Avall",
@@ -475,7 +475,7 @@ export const caMessages: AppMessages = {
       seoHeading: "Converteix pàgines PDF en imatges JPEG nítides amb fons blanc",
       seoParagraphs: [
         "Les captures de pantalla retallen malament les pàgines i degraden la nitidesa del text. PDF-Converter7 dibuixa pàgines vectorials sobre llenços blancs brillants amb escales DPI calibrades.",
-        "Previsualitza cada pàgina generada immediatament i descarrega-la individualment o en paquet ZIP.",
+        "Previsualitza cada pàgina generada immediatament i descarrega-la individualment o en paquet ZIP. L'exportació HD de PDF a JPG també és gratuïta, igual que cada eina de PDF-Converter7.",
       ],
       seoBullets: [
         "Preajustos seleccionables de 72, 144 i 216 DPI",
@@ -509,7 +509,7 @@ export const caMessages: AppMessages = {
       seoHeading: "Extreu taules PDF estructurades a fulls Excel llestos per a fórmules",
       seoParagraphs: [
         "Copiar i enganxar taules PDF barreja totes les columnes en una sola línia. PDF-Converter7 reconstrueix línies base Y i ancoratges de columna X en llibres OpenXML .xlsx ordenats.",
-        "Les xifres es converteixen en números reals llestos per a SUMA, fórmules i ordenació mentre els fitxers financers no surten del navegador.",
+        "Les xifres es converteixen en números reals llestos per a SUMA, fórmules i ordenació mentre els fitxers financers no surten del navegador. Extreu taules amb PDF a Excel gratuït: cap opció de PDF-Converter7 no exigeix pagar.",
       ],
       seoBullets: [
         "Escriu llibres OpenXML .xlsx natius més fitxers UTF-8 .csv",

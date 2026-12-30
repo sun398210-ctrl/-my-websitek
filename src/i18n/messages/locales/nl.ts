@@ -5,7 +5,7 @@ export const messages: AppMessages = {
     skipToContent: "Ga naar inhoud",
     pdfTools: "PDF-tools",
     guides: "Handleidingen",
-    pricing: "Prijzen",
+    pricing: "Gratis",
     about: "Over ons",
     more: "Meer",
     browseAllTools: "Alle {count} tools bekijken",
@@ -14,10 +14,10 @@ export const messages: AppMessages = {
     exploreBlogHub: "Blog openen",
     searchPlaceholder: "Zoek PDF-tool...",
     mobileSearchPlaceholder: "Zoek in alle {count} PDF-tools...",
-    proPlan: "Pro-abonnement",
+    proPlan: "100% Gratis",
     freeLeft: "{remaining}/{limit} Gratis",
-    proUnlimitedActive: "Pro Onbeperkt actief",
-    freeLeftToday: "Vandaag nog {remaining}/{limit} gratis taken over",
+    proUnlimitedActive: "100% gratis — alle 46 tools ontgrendeld",
+    freeLeftToday: "Alle {limit} opties gratis ({remaining} getoond)",
     signIn: "Inloggen",
     signOut: "Uitloggen",
     admin: "Admin",
@@ -137,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Alle FAQ bekijken",
     faqs: [
       { question: "Worden mijn PDF-bestanden naar externe servers gestuurd?", answer: "Alle kerntools draaien lokaal in het geheugen van uw browser zonder server-upload." },
-      { question: "Is PDF-Converter7 gratis en zonder watermerken?", answer: "Ja. Alle 46 tools werken lokaal en onbeperkt in je browser (tot 25 MB/bestand, 50 dagelijkse Server/AI-taken) zonder watermerk." },
+      { question: "Is PDF-Converter7 gratis en zonder watermerken?", answer: "Ja. Alle 46 tools — inclusief 300 DPI Print HD-export, aangepaste en batch-compressie, OCR en QPDF-versleuteling — zijn 100% gratis zonder betaalde abonnementen of watermerken." },
       { question: "Hoe houdt PDF naar Word koppen bewerkbaar?", answer: "De engine analyseert X/Y-coördinaten en bouwt echte OpenXML .docx-bestanden." },
       { question: "Kan ik gescande PDF's omzetten?", answer: "Ja, draai eerst OCR PDF om tekst selecteerbaar te maken." },
       { question: "Kan PDF ontgrendelen vergeten wachtwoorden kraken?", answer: "Nee. U moet wettelijke toestemming bevestigen en het geldige wachtwoord opgeven." },
@@ -148,21 +148,21 @@ export const messages: AppMessages = {
     privacyBody: "Kerntools verwerken bestanden direct in uw browsertabblad zonder permanente opslag.",
     readPrivacyPolicy: "Privacybeleid lezen",
     dataDeletionInfo: "Gegevensverwijdering",
-    planCardTitle: "Gratis plan vs Pro Preview",
-    planBullet1: "Gratis: Onbeperkte lokale browsertools (46), max 25 MB/bestand, 50 Server/AI-taken/dag",
-    planBullet2: "Optioneel account: beheer voorkeuren & test Pro Preview",
+    planCardTitle: "100% blijvend gratis — geen betaalde pakketten",
+    planBullet1: "Alle 46 PDF-tools, 300 DPI Print HD & batch-ZIP gratis inbegrepen",
+    planBullet2: "Geen Pro-plan, geen betaling, geen account en geen daglimiet",
     planBullet3: "Geen watermerken in resultaten",
-    comparePlans: "Abonnementen vergelijken",
+    comparePlans: "Gratis toegang",
     openDashboard: "Dashboard openen",
   },
   workspace: {
     hybridAiBadge: "Lokaal + Optionele AI",
     browserPrivateBadge: "100% browser-privé",
-    proActiveBar: "Pro-abonnement actief — Onbeperkte taken (tot 150 MB)",
-    freeBarLead: "Gratis plan (geen account):",
-    freeBarTail: "gratis taken over vandaag (tot 25 MB)",
+    proActiveBar: "100% gratis — alle tools & HD (300 DPI) open (tot 150 MB RAM)",
+    freeBarLead: "100% blijvend gratis:",
+    freeBarTail: "alle functies ontgrendeld (tot 150 MB RAM)",
     of: "van",
-    upgradeToPro: "Upgrade naar Pro",
+    upgradeToPro: "Altijd gratis",
     signIn: "Inloggen",
     dropMultiple: "Sleep uw bestanden hierheen",
     dropSingle: "Sleep uw bestand hierheen",
@@ -186,7 +186,7 @@ export const messages: AppMessages = {
     outputPreview: "Voorbeeld van uitvoer",
     runAction: "{name} starten",
     privacyDetails: "Privacydetails",
-    enableProDemo: "Pro-demo inschakelen",
+    enableProDemo: "Alle tools gratis",
     resetQuota: "Dagelijkse teller resetten",
     compressionLevelLabel: "Compressieniveau",
     levelLossless: "Verliesvrij",
@@ -234,7 +234,7 @@ export const messages: AppMessages = {
       seoHeading: "Waarom PDF naar Word omzetten met PDF-Converter7?",
       seoParagraphs: [
         "Converteer statische PDF's naar bewerkbare OpenXML (.docx) bestanden voor Microsoft Word en Google Docs.",
-        "Alles draait privé in de browser via Mozilla PDF.js.",
+        "Alles draait privé in de browser via Mozilla PDF.js. Deze gratis PDF naar Word-converter kost niets, net als elk ander hulpmiddel op PDF-Converter7.",
       ],
       seoBullets: ["Behoudt koppen, alinea's en opsommingen", "Herstelt tabelstructuren", "Zonder watermerken of registratie"],
       faqs: [
@@ -256,7 +256,7 @@ export const messages: AppMessages = {
         { title: "Download PDF", detail: "Direct opslaan zonder watermerken." },
       ],
       seoHeading: "Zet Word-documenten veilig om naar PDF",
-      seoParagraphs: ["Voorkom verschuivende lettertypen door te delen als PDF.", "Geen Microsoft Office vereist."],
+      seoParagraphs: ["Voorkom verschuivende lettertypen door te delen als PDF.", "Geen Microsoft Office vereist. Word naar PDF omzetten is hier volledig gratis, zonder betaalde pakketten op PDF-Converter7."],
       seoBullets: ["Ondersteunt .docx en .txt (UTF-8)", "Behoudt H1–H3 koppen", "Volledig privé in de browser"],
       faqs: [
         { question: "Heb ik Word nodig?", answer: "Nee, de browser leest .docx rechtstreeks." },
@@ -277,7 +277,7 @@ export const messages: AppMessages = {
         { title: "Samenvoegen & laden", detail: "Eén schoon PDF-bestand in seconden." },
       ],
       seoHeading: "Bundel contracten en cv's zonder kwaliteitsverlies",
-      seoParagraphs: ["Kopieert vectorpagina's rechtstreeks via pdf-lib zonder beeldconversie.", "Bestanden blijven lokaal."],
+      seoParagraphs: ["Kopieert vectorpagina's rechtstreeks via pdf-lib zonder beeldconversie.", "Bestanden blijven lokaal. PDF samenvoegen is 100% gratis en de hele website PDF-Converter7 blijft zonder kosten bruikbaar."],
       seoBullets: ["Echt verliesvrij samenvoegen", "Vrije paginavolgorde", "Geen watermerken"],
       faqs: [
         { question: "Blijft de tekst scherp?", answer: "Ja, vectorobjecten worden 1-op-1 gekopieerd." },
@@ -300,7 +300,7 @@ export const messages: AppMessages = {
       seoHeading: "Kleiner PDF-formaat zonder vage tekst",
       seoParagraphs: [
         "Voldoe aan e-maillimieten dankzij slimme object- en afbeeldingsoptimalisatie.",
-        "De slimme groottebewaker voorkomt dat compacte vector-PDF's ooit groter worden na verwerking.",
+        "De slimme groottebewaker voorkomt dat compacte vector-PDF's ooit groter worden na verwerking. Maak bestanden kleiner met gratis PDF comprimeren; alle tools van PDF-Converter7 zijn vrij toegankelijk.",
       ],
       seoBullets: ["Drie standen inclusief verliesvrij", "Batch-ondersteuning in ZIP", "Geen cloud-upload"],
       faqs: [
@@ -324,7 +324,7 @@ export const messages: AppMessages = {
       seoHeading: "Drie manieren om PDF-pagina's te scheiden",
       seoParagraphs: [
         "Haal losse pagina's uit grote rapporten zonder kwaliteitsverlies.",
-        "Alle extractie draait lokaal in uw browsergeheugen met directe miniatuurvoorvertoning.",
+        "Alle extractie draait lokaal in uw browsergeheugen met directe miniatuurvoorvertoning. Pagina's losmaken met PDF splitsen is gratis, net als alle overige functies op PDF-Converter7.",
       ],
       seoBullets: ["Visuele klikbare miniaturen", "Direct ZIP per losse pagina", "Geen watermerken"],
       faqs: [
@@ -348,7 +348,7 @@ export const messages: AppMessages = {
       seoHeading: "Combineer foto's in één verzendklare PDF",
       seoParagraphs: [
         "Automatische oriëntatie voor bonnen en ID-scans in de browser.",
-        "Uw persoonlijke foto's en documenten blijven strikt in het lokale browsergeheugen.",
+        "Uw persoonlijke foto's en documenten blijven strikt in het lokale browsergeheugen. Bundel foto's met de gratis JPG naar PDF-tool binnen het volledig kosteloze PDF-Converter7.",
       ],
       seoBullets: ["Vrije foto-volgorde", "A4, Letter, Passend en 2-Up / 4-Up rasters", "Geen server-upload"],
       faqs: [
@@ -372,7 +372,7 @@ export const messages: AppMessages = {
       seoHeading: "Scherpe JPEG-afbeeldingen van elke PDF-pagina",
       seoParagraphs: [
         "Geen vage schermafbeeldingen meer dankzij directe vector-rendering.",
-        "Bekijk elke gegenereerde pagina direct en download afbeeldingen los of als één ZIP-archief.",
+        "Bekijk elke gegenereerde pagina direct en download afbeeldingen los of als één ZIP-archief. Zelfs HD-export bij PDF naar JPG is gratis, passend bij het geheel gratis PDF-Converter7-platform.",
       ],
       seoBullets: ["72, 144 en 216 DPI standen", "Automatisch witte achtergrond", "Handig ZIP-archief"],
       faqs: [
@@ -396,7 +396,7 @@ export const messages: AppMessages = {
       seoHeading: "PDF-tabellen direct omzetten naar bruikbare Excel-cijfers",
       seoParagraphs: [
         "Echte getallen voor SOM-formules in OpenXML .xlsx zonder gegevens naar buiten te sturen.",
-        "Ruimtelijke X/Y-analyse herkent kolomankers nauwkeurig terwijl uw financiële documenten privé blijven.",
+        "Ruimtelijke X/Y-analyse herkent kolomankers nauwkeurig terwijl uw financiële documenten privé blijven. Haal tabellen op met gratis PDF naar Excel; geen enkele optie op PDF-Converter7 vereist betaling.",
       ],
       seoBullets: ["Echte .xlsx en .csv UTF-8 uitvoer", "Cijfers als numerieke waarden opgeslagen", "Veilig offline op uw eigen pc"],
       faqs: [

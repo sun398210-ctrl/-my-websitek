@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { CheckCircle2, Lock, Sparkles, X } from "lucide-react";
+import { CheckCircle2, Lock, X } from "lucide-react";
 import { useApp } from "@/contexts/AppContext";
 import { TOOLS } from "@/lib/tools";
 
@@ -12,7 +12,6 @@ export function AuthModal() {
     setAuthModalOpen,
     loginWithPassword,
     registerAccount,
-    upgradeToProDemo,
   } = useApp();
 
   const [mode, setMode] = useState<"login" | "register">("login");
@@ -83,7 +82,7 @@ export function AuthModal() {
               {mode === "login" ? "Sign in to PDF-Converter7" : "Create Free Account"}
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Manage account plan, dashboard settings, or admin CMS
+              Save optional dashboard settings or sign in to admin CMS
             </p>
           </div>
         </div>
@@ -185,28 +184,16 @@ export function AuthModal() {
           </button>
         </form>
 
-        <div className="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 space-y-2.5">
-          <button
-            type="button"
-            onClick={() => {
-              upgradeToProDemo();
-              setAuthModalOpen(false);
-            }}
-            className="w-full flex items-center justify-center gap-1.5 rounded-full border border-blue-200 dark:border-blue-800 bg-blue-50/70 dark:bg-blue-950/50 px-4 py-2 text-xs font-bold text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-950 transition-colors cursor-pointer"
-          >
-            <Sparkles className="w-3.5 h-3.5" />
-            Activate Pro Preview Locally (No Card Required)
-          </button>
-
-          <p className="text-[11px] text-slate-500 dark:text-slate-400 text-center flex items-center justify-center gap-1">
-            <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-            All {TOOLS.length} PDF tools remain accessible without an account.{" "}
+        <div className="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800">
+          <p className="text-[11px] text-slate-500 dark:text-slate-400 text-center flex flex-wrap items-center justify-center gap-1">
+            <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+            All {TOOLS.length} PDF tools, HD exports, and batch features are 100% free without an account.{" "}
             <Link
               href="/pricing"
               onClick={() => setAuthModalOpen(false)}
               className="text-blue-600 dark:text-blue-400 underline"
             >
-              Plans
+              Free Access
             </Link>
           </p>
         </div>

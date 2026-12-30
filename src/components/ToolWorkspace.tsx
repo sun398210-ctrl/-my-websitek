@@ -12,7 +12,6 @@ import {
   Check,
   CheckCircle2,
   Copy,
-  Crown,
   Download,
   Eye,
   EyeOff,
@@ -183,14 +182,8 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
     stagedFiles,
     stageFilesForTool,
     clearStagedFiles,
-    canConvert,
     recordConversion,
-    remainingFree,
-    dailyLimit,
-    plan,
-    upgradeToProDemo,
-    resetDailyQuota,
-    setAuthModalOpen,
+    maxFileMb,
     hydrated,
   } = useAppContext();
 
@@ -362,11 +355,11 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
       setStatusText("");
       setAnnotations([]);
 
-      const maxBytes = (plan === "pro" ? 150 : 25) * 1024 * 1024;
+      const maxBytes = maxFileMb * 1024 * 1024;
       const oversized = valid.find((f) => f.size > maxBytes);
       if (oversized) {
         setError(
-          `"${oversized.name}" exceeds the ${plan === "pro" ? 150 : 25} MB per-file limit for your ${plan.toUpperCase()} plan.`
+          `"${oversized.name}" exceeds the ${maxFileMb} MB browser-memory guideline for this device. Try splitting large scans into smaller batches.`
         );
         return;
       }
@@ -452,7 +445,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
         }
       }
     },
-    [tool, plan]
+    [tool, maxFileMb]
   );
 
   useEffect(() => {
@@ -591,13 +584,7 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
       return;
     }
 
-    // Never block 100% browser-only tools when billing is offline
-    if (tool.processingMode === "hybrid-ai" && !canConvert) {
-      setError(
-        `You have reached your ${dailyLimit} daily Cloud AI quota. Switch to Pro Demo or enter your own API key.`
-      );
-      return;
-    }
+    // All tools and features are 100% free with no quota lockout or paid plan gate.
 
     if (
       ((tool.slug === "ai-pdf-summarizer" || tool.slug === "pdf-to-notes") &&
@@ -875,47 +862,23 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
 
       {/* Main Workspace Card */}
       <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-8 shadow-[0_14px_45px_-15px_rgba(15,23,42,0.1)]">
-        {/* Quota Bar */}
+        {/* Free Access Bar */}
         {hydrated && (
-          <div className="mb-5 flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 px-4 py-2.5 text-xs">
-            <span className="font-medium text-slate-600 dark:text-slate-300">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/80 dark:border-emerald-800/70 px-4 py-2.5 text-xs">
+            <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-800 dark:text-emerald-200">
               {tool.processingMode === "browser-only" ? (
-                <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-700 dark:text-emerald-300">
-                  <Lock className="w-3.5 h-3.5" />
-                  Unlimited Free Local Browser Processing (Up to {plan === "pro" ? 150 : 25} MB/file)
-                </span>
-              ) : plan === "pro" ? (
-                <span className="inline-flex items-center gap-1.5 font-semibold text-blue-700 dark:text-blue-300">
-                  <Crown className="w-4 h-4" />
-                  {tWork("proActiveBar")}
-                </span>
+                <Lock className="w-3.5 h-3.5 shrink-0" />
               ) : (
-                <>
-                  {tWork("freeBarLead")}{" "}
-                  <strong className="text-slate-900 dark:text-white">
-                    {remainingFree} {tWork("of")} {dailyLimit}
-                  </strong>{" "}
-                  {tWork("freeBarTail")}
-                </>
+                <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
               )}
+              {tWork("proActiveBar")}
             </span>
-            {plan === "free" && (
-              <div className="flex items-center gap-3">
-                <Link
-                  href="/pricing"
-                  className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
-                >
-                  {tWork("upgradeToPro")}
-                </Link>
-                <button
-                  type="button"
-                  onClick={() => setAuthModalOpen(true)}
-                  className="font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white cursor-pointer"
-                >
-                  {tWork("signIn")}
-                </button>
-              </div>
-            )}
+            <Link
+              href="/pricing"
+              className="font-semibold text-emerald-700 dark:text-emerald-300 hover:underline whitespace-nowrap"
+            >
+              {tWork("upgradeToPro")}
+            </Link>
           </div>
         )}
 
@@ -2562,30 +2525,6 @@ export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
                   <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" />
                   <span>{error}</span>
                 </div>
-                {!canConvert && (
-                  <div className="flex flex-wrap gap-2 pl-7">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        upgradeToProDemo();
-                        setError("");
-                      }}
-                      className="rounded-full bg-blue-600 px-4 py-1.5 text-xs font-semibold text-white hover:bg-blue-700 cursor-pointer"
-                    >
-                      {tWork("enableProDemo")}
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        resetDailyQuota();
-                        setError("");
-                      }}
-                      className="rounded-full border border-slate-300 bg-white px-4 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
-                    >
-                      {tWork("resetQuota")}
-                    </button>
-                  </div>
-                )}
               </div>
             )}
 

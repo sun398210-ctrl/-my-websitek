@@ -5,7 +5,7 @@ export const svMessages: AppMessages = {
     skipToContent: "Hoppa till innehåll",
     pdfTools: "PDF-verktyg",
     guides: "Guider",
-    pricing: "Priser",
+    pricing: "Gratis",
     about: "Om oss",
     more: "Mer",
     browseAllTools: "Visa alla {count} verktyg",
@@ -14,10 +14,10 @@ export const svMessages: AppMessages = {
     exploreBlogHub: "Utforska bloggnav",
     searchPlaceholder: "Sök PDF-verktyg...",
     mobileSearchPlaceholder: "Sök bland alla {count} PDF-verktyg...",
-    proPlan: "Pro-plan",
+    proPlan: "100% Gratis",
     freeLeft: "{remaining}/{limit} gratis",
-    proUnlimitedActive: "Pro Obegränsat aktivt",
-    freeLeftToday: "{remaining}/{limit} gratis filer kvar idag",
+    proUnlimitedActive: "100% gratis — alla 46 verktyg upplåsta",
+    freeLeftToday: "Alla {limit} alternativ gratis ({remaining} visas)",
     signIn: "Logga in",
     signOut: "Logga ut",
     admin: "Admin",
@@ -156,7 +156,7 @@ export const svMessages: AppMessages = {
       {
         question: "Är PDF-Converter7 helt gratis utan vattenstämplar?",
         answer:
-          "Ja. Alla 46 verktyg ingår i gratisnivån (obegränsad lokal bearbetning upp till 25 MB/fil, 50 server/AI-uppgifter per dag) utan påtvingade vattenstämplar och med direkt nedladdning.",
+          "Ja. Alla 46 verktyg — inklusive 300 DPI Print HD-export, anpassad och batchkomprimering, OCR och QPDF-kryptering — är 100% gratis utan betalplaner eller vattenstämplar.",
       },
       {
         question: "Hur behåller PDF till Word rubriker och avstånd redigerbara?",
@@ -185,21 +185,21 @@ export const svMessages: AppMessages = {
       "Varje kärnverktyg—inklusive PDF till Word, Slå ihop, Dela, Komprimera, Signera, Skydda, Lås upp, Maskera och OCR—bearbetar buffertar direkt i webbläsarfliken utan permanenta filarkiv.",
     readPrivacyPolicy: "Läs integritetspolicyn",
     dataDeletionInfo: "Information om radering & lagring",
-    planCardTitle: "Gratisplan vs Pro-arbetsyta",
-    planBullet1: "Gratisplan: Obegränsade lokala verktyg (46), upp till 25 MB/fil, 50 server/AI-uppgifter/dag",
-    planBullet2: "Valfritt konto: Hantera inställningar, dagsgräns & Pro-förhandsvisning",
+    planCardTitle: "100% gratis för alltid — inga betalplaner",
+    planBullet1: "Alla 46 PDF-verktyg, 300 DPI Print HD & batch-ZIP ingår gratis",
+    planBullet2: "Ingen Pro-plan, ingen betalning, inget konto och ingen dagsgräns",
     planBullet3: "Inga annonser i dokument & inga PDF-vattenstämplar",
-    comparePlans: "Jämför planer",
+    comparePlans: "Gratis åtkomst",
     openDashboard: "Öppna panel",
   },
   workspace: {
     hybridAiBadge: "Lokalt + Valfri AI",
     browserPrivateBadge: "100 % privat i webbläsaren",
-    proActiveBar: "Pro-plan aktiv — Obegränsade uppgifter (upp till 150 MB/fil)",
-    freeBarLead: "Gratisplan (Ingen registrering krävs):",
-    freeBarTail: "gratis uppgifter kvar idag (upp till 25 MB/fil)",
+    proActiveBar: "100% gratis — alla verktyg & HD (300 DPI) öppna (upp till 150 MB RAM)",
+    freeBarLead: "100% gratis för alltid:",
+    freeBarTail: "alla funktioner öppna (upp till 150 MB RAM)",
     of: "av",
-    upgradeToPro: "Uppgradera till Pro",
+    upgradeToPro: "Alltid gratis",
     signIn: "Logga in",
     dropMultiple: "Dra och släpp dina filer här",
     dropSingle: "Dra och släpp din fil här",
@@ -223,7 +223,7 @@ export const svMessages: AppMessages = {
     outputPreview: "Förhandsvisning",
     runAction: "Kör {name} nu",
     privacyDetails: "Integritetsdetaljer",
-    enableProDemo: "Aktivera Pro Demo ($5/mån obegränsat)",
+    enableProDemo: "Alla verktyg gratis",
     resetQuota: "Återställ gratis dagsräknare",
     compressionLevelLabel: "Komprimeringsnivå",
     levelLossless: "Förlustfri",
@@ -271,7 +271,7 @@ export const svMessages: AppMessages = {
       seoHeading: "Varför använda PDF-Converter7 för att konvertera PDF till Word?",
       seoParagraphs: [
         "PDF-filer bevarar låsta visuella layouter vilket gör dem svåra att ändra direkt. PDF-Converter7 omvandlar digitala PDF:er till rena, redigerbara OpenXML-dokument (.docx) för Microsoft Word, Google Docs och LibreOffice Writer.",
-        "All tolkning körs i webbläsaren med Mozilla PDF.js så att privata CV:n, fakturor och avtal stannar helt på din enhet.",
+        "All tolkning körs i webbläsaren med Mozilla PDF.js så att privata CV:n, fakturor och avtal stannar helt på din enhet. Denna kostnadsfria PDF till Word-omvandlare är helt gratis, precis som alla andra verktyg på PDF-Converter7.",
       ],
       seoBullets: [
         "Bevarar rubriker, stycken, fet/kursiv stil och punktlistor",
@@ -305,7 +305,7 @@ export const svMessages: AppMessages = {
       seoHeading: "Konvertera Word-filer (.docx) till delningsbara A4-PDF:er",
       seoParagraphs: [
         "Att dela råa .docx-filer kan flytta typsnitt och marginaler på olika datorer och mobiler. Word till PDF låser layouten konsekvent för rekryterare, kunder och tryckerier.",
-        "PDF-Converter7 läser .docx-struktur lokalt i webbläsaren utan att Microsoft Office behöver vara installerat.",
+        "PDF-Converter7 läser .docx-struktur lokalt i webbläsaren utan att Microsoft Office behöver vara installerat. Att göra om Word till PDF är helt gratis här utan några betalplaner på PDF-Converter7.",
       ],
       seoBullets: [
         "Stöder moderna .docx- och vanliga UTF-8 .txt-dokument",
@@ -339,7 +339,7 @@ export const svMessages: AppMessages = {
       seoHeading: "Kombinera avtal, CV:n och rapporter utan kvalitetsförlust",
       seoParagraphs: [
         "Att skicka flera separata PDF-bilagor riskerar borttappade filer eller fel ordning. Slå ihop PDF kopierar äkta vektorsidor via pdf-lib utan att rastrera text.",
-        "Samla avtal, ID-kopior, CV och personliga brev säkert utan att ladda upp dem online.",
+        "Samla avtal, ID-kopior, CV och personliga brev säkert utan att ladda upp dem online. Verktyget Slå ihop PDF är 100% gratis och hela webbplatsen PDF-Converter7 är öppen utan avgifter.",
       ],
       seoBullets: [
         "Äkta förlustfri sidsammanslagning med intakta vektortypsnitt och länkar",
@@ -373,7 +373,7 @@ export const svMessages: AppMessages = {
       seoHeading: "Hur smart PDF-komprimering skyddar läsbarheten",
       seoParagraphs: [
         "E-postbilagor och ansökningsportaler nekar ofta stora PDF:er. PDF-Converter7 kombinerar förlustfri objektkompaktering med smart bildskalning och byteverifiering.",
-        "Smart Size Guard ser till att små vektor-PDF:er aldrig blir större efter optimering.",
+        "Smart Size Guard ser till att små vektor-PDF:er aldrig blir större efter optimering. Minska filstorlek med gratis PDF-komprimering; alla funktioner på PDF-Converter7 fungerar utan abonnemang.",
       ],
       seoBullets: [
         "Tre kalibrerade lägen: Förlustfri, Rekommenderad och Maximal",
@@ -407,7 +407,7 @@ export const svMessages: AppMessages = {
       seoHeading: "Tre flexibla sätt att dela valfritt PDF-dokument",
       seoParagraphs: [
         "Plocka ut signatursidor, separera skannade fakturabuntar eller bryt ner manualer i mindre kapitel utan suddiga Print-to-PDF-lösningar.",
-        "All sidextraktion sker förlustfritt i webbläsarminnet med direkta miniatyrbilder.",
+        "All sidextraktion sker förlustfritt i webbläsarminnet med direkta miniatyrbilder. Dela PDF är kostnadsfritt, precis som varje annat verktyg som erbjuds på PDF-Converter7.",
       ],
       seoBullets: [
         "Visuellt klickbara sidminiatyrer plus intervallsyntax som 1-3, 5",
@@ -441,7 +441,7 @@ export const svMessages: AppMessages = {
       seoHeading: "Kombinera JPG-foton till inlämningsklara PDF:er",
       seoParagraphs: [
         "Portaler, visumansökningar och kvittoarkiv föredrar en samlad PDF framför lösa bildbilagor. PDF-Converter7 anpassar liggande och stående format automatiskt.",
-        "Dina personliga foton, kvitton och ID-kort stannar strikt i webbläsarens lokala RAM.",
+        "Dina personliga foton, kvitton och ID-kort stannar strikt i webbläsarens lokala RAM. Samla bilder med gratis JPG till PDF som en del av det helt avgiftsfria PDF-Converter7.",
       ],
       seoBullets: [
         "Anpassad bildordning med reglage för upp/ner-sortering",
@@ -475,7 +475,7 @@ export const svMessages: AppMessages = {
       seoHeading: "Konvertera PDF-sidor till skarpa JPEG-bilder med vit bakgrund",
       seoParagraphs: [
         "Skärmdumpar beskär sidor klumpigt och försämrar text till skärmupplösning. PDF-Converter7 renderar vektorsidor på ljusa vita canvasytor med kalibrerad DPI-skala.",
-        "Förhandsgranska varje genererad sida direkt och ladda ner styckvis eller som ZIP.",
+        "Förhandsgranska varje genererad sida direkt och ladda ner styckvis eller som ZIP. Även HD-export i PDF till JPG är gratis, i linje med hela den fria plattformen PDF-Converter7.",
       ],
       seoBullets: [
         "Valbara lägen för 72, 144 och 216 DPI",
@@ -509,7 +509,7 @@ export const svMessages: AppMessages = {
       seoHeading: "Extrahera strukturerade PDF-tabeller till formelklara Excel-ark",
       seoParagraphs: [
         "Att kopiera och klistra in PDF-tabeller blandar ihop alla kolumner på en enda rad. PDF-Converter7 återskapar Y-baslinjer och X-kolumnankare prydligt i OpenXML .xlsx-arbetsböcker.",
-        "Siffervärden blir äkta kalkylbladstal redo för SUMMA, formler och sortering utan att ekonomiska filer lämnar webbläsaren.",
+        "Siffervärden blir äkta kalkylbladstal redo för SUMMA, formler och sortering utan att ekonomiska filer lämnar webbläsaren. Hämta tabeller med gratis PDF till Excel — ingen funktion på PDF-Converter7 kräver betalning.",
       ],
       seoBullets: [
         "Skapar äkta OpenXML .xlsx-arbetsböcker plus UTF-8 .csv-filer",

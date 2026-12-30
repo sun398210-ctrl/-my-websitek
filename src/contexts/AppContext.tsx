@@ -424,7 +424,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         : {
             id: "demo-local",
             email: "pro-preview@pdf-converter7.local",
-            name: "Pro Preview User",
+            name: "PDF-Converter7 User",
             role: "user",
             plan: "pro",
           },
@@ -491,9 +491,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const usedToday =
     hydrated && store.usageDate === today ? store.conversionsUsedToday : 0;
   const remainingFree = Math.max(0, store.dailyLimit - usedToday);
-  const canConvert = store.plan === "pro" || remainingFree > 0;
-  const maxFileMb =
-    store.plan === "pro" ? store.proMaxFileMb : store.freeMaxFileMb;
+  // Every tool, HD/Ultra setting, and batch feature is 100% free for all visitors.
+  const canConvert = true;
+  const maxFileMb = Math.max(store.freeMaxFileMb, store.proMaxFileMb);
 
   return (
     <AppContext.Provider

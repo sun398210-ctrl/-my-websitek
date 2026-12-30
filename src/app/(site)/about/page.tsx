@@ -97,9 +97,13 @@ export default function AboutPage() {
             <code>Tesseract.js</code>.
           </p>
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            Alongside our {TOOLS.length} interactive tools, our editorial team maintains original
-            educational tutorials across multiple languages so students, job seekers, and
-            small business teams understand formatting trade-offs, government portal size limits
+            Alongside our {TOOLS.length} interactive tools, our editorial desks—the{" "}
+            <strong>PDF-Converter7 Document Engineering Desk</strong>,{" "}
+            <strong>Security &amp; Compliance Desk</strong>, and{" "}
+            <strong>Editorial &amp; Productivity Desk</strong>, together with staff writer{" "}
+            <strong>Zaman</strong> (PDF Tools &amp; Technology Writer)—maintain original
+            educational tutorials across 26 languages so students, job seekers, and small
+            business teams understand formatting trade-offs, government portal size limits
             (such as KB-capped PDF uploads), OCR workflow limits, and digital security best
             practices. We never publish fabricated statistics, fake customer testimonials, or
             deceptive download buttons, and we clearly label when an optional AI feature uses
@@ -112,8 +116,14 @@ export default function AboutPage() {
             <Link href="/terms-and-conditions" className="hover:underline">
               Terms of Service
             </Link>
+            <Link href="/disclaimer" className="hover:underline">
+              Disclaimer &amp; Ad Disclosure
+            </Link>
             <Link href="/data-deletion" className="hover:underline">
               Data Deletion Transparency
+            </Link>
+            <Link href="/faq" className="hover:underline">
+              Help Center &amp; FAQ
             </Link>
             <Link href="/contact" className="hover:underline">
               Contact Support

@@ -5,7 +5,7 @@ export const viMessages: AppMessages = {
     skipToContent: "Chuyển đến nội dung",
     pdfTools: "Công cụ PDF",
     guides: "Hướng dẫn",
-    pricing: "Bảng giá",
+    pricing: "Miễn phí",
     about: "Giới thiệu",
     more: "Thêm",
     browseAllTools: "Xem tất cả {count} công cụ",
@@ -14,10 +14,10 @@ export const viMessages: AppMessages = {
     exploreBlogHub: "Khám phá Blog",
     searchPlaceholder: "Tìm công cụ PDF...",
     mobileSearchPlaceholder: "Tìm trong {count} công cụ PDF...",
-    proPlan: "Gói Pro",
+    proPlan: "Miễn phí 100%",
     freeLeft: "Miễn phí {remaining}/{limit}",
-    proUnlimitedActive: "Đã kích hoạt Pro Không giới hạn",
-    freeLeftToday: "Còn {remaining}/{limit} tệp miễn phí hôm nay",
+    proUnlimitedActive: "Miễn phí 100% — mở khóa cả 46 công cụ",
+    freeLeftToday: "Tất cả {limit} tùy chọn miễn phí ({remaining} hiển thị)",
     signIn: "Đăng nhập",
     signOut: "Đăng xuất",
     admin: "Quản trị",
@@ -156,7 +156,7 @@ export const viMessages: AppMessages = {
       {
         question: "PDF-Converter7 có hoàn toàn miễn phí và không có hình mờ không?",
         answer:
-          "Có. Toàn bộ 46 công cụ đều dùng được ở gói Miễn phí (xử lý cục bộ không giới hạn tối đa 25 MB/tệp, 50 tác vụ máy chủ/AI mỗi ngày) không hình mờ bắt buộc và tải xuống trực tiếp.",
+          "Có. Cả 46 công cụ — bao gồm xuất Print HD 300 DPI, nén tùy chỉnh và hàng loạt, OCR và mã hóa QPDF — đều miễn phí 100%, không gói trả phí và không đóng dấu mờ.",
       },
       {
         question: "PDF sang Word giữ tiêu đề và khoảng cách chỉnh sửa được như thế nào?",
@@ -185,21 +185,21 @@ export const viMessages: AppMessages = {
       "Mọi công cụ cốt lõi—gồm PDF sang Word, Ghép, Tách, Nén, Ký tên, Bảo vệ, Mở khóa, Che thông tin và OCR—đều xử lý bộ đệm ngay trong tab trình duyệt mà không lưu trữ vĩnh viễn.",
     readPrivacyPolicy: "Đọc Chính sách bảo mật",
     dataDeletionInfo: "Thông tin Xóa & Lưu giữ dữ liệu",
-    planCardTitle: "Gói Miễn phí vs Không gian Pro",
-    planBullet1: "Gói Miễn phí: Công cụ cục bộ không giới hạn (46), tối đa 25 MB/tệp, 50 tác vụ Máy chủ/AI/ngày",
-    planBullet2: "Tài khoản tùy chọn: Quản lý tùy chọn cá nhân, hạn mức ngày & bản xem trước Pro",
+    planCardTitle: "Miễn phí 100% mãi mãi — không gói trả phí",
+    planBullet1: "Cả 46 công cụ PDF, 300 DPI Print HD & ZIP hàng loạt miễn phí",
+    planBullet2: "Không gói Pro, không thanh toán, không đăng ký, không giới hạn ngày",
     planBullet3: "Không quảng cáo trong kết quả & Không hình mờ PDF",
-    comparePlans: "So sánh các gói",
+    comparePlans: "Quyền truy cập miễn phí",
     openDashboard: "Mở Bảng điều khiển",
   },
   workspace: {
     hybridAiBadge: "Cục bộ + AI tùy chọn",
     browserPrivateBadge: "100% Riêng tư trên trình duyệt",
-    proActiveBar: "Đang bật Gói Pro — Không giới hạn tác vụ (tối đa 150 MB/tệp)",
-    freeBarLead: "Gói Miễn phí (Không cần đăng ký):",
-    freeBarTail: "lượt miễn phí còn lại hôm nay (tối đa 25 MB/tệp)",
+    proActiveBar: "Miễn phí 100% — mọi công cụ & HD (300 DPI) đã mở (tối đa 150 MB RAM)",
+    freeBarLead: "Miễn phí 100% mãi mãi:",
+    freeBarTail: "mọi tính năng đã mở (tối đa 150 MB RAM)",
     of: "trên",
-    upgradeToPro: "Nâng cấp lên Pro",
+    upgradeToPro: "Miễn phí mãi mãi",
     signIn: "Đăng nhập",
     dropMultiple: "Kéo và thả các tệp của bạn vào đây",
     dropSingle: "Kéo và thả tệp của bạn vào đây",
@@ -223,7 +223,7 @@ export const viMessages: AppMessages = {
     outputPreview: "Xem trước kết quả",
     runAction: "Thực hiện {name}",
     privacyDetails: "Chi tiết bảo mật",
-    enableProDemo: "Bật bản thử Pro ($5/tháng Không giới hạn)",
+    enableProDemo: "Mọi công cụ miễn phí",
     resetQuota: "Đặt lại bộ đếm miễn phí hàng ngày",
     compressionLevelLabel: "Mức độ nén",
     levelLossless: "Không giảm chất lượng",
@@ -271,7 +271,7 @@ export const viMessages: AppMessages = {
       seoHeading: "Tại sao nên dùng PDF-Converter7 để chuyển PDF sang Word?",
       seoParagraphs: [
         "Tệp PDF khóa cứng bố cục hiển thị nên rất khó chỉnh sửa trực tiếp. PDF-Converter7 chuyển đổi PDF kỹ thuật số sang tài liệu OpenXML (.docx) chuẩn cho Microsoft Word, Google Docs và LibreOffice Writer.",
-        "Mọi quá trình phân tích chạy ngay trên trình duyệt bằng Mozilla PDF.js để CV, hóa đơn và hợp đồng riêng tư luôn nằm trọn trên thiết bị của bạn.",
+        "Mọi quá trình phân tích chạy ngay trên trình duyệt bằng Mozilla PDF.js để CV, hóa đơn và hợp đồng riêng tư luôn nằm trọn trên thiết bị của bạn. Công cụ chuyển PDF sang Word miễn phí này không tốn phí, giống mọi tiện ích khác trên PDF-Converter7.",
       ],
       seoBullets: [
         "Giữ nguyên tiêu đề, đoạn văn, định dạng in đậm/nghiêng và danh sách đầu dòng",
@@ -305,7 +305,7 @@ export const viMessages: AppMessages = {
       seoHeading: "Chuyển đổi tệp Word (.docx) thành PDF khổ A4 dễ chia sẻ",
       seoParagraphs: [
         "Chia sẻ tệp .docx gốc dễ bị nhảy phông chữ và lệch lề trên các máy tính hay điện thoại khác nhau. Chuyển Word sang PDF giúp cố định bố cục cho nhà tuyển dụng, khách hàng và máy in.",
-        "PDF-Converter7 đọc cấu trúc .docx cục bộ trong trình duyệt mà không cần cài đặt Microsoft Office.",
+        "PDF-Converter7 đọc cấu trúc .docx cục bộ trong trình duyệt mà không cần cài đặt Microsoft Office. Chuyển Word sang PDF hoàn toàn miễn phí tại đây và PDF-Converter7 không có bất kỳ gói trả phí nào.",
       ],
       seoBullets: [
         "Hỗ trợ tài liệu .docx hiện đại và văn bản thuần UTF-8 .txt",
@@ -339,7 +339,7 @@ export const viMessages: AppMessages = {
       seoHeading: "Gộp hợp đồng, CV và báo cáo mà không giảm độ nét",
       seoParagraphs: [
         "Gửi rời nhiều tệp PDF đính kèm dễ gây sót trang hoặc nhầm thứ tự. Ghép PDF sao chép trực tiếp trang vector gốc qua pdf-lib mà không biến chữ thành ảnh.",
-        "Gộp hợp đồng, giấy tờ quét, hồ sơ xin việc an toàn mà không phải tải tài liệu cá nhân lên mạng.",
+        "Gộp hợp đồng, giấy tờ quét, hồ sơ xin việc an toàn mà không phải tải tài liệu cá nhân lên mạng. Công cụ Ghép PDF miễn phí 100%, và toàn bộ trang web PDF-Converter7 đều mở tự do không cần trả tiền.",
       ],
       seoBullets: [
         "Ghép trang giữ nguyên bản gốc với phông chữ vector và liên kết còn nguyên vẹn",
@@ -373,7 +373,7 @@ export const viMessages: AppMessages = {
       seoHeading: "Cách nén PDF thông minh bảo vệ độ sắc nét khi đọc",
       seoParagraphs: [
         "Email và cổng nộp hồ sơ thường từ chối tệp PDF quá nặng. PDF-Converter7 kết hợp tối ưu đối tượng không mất dữ liệu với thu gọn ảnh thông minh kèm kiểm tra dung lượng thực.",
-        "Smart Size Guard đảm bảo các tệp PDF vector vốn đã nhỏ không bị phình kích thước sau khi xử lý.",
+        "Smart Size Guard đảm bảo các tệp PDF vector vốn đã nhỏ không bị phình kích thước sau khi xử lý. Thu gọn tệp với Nén PDF miễn phí; mọi tính năng trên PDF-Converter7 đều không bị khóa gói Pro.",
       ],
       seoBullets: [
         "Ba chế độ tinh chỉnh sẵn: Không giảm chất lượng, Khuyên dùng và Tối đa",
@@ -407,7 +407,7 @@ export const viMessages: AppMessages = {
       seoHeading: "Ba cách linh hoạt để tách mọi tài liệu PDF",
       seoParagraphs: [
         "Tách riêng trang chữ ký, chia nhỏ các hóa đơn được quét chung hoặc cắt tài liệu dài thành từng chương mà không cần mẹo Print-to-PDF làm giảm độ nét.",
-        "Mọi thao tác trích xuất chạy không giảm chất lượng trong RAM trình duyệt với bản xem trước trực tiếp.",
+        "Mọi thao tác trích xuất chạy không giảm chất lượng trong RAM trình duyệt với bản xem trước trực tiếp. Tách trang bằng công cụ Tách PDF miễn phí thuộc bộ 46 công cụ hoàn toàn không mất phí của PDF-Converter7.",
       ],
       seoBullets: [
         "Ảnh thu nhỏ bấm chọn trực tiếp cùng cú pháp khoảng trang như 1-3, 5",
@@ -441,7 +441,7 @@ export const viMessages: AppMessages = {
       seoHeading: "Gộp ảnh JPG thành PDF sẵn sàng nộp hồ sơ",
       seoParagraphs: [
         "Các cổng thông tin, hồ sơ thị thực và lưu trữ hóa đơn ưu tiên một tệp PDF hoàn chỉnh thay vì nhiều ảnh rời rạc. PDF-Converter7 tự động căn chỉnh ảnh ngang và dọc gọn đẹp.",
-        "Ảnh cá nhân, hóa đơn và giấy tờ tùy thân của bạn luôn nằm gọn trong bộ nhớ RAM cục bộ.",
+        "Ảnh cá nhân, hóa đơn và giấy tờ tùy thân của bạn luôn nằm gọn trong bộ nhớ RAM cục bộ. Biến ảnh thành PDF bằng JPG sang PDF miễn phí, nằm trong hệ thống miễn phí toàn diện PDF-Converter7.",
       ],
       seoBullets: [
         "Tùy chỉnh thứ tự ảnh bằng nút di chuyển Lên/Xuống",
@@ -475,7 +475,7 @@ export const viMessages: AppMessages = {
       seoHeading: "Chuyển trang PDF thành ảnh JPEG nền trắng sắc nét",
       seoParagraphs: [
         "Chụp màn hình thường cắt xén trang và làm mờ chữ theo độ phân giải màn hình. PDF-Converter7 dựng lại trang vector lên nền canvas trắng sáng ở mức DPI chuẩn xác.",
-        "Xem trước mọi trang vừa tạo và tải từng ảnh hoặc toàn bộ dưới dạng gói ZIP.",
+        "Xem trước mọi trang vừa tạo và tải từng ảnh hoặc toàn bộ dưới dạng gói ZIP. Xuất ảnh HD ở mục PDF sang JPG cũng miễn phí, đúng như mọi công cụ trên toàn trang PDF-Converter7.",
       ],
       seoBullets: [
         "Tùy chọn sẵn các mức xuất 72, 144 và 216 DPI",
@@ -509,7 +509,7 @@ export const viMessages: AppMessages = {
       seoHeading: "Trích xuất bảng PDF có cấu trúc sang trang tính Excel tính công thức được",
       seoParagraphs: [
         "Sao chép và dán bảng từ PDF thường làm dồn mọi cột thành một dòng rối rắm. PDF-Converter7 khôi phục đường cơ sở Y và mốc cột X chính xác vào tệp OpenXML .xlsx.",
-        "Số liệu trở thành ô số thực thụ sẵn sàng cho hàm SUM, công thức và sắp xếp trong khi tệp tài chính không bao giờ rời trình duyệt.",
+        "Số liệu trở thành ô số thực thụ sẵn sàng cho hàm SUM, công thức và sắp xếp trong khi tệp tài chính không bao giờ rời trình duyệt. Trích xuất bảng tính qua PDF sang Excel miễn phí — không công cụ nào trên PDF-Converter7 yêu cầu phí.",
       ],
       seoBullets: [
         "Xuất bảng tính OpenXML .xlsx gốc kèm tệp UTF-8 .csv sạch",

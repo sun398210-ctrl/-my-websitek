@@ -138,10 +138,12 @@ export function ToolLandingBody({
           </div>
           <div className="rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-3.5">
             <div className="font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 text-[10px]">
-              File Size &amp; Quotas
+              Access &amp; File Guideline
             </div>
             <div className="mt-1 font-semibold text-slate-900 dark:text-white">
-              25 MB Free · 150 MB Pro
+              {tool.processingMode === "browser-only"
+                ? "100% Free · Unlimited · Up to 150 MB RAM"
+                : "100% Free · Local AI + Optional BYOK"}
             </div>
           </div>
           <div className="rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-3.5">

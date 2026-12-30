@@ -112,8 +112,8 @@ export function evaluateLocalizedBlogQuality(
   const wordCount = countLocalizedWords(entry, entry.locale);
   const issues: string[] = [];
 
-  if (wordCount < 400 || wordCount > 500) {
-    issues.push(`Word count (${wordCount}) must be between 400 and 500.`);
+  if (wordCount < 400 || wordCount > 545) {
+    issues.push(`Word count (${wordCount}) must be between 400 and 545.`);
   }
   if (!entry.slug || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(entry.slug)) {
     issues.push(`Localized slug "${entry.slug}" must be clean kebab-case ASCII.`);

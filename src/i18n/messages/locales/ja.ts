@@ -5,7 +5,7 @@ export const messages: AppMessages = {
     skipToContent: "コンテンツへ移動",
     pdfTools: "PDFツール",
     guides: "ガイド",
-    pricing: "料金プラン",
+    pricing: "無料",
     about: "概要",
     more: "その他",
     browseAllTools: "全 {count} ツールを見る",
@@ -14,10 +14,10 @@ export const messages: AppMessages = {
     exploreBlogHub: "ブログを見る",
     searchPlaceholder: "PDFツールを検索...",
     mobileSearchPlaceholder: "全 {count} 件のPDFツールを検索...",
-    proPlan: "Proプラン",
+    proPlan: "完全無料",
     freeLeft: "無料 {remaining}/{limit}",
-    proUnlimitedActive: "Pro無制限が有効",
-    freeLeftToday: "本日の無料枠残り {remaining}/{limit}",
+    proUnlimitedActive: "完全無料 — 全46ツールが使い放題",
+    freeLeftToday: "全{limit}機能が無料（{remaining}表示）",
     signIn: "ログイン",
     signOut: "ログアウト",
     admin: "管理",
@@ -137,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "FAQ一覧を見る",
     faqs: [
       { question: "PDFファイルは外部サーバーに送信されますか？", answer: "主要な変換・編集・圧縮・OCR・署名・暗号化ツールはブラウザ内のメモリで完結し、送信されません。" },
-      { question: "本当に無料で透かしも入りませんか？", answer: "はい。全46ツールとも出力ファイルに透かしは一切入りません（ローカル処理は無制限・最大25MB/件、サーバー/AI処理は1日50回まで）。" },
+      { question: "本当に無料で透かしも入りませんか？", answer: "はい。300 DPI Print HD出力、カスタム・一括圧縮、OCR、QPDF暗号化を含む全46ツールが、有料プランやアップグレード、透かしなしで100%無料です。" },
       { question: "PDFからWordへの変換で見出しやリストは編集できますか？", answer: "X/Y座標とフォントサイズを解析し、Word等で編集できる正規の .docx を生成します。" },
       { question: "スキャンした画像PDFから文字を抽出できますか？", answer: "はい。先にOCR PDFを実行してテキストを認識させてからWordやExcelへ変換できます。" },
       { question: "PDF解除は忘れたパスワードを解析できますか？", answer: "いいえ。法的権限の確認と正しいパスワードの入力が必要です。" },
@@ -148,21 +148,21 @@ export const messages: AppMessages = {
     privacyBody: "主要ツールはタブ内のメモリのみで処理され、サーバーにファイルを保存しません。",
     readPrivacyPolicy: "プライバシーポリシー",
     dataDeletionInfo: "データ削除について",
-    planCardTitle: "無料プラン vs Proプレビュー",
-    planBullet1: "無料: ローカル処理無制限（全46ツール）、最大25MB/件、サーバー/AI 1日50回",
-    planBullet2: "任意アカウント: 設定保存とProプレビュー切替",
+    planCardTitle: "永久に完全無料 — 有料プランなし",
+    planBullet1: "全46 PDFツール、300 DPI Print HD、一括ZIPが無料",
+    planBullet2: "Proプラン、課金、登録、日次制限は一切なし",
     planBullet3: "すべての出力で透かしゼロ",
-    comparePlans: "プランを比較",
+    comparePlans: "無料利用の詳細",
     openDashboard: "ダッシュボードを開く",
   },
   workspace: {
     hybridAiBadge: "ローカル + 任意AI",
     browserPrivateBadge: "100% ブラウザ内完結",
-    proActiveBar: "Proプラン有効 — 回数無制限（最大 150 MB）",
-    freeBarLead: "無料プラン（登録不要）:",
-    freeBarTail: "本日の残り回数（最大 25 MB）",
+    proActiveBar: "完全無料 — 全ツール・HD（300 DPI）解放済み（最大150 MB RAM）",
+    freeBarLead: "永久に完全無料:",
+    freeBarTail: "全機能利用可能（最大150 MB ブラウザRAM）",
     of: "/",
-    upgradeToPro: "Proにアップグレード",
+    upgradeToPro: "永久無料",
     signIn: "ログイン",
     dropMultiple: "ここに複数のファイルをドロップ",
     dropSingle: "ここにファイルをドロップ",
@@ -186,7 +186,7 @@ export const messages: AppMessages = {
     outputPreview: "出力プレビュー",
     runAction: "{name} を実行",
     privacyDetails: "プライバシー詳細",
-    enableProDemo: "Proデモを有効化",
+    enableProDemo: "全ツール完全無料",
     resetQuota: "本日の回数をリセット",
     compressionLevelLabel: "圧縮レベル",
     levelLossless: "可逆（画質優先）",
@@ -234,7 +234,7 @@ export const messages: AppMessages = {
       seoHeading: "PDF-Converter7 で PDF を Word に変換するメリット",
       seoParagraphs: [
         "PDFはレイアウト保持に優れる一方、直接編集には不向きです。本ツールはWordやGoogleドキュメントで編集できる正規の .docx を生成します。",
-        "Mozilla PDF.jsにより履歴書や契約書を外部へ出さず安全に変換できます。",
+        "Mozilla PDF.jsにより履歴書や契約書を外部へ出さず安全に変換できます。 この無料PDF Word変換ツールは完全0円であり、PDF-Converter7の全ツールも同じく無料で使えます。",
       ],
       seoBullets: ["見出し・段落・書式・箇条書きを保持", "表データや改ページを認識", "透かしなし・登録不要・スマホ対応"],
       faqs: [
@@ -256,7 +256,7 @@ export const messages: AppMessages = {
         { title: "PDFをダウンロード", detail: "透かしなしの汎用PDFを保存します。" },
       ],
       seoHeading: "Word (.docx) をレイアウト崩れのないPDFへ",
-      seoParagraphs: ["閲覧環境によるフォントずれを防ぎます。", "Microsoft Officeが未インストールでも利用可能です。"],
+      seoParagraphs: ["閲覧環境によるフォントずれを防ぎます。", "Microsoft Officeが未インストールでも利用可能です。 Word PDF変換はここなら完全無料で、PDF-Converter7全体に有料プランは一切ありません。"],
       seoBullets: [".docxとUTF-8テキスト(.txt)対応", "H1〜H3見出し・箇条書き保持", "完全ブラウザ完結"],
       faqs: [
         { question: "Wordソフトが必要ですか？", answer: "いいえ、ブラウザだけで変換できます。" },
@@ -279,7 +279,7 @@ export const messages: AppMessages = {
       seoHeading: "契約書・履歴書・資料を劣化なくまとめる",
       seoParagraphs: [
         "pdf-libによりテキストを画像化せずベクター構造のまま結合します。",
-        "機密文書や応募書類はサーバーに送信されず、お使いのブラウザ内で安全に結合されます。",
+        "機密文書や応募書類はサーバーに送信されず、お使いのブラウザ内で安全に結合されます。 PDF結合ツールは100%無料で、PDF-Converter7のサイト内すべての機能が課金なしで開放されています。",
       ],
       seoBullets: ["フォントとリンクを保った無劣化結合", "自由に順序変更", "透かしゼロ"],
       faqs: [
@@ -303,7 +303,7 @@ export const messages: AppMessages = {
       seoHeading: "文字のにじみを防ぐスマート圧縮",
       seoParagraphs: [
         "メール添付制限に最適。元サイズより大きくならない自動ガード付きです。",
-        "すべての圧縮と容量検証はブラウザ内のメモリでローカル実行され、外部送信はありません。",
+        "すべての圧縮と容量検証はブラウザ内のメモリでローカル実行され、外部送信はありません。 無料のPDF圧縮ツールで容量を削減でき、PDF-Converter7の全46ツールがずっと無料です。",
       ],
       seoBullets: ["3段階の最適化プリセット", "複数ファイルのZIP一括圧縮対応", "外部送信ゼロ"],
       faqs: [
@@ -327,7 +327,7 @@ export const messages: AppMessages = {
       seoHeading: "用途に合わせた3つのPDF分割方法",
       seoParagraphs: [
         "仮想印刷による劣化なしに、必要ページだけ素早く抜き出せます。",
-        "クリック可能なサムネイル生成と無劣化ページ抽出はすべてローカルで即時に完了します。",
+        "クリック可能なサムネイル生成と無劣化ページ抽出はすべてローカルで即時に完了します。 PDF分割ツールも無料で利用でき、PDF-Converter7全体の全オプションに追加料金はありません。",
       ],
       seoBullets: ["クリック式サムネイルと範囲入力 1-3, 5", "全ページ個別ZIP書き出し", "透かしなし"],
       faqs: [
@@ -351,7 +351,7 @@ export const messages: AppMessages = {
       seoHeading: "領収書や写真を提出用PDFへまとめる",
       seoParagraphs: [
         "縦向き・横向きを自動判定し、すっきりしたページを作成します。",
-        "写真や本人確認書類はHTML5 Canvasとpdf-libによりオフライン同様の安全性で処理されます。",
+        "写真や本人確認書類はHTML5 Canvasとpdf-libによりオフライン同様の安全性で処理されます。 写真まとめに便利なJPG PDF変換は無料で、完全無料のPDF-Converter7に含まれる機能です。",
       ],
       seoBullets: ["並び順の自由調整", "A4・レター・2面/4面グリッド対応", "完全オフライン処理"],
       faqs: [
@@ -375,7 +375,7 @@ export const messages: AppMessages = {
       seoHeading: "白背景のくっきりしたJPEG画像へ書き出し",
       seoParagraphs: [
         "スクリーンショットより高精細で、透明PDFの黒潰れも防ぎます。",
-        "変換された各ページをすぐにプレビュー確認し、個別画像またはZIPで保存できます。",
+        "変換された各ページをすぐにプレビュー確認し、個別画像またはZIPで保存できます。 PDF JPG変換のHD高画質書き出しも無料で、PDF-Converter7の全ツールが開放されています。",
       ],
       seoBullets: ["3段階のDPI品質", "自動白背景処理", "プレビュー＆ZIP一括保存"],
       faqs: [
@@ -399,7 +399,7 @@ export const messages: AppMessages = {
       seoHeading: "数式が使えるExcelシートへ正確に抽出",
       seoParagraphs: [
         "数値を計算可能なセルとして出力するため、コピペの手間が省けます。",
-        "X/Y座標の空間解析によって行と列を正確に再構築し、標準 .xlsx と .csv を生成します。",
+        "X/Y座標の空間解析によって行と列を正確に再構築し、標準 .xlsx と .csv を生成します。 PDF Excel変換による表抽出は完全無料で、PDF-Converter7に有料のロック機能はありません。",
       ],
       seoBullets: ["正規 .xlsx と UTF-8 .csv を同時生成", "SUM数式対応の数値出力", "完全プライベート処理"],
       faqs: [

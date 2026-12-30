@@ -5,7 +5,7 @@ export const csMessages: AppMessages = {
     skipToContent: "Přeskočit na obsah",
     pdfTools: "Nástroje PDF",
     guides: "Návody",
-    pricing: "Ceník",
+    pricing: "Zdarma",
     about: "O nás",
     more: "Více",
     browseAllTools: "Prohlédnout všech {count} nástrojů",
@@ -14,10 +14,10 @@ export const csMessages: AppMessages = {
     exploreBlogHub: "Prozkoumat blog",
     searchPlaceholder: "Najít nástroj PDF...",
     mobileSearchPlaceholder: "Hledat ze všech {count} nástrojů PDF...",
-    proPlan: "Plán Pro",
+    proPlan: "100% zdarma",
     freeLeft: "{remaining}/{limit} zdarma",
-    proUnlimitedActive: "Neomezený Pro aktivní",
-    freeLeftToday: "Dnes zbývá {remaining}/{limit} bezplatných souborů",
+    proUnlimitedActive: "100% zdarma — všech 46 nástrojů odemčeno",
+    freeLeftToday: "Všech {limit} možností zdarma ({remaining} zobrazeno)",
     signIn: "Přihlásit se",
     signOut: "Odhlásit se",
     admin: "Admin",
@@ -156,7 +156,7 @@ export const csMessages: AppMessages = {
       {
         question: "Je PDF-Converter7 zcela zdarma bez vodoznaků?",
         answer:
-          "Ano. Všech 46 nástrojů je dostupných v bezplatném plánu (neomezené lokální nástroje až 25 MB/soubor, 50 serverových/AI úloh denně) bez vodoznaků a s přímým stažením.",
+          "Ano. Všech 46 nástrojů — včetně Print HD 300 DPI, vlastní i dávkové komprese, OCR a šifrování QPDF — je 100% zdarma bez placených tarifů a bez vodoznaků.",
       },
       {
         question: "Jak PDF do Wordu zachovává nadpisy a rozestupy upravitelné?",
@@ -185,21 +185,21 @@ export const csMessages: AppMessages = {
       "Každý klíčový nástroj—včetně PDF do Wordu, Spojení, Rozdělení, Komprese, Podpisu, Ochrany, Odemčení, Začernění a OCR—zpracovává data přímo v záložce prohlížeče bez trvalých archivů.",
     readPrivacyPolicy: "Přečíst Zásady ochrany soukromí",
     dataDeletionInfo: "Informace o mazání a uchovávání dat",
-    planCardTitle: "Bezplatný plán vs. Pro pracovní prostor",
-    planBullet1: "Bezplatný plán: Neomezené lokální nástroje (46), až 25 MB/soubor, 50 serverových/AI úloh/den",
-    planBullet2: "Volitelný účet: Správa předvoleb, denní limit a Pro náhled",
+    planCardTitle: "100% zdarma navždy — bez placených tarifů",
+    planBullet1: "Všech 46 PDF nástrojů, 300 DPI Print HD i dávkové ZIP zdarma",
+    planBullet2: "Žádný tarif Pro, žádné platby, bez registrace a bez denních blokací",
     planBullet3: "Nula reklam ve výstupech a nula vodoznaků PDF",
-    comparePlans: "Porovnat plány",
+    comparePlans: "Přístup zdarma",
     openDashboard: "Otevřít přehled",
   },
   workspace: {
     hybridAiBadge: "Lokální + volitelná AI",
     browserPrivateBadge: "100% soukromé v prohlížeči",
-    proActiveBar: "Plán Pro aktivní — Neomezené úlohy (až 150 MB/soubor)",
-    freeBarLead: "Bezplatný plán (bez registrace):",
-    freeBarTail: "bezplatných úloh zbývá dnes (až 25 MB/soubor)",
+    proActiveBar: "100% zdarma — všechny nástroje a HD (300 DPI) odemčeny (až 150 MB RAM)",
+    freeBarLead: "100% zdarma navždy:",
+    freeBarTail: "všechny funkce odemčeny (až 150 MB v prohlížeči)",
     of: "z",
-    upgradeToPro: "Přejít na Pro",
+    upgradeToPro: "Zdarma navždy",
     signIn: "Přihlásit se",
     dropMultiple: "Sem přetáhněte své soubory",
     dropSingle: "Sem přetáhněte svůj soubor",
@@ -223,7 +223,7 @@ export const csMessages: AppMessages = {
     outputPreview: "Náhled výstupu",
     runAction: "Spustit: {name}",
     privacyDetails: "Podrobnosti soukromí",
-    enableProDemo: "Aktivovat Pro demo ($5/měs. neomezeně)",
+    enableProDemo: "Všechny nástroje zdarma",
     resetQuota: "Vynulovat bezplatný denní čítač",
     compressionLevelLabel: "Úroveň komprese",
     levelLossless: "Bezztrátová",
@@ -271,7 +271,7 @@ export const csMessages: AppMessages = {
       seoHeading: "Proč použít PDF-Converter7 pro převod PDF do Wordu?",
       seoParagraphs: [
         "Soubory PDF drží pevný vizuální vzhled, což ztěžuje přímé úpravy. PDF-Converter7 přemění digitální PDF na čisté, upravitelné dokumenty OpenXML (.docx) pro Microsoft Word, Google Docs a LibreOffice Writer.",
-        "Veškeré zpracování běží ve vašem prohlížeči přes Mozilla PDF.js, takže životopisy, faktury i smlouvy zůstávají přísně na vašem zařízení.",
+        "Veškeré zpracování běží ve vašem prohlížeči přes Mozilla PDF.js, takže životopisy, faktury i smlouvy zůstávají přísně na vašem zařízení. Tento bezplatný převodník PDF do Wordu nic nestojí, stejně jako všechny ostatní nástroje na PDF-Converter7.",
       ],
       seoBullets: [
         "Zachovává nadpisy, odstavce, tučný/kurzivní styl a odrážkové seznamy",
@@ -305,7 +305,7 @@ export const csMessages: AppMessages = {
       seoHeading: "Převeďte soubory Word (.docx) na sdílená PDF formátu A4",
       seoParagraphs: [
         "Sdílení surových .docx může na cizích počítačích a telefonech rozházet písma i okraje. Převod Word do PDF spolehlivě uzamkne rozložení pro personalisty, klienty i tiskárny.",
-        "PDF-Converter7 čte strukturu .docx lokálně v prohlížeči bez nutnosti mít nainstalovaný Microsoft Office.",
+        "PDF-Converter7 čte strukturu .docx lokálně v prohlížeči bez nutnosti mít nainstalovaný Microsoft Office. Převod Word do PDF je zde zcela zdarma a na PDF-Converter7 neexistují žádné placené tarify.",
       ],
       seoBullets: [
         "Podporuje moderní .docx a prosté textové soubory UTF-8 .txt",
@@ -339,7 +339,7 @@ export const csMessages: AppMessages = {
       seoHeading: "Spojujte smlouvy, životopisy a zprávy bez ztráty kvality",
       seoParagraphs: [
         "Posílání mnoha oddělených PDF příloh přináší riziko ztráty souboru nebo špatného pořadí stran. Spojit PDF kopíruje vektorové objekty stránek přes pdf-lib bez převodu textu na obrázky.",
-        "Sestavujte smlouvy, skeny dokladů a životopisy bezpečně bez odesílání na internet.",
+        "Sestavujte smlouvy, skeny dokladů a životopisy bezpečně bez odesílání na internet. Nástroj Spojit PDF je 100% zdarma a celý web PDF-Converter7 zůstává otevřený bez poplatků.",
       ],
       seoBullets: [
         "Skutečné bezztrátové sloučení se zachováním vektorových písem a odkazů",
@@ -373,7 +373,7 @@ export const csMessages: AppMessages = {
       seoHeading: "Jak chytrá komprese PDF chrání čitelnost",
       seoParagraphs: [
         "E-mailové přílohy a formulářové portály často odmítají velké PDF soubory. PDF-Converter7 spojuje bezztrátovou kompaktaci objektů s chytrým zmenšením obrázků a kontrolou velikosti.",
-        "Smart Size Guard zajistí, že malé vektorové PDF se po optimalizaci nikdy nezvětší.",
+        "Smart Size Guard zajistí, že malé vektorové PDF se po optimalizaci nikdy nezvětší. Zmenšete soubory pomocí bezplatné Komprese PDF; všechny nástroje PDF-Converter7 fungují bez předplatného.",
       ],
       seoBullets: [
         "Tři kalibrované předvolby: Bezztrátová, Doporučená a Maximální",
@@ -407,7 +407,7 @@ export const csMessages: AppMessages = {
       seoHeading: "Tři flexibilní způsoby rozdělení jakéhokoli dokumentu PDF",
       seoParagraphs: [
         "Oddělte podpisové stránky, rozdělte naskenované hromady faktur nebo rozdělte dlouhé manuály na kapitoly bez rozmazání přes Print-to-PDF.",
-        "Veškerá extrakce probíhá bezztrátově v paměti prohlížeče se živým náhledem.",
+        "Veškerá extrakce probíhá bezztrátově v paměti prohlížeče se živým náhledem. Rozdělit PDF je zdarma, stejně jako jakákoli jiná funkce dostupná na stránce PDF-Converter7.",
       ],
       seoBullets: [
         "Vizuálně klikací miniatury stran plus zápis rozsahů jako 1-3, 5",
@@ -441,7 +441,7 @@ export const csMessages: AppMessages = {
       seoHeading: "Spojte fotografie JPG do PDF připravených k odeslání",
       seoParagraphs: [
         "Úřady, vízové portály i evidence účtenek preferují jeden formátovaný PDF dokument namísto rozházených snímků. PDF-Converter7 automaticky přizpůsobí orientaci na šířku i výšku.",
-        "Vaše osobní snímky, účtenky a doklady zůstávají výhradně v lokální paměti RAM.",
+        "Vaše osobní snímky, účtenky a doklady zůstávají výhradně v lokální paměti RAM. Spojte fotky přes bezplatný JPG do PDF v rámci kompletně bezplatného portálu PDF-Converter7.",
       ],
       seoBullets: [
         "Vlastní řazení snímků pomocí ovládání Nahoru/Dolů",
@@ -475,7 +475,7 @@ export const csMessages: AppMessages = {
       seoHeading: "Převeďte stránky PDF na ostré JPEG obrázky s bílým pozadím",
       seoParagraphs: [
         "Snímky obrazovky stránky nešikovně oříznou a zhorší čitelnost textu. PDF-Converter7 vykreslí vektorové stránky na zářivě bílé plátno v kalibrovaných hodnotách DPI.",
-        "Každou vygenerovanou stránku ihned uvidíte a stáhnete jednotlivě nebo v ZIP balíku.",
+        "Každou vygenerovanou stránku ihned uvidíte a stáhnete jednotlivě nebo v ZIP balíku. I HD export v nástroji PDF do JPG je zdarma, stejně jako celá sada nástrojů PDF-Converter7.",
       ],
       seoBullets: [
         "Volitelné předvolby 72, 144 a 216 DPI",
@@ -509,7 +509,7 @@ export const csMessages: AppMessages = {
       seoHeading: "Extrahujte strukturované PDF tabulky do listů Excelu připravených pro vzorce",
       seoParagraphs: [
         "Kopírování tabulek z PDF smíchá všechny sloupce na jediný řádek. PDF-Converter7 obnoví základní Y linky a kotvy X sloupců do úhledných sešitů OpenXML .xlsx.",
-        "Číselné údaje se stanou skutečnými čísly pro funkci SUMA, vzorce i řazení, zatímco soubory nikdy neopustí prohlížeč.",
+        "Číselné údaje se stanou skutečnými čísly pro funkci SUMA, vzorce i řazení, zatímco soubory nikdy neopustí prohlížeč. Extrahujte tabulky zdarma pomocí PDF do Excelu — žádná funkce PDF-Converter7 není zpoplatněná.",
       ],
       seoBullets: [
         "Zapisuje pravé sešity OpenXML .xlsx a soubory UTF-8 .csv",

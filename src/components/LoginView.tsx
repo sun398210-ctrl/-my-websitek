@@ -2,19 +2,15 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Crown, Lock, ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2, Lock, ShieldCheck } from "lucide-react";
 import { useApp } from "@/contexts/AppContext";
 
 export function LoginView() {
   const {
     user,
-    plan,
-    remainingFree,
-    dailyLimit,
     loginWithPassword,
     registerAccount,
     logout,
-    upgradeToProDemo,
   } = useApp();
 
   const [mode, setMode] = useState<"login" | "register">("login");
@@ -62,18 +58,9 @@ export function LoginView() {
         </h1>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{user.email}</p>
 
-        <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-blue-200 dark:border-blue-800 bg-blue-50 dark:bg-blue-950/60 px-4 py-1.5 text-xs font-bold text-blue-700 dark:text-blue-300">
-          {plan === "pro" ? (
-            <>
-              <Crown className="w-3.5 h-3.5" />
-              Pro Plan Active
-            </>
-          ) : (
-            <>
-              <ShieldCheck className="w-3.5 h-3.5" />
-              Free Plan ({remainingFree}/{dailyLimit} conversions left today)
-            </>
-          )}
+        <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/60 px-4 py-1.5 text-xs font-bold text-emerald-700 dark:text-emerald-300">
+          <ShieldCheck className="w-3.5 h-3.5" />
+          100% Free Forever — All Tools Unlocked
         </div>
 
         <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
@@ -217,13 +204,9 @@ export function LoginView() {
       </form>
 
       <div className="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 text-center space-y-2">
-        <button
-          type="button"
-          onClick={upgradeToProDemo}
-          className="w-full rounded-full border border-blue-200 dark:border-blue-800 bg-blue-50/70 dark:bg-blue-950/40 px-4 py-2 text-xs font-bold text-blue-700 dark:text-blue-300 hover:bg-blue-100 transition-colors cursor-pointer"
-        >
-          Try Pro Preview Locally (No Card Required)
-        </button>
+        <p className="text-[11px] text-emerald-700 dark:text-emerald-300 font-semibold">
+          All tools, HD exports &amp; batch features are 100% free — no account or upgrade required.
+        </p>
         <p className="text-[11px] text-slate-500 dark:text-slate-400">
           Site administrator? Sign in above or visit{" "}
           <Link href="/admin" className="text-blue-600 dark:text-blue-400 underline">

@@ -5,7 +5,7 @@ export const messages: AppMessages = {
     skipToContent: "İçeriğe geç",
     pdfTools: "PDF Araçları",
     guides: "Rehberler",
-    pricing: "Fiyatlandırma",
+    pricing: "Ücretsiz",
     about: "Hakkımızda",
     more: "Diğer",
     browseAllTools: "Tüm {count} Aracı Gör",
@@ -14,10 +14,10 @@ export const messages: AppMessages = {
     exploreBlogHub: "Bloga Git",
     searchPlaceholder: "PDF aracı ara...",
     mobileSearchPlaceholder: "{count} PDF aracında ara...",
-    proPlan: "Pro Plan",
+    proPlan: "%100 Ücretsiz",
     freeLeft: "{remaining}/{limit} Ücretsiz",
-    proUnlimitedActive: "Pro Sınırsız Aktif",
-    freeLeftToday: "Bugün {remaining}/{limit} ücretsiz işlem kaldı",
+    proUnlimitedActive: "%100 Ücretsiz — 46 aracın tamamı açık",
+    freeLeftToday: "Tüm {limit} seçenek ücretsiz ({remaining} gösteriliyor)",
     signIn: "Giriş Yap",
     signOut: "Çıkış Yap",
     admin: "Yönetici",
@@ -137,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Tüm SSS'leri Görüntüle",
     faqs: [
       { question: "PDF dosyalarım sunucuya yükleniyor mu?", answer: "Tüm temel araçlar tarayıcı belleğinde yerel çalışır; dosyalar dışarı gönderilmez." },
-      { question: "PDF-Converter7 ücretsiz ve filigransız mı?", answer: "Evet. Tüm 46 araçta filigran yoktur (dosya başına 25 MB'a kadar sınırsız yerel işlem, günde 50 sunucu/YZ görevi)." },
+      { question: "PDF-Converter7 ücretsiz ve filigransız mı?", answer: "Evet. 300 DPI Print HD dışa aktarma, özel ve toplu sıkıştırma, OCR ve QPDF şifreleme dahil 46 aracın tamamı ücretli plan, yükseltme veya filigran olmadan %100 ücretsizdir." },
       { question: "PDF'den Word'e başlıklar düzenlenebilir kalır mı?", answer: "Evet, X/Y koordinatları ve yazı tipi boyutları analiz edilip gerçek .docx oluşturulur." },
       { question: "Taranmış PDF'ten metin alınabilir mi?", answer: "Evet, önce OCR PDF ile metni tanıyıp sonra Word veya Excel'e aktarabilirsiniz." },
       { question: "PDF Kilit Açma bilinmeyen şifreyi kırar mı?", answer: "Hayır. Yasal yetki onayı ve geçerli parola gereklidir." },
@@ -148,21 +148,21 @@ export const messages: AppMessages = {
     privacyBody: "Temel araçlar verileri yalnızca sekme belleğinde işler ve sunucuda tutmaz.",
     readPrivacyPolicy: "Gizlilik Politikası",
     dataDeletionInfo: "Veri Silme Bilgisi",
-    planCardTitle: "Ücretsiz Plan vs Pro Önizleme",
-    planBullet1: "Ücretsiz: Sınırsız yerel tarayıcı aracı (46), 25 MB/dosya, günde 50 Sunucu/YZ görevi",
-    planBullet2: "İsteğe bağlı hesap: tercihleri kaydedin & Pro önizlemeyi deneyin",
+    planCardTitle: "Sonsuza kadar %100 ücretsiz — ücretli plan yok",
+    planBullet1: "46 PDF aracının tamamı, 300 DPI Print HD ve toplu ZIP ücretsiz",
+    planBullet2: "Pro plan yok, ödeme yok, kayıt yok, günlük engel yok",
     planBullet3: "Çıktılarda sıfır filigran",
-    comparePlans: "Planları Karşılaştır",
+    comparePlans: "Ücretsiz Erişim",
     openDashboard: "Paneli Aç",
   },
   workspace: {
     hybridAiBadge: "Yerel + İsteğe Bağlı YZ",
     browserPrivateBadge: "%100 Tarayıcı Gizliliği",
-    proActiveBar: "Pro Plan Aktif — Sınırsız işlem (150 MB'a kadar)",
-    freeBarLead: "Ücretsiz Plan (üyesiz):",
-    freeBarTail: "bugün kalan ücretsiz hak (25 MB'a kadar)",
+    proActiveBar: "%100 ücretsiz — tüm araçlar ve HD (300 DPI) açık (150 MB RAM'e kadar)",
+    freeBarLead: "Sonsuza kadar %100 ücretsiz:",
+    freeBarTail: "tüm özellikler açık (150 MB RAM'e kadar)",
     of: "/",
-    upgradeToPro: "Pro'ya Geç",
+    upgradeToPro: "Sonsuza dek ücretsiz",
     signIn: "Giriş Yap",
     dropMultiple: "Dosyalarınızı buraya sürükleyip bırakın",
     dropSingle: "Dosyanızı buraya sürükleyip bırakın",
@@ -186,7 +186,7 @@ export const messages: AppMessages = {
     outputPreview: "Çıktı Önizleme",
     runAction: "{name} Başlat",
     privacyDetails: "Gizlilik Detayları",
-    enableProDemo: "Pro Demoyu Aç",
+    enableProDemo: "Tüm araçlar ücretsiz",
     resetQuota: "Günlük Sayacı Sıfırla",
     compressionLevelLabel: "Sıkıştırma Seviyesi",
     levelLossless: "Kayıpsız",
@@ -234,7 +234,7 @@ export const messages: AppMessages = {
       seoHeading: "Neden PDF-Converter7 ile PDF'den Word'e?",
       seoParagraphs: [
         "Word ve Google Docs'ta düzenlenebilen gerçek OpenXML (.docx) belgeleri üretir.",
-        "Mozilla PDF.js ile tamamen cihazınızda çalışır.",
+        "Mozilla PDF.js ile tamamen cihazınızda çalışır. Bu ücretsiz PDF'den Word'e dönüştürücü gibi PDF-Converter7 üzerindeki tüm araçlar tamamen bedavadır.",
       ],
       seoBullets: ["Başlıkları, paragrafları ve madde işaretlerini korur", "Tabloları ve sayfa sonlarını algılar", "Filigransız ve üyeliksiz"],
       faqs: [
@@ -258,7 +258,7 @@ export const messages: AppMessages = {
       seoHeading: "Word (.docx) Belgelerini Güvenle PDF'e Çevirin",
       seoParagraphs: [
         "Yazı tipi kaymalarını önler, Microsoft Office kurulumu gerektirmez.",
-        "PDF-Converter7, .docx yapısını tarayıcı belleğinizde yerel olarak okuyup düzenli A4 PDF sayfaları oluşturur.",
+        "PDF-Converter7, .docx yapısını tarayıcı belleğinizde yerel olarak okuyup düzenli A4 PDF sayfaları oluşturur. Word'ü PDF'e çevirmek burada ücretsizdir ve PDF-Converter7 sitesinde hiçbir ücretli plan yoktur.",
       ],
       seoBullets: [".docx ve UTF-8 .txt desteği", "H1–H3 başlıkları korur", "Tam tarayıcı gizliliği"],
       faqs: [
@@ -282,7 +282,7 @@ export const messages: AppMessages = {
       seoHeading: "Sözleşme ve Özgeçmişleri Kalite Kaybı Olmadan Birleştirin",
       seoParagraphs: [
         "pdf-lib ile sayfaları metni resimleştirmeden kayıpsız kopyalar.",
-        "Kişisel kimlik taramalarınız, özgeçmişleriniz ve sözleşmeleriniz buluta yüklenmeden cihazınızda kalır.",
+        "Kişisel kimlik taramalarınız, özgeçmişleriniz ve sözleşmeleriniz buluta yüklenmeden cihazınızda kalır. PDF birleştirme aracı %100 ücretsizdir; PDF-Converter7 web sitesindeki tüm özellikler açık sunulur.",
       ],
       seoBullets: ["Yazı tipi ve bağlantıları korur", "Özgür sıralama", "Sıfır filigran"],
       faqs: [
@@ -306,7 +306,7 @@ export const messages: AppMessages = {
       seoHeading: "Netliği Bozmada Akıllı Sıkıştırma",
       seoParagraphs: [
         "E-posta sınırlarına uyun; boyut koruması dosyanın büyümesini engeller.",
-        "Tüm sıkıştırma ve boyut doğrulama adımları yalnızca yerel tarayıcı belleğinizde gerçekleştirilir.",
+        "Tüm sıkıştırma ve boyut doğrulama adımları yalnızca yerel tarayıcı belleğinizde gerçekleştirilir. Ücretsiz PDF sıkıştırma aracıyla boyut küçültün; PDF-Converter7'deki tüm araçlar aboneliksiz çalışır.",
       ],
       seoBullets: ["Üç hassas mod", "Çoklu dosya ZIP desteği", "Sunucuya yükleme yok"],
       faqs: [
@@ -330,7 +330,7 @@ export const messages: AppMessages = {
       seoHeading: "PDF Belgelerini Bölmenin Üç Esnek Yolu",
       seoParagraphs: [
         "İmzalı sayfaları ayırın veya toplu taramaları kolayca parçalayın.",
-        "Sayfa küçük resimleri ve kayıpsız vektör ayıklama tamamen tarayıcı içinde filigransız çalışır.",
+        "Sayfa küçük resimleri ve kayıpsız vektör ayıklama tamamen tarayıcı içinde filigransız çalışır. PDF bölme aracı tamamen ücretsizdir ve PDF-Converter7'nin tüm diğer araçları da ücret istemez.",
       ],
       seoBullets: ["Etkileşimli sayfa önizlemeleri", "Her sayfayı tek ZIP'te indirme", "Filigransız"],
       faqs: [
@@ -354,7 +354,7 @@ export const messages: AppMessages = {
       seoHeading: "JPG Fotoğrafları Gönderime Hazır PDF Yapın",
       seoParagraphs: [
         "Yatay ve dikey uyumu otomatik sağlar.",
-        "Kişisel fotoğraflarınız, fişleriniz ve belgeleriniz HTML5 Canvas ile tamamen çevrimdışı işlenir.",
+        "Kişisel fotoğraflarınız, fişleriniz ve belgeleriniz HTML5 Canvas ile tamamen çevrimdışı işlenir. Fotoğrafları ücretsiz JPG'den PDF'e dönüştürün; PDF-Converter7 baştan sona sıfır maliyetlidir.",
       ],
       seoBullets: ["Fotoğraf sıralama kontrolü", "A4, Letter ve 2-Up / 4-Up ızgaralar", "Çevrimdışı işlem"],
       faqs: [
@@ -378,7 +378,7 @@ export const messages: AppMessages = {
       seoHeading: "Temiz Beyaz Arka Planlı Net JPEG Görüntüler",
       seoParagraphs: [
         "Ekran görüntülerinden çok daha keskin çözünürlük.",
-        "Üretilen tüm sayfaları anında önizleyin ve tek tek veya tek bir ZIP arşivi olarak kaydedin.",
+        "Üretilen tüm sayfaları anında önizleyin ve tek tek veya tek bir ZIP arşivi olarak kaydedin. PDF'den JPG'ye HD dışa aktarım da ücretsizdir, tıpkı PDF-Converter7'deki bütün araçlar gibi.",
       ],
       seoBullets: ["72, 144 ve 216 DPI", "Otomatik beyaz arka plan", "ZIP paketi"],
       faqs: [
@@ -402,7 +402,7 @@ export const messages: AppMessages = {
       seoHeading: "Formüle Hazır Excel Sayfalarına Veri Aktarın",
       seoParagraphs: [
         "Sayıları TOPLA formüllerine uygun gerçek sayı hücresi olarak yazar.",
-        "Uzamsal X/Y analizi satır ve sütunları yerel olarak OpenXML .xlsx ve UTF-8 .csv dosyalarına dönüştürür.",
+        "Uzamsal X/Y analizi satır ve sütunları yerel olarak OpenXML .xlsx ve UTF-8 .csv dosyalarına dönüştürür. Ücretsiz PDF'den Excel'e aracıyla tablo çıkarın; PDF-Converter7'de ücretli bir Pro kilidi bulunmaz.",
       ],
       seoBullets: [".xlsx ve UTF-8 .csv üretir", "Hesaplamaya uygun sayılar", "Tam çevrimdışı gizlilik"],
       faqs: [

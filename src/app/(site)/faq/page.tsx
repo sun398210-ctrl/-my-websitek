@@ -65,10 +65,10 @@ const FAQ_ITEMS: FaqEntry[] = [
   },
   {
     category: "File Limits & Formats",
-    q: "What are Free Plan vs Pro Preview limits?",
-    a: "Free users enjoy unlimited core local browser conversions right away without registration (up to 25 MB per file in browser RAM) plus up to 50 daily Server/Cloud AI tasks when authenticated. Pro Preview demonstrates 150 MB+ client file budgets without taking payment until billing is configured.",
+    q: "Are there any paid plans, Pro tiers, or locked HD features?",
+    a: "No. Every PDF-Converter7 tool across all six categories—including 300 DPI Print HD image exports, custom and target-size compression, batch ZIP downloads, OCR, and QPDF encryption—is 100% free with zero registration required. The 150 MB browser-RAM guideline exists purely to keep device memory responsive.",
     relatedHref: "/pricing",
-    relatedLabel: "Compare Free & Pro Limits",
+    relatedLabel: "View Free Access Details",
   },
   {
     category: "File Limits & Formats",

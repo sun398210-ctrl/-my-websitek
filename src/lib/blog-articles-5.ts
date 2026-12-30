@@ -88,6 +88,7 @@ export const NEW_CLUSTER_ARTICLES_21_TO_23: BlogPost[] = [
         paragraphs: [
           "Occasionally a photo snapped in landscape orientation displays rotated sideways when transferred off a phone because older image pipelines ignore camera EXIF rotation flags. If a converted page lands rotated horizontally, open Rotate PDF or Organize PDF immediately afterward to turn that single sheet 90 degrees without touching any other pages.",
           "When photographing handwritten homework, legal signatures, or fine-print receipts, stand directly parallel over a brightly lit desk rather than at an angle. Even sharp 48MP HEIC originals lose contrast if captured in dim lamp glare; clean lighting keeps text razor-sharp inside the final PDF even after compressing below 500 KB.",
+          "Converting Apple HEIC camera rolls costs zero dollars here—every mobile and desktop tool on PDF-Converter7 stays freely open.",
         ],
         bullets: [
           "Always verify multi-page sequence using thumbnails before clicking Convert.",
@@ -220,6 +221,7 @@ export const NEW_CLUSTER_ARTICLES_21_TO_23: BlogPost[] = [
         paragraphs: [
           "Accountants often inherit months of scanned paper supplier bills bundled inside one multi-page PDF. Running OCR PDF turns dates, vendor tax identifiers, and subtotal lines into selectable text that can also be verified inside Extract Tables From PDF or PDF to Excel instead of manually re-keying hundreds of figures.",
           "Similarly, university researchers working with archived journal PDFs from library scanners frequently cannot copy direct citations into Zotero or highlight terminology cleanly. Running client-side Tesseract OCR produces a permanent searchable PDF while preserving clean margins, zero branding stamps, and full offline security inside your tab.",
+          "Optical character recognition often triggers heavy paywalls elsewhere, yet PDF-Converter7 runs Tesseract OCR and all companion tools completely free.",
         ],
         bullets: [
           "Pre-trim dark scanner borders cleanly using Crop PDF before launching OCR.",
@@ -354,6 +356,7 @@ export const NEW_CLUSTER_ARTICLES_21_TO_23: BlogPost[] = [
         paragraphs: [
           "Think of a graduate applicant combining three university PDFs, deleting two irrelevant grade legend pages, trimming thick photocopy borders via Crop PDF, and adding continuous 'Page 1 of 14' footers before uploading to an overseas scholarship portal. Or a legal paralegal removing privileged exhibit annexes via Delete PDF Pages without ever transmitting confidential discovery files onto a third-party cloud server.",
           "Because pdf-lib executes every page tree edit, CropBox adjustment, and header stamp cleanly inside browser RAM, even sensitive banking schedules, medical packets, and employment contracts remain private on your own hardware from upload through final download.",
+          "Arranging, pruning, and numbering packets requires zero membership because PDF-Converter7 makes its entire web suite free for everyone.",
         ],
       },
     ],

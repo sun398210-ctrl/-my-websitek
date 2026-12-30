@@ -51,6 +51,7 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "PDF security operates through two distinct mechanisms defined in the ISO 32000 standard: an open (user) password that scrambles content streams until typed at load time, and an owner password that permits viewing while blocking printing, annotation, or clipboard copying.",
           "Financial institutions frequently distribute statements with an open password derived from your tax identifier or postal code so attachments stay protected inside email inboxes. Once downloaded into an encrypted vault or accounting folder, repeated password prompts interrupt automated bookkeeping and merging workflows. When you hold full legal rights to that document, running authorized decryption outputs a clean unencrypted stream while preserving embedded vector graphics, crisp tables, and clickable bookmarks.",
+          "Authorized lossless QPDF decryption comes with no paid threshold, as PDF-Converter7 supplies its entire security and editing catalog free.",
         ],
         bullets: [
           "Eliminates repetitive passphrase prompts when combining multi-month utility bills or brokerage statements.",
@@ -128,6 +129,7 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Sending HR contracts, passport scans, or quarterly board packets over standard email exposes unencrypted attachments across transit relays and shared inbox folders. Locking those files with AES-256 encryption adds a portable security layer that travels with the PDF everywhere it is forwarded or archived.",
           "Avoid short dictionary words, birthdays, or sequential phone digits that automated guessing scripts test first. Combine at least twelve characters mixing uppercase letters, numerals, and symbols—or use a four-word random passphrase stored inside your password manager—and transmit the unlock code over a separate channel such as SMS or encrypted chat rather than in the same email thread.",
+          "Strong local AES-256 encryption and granular permission toggles cost zero dollars on PDF-Converter7, where every feature remains free for all users.",
         ],
         bullets: [
           "Separate User Open Passwords (required just to view pages) from Owner Permissions (governing print and copy rights).",
@@ -203,6 +205,7 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Employment offer letters, lease renewals, freelancer NDAs, and parental permission slips rarely place every signature block in the exact same spot. After loading your document, jump directly to any page thumbnail, scale your handwritten stroke or transparent PNG scan with the interactive handle, and snap an optional formatted date stamp neatly beside your name.",
           "Keeping a clean vector or transparent-background ink capture eliminates the grey paper rectangle often left behind by flatbed scanners or phone camera snapshots. Because composition executes locally inside browser memory, salaries, client Retainers, and medical authorizations stay private from start to finish.",
+          "Drawing, typing, or uploading clean electronic signatures incurs zero monthly fee across PDF-Converter7's completely free online toolkit.",
         ],
         bullets: [
           "Adjust ink color and stroke thickness to match dark-blue or black fountain-pen standards requested by HR teams.",
@@ -276,6 +279,7 @@ export const SECURITY_TOOLS: ToolDefinition[] = [
         paragraphs: [
           "Courts, regulatory agencies, and medical offices enforce strict penalties when private details slip past superficial masking. Sensitive fields frequently hide in places reviewers overlook: invoice headers, footer routing numbers, hidden revision comments, and embedded document properties.",
           "Before sharing redacted discovery packets, bank verifications, or employee transcripts, zoom into each flagged page and inspect bounding boxes with margin padding around curved letters or descenders. Once flattened into a 216 DPI composite bitmap, search queries (Ctrl+F), screen readers, and raw text dump scripts find zero leftover characters under blackened zones, while unredacted pages keep fast lightweight structure.",
+          "Permanent raster black-out protection avoids enterprise paywalls altogether—PDF-Converter7 makes every privacy utility on the site freely accessible.",
         ],
         bullets: [
           "Cover Social Security numbers, IBAN codes, tax IDs, and home addresses with generous outer padding.",

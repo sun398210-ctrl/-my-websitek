@@ -35,7 +35,7 @@ export const enMessages = {
     skipToContent: "Skip to content",
     pdfTools: "PDF Tools",
     guides: "Guides",
-    pricing: "Pricing",
+    pricing: "Free Access",
     about: "About",
     more: "More",
     browseAllTools: "Browse All {count} Tools",
@@ -44,10 +44,10 @@ export const enMessages = {
     exploreBlogHub: "Explore Blog Hub",
     searchPlaceholder: "Find PDF tool...",
     mobileSearchPlaceholder: "Search all {count} PDF tools...",
-    proPlan: "Pro Plan",
-    freeLeft: "{remaining}/{limit} Free",
-    proUnlimitedActive: "Pro Unlimited Active",
-    freeLeftToday: "{remaining}/{limit} Free files left today",
+    proPlan: "100% Free",
+    freeLeft: "{remaining}/{limit} AI",
+    proUnlimitedActive: "100% Free — All 46 Tools Unlocked",
+    freeLeftToday: "All {limit} daily slots unlocked free ({remaining} shown)",
     signIn: "Sign In",
     signOut: "Sign Out",
     admin: "Admin",
@@ -86,7 +86,7 @@ export const enMessages = {
     categoriesTitle: "Tool Categories",
     allToolsLink: "All {count} PDF Tools",
     guidesTitle: "Educational Guides",
-    blogHubLink: "Blog Hub (46 Guides)",
+    blogHubLink: "Blog Hub (51 Guides)",
     companyTitle: "Company & Legal",
     copyright: "All rights reserved. Built with privacy-first document engineering.",
   },
@@ -186,7 +186,7 @@ export const enMessages = {
       {
         question: "Is PDF-Converter7 completely free without watermarks?",
         answer:
-          "Yes. All 46 tools are available free with unlimited local browser processing (up to 25 MB per file and up to 50 daily Server/AI tasks) with zero forced watermarks.",
+          "Yes. Every one of our 46 tools—including 300 DPI Print HD export, custom and target-size compression, batch ZIP downloads, OCR, and QPDF encryption—is 100% free with zero paid tiers, zero upgrades, and zero forced watermarks.",
       },
       {
         question: "How does PDF to Word keep headings and spacing editable?",
@@ -215,21 +215,21 @@ export const enMessages = {
       "Every core tool—including PDF to Word, Merge, Split, Compress, Sign, Protect, Unlock, Redact, and OCR—processes buffers directly in your browser tab without permanent file archives.",
     readPrivacyPolicy: "Read Privacy Policy",
     dataDeletionInfo: "Data Deletion & Retention Info",
-    planCardTitle: "Free Plan vs Pro Workspace",
-    planBullet1: "Free Plan: Unlimited local browser tools (46), up to 25 MB/file, 50 daily Server/AI tasks",
-    planBullet2: "Optional Account: Manage preferences, daily plan tier & Pro Preview",
+    planCardTitle: "100% Free Forever — Zero Paid Tiers",
+    planBullet1: "All 46 PDF tools, 300 DPI Print HD & batch ZIP exports included free",
+    planBullet2: "No Pro tier, no checkout, no signup wall & no daily lockout",
     planBullet3: "Zero Ads-Inside-Output & Zero PDF Watermarks",
-    comparePlans: "Compare Plans",
+    comparePlans: "Free Access Details",
     openDashboard: "Open Dashboard",
   },
   workspace: {
     hybridAiBadge: "Local + Optional AI",
     browserPrivateBadge: "100% Browser Private",
-    proActiveBar: "Pro Plan Active — Unlimited tasks (up to 150 MB/file)",
-    freeBarLead: "Free Plan (No signup needed):",
-    freeBarTail: "free tasks left today (up to 25 MB/file)",
+    proActiveBar: "100% Free — All tools, HD (300 DPI) & batch options unlocked (up to 150 MB RAM)",
+    freeBarLead: "100% Free Forever:",
+    freeBarTail: "all features unlocked (up to 150 MB browser RAM)",
     of: "of",
-    upgradeToPro: "Upgrade to Pro",
+    upgradeToPro: "Free Forever",
     signIn: "Sign In",
     dropMultiple: "Drag & drop your files here",
     dropSingle: "Drag & drop your file here",
@@ -253,7 +253,7 @@ export const enMessages = {
     outputPreview: "Output Preview",
     runAction: "{name} Now",
     privacyDetails: "Privacy Details",
-    enableProDemo: "Enable Pro Demo ($5/mo Unlimited)",
+    enableProDemo: "All Tools Free Forever",
     resetQuota: "Reset Free Daily Counter",
     compressionLevelLabel: "Compression Level",
     levelLossless: "Lossless",
@@ -301,7 +301,7 @@ export const enMessages = {
       seoHeading: "Why Use PDF-Converter7 to Convert PDF to Word?",
       seoParagraphs: [
         "PDF files preserve fixed visual layouts, making them awkward to revise directly. PDF-Converter7 transforms digital PDFs into clean, editable OpenXML (.docx) documents ready for Microsoft Word, Google Docs, and LibreOffice Writer.",
-        "All parsing runs inside your browser with Mozilla PDF.js so private resumes, invoices, and agreements stay strictly on your device.",
+        "All parsing runs inside your browser with Mozilla PDF.js so private resumes, invoices, and agreements stay strictly on your device. This free online PDF to Word converter costs $0, just like every other document tool across PDF-Converter7.",
       ],
       seoBullets: [
         "Preserves headings, paragraphs, bold/italic styles, and bullet lists",
@@ -335,7 +335,7 @@ export const enMessages = {
       seoHeading: "Convert Word (.docx) Files Into Shareable A4 PDFs",
       seoParagraphs: [
         "Sharing raw .docx files can shift fonts and margins across different computers and mobile viewers. Converting Word to PDF locks layout consistently for recruiters, clients, and printers.",
-        "PDF-Converter7 reads .docx structure locally inside your browser without needing Microsoft Office installed.",
+        "PDF-Converter7 reads .docx structure locally inside your browser without needing Microsoft Office installed. Turning DOCX into PDF is completely free here, with zero paid tiers anywhere on PDF-Converter7.",
       ],
       seoBullets: [
         "Supports modern .docx and plain UTF-8 .txt documents",
@@ -369,7 +369,7 @@ export const enMessages = {
       seoHeading: "Combine Contracts, Resumes, and Reports Without Quality Loss",
       seoParagraphs: [
         "Sending multiple separate PDF attachments risks missing files or out-of-order pages. Merge PDF copies native vector page objects via pdf-lib without rasterizing text.",
-        "Combine contracts, scanned IDs, resumes, and cover letters securely without uploading personal packets online.",
+        "Combine contracts, scanned IDs, resumes, and cover letters securely without uploading personal packets online. Our Merge PDF tool is 100% free with unlimited lossless combining across the entire free PDF-Converter7 website.",
       ],
       seoBullets: [
         "True lossless page combining with intact vector fonts and links",
@@ -403,7 +403,7 @@ export const enMessages = {
       seoHeading: "How Smart PDF Compression Protects Readability",
       seoParagraphs: [
         "Email attachments and application portals frequently reject large PDFs. PDF-Converter7 combines lossless object compaction with smart image scaling while verifying byte size.",
-        "Smart Size Guard ensures tiny vector PDFs never grow larger after optimization.",
+        "Smart Size Guard ensures tiny vector PDFs never grow larger after optimization. Shrink files freely with no Pro locks—Compress PDF and all companion tools on PDF-Converter7 cost nothing.",
       ],
       seoBullets: [
         "Three calibrated presets: Lossless, Recommended, and Maximum",
@@ -437,7 +437,7 @@ export const enMessages = {
       seoHeading: "Three Flexible Ways to Split Any PDF Document",
       seoParagraphs: [
         "Isolate signature pages, separate bundled invoice scans, or break large manuals into small chapters without using blurry Print-to-PDF workarounds.",
-        "All page extraction executes losslessly inside browser memory with live thumbnail previews.",
+        "All page extraction executes losslessly inside browser memory with live thumbnail previews. Extract pages with this free Split PDF utility; every option across PDF-Converter7 stays open without subscriptions.",
       ],
       seoBullets: [
         "Visual clickable page thumbnails plus range syntax like 1-3, 5",
@@ -471,7 +471,7 @@ export const enMessages = {
       seoHeading: "Combine JPG Photos Into Submission-Ready PDFs",
       seoParagraphs: [
         "Portals, visa forms, and receipt archives prefer single formatted PDFs over loose photo attachments. PDF-Converter7 auto-matches landscape and portrait dimensions cleanly.",
-        "Your personal photos, receipts, and IDs remain strictly inside local browser RAM.",
+        "Your personal photos, receipts, and IDs remain strictly inside local browser RAM. Convert photos with this free JPG to PDF tool, part of PDF-Converter7's completely zero-cost online toolkit.",
       ],
       seoBullets: [
         "Custom image sequencing with Up/Down ordering controls",
@@ -505,7 +505,7 @@ export const enMessages = {
       seoHeading: "Convert PDF Pages Into Crisp White-Background JPEG Images",
       seoParagraphs: [
         "Screenshots crop pages awkwardly and degrade text at monitor resolution. PDF-Converter7 renders vector pages onto bright white canvases at calibrated DPI scales.",
-        "Preview every generated page immediately and download files individually or bundled as ZIP.",
+        "Preview every generated page immediately and download files individually or bundled as ZIP. High-DPI Print HD exports are free in PDF to JPG, reflecting free access to every tool on PDF-Converter7.",
       ],
       seoBullets: [
         "Selectable 72, 144, and 216 DPI output presets",
@@ -539,7 +539,7 @@ export const enMessages = {
       seoHeading: "Extract Structured PDF Tables Into Formula-Ready Excel Sheets",
       seoParagraphs: [
         "Copy-pasting PDF tables scrambles every column into one line. PDF-Converter7 reconstructs Y baselines and X column anchors cleanly into OpenXML .xlsx workbooks.",
-        "Numeric figures become real spreadsheet numbers ready for SUM, formulas, and sorting while financial files never leave your browser.",
+        "Numeric figures become real spreadsheet numbers ready for SUM, formulas, and sorting while financial files never leave your browser. Recover numeric tables via our free PDF to Excel converter—no feature on PDF-Converter7 requires payment.",
       ],
       seoBullets: [
         "Writes native OpenXML .xlsx workbooks plus UTF-8 .csv files",

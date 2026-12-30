@@ -5,7 +5,7 @@ export const messages: AppMessages = {
     skipToContent: "Zum Inhalt springen",
     pdfTools: "PDF-Tools",
     guides: "Anleitungen",
-    pricing: "Preise",
+    pricing: "Kostenlos",
     about: "Über uns",
     more: "Mehr",
     browseAllTools: "Alle {count} Tools anzeigen",
@@ -14,10 +14,10 @@ export const messages: AppMessages = {
     exploreBlogHub: "Blog öffnen",
     searchPlaceholder: "PDF-Tool suchen...",
     mobileSearchPlaceholder: "In {count} PDF-Tools suchen...",
-    proPlan: "Pro-Tarif",
+    proPlan: "100% Gratis",
     freeLeft: "{remaining}/{limit} Gratis",
-    proUnlimitedActive: "Pro Unbegrenzt aktiv",
-    freeLeftToday: "Noch {remaining}/{limit} kostenlose Aufgaben heute",
+    proUnlimitedActive: "100% kostenlos — alle 46 Tools freigeschaltet",
+    freeLeftToday: "Alle {limit} Optionen kostenlos ({remaining} angezeigt)",
     signIn: "Anmelden",
     signOut: "Abmelden",
     admin: "Admin",
@@ -137,7 +137,7 @@ export const messages: AppMessages = {
     viewAllFaqs: "Alle FAQ anzeigen",
     faqs: [
       { question: "Werden meine PDFs auf fremde Server hochgeladen?", answer: "Alle Kerntools arbeiten lokal im Arbeitsspeicher deines Browsers ohne Upload." },
-      { question: "Ist PDF-Converter7 kostenlos und ohne Wasserzeichen?", answer: "Ja. Alle 46 Tools sind unbegrenzt lokal im Browser nutzbar (bis 25 MB/Datei, 50 tägliche Server-/KI-Aufgaben) ohne Wasserzeichen." },
+      { question: "Ist PDF-Converter7 kostenlos und ohne Wasserzeichen?", answer: "Ja. Alle 46 Tools — einschließlich 300-DPI-Print-HD-Export, benutzerdefinierter und Stapel-Komprimierung, OCR und QPDF-Verschlüsselung — sind 100% kostenlos, ohne Bezahlpläne und ohne Wasserzeichen." },
       { question: "Wie bleiben Überschriften in PDF zu Word bearbeitbar?", answer: "Die Engine wertet X/Y-Koordinaten und Schriftgrößen aus und erzeugt echte .docx-Dateien." },
       { question: "Kann ich gescannte PDFs in Text oder Tabellen umwandeln?", answer: "Ja. Nutze zuerst OCR PDF zur Texterkennung vor dem Export." },
       { question: "Kann PDF entsperren vergessene Passwörter knacken?", answer: "Nein. Du musst deine Berechtigung bestätigen und das gültige Passwort angeben." },
@@ -148,21 +148,21 @@ export const messages: AppMessages = {
     privacyBody: "Kerntools verarbeiten Dateien direkt im Tab ohne dauerhafte Serverspeicherung.",
     readPrivacyPolicy: "Datenschutzerklärung",
     dataDeletionInfo: "Datenlöschung",
-    planCardTitle: "Gratis-Tarif vs. Pro-Vorschau",
-    planBullet1: "Gratis: Unbegrenzte lokale Browser-Tools (46), bis 25 MB/Datei, 50 Server-/KI-Aufgaben/Tag",
-    planBullet2: "Optionales Konto: Einstellungen speichern & Pro-Vorschau testen",
+    planCardTitle: "100% dauerhaft kostenlos — keine Bezahlpläne",
+    planBullet1: "Alle 46 PDF-Tools, 300 DPI Print HD & Stapel-ZIP gratis inklusive",
+    planBullet2: "Kein Pro-Tarif, keine Zahlung, keine Registrierung, keine Tageslimits",
     planBullet3: "Keine Werbung im Dokument & keine Wasserzeichen",
-    comparePlans: "Tarife vergleichen",
+    comparePlans: "Gratis-Zugang",
     openDashboard: "Dashboard öffnen",
   },
   workspace: {
     hybridAiBadge: "Lokal + Optionale KI",
     browserPrivateBadge: "100 % Browser-privat",
-    proActiveBar: "Pro-Tarif aktiv — Unbegrenzte Aufgaben (bis 150 MB)",
-    freeBarLead: "Gratis-Tarif (ohne Anmeldung):",
-    freeBarTail: "kostenlose Aufgaben heute übrig (bis 25 MB)",
+    proActiveBar: "100% kostenlos — alle Tools & HD (300 DPI) freigeschaltet (bis 150 MB RAM)",
+    freeBarLead: "100% dauerhaft kostenlos:",
+    freeBarTail: "alle Funktionen frei (bis 150 MB Browser-RAM)",
     of: "von",
-    upgradeToPro: "Auf Pro upgraden",
+    upgradeToPro: "Dauerhaft gratis",
     signIn: "Anmelden",
     dropMultiple: "Dateien hierher ziehen und ablegen",
     dropSingle: "Datei hierher ziehen und ablegen",
@@ -186,7 +186,7 @@ export const messages: AppMessages = {
     outputPreview: "Ergebnisvorschau",
     runAction: "{name} starten",
     privacyDetails: "Datenschutzdetails",
-    enableProDemo: "Pro-Demo aktivieren",
+    enableProDemo: "Alle Tools gratis",
     resetQuota: "Tageszähler zurücksetzen",
     compressionLevelLabel: "Komprimierungsstufe",
     levelLossless: "Verlustfrei",
@@ -234,7 +234,7 @@ export const messages: AppMessages = {
       seoHeading: "Warum PDF-Converter7 für PDF in Word nutzen?",
       seoParagraphs: [
         "PDF-Dateien besitzen ein starres Layout. PDF-Converter7 wandelt digitale PDFs in saubere, editierbare OpenXML-Dateien (.docx) für Microsoft Word und Google Docs um.",
-        "Die Verarbeitung läuft mit Mozilla PDF.js im Browser, damit Lebensläufe und Verträge privat bleiben.",
+        "Die Verarbeitung läuft mit Mozilla PDF.js im Browser, damit Lebensläufe und Verträge privat bleiben. Dieser kostenlose PDF-in-Word-Konverter ist ebenso gebührenfrei wie sämtliche anderen Werkzeuge auf PDF-Converter7.",
       ],
       seoBullets: [
         "Erhält Überschriften, Absätze, Fett-/Kursivschrift und Listen",
@@ -262,7 +262,7 @@ export const messages: AppMessages = {
       seoHeading: "Word-Dokumente (.docx) sicher als PDF teilen",
       seoParagraphs: [
         "Rohe .docx-Dateien können auf anderen Geräten Schriften verschieben. Die Umwandlung in PDF fixiert das Design zuverlässig.",
-        "PDF-Converter7 benötigt kein installiertes Microsoft Office.",
+        "PDF-Converter7 benötigt kein installiertes Microsoft Office. Word in PDF umzuwandeln kostet hier gar nichts, denn auf PDF-Converter7 gibt es keine Bezahltarife.",
       ],
       seoBullets: [
         "Unterstützt modernes .docx und reines .txt (UTF-8)",
@@ -290,7 +290,7 @@ export const messages: AppMessages = {
       seoHeading: "Verträge, Bewerbungen und Berichte ohne Qualitätsverlust bündeln",
       seoParagraphs: [
         "PDF zusammenfügen kopiert Seitenobjekte über pdf-lib direkt und ohne Rasterisierung.",
-        "Sensible Unterlagen verlassen dabei niemals deinen Computer.",
+        "Sensible Unterlagen verlassen dabei niemals deinen Computer. Unser Tool PDF zusammenfügen ist 100% kostenlos – die gesamte Website PDF-Converter7 bleibt gratis nutzbar.",
       ],
       seoBullets: [
         "Echt verlustfreie Seitenkombination mit intakten Schriften und Links",
@@ -318,7 +318,7 @@ export const messages: AppMessages = {
       seoHeading: "Intelligente PDF-Komprimierung ohne unscharfen Text",
       seoParagraphs: [
         "Ideal für E-Mail-Anhänge und Upload-Limits. Der Größenwächter stellt sicher, dass das Ergebnis niemals größer als das Original wird.",
-        "PDF-Converter7 optimiert Objektstrukturen und Bilder direkt im Browser-RAM, sodass Verträge und Bewerbungen vertraulich bleiben.",
+        "PDF-Converter7 optimiert Objektstrukturen und Bilder direkt im Browser-RAM, sodass Verträge und Bewerbungen vertraulich bleiben. Verkleinern Sie Dateien mit dem kostenlosen PDF-Kompressor; alle Tools auf PDF-Converter7 sind ohne Abo offen.",
       ],
       seoBullets: [
         "Drei Stufen: Verlustfrei, Empfohlen, Maximal",
@@ -346,7 +346,7 @@ export const messages: AppMessages = {
       seoHeading: "Drei flexible Wege zum Aufteilen von PDFs",
       seoParagraphs: [
         "Isoliere unterschriebene Einzelseiten oder trenne Sammelscans verlustfrei ohne Druckertreiber.",
-        "Die Seitenvorschau und verlustfreie Extraktion laufen zu 100 % privat in deinem Browser.",
+        "Die Seitenvorschau und verlustfreie Extraktion laufen zu 100 % privat in deinem Browser. Seiten trennen mit PDF teilen ist gratis, genau wie jedes weitere Werkzeug auf der Plattform PDF-Converter7.",
       ],
       seoBullets: [
         "Klickbare Seitenvorschau plus Bereichseingabe",
@@ -374,7 +374,7 @@ export const messages: AppMessages = {
       seoHeading: "JPG-Fotos sauber in ein PDF bündeln",
       seoParagraphs: [
         "Verwandle Belege, Ausweise oder Scans in ein einheitliches PDF mit automatischer Ausrichtung.",
-        "Deine persönlichen Fotos werden direkt über HTML5 Canvas und pdf-lib im Arbeitsspeicher kombiniert.",
+        "Deine persönlichen Fotos werden direkt über HTML5 Canvas und pdf-lib im Arbeitsspeicher kombiniert. Nutzen Sie den kostenlosen JPG-in-PDF-Konverter als Teil des vollständig freien Angebots von PDF-Converter7.",
       ],
       seoBullets: [
         "Individuelle Bildreihenfolge festlegen",
@@ -402,7 +402,7 @@ export const messages: AppMessages = {
       seoHeading: "PDF-Seiten als gestochen scharfe JPEG-Bilder speichern",
       seoParagraphs: [
         "Schluss mit abgeschnittenen Screenshots — jede Seite wird exakt auf weißem Hintergrund gerendert.",
-        "Prüfe alle erzeugten Seitenbilder sofort in der Vorschau und lade sie einzeln oder als ZIP herunter.",
+        "Prüfe alle erzeugten Seitenbilder sofort in der Vorschau und lade sie einzeln oder als ZIP herunter. Selbst HD-Exporte in PDF in JPG sind kostenlos, wie alle Funktionen der gesamten PDF-Converter7-Website.",
       ],
       seoBullets: [
         "72, 144 und 216 DPI frei wählbar",
@@ -430,7 +430,7 @@ export const messages: AppMessages = {
       seoHeading: "PDF-Tabellen direkt in rechenfertige Excel-Blätter umwandeln",
       seoParagraphs: [
         "Reine Zahlen werden als echte Tabellenwerte für SUMME-Formeln geschrieben, während sensible Berichte auf deinem PC bleiben.",
-        "Die räumliche X/Y-Analyse ordnet Zeilen und Spalten präzise in standardkonforme .xlsx- und .csv-Dateien.",
+        "Die räumliche X/Y-Analyse ordnet Zeilen und Spalten präzise in standardkonforme .xlsx- und .csv-Dateien. Tabellen extrahiert PDF in Excel kostenlos – kein einziges Tool auf PDF-Converter7 verlangt eine Zahlung.",
       ],
       seoBullets: [
         "Erzeugt echte OpenXML .xlsx und UTF-8 .csv Dateien",

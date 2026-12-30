@@ -70,3 +70,80 @@ body {
     animation: none;
   }
 }
+
+/* Targeted responsive containment strictly for the injected Adsterra native banner */
+aside[data-ad-provider="adsterra"] {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: min(72rem, 100%);
+  overflow-x: clip;
+  contain: layout style;
+}
+
+aside[data-ad-provider="adsterra"] #container-ad886174e9fb61dca9743a7a4211cb68,
+aside[data-ad-provider="adsterra"] [class*="container-ad886174e9fb61dca9743a7a4211cb68"] {
+  box-sizing: border-box !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+}
+
+aside[data-ad-provider="adsterra"] #container-ad886174e9fb61dca9743a7a4211cb68,
+aside[data-ad-provider="adsterra"] .container-ad886174e9fb61dca9743a7a4211cb68__stand {
+  width: 100% !important;
+}
+
+aside[data-ad-provider="adsterra"] .container-ad886174e9fb61dca9743a7a4211cb68__stand {
+  display: flex !important;
+  flex-flow: row wrap !important;
+  justify-content: center !important;
+}
+
+aside[data-ad-provider="adsterra"] .container-ad886174e9fb61dca9743a7a4211cb68__bn-container {
+  flex: 1 1 100% !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 6px !important;
+}
+
+aside[data-ad-provider="adsterra"] .container-ad886174e9fb61dca9743a7a4211cb68__bn {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+aside[data-ad-provider="adsterra"] .container-ad886174e9fb61dca9743a7a4211cb68__title {
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
+
+aside[data-ad-provider="adsterra"] #container-ad886174e9fb61dca9743a7a4211cb68 [style*="min-width"],
+aside[data-ad-provider="adsterra"] iframe,
+aside[data-ad-provider="adsterra"] img,
+aside[data-ad-provider="adsterra"] video,
+aside[data-ad-provider="adsterra"] table,
+aside[data-ad-provider="adsterra"] object,
+aside[data-ad-provider="adsterra"] embed {
+  box-sizing: border-box !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+aside[data-ad-provider="adsterra"] iframe {
+  width: 100% !important;
+}
+
+@media (min-width: 640px) {
+  aside[data-ad-provider="adsterra"] .container-ad886174e9fb61dca9743a7a4211cb68__bn-container {
+    flex: 1 1 50% !important;
+    max-width: 50% !important;
+    padding: 8px !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  aside[data-ad-provider="adsterra"] .container-ad886174e9fb61dca9743a7a4211cb68__bn-container {
+    flex: 1 1 25% !important;
+    max-width: 25% !important;
+    padding: 10px !important;
+  }
+}

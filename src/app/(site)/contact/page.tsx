@@ -128,8 +128,8 @@ export default function ContactPage() {
                 before merging, splitting, or compressing.
               </li>
               <li>
-                <strong>Large multi-page scans:</strong> Files near the 25 MB browser memory
-                threshold process fastest when unneeded tabs or heavy browser extensions are
+                <strong>Large multi-page scans:</strong> Files approaching browser memory
+                limits process fastest when unneeded tabs or heavy browser extensions are
                 paused temporarily.
               </li>
             </ul>
