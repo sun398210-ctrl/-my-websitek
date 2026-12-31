@@ -83,6 +83,11 @@ const nextConfig: NextConfig = {
         destination: "/:slug",
         permanent: true,
       },
+      {
+        source: "/en/blog",
+        destination: "/blog",
+        permanent: true,
+      },
     ];
   },
   async headers() {

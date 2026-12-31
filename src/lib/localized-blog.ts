@@ -32,8 +32,31 @@ export interface BlogLanguageLink {
 }
 
 const fileCache = new Map<string, LocalizedBlogFile>();
+let allFilesCache: LocalizedBlogFile[] | null = null;
+const postsByLocaleCache = new Map<AppLocale, BlogPost[]>();
+const cardsByLocaleCache = new Map<AppLocale, LocalizedBlogCardItem[]>();
+let activeLocalesCache: AppLocale[] | null = null;
+let blogIndexAlternatesCache: Record<string, string> | undefined | null = null;
+
+export interface LocalizedBlogCardItem {
+  id: string;
+  slug: string;
+  title: string;
+  shortTitle: string;
+  category: string;
+  tags: string[];
+  readTime: string;
+  publishedAt: string;
+  excerpt: string;
+  relatedToolSlug: string;
+  relatedToolName: string;
+  featuredImage?: string;
+  featuredImageAlt?: string;
+  wordCount: number;
+}
 
 function loadAllLocalizedFiles(): LocalizedBlogFile[] {
+  if (allFilesCache) return allFilesCache;
   if (!fs.existsSync(LOCALIZED_DIR)) return [];
   const entries = fs.readdirSync(LOCALIZED_DIR).filter((f) => f.endsWith(".json"));
   const out: LocalizedBlogFile[] = [];
@@ -53,11 +76,17 @@ function loadAllLocalizedFiles(): LocalizedBlogFile[] {
       out.push(parsed);
     }
   }
+  allFilesCache = out;
   return out;
 }
 
 export function clearLocalizedBlogCache(): void {
   fileCache.clear();
+  allFilesCache = null;
+  postsByLocaleCache.clear();
+  cardsByLocaleCache.clear();
+  activeLocalesCache = null;
+  blogIndexAlternatesCache = null;
 }
 
 export function getLocalizedBlogFileBySourceSlug(
@@ -202,6 +231,8 @@ export function getLocalizedEntryByLocaleAndSlug(
 }
 
 export function getLocalizedPostsForLocale(locale: AppLocale): BlogPost[] {
+  const cached = postsByLocaleCache.get(locale);
+  if (cached) return cached;
   const results: BlogPost[] = [];
   for (const source of BLOG_POSTS) {
     const file = getLocalizedBlogFileBySourceSlug(source.slug);
@@ -210,7 +241,33 @@ export function getLocalizedPostsForLocale(locale: AppLocale): BlogPost[] {
       results.push(mergeWithSourcePost(entry, source));
     }
   }
+  postsByLocaleCache.set(locale, results);
   return results;
+}
+
+export function getLocalizedBlogCardsForLocale(
+  locale: AppLocale
+): LocalizedBlogCardItem[] {
+  const cached = cardsByLocaleCache.get(locale);
+  if (cached) return cached;
+  const cards = getLocalizedPostsForLocale(locale).map((p) => ({
+    id: p.id,
+    slug: p.slug,
+    title: p.title,
+    shortTitle: p.shortTitle,
+    category: p.category,
+    tags: p.tags,
+    readTime: p.readTime,
+    publishedAt: p.publishedAt,
+    excerpt: p.excerpt,
+    relatedToolSlug: p.relatedToolSlug,
+    relatedToolName: p.relatedToolName,
+    featuredImage: p.featuredImage,
+    featuredImageAlt: p.featuredImageAlt,
+    wordCount: countLocalizedWords(p, locale),
+  }));
+  cardsByLocaleCache.set(locale, cards);
+  return cards;
 }
 
 export function getAllLocalizedBlogEntries(): {
@@ -250,13 +307,16 @@ export function getAllLocalizedBlogEntries(): {
 }
 
 export function getActiveLocalizedLocales(): AppLocale[] {
+  if (activeLocalesCache) return activeLocalesCache;
   const present = new Set<AppLocale>();
   for (const file of loadAllLocalizedFiles()) {
     for (const loc of NON_ENGLISH_LOCALES) {
       if (isLocalizedBlogReady(file.translations?.[loc])) present.add(loc);
     }
   }
-  return NON_ENGLISH_LOCALES.filter((l) => present.has(l));
+  const active = NON_ENGLISH_LOCALES.filter((l) => present.has(l));
+  activeLocalesCache = active;
+  return active;
 }
 
 export function getBlogLanguageAlternates(
@@ -324,8 +384,12 @@ export function getBlogLanguageLinks(
 export function getBlogIndexLanguageAlternates():
   | Record<string, string>
   | undefined {
+  if (blogIndexAlternatesCache !== null) return blogIndexAlternatesCache;
   const active = getActiveLocalizedLocales();
-  if (active.length === 0) return undefined;
+  if (active.length === 0) {
+    blogIndexAlternatesCache = undefined;
+    return undefined;
+  }
   const alternates: Record<string, string> = {
     en: `${SITE_URL}/blog`,
     "x-default": `${SITE_URL}/blog`,
@@ -333,6 +397,7 @@ export function getBlogIndexLanguageAlternates():
   for (const loc of active) {
     alternates[loc] = `${SITE_URL}/${loc}/blog`;
   }
+  blogIndexAlternatesCache = alternates;
   return alternates;
 }
 

@@ -1,7 +1,8 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { ArrowRight, Lock, Search, Sparkles, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import {
@@ -20,10 +21,35 @@ import { ToolIcon } from "./ToolIcon";
 interface ToolsCatalogSectionProps {
   initialQuery?: string;
   initialCategory?: ToolCategoryId | "all";
+  syncSearchParams?: boolean;
   heading?: string;
   subtitle?: string;
   id?: string;
   maxInitialAll?: number;
+}
+
+const VALID_CATEGORY_IDS = new Set<string>(TOOL_CATEGORIES.map((c) => c.id));
+
+function ToolsQueryParamSync({
+  onSync,
+}: {
+  onSync: (q: string | null, category: ToolCategoryId | null) => void;
+}) {
+  const searchParams = useSearchParams();
+  const qParam = searchParams.get("q");
+  const catParam = searchParams.get("category");
+
+  useEffect(() => {
+    const validCat =
+      catParam && VALID_CATEGORY_IDS.has(catParam)
+        ? (catParam as ToolCategoryId)
+        : null;
+    if (qParam !== null || validCat !== null) {
+      onSync(qParam, validCat);
+    }
+  }, [qParam, catParam, onSync]);
+
+  return null;
 }
 
 function CatalogToolCard({ tool }: { tool: ToolDefinition }) {
@@ -80,6 +106,7 @@ function CatalogToolCard({ tool }: { tool: ToolDefinition }) {
 export function ToolsCatalogSection({
   initialQuery = "",
   initialCategory = "all",
+  syncSearchParams = false,
   heading,
   subtitle,
   id = "all-tools",
@@ -94,6 +121,14 @@ export function ToolsCatalogSection({
     initialCategory
   );
   const [expandedAll, setExpandedAll] = useState(false);
+
+  const handleQuerySync = useCallback(
+    (q: string | null, category: ToolCategoryId | null) => {
+      if (q !== null) setQuery(q);
+      if (category !== null) setSelectedCategory(category);
+    },
+    []
+  );
 
   const resolvedHeading = heading ?? tHome("allToolsTitle");
   const resolvedSubtitle = subtitle ?? tHome("allToolsSubtitle");
@@ -122,6 +157,11 @@ export function ToolsCatalogSection({
       id={id}
       className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 py-10 sm:py-12 scroll-mt-20"
     >
+      {syncSearchParams && (
+        <Suspense fallback={null}>
+          <ToolsQueryParamSync onSync={handleQuerySync} />
+        </Suspense>
+      )}
       <div className="text-center max-w-3xl mx-auto mb-6">
         <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
           {resolvedHeading}

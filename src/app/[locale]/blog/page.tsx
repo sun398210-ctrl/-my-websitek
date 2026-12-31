@@ -13,16 +13,16 @@ import {
 } from "@/i18n/locales";
 import { getBlogUiLabels } from "@/lib/blog-ui-labels";
 import {
-  countLocalizedWords,
   getActiveLocalizedLocales,
   getBlogIndexLanguageAlternates,
   getBlogIndexLanguageLinks,
-  getLocalizedPostsForLocale,
+  getLocalizedBlogCardsForLocale,
 } from "@/lib/localized-blog";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
+export const dynamic = "force-static";
 export const revalidate = 3600;
-export const dynamicParams = true;
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return getActiveLocalizedLocales().map((locale) => ({ locale }));
@@ -30,7 +30,6 @@ export function generateStaticParams() {
 
 interface LocaleBlogPageProps {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ category?: string; tag?: string }>;
 }
 
 export async function generateMetadata({
@@ -55,7 +54,6 @@ export async function generateMetadata({
 
 export default async function LocalizedBlogIndexPage({
   params,
-  searchParams,
 }: LocaleBlogPageProps) {
   const { locale: rawLocale } = await params;
   if (rawLocale === "en") {
@@ -66,9 +64,8 @@ export default async function LocalizedBlogIndexPage({
   }
 
   const locale: AppLocale = rawLocale;
-  const search = await searchParams;
-  const posts = getLocalizedPostsForLocale(locale);
-  if (posts.length === 0) {
+  const cardPosts = getLocalizedBlogCardsForLocale(locale);
+  if (cardPosts.length === 0) {
     notFound();
   }
 
@@ -76,23 +73,6 @@ export default async function LocalizedBlogIndexPage({
   const dir = isRtlLocale(locale) ? "rtl" : "ltr";
   const languageLinks = getBlogIndexLanguageLinks(locale);
   const baseBlogPath = `/${locale}/blog`;
-
-  const cardPosts = posts.map((p) => ({
-    id: p.id,
-    slug: p.slug,
-    title: p.title,
-    shortTitle: p.shortTitle,
-    category: p.category,
-    tags: p.tags,
-    readTime: p.readTime,
-    publishedAt: p.publishedAt,
-    excerpt: p.excerpt,
-    relatedToolSlug: p.relatedToolSlug,
-    relatedToolName: p.relatedToolName,
-    featuredImage: p.featuredImage,
-    featuredImageAlt: p.featuredImageAlt,
-    wordCount: countLocalizedWords(p, locale),
-  }));
 
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: labels.home, path: "/" },
@@ -145,8 +125,6 @@ export default async function LocalizedBlogIndexPage({
 
       <BlogDirectoryClient
         posts={cardPosts}
-        initialCategory={typeof search.category === "string" ? search.category : "All"}
-        initialTag={typeof search.tag === "string" ? search.tag : ""}
         baseBlogPath={baseBlogPath}
         searchPlaceholder={labels.searchPlaceholder}
         readLabel={labels.readAction}

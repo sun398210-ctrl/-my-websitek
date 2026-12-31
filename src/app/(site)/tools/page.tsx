@@ -6,7 +6,10 @@ import {
   buildBreadcrumbSchema,
   buildPageMetadata,
 } from "@/lib/seo";
-import { TOOL_CATEGORIES, TOOLS, type ToolCategoryId } from "@/lib/tools";
+import { TOOLS } from "@/lib/tools";
+
+export const dynamic = "force-static";
+export const revalidate = 3600;
 
 export const metadata = buildPageMetadata({
   title: "All Free PDF Tools Online",
@@ -22,19 +25,7 @@ export const metadata = buildPageMetadata({
   ],
 });
 
-interface ToolsPageProps {
-  searchParams: Promise<{ q?: string; category?: string }>;
-}
-
-export default async function ToolsDirectoryPage({ searchParams }: ToolsPageProps) {
-  const params = await searchParams;
-  const initialQuery = typeof params.q === "string" ? params.q : "";
-  const validCategories = new Set<string>(TOOL_CATEGORIES.map((c) => c.id));
-  const initialCategory: ToolCategoryId | "all" =
-    typeof params.category === "string" && validCategories.has(params.category)
-      ? (params.category as ToolCategoryId)
-      : "all";
-
+export default function ToolsDirectoryPage() {
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", path: "/" },
     { name: "All PDF Tools", path: "/tools" },
@@ -75,10 +66,7 @@ export default async function ToolsDirectoryPage({ searchParams }: ToolsPageProp
         </div>
       </section>
 
-      <ToolsCatalogSection
-        initialQuery={initialQuery}
-        initialCategory={initialCategory}
-      />
+      <ToolsCatalogSection syncSearchParams />
     </div>
   );
 }

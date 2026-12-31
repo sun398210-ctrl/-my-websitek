@@ -12,7 +12,8 @@ import {
 } from "@/lib/localized-blog";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
-export const revalidate = 60;
+export const dynamic = "force-static";
+export const revalidate = 3600;
 
 export function generateMetadata() {
   return buildPageMetadata({
@@ -33,12 +34,7 @@ export function generateMetadata() {
   });
 }
 
-interface BlogPageProps {
-  searchParams: Promise<{ category?: string; tag?: string }>;
-}
-
-export default async function BlogIndexPage({ searchParams }: BlogPageProps) {
-  const params = await searchParams;
+export default async function BlogIndexPage() {
   const store = await readStore();
   const nowIso = new Date().toISOString().slice(0, 10);
 
@@ -116,11 +112,7 @@ export default async function BlogIndexPage({ searchParams }: BlogPageProps) {
         </div>
       </section>
 
-      <BlogDirectoryClient
-        posts={publishedPosts}
-        initialCategory={typeof params.category === "string" ? params.category : "All"}
-        initialTag={typeof params.tag === "string" ? params.tag : ""}
-      />
+      <BlogDirectoryClient posts={publishedPosts} />
     </div>
   );
 }

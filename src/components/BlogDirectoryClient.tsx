@@ -1,8 +1,9 @@
 "use client";
 
-import React, { useMemo, useRef, useState } from "react";
+import React, { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { ArrowRight, Bookmark, ChevronLeft, ChevronRight, Clock, Search, X } from "lucide-react";
 import { getBlogUiLabels, type BlogUiLabels } from "@/lib/blog-ui-labels";
 import type { BlogPost } from "@/lib/blog-types";
@@ -25,6 +26,24 @@ interface BlogPostCardData {
   featuredImageAlt?: string;
   wordCount: number;
   isCoreSeoArticle?: boolean;
+}
+
+function BlogQueryParamSync({
+  onSync,
+}: {
+  onSync: (category: string | null, tag: string | null) => void;
+}) {
+  const searchParams = useSearchParams();
+  const categoryParam = searchParams.get("category");
+  const tagParam = searchParams.get("tag");
+
+  useEffect(() => {
+    if (categoryParam || tagParam) {
+      onSync(categoryParam, tagParam);
+    }
+  }, [categoryParam, tagParam, onSync]);
+
+  return null;
 }
 
 export function BlogDirectoryClient({
@@ -95,6 +114,17 @@ export function BlogDirectoryClient({
     [filtered, startIndex]
   );
 
+  const handleQuerySync = useCallback((category: string | null, tag: string | null) => {
+    if (category) {
+      setSelectedCategory(category);
+      setCurrentPage(1);
+    }
+    if (tag) {
+      setSelectedTag(tag);
+      setCurrentPage(1);
+    }
+  }, []);
+
   const showFeaturedStrip =
     featuredPosts.length > 0 &&
     selectedCategory === "All" &&
@@ -110,6 +140,9 @@ export function BlogDirectoryClient({
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <Suspense fallback={null}>
+        <BlogQueryParamSync onSync={handleQuerySync} />
+      </Suspense>
       {/* Featured Essential Guides (English hub on page 1 when unfiltered) */}
       {showFeaturedStrip && (
         <section aria-labelledby="featured-guides-heading" className="mb-12">
