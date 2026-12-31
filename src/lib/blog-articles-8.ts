@@ -454,6 +454,7 @@ export const EXPANSION_ARTICLES_34_TO_38: BlogPost[] = [
     keywords: [
       "redact PDF online free",
       "permanently black out text in PDF",
+      "black out an image in a PDF permanently",
       "redact sensitive information PDF",
       "true PDF redaction vs whiteout",
     ],
@@ -538,6 +539,11 @@ export const EXPANSION_ARTICLES_34_TO_38: BlogPost[] = [
       },
     ],
     faqs: [
+      {
+        question: "Can I black out an image in a PDF permanently?",
+        answer:
+          "Yes. Drawing a solid blackout box over a photo, ID scan, QR code, or signature image and applying redaction flattens that page into fresh pixels so the masked image cannot be ungrouped or recovered.",
+      },
       {
         question: "Can someone copy or search text underneath a PDF-Converter7 redaction?",
         answer:

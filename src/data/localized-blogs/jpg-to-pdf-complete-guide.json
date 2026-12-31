@@ -1015,8 +1015,8 @@
         "A4 サイズ",
         "スマホ対応"
       ],
-      "seoTitle": "JPGをPDFに変換：複数の写真を1つのPDFに無料結合",
-      "seoDescription": "1枚または複数のJPG写真をA4・Letter・元画像フィット形式で1つのPDFに結合。縦横の自動判定とブラウザ内処理でプライバシーも安心。",
+      "seoTitle": "複数のJPEG・JPG・写真を1つのPDFに結合する方法（無料）",
+      "seoDescription": "2つや複数のJPEG・JPG写真を1つのPDFに結合する方法を無料解説。ブラウザ内処理で安全、縦横自動判定・A4整形・透かしなしでそのまま保存できます。",
       "keywords": [
         "JPG PDF 変換",
         "複数 JPG を 1 つの PDF",
@@ -1026,7 +1026,13 @@
         "写真画像をPDFに変換A4",
         "JPG PDF 変換 透かしなし",
         "JPG PDF 変換 アップロードなし安全",
-        "JPG PDF 変換 画質を落とさず"
+        "JPG PDF 変換 画質を落とさず",
+        "複数jpeg 1つのpdf 結合",
+        "複数jpeg 1つのpdfに結合方法",
+        "jpg 1つのpdf 結合",
+        "複数の写真を1つのpdfに結合",
+        "複数のjpegを1つのpdfに結合",
+        "jpeg 2つを1つのpdfに結合"
       ],
       "featuredImageAlt": "複数の JPG 画像を順番に 1 つの複数ページ PDF にまとめるイメージ",
       "visualGuideAlt": "縦向きと横向きのカメラ写真を A4 や Letter の PDF へ自動調整する JPG PDF 変換フロー",
@@ -1081,7 +1087,7 @@
         {
           "heading": "ローカル処理の安全性と連携機能",
           "paragraphs": [
-            "pdf-lib と Canvas によりブラウザ内だけで作成するため、写真は送信されません。必要なら PDF 保護や PDF 結合も使えます。"
+            "pdf-lib と Canvas によりブラウザ内だけで作成するため、写真は送信されません。必要なら PDF 保護や PDF 結合も使えます。 JPEG画像が2つだけの場合も、複数の写真をまとめて1つのPDFに結合したい場合も、順番を並べてそのまま無料で書き出せます。"
           ],
           "bullets": [],
           "subsections": [

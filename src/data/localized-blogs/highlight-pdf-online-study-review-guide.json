@@ -879,8 +879,8 @@
         "学習法",
         "スキャンPDF"
       ],
-      "seoTitle": "PDFハイライト無料 — スキャン対応の4色マーカー",
-      "seoDescription": "ブラウザ上でデジタル・スキャン両方のPDFに黄・緑・ピンク・青の半透明マーカーを引けます。外部送信なしで透かしなし保存ができ学習や確認に最適です。",
+      "seoTitle": "PDFハイライト オンライン無料 — スキャン対応の4色マーカー",
+      "seoDescription": "PDFハイライトをオンライン無料で引く手順を解説。デジタル・スキャンPDFの両方に4色半透明マーカーを追加でき、登録なし・透かしなしで保存可能です。",
       "keywords": [
         "pdf ハイライト 無料",
         "pdf 蛍光ペン ブラウザ",
@@ -890,7 +890,9 @@
         "pdf ハイライト 透かしなし",
         "pdf ハイライト アップロードなし安全",
         "pdf ハイライト 画質を落とさず",
-        "pdf ハイライト スマホ・PC対応"
+        "pdf ハイライト スマホ・PC対応",
+        "pdf ハイライト オンライン 無料",
+        "pdf マーカー 無料 ブラウザ"
       ],
       "featuredImageAlt": "黄・緑・ピンク・青の半透明マーカーでPDFの重要箇所を強調する図",
       "visualGuideAlt": "デジタルとスキャンPDF対応の4色ハイライト学習システム図解",
@@ -1550,8 +1552,8 @@
         "Học tập",
         "PDF quét"
       ],
-      "seoTitle": "Tô sáng PDF online miễn phí — Bút nhớ dòng 4 màu",
-      "seoDescription": "Kéo dải màu mờ vàng, xanh lá, hồng, xanh dương lên PDF số hoặc bản quét ngay trong trình duyệt và tải xuống sạch không dấu mờ.",
+      "seoTitle": "Cách bôi vàng (tô sáng) trong PDF online miễn phí",
+      "seoDescription": "Hướng dẫn cách bôi vàng trong PDF và tô sáng tài liệu bằng 4 màu ngay trên trình duyệt, miễn phí, không logo mờ và không cần tải tệp lên máy chủ.",
       "keywords": [
         "tô sáng pdf online miễn phí",
         "highlight pdf trình duyệt",
@@ -1561,7 +1563,10 @@
         "tô sáng pdf không logo mờ",
         "tô sáng pdf không tải lên bảo mật",
         "tô sáng pdf không giảm chất lượng",
-        "tô sáng pdf trên điện thoại và máy tính"
+        "tô sáng pdf trên điện thoại và máy tính",
+        "bôi vàng trong pdf",
+        "cách bôi vàng file pdf online",
+        "tô màu vàng trong pdf miễn phí"
       ],
       "featuredImageAlt": "Tô sáng đoạn văn quan trọng trong trang PDF bằng màu vàng, xanh lá, hồng và xanh dương",
       "visualGuideAlt": "Hệ thống ôn tập 4 màu dùng cho cả PDF số và bản quét không che chữ",
@@ -1608,7 +1613,7 @@
           "heading": "Mẹo ôn tập và công cụ kết hợp",
           "paragraphs": [
             "Hãy chỉ tô khoảng 10–15% mỗi trang để ý quan trọng thực sự nổi bật khi ôn lại. Bạn có thể kết hợp với [PDF sang ghi chú](/pdf-to-notes) để lập dàn ý hoặc [OCR PDF](/ocr-pdf) để tìm chữ trong bản quét. Nếu cần thêm ghi chú hay mũi tên, chuyển ngay sang [Chú thích PDF](/annotate-pdf).",
-            "Sau khi đánh dấu xong, hãy mở lại tệp PDF đã lưu trong tab mới để kiểm tra vệt màu rõ nét trên cả máy tính lẫn điện thoại. Nên lưu riêng một bản gốc chưa tô sáng để thuận tiện in lại hoặc chia sẻ khi cần thiết."
+            "Sau khi đánh dấu xong, hãy mở lại tệp PDF đã lưu trong tab mới để kiểm tra vệt màu rõ nét trên cả máy tính lẫn điện thoại. Nên lưu riêng một bản gốc chưa tô sáng để thuận tiện in lại hoặc chia sẻ khi cần thiết. Mẹo nhanh: khi cần bôi vàng trong PDF để ôn thi, hãy chọn màu vàng bán trong suốt để giữ nguyên chữ sắc nét bên dưới."
           ]
         }
       ],

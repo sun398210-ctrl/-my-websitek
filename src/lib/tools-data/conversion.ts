@@ -558,11 +558,11 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
     badgeText: "Clean Layout",
     popular: true,
     processingMode: "browser-only",
-    searchAliases: ["docx to pdf", "doc to pdf", "text to pdf", "word resume to pdf"],
-    seoTitle: "Word to PDF Converter Free — DOCX & TXT, No Watermark",
+    searchAliases: ["docx to pdf", "docx to pdf online", "docx to pdf converter online", "doc to pdf", "text to pdf", "word resume to pdf"],
+    seoTitle: "DOCX & Word to PDF Converter Online Free — No Watermark",
     seoDescription:
-      "Convert Word (.docx) resumes and .txt files to clean A4 PDFs online free with no Office install, no signup, and no watermarks—100% browser private.",
-    keywords: ["Word to PDF", "Word to PDF converter free no watermark", "DOCX to PDF online no upload", "convert resume to PDF"],
+      "Convert DOCX & Word (.docx) resumes and .txt files to clean A4 PDFs online free—no Office install, no signup, no watermarks, and 100% browser private.",
+    keywords: ["Word to PDF", "DOCX to PDF converter online", "DOCX to PDF online", "DOCX to PDF", "Word to PDF converter free no watermark", "convert resume to PDF"],
     sampleIds: ["proposal-docx"],
     relatedSlugs: ["pdf-to-word", "merge-pdf", "compress-pdf", "sign-pdf"],
     steps: [
