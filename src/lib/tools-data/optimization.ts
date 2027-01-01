@@ -144,7 +144,7 @@ export const OPTIMIZATION_TOOLS: ToolDefinition[] = [
     faqs: [
       {
         question: "How many PDFs can I compress in one batch?",
-        answer: "Free accounts can batch-process daily tasks; Pro removes daily caps for large document queues.",
+        answer: "Every visitor can batch-process files completely free with zero daily caps, no paid Pro tier, and no checkout screens.",
       },
       {
         question: "Are batch compressed files uploaded to cloud workers?",

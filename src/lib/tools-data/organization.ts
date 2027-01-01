@@ -68,7 +68,7 @@ export const ORGANIZATION_TOOLS: ToolDefinition[] = [
       },
       {
         question: "How many PDFs can I merge at once?",
-        answer: "You can combine dozens of PDF files directly in browser memory; Pro removes daily task limits.",
+        answer: "You can combine dozens of PDF files directly in browser memory completely free with zero daily limits and no Pro upgrade required.",
       },
       {
         question: "Can I merge a password-protected PDF?",

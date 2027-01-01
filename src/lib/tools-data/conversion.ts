@@ -290,7 +290,7 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
         heading: "Matching DPI Resolution to Messaging Apps, Websites, and Print",
         paragraphs: [
           "Picking the right rendering density keeps images both legible and practical to share. Quick thumbnails or inline web previews need only 72 DPI for lightweight kilobyte footprints that load swiftly over cellular networks, whereas 144 DPI gives mobile WhatsApp, LinkedIn carousel slides, and Slack previews sharp zoomed clarity.",
-          "Selecting 216 DPI boosts crisp detail across architectural callouts, dense dense spreadsheet screenshots, and digital flyers meant for home or kiosk photo printers while filling subtle transparent backgrounds solid white automatically so text never vanishes behind dark viewers.",
+          "Selecting 216 DPI boosts crisp detail across architectural callouts, dense spreadsheet screenshots, and digital flyers meant for home or kiosk photo printers while filling subtle transparent backgrounds solid white automatically so text never vanishes behind dark viewers.",
           "Even 300 DPI Print HD image exports and quality sliders stay unlocked at no cost across the completely free PDF-Converter7 platform.",
         ],
         bullets: [
@@ -788,11 +788,11 @@ export const CONVERSION_TOOLS: ToolDefinition[] = [
     badgeText: "Multi-Image",
     popular: true,
     processingMode: "browser-only",
-    searchAliases: ["jpeg to pdf", "photos to pdf", "combine jpg into pdf", "jpg to pdf under 200kb"],
-    seoTitle: "JPG to PDF Converter Free — Combine Photos Privately",
+    searchAliases: ["jpeg to pdf", "photos to pdf", "combine jpg into pdf", "combine multiple jpg into one pdf", "2 jpg to 1 pdf", "jpg to pdf under 200kb"],
+    seoTitle: "JPG & JPEG to PDF Free — Combine Multiple Photos",
     seoDescription:
-      "Combine JPG and JPEG photos into one A4, Letter, or exact-fit PDF online free. Reorder pages, set margins, and convert privately with no watermarks.",
-    keywords: ["JPG to PDF", "JPG to PDF converter free combine images", "JPEG to PDF A4 mobile", "combine photos to PDF no upload"],
+      "Combine multiple JPG and JPEG photos into one A4, Letter, or exact-fit PDF online free. Reorder images, set margins, and convert privately—no watermarks.",
+    keywords: ["JPG to PDF", "combine multiple JPG into one PDF", "JPEG to PDF converter online free", "JPG to PDF converter free combine images", "JPEG to PDF A4 mobile", "combine photos to PDF no upload"],
     sampleIds: ["product-jpg"],
     relatedSlugs: ["png-to-pdf", "image-to-pdf", "pdf-to-jpg", "compress-pdf"],
     steps: [
