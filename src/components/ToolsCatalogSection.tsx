@@ -26,6 +26,7 @@ interface ToolsCatalogSectionProps {
   subtitle?: string;
   id?: string;
   maxInitialAll?: number;
+  compactTop?: boolean;
 }
 
 const VALID_CATEGORY_IDS = new Set<string>(TOOL_CATEGORIES.map((c) => c.id));
@@ -111,6 +112,7 @@ export function ToolsCatalogSection({
   subtitle,
   id = "all-tools",
   maxInitialAll,
+  compactTop = false,
 }: ToolsCatalogSectionProps) {
   const tHome = useTranslations("home");
   const tCat = useTranslations("categories");
@@ -155,35 +157,45 @@ export function ToolsCatalogSection({
   return (
     <section
       id={id}
-      className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 py-10 sm:py-12 scroll-mt-20"
+      className={`mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 scroll-mt-20 ${
+        compactTop ? "pt-3 pb-10 sm:pt-4 sm:pb-12" : "py-10 sm:py-12"
+      }`}
     >
       {syncSearchParams && (
         <Suspense fallback={null}>
           <ToolsQueryParamSync onSync={handleQuerySync} />
         </Suspense>
       )}
-      <div className="text-center max-w-3xl mx-auto mb-6">
-        <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-          {resolvedHeading}
-        </h2>
-        <p className="mt-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-400">
-          {resolvedSubtitle}
-        </p>
-      </div>
+      {compactTop ? (
+        <h2 className="sr-only">{resolvedHeading}</h2>
+      ) : (
+        <div className="text-center max-w-3xl mx-auto mb-6">
+          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+            {resolvedHeading}
+          </h2>
+          <p className="mt-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-400">
+            {resolvedSubtitle}
+          </p>
+        </div>
+      )}
 
       {/* Centered iLovePDF-style Category Filter Tabs + Compact Search */}
-      <div className="flex flex-col items-center gap-4 mb-8">
+      <div className={`flex flex-col items-center ${compactTop ? "gap-3 mb-5 sm:mb-6" : "gap-4 mb-8"}`}>
         <div
           role="tablist"
           aria-label={tHome("allToolsTitle")}
-          className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2"
+          className={
+            compactTop
+              ? "flex w-full max-w-full flex-nowrap overflow-x-auto sm:flex-wrap items-center justify-start sm:justify-center gap-1.5 sm:gap-2 pb-1"
+              : "flex flex-wrap items-center justify-center gap-1.5 sm:gap-2"
+          }
         >
           <button
             type="button"
             role="tab"
             aria-selected={selectedCategory === "all"}
             onClick={() => setSelectedCategory("all")}
-            className={`rounded-full px-3.5 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+            className={`shrink-0 whitespace-nowrap rounded-full px-3.5 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-bold transition-all cursor-pointer ${
               selectedCategory === "all"
                 ? "bg-slate-900 dark:bg-blue-600 text-white shadow-sm"
                 : "border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-blue-400 hover:text-blue-600 dark:hover:text-blue-400"
@@ -202,7 +214,7 @@ export function ToolsCatalogSection({
                 role="tab"
                 aria-selected={active}
                 onClick={() => setSelectedCategory(cat.id)}
-                className={`rounded-full px-3.5 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+                className={`shrink-0 whitespace-nowrap rounded-full px-3.5 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-bold transition-all cursor-pointer ${
                   active
                     ? "bg-blue-600 text-white shadow-sm"
                     : "border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-blue-400 hover:text-blue-600 dark:hover:text-blue-400"
@@ -258,7 +270,7 @@ export function ToolsCatalogSection({
           </button>
         </div>
       ) : !maxInitialAll && selectedCategory === "all" && !query.trim() ? (
-        <div className="space-y-8">
+        <div className={compactTop ? "space-y-6" : "space-y-8"}>
           {TOOL_CATEGORIES.map((cat) => {
             const catTools = filteredTools.filter((t) => t.category === cat.id);
             if (catTools.length === 0) return null;

@@ -89,20 +89,15 @@ export function HomePageClient({
 
   return (
     <>
-      {/* 1. HERO SECTION */}
-      <section className="relative overflow-hidden border-b border-slate-200 dark:border-slate-800 bg-gradient-to-b from-blue-50/70 via-white to-slate-50/60 dark:from-slate-900 dark:via-slate-950 dark:to-slate-950">
+      {/* 1. COMPACT HERO HEADER + ALL 46 PDF TOOLS FIRST (iLovePDF-style above the fold) */}
+      <section className="relative overflow-x-clip border-b border-slate-200 dark:border-slate-800 bg-gradient-to-b from-blue-50/70 via-white to-slate-50/70 dark:from-slate-900 dark:via-slate-950 dark:to-slate-900/40">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 h-96 w-[760px] rounded-full bg-gradient-to-tr from-blue-500/15 via-indigo-500/10 to-cyan-400/15 blur-3xl"
+          className="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 h-80 w-[760px] rounded-full bg-gradient-to-tr from-blue-500/15 via-indigo-500/10 to-cyan-400/15 blur-3xl"
         />
-        <div className="relative mx-auto max-w-7xl px-4 pt-12 pb-16 sm:px-6 lg:px-8 lg:pt-16 lg:pb-20">
+        <div className="relative mx-auto max-w-7xl px-4 pt-5 pb-1 sm:px-6 sm:pt-7 sm:pb-2 lg:px-8 lg:pt-8">
           <div className="text-center max-w-4xl mx-auto">
-            <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 dark:border-blue-800 bg-white/90 dark:bg-slate-900/90 px-4 py-1.5 text-xs font-bold text-blue-700 dark:text-blue-300 shadow-2xs mb-5">
-              <Sparkles className="w-3.5 h-3.5 shrink-0" />
-              {tHome("heroPill")}
-            </div>
-
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.1]">
+            <h1 className="text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.12]">
               {tHome("heroTitleLead")}
               <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 dark:from-blue-400 dark:to-cyan-400 bg-clip-text text-transparent">
                 {" "}
@@ -110,23 +105,38 @@ export function HomePageClient({
               </span>
             </h1>
 
-            <p className="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            <p className="mt-2 sm:mt-2.5 text-[13px] sm:text-base text-slate-600 dark:text-slate-300 max-w-3xl mx-auto leading-snug">
               {tHome("heroSubtitle")}
             </p>
           </div>
+        </div>
 
-          <div className="mt-2 flex justify-center">
+        <div className="relative">
+          <ToolsCatalogSection compactTop />
+        </div>
+      </section>
+
+      {/* 2. QUICK UPLOAD DROPZONE, ILLUSTRATION & TRUST STRIP (kept intact below tools) */}
+      <section className="relative overflow-hidden border-b border-slate-200 dark:border-slate-800 bg-gradient-to-b from-slate-50/60 via-white to-blue-50/40 dark:from-slate-950 dark:via-slate-950 dark:to-slate-900/60">
+        <div className="relative mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+          <div className="text-center">
+            <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 dark:border-blue-800 bg-white/90 dark:bg-slate-900/90 px-4 py-1.5 text-xs font-bold text-blue-700 dark:text-blue-300 shadow-2xs mb-4">
+              <Sparkles className="w-3.5 h-3.5 shrink-0" />
+              {tHome("heroPill")}
+            </div>
+          </div>
+
+          <div className="mt-1 flex justify-center">
             <Image
               src="/images/hero-pdf-converter.webp"
               alt="Free Online PDF Converter"
               width={1200}
               height={528}
-              priority
               className="h-[58px] sm:h-[76px] lg:h-[74px] w-auto max-w-full rounded-xl object-contain mix-blend-multiply dark:mix-blend-normal"
             />
           </div>
 
-          <div className="mt-9">
+          <div className="mt-7">
             <HeroDropzone />
           </div>
 
@@ -152,11 +162,6 @@ export function HomePageClient({
           </div>
         </div>
       </section>
-
-      {/* 2. ALL 46 PDF TOOLS (iLovePDF-style Visible Grid + Category Tabs) */}
-      <div className="bg-slate-50/70 dark:bg-slate-900/40 border-b border-slate-200 dark:border-slate-800">
-        <ToolsCatalogSection />
-      </div>
 
       {/* Optional Sample Test Files Strip */}
       <SampleFilesSection />
