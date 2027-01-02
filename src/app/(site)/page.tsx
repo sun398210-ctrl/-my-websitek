@@ -8,7 +8,7 @@ import {
 } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools";
 
-export const revalidate = 60;
+export const dynamic = "force-static";
 
 export const metadata = buildPageMetadata({
   title: "PDF-Converter7 — Free PDF Converter, Editor & Tools",

@@ -9,7 +9,6 @@ import {
 import { TOOLS } from "@/lib/tools";
 
 export const dynamic = "force-static";
-export const revalidate = 3600;
 
 export const metadata = buildPageMetadata({
   title: "All Free PDF Tools Online",

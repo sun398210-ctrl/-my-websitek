@@ -7,7 +7,7 @@ import { getActiveLocalizedLocales } from "@/lib/localized-blog";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 import { getToolsByCategory, TOOL_CATEGORIES, TOOLS } from "@/lib/tools";
 
-export const revalidate = 60;
+export const dynamic = "force-static";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "HTML Sitemap — All Tools & Guides",

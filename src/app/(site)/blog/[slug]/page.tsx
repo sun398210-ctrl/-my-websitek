@@ -10,7 +10,8 @@ import {
 } from "@/lib/localized-blog";
 import { buildPageMetadata } from "@/lib/seo";
 
-export const revalidate = 60;
+export const dynamic = "force-static";
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return BLOG_POSTS.map((p) => ({

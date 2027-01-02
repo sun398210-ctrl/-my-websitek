@@ -7,7 +7,7 @@ import {
 import { SITE_URL } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools";
 
-export const revalidate = 3600;
+export const dynamic = "force-static";
 
 // Honest last-modified timestamp for static pages, tool pages, and localized blog hubs
 // (avoids changing <lastmod> on every regeneration when content has not changed).

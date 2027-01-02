@@ -8,6 +8,9 @@ interface DynamicToolPageProps {
   params: Promise<{ locale: string }>;
 }
 
+export const dynamic = "force-static";
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return TOOLS.map((t) => ({
     locale: t.slug,

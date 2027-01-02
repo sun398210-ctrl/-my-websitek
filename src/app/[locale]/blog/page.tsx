@@ -21,7 +21,6 @@ import {
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
-export const revalidate = 3600;
 export const dynamicParams = false;
 
 export function generateStaticParams() {
